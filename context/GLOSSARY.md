@@ -1,0 +1,49 @@
+# Defilade — quy ước Việt hóa, bản khởi đầu
+
+Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; Early Access trên Steam từ 15/12/2026. Không tự đồng nhất phe hư cấu với một quốc gia cụ thể. Mã nội bộ, tên riêng, tên phương tiện, mã bản đồ và biến định dạng giữ nguyên nếu không phải nhãn hiển thị.
+
+## Thuật ngữ và giọng văn
+
+| English | Tiếng Việt ưu tiên | Điều kiện |
+|---|---|---|
+| West / East / Rebels | Phe Phương Tây / Phe Phương Đông / Phe Nổi dậy | Khi là tên phe, không áp dụng cho phương hướng |
+| Squad | Tiểu đội | Khi là cấp đơn vị; team/section không tự suy cùng cấp |
+| Platoon | Trung đội | |
+| Company | Đại đội | Phân biệt công ty nếu ngữ cảnh kinh doanh |
+| Battalion | Tiểu đoàn | |
+| Regiment / Brigade / Division | Trung đoàn / Lữ đoàn / Sư đoàn | |
+| Commander | Chỉ huy / người chỉ huy | Không mặc định quân hàm |
+| General | Tướng lĩnh / tướng | Không tự chọn cấp hàm cụ thể nếu nguồn không có |
+| Captain | Đại úy | Chỉ trong quân hàm lục quân; chức vụ, tên người và hải quân cần xét riêng |
+| First Lieutenant | Trung úy | Khi là quân hàm trong hệ thống tương ứng |
+| Major / Lieutenant Colonel / Colonel | Thiếu tá / Trung tá / Đại tá | Khi là quân hàm |
+| Sergeant | Trung sĩ | Nếu cấp bậc cụ thể không được phân biệt trong game |
+| Infantry | Bộ binh | |
+| Engineer | Công binh | Quân nhân; phân biệt kỹ sư dân sự |
+| Medic | Quân y / nhân viên quân y | Không tự gán là bác sĩ |
+| HQ | Sở chỉ huy | Không mặc định là tổng hành dinh mọi cấp |
+| Logistics | Hậu cần | |
+| Support squad | Tiểu đội chi viện | Tên đơn vị |
+| Supply | Điểm tiếp tế / vật tư / tiếp tế | Tài nguyên tiền tệ trong Defilade là điểm tiếp tế; hành động/vật tư vật lý khác ngữ cảnh |
+| Armour | Thiết giáp / giáp | Lực lượng, phương tiện khác thuộc tính bảo vệ |
+| APC | Xe bọc thép chở quân | Nomenclature, không thay mã phương tiện |
+| IFV | Xe chiến đấu bộ binh | |
+| Skirmish | Giao tranh | Tên chế độ game |
+| Frontlines | Chiến tuyến | Tên chế độ game |
+| Sandbox | Tự do | Tên chế độ game |
+| Campaign | Chiến dịch | |
+| Match / Lobby | Trận đấu / phòng chờ | Tránh Việt hóa máy móc “sảnh” |
+| Early Access | Truy cập sớm | |
+
+- Giao diện: gọn, nhất quán với chữ in hoa trong nguồn, không tự mở rộng mã.
+- Tách nội dung hiển thị khỏi shader, tài nguyên, mã chương trình, tên riêng và log gỡ lỗi. Giữ nguyên khóa gốc, biến printf, $PLACE, thẻ BBCode, xuống dòng và mọi định dạng runtime. Chuỗi chưa chắc chắn để trống, không thay bằng chữ phỏng đoán.
+- Không áp quân số biên chế hay cấp bậc Việt Nam cho phe game; chuẩn hóa cách gọi tiếng Việt theo ngữ cảnh chứ không viết lại bối cảnh.
+
+## Nguồn tham chiếu
+
+- Steam chính thức, thông tin Defilade/RBGames: https://store.steampowered.com/app/5246700/Defilade/
+- Báo Quân đội nhân dân, cấp tổ chức quân đội: https://ct.qdnd.vn/clb-chien-si/chu-va-nghia-vi-sao-doi-nho-hon-doan-527776
+- Báo Quân đội nhân dân, cấp bậc và chức vụ: https://www.qdnd.vn/ban-doc/thu-ban-doc/quy-dinh-cap-bac-quan-ham-cao-nhat-doi-voi-chuc-vu-cua-ha-si-quan-binh-si-815007
+- Báo Quân đội nhân dân, tên nhóm xe: https://www.qdnd.vn/quan-su-the-gioi/khoa-hoc-quan-su/my-phat-trien-xe-boc-thep-moi-thay-the-m113-495220
+
+Tham chiếu ngày 24/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.
