@@ -1,30 +1,30 @@
 {
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
-  "base_commit": "d92a980ac3c8a458482b5b5ad750485e3d193bbf",
+  "base_commit": "ae3021b58558fc86bf775d67a82b78270946f173",
   "files": [
     {
       "file": "01_Game.json",
       "total": 6656,
-      "before": 4433,
-      "new": 55,
-      "modified": 3,
+      "before": 4488,
+      "new": 0,
+      "modified": 0,
       "filled": 4488,
       "blank": 2168,
       "source_sha": "2a94ab1729756b77130806f3d15decb9548ed3f920ff420230b832eb4a1af39a",
-      "base_blob": "a025a1b039eddd854feb6c6d9951a42a7a4ade7a",
+      "base_blob": "4882ed8c8dd3ec72bc4d528f52a121e1322c4ff5",
       "out_blob": "4882ed8c8dd3ec72bc4d528f52a121e1322c4ff5",
       "output_sha": "2a336ca419639c5eb9981421cc511e55ab8b856c35c16d81a8898249674446fd"
     },
     {
       "file": "02_UI.json",
       "total": 3701,
-      "before": 2031,
-      "new": 26,
-      "modified": 25,
+      "before": 2057,
+      "new": 0,
+      "modified": 0,
       "filled": 2057,
       "blank": 1644,
       "source_sha": "43f171682ccab1982dd03932e9aed0b60b8c00f5a9e9413b865a7c71dc1f2a09",
-      "base_blob": "44e0421d120d9974c6ec60fa0a5f30a3a3b95201",
+      "base_blob": "45993c8f125731bf7c01e76265740dfe2d79855a",
       "out_blob": "45993c8f125731bf7c01e76265740dfe2d79855a",
       "output_sha": "6fcda904d43a75efd8e014c8bee5f4475d7fccb2ff1acb834e35c593da924f75"
     },
@@ -44,15 +44,15 @@
     {
       "file": "04_Extra.json",
       "total": 10616,
-      "before": 1252,
-      "new": 21,
-      "modified": 20,
-      "filled": 1273,
-      "blank": 9343,
+      "before": 1273,
+      "new": 10,
+      "modified": 0,
+      "filled": 1283,
+      "blank": 9333,
       "source_sha": "38a9de063ff250e6dc12b13988aa13c1b109ade464d6aeedda8c85b3b085836d",
-      "base_blob": "17756afe923ffd95dab41b0a8ce9a76ef503a1fe",
-      "out_blob": "4b920a9437b44db586769050c461f0ee812bf54e",
-      "output_sha": "8881faca1a7b6f0d6314e251f27e698c50f1b2af3e82f99464afef38d576b736"
+      "base_blob": "4b920a9437b44db586769050c461f0ee812bf54e",
+      "out_blob": "876f4f2191fce0a3d802b5dc76da8037ee2485ae",
+      "output_sha": "306b475cbc3267145424f4f5d95abffa347b48e891ff9e3c2353068cbcac784b"
     },
     {
       "file": "05_Review.json",
@@ -72,11 +72,11 @@
       "total": 510,
       "before": 418,
       "new": 0,
-      "modified": 16,
+      "modified": 0,
       "filled": 418,
       "blank": 92,
       "source_sha": "b6c3fc50f0909995b3334ca0594e1a2a71d9911ec353e894e0aa1bed394d0b6f",
-      "base_blob": "41d3993ddbb4515b751f6cbcc6dddc2ab8df273c",
+      "base_blob": "34688f6edc07b8607a61e8867e56832394b97937",
       "out_blob": "34688f6edc07b8607a61e8867e56832394b97937",
       "output_sha": "ecadf9424d79f97f42db39a89968b217a3c54acc00b2917b8a1d8e39c7c898d4"
     },
@@ -128,41 +128,29 @@
     }
   ],
   "maps": [
-    "game-batch4d.json",
-    "game-batch4e-qa.json",
-    "game-batch4f.json",
-    "game-qafix4b.json",
-    "game-qafix4c.json",
-    "game-qafix4root-layout.json",
-    "ui-batch4b-qa.json",
-    "ui-batch4c.json",
-    "ui-qafix4root-fragments.json",
-    "extra-batch4c.json",
-    "extra-batch4d-qa.json",
-    "extra-qafix4a.json",
-    "extra-qafix4b.json",
-    "patchnotes-qafix4b.json"
+    "extra-batch4e.json",
+    "extra-batch4f.json"
   ],
-  "new": 102,
-  "modified": 64,
+  "new": 10,
+  "modified": 0,
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model": "GPT-6.2 Astra Max translation workers; root exact-key QA",
-  "cumulative_new": 8442,
+  "cumulative_new": 8452,
   "cumulative_revised": 258,
-  "updated_at": "2026-12-24T17:27:54.256721+00:00",
+  "updated_at": "2026-12-24T17:31:23.260174+00:00",
   "last_run": {
     "started_utc": "2026-12-24T17:10:18Z",
     "scheduled_utc": "2026-12-24T17:11:00Z",
-    "group": "0011-g2",
-    "new": 102,
-    "modified": 64,
-    "cumulative_this_run": 322,
+    "group": "0011-g3",
+    "new": 10,
+    "modified": 0,
+    "cumulative_this_run": 332,
     "cumulative_this_run_revised": 110,
-    "scope": "Four GPT-6.2 Astra Max workers, contextual ordinary game labels/dialogue/UI; 20 exact UI source families, 25 root exact fragment revisions, PatchNotes composite references and 569 Extra fragment checks; no runtime validation."
+    "scope": "Four GPT-6.2 Astra Max workers, contextual game UI and dialogue; 20 exact UI source families, 25 root exact fragment revisions, PatchNotes composite QA and 866 Extra fragment checks. Final subgroup 297 manually screened for ten new with exact companions."
   },
-  "remaining": "19,136 blank keys total include literal/code/ID/name/log, scope/context holds and unreviewed fragments. This is not the count of untranslated user-visible strings. Context/triage partitions all Game/UI/Extra blank ordinals; Review/Missions/PatchNotes classifications retained. No changes to Source; no game runtime test.",
-  "ledger": "context/batches/20261225_0011_g2.json",
+  "remaining": "19,126 blank keys total include literal/code/ID/name/log, scope/context holds and unreviewed fragments. Not the count of untranslated user-visible strings. Source unchanged; no runtime test.",
+  "ledger": "context/batches/20261225_0011_g3.json",
   "pending_review": [
     {
       "file": "04_Extra.json",
@@ -199,7 +187,8 @@
     "04_Extra": "context/triage/04_Extra.json",
     "05_Review": "context/review-classification.json",
     "06_PatchNotes": "context/patchnotes-deferred.json",
-    "static_QA": "context/QA_STATIC.json"
+    "static_QA": "context/QA_STATIC.json",
+    "extra_lexical_next_priority": "context/triage/04_Extra_priority.json"
   },
   "resolved_case_notes": [
     {
@@ -212,15 +201,15 @@
     }
   ],
   "global_static_audit": {
-    "base_commit": "d92a980ac3c8a458482b5b5ad750485e3d193bbf",
-    "populated_checked": 8498,
+    "base_commit": "ae3021b58558fc86bf775d67a82b78270946f173",
+    "populated_checked": 8508,
     "format_issues": 0,
     "layout_warnings": 0,
     "numeric_warnings_this_group": 0,
-    "numeric_review_prior_group": "One literal-digit warning for SECOND SQUAD → TIỂU ĐỘI 2, semantically correct. Previous wake numeric checks reviewed.",
+    "numeric_review_prior_groups": "One literal-digit warning for SECOND SQUAD → TIỂU ĐỘI 2, semantically correct. Previous wake numeric checks reviewed.",
     "upper_label_width_review_candidates": 171,
     "runtime_test": "NOT_TESTED",
     "report": "context/QA_STATIC.json"
   },
-  "source_context": "Latest patch note in pinned source is v0.1.261, 2026-12-21. No runtime or callsite data in repository. Official Steam and press kit used as game context, not proof of each string being visible."
+  "source_context": "Latest patch note in pinned source v0.1.261, 2026-12-21. Repository contains extracted JSON, no callsite or runtime metadata."
 }
