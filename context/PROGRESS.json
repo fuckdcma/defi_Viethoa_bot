@@ -1,32 +1,32 @@
 {
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
-  "base_commit": "bc413202390b5891e5c5331d1226c959df9a77af",
+  "base_commit": "7bc858fd45b2f80a94faefbec6b580235f3df064",
   "files": [
     {
       "file": "01_Game.json",
       "total": 6656,
-      "before": 1782,
-      "new": 950,
+      "before": 2732,
+      "new": 557,
       "modified": 0,
-      "filled": 2732,
-      "blank": 3924,
+      "filled": 3289,
+      "blank": 3367,
       "source_sha": "2a94ab1729756b77130806f3d15decb9548ed3f920ff420230b832eb4a1af39a",
-      "base_blob": "2ed6841cbbe10b52e88cdbab39dc1a1e932209d1",
-      "out_blob": "ec8c010becdfdde9a636034b1c9f277d982915d1",
-      "output_sha": "73400bf4681c28581f02ae6f805b383e5863ad6f62b97939623b0d0c7e2dbda9"
+      "base_blob": "ec8c010becdfdde9a636034b1c9f277d982915d1",
+      "out_blob": "a2e4fcedcdd7cfd0c3515ab33a0ac1d406dc7025",
+      "output_sha": "987203e4aa6fa4349fb304d2cd47eaa8bac96be773290857173f2c9a98a61e75"
     },
     {
       "file": "02_UI.json",
       "total": 3701,
-      "before": 986,
-      "new": 551,
+      "before": 1537,
+      "new": 328,
       "modified": 0,
-      "filled": 1537,
-      "blank": 2164,
+      "filled": 1865,
+      "blank": 1836,
       "source_sha": "43f171682ccab1982dd03932e9aed0b60b8c00f5a9e9413b865a7c71dc1f2a09",
-      "base_blob": "003677faee3e5512ec8271915e8885bf30462a59",
-      "out_blob": "1106f51b1d318d4d526ad255bc8b4c56d89d9fd7",
-      "output_sha": "cef7cf9d1a99ebdd4b16c02e925a9b18734a31df136fc2913a44c89680c09996"
+      "base_blob": "1106f51b1d318d4d526ad255bc8b4c56d89d9fd7",
+      "out_blob": "264710a3dbaf73821084ccbf1c86619a3aec8d2a",
+      "output_sha": "ad5534c6d47cffd0f90c18302852485368a598e9328cbdf2487c7841c70a700c"
     },
     {
       "file": "03_Missions.json",
@@ -44,15 +44,15 @@
     {
       "file": "04_Extra.json",
       "total": 10616,
-      "before": 654,
-      "new": 266,
+      "before": 920,
+      "new": 109,
       "modified": 0,
-      "filled": 920,
-      "blank": 9696,
+      "filled": 1029,
+      "blank": 9587,
       "source_sha": "38a9de063ff250e6dc12b13988aa13c1b109ade464d6aeedda8c85b3b085836d",
-      "base_blob": "aa92a7cda3afb9b720df856e7a91102af4203fc6",
-      "out_blob": "8102f64f410e50550833948f6a27fa8c8dc87d7a",
-      "output_sha": "5daf176435f06b79819a85401fb77510450297c2913c29b3319825d531ca689b"
+      "base_blob": "8102f64f410e50550833948f6a27fa8c8dc87d7a",
+      "out_blob": "8e77d15ac88a7172aa02cb4be5c95e53926b6691",
+      "output_sha": "34b2162081f473f64cfc67e2c48867dbd9660687fb2eea954000165c7c17590b"
     },
     {
       "file": "05_Review.json",
@@ -70,15 +70,15 @@
     {
       "file": "06_PatchNotes.json",
       "total": 510,
-      "before": 394,
-      "new": 24,
-      "modified": 0,
+      "before": 418,
+      "new": 0,
+      "modified": 27,
       "filled": 418,
       "blank": 92,
       "source_sha": "b6c3fc50f0909995b3334ca0594e1a2a71d9911ec353e894e0aa1bed394d0b6f",
-      "base_blob": "29984dd21fdc05181eeb350f3d27867e0e5384b6",
-      "out_blob": "942c224e4ad22e63aec45cb431a13f141518dd22",
-      "output_sha": "d353c62cc0408fd5eada7d1f5f0b6f795c6825cba9d3e4ef2aa7d4bfc2b7ed43"
+      "base_blob": "942c224e4ad22e63aec45cb431a13f141518dd22",
+      "out_blob": "3b7c4824ba36f96b2934c67f9c3206e121afb99b",
+      "output_sha": "3b6762a6004405ce8c557019ee2c79b277982da1e584bff171b6a9ea14e7ffde"
     },
     {
       "file": "07_Custom.json",
@@ -110,21 +110,38 @@
           "Tính năng mới"
         ]
       ]
+    },
+    {
+      "key": "set up",
+      "values": [
+        [
+          "01_Game.json",
+          "SET UP",
+          "THIẾT LẬP"
+        ],
+        [
+          "02_UI.json",
+          "set up",
+          "đã triển khai"
+        ]
+      ]
     }
   ],
   "maps": [
-    "game-batch2d-qa.json",
-    "game-batch2e-qa.json",
-    "game-batch2f-qa.json",
-    "ui-batch2c-qa.json",
-    "ui-batch2d-qa.json",
-    "extra-batch2d-qa.json",
-    "extra-batch2e-qa.json",
-    "patchnotes-batch2e.json",
-    "patchnotes-batch2f.json"
+    "game-batch2g.json",
+    "game-batch2h-qa.json",
+    "game-batch2i.json",
+    "game-batch2j.json",
+    "game-batch2k.json",
+    "ui-batch2e.json",
+    "ui-batch2f.json",
+    "ui-batch2g.json",
+    "extra-batch2f-qa.json",
+    "extra-batch2g.json",
+    "patchnotes-qafix2.json"
   ],
-  "new": 1791,
-  "modified": 0,
+  "new": 994,
+  "modified": 27,
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model": "GPT-6.2 Astra Max translation workers; root exact-key QA",
@@ -132,20 +149,27 @@
     {
       "key": "new",
       "reason": "NEW is a generic UI control/status; new in patch notes is a section heading for new features."
+    },
+    {
+      "key": "set up",
+      "reason": "SET UP is an action/menu; lowercase set up is a deployment state. Context-sensitive translation, not a global substitution."
     }
   ],
-  "cumulative_new": 5813,
-  "cumulative_revised": 5,
-  "updated_at": "2026-12-24T16:25:09.076972+00:00",
+  "cumulative_new": 6807,
+  "cumulative_revised": 32,
+  "updated_at": "2026-12-24T16:33:14.019633+00:00",
   "last_run": {
     "started_utc": "2026-12-24T16:13:34Z",
-    "group": "2313-g3",
-    "new": 1791,
-    "cumulative_this_run": 4082,
-    "scope": "Safe game UI, general terminology, patch notes; original source unchanged."
+    "group": "2313-g4",
+    "new": 994,
+    "modified": 27,
+    "cumulative_this_run": 5076,
+    "cumulative_this_run_revised": 27,
+    "scope": "Safe game UI, labels, nonoperational text and exact UI label consistency fixes to patch notes, including composites; original source unchanged.",
+    "notes": "Four parallel GPT-6.2 Astra Max workers; all workers finished selected high-confidence groups. Deferred/uncertain source prioritized for next run, not force-translated."
   },
   "remaining": "Blank values include technical/internal strings, names, labels requiring context, and as-yet unreviewed display text; not an accurate untranslated word count. No changes to Source.",
-  "ledger": "context/batches/20261224_2313_g3.json",
+  "ledger": "context/batches/20261224_2313_g4.json",
   "pending_review": [
     {
       "file": "04_Extra.json",
@@ -172,8 +196,11 @@
     }
   ],
   "classification": {
+    "01_Game": "context/triage/01_Game.json",
+    "02_UI": "context/triage/02_UI.json",
     "03_Missions": "context/QA_MISSIONS.md",
-    "06_PatchNotes": "context/patchnotes-deferred.json",
-    "05_Review": "context/review-classification.json"
+    "04_Extra": "context/triage/04_Extra.json",
+    "05_Review": "context/review-classification.json",
+    "06_PatchNotes": "context/patchnotes-deferred.json"
   }
 }
