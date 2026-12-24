@@ -23,6 +23,10 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Medic | Quân y / nhân viên quân y | Không tự gán là bác sĩ |
 | HQ | Sở chỉ huy | Không mặc định là tổng hành dinh mọi cấp |
 | Logistics | Hậu cần | |
+| Strength / men | Binh lực / quân số | Phân biệt sức mạnh tổng thể và số lượng người |
+| Pinned | Bị ghìm chân | Trạng thái của đơn vị trong game |
+| Credits | Điểm tín dụng | Đơn vị điểm game riêng; không phải điểm tiếp tế hoặc đội ngũ phát triển |
+| Section | Phân đội / tiểu đội | Phân đội khi chưa xác định cấp chính xác; tiểu đội khi chứng minh cùng cấp trong nhiệm vụ |
 | Support squad | Tiểu đội chi viện | Tên đơn vị |
 | Supply | Điểm tiếp tế / vật tư / tiếp tế | Tài nguyên tiền tệ trong Defilade là điểm tiếp tế; hành động/vật tư vật lý khác ngữ cảnh |
 | Tickets | Điểm lực lượng | Bộ đếm điểm của chế độ Conquest, khác điểm tiếp tế |
@@ -55,5 +59,11 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 - Báo Quân đội nhân dân, cấp tổ chức quân đội: https://ct.qdnd.vn/clb-chien-si/chu-va-nghia-vi-sao-doi-nho-hon-doan-527776
 - Báo Quân đội nhân dân, cấp bậc và chức vụ: https://www.qdnd.vn/ban-doc/thu-ban-doc/quy-dinh-cap-bac-quan-ham-cao-nhat-doi-voi-chuc-vu-cua-ha-si-quan-binh-si-815007
 - Báo Quân đội nhân dân, tên nhóm xe: https://www.qdnd.vn/quan-su-the-gioi/khoa-hoc-quan-su/my-phat-trien-xe-boc-thep-moi-thay-the-m113-495220
+
+- U.S. Army, sơ đồ tên cấp bậc: https://www.army.mil/e2/downloads/rv7/symbols/ranks.pdf (để phân biệt chữ viết tắt trong nguồn game).
+- Báo Quân đội nhân dân, hệ thống tên quân hàm tiếng Việt: https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/he-thong-cap-bac-quan-ham-trong-quan-doi-nhan-dan-viet-nam-hien-nay-nhu-the-nao-757791
+
+- Báo Quân đội nhân dân, cách dùng “binh lực”: https://www.qdnd.vn/ho-so-su-kien/dai-tuong-vo-nguyen-giap/net-dac-sac-cua-duong-loi-chien-tranh-nhan-dan-phan-1-260876
+- Báo Quân đội nhân dân, cách dùng “ghìm chân”: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/bai-hoc-ve-nam-dich-438529
 
 Tham chiếu ngày 24/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.
