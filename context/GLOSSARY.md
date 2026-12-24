@@ -67,6 +67,14 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | HUGE | Rất lớn | Nhãn kích thước bản đồ theo full source VILLAGES; không suy cách chọn IMMENSE khi chưa xác nhận |
 | RAW | Thiếu kinh nghiệm | Bậc kinh nghiệm của đơn vị trong game; DRILLED = Đã được huấn luyện, SEASONED = Từng trải, HARDENED = Dày dạn |
 | ALPHA / BRAVO / CHARLIE | Giữ tên | Tên định danh nhóm và biến TEAM trong nguồn; không Việt hóa thành tên chữ cái |
+| WOUNDED / HURT | Thương binh / Bị thương | Hai trạng thái HUD riêng trong game: 02_UI mô tả WOUNDED khi lính gục, HURT vẫn đi được; không áp đây làm định nghĩa y học bên ngoài game |
+| REVIVED | Đã hồi phục | Chỉ số trạng thái đã được cứu chữa trong trò chơi, không mặc định là phục hồi toàn bộ sức khỏe |
+| Recovery lorry | Xe cứu kéo | Nhãn phương tiện thu hồi xe hư hỏng trong game |
+| REPORTS OFF | Đang tắt gửi báo cáo | Báo cáo/ghi chú vẫn có thể lưu trên máy; chỉ việc gửi bị tắt |
+| BIOME | Kiểu môi trường | Bộ chọn môi trường bản đồ; không dịch máy móc thành quần xã sinh vật |
+| FEW / SOME / MANY | Ít / Vừa / Nhiều | Các mức lựa chọn số lượng trong trình tạo bản đồ; SOME ngoài selector phụ thuộc ngữ cảnh |
+| Front command | Bộ tư lệnh mặt trận | Thuật ngữ tên cơ quan; các khóa 04 còn giữ trống vì chưa xác minh đây là nhãn hiển thị thay vì log. Không coi glossary là bằng chứng callsite |
+| PATIENT | Chờ ngữ cảnh | Website chính thức dùng bên TEMPER trên thẻ minh họa tính khí (có thể là Kiên nhẫn/Điềm tĩnh), trong nguồn game PATIENTS cũng dùng cho thương binh; chưa có callsite chính xác |
 
 - Giao diện: gọn, nhất quán với chữ in hoa trong nguồn, không tự mở rộng mã.
 - Tách nội dung hiển thị khỏi shader, tài nguyên, mã chương trình, tên riêng và log gỡ lỗi. Giữ nguyên khóa gốc, biến printf, $PLACE, thẻ BBCode, xuống dòng và mọi định dạng runtime. Chuỗi chưa chắc chắn để trống, không thay bằng chữ phỏng đoán.
@@ -89,5 +97,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 - Báo Quân đội nhân dân, cách gọi khẩu đội súng cối: https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nu-xa-thu-lang-thanh-685644
 
 - Trang chính thức RBGames: https://defiladerts.com/ và press kit https://defiladerts.com/press/ (tư liệu website không phải bằng chứng callsite của từng chuỗi).
+
+- Báo Quân đội nhân dân dùng tên xe cứu kéo: https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/rut-kinh-nghiem-sau-tong-hop-luyen-lan-1-dieu-binh-dieu-hanh-tai-quang-truong-ba-dinh-842539
 
 Tham chiếu ngày 24/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.

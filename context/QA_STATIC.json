@@ -1,35 +1,35 @@
 {
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
-  "base_commit": "d4bd3d6cd3524b123cd18ef73bb4300c9d58643a",
-  "populated_checked": 8540,
+  "base_commit": "fa955b9bbf53f02c9ed56e26556e893cca45ec51",
+  "populated_checked": 8589,
   "file_checks": [
     {
       "file": "01_Game.json",
       "total": 6656,
-      "filled": 4489,
+      "filled": 4492,
       "source_sha256": "2a94ab1729756b77130806f3d15decb9548ed3f920ff420230b832eb4a1af39a",
-      "target_blob": "a97333c8f51cdae7fe71140b7cc61973104fa572"
+      "target_blob": "6949621874f05b51075757a9a9854560b33042ef"
     },
     {
       "file": "02_UI.json",
       "total": 3701,
       "filled": 2057,
       "source_sha256": "43f171682ccab1982dd03932e9aed0b60b8c00f5a9e9413b865a7c71dc1f2a09",
-      "target_blob": "e5c8ffe537f678bcee24a5f5e3c6f6708a0dd1b1"
+      "target_blob": "0a5d5791268c19d9695192ce1eddf1a43ed7f77e"
     },
     {
       "file": "03_Missions.json",
       "total": 332,
       "filled": 253,
       "source_sha256": "be694f602c90a3f118e1a32db45c7486e5e03ee657926e2b323f27cdeeaece55",
-      "target_blob": "7ddb0396b80754359c773df601de7d39df2eb8c6"
+      "target_blob": "d4eccb27cb79e09d6ef9e66741e7508936da3d72"
     },
     {
       "file": "04_Extra.json",
       "total": 10616,
-      "filled": 1314,
+      "filled": 1360,
       "source_sha256": "38a9de063ff250e6dc12b13988aa13c1b109ade464d6aeedda8c85b3b085836d",
-      "target_blob": "ea3b91f64ba733dc19790bc6fdd813ec22794dd7"
+      "target_blob": "e6a6124904ac9589a74546e6df4ed3909bfac135"
     },
     {
       "file": "05_Review.json",
@@ -57,19 +57,31 @@
   "layout_warnings": [],
   "numeric_candidates_this_group": [
     {
-      "file": "02_UI.json",
-      "ordinal": 816,
-      "source_numbers": [
-        "0.55",
-        "0.45"
-      ],
+      "file": "03_Missions.json",
+      "ordinal": 105,
+      "source_numbers": [],
       "target_numbers": [
-        "0,55",
-        "0,45"
+        "1"
+      ]
+    },
+    {
+      "file": "03_Missions.json",
+      "ordinal": 191,
+      "source_numbers": [],
+      "target_numbers": [
+        "2"
+      ]
+    },
+    {
+      "file": "03_Missions.json",
+      "ordinal": 317,
+      "source_numbers": [],
+      "target_numbers": [
+        "3"
       ]
     }
   ],
-  "upper_label_width_review_candidates": 171,
+  "upper_label_width_review_candidates": 172,
   "width_candidates_ordinal_only": [
     {
       "file": "01_Game.json",
@@ -123,7 +135,7 @@
       "file": "01_Game.json",
       "ordinal": 927,
       "source_len": 9,
-      "target_len": 20
+      "target_len": 22
     },
     {
       "file": "01_Game.json",
@@ -937,6 +949,12 @@
     },
     {
       "file": "04_Extra.json",
+      "ordinal": 4110,
+      "source_len": 14,
+      "target_len": 33
+    },
+    {
+      "file": "04_Extra.json",
       "ordinal": 4375,
       "source_len": 8,
       "target_len": 25
@@ -1100,11 +1118,12 @@
   ],
   "runtime_test": "NOT_TESTED",
   "notes": "Static guard covers duplicate key/order, Unicode NFC, printf/placeholders, BBCode, literal backslash and CR, other markup/identifier patterns, pipe and whitespace. Width is a character-count warning only, not demonstrated clipping.",
-  "numeric_review": "Decimal point converted to Vietnamese decimal comma in ordinal 816; numeric values unchanged (0.55/0.45), not absolute score.",
+  "numeric_review": "03 FIRST/SECOND/THIRD SECTION → PHÂN ĐỘI 1/2/3 preserves ordinal numbers; g1 0.55/0.45 → 0,55/0,45 preserves decimal values. No numeric changes identified.",
   "patchnotes_composite_QA": {
     "composites_checked": 18,
     "populated_component_lines_checked": 148,
     "mismatches": 0,
     "blank_standalone_headings_skipped": 2
-  }
+  },
+  "source_build_note": "Latest pinned source PatchNotes v0.1.261 dated 2026-12-21; executable build not independently tested."
 }
