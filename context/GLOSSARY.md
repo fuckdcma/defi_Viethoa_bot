@@ -25,6 +25,11 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Logistics | Hậu cần | |
 | Support squad | Tiểu đội chi viện | Tên đơn vị |
 | Supply | Điểm tiếp tế / vật tư / tiếp tế | Tài nguyên tiền tệ trong Defilade là điểm tiếp tế; hành động/vật tư vật lý khác ngữ cảnh |
+| Tickets | Điểm lực lượng | Bộ đếm điểm của chế độ Conquest, khác điểm tiếp tế |
+| FOB | Căn cứ tiền phương | Không suy vị trí hoặc mô hình thực tế |
+| MG team | Khẩu đội súng máy | Nhãn đơn vị |
+| Supreme command | Bộ chỉ huy tối cao | Nhãn nội bộ game, không áp đặt tổ chức của quốc gia |
+| Railhead | Ga tiếp vận | Khi là địa điểm tiếp nhận quân và vật tư |
 | Armour | Thiết giáp / giáp | Lực lượng, phương tiện khác thuộc tính bảo vệ |
 | APC | Xe bọc thép chở quân | Nomenclature, không thay mã phương tiện |
 | IFV | Xe chiến đấu bộ binh | |
