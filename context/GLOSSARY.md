@@ -60,6 +60,13 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Capture point | Điểm kiểm soát | Tên chỉ số/điểm trên bản đồ, không đồng nhất với cứ điểm là công trình |
 | Bunker / Dugout | Hầm chiến đấu / Hầm trú ẩn | Phân biệt tên loại công trình trong game theo 01_Game; không dịch chung một từ |
 | Manpower | Quân số | Chỉ số nhân lực dự bị của phe trong UI; không phải sức người chung |
+| Army cap | Giới hạn lực lượng | Chỉ số game tính cả binh sĩ và phương tiện; khác MEN/Manpower là quân số. Nhãn mỗi vị trí người chơi/bot, không phải mỗi phe |
+| LIVE | Tức thời / Trực tiếp | TỨC THỜI khi bảng hiệu năng đối lập NEXT; TRỰC TIẾP khi chuyển sang xem trận theo thời gian thực |
+| The men's minds / mind's sliders | Xử lý AI binh lính / thanh điều chỉnh AI | Trong bảng hiệu năng và tần suất xử lý mô phỏng; không tự gán là tâm lý người thật |
+| Field note | Ghi chú hiện trường | Tính năng ghi chú trong giao diện game |
+| HUGE | Rất lớn | Nhãn kích thước bản đồ theo full source VILLAGES; không suy cách chọn IMMENSE khi chưa xác nhận |
+| RAW | Thiếu kinh nghiệm | Bậc kinh nghiệm của đơn vị trong game; DRILLED = Đã được huấn luyện, SEASONED = Từng trải, HARDENED = Dày dạn |
+| ALPHA / BRAVO / CHARLIE | Giữ tên | Tên định danh nhóm và biến TEAM trong nguồn; không Việt hóa thành tên chữ cái |
 
 - Giao diện: gọn, nhất quán với chữ in hoa trong nguồn, không tự mở rộng mã.
 - Tách nội dung hiển thị khỏi shader, tài nguyên, mã chương trình, tên riêng và log gỡ lỗi. Giữ nguyên khóa gốc, biến printf, $PLACE, thẻ BBCode, xuống dòng và mọi định dạng runtime. Chuỗi chưa chắc chắn để trống, không thay bằng chữ phỏng đoán.
@@ -80,5 +87,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 
 - Báo Quân đội nhân dân, cách gọi cáng tải thương: https://sknc.qdnd.vn/ky-vat-khang-chien/tram-quan-y-da-chien-499471
 - Báo Quân đội nhân dân, cách gọi khẩu đội súng cối: https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nu-xa-thu-lang-thanh-685644
+
+- Trang chính thức RBGames: https://defiladerts.com/ và press kit https://defiladerts.com/press/ (tư liệu website không phải bằng chứng callsite của từng chuỗi).
 
 Tham chiếu ngày 24/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.

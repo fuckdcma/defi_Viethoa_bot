@@ -1,32 +1,32 @@
 {
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
-  "base_commit": "ae3021b58558fc86bf775d67a82b78270946f173",
+  "base_commit": "d4bd3d6cd3524b123cd18ef73bb4300c9d58643a",
   "files": [
     {
       "file": "01_Game.json",
       "total": 6656,
       "before": 4488,
-      "new": 0,
-      "modified": 0,
-      "filled": 4488,
-      "blank": 2168,
+      "new": 1,
+      "modified": 29,
+      "filled": 4489,
+      "blank": 2167,
       "source_sha": "2a94ab1729756b77130806f3d15decb9548ed3f920ff420230b832eb4a1af39a",
       "base_blob": "4882ed8c8dd3ec72bc4d528f52a121e1322c4ff5",
-      "out_blob": "4882ed8c8dd3ec72bc4d528f52a121e1322c4ff5",
-      "output_sha": "2a336ca419639c5eb9981421cc511e55ab8b856c35c16d81a8898249674446fd"
+      "out_blob": "a97333c8f51cdae7fe71140b7cc61973104fa572",
+      "output_sha": "67ba871f1fe1b4dfa4508c38d0884ff4f5e214b7ff88fb95b2f8fc4814261c1e"
     },
     {
       "file": "02_UI.json",
       "total": 3701,
       "before": 2057,
       "new": 0,
-      "modified": 0,
+      "modified": 22,
       "filled": 2057,
       "blank": 1644,
       "source_sha": "43f171682ccab1982dd03932e9aed0b60b8c00f5a9e9413b865a7c71dc1f2a09",
       "base_blob": "45993c8f125731bf7c01e76265740dfe2d79855a",
-      "out_blob": "45993c8f125731bf7c01e76265740dfe2d79855a",
-      "output_sha": "6fcda904d43a75efd8e014c8bee5f4475d7fccb2ff1acb834e35c593da924f75"
+      "out_blob": "e5c8ffe537f678bcee24a5f5e3c6f6708a0dd1b1",
+      "output_sha": "30b10f5eac9a2dea180e7dcd04a5ea7dde7b0bdfd80157a23cffd312ecc424ec"
     },
     {
       "file": "03_Missions.json",
@@ -44,15 +44,15 @@
     {
       "file": "04_Extra.json",
       "total": 10616,
-      "before": 1273,
-      "new": 10,
-      "modified": 0,
-      "filled": 1283,
-      "blank": 9333,
+      "before": 1283,
+      "new": 31,
+      "modified": 6,
+      "filled": 1314,
+      "blank": 9302,
       "source_sha": "38a9de063ff250e6dc12b13988aa13c1b109ade464d6aeedda8c85b3b085836d",
-      "base_blob": "4b920a9437b44db586769050c461f0ee812bf54e",
-      "out_blob": "876f4f2191fce0a3d802b5dc76da8037ee2485ae",
-      "output_sha": "306b475cbc3267145424f4f5d95abffa347b48e891ff9e3c2353068cbcac784b"
+      "base_blob": "876f4f2191fce0a3d802b5dc76da8037ee2485ae",
+      "out_blob": "ea3b91f64ba733dc19790bc6fdd813ec22794dd7",
+      "output_sha": "b3675cb1f04b34df94c60bec892f9a014228f44e56d90189a908ef0a11f96adc"
     },
     {
       "file": "05_Review.json",
@@ -72,13 +72,13 @@
       "total": 510,
       "before": 418,
       "new": 0,
-      "modified": 0,
+      "modified": 5,
       "filled": 418,
       "blank": 92,
       "source_sha": "b6c3fc50f0909995b3334ca0594e1a2a71d9911ec353e894e0aa1bed394d0b6f",
       "base_blob": "34688f6edc07b8607a61e8867e56832394b97937",
-      "out_blob": "34688f6edc07b8607a61e8867e56832394b97937",
-      "output_sha": "ecadf9424d79f97f42db39a89968b217a3c54acc00b2917b8a1d8e39c7c898d4"
+      "out_blob": "dac944209f98a3f1ef4bfb545de2e24b4ca53309",
+      "output_sha": "61450ce90c4604228ff4a98f9775d142586ae51a26273f22f454fc1712a014b1"
     },
     {
       "file": "07_Custom.json",
@@ -128,29 +128,42 @@
     }
   ],
   "maps": [
-    "extra-batch4e.json",
-    "extra-batch4f.json"
+    "extra-batch5a.json",
+    "extra-batch5b.json",
+    "extra-batch5c.json",
+    "extra-batch5d.json",
+    "extra-qafix5root-online.json",
+    "game-qafix5a-qa.json",
+    "game-qafix5b-qa.json",
+    "game-qafix5c.json",
+    "game-qafix5d.json",
+    "game-qafix5e.json",
+    "game-batch5a-qa.json",
+    "ui-qafix5a-qa.json",
+    "ui-qafix5b-qa.json",
+    "ui-qafix5c.json",
+    "patchnotes-qafix5a.json"
   ],
-  "new": 10,
-  "modified": 0,
+  "new": 32,
+  "modified": 62,
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model": "GPT-6.2 Astra Max translation workers; root exact-key QA",
-  "cumulative_new": 8452,
-  "cumulative_revised": 258,
-  "updated_at": "2026-12-24T17:31:23.260174+00:00",
+  "cumulative_new": 8484,
+  "cumulative_revised": 320,
+  "updated_at": "2026-12-24T17:49:14.207399+00:00",
   "last_run": {
-    "started_utc": "2026-12-24T17:10:18Z",
-    "scheduled_utc": "2026-12-24T17:11:00Z",
-    "group": "0011-g3",
-    "new": 10,
-    "modified": 0,
-    "cumulative_this_run": 332,
-    "cumulative_this_run_revised": 110,
-    "scope": "Four GPT-6.2 Astra Max workers, contextual game UI and dialogue; 20 exact UI source families, 25 root exact fragment revisions, PatchNotes composite QA and 866 Extra fragment checks. Final subgroup 297 manually screened for ten new with exact companions."
+    "started_utc": "2026-12-24T17:41:18Z",
+    "scheduled_utc": "2026-12-24T17:41:00Z",
+    "group": "0041-g1",
+    "new": 32,
+    "modified": 62,
+    "cumulative_this_run": 32,
+    "cumulative_this_run_revised": 62,
+    "scope": "Targeted Extra previously unreviewed fragments; independent Game/UI semantic QA of labels and ordinary gameplay."
   },
-  "remaining": "19,126 blank keys total include literal/code/ID/name/log, scope/context holds and unreviewed fragments. Not the count of untranslated user-visible strings. Source unchanged; no runtime test.",
-  "ledger": "context/batches/20261225_0011_g3.json",
+  "remaining": "19,094 blank keys include literal/code/ID/name/log, scope/context holds and unreviewed fragments. Not the count of untranslated user-visible strings. Source unchanged; no runtime test.",
+  "ledger": "context/batches/20261225_0041_g1.json",
   "pending_review": [
     {
       "file": "04_Extra.json",
@@ -201,15 +214,22 @@
     }
   ],
   "global_static_audit": {
-    "base_commit": "ae3021b58558fc86bf775d67a82b78270946f173",
-    "populated_checked": 8508,
+    "base_commit": "d4bd3d6cd3524b123cd18ef73bb4300c9d58643a",
+    "populated_checked": 8540,
     "format_issues": 0,
     "layout_warnings": 0,
-    "numeric_warnings_this_group": 0,
-    "numeric_review_prior_groups": "One literal-digit warning for SECOND SQUAD → TIỂU ĐỘI 2, semantically correct. Previous wake numeric checks reviewed.",
+    "numeric_warnings_this_group": 1,
+    "numeric_review": "Decimal point converted to Vietnamese decimal comma in ordinal 816; numeric values unchanged (0.55/0.45), not absolute score.",
     "upper_label_width_review_candidates": 171,
     "runtime_test": "NOT_TESTED",
     "report": "context/QA_STATIC.json"
   },
-  "source_context": "Latest patch note in pinned source v0.1.261, 2026-12-21. Repository contains extracted JSON, no callsite or runtime metadata."
+  "source_context": "Latest patch note in pinned source v0.1.261, 2026-12-21. Repository contains extracted JSON, no callsite or runtime metadata.",
+  "resolved_context_evidence": [
+    {
+      "file": "01_Game.json",
+      "key": "%d EACH · %d TOTAL",
+      "source_evidence": "02_UI exact 2353 example 150 EACH · 300 TOTAL; split between seats; 2054 ARMY weight soldier 1 vehicle 2. Isolated %d EACH/%d each remain pending."
+    }
+  ]
 }
