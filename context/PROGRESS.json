@@ -1,32 +1,32 @@
 {
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
-  "base_commit": "ce11f656baf3d1b15fe6d8e6e9c47c45dddef6e9",
+  "base_commit": "021e77a3af650973c5b32aacf763939abf536b98",
   "files": [
     {
       "file": "01_Game.json",
       "total": 6656,
-      "before": 3777,
-      "new": 416,
-      "modified": 1,
-      "filled": 4193,
-      "blank": 2463,
+      "before": 4193,
+      "new": 133,
+      "modified": 22,
+      "filled": 4326,
+      "blank": 2330,
       "source_sha": "2a94ab1729756b77130806f3d15decb9548ed3f920ff420230b832eb4a1af39a",
-      "base_blob": "3b9016f1461772718bb91214aab4f4fb08f8ad0a",
-      "out_blob": "cea87e319aaaf52095962fe2e6ea1a6b29b5b9f8",
-      "output_sha": "756019f2cba37a9929aaa7aac49b05963fce79962385ac4d027356b4cfc01a84"
+      "base_blob": "cea87e319aaaf52095962fe2e6ea1a6b29b5b9f8",
+      "out_blob": "b7cd0fb97d6d171e64255af63da65480182a5f2a",
+      "output_sha": "f1ad2598982a016abf6d1def2b1d2a7e9fe6a46f48b78a61c5d439bc7f66c4d2"
     },
     {
       "file": "02_UI.json",
       "total": 3701,
-      "before": 1951,
-      "new": 22,
-      "modified": 12,
-      "filled": 1973,
-      "blank": 1728,
+      "before": 1973,
+      "new": 17,
+      "modified": 14,
+      "filled": 1990,
+      "blank": 1711,
       "source_sha": "43f171682ccab1982dd03932e9aed0b60b8c00f5a9e9413b865a7c71dc1f2a09",
-      "base_blob": "b5d0da6af8688353229da212f793ab1f67b79674",
-      "out_blob": "dfd6526a74c09d8f6a06881781e5b26b37f5a976",
-      "output_sha": "df192934f7b7012a107c9b21e8fe6dc5a06119b2d5977c07edab9b1a93f19d01"
+      "base_blob": "dfd6526a74c09d8f6a06881781e5b26b37f5a976",
+      "out_blob": "5fecf53c7194f1820e3e0d36c6686fbd29677575",
+      "output_sha": "8700b091d7f19d1f487b0c21742a5c6984b21c0c0a61cc386ceca30c6b3f1b4e"
     },
     {
       "file": "03_Missions.json",
@@ -44,15 +44,15 @@
     {
       "file": "04_Extra.json",
       "total": 10616,
-      "before": 1144,
-      "new": 17,
-      "modified": 14,
-      "filled": 1161,
-      "blank": 9455,
+      "before": 1161,
+      "new": 19,
+      "modified": 2,
+      "filled": 1180,
+      "blank": 9436,
       "source_sha": "38a9de063ff250e6dc12b13988aa13c1b109ade464d6aeedda8c85b3b085836d",
-      "base_blob": "cf7ca02397fd646770f72a2bc4b316e8ccc59fc8",
-      "out_blob": "cee6f2f331a7f37130e1fe999b4415c39dd8b053",
-      "output_sha": "4e6aa6196d82738d2bda8d30b935f1b30a336dfb3a22447a5782ebca487d3592"
+      "base_blob": "cee6f2f331a7f37130e1fe999b4415c39dd8b053",
+      "out_blob": "ec94721910f4fbfbed343d01205ae4712b930209",
+      "output_sha": "0d3d32d40317c99fd75788ea4028e2f3c3bc4e6fd9e2666cfe7bf878e107c1c1"
     },
     {
       "file": "05_Review.json",
@@ -128,48 +128,49 @@
     }
   ],
   "maps": [
-    "game-batch3e.json",
-    "game-batch3f.json",
-    "game-batch3g.json",
-    "game-qafix3d.json",
-    "ui-batch3b.json",
-    "ui-qafix3e.json",
-    "ui-qafix3f.json",
-    "ui-qafix3g.json",
-    "extra-batch3d.json",
-    "extra-qafix3b.json",
-    "extra-qafix3c.json"
+    "game-batch3h.json",
+    "game-batch3i.json",
+    "game-batch3j.json",
+    "game-qafix3e.json",
+    "game-qafix3f.json",
+    "game-qafix3g.json",
+    "game-qafix3h.json",
+    "game-qafix3independent.json",
+    "ui-batch3c-qa.json",
+    "ui-batch3d.json",
+    "ui-qafix3h.json",
+    "ui-qafix3independent.json",
+    "extra-batch3e.json",
+    "extra-batch3f.json",
+    "extra-qafix3d.json",
+    "extra-qafix3independent.json",
+    "extra-batch3g-qa.json"
   ],
-  "new": 455,
-  "modified": 27,
+  "new": 169,
+  "modified": 38,
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model": "GPT-6.2 Astra Max translation workers; root exact-key QA",
-  "cumulative_new": 7951,
-  "cumulative_revised": 110,
-  "updated_at": "2026-12-24T16:52:48.823553+00:00",
+  "cumulative_new": 8120,
+  "cumulative_revised": 148,
+  "updated_at": "2026-12-24T16:59:34.271064+00:00",
   "last_run": {
     "started_utc": "2026-12-24T16:39:55Z",
     "scheduled_utc": "2026-12-24T16:41:00Z",
-    "group": "2341-g3",
-    "new": 455,
-    "modified": 27,
-    "cumulative_this_run": 1144,
-    "cumulative_this_run_revised": 78,
-    "scope": "Game UI, ordinary dialogue, mode/rank and terminology QA."
+    "group": "2341-g4",
+    "new": 169,
+    "modified": 38,
+    "cumulative_this_run": 1313,
+    "cumulative_this_run_revised": 116,
+    "scope": "Game/UI/Extra translation and cross-file terminology QA; remaining source ordinal queues updated."
   },
   "remaining": "Blank values include technical/internal strings, names, labels requiring context, and as-yet unreviewed display text; not an accurate untranslated word count. No changes to Source.",
-  "ledger": "context/batches/20261224_2341_g3.json",
+  "ledger": "context/batches/20261224_2341_g4.json",
   "pending_review": [
     {
       "file": "04_Extra.json",
       "key": "%d EACH",
       "reason": "denominator unknown"
-    },
-    {
-      "file": "04_Extra.json",
-      "key": "%d of ours taken",
-      "reason": "referent unknown"
     },
     {
       "file": "01_Game.json",
@@ -179,10 +180,9 @@
     {
       "file": "02_UI.json",
       "keys": [
-        "%d each",
-        "%d OF OURS TAKEN"
+        "%d each"
       ],
-      "reason": "prior display sense needs context"
+      "reason": "denominator unknown"
     }
   ],
   "classification": {

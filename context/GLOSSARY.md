@@ -20,6 +20,8 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Sergeant | Trung sĩ | Nếu cấp bậc cụ thể không được phân biệt trong game |
 | Infantry | Bộ binh | |
 | Engineer | Công binh | Quân nhân; phân biệt kỹ sư dân sự |
+| Digger | Máy xúc | Phương tiện xây dựng trong game (bản ghi mới xác nhận có gầu xúc), không phải quân nhân công binh |
+| The Line | Sĩ khí chiến tuyến | Tên chỉ số sĩ khí trong chế độ Chiến tuyến, không dùng cho mọi “line” |
 | Medic | Quân y / nhân viên quân y | Không tự gán là bác sĩ |
 | HQ | Sở chỉ huy | Không mặc định là tổng hành dinh mọi cấp |
 | Logistics | Hậu cần | |
