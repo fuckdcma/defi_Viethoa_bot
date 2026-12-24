@@ -37,6 +37,11 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Frontlines | Chiến tuyến | Tên chế độ game |
 | Sandbox | Tự do | Tên chế độ game |
 | Campaign | Chiến dịch | |
+| Legacy | Cổ điển | Tên chế độ cũ trong game, không phải mức đồ họa |
+| CASEVAC / MEDEVAC | Tải thương | Tên vai trò quân y trong game |
+| High command | Bộ tư lệnh | Cơ quan/giọng báo qua vô tuyến trong game; khác Supreme command |
+| Rebels ranks | Tân binh / Chiến binh / Dày dạn / Lính kỳ cựu / Thủ lĩnh | Thứ bậc hư cấu của Phe Nổi dậy |
+| PVT, PFC/EFR, CPL/JR SGT, SGT, SSG/SR SGT | Binh nhì, Binh nhất, Hạ sĩ, Trung sĩ, Thượng sĩ | Việt hóa bậc tương ứng trong game; không khẳng định tương đương pháp lý giữa quân đội các nước |
 | Match / Lobby | Trận đấu / phòng chờ | Tránh Việt hóa máy móc “sảnh” |
 | Early Access | Truy cập sớm | |
 
