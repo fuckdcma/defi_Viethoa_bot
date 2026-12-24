@@ -50,6 +50,15 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | PVT, PFC/EFR, CPL/JR SGT, SGT, SSG/SR SGT | Binh nhì, Binh nhất, Hạ sĩ, Trung sĩ, Thượng sĩ | Việt hóa bậc tương ứng trong game; không khẳng định tương đương pháp lý giữa quân đội các nước |
 | Match / Lobby | Trận đấu / phòng chờ | Tránh Việt hóa máy móc “sảnh” |
 | Early Access | Truy cập sớm | |
+| Camera | Góc nhìn | Điều khiển góc nhìn của trò chơi, không nhầm camera phần cứng |
+| Renderer | Trình kết xuất | Tên mục thiết lập đồ họa; tham chiếu đúng nhãn trong 01/02 |
+| Texture filtering | Lọc kết cấu | Thuật ngữ giao diện đồ họa |
+| REPLAYS | XEM LẠI TRẬN ĐẤU | Tên mục chính; bản ghi riêng vẫn là bản phát lại |
+| Return code | Mã kết nối lại | Mã RET trong ghép phòng; tách mã mời |
+| MEN STANDING | QUÂN ĐANG ĐỨNG YÊN | Chỉ số hiệu năng hiển thị, đối lập MEN FIGHTING; không phải quân còn sống |
+| Mortar crew / team | Khẩu đội súng cối | Nhãn đơn vị hư cấu trong game, không mô tả thao tác |
+| Bunker / Dugout | Hầm chiến đấu / Hầm trú ẩn | Phân biệt tên loại công trình trong game theo 01_Game; không dịch chung một từ |
+| Manpower | Quân số | Chỉ số nhân lực dự bị của phe trong UI; không phải sức người chung |
 
 - Giao diện: gọn, nhất quán với chữ in hoa trong nguồn, không tự mở rộng mã.
 - Tách nội dung hiển thị khỏi shader, tài nguyên, mã chương trình, tên riêng và log gỡ lỗi. Giữ nguyên khóa gốc, biến printf, $PLACE, thẻ BBCode, xuống dòng và mọi định dạng runtime. Chuỗi chưa chắc chắn để trống, không thay bằng chữ phỏng đoán.
