@@ -57,6 +57,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Return code | Mã kết nối lại | Mã RET trong ghép phòng; tách mã mời |
 | MEN STANDING | QUÂN ĐANG ĐỨNG YÊN | Chỉ số hiệu năng hiển thị, đối lập MEN FIGHTING; không phải quân còn sống |
 | Mortar crew / team | Khẩu đội súng cối | Nhãn đơn vị hư cấu trong game, không mô tả thao tác |
+| Capture point | Điểm kiểm soát | Tên chỉ số/điểm trên bản đồ, không đồng nhất với cứ điểm là công trình |
 | Bunker / Dugout | Hầm chiến đấu / Hầm trú ẩn | Phân biệt tên loại công trình trong game theo 01_Game; không dịch chung một từ |
 | Manpower | Quân số | Chỉ số nhân lực dự bị của phe trong UI; không phải sức người chung |
 
@@ -76,5 +77,8 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 
 - Báo Quân đội nhân dân, cách dùng “binh lực”: https://www.qdnd.vn/ho-so-su-kien/dai-tuong-vo-nguyen-giap/net-dac-sac-cua-duong-loi-chien-tranh-nhan-dan-phan-1-260876
 - Báo Quân đội nhân dân, cách dùng “ghìm chân”: https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/bai-hoc-ve-nam-dich-438529
+
+- Báo Quân đội nhân dân, cách gọi cáng tải thương: https://sknc.qdnd.vn/ky-vat-khang-chien/tram-quan-y-da-chien-499471
+- Báo Quân đội nhân dân, cách gọi khẩu đội súng cối: https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/nu-xa-thu-lang-thanh-685644
 
 Tham chiếu ngày 24/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.
