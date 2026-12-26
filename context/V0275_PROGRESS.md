@@ -92,3 +92,5 @@ Lô 41 (27/12 VN): thêm 82 chuỗi Review cũ có dấu thử phần mềm (ben
 Lô 42 (27/12 VN): hiệu đính 16 nhãn/tham chiếu POP SMOKE/SMOKE OUT thành THẢ KHÓI/ĐÃ THẢ KHÓI xuyên 01_Game, 02_UI, Extra và PatchNotes, cập nhật glossary; không tăng số khóa. Số lượng vẫn 22.651/30.022 (75,45%), 7.371 trống. Kiểm token/dòng mới/biên/NFC đạt; đoạn 01_Game 6118 giữ nguyên toàn bộ chữ số từ bản đã đối chiếu. Danh mục context/batches/V0275_042.json.
 
 Lô 43 (27/12 VN): Thêm 9 khóa UI/Extra cũ có căn cứ (nhãn ghép, email, khu giam giữ, tấm hiệu ứng và trạng thái); sửa 9 khóa, đặc biệt trang MINDS và nhãn THINKING SPEED là XỬ LÝ AI / TỐC ĐỘ XỬ LÝ AI căn cứ mô tả trang. Cũ 20.670/27.634, delta 1.990/2.388, tổng 22.660/30.022. Còn 7.362 trống. QA tĩnh lô mới không lỗi, chưa test runtime. Danh mục context/batches/V0275_043.json.
+
+Lô 44 (27/12 VN): Thêm 18 chuỗi Extra delta về trạng thái mô phỏng và 12 UI cũ (chuỗi mẫu giao diện, mô tả đồ họa, nhãn hiệu ứng). Không đổi định danh shader/tệp, không dịch tên riêng hoặc mã. Cũ 20.682/27.634, delta 2.008/2.388, tổng 22.690/30.022; còn 7.332 trống. QA tĩnh lô này đạt, chưa test game. Danh mục context/batches/V0275_044.json.
