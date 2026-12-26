@@ -220,3 +220,5 @@ Lô 105 (27/12 VN): Vietnamese progress: fix logistics runner role, vehicle mobi
 Lô 106 (27/12 VN): Vietnamese progress: ammunition interrogation, prisoner handoff and speech UI Danh mục context/batches/V0275_106.json.
 
 Lô 107 (27/12 VN): Vietnamese progress: match the visibility layer label and refine campaign POW terminology Danh mục context/batches/V0275_107.json.
+
+Lô 108 (27/12 VN): Vietnamese progress: fix rescue line, reinforcement waiting state and manpower pool Danh mục context/batches/V0275_108.json.
