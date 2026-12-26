@@ -1824,6 +1824,45 @@
         }
       ],
       "notes": "Guide 'OFF: you switched his AI off ... HELD: his mind is resting for now' xác nhận AI tạm nghỉ xử lý; khác ĐANG GIỮ địa bàn/căn cứ. Không override toàn file."
+    },
+    {
+      "english": "IN THE FIELD",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5205,
+          "vi": "TRÊN CHIẾN TRƯỜNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/special_forces.gd:249"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:63"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "ĐANG LÀM NHIỆM VỤ",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "TRÊN CHIẾN TRƯỜNG",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Trạng thái đơn vị đặc nhiệm khác với tiêu đề Cẩm nang. Bản Trung cùng build chỉ là manh mối, cần xem UI thực tế. Flat mặc định trung tính."
     }
   ],
   "rendered_example_candidates": [
@@ -1860,5 +1899,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "526428261c2e4ef6ee85b06d6503cb60bd98fcac"
+  "checked_main": "7663ac5c95331535dd45b7564fd0ead4a242b8a6"
 }
