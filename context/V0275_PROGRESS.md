@@ -208,3 +208,5 @@ Lô 99 (27/12 VN): Vietnamese progress: 11 verified veteran display nicknames, n
 Lô 100 (27/12 VN): Vietnamese progress: verify four additional veterancy nicknames Danh mục context/batches/V0275_100.json.
 
 Lô 101 (27/12 VN): Vietnamese progress: neutral affiliation format with exact five placeholders preserved Danh mục context/batches/V0275_101.json.
+
+Lô 102 (27/12 VN): Vietnamese progress: correct surrender vs rescue dialogue, prisoner intel and HUD wording Danh mục context/batches/V0275_102.json.
