@@ -264,3 +264,5 @@ Lô 127 (27/12 VN): Rà 380 chuỗi 28–59 ký tự tiếp theo; 66 hiệu đí
 Lô 128 (27/12 VN): Rà 400 chuỗi 28–59 ký tự tiếp theo; 76 hiệu đính gồm giới hạn lực lượng, các đợt quân, tiếp tế và báo cáo. Danh mục context/batches/V0275_128.json.
 
 Lô 129 (27/12 VN): Rà 383 chuỗi cuối trong nhóm 28–59 ký tự; 91 hiệu đính. Toàn bộ 1.583 chuỗi direct Game/UI/Missions dài 28–59 đã được sàng lọc ngữ nghĩa. Danh mục context/batches/V0275_129.json.
+
+Lô 130 (27/12 VN): Thêm 20 khóa source-only có nghĩa rõ, gồm bó vỉa, cột, bụi cỏ, thân cây, đống đổ nát, tên người dùng và nhãn giật khựng; không tính là có bằng chứng xuất hiện trong game. Danh mục context/batches/V0275_130.json.
