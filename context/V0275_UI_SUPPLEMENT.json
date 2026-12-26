@@ -2,7 +2,7 @@
   "provenance": "https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/data/defilade.pot",
   "build": "v0.1.275 Build 27672840",
   "warning": "Bản nháp riêng các chuỗi không có khớp trực tiếp trong nguồn user, không phải định dạng import được xác minh. Không cộng vào số 30.022 khóa chính. Không có kiểm thử runtime.",
-  "count": 73,
+  "count": 146,
   "rows": [
     {
       "english": "assembling",
@@ -883,6 +883,890 @@
           ]
         }
       ]
+    },
+    {
+      "english": "Ammo is not money, and you never spend it. Your men refill their magazines from the crates at the base, and their lorries keep those crates stocked. You also have an ammo truck. You can bring this to the front line, and it will automatically bring you ammo from the forward operating base closest to it.",
+      "vi": "Đạn không phải tiền, và bạn không dùng đạn để mua gì cả. Binh sĩ bổ sung băng đạn từ các hòm đạn tại căn cứ, còn xe tải của họ đưa hàng tới để những hòm đó luôn đầy. Bạn còn có một xe tải đạn. Có thể đưa xe lên tiền tuyến, và nó sẽ tự động vận chuyển đạn từ căn cứ tiền phương gần nhất đến cho bạn.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Finish your base and you get two things: a road back to the edge of the map, and a free supply lorry. It drives in, drops its load, watch the number tick up, and heads back for more. That road is your lifeline. Treat it like one.",
+      "vi": "Xây xong căn cứ, bạn có hai thứ: một con đường về mép bản đồ và một xe tải tiếp tế miễn phí. Xe chạy tới, dỡ hàng, hãy nhìn con số tăng lên, rồi quay lại lấy thêm. Con đường đó là mạch sống của bạn. Hãy coi trọng nó.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "It all starts with a forward base. Press B, or open the BASE tab and pick a spot. But nothing pops out of the ground. You're putting down pegs and tape, and your men have to walk over and dig by hand. One man with a shovel? Takes forever. A whole section? Much quicker. Send the lads!",
+      "vi": "Mọi thứ bắt đầu từ một căn cứ tiền phương. Nhấn B hoặc mở thẻ CĂN CỨ rồi chọn vị trí. Nhưng không có gì tự mọc lên từ đất cả. Bạn mới chỉ đánh dấu bằng cọc và dây, binh sĩ phải đi tới và đào đắp bằng tay. Một người một cái xẻng? Lâu lắm. Cả một phân đội? Nhanh hơn nhiều. Điều quân tới đi!",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Lose your final base and you lose the match. An empty base gets captured fast, but when your men are standing on it, nobody's taking it. So never leave home unguarded. Forget something? Hit the question mark any time. Now go build a base, and make the enemy's lorries very, very late. Good luck, Commander.",
+      "vi": "Mất căn cứ cuối cùng là thua trận. Căn cứ bỏ trống bị chiếm rất nhanh, nhưng khi binh sĩ bạn đang đứng giữ, chẳng ai chiếm được. Vậy nên đừng bao giờ bỏ căn cứ không người trông coi. Quên điều gì à? Nhấn dấu hỏi bất cứ lúc nào. Giờ hãy xây một căn cứ và khiến xe tải địch đến trễ thật, thật lâu. Chúc may mắn, Chỉ huy.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "See a town? Put your men on the square with no enemy nearby. And as soon as it's yours, every town you hold boosts every delivery you get. Then dig in. The defence tab has trenches, wire, mines and machine guns. Or right-click a house with men selected, and fortify it with sandbags.",
+      "vi": "Thấy một thị trấn chứ? Đưa binh sĩ của mình tới quảng trường khi không có địch gần đó. Ngay khi chiếm được, mỗi thị trấn bạn giữ sẽ tăng lượng vật tư nhận được trong mọi chuyến tiếp tế. Sau đó xây công sự. Thẻ PHÒNG THỦ có chiến hào, dây thép gai, mìn và súng máy. Hoặc chọn binh sĩ rồi nhấp chuột phải vào một ngôi nhà để củng cố bằng bao cát.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "The barracks trains infantry. The factory rolls out vehicles. Research unlocks big toys, like tanks and marksmen. And the helipad gets you a Hind gunship, which is exactly as fun as it sounds. Who builds all this? Your men. By hand. Again.",
+      "vi": "Doanh trại huấn luyện bộ binh. Nhà máy sản xuất phương tiện. Nghiên cứu mở khóa những món đồ chơi lớn, như xe tăng và xạ thủ thiện xạ. Bãi đáp trực thăng đem lại trực thăng vũ trang Hind, đúng là thú vị như tên gọi của nó. Ai xây tất cả? Binh sĩ của bạn. Bằng tay. Lại nữa.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "This number is supply. It's your only currency. It buys everything. Bases, buildings, soldiers, tanks. Run out and you're finished. So watch it nervously. Constantly.",
+      "vi": "Con số này là điểm tiếp tế. Đây là tiền tệ duy nhất của bạn. Dùng nó để mua mọi thứ: căn cứ, công trình, binh sĩ, xe tăng. Hết điểm là hết đường. Vậy nên hãy chăm chú theo dõi nó. Liên tục.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Want more money? Click a base and buy another lorry. Up to three per base. But lorries can be shot, and a dead lorry loses its whole load. Worse, if the enemy cuts a road or takes a base, everything beyond it goes dark. No lorries, no ammo. So guard your roads, and cut theirs.",
+      "vi": "Muốn có thêm tiền? Nhấp vào căn cứ và mua thêm xe tải. Mỗi căn cứ tối đa ba xe. Nhưng xe tải có thể bị bắn, và xe bị phá hủy sẽ mất toàn bộ hàng. Tệ hơn, nếu địch cắt đường hoặc chiếm căn cứ, mọi thứ xa hơn trên tuyến sẽ mất tiếp tế. Không có xe tải thì không có đạn. Vậy hãy bảo vệ tuyến đường của mình và cắt tuyến đường của địch trong game.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Welcome back, Commander. Those little soldiers out there duck, dig, panic, drag their mates out of danger, all on their own. You don't aim their rifles. Your job is harder. Keep them armed and pointed the right way. Now let's go.",
+      "vi": "Chào mừng trở lại, Chỉ huy. Những binh sĩ nhỏ bé ngoài kia tự cúi người, đào đắp, hoảng loạn, kéo đồng đội khỏi nguy hiểm. Bạn không ngắm súng thay họ. Nhiệm vụ của bạn khó hơn. Đảm bảo họ có vũ khí, đạn dược và được điều đúng hướng. Giờ lên đường thôi.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Where you build matters. A base near the objective flags earns far more per load than one hiding at the back. But the further forward you go, the easier you are cut off. Bases can't be crammed together either, and each one costs more than the last. Greed is good... until it isn't.",
+      "vi": "Xây ở đâu cũng rất quan trọng. Căn cứ gần những cờ mục tiêu kiếm được nhiều điểm tiếp tế mỗi chuyến hơn căn cứ ẩn ở hậu phương. Nhưng càng tiến về trước, bạn càng dễ bị cắt tiếp tế. Các căn cứ không thể đặt sát nhau, và mỗi căn cứ lại đắt hơn căn cứ trước. Tham lam cũng tốt... cho tới khi không còn tốt nữa.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "DOWN %s",
+      "vi": "DỌC %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/defend_incoming.gd:230"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "/MIN",
+      "vi": "/PHÚT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/console_look.gd:386"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "%s get %s.",
+      "vi": "%s nhận %s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1117"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "%s gets %s.",
+      "vi": "%s nhận %s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1117"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "TRACKED SHIELD",
+      "vi": "LÁ CHẮN BÁNH XÍCH",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/rts_sidebar.gd:455"
+          ]
+        }
+      ]
+    },
+    {
+      "english": " -- MAN COMING",
+      "vi": " -- BINH SĨ ĐANG TỚI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/vehicles/vehicle_crew.gd:631"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "11 DEC",
+      "vi": "11 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "12 DEC",
+      "vi": "12 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "13 DEC",
+      "vi": "13 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "14 DEC",
+      "vi": "14 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "15 DEC",
+      "vi": "15 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "16 DEC",
+      "vi": "16 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "17 DEC",
+      "vi": "17 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "18 DEC",
+      "vi": "18 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "19 DEC",
+      "vi": "19 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "20 DEC",
+      "vi": "20 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "21 DEC",
+      "vi": "21 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "25 DEC",
+      "vi": "25 THÁNG 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "You can now take down your own buildings, towers and outposts. Press PULL DOWN on one twice, then select some soldiers and right click it. You get half of a building's cost back once it is gone. A tower gives back the full value of what is left of it. The soldiers of an outpost return to your army.",
+      "vi": "Giờ bạn có thể tháo dỡ công trình, tháp và tiền đồn của mình. Nhấn THÁO DỠ hai lần vào đối tượng, rồi chọn một số binh sĩ và nhấp chuột phải vào đó. Khi công trình biến mất, bạn được hoàn lại một nửa chi phí. Với tháp, bạn nhận lại toàn bộ giá trị phần còn lại của nó. Binh sĩ của tiền đồn trở về lực lượng của bạn.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Building the map on the host's computer ...",
+      "vi": "Đang tạo bản đồ trên máy tính chủ phòng ...",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/quick_match.gd:426"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Joining the match on the host's computer ...",
+      "vi": "Đang tham gia trận đấu trên máy tính chủ phòng ...",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/quick_match.gd:430"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "EMPTY SEATS",
+      "vi": "VỊ TRÍ NGƯỜI CHƠI CÒN TRỐNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/modes/rts_lobby.gd:478"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "to everybody",
+      "vi": "gửi mọi người",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/chat_box.gd:767"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "two men and a 60 mm tube, and the one weapon a fixed line owns that shoots over its own parapet. They come into action behind the position -- in a bay if there is one, which is what they will pick -- and drop rounds on the standoff and on the forming-up ground before the wave has committed. Bought as a pair; while they are serving it neither of them is holding a bay.",
+      "vi": "hai binh sĩ và một khẩu súng cối 60 mm, vũ khí duy nhất của vị trí phòng thủ cố định có thể bắn vượt qua bờ công sự của mình. Họ triển khai phía sau vị trí phòng thủ -- nếu có đoạn hào thì họ sẽ chọn đó -- rồi bắn đạn cối vào vùng đối đầu và nơi tập kết trước khi đợt quân tiến công quyết định tiến vào. Mua theo cặp; khi vận hành súng cối, cả hai không giữ chỗ trong đoạn hào.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:117"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "four aircraft that reach the standoff. He is the only thing a fixed position has that touches the enemy before the enemy has committed -- and while he is flying he is not holding a bay.",
+      "vi": "bốn máy bay không người lái vươn tới vùng đối đầu. Đây là đơn vị duy nhất của một vị trí phòng thủ cố định có thể tiếp cận địch trước khi chúng quyết định tiến công -- và khi điều khiển máy bay, anh ta không tham gia giữ đoạn hào.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:124"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "the body that holds a bay. Two grenades for whoever gets close; a hull that has parked up and started shooting into your line is the rocket man's.",
+      "vi": "đơn vị đảm nhiệm việc giữ đoạn hào. Hai quả lựu đạn để đối phó người áp sát; nếu một xe đỗ lại và bắt đầu bắn vào tuyến của bạn thì đó là việc của lính chống tăng.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:90"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "three villages on a ring with open country and a highway between them.",
+      "vi": "ba ngôi làng bố trí thành vòng tròn, giữa chúng là đất trống và một tuyến đường cao tốc.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:752"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "the wounds on the men -- where each round went in, soaking the cloth -- and the blood on the ground: pools, spatter, drops and the smear of a man dragged or crawling. OFF draws none of it and costs nothing. Remembered.",
+      "vi": "vết thương trên binh sĩ -- nơi từng viên đạn găm vào, máu thấm vải -- và máu trên mặt đất: vũng máu, vệt bắn, giọt máu và vệt kéo khi binh sĩ bị kéo đi hoặc bò. TẮT sẽ không hiển thị các hiệu ứng đó và không tốn hiệu năng. Thiết lập được lưu.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:888"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "IN THE OTHER MODES",
+      "vi": "TRONG CÁC CHẾ ĐỘ KHÁC",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:10 scripts/ui/wiki/wiki_before.gd:11",
+            "scripts/ui/wiki/wiki_before.gd:12 scripts/ui/wiki/wiki_words.gd:67",
+            "scripts/ui/wiki/wiki_words.gd:72 scripts/ui/wiki/wiki_words.gd:82",
+            "scripts/ui/wiki/wiki_words.gd:89 scripts/ui/wiki/wiki_words.gd:97"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "BUILDING THEM",
+      "vi": "XÂY DỰNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:11 scripts/ui/wiki/wiki_words.gd:89"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "OVERVIEW",
+      "vi": "TỔNG QUAN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:8 scripts/ui/wiki/wiki_before.gd:9",
+            "scripts/ui/wiki/wiki_words.gd:51 scripts/ui/wiki/wiki_words.gd:52",
+            "scripts/ui/wiki/wiki_words.gd:53 scripts/ui/wiki/wiki_words.gd:54",
+            "scripts/ui/wiki/wiki_words.gd:55 scripts/ui/wiki/wiki_words.gd:56",
+            "scripts/ui/wiki/wiki_words.gd:57 scripts/ui/wiki/wiki_words.gd:58"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "CITY SETTINGS",
+      "vi": "THIẾT LẬP THÀNH PHỐ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:9 scripts/ui/wiki/wiki_words.gd:54"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "NOT IN THIS MODE",
+      "vi": "KHÔNG CÓ TRONG CHẾ ĐỘ NÀY",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:9 scripts/ui/wiki/wiki_words.gd:54"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "EVERY STRIKE",
+      "vi": "MỌI ĐÒN TẤN CÔNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:100"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "JET STRIKE",
+      "vi": "KHÔNG KÍCH BẰNG MÁY BAY PHẢN LỰC",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:100"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "SELECTING",
+      "vi": "CHỌN ĐƠN VỊ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:104"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "THE RIGHT DRAG",
+      "vi": "KÉO CHUỘT PHẢI",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:106"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "TRENCHES AND GUNS",
+      "vi": "CHIẾN HÀO VÀ SÚNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:107"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "FROM COVER",
+      "vi": "TỪ CHỖ ẨN NẤP",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:110"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "WHO NEVER BREAKS",
+      "vi": "ĐƠN VỊ KHÔNG BAO GIỜ TAN VỠ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:111"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "CLOSE QUARTERS",
+      "vi": "CẬN CHIẾN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:112"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "ON THEIR OWN",
+      "vi": "TỰ HÀNH ĐỘNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:115"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "THE ROPE",
+      "vi": "DÂY TẢI THƯƠNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:116"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "THE SQUAD",
+      "vi": "TIỂU ĐỘI",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:116"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "YOUR PART",
+      "vi": "PHẦN VIỆC CỦA BẠN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:116"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "STRETCHER BEARERS",
+      "vi": "LÍNH KHIÊNG CÁNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:117"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "FREEING A PRISONER",
+      "vi": "GIẢI CỨU TÙ BINH",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:121"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "EXPERIENCE",
+      "vi": "KINH NGHIỆM",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:124"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "WHAT A RANK GIVES",
+      "vi": "LỢI ÍCH CỦA QUÂN HÀM",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:124"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "AFTER THE TUTORIAL",
+      "vi": "SAU PHẦN HƯỚNG DẪN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:52"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "YOUR GENERALS",
+      "vi": "CÁC TƯỚNG CỦA BẠN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:55"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "MAP SETTINGS",
+      "vi": "THIẾT LẬP BẢN ĐỒ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:56"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "SIDE SETTINGS",
+      "vi": "THIẾT LẬP PHE",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:56"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "STARTING POSITION",
+      "vi": "VỊ TRÍ KHỞI ĐẦU",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:56"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "TACTICS SETTINGS",
+      "vi": "THIẾT LẬP CHIẾN THUẬT",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:56"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "WAVE SETTINGS",
+      "vi": "THIẾT LẬP ĐỢT TIẾN CÔNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:56"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "DROPS",
+      "vi": "THẢ TIẾP TẾ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:61"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "A LOST LORRY",
+      "vi": "XE TẢI BỊ MẤT",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:62"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "YOUR HQ",
+      "vi": "SỞ CHỈ HUY CỦA BẠN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:62"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "RUNNING OUT",
+      "vi": "KHI CẠN KIỆT",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:63"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "PLACING THEM",
+      "vi": "BỐ TRÍ CÔNG SỰ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:72"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "WHEELED CARRIER",
+      "vi": "XE CHỞ QUÂN BÁNH LỐP",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:92"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "EVERY TANK",
+      "vi": "MỌI XE TĂNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:93"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "notes": "73 mục mới ở lô 62 gồm đoạn hướng dẫn thoại, heading cẩm nang, nhãn UI, cập nhật và 3 câu có thiếu mảnh nguồn; chưa có âm thanh, chưa thử import. 14 chuỗi mã/đơn vị/file còn giữ nguyên theo danh mục crosswalk; 2 mô tả UAV tấn công còn thiếu các đoạn có chi tiết nhạy cảm."
 }
