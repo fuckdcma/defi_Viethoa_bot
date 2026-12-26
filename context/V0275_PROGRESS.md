@@ -299,3 +299,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 144 (27/12 VN): 30 khóa hiệu đính (24 khóa riêng, 8 dòng trong 6 khóa bản ghép PatchNotes), 7 render variants cập nhật và 1 mục override SEATS phân ngữ cảnh UI/chỗ ngồi. Không tăng số khóa chính.
 
 - Batch 145 (27/12 VN): phát hiện và đồng bộ 21 nhóm dòng nguồn EN giống tuyệt đối nhưng bản Việt khác nhau, 28 lần sửa dòng trong 14 khóa, 8 cập nhật exact catalog. Kiểm các bản hướng dẫn Game/UI, delta, patch notes. Không tính vào khóa mới.
+
+- Batch 146 (27/12 VN): thêm 9 khóa nhãn phổ thông nguồn-only (7 cũ, 2 delta), đối chiếu gelato, atelier, Kino, parfum bằng từ điển và 2 khóa dạng khối mallgen theo nguồn. Chưa xác nhận xuất hiện trên màn hình; không cộng catalog POT.
