@@ -301,3 +301,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 145 (27/12 VN): phát hiện và đồng bộ 21 nhóm dòng nguồn EN giống tuyệt đối nhưng bản Việt khác nhau, 28 lần sửa dòng trong 14 khóa, 8 cập nhật exact catalog. Kiểm các bản hướng dẫn Game/UI, delta, patch notes. Không tính vào khóa mới.
 
 - Batch 146 (27/12 VN): thêm 9 khóa nhãn phổ thông nguồn-only (7 cũ, 2 delta), đối chiếu gelato, atelier, Kino, parfum bằng từ điển và 2 khóa dạng khối mallgen theo nguồn. Chưa xác nhận xuất hiện trên màn hình; không cộng catalog POT.
+
+- Batch 147 (27/12 VN): 36 quyết định giữ dạng nguồn thêm theo cụm shader, số La Mã, danh xưng, tên kỹ thuật/bone và field exact. Ghi 59 ứng viên rủi ro tên trường log trong bản dịch và 49 đối chiếu trường của hàng trống; chưa kiểm parser của bộ nạp, không khẳng định không hiển thị.

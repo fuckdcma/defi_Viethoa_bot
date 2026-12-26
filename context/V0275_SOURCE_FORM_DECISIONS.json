@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "base": "1f78b8e7a890c483a223ed00a1c7da9d5b9666ca",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại.",
+  "base": "070c9cafcc07593be66b2b0826989f7137efdf4f",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
     "format_or_unit_literal": 298,
-    "shader_source": 136,
+    "shader_source": 141,
     "source_reference_or_code": 222,
     "keep_source_form_flag_or_code": 15,
     "regex_pattern": 72,
@@ -16,7 +16,7 @@
     "keep_source_form_printf_only": 15,
     "proper_name_or_credit_title": 134,
     "structured_record_keep_and_localize_labels": 75,
-    "literal_technical_name": 36,
+    "literal_technical_name": 37,
     "recognized_personal_name": 257,
     "keep_source_form_designation": 41,
     "keep_source_form_numbered_component": 51,
@@ -24,23 +24,27 @@
     "keep_source_form_engine_class": 15,
     "standalone_runtime_variable": 10,
     "keep_source_form_exact_code": 34,
-    "verified_place_name": 1,
+    "verified_place_name": 3,
     "keep_source_form_structured_record": 171,
-    "keep_source_form_log_or_template": 103,
+    "keep_source_form_log_or_template": 104,
     "keep_source_form_alphabet": 3,
     "file_or_resource_reference": 62,
     "keep_source_form_numbered_id": 122,
     "keep_source_form_env_identifier": 5,
+    "keep_source_form_rig_label": 14,
     "keep_source_form_filename": 1,
     "keep_source_form_format_unit": 7,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
     "keep_source_form_compound_label": 92,
+    "keep_source_form_field_name": 2,
     "designation": 1,
-    "accepted_loanword": 1
+    "accepted_loanword": 1,
+    "keep_source_form_stylized_name": 2,
+    "keep_source_form_roman_numeral": 9
   },
-  "total": 2780,
-  "remaining_pending": 2908,
+  "total": 2816,
+  "remaining_pending": 2863,
   "row_fields": [
     "path",
     "ordinal",
@@ -9362,6 +9366,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      4853,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
       4931,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -9584,6 +9594,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      5541,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5542,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5543,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
       5547,
       "keep_source_form_engine_class",
       "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
@@ -9656,6 +9684,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5634,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
       5635,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -9683,6 +9717,12 @@
       5672,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      5675,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
     ],
     [
       "Translated/04_Extra.json",
@@ -9932,6 +9972,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5994,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
       6007,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -10115,6 +10161,12 @@
       7204,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7207,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
     ],
     [
       "Translated/04_Extra.json",
@@ -10310,6 +10362,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      7399,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7400,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7401,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
       7412,
       "regex_pattern",
       "Mẫu tìm kiếm có nhóm, lớp ký tự hoặc escape cú pháp."
@@ -10394,6 +10464,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      7564,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
+    ],
+    [
+      "Translated/04_Extra.json",
       7565,
       "keep_source_form_numbered_component",
       "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
@@ -10439,6 +10515,12 @@
       7592,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7614,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
     ],
     [
       "Translated/04_Extra.json",
@@ -11501,6 +11583,12 @@
       8178,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8195,
+      "keep_source_form_rig_label",
+      "Tên khớp/xương dạng L/R hoặc tên node chữ hoa/camel-case của cùng bộ tên, nguồn 04_Extra ordinal 3106 có định dạng bone '%s' on skeleton. Giữ tên kỹ thuật gốc để tránh đổi định danh, cần xác minh nếu loader chỉ hiển thị tên thân thiện."
     ],
     [
       "Translated/04_Extra.json",
@@ -14750,6 +14838,12 @@
     ],
     [
       "Translated/05_Review.json",
+      4644,
+      "keep_source_form_field_name",
+      "Khớp trường mapgen= trong bản ghi cùng file, xem ordinal 232; giữ token kỹ thuật, không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4650,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
@@ -15089,6 +15183,12 @@
       4922,
       "keep_source_form_script_identifier",
       "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/perf_overlay.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4927,
+      "keep_source_form_field_name",
+      "Khớp trường phys= trong bản ghi cùng file, xem ordinal 458; giữ token kỹ thuật, không khẳng định không hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -16100,6 +16200,12 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      1,
+      "shader_source",
+      "Cú pháp GLSL/Godot shader nhiều dòng: phép gán, ký hiệu toán tử, macro tiền xử lý hoặc biến tích hợp; giữ literal, không chuyển ngữ mã."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       2,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
@@ -16109,6 +16215,18 @@
       3,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      4,
+      "shader_source",
+      "Cú pháp GLSL/Godot shader nhiều dòng: phép gán, ký hiệu toán tử, macro tiền xử lý hoặc biến tích hợp; giữ literal, không chuyển ngữ mã."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      5,
+      "shader_source",
+      "Cú pháp GLSL/Godot shader nhiều dòng: phép gán, ký hiệu toán tử, macro tiền xử lý hoặc biến tích hợp; giữ literal, không chuyển ngữ mã."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16133,6 +16251,12 @@
       9,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      10,
+      "shader_source",
+      "Cú pháp GLSL/Godot shader nhiều dòng: phép gán, ký hiệu toán tử, macro tiền xử lý hoặc biến tích hợp; giữ literal, không chuyển ngữ mã."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16187,6 +16311,12 @@
       26,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      66,
+      "shader_source",
+      "Cú pháp GLSL/Godot shader nhiều dòng: phép gán, ký hiệu toán tử, macro tiền xử lý hoặc biến tích hợp; giữ literal, không chuyển ngữ mã."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16253,6 +16383,12 @@
       306,
       "regex_pattern",
       "regex class, group, or escape marks; do not translate matching pattern"
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      348,
+      "keep_source_form_stylized_name",
+      "Cặp exact ARCADIA và A R C A D I A khác kiểu trình bày cùng tên; giữ dạng tên và khoảng cách, không khẳng định là nhãn không hiển thị."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16340,6 +16476,24 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      412,
+      "keep_source_form_stylized_name",
+      "Cặp exact ARCADIA và A R C A D I A khác kiểu trình bày cùng tên; giữ dạng tên và khoảng cách, không khẳng định là nhãn không hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      443,
+      "verified_place_name",
+      "Cụm danh xưng địa danh Borgo ... với dấu hiệu bối cảnh làng Ý ở cùng nguồn (ordinal 444/452); giữ tên địa danh, không suy ra tên hành chính hoặc ẩn khỏi game."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      445,
+      "verified_place_name",
+      "Cụm danh xưng địa danh Borgo ... với dấu hiệu bối cảnh làng Ý ở cùng nguồn (ordinal 444/452); giữ tên địa danh, không suy ra tên hành chính hoặc ẩn khỏi game."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       490,
       "keep_source_form_literal_code",
       "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
@@ -16364,6 +16518,12 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      675,
+      "literal_technical_name",
+      "HI-FI là cách viết chuẩn tên tính chất/nhãn âm thanh hi-fi; giữ nguyên chữ viết và dấu nối."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       713,
       "keep_source_form_pot",
       "named"
@@ -16373,6 +16533,18 @@
       714,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      716,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      717,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16397,6 +16569,18 @@
       733,
       "keep_source_form_literal_code",
       "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      793,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      794,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16490,9 +16674,27 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      1474,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       1475,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1477,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1478,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -16511,6 +16713,18 @@
       1486,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1531,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1532,
+      "keep_source_form_roman_numeral",
+      "Chữ số La Mã II/III/IV/VI/VII/VIII/IX/XI/XII cùng nhóm; số và định dạng được giữ nguyên khi hiển thị."
     ],
     [
       "v0.1.275/05_Review.json",
@@ -16643,6 +16857,12 @@
       264,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      266,
+      "keep_source_form_log_or_template",
+      "Khớp chính xác prefix [borgo] trong các bản ghi nguồn 05_Review cùng delta; giữ tên marker, không tuyên bố không hiển thị."
     ],
     [
       "v0.1.275/05_Review.json",

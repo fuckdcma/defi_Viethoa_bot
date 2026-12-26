@@ -1,0 +1,920 @@
+{
+  "source_head": "070c9cafcc07593be66b2b0826989f7137efdf4f",
+  "scope": "Kiểm tra dữ liệu dịch tĩnh với mẫu trường tên=giá trị dạng log. Không kiểm thử hoặc sửa engine/logic. Không khẳng định regex/parser thực sự đọc chuỗi. Giữ nguyên nguồn và tách lớp render nếu loader có khả năng phân biệt.",
+  "method": "Chỉ chuỗi có ít nhất 2 trường ASCII tên=giá trị thuộc prefix log hoặc mẫu nhãn; lưu vị trí key và số trường có dạng nguyên văn không còn xuất hiện trong bản dịch. Các ứng viên chưa dịch có trùng exact tên= trong nguồn cùng file, phải kiểm context trước khi dịch hoặc quyết định giữ.",
+  "translated_candidates": 59,
+  "rows": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9896,
+      "field_count": 7,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 221,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 222,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 272,
+      "field_count": 7,
+      "changed_count": 7
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 275,
+      "field_count": 8,
+      "changed_count": 8
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 381,
+      "field_count": 7,
+      "changed_count": 7
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 449,
+      "field_count": 4,
+      "changed_count": 4
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 450,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 458,
+      "field_count": 12,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 459,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 594,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 616,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 688,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 714,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 876,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 881,
+      "field_count": 2,
+      "changed_count": 1
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 883,
+      "field_count": 6,
+      "changed_count": 6
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 887,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 888,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 890,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 897,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 919,
+      "field_count": 4,
+      "changed_count": 4
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1061,
+      "field_count": 9,
+      "changed_count": 9
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1062,
+      "field_count": 8,
+      "changed_count": 6
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1063,
+      "field_count": 9,
+      "changed_count": 9
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1066,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1075,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1076,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1100,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1101,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1147,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1159,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2752,
+      "field_count": 7,
+      "changed_count": 7
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2823,
+      "field_count": 7,
+      "changed_count": 7
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2842,
+      "field_count": 8,
+      "changed_count": 6
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2865,
+      "field_count": 5,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2866,
+      "field_count": 3,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2940,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2983,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2987,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3104,
+      "field_count": 4,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3157,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3159,
+      "field_count": 9,
+      "changed_count": 9
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3168,
+      "field_count": 14,
+      "changed_count": 12
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3241,
+      "field_count": 4,
+      "changed_count": 4
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3345,
+      "field_count": 4,
+      "changed_count": 4
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3382,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3392,
+      "field_count": 6,
+      "changed_count": 6
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3415,
+      "field_count": 7,
+      "changed_count": 7
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3425,
+      "field_count": 5,
+      "changed_count": 5
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3452,
+      "field_count": 2,
+      "changed_count": 2
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3455,
+      "field_count": 8,
+      "changed_count": 8
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3471,
+      "field_count": 6,
+      "changed_count": 6
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3474,
+      "field_count": 6,
+      "changed_count": 6
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3524,
+      "field_count": 3,
+      "changed_count": 3
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3529,
+      "field_count": 8,
+      "changed_count": 8
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3534,
+      "field_count": 6,
+      "changed_count": 6
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 43,
+      "field_count": 4,
+      "changed_count": 4
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 44,
+      "field_count": 2,
+      "changed_count": 2
+    }
+  ],
+  "untranslated_field_context_candidates": 49,
+  "candidate_rows": [
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3730,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          458
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3751,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3092
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3754,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3324
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3777,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3159
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3921,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          2866
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3987,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3392
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4063,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          275
+        ],
+        [
+          "Translated/05_Review.json",
+          3168
+        ],
+        [
+          "Translated/05_Review.json",
+          3529
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4066,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          1327
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4131,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          276
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4150,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          2987
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4187,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          212
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4224,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          2907
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4248,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          449
+        ],
+        [
+          "Translated/05_Review.json",
+          2940
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4249,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3382
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4276,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3324
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4302,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          2752
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4313,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          594
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4383,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3181
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4392,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          1063
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4408,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          253
+        ],
+        [
+          "Translated/05_Review.json",
+          254
+        ],
+        [
+          "Translated/05_Review.json",
+          3094
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4587,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          537
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4644,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          232
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4799,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          458
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4860,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3430
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4872,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          2865
+        ],
+        [
+          "Translated/05_Review.json",
+          2866
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4903,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          9
+        ],
+        [
+          "Translated/05_Review.json",
+          1061
+        ],
+        [
+          "Translated/05_Review.json",
+          3274
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4927,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          458
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4930,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3455
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4948,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3351
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5003,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3529
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5037,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          679
+        ],
+        [
+          "Translated/05_Review.json",
+          870
+        ],
+        [
+          "Translated/05_Review.json",
+          873
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5099,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3157
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5112,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3415
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5120,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          537
+        ],
+        [
+          "Translated/05_Review.json",
+          663
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5141,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3104
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5221,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3104
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5348,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3274
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5358,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          919
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5371,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          221
+        ],
+        [
+          "Translated/05_Review.json",
+          1061
+        ],
+        [
+          "Translated/05_Review.json",
+          2903
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5390,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3324
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5410,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          450
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5432,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          175
+        ],
+        [
+          "Translated/05_Review.json",
+          187
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5485,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          458
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5486,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          537
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5519,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3430
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5540,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          458
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5643,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          381
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5712,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          3168
+        ],
+        [
+          "Translated/05_Review.json",
+          3181
+        ]
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5737,
+      "evidence_locations": [
+        [
+          "Translated/05_Review.json",
+          576
+        ],
+        [
+          "Translated/05_Review.json",
+          3446
+        ]
+      ]
+    }
+  ],
+  "note": "Số này độc lập với 15 mẫu parser regex trong V0275_PARSER_LOCALIZATION_RISKS.json; có thể chồng lặp. Không tự hoàn nguyên bản dịch hoặc thay trường dữ liệu từ dấu hiệu này."
+}
