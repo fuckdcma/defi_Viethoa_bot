@@ -1,0 +1,135 @@
+{
+  "base": "829dfbb8f579215c7e1c52bba886b45ab4f09307",
+  "files": {
+    "Translated/04_Extra.json": [
+      {
+        "ordinal": 10574,
+        "key": "YOUR REINFORCEMENTS ARE DOWN",
+        "before": "VIỆN BINH CỦA BẠN ĐÃ GỤC",
+        "after": "VIỆN BINH CỦA BẠN ĐÃ TIẾP ĐẤT",
+        "reason": "POT hunt.gd:954, hunt_shop.gd:29–36/105 mô tả quân viện binh thả dù; DOWN ở đây là đã xuống đất."
+      },
+      {
+        "ordinal": 1316,
+        "key": "%s stands inside building %s (a group is put in a building by GARRISON)",
+        "before": "%s đứng trong công trình %s (nhóm được đưa vào công trình bằng ĐỒN TRÚ)",
+        "after": "%s đứng trong công trình %s (dùng lệnh ĐÓNG QUÂN để đưa nhóm vào công trình)",
+        "reason": "Khớp chuỗi lệnh GARRISON chính trong HUD, không gọi lệnh là ĐỒN TRÚ."
+      },
+      {
+        "ordinal": 6932,
+        "key": "ON FIVE PARACHUTES",
+        "before": "TRÊN NĂM CHIẾC DÙ",
+        "after": "THẢ BẰNG NĂM CHIẾC DÙ",
+        "reason": "Ngữ cảnh phương tiện thả dù, không dịch 'trên năm chiếc dù'."
+      },
+      {
+        "ordinal": 9018,
+        "key": "THE IFV, ON FIVE PARACHUTES",
+        "before": "XE CHIẾN ĐẤU BỘ BINH, TRÊN NĂM CHIẾC DÙ",
+        "after": "XE CHIẾN ĐẤU BỘ BINH, THẢ BẰNG NĂM CHIẾC DÙ",
+        "reason": "POT royale_shop.gd:56, thả phương tiện bằng dù."
+      },
+      {
+        "ordinal": 4114,
+        "key": "Enemy reinforcements on their way%s: %d unit%s, about %d minute%s out.",
+        "before": "Quân tăng viện địch đang đến%s: %d đơn vị%s, cách khoảng %d phút%s.",
+        "after": "Viện binh địch đang đến%s: %d đơn vị%s, còn khoảng %d phút%s nữa.",
+        "reason": "Cụm about ... out là thời gian còn lại, đồng nhất viện binh; giữ đủ token."
+      },
+      {
+        "ordinal": 9378,
+        "key": "the post was lost before its garrison was trained",
+        "before": "đã mất trạm trước khi huấn luyện lực lượng đồn trú",
+        "after": "đã mất chốt trước khi lực lượng đồn trú được huấn luyện",
+        "reason": "post trong cùng họ THE POST'S GARRISON là chốt; không đổi sang trạm."
+      },
+      {
+        "ordinal": 9380,
+        "key": "the post was lost while its garrison walked to it",
+        "before": "đã mất trạm lúc lực lượng đồn trú đang đi tới",
+        "after": "đã mất chốt khi lực lượng đồn trú đang trên đường đến đó",
+        "reason": "post cùng họ là chốt; diễn đạt tự nhiên."
+      },
+      {
+        "ordinal": 7940,
+        "key": "SEARCH AND DESTROY: the armies down on the joiner and every team's start the host's (%d teams)",
+        "before": "TÌM VÀ DIỆT: lực lượng đã xuống phía người tham gia và điểm xuất phát mọi đội khớp chủ phòng (%d đội)",
+        "after": "TÌM VÀ DIỆT: lực lượng phía người tham gia đã được triển khai, điểm xuất phát của từng đội khớp với chủ phòng (%d đội)",
+        "reason": "Down trong ngữ cảnh triển khai đầu trận, không phải gục; phần sau xác nhận điểm xuất phát."
+      }
+    ],
+    "Translated/01_Game.json": [
+      {
+        "ordinal": 6402,
+        "key": "YOUR MEN ARE FULL UP",
+        "before": "QUÂN SỐ CỦA BẠN ĐÃ ĐỦ",
+        "after": "QUÂN SỐ ĐÃ ĐẠT GIỚI HẠN",
+        "reason": "POT royale_hud.gd:581, FULL UP trạng thái không thể bổ sung quân, không phải thông báo quân đã đủ để hoàn thành mục tiêu."
+      },
+      {
+        "ordinal": 2158,
+        "key": "GARRISON IT WITH",
+        "before": "ĐÓNG QUÂN BẰNG",
+        "after": "BỐ TRÍ QUÂN ĐÓNG GIỮ",
+        "reason": "Cụm tiêu đề chọn lực lượng, bỏ cách diễn đạt thiếu tự nhiên 'đóng quân bằng'."
+      },
+      {
+        "ordinal": 3445,
+        "key": "NO ROOM  ·  THE WOUNDED MAN LET GO",
+        "before": "KHÔNG CÒN CHỖ  ·  ĐÃ ĐỂ THƯƠNG BINH RỜI ĐI",
+        "after": "KHÔNG CÒN CHỖ  ·  THƯƠNG BINH ĐƯỢC THẢ",
+        "reason": "POT royale.gd:1445 liền với A PRISONER LET GO và A WOUNDED MAN TAKEN, đây là trạng thái thả người."
+      },
+      {
+        "ordinal": 4324,
+        "key": "ROOM FOR %d MEN OF YOUR SHARE",
+        "before": "CÒN SUẤT CHO %d BINH SĨ TRONG PHẦN CỦA BẠN",
+        "after": "HẠN MỨC CỦA BẠN CÒN %d BINH SĨ",
+        "reason": "POT hunt_shop_view.gd:71, số lượng còn trong hạn mức của người chơi."
+      },
+      {
+        "ordinal": 3447,
+        "key": "NO ROOM IN THE SQUAD",
+        "before": "TIỂU ĐỘI ĐÃ ĐỦ QUÂN",
+        "after": "TIỂU ĐỘI KHÔNG CÒN CHỖ",
+        "reason": "Đồng nhất trạng thái đầy sức chứa; không phải tiểu đội đã đủ người theo nhiệm vụ."
+      }
+    ],
+    "Translated/02_UI.json": [
+      {
+        "ordinal": 2309,
+        "key": "one round, no reinforcements: fight until a side has nobody left up.",
+        "before": "một vòng, không quân tiếp viện: đấu đến khi một phe không còn ai đứng được.",
+        "after": "một hiệp, không có viện binh: chiến đấu đến khi một phe không còn ai đứng vững.",
+        "reason": "POT menu.gd:710, nhãn chế độ, nhất quán thuật ngữ viện binh."
+      },
+      {
+        "ordinal": 1398,
+        "key": "enemy's reinforcements faster; first team to nothing loses.",
+        "before": "quân tiếp viện của địch nhanh hơn; đội đầu tiên cạn nguồn lực sẽ thua.",
+        "after": "viện binh địch nhanh hơn; đội đầu tiên hết điểm lực lượng sẽ thua.",
+        "reason": "Nguyên văn là mô tả chế độ Conquest, 'nothing' chỉ điểm lực lượng khi cờ bị mất."
+      }
+    ],
+    "Translated/03_Missions.json": [
+      {
+        "ordinal": 264,
+        "key": "THE REINFORCEMENTS",
+        "before": "QUÂN TĂNG VIỆN",
+        "after": "VIỆN BINH",
+        "reason": "Thống nhất nhãn REINFORCEMENTS với glossary, nghĩa nhóm binh sĩ."
+      }
+    ]
+  },
+  "joined": [
+    {
+      "english": "three capture points. Holding more of them bleeds the enemy's reinforcements faster; first team to nothing loses.",
+      "before": "ba điểm kiểm soát. Giữ được nhiều điểm hơn sẽ làm giảm quân tiếp viện của địch nhanh hơn; đội đầu tiên cạn nguồn lực sẽ thua.",
+      "after": "ba điểm kiểm soát. Giữ được nhiều điểm hơn sẽ làm giảm viện binh địch nhanh hơn; đội đầu tiên hết điểm lực lượng sẽ thua."
+    }
+  ],
+  "new_count": 0,
+  "revision_count": 16,
+  "notes": "Rà ngữ cảnh HUD và chế độ chơi cùng POT, sửa nghĩa DOWN và sức chứa, thống nhất lệnh. Không thêm key."
+}
