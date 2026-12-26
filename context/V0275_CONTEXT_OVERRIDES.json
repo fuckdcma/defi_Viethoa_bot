@@ -684,6 +684,12 @@
           "vi": "ĐÃ MẤT",
           "matched_pot_context": true,
           "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:ui:scripts/ui/general_league_board.gd:29",
+          "vi": "THUA",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
       "notes": "Separate by display context; keep physical key name/action conventional where applicable."
@@ -1090,6 +1096,12 @@
           "vi": "TRỰC TIẾP",
           "matched_pot_context": true,
           "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:ui:scripts/ui/fob_menu.gd:353",
+          "vi": "ĐANG HOẠT ĐỘNG",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
       "notes": "Performance tab at 39, sandbox real-time panel at 1456; user glossary distinguishes performance current vs live viewing."
@@ -1451,6 +1463,100 @@
       ],
       "overrides": [],
       "notes": "PO cùng build nghĩa trời quang, callsite gốc chỉ Assets/lang/zh_CN. Kiểm lại nếu xuất hiện trong ngữ cảnh so sánh/công bằng."
+    },
+    {
+      "english": "IN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2726,
+          "vi": "ĐÃ TỚI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_arrivals.gd:430,582,620,664,713,715,836; scripts/ui/match_wait_card.gd:107"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:ui:scripts/ui/match_wait_card.gd",
+          "vi": "ĐÃ VÀO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "IN danh sách quân đã tới, trạng thái chờ phòng đã vào; IN có khoảng trắng cuối là thời gian SAU."
+    },
+    {
+      "english": "JUMP",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2871,
+          "vi": "NHẢY"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:205 scripts/ui/royale_hud.gd:1031"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/royale_hud.gd:1031",
+          "vi": "NHẢY DÙ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Nhãn lệnh trong Royale, giữ JUMP chung là NHẢY."
+    },
+    {
+      "english": "JACKS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2860,
+          "vi": "KÍCH"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [],
+      "notes": "PO hiểu vật cản chữ X, nhưng nguồn game có jacks của phương tiện (chân chống). Chưa đổi flat khi không có callsite chính xác."
+    },
+    {
+      "english": "light",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3000,
+          "vi": "hạng nhẹ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [],
+      "notes": "PO lowercase là loại hạng nhẹ, khác Light/LIGHT ánh sáng trong các mục đồ họa. Chưa chạy game."
     }
   ]
 }

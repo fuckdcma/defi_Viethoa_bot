@@ -182,3 +182,5 @@ Lô 86 (27/12 VN): 12 hiệu đính nhãn: trạng thái bị loại, đợt đ�
 Lô 87 (27/12 VN): 18 hiệu đính có source ref: DRAW=HÒA (kết quả), BROKEN=suy sụp sĩ khí, BUILD UP=tập kết lực lượng, CLOSING=vùng thu hẹp, CABIN=khoang chở quân, DAMAGE=sát thương, DRIVEN BY điều khiển bởi AI/người chơi. Tách 2 ngữ cảnh CHARGE và LAYING, chưa kiểm runtime. Danh mục context/batches/V0275_087.json.
 
 Lô 88 (27/12 VN): 24 hiệu đính từ nguồn/callsite; GET HIM là cứu thương binh, HAND UP là giúp đứng dậy, FIELD/XẠ GIỚI và CLEAR FIELD/XÓA XẠ GIỚI, HITS=tỷ lệ trúng, GOING UP=đang xây, HELD DOWN=giữ phím. Ghi căn cứ thuật ngữ QĐND, 3 trường hợp đa nghĩa dự kiến kiểm runtime. Danh mục context/batches/V0275_088.json.
+
+Lô 89 (27/12 VN): 16 hiệu đính tiếp: MAYOR quân hàm Thiếu tá, IN HAND điều khiển trực tiếp, in square ô bản đồ, LAST TRAIN chuyến trước, ITS MEN danh sách thành viên, IMMENSE/VAST phân biệt kích cỡ. Bổ sung ngữ cảnh IN/JUMP/LOST/LIVE và hai khóa đa nghĩa chưa có callsite chính xác. Không đổi LINE CUT vì nguồn xác nhận đường sắt. Danh mục context/batches/V0275_089.json.
