@@ -190,3 +190,5 @@ Lô 90 (27/12 VN): 19 hiệu đính nhãn UI và mode: NAVY xanh hải quân, Pa
 Lô 91 (27/12 VN): 15 hiệu đính tiếp theo, RETURN stance=BẮN TRẢ, RPM=PHÁT/PHÚT trong bảng chỉ số game, RUNNER=người vận chuyển tiếp tế, ROLL=tạo ngẫu nhiên, SAVES=tiết kiệm hiệu năng, REACTS và SHAKE OFF đúng loại chỉ số. Không sửa logic game. Danh mục context/batches/V0275_091.json.
 
 Lô 92 (27/12 VN): QA kết thúc lượt: 24.216/30.022 khóa có giá trị (80,66%), 22 nguyên văn, 5.806 trống; +4 mới, 121 hiệu đính. 864 có bằng chứng giữ dạng nguồn; 4.942 còn rà. 14+14 exact, 0 lỗi cấu trúc, 115 số cũ. POT 12.025 khác nguồn +383 giữ +28 chờ; 229 mẫu render thường gặp độc lập. Sửa biến thể parks theo city_gen.gd:44, cập nhật PROGRESS.json; chưa test game. Danh mục context/batches/V0275_092.json.
+
+Lô 93 (27/12 VN): 33 hiệu đính các nhãn còn lại trong nhóm short UI: STEALTH=ẨN MÌNH, SURFACE=MẶT ĐẤT, TAKE IT phím tắt, THE PIN=mũi ghìm chân, TO DOWN đúng loại chỉ số game, TRACKED radar đang theo dõi, WIRE=dây thép gai, WATCH IT xem clip, WARM/COLD thái độ tù binh. Đồng bộ 2 log STEALTH, thêm 2 ngữ cảnh WHOLE/THINKING. Không đổi số khóa. Danh mục context/batches/V0275_093.json.

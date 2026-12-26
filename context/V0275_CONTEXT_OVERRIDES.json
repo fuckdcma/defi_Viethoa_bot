@@ -1583,6 +1583,66 @@
         }
       ],
       "notes": "Địa danh đèo trên bản đồ khác PASS trong kiểm tra sương mù (CONTROL/PASS/FAIL, ĐẠT)."
+    },
+    {
+      "english": "WHOLE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6246,
+          "vi": "NGUYÊN VẸN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_squads.gd:197,200,201 scripts/ui/tent_care_list.gd:125"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/sandbox_squads.gd:197/200 crew/seat state",
+          "vi": "ĐỦ NGƯỜI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Nguồn 'Who is left in its seats. WHOLE: nobody missing.' xác nhận đủ người ở ghế/kíp; 201 paired DAMAGED xác nhận nghĩa nguyên vẹn của hệ thống. Không override toàn file."
+    },
+    {
+      "english": "THINKING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5615,
+          "vi": "ĐANG SUY NGHĨ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/sandbox_mind.gd:1470 scripts/ui/ui_guide_sandbox.gd:100"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/sandbox_mind.gd:1470",
+          "vi": "ĐANG XỬ LÝ AI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/ui_guide_sandbox.gd:100",
+          "vi": "ĐANG XỬ LÝ AI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Guide: men whose minds run at full speed. Khác lời radio 'đang suy nghĩ'."
     }
   ]
 }
