@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "2b3af880c77f070f2ccf04a83a6e908b077df0ab",
-  "updated_at": "2026-12-27T05:34:30+07:00",
+  "base_commit": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
+  "updated_at": "2026-12-27T06:04:00+07:00",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24232,
-    "changed_from_english": 24210,
+    "filled_keys": 24255,
+    "changed_from_english": 24233,
     "verbatim_nonblank": 22,
-    "blank_keys": 5790,
-    "filled_percent": 80.71,
+    "blank_keys": 5767,
+    "filled_percent": 80.79,
     "original": {
       "total": 27634,
-      "filled": 22200,
-      "blank": 5434
+      "filled": 22223,
+      "blank": 5411
     },
     "delta": {
       "total": 2388,
@@ -34,16 +34,16 @@
       "blank": 63,
       "verbatim_nonblank": 3,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "4f550e552b3a43c7a5db25c39cab30fd4239cd76"
+      "output_blob": "25c787358174ff5d7bf0938e464d21d1cd8d69e2"
     },
     {
       "file": "Translated/02_UI.json",
       "total": 3701,
-      "filled": 2809,
-      "blank": 892,
+      "filled": 2810,
+      "blank": 891,
       "verbatim_nonblank": 1,
       "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "27cb8c2f91502b2378faf4dc97d318f6ae7d61bf"
+      "output_blob": "a582975b461e4da1179ef3b3e56985431ed64104"
     },
     {
       "file": "Translated/03_Missions.json",
@@ -57,11 +57,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8457,
-      "blank": 2159,
+      "filled": 8479,
+      "blank": 2137,
       "verbatim_nonblank": 4,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "491fedee53a9ddbec7adc2b0aa59a75bbd29b88a"
+      "output_blob": "c28fc8d3e3ad39b54584e0a33141a1b70ff6fb6d"
     },
     {
       "file": "Translated/05_Review.json",
@@ -70,7 +70,7 @@
       "blank": 2291,
       "verbatim_nonblank": 5,
       "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "e1b06e7e58ae763fa6d4b0676793b2b349f7b45d"
+      "output_blob": "146d211c4e1427abec9c36879b4200bff9d5557e"
     },
     {
       "file": "Translated/06_PatchNotes.json",
@@ -97,7 +97,7 @@
       "blank": 0,
       "verbatim_nonblank": 4,
       "source_blob": "bfd1bd3ab3cd7549a7772e8e4071f168fd689dd2",
-      "output_blob": "2ba33191eb06b24d277067a2d9c9a1855cde5077"
+      "output_blob": "b0148f5eaf125a2195c46e0615d9261487099cc8"
     },
     {
       "file": "v0.1.275/02_UI.json",
@@ -106,7 +106,7 @@
       "blank": 0,
       "verbatim_nonblank": 1,
       "source_blob": "81ed168d72b0ed3f4916f917806070234004c955",
-      "output_blob": "d4ea8619d2d4ec049eb703af28b7a912a83d9135"
+      "output_blob": "075585b5d0bcee97c7c6a220b98d75538ace3fa0"
     },
     {
       "file": "v0.1.275/03_Missions.json",
@@ -142,7 +142,7 @@
       "blank": 0,
       "verbatim_nonblank": 0,
       "source_blob": "317dfa7f5b5d7276677443d6f87532f9cbe939b7",
-      "output_blob": "df3fda5d88a2b95f56bc6579c103b5e58b3bda61"
+      "output_blob": "f7ecc07c9450baaa5a30877246383dbf9be48e29"
     },
     {
       "file": "v0.1.275/07_Custom.json",
@@ -155,13 +155,13 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "93–109, 111",
-    "new": 16,
-    "modified": 261,
-    "verified_translation_commit": "2b3af880c77f070f2ccf04a83a6e908b077df0ab",
-    "run_ended_vn": "2026-12-27T05:34:30+07:00",
-    "review_scope": "1,743 short + 3,005 mid-length direct Game/UI/Missions candidates across this and prior run; this run finished review of the remaining short and all mid-length candidates.",
-    "notes": "Review count is source rows screened, not all QA-approved in runtime. 15 new veteran nicknames verified by POT callsites, 1 neutral format."
+    "batches": "113–124",
+    "new": 23,
+    "modified": 219,
+    "verified_translation_commit": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
+    "run_ended_vn": "2026-12-27T06:04:00+07:00",
+    "review_scope": "1,187 direct POT Game/UI/Missions candidates >=60 chars screened (77 >=200, 476 100–199, 634 60–99), with longer guide cross-reference and targeted label corrections; 23 additional source-only clear labels. Not runtime QA.",
+    "notes": "Label corrections grounded in original English and POT callsites or matching source variants; new source-only labels not counted as POT coverage."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -173,10 +173,11 @@
     "not_runtime_coverage": true
   },
   "remaining": {
-    "blank_keys": 5790,
-    "with_source_form_evidence": 1561,
-    "not_decided": 4229,
-    "note": "Không coi nhóm chưa dịch là đã hoàn thành. Nhóm có bằng chứng giữ dạng nguồn gồm cả bản ghi có nhãn hiển thị riêng, không đồng nghĩa không hiển thị."
+    "blank_keys": 5767,
+    "with_source_form_evidence": 1898,
+    "not_decided": 3869,
+    "note": "Không coi nhóm chưa dịch là đã hoàn thành. Nhóm có bằng chứng giữ dạng nguồn gồm cả bản ghi có nhãn hiển thị riêng, không đồng nghĩa không hiển thị.",
+    "explicit_test_markers_in_pending": 351
   },
   "qa": {
     "files": 14,
@@ -196,7 +197,8 @@
     "source_form_decisions": "context/V0275_SOURCE_FORM_DECISIONS.json",
     "runtime_checklist": "context/V0275_RUNTIME_CHECKLIST.tsv",
     "previous_progress": "context/PROGRESS_SOURCE_ONLY_20261224.json",
-    "dynamic_examples": "context/V0275_DYNAMIC_DISPLAY_EXAMPLES.json"
+    "dynamic_examples": "context/V0275_DYNAMIC_DISPLAY_EXAMPLES.json",
+    "residual_context": "context/V0275_RESIDUAL_CONTEXT_REVIEW.json"
   },
   "note": "Số liệu là khóa JSON, không phải số câu thoại hoặc tỷ lệ hiển thị trong game. Bản ghi cũ ngày 24/12 được lưu riêng để bảo toàn lịch sử, không dùng làm số liệu hiện tại.",
   "dynamic_display_examples": {
@@ -207,5 +209,9 @@
     "pending": 4,
     "source_template_candidates": 38,
     "not_runtime_coverage": true
+  },
+  "runtime_checklist": {
+    "pending": 54,
+    "passed": 0
   }
 }

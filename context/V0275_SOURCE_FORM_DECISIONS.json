@@ -1,26 +1,27 @@
 {
   "schema": 1,
-  "base": "2b3af880c77f070f2ccf04a83a6e908b077df0ab",
+  "base": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
   "note": "Các quyết định giữ nguyên ở đây dựa vào hình thức literal cụ thể hoặc đối chiếu POT; không đồng nghĩa các khóa không hiển thị. Các khóa còn lại chưa được quyết định, vẫn cần rà soát. Ordinal 1-based theo thứ tự khóa gốc, đối chiếu nguồn pin và V0275_REMAINING_AUDIT.json.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
     "format_or_unit_literal": 298,
     "shader_source": 136,
-    "source_reference_or_code": 216,
-    "regex_pattern": 57,
+    "source_reference_or_code": 222,
+    "regex_pattern": 72,
+    "literal_identifier_format": 249,
     "proper_name_or_credit_title": 132,
     "structured_record_keep_and_localize_labels": 75,
-    "literal_identifier_format": 212,
+    "literal_technical_name": 36,
+    "recognized_personal_name": 257,
     "standalone_runtime_variable": 10,
     "verified_place_name": 1,
-    "literal_technical_name": 14,
     "file_or_resource_reference": 62,
     "designation": 1,
     "accepted_loanword": 1
   },
-  "total": 1561,
-  "remaining_pending": 4229,
+  "total": 1898,
+  "remaining_pending": 3869,
   "row_fields": [
     "path",
     "ordinal",
@@ -567,6 +568,12 @@
       217,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/02_UI.json",
+      218,
+      "literal_identifier_format",
+      "Constructor/vector hoặc mẫu ghi dữ liệu định dạng số ký hiệu; giữ nguyên."
     ],
     [
       "Translated/02_UI.json",
@@ -1788,6 +1795,12 @@
     ],
     [
       "Translated/02_UI.json",
+      867,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
+    ],
+    [
+      "Translated/02_UI.json",
       871,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -1797,6 +1810,12 @@
       875,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      884,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
     ],
     [
       "Translated/02_UI.json",
@@ -1872,6 +1891,12 @@
     ],
     [
       "Translated/02_UI.json",
+      950,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       958,
       "keep_source_form_pot",
       "named"
@@ -1902,6 +1927,12 @@
     ],
     [
       "Translated/02_UI.json",
+      986,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       994,
       "keep_source_form_pot",
       "keyboard"
@@ -1911,6 +1942,18 @@
       996,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1005,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1025,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -1929,6 +1972,12 @@
       1047,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1051,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -1953,6 +2002,12 @@
       1060,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1065,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2040,6 +2095,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1121,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1133,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -2091,6 +2152,24 @@
       1201,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/02_UI.json",
+      1202,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1203,
+      "literal_identifier_format",
+      "Constructor/vector hoặc mẫu ghi dữ liệu định dạng số ký hiệu; giữ nguyên."
+    ],
+    [
+      "Translated/02_UI.json",
+      1204,
+      "literal_identifier_format",
+      "Constructor/vector hoặc mẫu ghi dữ liệu định dạng số ký hiệu; giữ nguyên."
     ],
     [
       "Translated/02_UI.json",
@@ -2172,6 +2251,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1274,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1275,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -2190,6 +2275,24 @@
     ],
     [
       "Translated/02_UI.json",
+      1278,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1279,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1280,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1300,
       "keep_source_form_pot",
       "named"
@@ -2199,6 +2302,12 @@
       1302,
       "keep_source_form_pot",
       "keyboard"
+    ],
+    [
+      "Translated/02_UI.json",
+      1307,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2238,9 +2347,27 @@
     ],
     [
       "Translated/02_UI.json",
+      1366,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1382,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1384,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1387,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2400,9 +2527,21 @@
     ],
     [
       "Translated/02_UI.json",
+      1490,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1492,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1517,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2445,6 +2584,18 @@
       1570,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1573,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1594,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
     ],
     [
       "Translated/02_UI.json",
@@ -2502,9 +2653,33 @@
     ],
     [
       "Translated/02_UI.json",
+      1633,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1635,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/02_UI.json",
+      1637,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1638,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1644,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2580,6 +2755,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1670,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1672,
       "keep_source_form_pot",
       "named"
@@ -2589,6 +2770,12 @@
       1673,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1677,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2622,6 +2809,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1726,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1754,
       "keep_source_form_pot",
       "named"
@@ -2631,6 +2824,12 @@
       1770,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1771,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2652,6 +2851,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1838,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1839,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -2667,6 +2872,12 @@
       1841,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1842,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2688,9 +2899,21 @@
     ],
     [
       "Translated/02_UI.json",
+      1849,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1850,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1851,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2742,6 +2965,18 @@
     ],
     [
       "Translated/02_UI.json",
+      1870,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      1877,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1880,
       "keep_source_form_pot",
       "named"
@@ -2772,15 +3007,39 @@
     ],
     [
       "Translated/02_UI.json",
+      1891,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1892,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
     ],
     [
       "Translated/02_UI.json",
+      1893,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       1894,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1895,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
+    ],
+    [
+      "Translated/02_UI.json",
+      1896,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2799,6 +3058,12 @@
       1905,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1930,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2862,6 +3127,18 @@
     ],
     [
       "Translated/02_UI.json",
+      2003,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2006,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2018,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -2922,9 +3199,33 @@
     ],
     [
       "Translated/02_UI.json",
+      2074,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2083,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
+    ],
+    [
+      "Translated/02_UI.json",
       2091,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      2092,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2093,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2934,9 +3235,27 @@
     ],
     [
       "Translated/02_UI.json",
+      2106,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2111,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2112,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2144,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2949,6 +3268,12 @@
       2146,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2147,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -2988,6 +3313,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2278,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2279,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -2997,6 +3328,12 @@
       2280,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2326,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3018,9 +3355,21 @@
     ],
     [
       "Translated/02_UI.json",
+      2368,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2380,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      2381,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3057,6 +3406,12 @@
       2435,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2437,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3144,6 +3499,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2502,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2503,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3162,6 +3523,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2530,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2553,
       "keep_source_form_pot",
       "named"
@@ -3177,6 +3544,12 @@
       2556,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2573,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3201,6 +3574,24 @@
       2600,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      2611,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2615,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2617,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3237,6 +3628,18 @@
       2650,
       "source_reference_or_code",
       "Tham chiếu tệp script/shader, khai báo biến/hàm hoặc tên thành viên nguyên văn."
+    ],
+    [
+      "Translated/02_UI.json",
+      2672,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      2679,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
     ],
     [
       "Translated/02_UI.json",
@@ -3378,6 +3781,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2729,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2732,
       "keep_source_form_pot",
       "keyboard"
@@ -3408,6 +3817,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2757,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       2786,
       "source_reference_or_code",
       "Tham chiếu tệp script/shader, khai báo biến/hàm hoặc tên thành viên nguyên văn."
@@ -3435,6 +3850,12 @@
       2790,
       "source_reference_or_code",
       "Tham chiếu tệp script/shader, khai báo biến/hàm hoặc tên thành viên nguyên văn."
+    ],
+    [
+      "Translated/02_UI.json",
+      2794,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3720,6 +4141,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2931,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
+    ],
+    [
+      "Translated/02_UI.json",
       2932,
       "keep_source_form_pot",
       "keyboard"
@@ -3741,6 +4168,12 @@
       2949,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      2961,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3780,6 +4213,18 @@
     ],
     [
       "Translated/02_UI.json",
+      3358,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      3362,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       3380,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3816,6 +4261,12 @@
     ],
     [
       "Translated/02_UI.json",
+      3424,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       3442,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3825,6 +4276,18 @@
       3450,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      3478,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      3480,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
     ],
     [
       "Translated/02_UI.json",
@@ -3840,9 +4303,33 @@
     ],
     [
       "Translated/02_UI.json",
+      3486,
+      "literal_identifier_format",
+      "Constructor/vector hoặc mẫu ghi dữ liệu định dạng số ký hiệu; giữ nguyên."
+    ],
+    [
+      "Translated/02_UI.json",
+      3487,
+      "literal_identifier_format",
+      "Constructor/vector hoặc mẫu ghi dữ liệu định dạng số ký hiệu; giữ nguyên."
+    ],
+    [
+      "Translated/02_UI.json",
       3495,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      3499,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      3504,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3873,6 +4360,12 @@
       3511,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      3521,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
     ],
     [
       "Translated/02_UI.json",
@@ -3972,6 +4465,12 @@
     ],
     [
       "Translated/02_UI.json",
+      3667,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
       3668,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3981,6 +4480,30 @@
       3671,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      3672,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      3673,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      3674,
+      "recognized_personal_name",
+      "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
+    ],
+    [
+      "Translated/02_UI.json",
+      3676,
+      "literal_technical_name",
+      "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
     ],
     [
       "Translated/02_UI.json",
@@ -5418,6 +5941,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      2587,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2605,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2609,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2610,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -5448,15 +5989,87 @@
     ],
     [
       "Translated/04_Extra.json",
+      2668,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2669,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2670,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2672,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2740,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2741,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2767,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2769,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2775,
       "regex_pattern",
       "Mẫu tìm kiếm có nhóm, lớp ký tự hoặc escape cú pháp."
     ],
     [
       "Translated/04_Extra.json",
+      2781,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
       2782,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2783,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2805,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2807,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5469,6 +6082,48 @@
       2891,
       "literal_technical_name",
       "Tên công nghệ/định dạng, header giao thức, đường dẫn hoặc tên phím nguyên văn."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2928,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3009,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3010,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3016,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3100,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3114,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3116,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6288,6 +6943,48 @@
     ],
     [
       "Translated/04_Extra.json",
+      3399,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3483,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3516,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3523,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3537,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3644,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3653,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
       3659,
       "literal_technical_name",
       "Tên công nghệ/định dạng, header giao thức, đường dẫn hoặc tên phím nguyên văn."
@@ -6324,6 +7021,36 @@
     ],
     [
       "Translated/04_Extra.json",
+      3809,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3810,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3812,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3813,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3814,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       3851,
       "keep_source_form_pot",
       "named"
@@ -6342,9 +7069,129 @@
     ],
     [
       "Translated/04_Extra.json",
+      3879,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3908,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       3918,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3949,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3990,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4091,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4095,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4098,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4099,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4139,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4140,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4146,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4147,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4182,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4285,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4286,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4317,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4325,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4373,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4403,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4464,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
     ],
     [
       "Translated/04_Extra.json",
@@ -6360,15 +7207,75 @@
     ],
     [
       "Translated/04_Extra.json",
+      4472,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4473,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4484,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4487,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4488,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4519,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       4527,
       "file_or_resource_reference",
       "scheme or complete extension"
     ],
     [
       "Translated/04_Extra.json",
+      4528,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4567,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       4580,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      4586,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4587,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6408,6 +7315,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      4626,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4631,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4632,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       4841,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
@@ -6432,6 +7357,84 @@
     ],
     [
       "Translated/04_Extra.json",
+      5094,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5095,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5167,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5168,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5263,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5434,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5435,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5436,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5439,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5441,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5443,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5466,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5468,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5469,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -6450,9 +7453,51 @@
     ],
     [
       "Translated/04_Extra.json",
+      5478,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5479,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5480,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5488,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5497,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5498,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      5521,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5522,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6465,6 +7510,42 @@
       5530,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5531,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5534,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5539,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5540,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5561,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5567,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6510,6 +7591,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      5611,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5612,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5635,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5636,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
@@ -6519,6 +7618,12 @@
       5637,
       "literal_technical_name",
       "Tên công nghệ/định dạng, header giao thức, đường dẫn hoặc tên phím nguyên văn."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5664,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
     ],
     [
       "Translated/04_Extra.json",
@@ -6552,9 +7657,99 @@
     ],
     [
       "Translated/04_Extra.json",
+      5732,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5735,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5744,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
       5762,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      5773,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5774,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5788,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5796,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5802,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5822,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5829,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5871,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5875,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5883,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5884,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5885,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6582,6 +7777,114 @@
     ],
     [
       "Translated/04_Extra.json",
+      5950,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5951,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5977,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5984,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5986,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6042,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6044,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6046,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6574,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6835,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6842,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6903,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6904,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6905,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7064,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7066,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7067,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7138,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7139,
       "keep_source_form_pot",
       "named"
@@ -6600,15 +7903,51 @@
     ],
     [
       "Translated/04_Extra.json",
+      7176,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7203,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7204,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7212,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7222,
       "file_or_resource_reference",
       "scheme or complete extension"
     ],
     [
       "Translated/04_Extra.json",
+      7234,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7276,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7293,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6726,9 +8065,27 @@
     ],
     [
       "Translated/04_Extra.json",
+      7383,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7384,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7388,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7395,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6741,6 +8098,24 @@
       7414,
       "regex_pattern",
       "Mẫu tìm kiếm có nhóm, lớp ký tự hoặc escape cú pháp."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7420,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7421,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7424,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6765,6 +8140,24 @@
       7592,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7633,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7634,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7651,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7674,9 +9067,57 @@
     ],
     [
       "Translated/04_Extra.json",
+      7865,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7866,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7867,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7868,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7873,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7889,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7900,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7983,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8002,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7689,6 +9130,36 @@
       8065,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      8089,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8130,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8134,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8177,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8178,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7734,6 +9205,30 @@
     ],
     [
       "Translated/04_Extra.json",
+      8315,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8317,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8336,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8337,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       8394,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -7743,6 +9238,12 @@
       8395,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      8405,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7770,6 +9271,18 @@
     ],
     [
       "Translated/04_Extra.json",
+      8463,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8464,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       8467,
       "keep_source_form_pot",
       "named"
@@ -7788,15 +9301,39 @@
     ],
     [
       "Translated/04_Extra.json",
+      8521,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       8528,
       "keep_source_form_pot",
       "named"
     ],
     [
       "Translated/04_Extra.json",
+      9734,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       9864,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      9911,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      9928,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7881,6 +9418,36 @@
       10016,
       "source_reference_or_code",
       "Tên thành viên lớp hoặc lệnh tham chiếu tệp mã nguồn; giữ nguyên thay vì sửa cú pháp."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10078,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10127,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10133,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10140,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10142,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7974,6 +9541,42 @@
     ],
     [
       "Translated/04_Extra.json",
+      10217,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10218,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10220,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10222,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10223,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10224,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       10232,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
@@ -8010,15 +9613,117 @@
     ],
     [
       "Translated/04_Extra.json",
+      10260,
+      "literal_technical_name",
+      "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10262,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10264,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10282,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       10287,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
     ],
     [
       "Translated/04_Extra.json",
+      10289,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       10362,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      10538,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10542,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10544,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10547,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10580,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10582,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10584,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10585,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10586,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10587,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10591,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10604,
+      "recognized_personal_name",
+      "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -8055,6 +9760,18 @@
       15,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      16,
+      "source_reference_or_code",
+      "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
+    ],
+    [
+      "Translated/05_Review.json",
+      17,
+      "source_reference_or_code",
+      "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
     ],
     [
       "Translated/05_Review.json",
@@ -8145,6 +9862,12 @@
       32,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/05_Review.json",
+      33,
+      "source_reference_or_code",
+      "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
     ],
     [
       "Translated/05_Review.json",
@@ -8574,6 +10297,36 @@
     ],
     [
       "Translated/05_Review.json",
+      106,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      107,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      108,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      109,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      111,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
       114,
       "keep_source_form_pot",
       "format"
@@ -8583,6 +10336,18 @@
       115,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/05_Review.json",
+      120,
+      "source_reference_or_code",
+      "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
+    ],
+    [
+      "Translated/05_Review.json",
+      121,
+      "source_reference_or_code",
+      "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
     ],
     [
       "Translated/05_Review.json",
@@ -8754,6 +10519,12 @@
     ],
     [
       "Translated/05_Review.json",
+      157,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
       164,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -8787,6 +10558,18 @@
       169,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      173,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      174,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
     ],
     [
       "Translated/05_Review.json",
@@ -8832,6 +10615,30 @@
     ],
     [
       "Translated/05_Review.json",
+      845,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      2753,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      2854,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      2923,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
       3341,
       "keep_source_form_pot",
       "format"
@@ -8841,6 +10648,12 @@
       3342,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/05_Review.json",
+      3508,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
     ],
     [
       "Translated/05_Review.json",
@@ -8886,6 +10699,18 @@
     ],
     [
       "Translated/05_Review.json",
+      3758,
+      "source_reference_or_code",
+      "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3764,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
       3844,
       "keep_source_form_pot",
       "code"
@@ -8895,6 +10720,54 @@
       3846,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      3851,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3892,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      3897,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3898,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3899,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3900,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3901,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3907,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
     ],
     [
       "Translated/05_Review.json",
@@ -8934,6 +10807,36 @@
     ],
     [
       "Translated/05_Review.json",
+      4177,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4178,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4179,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4180,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4182,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
       4242,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -8952,6 +10855,12 @@
     ],
     [
       "Translated/05_Review.json",
+      4386,
+      "regex_pattern",
+      "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
       4530,
       "keep_source_form_pot",
       "code"
@@ -8964,6 +10873,12 @@
     ],
     [
       "Translated/05_Review.json",
+      4684,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
       4761,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -8973,6 +10888,12 @@
       4762,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      4921,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
     ],
     [
       "Translated/05_Review.json",
@@ -9012,9 +10933,99 @@
     ],
     [
       "Translated/05_Review.json",
+      5337,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5338,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5339,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5340,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5341,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5342,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5443,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5444,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5445,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5446,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5447,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5448,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
       5465,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5636,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5637,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5638,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
     ],
     [
       "Translated/05_Review.json",
@@ -9027,6 +11038,18 @@
       5749,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      5757,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5758,
+      "literal_identifier_format",
+      "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
     ],
     [
       "Translated/05_Review.json",
