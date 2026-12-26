@@ -252,3 +252,5 @@ Lô 121 (27/12 VN): Chuẩn hóa người chơi AI, hướng chủ yếu, hộp 
 Lô 122 (27/12 VN): Rà 360/634 chuỗi 60–99 ký tự, sửa nhãn hộp tiếp đạn, mức tăng đợt, hướng dẫn phím F4 và trạng thái HELD của AI bằng ứng viên ngữ cảnh riêng. Danh mục context/batches/V0275_122.json.
 
 Lô 123 (27/12 VN): Hoàn tất rà 634 chuỗi 60–99 ký tự: sửa lỗi hướng nhìn của DEFILADE LENS, lựu đạn khói thay cho 'ống khói', màu HUD, giải thích cấp bậc và nhãn khai hỏa. Danh mục context/batches/V0275_123.json.
+
+Lô 124 (27/12 VN): Sửa CLEAR BUILDING thành QUÉT ĐỊCH TRONG NHÀ và đồng bộ Cẩm nang; mở rộng checklist kiểm tra chữ trên HUD lên 54 mục, tất cả PENDING. Danh mục context/batches/V0275_124.json.
