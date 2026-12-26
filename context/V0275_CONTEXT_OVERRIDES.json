@@ -1270,6 +1270,66 @@
         }
       ],
       "notes": "Missing user key, exact weather callsite, draft supplement."
+    },
+    {
+      "english": "AIRBORNE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 768,
+          "vi": "ĐỔ BỘ ĐƯỜNG KHÔNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:39 scripts/ui/aar_general.gd:217"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/units/drone_operator.gd:214"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui:scripts/units/drone_operator.gd",
+          "vi": "ĐÃ CẤT CÁNH",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT general_mind/aar_general là lực lượng đổ bộ đường không; drone_operator là trạng thái hiển thị FPV AIRBORNE trong mẫu render, không phải lính dù. Không sửa logic hoặc điều khiển."
+    },
+    {
+      "english": "TRAIN IN",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3409,
+          "vi": "TÀU ĐẾN SAU"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_delivery.gd:232 scripts/ui/campaign_delivery.gd:369 scripts/ui/campaign_delivery.gd:438"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:dynamic morale_delta",
+          "vi": "TÀU ĐÃ ĐẾN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Chỉ khi event sĩ khí như TRAIN IN +2, không dùng cho thời gian đếm ngược tàu tới. Xem dynamic sample evidence."
     }
   ]
 }
