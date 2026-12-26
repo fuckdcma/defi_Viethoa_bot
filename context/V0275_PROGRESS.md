@@ -140,3 +140,5 @@ Lô 65 (27/12 VN): Thêm 24 trạng thái/chuỗi hiển thị chẩn đoán Ext
 Lô 66 (27/12 VN): Chốt đợt: 24.020/30.022 khóa có giá trị (80,01%), 23.999 khác nguồn, 21 giữ nguyên, 6.002 trống. Từ đầu đợt +885 giá trị nguồn chính, 116 hiệu đính, 625 bản nháp ngoài nguồn chính, 113 câu nguyên văn ghép từ mảnh đã dịch không tính là mới. Đọc lại 14/14 đích và 14/14 nguồn pin; raw key và thứ tự đúng, 0 lỗi placeholder/tag/newline/edge/NFC, 117 cờ số cũ (giảm 1, không thêm mới). Không test trong game. Danh mục context/batches/V0275_066.json.
 
 Lô 67 (27/12 VN): Đính chính số hiệu đính từ ledger từng lô: 116 (59 ở lô 53 + 57 ở lô 60), không phải 176. Số khóa đã điền 24.020, 6.002 trống, 625 nháp riêng không đổi. Danh mục context/batches/V0275_067.json.
+
+Lô 68 (27/12 VN): Đối chiếu 104 câu/nhãn có bản Việt khác nhau giữa nguồn cũ và delta v0.1.275 theo dòng exact; chuẩn hóa 23 khóa dài UI (101+ dòng sửa), gồm ARMY FULL, NO MEN, TỰ DO, VỪA/TRUNG BÌNH, CÔNG SỰ PHÒNG THỦ, TẠO BẢN ĐỒ và cách gọi quân số. Không cộng khóa mới; giữ 24.020/30.022. QA token/tag/newline đạt; 7 cờ số địa phương cũ giữ nguyên, chỉnh thứ tự số ở hai khóa theo nguồn. Danh mục context/batches/V0275_068.json.
