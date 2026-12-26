@@ -250,3 +250,5 @@ Lô 120 (27/12 VN): Hoàn tất lượt rà 476 chuỗi Game/UI/Missions dài 10
 Lô 121 (27/12 VN): Chuẩn hóa người chơi AI, hướng chủ yếu, hộp tiếp đạn và nhãn hiệu năng; thêm 9 ứng viên ngữ cảnh riêng cho COMMAND/HOLD/FREE/WATCH/LIGHT/EVERYTHING/SQUADS/COVER, không sửa bộ nạp. Danh mục context/batches/V0275_121.json.
 
 Lô 122 (27/12 VN): Rà 360/634 chuỗi 60–99 ký tự, sửa nhãn hộp tiếp đạn, mức tăng đợt, hướng dẫn phím F4 và trạng thái HELD của AI bằng ứng viên ngữ cảnh riêng. Danh mục context/batches/V0275_122.json.
+
+Lô 123 (27/12 VN): Hoàn tất rà 634 chuỗi 60–99 ký tự: sửa lỗi hướng nhìn của DEFILADE LENS, lựu đạn khói thay cho 'ống khói', màu HUD, giải thích cấp bậc và nhãn khai hỏa. Danh mục context/batches/V0275_123.json.
