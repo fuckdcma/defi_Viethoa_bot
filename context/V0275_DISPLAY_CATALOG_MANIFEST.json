@@ -7,53 +7,53 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "5345a69793d72b497a8e44cad1dccd282013c757",
-    "note": "Cập nhật lô 83 gồm 3 hiệu đính STRIP, OUT và tên GHOST; GHOST giữ nguyên vì danh xưng/nickname."
+    "project_main": "62f1638bd6fbe609cb1042903116f4200f3d7989",
+    "note": "Cập nhật lô 84: hiệu đính AAR và 1 mẫu tường thuật thăng quân hàm."
   },
   "coverage": {
     "radio_supplement": 479,
-    "direct": 10069,
+    "direct": 10070,
     "line_variant": 1226,
     "ui_supplement": 146,
     "direct_preserve": 357,
-    "direct_pending": 19,
+    "direct_pending": 18,
     "supplement_preserve": 14,
     "joined_variant": 113,
     "variant_preserve": 3,
     "joined_pending": 2,
     "variant_pending": 8,
-    "populated": 12033,
-    "changed_from_english": 12024,
+    "populated": 12034,
+    "changed_from_english": 12025,
     "identical_value": 9,
     "preserve_original_without_value": 374,
-    "unresolved": 29,
+    "unresolved": 28,
     "duplicate_value_conflicts": 0
   },
   "parts": [
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 270684
+      "characters": 270687
     },
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3287,
-      "characters": 270084
+      "characters": 270095
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 270150
+      "characters": 270145
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 272907
+      "characters": 272926
     },
     {
       "path": "context/display_catalog/part_05.json",
-      "keys": 111,
-      "characters": 12219
+      "keys": 112,
+      "characters": 12259
     }
   ],
   "context": "context/V0275_CONTEXT_OVERRIDES.json",
@@ -71,25 +71,6 @@
     "numeric_note": "60 existing primary source flags, 19 aligned line variants and 5 joined variants (locale/spelled/zero), 12 date strings localized DEC to THÁNG 12. Runtime not tested."
   },
   "unresolved": [
-    {
-      "key": " %s %s %s for it.",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/01_Game.json",
-          66
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "Assets/lang/zh_CN.json"
-          ]
-        }
-      ],
-      "evidence": "ambiguous"
-    },
     {
       "key": "%s: %s of %s, %s.%s",
       "type": "direct_pending",
