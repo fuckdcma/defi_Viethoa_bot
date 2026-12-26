@@ -160,3 +160,5 @@ Lô 75 (27/12 VN): 44 dòng nhật ký trạng thái, hiển thị và đồng b
 Lô 76 (27/12 VN): 1 nhãn %d OFF theo mẫu hiệu năng; giữ SPEARHEAD (tên AI), TX/AR (nhãn viết tắt chưa đủ ngữ cảnh mở rộng). Danh mục hiển thị cập nhật 12.023 bản Việt khác nguồn, 382 giữ nguyên và 31 mục chờ; chưa thử runtime Danh mục context/batches/V0275_076.json.
 
 Lô 77 (27/12 VN): Đồng bộ tiêu đề Cẩm nang 'rifle squad' và 'supply lorry' với nhãn TIỂU ĐỘI BỘ BINH và XE TẢI TIẾP TẾ; 2 bản hiệu đính, các số thập phân giữ nguyên cách viết Việt Danh mục context/batches/V0275_077.json.
+
+Lô 78 (27/12 VN): 15 chuỗi trạng thái/miêu tả gameplay bổ sung; đối chiếu 35 nhãn HUD/Cẩm nang, trong đó hai ứng viên ảnh .277 không có key exact POT .275; thêm checklist kiểm runtime, không tuyên bố đã thử game Danh mục context/batches/V0275_078.json.
