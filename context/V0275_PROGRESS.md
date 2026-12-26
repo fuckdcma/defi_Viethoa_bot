@@ -142,3 +142,5 @@ Lô 66 (27/12 VN): Chốt đợt: 24.020/30.022 khóa có giá trị (80,01%), 2
 Lô 67 (27/12 VN): Đính chính số hiệu đính từ ledger từng lô: 116 (59 ở lô 53 + 57 ở lô 60), không phải 176. Số khóa đã điền 24.020, 6.002 trống, 625 nháp riêng không đổi. Danh mục context/batches/V0275_067.json.
 
 Lô 68 (27/12 VN): Đối chiếu 104 câu/nhãn có bản Việt khác nhau giữa nguồn cũ và delta v0.1.275 theo dòng exact; chuẩn hóa 23 khóa dài UI (101+ dòng sửa), gồm ARMY FULL, NO MEN, TỰ DO, VỪA/TRUNG BÌNH, CÔNG SỰ PHÒNG THỦ, TẠO BẢN ĐỒ và cách gọi quân số. Không cộng khóa mới; giữ 24.020/30.022. QA token/tag/newline đạt; 7 cờ số địa phương cũ giữ nguyên, chỉnh thứ tự số ở hai khóa theo nguồn. Danh mục context/batches/V0275_068.json.
+
+Lô 69 (27/12 VN): Đối chiếu 30 key đa nghĩa theo msgctxt của POT và callsite, đề xuất 51 override theo vị trí vẽ riêng trong tệp dữ liệu (chưa biết importer của anh có hỗ trợ). Sửa WHEEL=CUỘN CHUỘT theo 7 mục hướng dẫn, COMMS=HÀO GIAO THÔNG, HOME=Ở CĂN CỨ theo dossier; UNDER=THẤP là nhãn game. +1, 3 hiệu đính; tổng 24.021/30.022. Không sửa loader hoặc game, chưa thử runtime. Danh mục context/batches/V0275_069.json.

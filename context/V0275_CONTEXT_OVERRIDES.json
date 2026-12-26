@@ -1,0 +1,1275 @@
+{
+  "source": "https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/data/defilade.pot",
+  "build": "v0.1.275",
+  "warning": "Data-only candidate for context-aware render-time translation. The user's current flat JSON import path is not known; no loader or executable has been changed, no runtime test. Additional contexts not registered in POT are proposed evidence targets, not importable by assumption. Keep semantic/technical distinctions.",
+  "rows": [
+    {
+      "english": "LEFT",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2978,
+          "vi": "TRÁI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/assault_play.gd:4293 scripts/ai/squad_talk.gd:1085",
+            "scripts/ai/squad_talk.gd:1099 scripts/core/hotkey_book.gd:179",
+            "scripts/ui/hotkey_board.gd:28 scripts/ui/royale_hud.gd:991",
+            "scripts/weapons/scope_view.gd:891"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:28"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1329"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/language.gd",
+          "refs": [
+            "scripts/ui/language.gd:215"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "←",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "←",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/language.gd",
+          "vi": "CÒN LẠI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "language.gd:215 joins count and status LEFT/LOST/SQUAD(S); no direction in that grammar. Keyboard labels distinguished."
+    },
+    {
+      "english": "RIGHT",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4261,
+          "vi": "PHẢI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/assault_play.gd:4293 scripts/ai/squad_talk.gd:1085",
+            "scripts/ai/squad_talk.gd:1099 scripts/core/hotkey_book.gd:180",
+            "scripts/ui/hotkey_board.gd:28 scripts/weapons/scope_view.gd:891"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:28"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1329"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "→",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "→",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "THAW",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5029,
+          "vi": "TAN BĂNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:37"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_top_bar.gd",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "THAW",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/campaign_top_bar.gd",
+          "vi": "TAN BĂNG",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "campaign_hq roster callsign and campaign weather are different."
+    },
+    {
+      "english": "DOWN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1646,
+          "vi": "XUỐNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/soldier_brain.gd:20292 scripts/ui/campaign_unit_card.gd:428",
+            "scripts/ui/dossier.gd:2344 scripts/ui/hotkey_board.gd:27",
+            "scripts/ui/hover_plate.gd:477 scripts/ui/hull_readout.gd:853",
+            "scripts/ui/level_tab.gd:483"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1329"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "↓",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "↓",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ai/soldier_brain.gd",
+          "vi": "GỤC",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/campaign_unit_card.gd",
+          "vi": "GỤC",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/dossier.gd",
+          "vi": "GỤC",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hover_plate.gd",
+          "vi": "GỤC",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hull_readout.gd",
+          "vi": "GỤC",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/level_tab.gd",
+          "vi": "XUỐNG",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Soldier/vehicle statistics or casualty state vs direction/floor navigation; additional proposed callsites have not been registered in external POT splitter."
+    },
+    {
+      "english": "WHEEL",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6150,
+          "vi": "CUỘN CHUỘT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:139 scripts/core/hotkey_book.gd:241",
+            "scripts/ui/ui_guide.gd:1082 scripts/ui/ui_guide_words.gd:128",
+            "scripts/ui/ui_guide_words.gd:164 scripts/ui/ui_guide_words.gd:166",
+            "scripts/ui/ui_guide_words.gd:306 scripts/ui/ui_guide_words.gd:494",
+            "scripts/ui/ui_guide_words.gd:519 scripts/ui/ui_guide_words.gd:54"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:225"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "VÒNG LỆNH",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/core/hotkey_book.gd",
+          "vi": "VÒNG LỆNH",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "ui_guide_words:54/128/164/166/306/494/519 all use scrolling; hotkey_book:139 describes holding COMMAND WHEEL key, so preserve separate command meaning."
+    },
+    {
+      "english": "FORWARD",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2080,
+          "vi": "PHÍA TRƯỚC"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:177 scripts/ui/campaign_prisoners_panel.gd:395",
+            "scripts/ui/campaign_prisoners_panel.gd:403",
+            "scripts/ui/campaign_prisoners_panel.gd:50",
+            "scripts/ui/campaign_prisoners_panel.gd:563",
+            "scripts/ui/campaign_prisoners_panel.gd:612",
+            "scripts/ui/campaign_prisoners_panel.gd:625",
+            "scripts/ui/campaign_prisoners_panel.gd:646",
+            "scripts/ui/campaign_prisoners_panel.gd:647",
+            "scripts/ui/campaign_top_bar.gd:233 scripts/ui/campaign_top_bar.gd:617"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:225"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1307"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "TIẾN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "TIẾN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "BACK",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4,
+          "vi": "QUAY LẠI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:178 scripts/mission/mission_menu.gd:131",
+            "scripts/ui/after_action.gd:634 scripts/ui/build_ring.gd:917",
+            "scripts/ui/campaign_page.gd:358 scripts/ui/map_gen_page.gd:161",
+            "scripts/ui/royale_page.gd:693 scripts/ui/royale_page.gd:694",
+            "scripts/ui/soon_page.gd:70 scripts/ui/survival_page.gd:81"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:225"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1307"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:213 scripts/ui/clip_share_panel.gd:281",
+            "scripts/ui/clip_share_panel.gd:382 scripts/ui/credits_page.gd:68",
+            "scripts/ui/defend_page.gd:135 scripts/ui/front_defend_page.gd:136",
+            "scripts/ui/hunt_page.gd:129 scripts/ui/lobby_page.gd:525",
+            "scripts/ui/replays_page.gd:62 scripts/ui/saved_games_page.gd:188",
+            "scripts/ui/seats_page.gd:259 scripts/ui/sim_lab_chooser.gd:100",
+            "scripts/ui/tester_menu.gd:1135 scripts/ui/tester_menu.gd:1157",
+            "scripts/ui/tester_menu.gd:1353 scripts/ui/tester_menu.gd:1456",
+            "scripts/ui/tester_menu.gd:1594 scripts/ui/tester_menu.gd:1604",
+            "scripts/ui/tester_menu.gd:1635 scripts/ui/tester_menu.gd:1662",
+            "scripts/ui/wiki/wiki_page.gd:681 scripts/ui/workshop_page.gd:313"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "LÙI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "LÙI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "TAKE OFF",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4919,
+          "vi": "CẤT CÁNH"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:209"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:225"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "CẤT CÁNH",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "LOADING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3027,
+          "vi": "ĐANG TẢI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_map_pick.gd:164 scripts/vehicles/hull_aim.gd:36"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hull_aim_tool.gd",
+          "refs": [
+            "scripts/ui/hull_aim_tool.gd:243"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hull_aim_tool.gd",
+          "vi": "ĐANG NẠP ĐẠN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "FIRE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1988,
+          "vi": "KHAI HỎA"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/first_battle_acts.gd:2271",
+            "scripts/ui/campaign_map_guns.gd:458 scripts/ui/sandbox_mind.gd:1368",
+            "scripts/ui/tos_fire_plan.gd:162 scripts/ui/trench_bar.gd:42",
+            "scripts/ui/ui_guide_sandbox.gd:155 scripts/ui/ui_guide_words.gd:121",
+            "scripts/ui/ui_guide_words.gd:151"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/trench_bar.gd",
+          "refs": [
+            "scripts/ui/trench_bar.gd:42"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:106"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/trench_bar.gd",
+          "vi": "HÀO CHIẾN ĐẤU",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Trench bar line 42 lists FIRE/DUGOUT/PIT/SAP/COMMS, line 44 describes fighting trench. Different from fire command."
+    },
+    {
+      "english": "FREE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2111,
+          "vi": "TỰ DO"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/build_ring.gd:882 scripts/ui/build_ring.gd:900",
+            "scripts/ui/command_wheel.gd:296 scripts/ui/console_look.gd:688",
+            "scripts/ui/console_look.gd:690 scripts/ui/stance_menu.gd:74"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/command_wheel.gd",
+          "refs": [
+            "scripts/ui/command_wheel.gd:296"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:344 scripts/ui/hud.gd:470"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/command_wheel.gd",
+          "vi": "TỰ DO",
+          "matched_pot_context": true,
+          "status": "review_required"
+        }
+      ],
+      "notes": "Command wheel paired with HOLD; exact mode meaning not proven by extracted refs. Proposed neutral compact label."
+    },
+    {
+      "english": "TRAIN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5746,
+          "vi": "HUẤN LUYỆN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_base_panel.gd:684 scripts/ui/campaign_base_panel.gd:686",
+            "scripts/ui/campaign_base_panel.gd:897 scripts/ui/campaign_base_panel.gd:898",
+            "scripts/ui/campaign_top_bar.gd:372 scripts/ui/campaign_top_bar.gd:567",
+            "scripts/ui/campaign_top_bar.gd:571 scripts/ui/ui_guide_words.gd:270",
+            "scripts/ui/ui_guide_words.gd:287 scripts/ui/ui_guide_words.gd:294"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_base_panel.gd",
+          "refs": [
+            "scripts/ui/campaign_base_panel.gd:684 scripts/ui/campaign_base_panel.gd:686",
+            "scripts/ui/campaign_base_panel.gd:897 scripts/ui/campaign_base_panel.gd:898"
+          ]
+        }
+      ],
+      "overrides": [],
+      "notes": "Same file campaign_base_panel.gd references TRAIN at 684/686 near PRISONERS/LINE CUT and 897/898 near AT THE MAIN BASE. May contain rail train and training; no blind file override. Requires exact callsite or runtime."
+    },
+    {
+      "english": "TAKEN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4932,
+          "vi": "ĐÃ CHIẾM"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_diary_panel.gd:108 scripts/ui/campaign_staff.gd:355",
+            "scripts/ui/campaign_unit_card.gd:356"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_staff.gd",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:355"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/campaign_staff.gd",
+          "vi": "ĐÃ CHIẾM",
+          "matched_pot_context": true,
+          "status": "review_required"
+        }
+      ],
+      "notes": "Campaign staff statistic paired with LOST, ATTACKS and OPS; cannot distinguish territory or captured personnel from extraction alone. Keep current unless verified."
+    },
+    {
+      "english": "TOW",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5726,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_roads.gd:102 scripts/ui/ui_guide_stats.gd:124",
+            "scripts/ui/unit_stats.gd:435"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_map_roads.gd",
+          "refs": [
+            "scripts/ui/campaign_map_roads.gd:102"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "TOW",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/campaign_map_roads.gd",
+          "vi": "CỨU KÉO",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Road map towing/rescue vs model TOW missile in game stats; default proper designation and file-specific candidate."
+    },
+    {
+      "english": "LOST",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3064,
+          "vi": "ĐÃ MẤT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:355"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/language.gd",
+          "refs": [
+            "scripts/ui/language.gd:215"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_board.gd:29"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/language.gd",
+          "vi": "ĐÃ MẤT",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "HOLD",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2475,
+          "vi": "GIỮ VỊ TRÍ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:42 scripts/ui/command_wheel.gd:296",
+            "scripts/ui/sandbox_squads.gd:71 scripts/ui/squad_card.gd:442",
+            "scripts/ui/stance_menu.gd:74 scripts/ui/ui_guide_sandbox.gd:239",
+            "scripts/ui/ui_guide_sandbox.gd:275"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/command_wheel.gd",
+          "refs": [
+            "scripts/ui/command_wheel.gd:296"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/modes/sandbox_goals.gd:40"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/command_wheel.gd",
+          "vi": "GIỮ",
+          "matched_pot_context": true,
+          "status": "review_required"
+        }
+      ],
+      "notes": "Command wheel paired with FREE; whether hold fire or hold stance unresolved. proposed neutral compact label."
+    },
+    {
+      "english": "CLEAR",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1301,
+          "vi": "XÓA"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/direct_strip.gd:206",
+            "scripts/ui/direct_strip.gd:326 scripts/ui/hunt_army_view.gd:60",
+            "scripts/ui/perf_loads_page.gd:52 scripts/ui/sandbox_tray.gd:369",
+            "scripts/ui/sandbox_tray.gd:371 scripts/ui/sandbox_tray.gd:406",
+            "scripts/ui/sandbox_tray.gd:408 scripts/ui/stance_menu.gd:75",
+            "scripts/ui/ui_guide_sandbox.gd:236 scripts/ui/ui_guide_sandbox.gd:243"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_top_bar.gd",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/perf_loads_page.gd",
+          "refs": [
+            "scripts/ui/perf_loads_page.gd:52"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:197"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/campaign_top_bar.gd",
+          "vi": "QUANG ĐÃNG",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/perf_loads_page.gd",
+          "vi": "XÓA",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:Assets/Audio/radio/lines/lines.json",
+          "vi": "AN TOÀN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Top bar 244 grouped with weather THAW/SNOW/BLIZZARD/FOG/OVERCAST; perf panel near STOP/SET/ADD; radio cue generic safe/clear."
+    },
+    {
+      "english": "EMPTY",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1770,
+          "vi": "TRỐNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/dossier.gd:2572 scripts/ui/front_reserve_chip.gd:523",
+            "scripts/ui/hotkeys_page.gd:1225 scripts/ui/hull_card.gd:400",
+            "scripts/ui/hull_readout.gd:775"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1225"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/gun_panel.gd:217 scripts/ui/seats_page.gd:234",
+            "scripts/ui/seats_page.gd:97"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "CHƯA GÁN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Hotkey page 1222 PRESS A KEY and 1227 DEFAULT show empty key assignment; elsewhere empty cargo/card."
+    },
+    {
+      "english": "HOME",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1727,
+          "vi": "Ở CĂN CỨ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/dossier.gd:3307 scripts/ui/dossier.gd:3334",
+            "scripts/ui/hotkey_board.gd:27 scripts/units/veterancy.gd:606"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1329"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "HOME",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "HOME",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "dossier:3307 READY FOR THE NEXT HULL; 3333 FIGHTING/IN HULLS and 3334 FALLEN/HOME; key HOME distinct."
+    },
+    {
+      "english": "END",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1777,
+          "vi": "KẾT THÚC"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27 scripts/ui/royale_pact_panel.gd:172"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/royale_pact_panel.gd",
+          "refs": [
+            "scripts/ui/royale_pact_panel.gd:172"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/royale_pact_panel.gd",
+          "vi": "CHẤM DỨT",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "END",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "UP",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5888,
+          "vi": "LÊN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27 scripts/ui/level_tab.gd:483"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkey_board.gd",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1329"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkey_board.gd",
+          "vi": "↑",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "↑",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "SQUAD",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4689,
+          "vi": "TIỂU ĐỘI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_words.gd:47 scripts/ui/key_tips.gd:31",
+            "scripts/ui/squad_card.gd:333 scripts/ui/squad_pips.gd:401",
+            "scripts/ui/ui_guide_sandbox.gd:231 scripts/ui/ui_guide_sandbox.gd:398",
+            "scripts/ui/ui_guide_sandbox.gd:522 scripts/ui/ui_guide_words.gd:70",
+            "scripts/ui/unit_figures.gd:51"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/language.gd",
+          "refs": [
+            "scripts/ui/language.gd:215"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/language.gd",
+          "vi": "TIỂU ĐỘI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "COMMAND",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1415,
+          "vi": "LỆNH"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1021 scripts/ui/radio_chip.gd:33",
+            "scripts/ui/ui_guide_sandbox.gd:32"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/hotkeys_page.gd",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1021"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/hotkeys_page.gd",
+          "vi": "LỆNH",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "LIVE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3020,
+          "vi": "TỨC THỜI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:722 scripts/ui/perf_lab_panel.gd:39",
+            "scripts/ui/rts_radar.gd:2328 scripts/ui/sandbox_mind.gd:1456",
+            "scripts/ui/ui_guide_sandbox.gd:83"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/perf_lab_panel.gd",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:39"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/sandbox_mind.gd",
+          "refs": [
+            "scripts/ui/sandbox_mind.gd:1456"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/fob_menu.gd:353 scripts/ui/skirmish_sheet_pane.gd:108"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/perf_lab_panel.gd",
+          "vi": "TRỰC TIẾP",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script:scripts/ui/sandbox_mind.gd",
+          "vi": "TỨC THỜI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "TRỰC TIẾP",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Performance tab at 39, sandbox real-time panel at 1456; user glossary distinguishes performance current vs live viewing."
+    },
+    {
+      "english": "SQUADS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4717,
+          "vi": "TIỂU ĐỘI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/royale_hud.gd:983 scripts/ui/sandbox_mind.gd:82",
+            "scripts/ui/sandbox_tray.gd:344 scripts/ui/ui_guide_sandbox.gd:227",
+            "scripts/ui/ui_guide_sandbox.gd:47"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/language.gd",
+          "refs": [
+            "scripts/ui/language.gd:215"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/modes/royale.gd:29 scripts/ui/help_panel.gd:258",
+            "scripts/ui/wiki/wiki_words.gd:124 scripts/ui/wiki/wiki_words.gd:28"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/language.gd",
+          "vi": "TIỂU ĐỘI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "SNOW",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4641,
+          "vi": "TUYẾT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/royale_page.gd:604 scripts/ui/royale_page.gd:628"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_top_bar.gd",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/campaign_top_bar.gd",
+          "vi": "CÓ TUYẾT",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+    },
+    {
+      "english": "OVER",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3841,
+          "vi": "KẾT THÚC"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/weapons/scope_view.gd:1082"
+          ]
+        },
+        {
+          "ctx": "script:scripts/weapons/scope_view.gd",
+          "refs": [
+            "scripts/weapons/scope_view.gd:1082"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:33"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/weapons/scope_view.gd",
+          "vi": "CAO",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Scope HUD short position label distinguished from end-of-transmission or round over; no technical weapon operating advice."
+    },
+    {
+      "english": "BLIZZARD",
+      "source": [],
+      "reference": [
+        {
+          "ctx": "script:scripts/ui/campaign_top_bar.gd",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/campaign_top_bar.gd",
+          "vi": "BÃO TUYẾT",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Missing user key, exact weather callsite, draft supplement."
+    },
+    {
+      "english": "FOG",
+      "source": [],
+      "reference": [
+        {
+          "ctx": "script:scripts/ui/campaign_top_bar.gd",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/campaign_top_bar.gd",
+          "vi": "SƯƠNG MÙ",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Missing user key, exact weather callsite, draft supplement."
+    },
+    {
+      "english": "OVERCAST",
+      "source": [],
+      "reference": [
+        {
+          "ctx": "script:scripts/ui/campaign_top_bar.gd",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script:scripts/ui/campaign_top_bar.gd",
+          "vi": "NHIỀU MÂY",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Missing user key, exact weather callsite, draft supplement."
+    }
+  ]
+}
