@@ -196,3 +196,5 @@ Lô 93 (27/12 VN): 33 hiệu đính các nhãn còn lại trong nhóm short UI: 
 Lô 94 (27/12 VN): 12 hiệu đính template có biến: tù binh thương binh được trao trả vô điều kiện, trạng thái OUT bị loại, số xe bổ sung, thông số AI được điều chỉnh, độ trễ chủ phòng, độ cao chênh lệch và map tạo mới. Giữ thứ tự placeholder/số. Danh mục context/batches/V0275_094.json.
 
 Lô 95 (27/12 VN): 24 hiệu đính cụm ngắn và hội thoại: XP còn thiếu, phím đã gán, held after all là phát hiện vị trí có quân giữ, Going up là công trình đang xây, ARMS BACK là đưa tay ra sau, radial wedge là ô hình quạt, nhãn binh sĩ thay thế và mật khẩu phòng. Giữ nguyên số và biến. Danh mục context/batches/V0275_095.json.
+
+Lô 96 (27/12 VN): 23 hiệu đính ngắn: dự bị bên tiến công, BASE TAKEN -%d là căn cứ bị chiếm, KHÔI PHỤC TẤT CẢ trong bảng hiệu năng, hầm chiến đấu, hủy vị trí xây dựng, gọi viện binh. Đối chiếu cả cụm thoại cứu người bằng dây (squad_talk 543–549), không dịch nhầm thành phát bắn/lựu đạn. Danh mục context/batches/V0275_096.json.
