@@ -1,29 +1,46 @@
 {
   "schema": 1,
-  "base": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
-  "note": "Quyết định từng khóa nguồn có bằng chứng dạng nguyên văn/tên/record, không coi là không hiển thị. Cần xác minh tại nơi hiển thị nếu có bằng chứng mới. Không điền giá trị chỉ để tăng số dịch.",
+  "base": "1f78b8e7a890c483a223ed00a1c7da9d5b9666ca",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
     "format_or_unit_literal": 298,
     "shader_source": 136,
     "source_reference_or_code": 222,
+    "keep_source_form_flag_or_code": 15,
     "regex_pattern": 72,
+    "keep_source_form_structured_literal": 6,
+    "keep_source_form_literal_code": 18,
     "literal_identifier_format": 249,
+    "keep_source_form_printf_only": 15,
     "proper_name_or_credit_title": 134,
     "structured_record_keep_and_localize_labels": 75,
     "literal_technical_name": 36,
     "recognized_personal_name": 257,
+    "keep_source_form_designation": 41,
+    "keep_source_form_numbered_component": 51,
+    "keep_source_form_proper_name": 21,
+    "keep_source_form_engine_class": 15,
     "standalone_runtime_variable": 10,
+    "keep_source_form_exact_code": 34,
     "verified_place_name": 1,
     "keep_source_form_structured_record": 171,
+    "keep_source_form_log_or_template": 103,
+    "keep_source_form_alphabet": 3,
     "file_or_resource_reference": 62,
+    "keep_source_form_numbered_id": 122,
+    "keep_source_form_env_identifier": 5,
+    "keep_source_form_filename": 1,
+    "keep_source_form_format_unit": 7,
+    "keep_source_form_generated_identifier": 51,
+    "keep_source_form_script_identifier": 109,
     "keep_source_form_compound_label": 92,
     "designation": 1,
     "accepted_loanword": 1
   },
-  "total": 2163,
-  "remaining_pending": 3583,
+  "total": 2780,
+  "remaining_pending": 2908,
   "row_fields": [
     "path",
     "ordinal",
@@ -501,6 +518,24 @@
     ],
     [
       "Translated/02_UI.json",
+      126,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/02_UI.json",
+      127,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/02_UI.json",
+      128,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/02_UI.json",
       129,
       "keep_source_form_pot",
       "code"
@@ -537,6 +572,12 @@
     ],
     [
       "Translated/02_UI.json",
+      168,
+      "keep_source_form_structured_literal",
+      "Nhãn trường, mã có phân đoạn hoặc hàng tiêu đề CSV nguyên văn; chưa chứng minh là văn bản hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       172,
       "regex_pattern",
       "regex class, group, or escape marks; do not translate matching pattern"
@@ -558,6 +599,24 @@
       203,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/02_UI.json",
+      207,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/02_UI.json",
+      209,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/02_UI.json",
+      213,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
     ],
     [
       "Translated/02_UI.json",
@@ -960,6 +1019,12 @@
       381,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/02_UI.json",
+      382,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
     ],
     [
       "Translated/02_UI.json",
@@ -1965,6 +2030,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1045,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       1046,
       "keep_source_form_pot",
       "named"
@@ -2601,6 +2672,18 @@
     ],
     [
       "Translated/02_UI.json",
+      1586,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1587,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       1594,
       "literal_technical_name",
       "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
@@ -2961,6 +3044,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1867,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       1868,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3075,6 +3164,24 @@
     ],
     [
       "Translated/02_UI.json",
+      1934,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/02_UI.json",
+      1935,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/02_UI.json",
+      1936,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/02_UI.json",
       1938,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3123,6 +3230,36 @@
     ],
     [
       "Translated/02_UI.json",
+      1985,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1986,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1987,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1988,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      1989,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       1992,
       "keep_source_form_pot",
       "code"
@@ -3150,6 +3287,12 @@
       2018,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2019,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/02_UI.json",
@@ -3240,6 +3383,12 @@
       2098,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2105,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/02_UI.json",
@@ -3531,6 +3680,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2512,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       2530,
       "recognized_personal_name",
       "Tên/họ riêng được viết như chuỗi tên người; giữ chữ gốc, không suy ra không hiển thị. Không áp dụng cho từ thông thường hoặc biệt hiệu chưa rõ."
@@ -3807,6 +3962,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2735,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/02_UI.json",
       2736,
       "keep_source_form_pot",
       "keyboard"
@@ -3891,6 +4052,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2842,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       2843,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -3930,6 +4097,12 @@
       2874,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      2875,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/02_UI.json",
@@ -4149,6 +4322,12 @@
     ],
     [
       "Translated/02_UI.json",
+      2929,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       2931,
       "literal_technical_name",
       "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
@@ -4188,6 +4367,12 @@
       2981,
       "source_reference_or_code",
       "Tham chiếu tệp script/shader, khai báo biến/hàm hoặc tên thành viên nguyên văn."
+    ],
+    [
+      "Translated/02_UI.json",
+      2984,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/02_UI.json",
@@ -4284,6 +4469,12 @@
       3450,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      3472,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/02_UI.json",
@@ -4509,6 +4700,12 @@
     ],
     [
       "Translated/02_UI.json",
+      3675,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
       3676,
       "literal_technical_name",
       "Tên công nghệ đồ họa, thư viện hoặc nhà cung cấp xác định; không dịch tên riêng."
@@ -4641,6 +4838,24 @@
     ],
     [
       "Translated/03_Missions.json",
+      63,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/03_Missions.json",
+      64,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/03_Missions.json",
+      65,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/03_Missions.json",
       66,
       "keep_source_form_pot",
       "named"
@@ -4683,6 +4898,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      1,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
       2,
       "shader_source",
       "Biểu thức, kiểu dữ liệu hoặc tùy chọn shader được ghi nguyên văn."
@@ -4719,6 +4940,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      8,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
       9,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
@@ -4728,6 +4955,12 @@
       10,
       "shader_source",
       "Biểu thức, kiểu dữ liệu hoặc tùy chọn shader được ghi nguyên văn."
+    ],
+    [
+      "Translated/04_Extra.json",
+      11,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
     ],
     [
       "Translated/04_Extra.json",
@@ -5037,6 +5270,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      179,
+      "keep_source_form_printf_only",
+      "Chỉ biến printf, dấu ngăn và số; không có chữ cần dịch."
+    ],
+    [
+      "Translated/04_Extra.json",
       180,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -5058,6 +5297,48 @@
       192,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      194,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      195,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      197,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      212,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      213,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      214,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      215,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
     ],
     [
       "Translated/04_Extra.json",
@@ -5226,6 +5507,12 @@
       373,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      375,
+      "keep_source_form_structured_literal",
+      "Nhãn trường, mã có phân đoạn hoặc hàng tiêu đề CSV nguyên văn; chưa chứng minh là văn bản hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5535,6 +5822,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      507,
+      "keep_source_form_structured_literal",
+      "Nhãn trường, mã có phân đoạn hoặc hàng tiêu đề CSV nguyên văn; chưa chứng minh là văn bản hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       509,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -5799,6 +6092,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      654,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/04_Extra.json",
       673,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
@@ -5886,6 +6185,18 @@
       687,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "Translated/04_Extra.json",
+      688,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/04_Extra.json",
+      689,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/04_Extra.json",
@@ -6027,6 +6338,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      969,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
+    ],
+    [
+      "Translated/04_Extra.json",
       974,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6087,6 +6404,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      995,
+      "keep_source_form_printf_only",
+      "Chỉ biến printf, dấu ngăn và số; không có chữ cần dịch."
+    ],
+    [
+      "Translated/04_Extra.json",
       996,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6135,6 +6458,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      1009,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
+    ],
+    [
+      "Translated/04_Extra.json",
       1010,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6162,6 +6491,12 @@
       1038,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/04_Extra.json",
+      1042,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
     ],
     [
       "Translated/04_Extra.json",
@@ -6249,9 +6584,33 @@
     ],
     [
       "Translated/04_Extra.json",
+      1079,
+      "keep_source_form_printf_only",
+      "Chỉ biến printf, dấu ngăn và số; không có chữ cần dịch."
+    ],
+    [
+      "Translated/04_Extra.json",
       1080,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      1369,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1370,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1371,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
     ],
     [
       "Translated/04_Extra.json",
@@ -6312,6 +6671,12 @@
       1397,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      1398,
+      "keep_source_form_printf_only",
+      "Chỉ biến printf, dấu ngăn và số; không có chữ cần dịch."
     ],
     [
       "Translated/04_Extra.json",
@@ -6561,6 +6926,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      2078,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2081,
       "keep_source_form_pot",
       "format"
@@ -6570,6 +6941,12 @@
       2083,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/04_Extra.json",
+      2085,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6627,9 +7004,27 @@
     ],
     [
       "Translated/04_Extra.json",
+      2579,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2587,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2589,
+      "keep_source_form_alphabet",
+      "Bảng ký tự nguyên văn, dùng để định danh; không dịch ký tự."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2590,
+      "keep_source_form_alphabet",
+      "Bảng ký tự nguyên văn, dùng để định danh; không dịch ký tự."
     ],
     [
       "Translated/04_Extra.json",
@@ -6693,9 +7088,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      2671,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2672,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2689,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
     ],
     [
       "Translated/04_Extra.json",
@@ -6711,9 +7118,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      2742,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2767,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2768,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6726,6 +7145,12 @@
       2775,
       "regex_pattern",
       "Mẫu tìm kiếm có nhóm, lớp ký tự hoặc escape cú pháp."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2778,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -6759,6 +7184,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      2872,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2878,
       "literal_technical_name",
       "Tên công nghệ/định dạng, header giao thức, đường dẫn hoặc tên phím nguyên văn."
@@ -6771,9 +7202,39 @@
     ],
     [
       "Translated/04_Extra.json",
+      2907,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       2928,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2933,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2934,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2935,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2936,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/04_Extra.json",
@@ -6801,6 +7262,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3089,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       3100,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -6822,6 +7289,12 @@
       3116,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3117,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -7257,9 +7730,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      3253,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
       3254,
       "literal_identifier_format",
       "Mã định danh chữ+số không có thành phần từ ngữ để dịch."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3255,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
     ],
     [
       "Translated/04_Extra.json",
@@ -7290,6 +7775,12 @@
       3260,
       "literal_identifier_format",
       "Mã định danh chữ+số không có thành phần từ ngữ để dịch."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3261,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
     ],
     [
       "Translated/04_Extra.json",
@@ -7380,6 +7871,12 @@
       3276,
       "literal_identifier_format",
       "Mã định danh chữ+số không có thành phần từ ngữ để dịch."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3277,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
     ],
     [
       "Translated/04_Extra.json",
@@ -7641,6 +8138,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3321,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
       3355,
       "keep_source_form_pot",
       "named"
@@ -7665,6 +8168,114 @@
     ],
     [
       "Translated/04_Extra.json",
+      3496,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3497,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3498,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3499,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3500,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3501,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3502,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3503,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3504,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3505,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3506,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3507,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3508,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3509,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3510,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3511,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3512,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3513,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
       3516,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7680,6 +8291,12 @@
       3537,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3637,
+      "keep_source_form_env_identifier",
+      "Tên biến môi trường Windows/Wine nguyên văn; không dịch tên biến."
     ],
     [
       "Translated/04_Extra.json",
@@ -7821,15 +8438,39 @@
     ],
     [
       "Translated/04_Extra.json",
+      3934,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
       3949,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
+      3950,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       3990,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4002,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4003,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/04_Extra.json",
@@ -7875,6 +8516,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      4120,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
       4139,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7905,6 +8552,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      4251,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
       4285,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7932,6 +8585,12 @@
       4373,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4377,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
     ],
     [
       "Translated/04_Extra.json",
@@ -7995,6 +8654,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      4493,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       4519,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -8055,6 +8720,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      4613,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       4614,
       "regex_pattern",
       "Mẫu tìm kiếm có nhóm, lớp ký tự hoặc escape cú pháp."
@@ -8088,6 +8759,600 @@
       4632,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4683,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4684,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4685,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4686,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4687,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4688,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4689,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4690,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4691,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4692,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4693,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4694,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4695,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4696,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4697,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4698,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4699,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4700,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4701,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4702,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4703,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4704,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4705,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4706,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4707,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4708,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4709,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4710,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4711,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4712,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4713,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4714,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4715,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4716,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4717,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4718,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4719,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4720,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4721,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4722,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4723,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4724,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4725,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4726,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4727,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4728,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4729,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4730,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4731,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4732,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4733,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4734,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4735,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4736,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4737,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4738,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4739,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4740,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4741,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4742,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4743,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4744,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4745,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4746,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4747,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4748,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4749,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4750,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4751,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4752,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4753,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4754,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4755,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4756,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4757,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4758,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4759,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4760,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4761,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4762,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4763,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4764,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4765,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4766,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4767,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4768,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4769,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4770,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4771,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4772,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4773,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4774,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4775,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4776,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4777,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4778,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4779,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4780,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4781,
+      "keep_source_form_numbered_id",
+      "Chuỗi mã HC/CE/BS đánh số liên tiếp trong cùng Extra, không phải câu tiếng Anh."
     ],
     [
       "Translated/04_Extra.json",
@@ -8271,6 +9536,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5526,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5527,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -8289,6 +9560,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5533,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5534,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -8304,6 +9581,12 @@
       5540,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5547,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -8439,6 +9722,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5743,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5744,
       "literal_technical_name",
       "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
@@ -8472,6 +9761,12 @@
       5796,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5800,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -8529,6 +9824,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5886,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       5887,
       "keep_source_form_pot",
       "named"
@@ -8538,6 +9839,24 @@
       5892,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5903,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5904,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5905,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/04_Extra.json",
@@ -8580,6 +9899,12 @@
       5951,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5960,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/04_Extra.json",
@@ -8631,9 +9956,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      6047,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       6574,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6610,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -8721,6 +10058,30 @@
     ],
     [
       "Translated/04_Extra.json",
+      7150,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7151,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7152,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7153,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
       7155,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -8760,6 +10121,12 @@
       7212,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7213,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -8895,6 +10262,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      7353,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7360,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -8943,9 +10316,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      7413,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       7414,
       "regex_pattern",
       "Mẫu tìm kiếm có nhóm, lớp ký tự hoặc escape cú pháp."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7415,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -8970,6 +10355,72 @@
       7448,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7458,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7471,
+      "keep_source_form_filename",
+      "Tên tệp có phần mở rộng cụ thể; giữ nguyên tên tệp."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7519,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7520,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7521,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7522,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7565,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7566,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7567,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7568,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7569,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/04_Extra.json",
@@ -9012,6 +10463,12 @@
       7665,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7673,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -9975,6 +11432,30 @@
     ],
     [
       "Translated/04_Extra.json",
+      8003,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8024,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8041,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8047,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
       8048,
       "literal_technical_name",
       "Tên công nghệ/định dạng, header giao thức, đường dẫn hoặc tên phím nguyên văn."
@@ -9990,6 +11471,12 @@
       8089,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8101,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -10017,9 +11504,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      8196,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
       8221,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      8222,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -10059,6 +11558,18 @@
     ],
     [
       "Translated/04_Extra.json",
+      8304,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8305,
+      "keep_source_form_flag_or_code",
+      "Cờ dòng lệnh, phím tắt hoặc biểu thức code cụ thể; giữ chính xác hình thức."
+    ],
+    [
+      "Translated/04_Extra.json",
       8315,
       "literal_technical_name",
       "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
@@ -10083,6 +11594,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      8338,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       8394,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -10092,6 +11609,18 @@
       8395,
       "file_or_resource_reference",
       "scheme or complete extension"
+    ],
+    [
+      "Translated/04_Extra.json",
+      8401,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8402,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -10170,6 +11699,18 @@
       8528,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      8532,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8533,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/04_Extra.json",
@@ -10395,6 +11936,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      10208,
+      "keep_source_form_env_identifier",
+      "Tên biến môi trường Windows/Wine nguyên văn; không dịch tên biến."
+    ],
+    [
+      "Translated/04_Extra.json",
       10209,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -10473,6 +12020,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      10248,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10249,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10250,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/04_Extra.json",
       10260,
       "literal_technical_name",
       "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
@@ -10491,9 +12056,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      10265,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       10282,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10283,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -10509,6 +12086,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      10296,
+      "keep_source_form_structured_literal",
+      "Nhãn trường, mã có phân đoạn hoặc hàng tiêu đề CSV nguyên văn; chưa chứng minh là văn bản hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       10343,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -10521,9 +12104,63 @@
     ],
     [
       "Translated/04_Extra.json",
+      10345,
+      "keep_source_form_structured_literal",
+      "Nhãn trường, mã có phân đoạn hoặc hàng tiêu đề CSV nguyên văn; chưa chứng minh là văn bản hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       10362,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      10479,
+      "keep_source_form_env_identifier",
+      "Tên biến môi trường Windows/Wine nguyên văn; không dịch tên biến."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10480,
+      "keep_source_form_env_identifier",
+      "Tên biến môi trường Windows/Wine nguyên văn; không dịch tên biến."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10481,
+      "keep_source_form_env_identifier",
+      "Tên biến môi trường Windows/Wine nguyên văn; không dịch tên biến."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10505,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10506,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10533,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10534,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10535,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
     ],
     [
       "Translated/04_Extra.json",
@@ -10554,6 +12191,12 @@
       10580,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10581,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -10626,6 +12269,12 @@
       11,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      13,
+      "keep_source_form_printf_only",
+      "Chỉ biến printf, dấu ngăn và số; không có chữ cần dịch."
     ],
     [
       "Translated/05_Review.json",
@@ -11343,6 +12992,12 @@
     ],
     [
       "Translated/05_Review.json",
+      143,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
+    ],
+    [
+      "Translated/05_Review.json",
       144,
       "keep_source_form_pot",
       "code"
@@ -11358,6 +13013,24 @@
       146,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      147,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
+    ],
+    [
+      "Translated/05_Review.json",
+      149,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
+    ],
+    [
+      "Translated/05_Review.json",
+      150,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
     ],
     [
       "Translated/05_Review.json",
@@ -11391,9 +13064,21 @@
     ],
     [
       "Translated/05_Review.json",
+      156,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
+    ],
+    [
+      "Translated/05_Review.json",
       157,
       "regex_pattern",
       "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      163,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/05_Review.json",
@@ -11445,9 +13130,87 @@
     ],
     [
       "Translated/05_Review.json",
+      191,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      228,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      233,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      248,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      285,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      314,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      343,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      363,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      366,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      407,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
       410,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      413,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      427,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      436,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/05_Review.json",
@@ -11487,9 +13250,225 @@
     ],
     [
       "Translated/05_Review.json",
+      474,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      480,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      481,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      483,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      485,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      492,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      498,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      553,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      555,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      561,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      595,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      599,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      624,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      633,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      698,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      810,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      842,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
       845,
       "regex_pattern",
       "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      848,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      853,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      856,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      861,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      966,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      988,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1017,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1052,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1098,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1109,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1125,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1156,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1187,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1189,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1303,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      1331,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2728,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2746,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2751,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/05_Review.json",
@@ -11499,15 +13478,165 @@
     ],
     [
       "Translated/05_Review.json",
+      2813,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2847,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
       2854,
       "regex_pattern",
       "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
     ],
     [
       "Translated/05_Review.json",
+      2862,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2876,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2915,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2921,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
       2923,
       "regex_pattern",
       "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      2961,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      2998,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3002,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3026,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3051,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3052,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3105,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3143,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3144,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3145,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3161,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3175,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3180,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3205,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3235,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3242,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3254,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3262,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3273,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/05_Review.json",
@@ -11523,9 +13652,57 @@
     ],
     [
       "Translated/05_Review.json",
+      3343,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3353,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3400,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3494,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
       3508,
       "regex_pattern",
       "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      3509,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3528,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3554,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      3555,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/05_Review.json",
@@ -11559,6 +13736,36 @@
     ],
     [
       "Translated/05_Review.json",
+      3563,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      3565,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      3566,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      3569,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      3582,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/after_action.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       3587,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -11568,6 +13775,42 @@
       3588,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      3595,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      3599,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3621,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      3622,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      3633,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/army_bar.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3634,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/army_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11595,6 +13838,12 @@
     ],
     [
       "Translated/05_Review.json",
+      3684,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       3694,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -11619,6 +13868,138 @@
     ],
     [
       "Translated/05_Review.json",
+      3766,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/build_mask.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3768,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/build_ring.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3783,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      3784,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      3791,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_arrivals.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3793,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_base_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3794,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_delivery.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3795,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_descent.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3796,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_diary_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3797,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_map.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3798,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_note.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3800,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3801,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_plate.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3802,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_prisoners_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3803,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_radio.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3804,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_staff.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3805,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_supply_card.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3806,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_top_bar.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3807,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/campaign_unit_card.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3815,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
+    ],
+    [
+      "Translated/05_Review.json",
+      3816,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
+    ],
+    [
+      "Translated/05_Review.json",
+      3822,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
       3844,
       "keep_source_form_pot",
       "code"
@@ -11634,6 +14015,30 @@
       3851,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3853,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/chat_box.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3865,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/city_assault_plate.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3873,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/core/clip_share.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3874,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/clip_share_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11685,6 +14090,24 @@
     ],
     [
       "Translated/05_Review.json",
+      3909,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/command_wheel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3919,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/conquest_hud.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3935,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       3945,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -11697,9 +14120,57 @@
     ],
     [
       "Translated/05_Review.json",
+      3951,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/credits_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3968,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       3969,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      3992,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      3999,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/defend_front_plate.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4000,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/defend_front_warning.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4001,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/defend_hud.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4004,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/delivery_tally.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4009,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -11727,6 +14198,12 @@
     ],
     [
       "Translated/05_Review.json",
+      4027,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       4033,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
@@ -11739,9 +14216,27 @@
     ],
     [
       "Translated/05_Review.json",
+      4071,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/drone_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4074,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4082,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      4083,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/05_Review.json",
@@ -11754,6 +14249,18 @@
       4109,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4138,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4139,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -11793,6 +14300,12 @@
     ],
     [
       "Translated/05_Review.json",
+      4190,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/modes/first_battle.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4212,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -11811,15 +14324,33 @@
     ],
     [
       "Translated/05_Review.json",
+      4218,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/fob_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4221,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
+      4231,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/force_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4236,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4238,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/fortify_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11835,9 +14366,27 @@
     ],
     [
       "Translated/05_Review.json",
+      4258,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/front_line_bar.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4259,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/front_reserve_chip.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4268,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4280,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/general_league_board.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11883,9 +14432,27 @@
     ],
     [
       "Translated/05_Review.json",
+      4309,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4311,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4316,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      4340,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/gun_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11895,9 +14462,27 @@
     ],
     [
       "Translated/05_Review.json",
+      4372,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/help_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4379,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/high_command_alerts.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4386,
       "regex_pattern",
       "Cú pháp regex xác định bằng nhóm, lớp ký tự, quantifier hoặc escape; giữ literal."
+    ],
+    [
+      "Translated/05_Review.json",
+      4401,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/hotkeys_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11919,6 +14504,12 @@
     ],
     [
       "Translated/05_Review.json",
+      4409,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/hover_plate.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4414,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
@@ -11937,6 +14528,48 @@
     ],
     [
       "Translated/05_Review.json",
+      4421,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/hud_size.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4423,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/hull_aim_tool.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4429,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/hunt_hud.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4446,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/ied_marks.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4486,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4489,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4490,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4498,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
@@ -11946,6 +14579,18 @@
       4499,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4506,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4516,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/lab_bare.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -11997,6 +14642,84 @@
     ],
     [
       "Translated/05_Review.json",
+      4571,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/level_tab.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4576,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      4577,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      4578,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      4580,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4585,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4586,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      4600,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/loading_tips.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4601,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/loadout_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4602,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/load_progress.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4616,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4619,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4624,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4627,
       "keep_source_form_pot",
       "named"
@@ -12006,6 +14729,12 @@
       4635,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4638,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12039,6 +14768,24 @@
     ],
     [
       "Translated/05_Review.json",
+      4660,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/match_end.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4662,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/match_finale.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4665,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/match_wait_card.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4672,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -12054,6 +14801,24 @@
       4684,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4686,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/menu_film.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4688,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/menu_logo.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4695,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/05_Review.json",
@@ -12213,9 +14978,39 @@
     ],
     [
       "Translated/05_Review.json",
+      4766,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
       4787,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4816,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/nuke_countdown.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4835,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/onemap_reinf_tags.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4836,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/one_world_front.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4837,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/one_world_zones.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -12225,15 +15020,81 @@
     ],
     [
       "Translated/05_Review.json",
+      4865,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/outpost_panel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4873,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
+    ],
+    [
+      "Translated/05_Review.json",
+      4874,
+      "keep_source_form_format_unit",
+      "Mức nhân/phiên bản/phân vị thống kê chuẩn; giữ ký hiệu."
+    ],
+    [
+      "Translated/05_Review.json",
       4878,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
+      4879,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
+    ],
+    [
+      "Translated/05_Review.json",
+      4882,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4894,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4895,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4902,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/core/patch_notes.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4910,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/pause_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4921,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4922,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/perf_overlay.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4942,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12267,9 +15128,33 @@
     ],
     [
       "Translated/05_Review.json",
+      4970,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4975,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/post_marks.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4978,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/post_units_drop.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       4994,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4995,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/prisoner_intel.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -12303,6 +15188,48 @@
     ],
     [
       "Translated/05_Review.json",
+      5059,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5067,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5081,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/renderer_line.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5087,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/replays_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5088,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/replay_warn_card.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5091,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/report_guide.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5113,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/ride_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5126,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
@@ -12312,6 +15239,12 @@
       5127,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5146,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12327,6 +15260,30 @@
     ],
     [
       "Translated/05_Review.json",
+      5152,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/royale_hud.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5153,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/royale_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5154,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5162,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/rts_sidebar.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5167,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
@@ -12336,6 +15293,18 @@
       5172,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5173,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5174,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12351,9 +15320,51 @@
     ],
     [
       "Translated/05_Review.json",
+      5184,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/sandbox_mind.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5185,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/sandbox_view.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5191,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/saved_games_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5199,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5206,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5213,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/seats_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5214,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5232,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12387,15 +15398,63 @@
     ],
     [
       "Translated/05_Review.json",
+      5278,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       5280,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
+      5285,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5286,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/sight_lens.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5289,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5293,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/sim_lab_chooser.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5302,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5304,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/site_tags.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5308,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5330,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12441,6 +15500,12 @@
     ],
     [
       "Translated/05_Review.json",
+      5367,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       5377,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -12450,6 +15515,24 @@
       5381,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5395,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/stance_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5427,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5438,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
     ],
     [
       "Translated/05_Review.json",
@@ -12489,9 +15572,63 @@
     ],
     [
       "Translated/05_Review.json",
+      5458,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/survival_hud.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5459,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/survival_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5465,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5466,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5468,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5469,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5470,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5471,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5472,
+      "keep_source_form_designation",
+      "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5475,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12504,6 +15641,60 @@
       5491,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5504,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/tent_care_list.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5506,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/tent_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5510,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/tester_menu.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5528,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/three_sides_hud.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5532,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5533,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5534,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5535,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5536,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
     ],
     [
       "Translated/05_Review.json",
@@ -12537,9 +15728,69 @@
     ],
     [
       "Translated/05_Review.json",
+      5553,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5554,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5569,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5573,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/tos_fire_plan.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5581,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/town_banner.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5598,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5601,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
       5602,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5603,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/trench_bar.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5624,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/tv_card.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5631,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12561,9 +15812,75 @@
     ],
     [
       "Translated/05_Review.json",
+      5640,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/ui_guide.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5666,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5667,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5668,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5672,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
+    ],
+    [
+      "Translated/05_Review.json",
+      5673,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
+    ],
+    [
+      "Translated/05_Review.json",
+      5674,
+      "keep_source_form_engine_class",
+      "Tên lớp/kiểu Godot hoặc ký hiệu kiểu dữ liệu cụ thể, không đổi tên định danh."
+    ],
+    [
+      "Translated/05_Review.json",
       5698,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5700,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5701,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5702,
+      "keep_source_form_numbered_component",
+      "Tên bộ phận/node nối trực tiếp số, có họ mục đánh số trong nguồn; giữ định danh chính xác."
+    ],
+    [
+      "Translated/05_Review.json",
+      5705,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
     ],
     [
       "Translated/05_Review.json",
@@ -12579,9 +15896,33 @@
     ],
     [
       "Translated/05_Review.json",
+      5718,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/war_map_front.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5720,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/war_table.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5721,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/war_table_photo.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5749,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      5753,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/wiki/wiki_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -12597,9 +15938,39 @@
     ],
     [
       "Translated/05_Review.json",
+      5774,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/workshop_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5776,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/world_tags.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5784,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      5785,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "Translated/05_Review.json",
       5794,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/05_Review.json",
+      5795,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
     ],
     [
       "Translated/05_Review.json",
@@ -12627,6 +15998,12 @@
     ],
     [
       "Translated/05_Review.json",
+      5803,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/zone_ring.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
       5807,
       "keep_source_form_pot",
       "format"
@@ -12636,6 +16013,24 @@
       5808,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/05_Review.json",
+      5809,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      5810,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "Translated/05_Review.json",
+      5811,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
     ],
     [
       "Translated/05_Review.json",
@@ -12771,6 +16166,12 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      18,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       19,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -12786,6 +16187,12 @@
       26,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      190,
+      "keep_source_form_printf_only",
+      "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -12849,6 +16256,78 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      380,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      381,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      382,
+      "keep_source_form_structured_literal",
+      "Nhãn trường, mã có phân đoạn hoặc hàng tiêu đề CSV nguyên văn; chưa chứng minh là văn bản hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      383,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      384,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      385,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      386,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      387,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      388,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      389,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      390,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      391,
+      "keep_source_form_alphabet",
+      "Bảng ký tự nguyên văn, dùng để định danh; không dịch ký tự."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       399,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
@@ -12858,6 +16337,12 @@
       400,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      490,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -12897,6 +16382,24 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      731,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      732,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      733,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       811,
       "keep_source_form_pot",
       "named"
@@ -12912,6 +16415,12 @@
       820,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      863,
+      "keep_source_form_proper_name",
+      "Tên riêng/nhãn thương hiệu/tên người hoặc dạng phụ danh Nga rõ, giữ nguyên tên; không coi là không hiển thị."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -12951,6 +16460,24 @@
     ],
     [
       "v0.1.275/04_Extra.json",
+      1113,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1114,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1115,
+      "keep_source_form_literal_code",
+      "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
       1464,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
@@ -12987,6 +16514,120 @@
     ],
     [
       "v0.1.275/05_Review.json",
+      1,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      2,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      3,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      4,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      7,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      25,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      42,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      51,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      75,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      86,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      96,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      105,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      109,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      123,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      173,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      184,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      188,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      226,
+      "keep_source_form_log_or_template",
+      "Tiền tố logger [tag] / biến template / cụm định dạng nguyên văn; không thay tên trường hoặc tag."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      255,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
       262,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -13002,6 +16643,84 @@
       264,
       "keep_source_form_compound_label",
       "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      269,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      271,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      277,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      281,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      282,
+      "keep_source_form_exact_code",
+      "Dạng mã hex/mã bản đồ/khóa hoặc định danh số nguyên văn, không có từ ngữ tự nhiên cần chuyển ngữ."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      299,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/lighting_switch.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      305,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      319,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/pull_down.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      329,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/real_look_switch.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      337,
+      "keep_source_form_generated_identifier",
+      "Tên ID gắn trực tiếp placeholder hoặc phân đoạn '|' không có câu tiếng Anh; giữ hợp đồng mã."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      339,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/soon_page.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      345,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/take_down.gd. Giữ định danh chứ không đoán nhãn hiển thị."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      347,
+      "keep_source_form_script_identifier",
+      "Tên ghép trùng basename script trong nguồn POT cùng build: scripts/ui/take_down_sign.gd. Giữ định danh chứ không đoán nhãn hiển thị."
     ],
     [
       "v0.1.275/05_Review.json",

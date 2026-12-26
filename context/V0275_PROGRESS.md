@@ -291,3 +291,5 @@ Lô 138 (27/12 VN): Dịch 1 khóa nguồn dài 6.251 ký tự, tài liệu gi�
 Lô 140 (27/12 VN): +39 khóa nguồn riêng gồm nhãn Ý v0.1.275 và tên ngôn ngữ 简体中文, giữ thành tố tên quán, không tự đổi locale hoặc tên thực thể. Đối chiếu nhóm bảng hiệu có bản dịch (FORNO, CAFFÈ, VIGNA), tham khảo từ điển Treccani cho từ thực vật/vật liệu. Chưa xác nhận nơi hiển thị. Danh mục context/batches/V0275_140.json.
 
 Lô 141 (27/12 VN): +19 khóa source-only: thông báo AI game, nhãn ảnh thu nhỏ, các ngày build 21/12 và 26/12 (26 Dec 12:20 trùng ảnh .277 anh gửi). Hai chuyển đổi tháng Dec -> 12 được ghi cờ số có giải thích; chưa xác nhận game đã nhận bản Việt. Danh mục context/batches/V0275_141.json.
+
+Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ thể (109 tên ghép khớp basename script POT, nhóm mã HC/CE/BS, tag log/printf, code, tên riêng và model). Không tính là dịch mới, không coi là không hiển thị. Danh mục context/batches/V0275_142.json.
