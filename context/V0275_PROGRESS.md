@@ -297,3 +297,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 143 (27/12, VN): 16 hiệu đính; xác minh nghĩa DOWN trong Hunt qua mô tả viện binh nhảy dù của cùng mode, nhãn sức chứa trong Royale, đồng nhất GARRISON và viện binh; cập nhật bản ghép Conquest và catalog exact. Không tăng số khóa.
 
 - Batch 144 (27/12 VN): 30 khóa hiệu đính (24 khóa riêng, 8 dòng trong 6 khóa bản ghép PatchNotes), 7 render variants cập nhật và 1 mục override SEATS phân ngữ cảnh UI/chỗ ngồi. Không tăng số khóa chính.
+
+- Batch 145 (27/12 VN): phát hiện và đồng bộ 21 nhóm dòng nguồn EN giống tuyệt đối nhưng bản Việt khác nhau, 28 lần sửa dòng trong 14 khóa, 8 cập nhật exact catalog. Kiểm các bản hướng dẫn Game/UI, delta, patch notes. Không tính vào khóa mới.
