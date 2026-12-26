@@ -236,3 +236,5 @@ Lô 113 (27/12 VN): Đồng bộ nhãn điều khiển với Cẩm nang: FIRE FR
 Lô 114 (27/12 VN): Đồng bộ Cẩm nang CHIẾN TUYẾN/PHÒNG THỦ, nhãn cảnh báo đếm ngược, menu bản đồ và thuật ngữ nhóm lực lượng. 3 cờ số có từ trước giữ nguyên cả dãy số; không thay đổi placeholder hoặc cấu trúc. Danh mục context/batches/V0275_114.json.
 
 Lô 115 (27/12 VN): Dịch thêm 23 khóa nguồn rõ nghĩa (nhãn cảnh quan, vật thể, hiệu ứng, chế độ và một nhãn tham số). Không cộng vào độ phủ POT; chưa xác minh hiển thị runtime. Danh mục context/batches/V0275_115.json.
+
+Lô 116 (27/12 VN): Hiệu đính yểm trợ trong lời radio, nhãn tầng nhà, lời về tù binh và mô tả trận huấn luyện AI; giữ 1 cờ số có từ trước với dãy số không đổi. Danh mục context/batches/V0275_116.json.
