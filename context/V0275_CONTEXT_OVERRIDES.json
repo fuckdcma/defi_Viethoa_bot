@@ -1330,6 +1330,60 @@
         }
       ],
       "notes": "Chỉ khi event sĩ khí như TRAIN IN +2, không dùng cho thời gian đếm ngược tàu tới. Xem dynamic sample evidence."
+    },
+    {
+      "english": "LAYING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2954,
+          "vi": "ĐANG ĐẶT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:8082 scripts/ui/hull_readout.gd:766",
+            "scripts/vehicles/bridge_layer.gd:409"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/hull_readout.gd:766",
+          "vi": "ĐANG NGẮM",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Cùng chuỗi nhưng lệnh đặt cầu và trạng thái ngắm trong game khác nhau. Dữ liệu dịch nhãn, không chỉnh logic."
+    },
+    {
+      "english": "CHARGE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 0
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/ui_guide_words.gd:375"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/ui_guide_words.gd:375",
+          "vi": "KHỐI NỔ PHÁ DỠ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Nhãn mục trong Cẩm nang khác từ khẩu lệnh radio. Chỉ danh từ nhãn, không dịch hướng dẫn hoặc cách dùng."
     }
   ]
 }

@@ -178,3 +178,5 @@ Lô 84 (27/12 VN): Mẫu AAR thăng quân hàm từ chuỗi render giúp giải 
 Lô 85 (27/12 VN): Sửa HULLS/hull/hulls trong báo cáo quân số thành phương tiện thay vì thân xe. Đối chiếu 173 nhóm render động từ mẫu tiếng Anh cùng build: 229 mẫu, 221 Việt khác nguồn, 4 giữ nguyên tên, 4 chờ; 38 mẫu có thể khớp template gốc và 5 khớp exact cũ. Không coi là khóa gốc hoặc runtime PASS. Danh mục context/batches/V0275_085.json.
 
 Lô 86 (27/12 VN): 12 hiệu đính nhãn: trạng thái bị loại, đợt đã tới, trinh sát, mỗi xe/viên, đổ bộ đường không, phạm vi phím có hiệu lực, thả đạn và trạng thái ARMED, tên đối thủ AI. AIRBORNE và TRAIN IN có 2 context candidate bổ sung, chưa thử loader. Danh mục context/batches/V0275_086.json.
+
+Lô 87 (27/12 VN): 18 hiệu đính có source ref: DRAW=HÒA (kết quả), BROKEN=suy sụp sĩ khí, BUILD UP=tập kết lực lượng, CLOSING=vùng thu hẹp, CABIN=khoang chở quân, DAMAGE=sát thương, DRIVEN BY điều khiển bởi AI/người chơi. Tách 2 ngữ cảnh CHARGE và LAYING, chưa kiểm runtime. Danh mục context/batches/V0275_087.json.
