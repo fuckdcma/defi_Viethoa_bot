@@ -240,3 +240,5 @@ Lô 115 (27/12 VN): Dịch thêm 23 khóa nguồn rõ nghĩa (nhãn cảnh quan,
 Lô 116 (27/12 VN): Hiệu đính yểm trợ trong lời radio, nhãn tầng nhà, lời về tù binh và mô tả trận huấn luyện AI; giữ 1 cờ số có từ trước với dãy số không đổi. Danh mục context/batches/V0275_116.json.
 
 Lô 117 (27/12 VN): Hiệu đính mô tả ẩn mình vs lỗi mất hình, quân số AI, cảnh báo đợt và các nhãn nhiệm vụ; không thay đổi số hoặc placeholder. Danh mục context/batches/V0275_117.json.
+
+Lô 118 (27/12 VN): Sửa hướng dẫn phím 0 (chỉ khi không có tiểu đội thứ mười), mô tả chu kỳ AI và nhãn tổ chức tiểu đội, các thiết lập luân phiên. Danh mục context/batches/V0275_118.json.
