@@ -1787,6 +1787,43 @@
         }
       ],
       "notes": "Guide 'select cover' trong ngữ cảnh phối hợp xe/bộ binh; không đổi mục wiki CHỖ ẨN NẤP. Chưa có tham chiếu key chính xác cho lệnh."
+    },
+    {
+      "english": "HELD",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2396,
+          "vi": "ĐANG GIỮ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_supply_card.gd:651",
+            "scripts/ui/sandbox_mind.gd:1433,80,94,95,96",
+            "scripts/ui/sandbox_squads.gd:158",
+            "scripts/ui/sandbox_view.gd:38",
+            "scripts/ui/ui_guide_sandbox.gd:123,125,127,161,49"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/sandbox_squads.gd:158",
+          "vi": "TẠM DỪNG",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/ui_guide_sandbox.gd:161",
+          "vi": "TẠM DỪNG",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Guide 'OFF: you switched his AI off ... HELD: his mind is resting for now' xác nhận AI tạm nghỉ xử lý; khác ĐANG GIỮ địa bàn/căn cứ. Không override toàn file."
     }
   ],
   "rendered_example_candidates": [
@@ -1823,5 +1860,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "d89ed45e9d7db42871aee3c9d807c27a07a8837d"
+  "checked_main": "21f9eb136bb8e42ec807af63f9683b88df4d60be"
 }

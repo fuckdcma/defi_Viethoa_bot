@@ -248,3 +248,5 @@ Lô 119 (27/12 VN): Sửa thuật ngữ thủ hiệu, trạng thái phương ti�
 Lô 120 (27/12 VN): Hoàn tất lượt rà 476 chuỗi Game/UI/Missions dài 100–199 ký tự; sửa nhãn tầm nhìn, trạng thái xích xe, cứu thương và mô tả tài nguyên. Không thay đổi thông số. Danh mục context/batches/V0275_120.json.
 
 Lô 121 (27/12 VN): Chuẩn hóa người chơi AI, hướng chủ yếu, hộp tiếp đạn và nhãn hiệu năng; thêm 9 ứng viên ngữ cảnh riêng cho COMMAND/HOLD/FREE/WATCH/LIGHT/EVERYTHING/SQUADS/COVER, không sửa bộ nạp. Danh mục context/batches/V0275_121.json.
+
+Lô 122 (27/12 VN): Rà 360/634 chuỗi 60–99 ký tự, sửa nhãn hộp tiếp đạn, mức tăng đợt, hướng dẫn phím F4 và trạng thái HELD của AI bằng ứng viên ngữ cảnh riêng. Danh mục context/batches/V0275_122.json.
