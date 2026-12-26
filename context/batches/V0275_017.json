@@ -1,0 +1,1693 @@
+{
+  "base": "98db0665584cd43f6b267b555a3d01499cfa2c5d",
+  "files": {
+    "Translated/02_UI.json": [
+      {
+        "ordinal": 42,
+        "key": "   [color=#666]%d base%s[/color]",
+        "before": "",
+        "after": "   [color=#666]%d căn cứ%s[/color]"
+      },
+      {
+        "ordinal": 79,
+        "key": "  [color=#666]nade%d[/color]",
+        "before": "",
+        "after": "  [color=#666]lựu đạn%d[/color]"
+      },
+      {
+        "ordinal": 142,
+        "key": " [color=#c9a227]+ %d hull%s[/color]",
+        "before": "",
+        "after": " [color=#c9a227]+ %d xe%s[/color]"
+      },
+      {
+        "ordinal": 735,
+        "key": "[color=#c9a227]%d APC%s[/color]  ",
+        "before": "",
+        "after": "[color=#c9a227]%d xe bọc thép chở quân%s[/color]  "
+      },
+      {
+        "ordinal": 743,
+        "key": "[color=#c9a227]%d tank%s[/color]  ",
+        "before": "",
+        "after": "[color=#c9a227]%d xe tăng%s[/color]  "
+      },
+      {
+        "ordinal": 744,
+        "key": "[color=#c9a227]%d technical%s[/color]  ",
+        "before": "",
+        "after": "[color=#c9a227]%d xe bán tải vũ trang%s[/color]  "
+      },
+      {
+        "ordinal": 759,
+        "key": "[color=%s]DEFENCE[/color]  [b]%d[/b] men in %d section%s",
+        "before": "",
+        "after": "[color=%s]PHÒNG NGỰ[/color]  [b]%d[/b] binh sĩ trong %d phân đội%s"
+      }
+    ],
+    "Translated/04_Extra.json": [
+      {
+        "ordinal": 38,
+        "key": "\n[color=#7d848c]last shot %s[/color]\n",
+        "before": "",
+        "after": "\n[color=#7d848c]lượt bắn cuối %s[/color]\n"
+      },
+      {
+        "ordinal": 40,
+        "key": "\n[color=#9fd27a]holding %s[/color]\n",
+        "before": "",
+        "after": "\n[color=#9fd27a]đang giữ %s[/color]\n"
+      },
+      {
+        "ordinal": 2141,
+        "key": "[color=#7d848c]%d men, %d hull%s on the map   AI %s[/color]\n",
+        "before": "",
+        "after": "[color=#7d848c]%d binh sĩ, %d xe%s trên bản đồ   AI %s[/color]\n"
+      },
+      {
+        "ordinal": 2142,
+        "key": "[color=#7d848c]camera[/color]  %.1f deg pitch   %d m across\n",
+        "before": "",
+        "after": "[color=#7d848c]góc nhìn[/color]  góc nghiêng %.1f độ   ngang %d m\n"
+      },
+      {
+        "ordinal": 2143,
+        "key": "[color=#9fd27a]TUNNEL BARRACKS[/color] %d queued  [color=#666]%ds[/color]\n",
+        "before": "",
+        "after": "[color=#9fd27a]DOANH TRẠI ĐƯỜNG HẦM[/color] %d đang chờ  [color=#666]%d giây[/color]\n"
+      }
+    ],
+    "Translated/05_Review.json": [
+      {
+        "ordinal": 388,
+        "key": "[campaign] %s is not a save this version reads",
+        "before": "",
+        "after": "[campaign] %s không phải bản lưu mà phiên bản này đọc được"
+      },
+      {
+        "ordinal": 390,
+        "key": "[campaign] a sector's build has not moved in %d s: given up",
+        "before": "",
+        "after": "[campaign] quá trình dựng khu vực không tiến triển trong %d giây: đã hủy"
+      },
+      {
+        "ordinal": 392,
+        "key": "[campaign] could not write %s",
+        "before": "",
+        "after": "[campaign] không thể ghi %s"
+      },
+      {
+        "ordinal": 393,
+        "key": "[campaign] could not write a field note to %s",
+        "before": "",
+        "after": "[campaign] không thể ghi ghi chú hiện trường vào %s"
+      },
+      {
+        "ordinal": 396,
+        "key": "[campaign] the busiest engagement: %s (%d men a side in reach of the enemy), %d min on",
+        "before": "",
+        "after": "[campaign] điểm giao tranh ác liệt nhất: %s (%d binh sĩ mỗi phe trong tầm địch), sau %d phút"
+      },
+      {
+        "ordinal": 397,
+        "key": "[campaign] the descent into %s found no build under it: given up",
+        "before": "",
+        "after": "[campaign] chuyển vào %s nhưng không thấy bản dựng: đã hủy"
+      },
+      {
+        "ordinal": 400,
+        "key": "[campaign] the war saved on its own map: %s",
+        "before": "",
+        "after": "[campaign] cuộc chiến đã được lưu trên bản đồ riêng: %s"
+      },
+      {
+        "ordinal": 401,
+        "key": "[campaign] the war's map off the generator: %s  (%s)",
+        "before": "",
+        "after": "[campaign] bản đồ cuộc chiến từ trình tạo: %s  (%s)"
+      },
+      {
+        "ordinal": 402,
+        "key": "[campaign] the war's mode: INFANTRY%s",
+        "before": "",
+        "after": "[campaign] chế độ cuộc chiến: BỘ BINH%s"
+      },
+      {
+        "ordinal": 1008,
+        "key": "[load] %s built in %.0f ms over %d frames%s, the longest frame %.0f ms (%s)",
+        "before": "",
+        "after": "[load] %s dựng trong %.0f ms qua %d khung hình%s, khung lâu nhất %.0f ms (%s)"
+      },
+      {
+        "ordinal": 1009,
+        "key": "[load] %s built in one frame: %.0f ms",
+        "before": "",
+        "after": "[load] %s dựng trong một khung hình: %.0f ms"
+      },
+      {
+        "ordinal": 1010,
+        "key": "[load] longest stretch between checkpoints (ms, by the part it ended in): %s",
+        "before": "",
+        "after": "[load] khoảng thời gian dài nhất giữa các điểm kiểm tra (ms, theo phần kết thúc): %s"
+      },
+      {
+        "ordinal": 1012,
+        "key": "[load] the first match this program builds here: the card says so",
+        "before": "",
+        "after": "[load] trận đầu tiên chương trình dựng tại đây: đã thông báo trên thẻ"
+      },
+      {
+        "ordinal": 1013,
+        "key": "[load] the match's build has not moved in %d s: given up, the rest in one frame",
+        "before": "",
+        "after": "[load] quá trình dựng trận không tiến triển trong %d giây: hủy, phần còn lại trong một khung hình"
+      },
+      {
+        "ordinal": 1018,
+        "key": "[lobby] %s gave a wrong password",
+        "before": "",
+        "after": "[lobby] %s nhập sai mật khẩu"
+      },
+      {
+        "ordinal": 1019,
+        "key": "[lobby] %s gave the password",
+        "before": "",
+        "after": "[lobby] %s đã nhập mật khẩu"
+      },
+      {
+        "ordinal": 1020,
+        "key": "[lobby] %s is back: seat %s again",
+        "before": "",
+        "after": "[lobby] %s đã quay lại: vị trí %s"
+      },
+      {
+        "ordinal": 1021,
+        "key": "[lobby] a join of %d came back after it was no longer wanted: left again",
+        "before": "",
+        "after": "[lobby] yêu cầu tham gia %d phản hồi sau khi không còn cần: đã rời đi"
+      },
+      {
+        "ordinal": 1022,
+        "key": "[lobby] a password is set (%d let in)",
+        "before": "",
+        "after": "[lobby] đã đặt mật khẩu (%d người được cho vào)"
+      },
+      {
+        "ordinal": 1023,
+        "key": "[lobby] joined %d (owner_id %d)",
+        "before": "",
+        "after": "[lobby] đã tham gia %d (owner_id %d)"
+      },
+      {
+        "ordinal": 1024,
+        "key": "[lobby] opened %d",
+        "before": "",
+        "after": "[lobby] đã mở %d"
+      },
+      {
+        "ordinal": 1025,
+        "key": "[lobby] opened room %d",
+        "before": "",
+        "after": "[lobby] đã mở phòng %d"
+      },
+      {
+        "ordinal": 1026,
+        "key": "[lobby] removed by the host",
+        "before": "",
+        "after": "[lobby] bị chủ phòng mời ra"
+      },
+      {
+        "ordinal": 1027,
+        "key": "[lobby] START named this computer for the match, but its game is not at the menu: not answered",
+        "before": "",
+        "after": "[lobby] lệnh BẮT ĐẦU chọn máy này chạy trận đấu, nhưng game chưa ở menu: không phản hồi"
+      },
+      {
+        "ordinal": 1028,
+        "key": "[lobby] START: the match runs on %s's computer (%s; speed %d against the maker's %d)",
+        "before": "",
+        "after": "[lobby] BẮT ĐẦU: trận chạy trên máy của %s (%s; tốc độ %d so với %d của người tạo)"
+      },
+      {
+        "ordinal": 1029,
+        "key": "[lobby] Steam's %s window asked for",
+        "before": "",
+        "after": "[lobby] đã yêu cầu cửa sổ %s của Steam"
+      },
+      {
+        "ordinal": 1030,
+        "key": "[lobby] the host is back at its menu: the lobby is open again for the next START (it said \"%s\")",
+        "before": "",
+        "after": "[lobby] chủ phòng về menu: phòng chờ đã mở lại cho lần BẮT ĐẦU tiếp theo (thông báo \"%s\")"
+      },
+      {
+        "ordinal": 1031,
+        "key": "[lobby] the host removed %s",
+        "before": "",
+        "after": "[lobby] chủ phòng đã mời %s ra"
+      },
+      {
+        "ordinal": 1032,
+        "key": "[lobby] the password is off",
+        "before": "",
+        "after": "[lobby] đã tắt mật khẩu"
+      },
+      {
+        "ordinal": 1110,
+        "key": "[mission] %.0f %s comes in from %s",
+        "before": "",
+        "after": "[mission] %.0f %s tiến vào từ %s"
+      },
+      {
+        "ordinal": 1111,
+        "key": "[mission] %.0f %s: %s empty, %s",
+        "before": "",
+        "after": "[mission] %.0f %s: %s trống, %s"
+      },
+      {
+        "ordinal": 1112,
+        "key": "[mission] %.0f %s: %s out (%s) at %s",
+        "before": "",
+        "after": "[mission] %.0f %s: %s ra ngoài (%s) tại %s"
+      },
+      {
+        "ordinal": 1113,
+        "key": "[mission] %.0f %s: %s rides on for the general",
+        "before": "",
+        "after": "[mission] %.0f %s: %s tiếp tục di chuyển cùng tướng"
+      },
+      {
+        "ordinal": 1114,
+        "key": "[mission] %.0f objective %s begins",
+        "before": "",
+        "after": "[mission] %.0f mục tiêu %s bắt đầu"
+      },
+      {
+        "ordinal": 1115,
+        "key": "[mission] %.0f objective %s DONE",
+        "before": "",
+        "after": "[mission] %.0f mục tiêu %s HOÀN THÀNH"
+      },
+      {
+        "ordinal": 1116,
+        "key": "[mission] %.0f objective %s FAILED",
+        "before": "",
+        "after": "[mission] %.0f mục tiêu %s THẤT BẠI"
+      },
+      {
+        "ordinal": 1117,
+        "key": "[mission] %.0f trigger %s fires",
+        "before": "",
+        "after": "[mission] %.0f sự kiện %s kích hoạt"
+      },
+      {
+        "ordinal": 1118,
+        "key": "[mission] %d works laid (%d sections finished at once)",
+        "before": "",
+        "after": "[mission] đã đặt %d công trình (%d phân đoạn hoàn thành ngay)"
+      },
+      {
+        "ordinal": 1121,
+        "key": "[mission] %s is not a mission file: %s (line %d)",
+        "before": "",
+        "after": "[mission] %s không phải tệp nhiệm vụ: %s (dòng %d)"
+      },
+      {
+        "ordinal": 1122,
+        "key": "[mission] %s: %d groups, %d objectives, %d triggers, %d places%s",
+        "before": "",
+        "after": "[mission] %s: %d nhóm, %d mục tiêu, %d kích hoạt, %d địa điểm%s"
+      },
+      {
+        "ordinal": 1123,
+        "key": "[mission] %s: %d men into %s",
+        "before": "",
+        "after": "[mission] %s: %d binh sĩ vào %s"
+      },
+      {
+        "ordinal": 1124,
+        "key": "[mission] %s: %d units ride %d carriers",
+        "before": "",
+        "after": "[mission] %s: %d đơn vị lên %d xe chở quân"
+      },
+      {
+        "ordinal": 1126,
+        "key": "[mission] %s: %s drives its men to %s (%s)",
+        "before": "",
+        "after": "[mission] %s: %s chở binh sĩ tới %s (%s)"
+      },
+      {
+        "ordinal": 1132,
+        "key": "[mission] begins at war %.0f s",
+        "before": "",
+        "after": "[mission] bắt đầu ở giây %.0f của cuộc chiến"
+      },
+      {
+        "ordinal": 1133,
+        "key": "[mission] could not make %s",
+        "before": "",
+        "after": "[mission] không thể tạo %s"
+      },
+      {
+        "ordinal": 1135,
+        "key": "[mission] group %s: %d units down at %s",
+        "before": "",
+        "after": "[mission] nhóm %s: %d đơn vị được triển khai tại %s"
+      },
+      {
+        "ordinal": 1136,
+        "key": "[mission] KEEP FOR A MISSION: %s on %s, its map kept as it is built",
+        "before": "",
+        "after": "[mission] GIỮ LÀM NHIỆM VỤ: %s trên %s, bản đồ được lưu như lúc dựng"
+      },
+      {
+        "ordinal": 1137,
+        "key": "[mission] the match names mission %s, which is not in this game's folder",
+        "before": "",
+        "after": "[mission] trận đấu chỉ định nhiệm vụ %s không có trong thư mục trò chơi"
+      },
+      {
+        "ordinal": 1162,
+        "key": "[mpsplit] hosting on Steam as %d: every joiner relayed to the battle",
+        "before": "",
+        "after": "[mpsplit] mở phòng Steam với ID %d: mọi người tham gia được chuyển tiếp tới trận đấu"
+      },
+      {
+        "ordinal": 1163,
+        "key": "[mpsplit] joiner %d (Steam %d) came in: his link to the battle is opening",
+        "before": "",
+        "after": "[mpsplit] người tham gia %d (Steam %d) đã vào: đang mở kết nối tới trận"
+      },
+      {
+        "ordinal": 1164,
+        "key": "[mpsplit] joiner %d (Steam %d) is through to the battle, %.1f s after he came",
+        "before": "",
+        "after": "[mpsplit] người tham gia %d (Steam %d) đã vào trận sau %.1f giây kể từ khi tới"
+      },
+      {
+        "ordinal": 1165,
+        "key": "[mpsplit] joiner %d left: his link to the battle closed",
+        "before": "",
+        "after": "[mpsplit] người tham gia %d đã rời đi: đóng kết nối tới trận"
+      },
+      {
+        "ordinal": 1166,
+        "key": "[mpsplit] joiner %d turned away: the battle's links are full",
+        "before": "",
+        "after": "[mpsplit] từ chối người tham gia %d: trận đã đầy kết nối"
+      },
+      {
+        "ordinal": 1167,
+        "key": "[mpsplit] joiner %d's link to the battle %s: his link here closes in %.1f s",
+        "before": "",
+        "after": "[mpsplit] kết nối của người tham gia %d tới trận %s: kết nối này sẽ đóng trong %.1f giây"
+      },
+      {
+        "ordinal": 1168,
+        "key": "[mpsplit] joiner %d: no link to the battle could be made",
+        "before": "",
+        "after": "[mpsplit] người tham gia %d: không thể tạo kết nối tới trận"
+      },
+      {
+        "ordinal": 1170,
+        "key": "[mpsplit] START from the lobby: the battle in its own process, %d player(s) to wait for (this window one)",
+        "before": "",
+        "after": "[mpsplit] BẮT ĐẦU từ phòng chờ: trận chạy trong tiến trình riêng, chờ %d người chơi (có cửa sổ này)"
+      },
+      {
+        "ordinal": 1175,
+        "key": "[mpsplit] the battle hosts for %d link(s), the war held until %d player(s) are in",
+        "before": "",
+        "after": "[mpsplit] trận hỗ trợ %d kết nối, chờ đến khi %d người chơi vào"
+      },
+      {
+        "ordinal": 1176,
+        "key": "[mpsplit] the battle's process %d started: %s",
+        "before": "",
+        "after": "[mpsplit] tiến trình trận %d bắt đầu: %s"
+      },
+      {
+        "ordinal": 1177,
+        "key": "[mpsplit] the battle's process of an online match: %d player(s) to wait for, the host's seat side %d force %d",
+        "before": "",
+        "after": "[mpsplit] tiến trình trận trực tuyến: chờ %d người chơi, vị trí chủ phòng phe %d lực lượng %d"
+      },
+      {
+        "ordinal": 1178,
+        "key": "[mpsplit] the match is built in this window instead: %s",
+        "before": "",
+        "after": "[mpsplit] thay vào đó, trận được dựng tại cửa sổ này: %s"
+      },
+      {
+        "ordinal": 1179,
+        "key": "[mpsplit] the relay closed: %s (%d packets to the battle, %d from it, %d joiner link(s))",
+        "before": "",
+        "after": "[mpsplit] đã đóng bộ chuyển tiếp: %s (%d gói tới trận, %d từ trận, %d kết nối người tham gia)"
+      },
+      {
+        "ordinal": 1180,
+        "key": "[mpsplit] the Steam host did not open (%s)",
+        "before": "",
+        "after": "[mpsplit] không mở được máy chủ Steam (%s)"
+      },
+      {
+        "ordinal": 1184,
+        "key": "[mpsplit] the window's link to its battle closed (%s): the relay closes in %.1f s",
+        "before": "",
+        "after": "[mpsplit] kết nối cửa sổ tới trận đã đóng (%s): bộ chuyển tiếp đóng sau %.1f giây"
+      },
+      {
+        "ordinal": 1200,
+        "key": "[net] %s came in through LET PLAYER IN, after %d packets",
+        "before": "",
+        "after": "[net] %s đã vào bằng lệnh CHO NGƯỜI CHƠI VÀO, sau %d gói"
+      },
+      {
+        "ordinal": 1201,
+        "key": "[net] %s caught up: %d world events and %d men replayed in %.1f s, %.1f s after LIVE",
+        "before": "",
+        "after": "[net] %s đã đồng bộ: phát lại %d sự kiện thế giới và %d binh sĩ trong %.1f giây, %.1f giây sau khi TRỰC TIẾP"
+      },
+      {
+        "ordinal": 1202,
+        "key": "[net] %s is live",
+        "before": "",
+        "after": "[net] %s đã vào trận"
+      },
+      {
+        "ordinal": 1203,
+        "key": "[net] %s left; %s plays on (%d of his units now the host's)",
+        "before": "",
+        "after": "[net] %s đã rời đi; %s tiếp tục chơi (%d đơn vị của người đó do chủ phòng điều khiển)"
+      },
+      {
+        "ordinal": 1205,
+        "key": "[net] %s says bye: %s",
+        "before": "",
+        "after": "[net] %s rời đi: %s"
+      },
+      {
+        "ordinal": 1207,
+        "key": "[net] a joiner's '%s' refused: %s",
+        "before": "",
+        "after": "[net] '%s' từ người tham gia bị từ chối: %s"
+      },
+      {
+        "ordinal": 1209,
+        "key": "[net] a packet did not inflate (%d of %d)",
+        "before": "",
+        "after": "[net] không thể giải nén gói (%d trong %d)"
+      },
+      {
+        "ordinal": 1210,
+        "key": "[net] a player back on side %d player %d: %d of his own given back",
+        "before": "",
+        "after": "[net] người chơi quay lại phe %d vị trí %d: đã trả lại %d đơn vị của họ"
+      },
+      {
+        "ordinal": 1211,
+        "key": "[net] a snapshot did not read to its end: %d entries, stopped at %d, after kind %d%s, %d bytes left",
+        "before": "",
+        "after": "[net] không đọc hết snapshot: %d mục, dừng ở %d, sau loại %d%s, còn %d byte"
+      },
+      {
+        "ordinal": 1212,
+        "key": "[net] building the host's match: mode %d, seed %d%s",
+        "before": "",
+        "after": "[net] đang dựng trận của máy chủ: chế độ %d, seed %d%s"
+      },
+      {
+        "ordinal": 1213,
+        "key": "[net] caught up: %d world events, %d men, in %.1f s%s",
+        "before": "",
+        "after": "[net] đã đồng bộ: %d sự kiện thế giới, %d binh sĩ, trong %.1f giây%s"
+      },
+      {
+        "ordinal": 1214,
+        "key": "[net] closed: %s",
+        "before": "",
+        "after": "[net] đã đóng: %s"
+      },
+      {
+        "ordinal": 1215,
+        "key": "[net] connected to %s:%d after showing RETURN CODE %s",
+        "before": "",
+        "after": "[net] đã kết nối tới %s:%d sau khi hiện MÃ KẾT NỐI LẠI %s"
+      },
+      {
+        "ordinal": 1216,
+        "key": "[net] fingerprint mismatch from %d: %s",
+        "before": "",
+        "after": "[net] dấu vân tay không khớp từ %d: %s"
+      },
+      {
+        "ordinal": 1217,
+        "key": "[net] firewall: %s",
+        "before": "",
+        "after": "[net] tường lửa: %s"
+      },
+      {
+        "ordinal": 1219,
+        "key": "[net] hello from %s (%s)",
+        "before": "",
+        "after": "[net] lời chào từ %s (%s)"
+      },
+      {
+        "ordinal": 1220,
+        "key": "[net] his army kept for his return: %d men, %d hulls, %d units of side %d player %d",
+        "before": "",
+        "after": "[net] lực lượng được giữ để người chơi quay lại: %d binh sĩ, %d xe, %d đơn vị của phe %d vị trí %d"
+      },
+      {
+        "ordinal": 1221,
+        "key": "[net] hosting from the lobby: the map is up, %d joiner(s) to wait for",
+        "before": "",
+        "after": "[net] mở phòng từ phòng chờ: bản đồ đã sẵn sàng, chờ %d người tham gia"
+      },
+      {
+        "ordinal": 1222,
+        "key": "[net] hosting on port %d (%s)",
+        "before": "",
+        "after": "[net] mở phòng trên cổng %d (%s)"
+      },
+      {
+        "ordinal": 1223,
+        "key": "[net] hosting on port %d (%s); outside %s:%d mapping=%s inbound=%s router=%s %s",
+        "before": "",
+        "after": "[net] mở phòng trên cổng %d (%s); bên ngoài %s:%d mapping=%s inbound=%s router=%s %s"
+      },
+      {
+        "ordinal": 1224,
+        "key": "[net] hosting on port %d: checking the internet first",
+        "before": "",
+        "after": "[net] mở phòng trên cổng %d: kiểm tra internet trước"
+      },
+      {
+        "ordinal": 1225,
+        "key": "[net] hosting on Steam as %d",
+        "before": "",
+        "after": "[net] mở phòng Steam với ID %d"
+      },
+      {
+        "ordinal": 1226,
+        "key": "[net] joining %s",
+        "before": "",
+        "after": "[net] đang tham gia %s"
+      },
+      {
+        "ordinal": 1227,
+        "key": "[net] joining %s%s",
+        "before": "",
+        "after": "[net] đang tham gia %s%s"
+      },
+      {
+        "ordinal": 1228,
+        "key": "[net] joining %s's match: closing this machine's %s first",
+        "before": "",
+        "after": "[net] đang tham gia trận của %s: đóng %s trên máy này trước"
+      },
+      {
+        "ordinal": 1229,
+        "key": "[net] joining %s: asking where port %d appears from first",
+        "before": "",
+        "after": "[net] đang tham gia %s: trước hết kiểm tra cổng %d xuất hiện từ đâu"
+      },
+      {
+        "ordinal": 1230,
+        "key": "[net] joining %s:%d%s",
+        "before": "",
+        "after": "[net] đang tham gia %s:%d%s"
+      },
+      {
+        "ordinal": 1231,
+        "key": "[net] LET PLAYER IN: %s never arrived",
+        "before": "",
+        "after": "[net] CHO NGƯỜI CHƠI VÀO: %s không đến"
+      },
+      {
+        "ordinal": 1232,
+        "key": "[net] LET PLAYER IN: knocking at %s from port %d",
+        "before": "",
+        "after": "[net] CHO NGƯỜI CHƠI VÀO: đang yêu cầu %s từ cổng %d"
+      },
+      {
+        "ordinal": 1233,
+        "key": "[net] live",
+        "before": "",
+        "after": "[net] đã vào trận"
+      },
+      {
+        "ordinal": 1236,
+        "key": "[net] no answer from %s:%d after %d s: RETURN CODE %s (%s:%d)",
+        "before": "",
+        "after": "[net] không có phản hồi từ %s:%d sau %d giây: MÃ KẾT NỐI LẠI %s (%s:%d)"
+      },
+      {
+        "ordinal": 1237,
+        "key": "[net] no such order: %s",
+        "before": "",
+        "after": "[net] không có lệnh: %s"
+      },
+      {
+        "ordinal": 1238,
+        "key": "[net] peer %d (%s) left",
+        "before": "",
+        "after": "[net] máy khách %d (%s) đã rời đi"
+      },
+      {
+        "ordinal": 1239,
+        "key": "[net] peer %d (%s) took a seat on side %d whose army %s already plays: he watches",
+        "before": "",
+        "after": "[net] máy khách %d (%s) chọn vị trí phe %d có lực lượng do %s điều khiển: chỉ xem"
+      },
+      {
+        "ordinal": 1240,
+        "key": "[net] peer %d connected from %s",
+        "before": "",
+        "after": "[net] máy khách %d đã kết nối từ %s"
+      },
+      {
+        "ordinal": 1241,
+        "key": "[net] peer %d connected over Steam (%d, seat %s)",
+        "before": "",
+        "after": "[net] máy khách %d đã kết nối qua Steam (%d, vị trí %s)"
+      },
+      {
+        "ordinal": 1242,
+        "key": "[net] peer %d is Steam %d through its battle's window (seat %s)",
+        "before": "",
+        "after": "[net] máy khách %d là Steam %d qua cửa sổ trận đấu (vị trí %s)"
+      },
+      {
+        "ordinal": 1247,
+        "key": "[net] peer %d seated on side %d force %d (its own battle's window)",
+        "before": "",
+        "after": "[net] máy khách %d ở phe %d lực lượng %d (cửa sổ trận đấu riêng)"
+      },
+      {
+        "ordinal": 1249,
+        "key": "[net] peer %d silent for %d s -- cutting the connection%s",
+        "before": "",
+        "after": "[net] máy khách %d không phản hồi trong %d giây -- ngắt kết nối%s"
+      },
+      {
+        "ordinal": 1250,
+        "key": "[net] QUICK MATCH: %d of %d joiner(s) in when the wait ended%s: the match is called off",
+        "before": "",
+        "after": "[net] GHÉP TRẬN NHANH: %d trong %d người tham gia đã vào khi hết hạn chờ%s: trận đấu đã hủy"
+      },
+      {
+        "ordinal": 1251,
+        "key": "[net] refused %d: %s",
+        "before": "",
+        "after": "[net] từ chối %d: %s"
+      },
+      {
+        "ordinal": 1252,
+        "key": "[net] refused a packet claiming %d bytes",
+        "before": "",
+        "after": "[net] từ chối gói tin khai báo %d byte"
+      },
+      {
+        "ordinal": 1253,
+        "key": "[net] refused an order from %d: %s%s",
+        "before": "",
+        "after": "[net] từ chối lệnh từ %d: %s%s"
+      },
+      {
+        "ordinal": 1254,
+        "key": "[net] refused by host: %s",
+        "before": "",
+        "after": "[net] bị máy chủ từ chối: %s"
+      },
+      {
+        "ordinal": 1255,
+        "key": "[net] rematch: the host presses RESTART",
+        "before": "",
+        "after": "[net] đấu lại: máy chủ nhấn KHỞI ĐỘNG LẠI"
+      },
+      {
+        "ordinal": 1257,
+        "key": "[net] sent the war so far: %d world events, %d men",
+        "before": "",
+        "after": "[net] đã gửi trạng thái cuộc chiến: %d sự kiện thế giới, %d binh sĩ"
+      },
+      {
+        "ordinal": 1258,
+        "key": "[net] SKIRMISH RTS from the lobby: %s, fog %s, %s",
+        "before": "",
+        "after": "[net] GIAO TRANH RTS từ phòng chờ: %s, sương mù %s, %s"
+      },
+      {
+        "ordinal": 1259,
+        "key": "[net] START from the lobby: %s, host on side %d force %d, humans %s, forces %s; the map first, the host after, %d joiner(s) to wait for",
+        "before": "",
+        "after": "[net] BẮT ĐẦU từ phòng chờ: %s, chủ phòng ở phe %d lực lượng %d, người chơi %s, lực lượng %s; bản đồ trước, máy chủ sau, chờ %d người tham gia"
+      },
+      {
+        "ordinal": 1260,
+        "key": "[net] START: closing this machine's link to %s's game from the match before (stage %d); the join is made when the map is up",
+        "before": "",
+        "after": "[net] BẮT ĐẦU: đóng kết nối máy này tới game của %s từ trận trước (giai đoạn %d); tham gia khi bản đồ đã dựng"
+      },
+      {
+        "ordinal": 1261,
+        "key": "[net] Steam would not begin a connection to %s (%s), %d time(s): trying again every %.0f s",
+        "before": "",
+        "after": "[net] Steam không mở được kết nối tới %s (%s), %d lần: thử lại mỗi %.0f giây"
+      },
+      {
+        "ordinal": 1262,
+        "key": "[net] the connect to %s failed %d s into the join (%d so far): the next in %.0f s",
+        "before": "",
+        "after": "[net] kết nối tới %s thất bại sau %d giây tham gia (%d lần): thử tiếp sau %.0f giây"
+      },
+      {
+        "ordinal": 1263,
+        "key": "[net] the host refused an order: %s",
+        "before": "",
+        "after": "[net] máy chủ từ chối lệnh: %s"
+      },
+      {
+        "ordinal": 1264,
+        "key": "[net] the lobby's seats stood in for: %d forces on side 0, %d on side 1",
+        "before": "",
+        "after": "[net] các vị trí trong phòng chờ tương ứng: %d lực lượng phe 0, %d phe 1"
+      },
+      {
+        "ordinal": 1265,
+        "key": "[net] the lobby's seats stood in for: %s, the host on w1, joiners on %s, humans %s, forces %s, the general's seats %s",
+        "before": "",
+        "after": "[net] vị trí phòng chờ tương ứng: %s, chủ phòng ở w1, người tham gia ở %s, người chơi %s, lực lượng %s, vị trí tướng %s"
+      },
+      {
+        "ordinal": 1266,
+        "key": "[net] the lobby's seats stood in for: three sides, the host on 0, joiners on %s, humans %s",
+        "before": "",
+        "after": "[net] vị trí phòng chờ tương ứng: ba phe, chủ phòng ở 0, người tham gia ở %s, người chơi %s"
+      },
+      {
+        "ordinal": 1267,
+        "key": "[net] the war released: %d of %d joiners in",
+        "before": "",
+        "after": "[net] cuộc chiến bắt đầu: %d trong %d người tham gia đã vào"
+      },
+      {
+        "ordinal": 1268,
+        "key": "[net] the war so far ended short: %d of %d events",
+        "before": "",
+        "after": "[net] dữ liệu cuộc chiến kết thúc sớm: %d trong %d sự kiện"
+      },
+      {
+        "ordinal": 1269,
+        "key": "[net] this machine plays side %d (%s) of %d",
+        "before": "",
+        "after": "[net] máy này chơi phe %d (%s) trong %d phe"
+      },
+      {
+        "ordinal": 1270,
+        "key": "[net] this port appears from outside as %s:%d (mapping %s)",
+        "before": "",
+        "after": "[net] cổng này xuất hiện bên ngoài là %s:%d (ánh xạ %s)"
+      },
+      {
+        "ordinal": 1271,
+        "key": "[net] trying the host over Steam again (%d s)",
+        "before": "",
+        "after": "[net] đang thử lại kết nối máy chủ qua Steam (%d giây)"
+      },
+      {
+        "ordinal": 1272,
+        "key": "[net] turned a player away: %s",
+        "before": "",
+        "after": "[net] từ chối người chơi: %s"
+      },
+      {
+        "ordinal": 2881,
+        "key": "[quickmatch] %s room %d",
+        "before": "",
+        "after": "[quickmatch] %s phòng %d"
+      },
+      {
+        "ordinal": 2882,
+        "key": "[quickmatch] called off (%s): searching again",
+        "before": "",
+        "after": "[quickmatch] đã hủy (%s): tìm kiếm lại"
+      },
+      {
+        "ordinal": 2883,
+        "key": "[quickmatch] left the match before it began",
+        "before": "",
+        "after": "[quickmatch] đã rời trận trước khi bắt đầu"
+      },
+      {
+        "ordinal": 2884,
+        "key": "[quickmatch] no answer from room %d in %.0f s: the next",
+        "before": "",
+        "after": "[quickmatch] phòng %d không phản hồi trong %.0f giây: chuyển phòng kế tiếp"
+      },
+      {
+        "ordinal": 2885,
+        "key": "[quickmatch] no room from Steam in %.0f s: again",
+        "before": "",
+        "after": "[quickmatch] Steam không có phòng trong %.0f giây: thử lại"
+      },
+      {
+        "ordinal": 2886,
+        "key": "[quickmatch] opened room %d for a %s (%s)",
+        "before": "",
+        "after": "[quickmatch] đã mở phòng %d cho %s (%s)"
+      },
+      {
+        "ordinal": 2887,
+        "key": "[quickmatch] room %d is full: ACCEPT for %d s",
+        "before": "",
+        "after": "[quickmatch] phòng %d đã đầy: CHẤP NHẬN trong %d giây"
+      },
+      {
+        "ordinal": 2888,
+        "key": "[quickmatch] room %d opens again (%d in, %d s left, %d did not answer)",
+        "before": "",
+        "after": "[quickmatch] phòng %d mở lại (%d người đã vào, còn %d giây, %d người không phản hồi)"
+      },
+      {
+        "ordinal": 2889,
+        "key": "[quickmatch] room %d ranks above %d: moving there",
+        "before": "",
+        "after": "[quickmatch] phòng %d có hạng cao hơn %d: chuyển đến đó"
+      },
+      {
+        "ordinal": 2890,
+        "key": "[quickmatch] room %d turned this game away (%d)",
+        "before": "",
+        "after": "[quickmatch] phòng %d từ chối trò chơi này (%d)"
+      },
+      {
+        "ordinal": 2891,
+        "key": "[quickmatch] room %d: a player who never answered is still in it after %d s: shut",
+        "before": "",
+        "after": "[quickmatch] phòng %d: có người chưa trả lời vẫn ở trong đó sau %d giây: đóng"
+      },
+      {
+        "ordinal": 2892,
+        "key": "[quickmatch] room %d: everyone accepted: %s, %s",
+        "before": "",
+        "after": "[quickmatch] phòng %d: tất cả đã chấp nhận: %s, %s"
+      },
+      {
+        "ordinal": 2893,
+        "key": "[quickmatch] room %d: its owner is gone without leaving: out",
+        "before": "",
+        "after": "[quickmatch] phòng %d: chủ phòng đã đi mà không rời phòng: ra ngoài"
+      },
+      {
+        "ordinal": 2894,
+        "key": "[quickmatch] room %d: START refused for %.0f s: %s",
+        "before": "",
+        "after": "[quickmatch] phòng %d: BẮT ĐẦU bị từ chối trong %.0f giây: %s"
+      },
+      {
+        "ordinal": 2895,
+        "key": "[quickmatch] search ended%s",
+        "before": "",
+        "after": "[quickmatch] tìm kiếm đã kết thúc%s"
+      },
+      {
+        "ordinal": 2896,
+        "key": "[quickmatch] searching: %s, %s, %s",
+        "before": "",
+        "after": "[quickmatch] đang tìm: %s, %s, %s"
+      },
+      {
+        "ordinal": 2897,
+        "key": "[quickmatch] Steam made no room (%d): again in %.0f s",
+        "before": "",
+        "after": "[quickmatch] Steam không tạo phòng (%d): thử lại sau %.0f giây"
+      },
+      {
+        "ordinal": 2927,
+        "key": "[replay] %s reached %d MB: the rest of this match is not recorded",
+        "before": "",
+        "after": "[replay] %s đạt %d MB: phần còn lại của trận này không được ghi"
+      },
+      {
+        "ordinal": 2928,
+        "key": "[replay] %s: %d records, %.2f MB, recorded %s at protocol %d (this build %d)%s",
+        "before": "",
+        "after": "[replay] %s: %d bản ghi, %.2f MB, ghi lúc %s theo giao thức %d (bản dựng này %d)%s"
+      },
+      {
+        "ordinal": 2929,
+        "key": "[replay] built; playing from the LIVE packet: %.1f s of the host's war in the file",
+        "before": "",
+        "after": "[replay] đã dựng; phát từ gói TRỰC TIẾP: %.1f giây cuộc chiến của chủ phòng trong tệp"
+      },
+      {
+        "ordinal": 2930,
+        "key": "[replay] cannot play %s: %s",
+        "before": "",
+        "after": "[replay] không thể phát %s: %s"
+      },
+      {
+        "ordinal": 2935,
+        "key": "[replay] could not write %s (%s)",
+        "before": "",
+        "after": "[replay] không thể ghi %s (%s)"
+      },
+      {
+        "ordinal": 2936,
+        "key": "[replay] ended",
+        "before": "",
+        "after": "[replay] đã kết thúc"
+      },
+      {
+        "ordinal": 2937,
+        "key": "[replay] filmed %d frames to %s",
+        "before": "",
+        "after": "[replay] đã ghi %d khung hình vào %s"
+      },
+      {
+        "ordinal": 2938,
+        "key": "[replay] from the menu: %s",
+        "before": "",
+        "after": "[replay] từ menu: %s"
+      },
+      {
+        "ordinal": 2939,
+        "key": "[replay] match %d",
+        "before": "",
+        "after": "[replay] trận %d"
+      },
+      {
+        "ordinal": 2940,
+        "key": "[replay] match %d over: men=%d shots=%d moving-frames=%d%s",
+        "before": "",
+        "after": "[replay] trận %d kết thúc: binh sĩ=%d lượt bắn=%d khung di chuyển=%d%s"
+      },
+      {
+        "ordinal": 2941,
+        "key": "[replay] no session to play into",
+        "before": "",
+        "after": "[replay] không có phiên để phát lại"
+      },
+      {
+        "ordinal": 2942,
+        "key": "[replay] not recording this match: %d MB of disk free",
+        "before": "",
+        "after": "[replay] không ghi trận này: ổ đĩa còn trống %d MB"
+      },
+      {
+        "ordinal": 2945,
+        "key": "[replay] recorded %d packets (%.1f KB) and %d traces to %s",
+        "before": "",
+        "after": "[replay] đã ghi %d gói (%.1f KB) và %d vết theo dõi vào %s"
+      },
+      {
+        "ordinal": 2946,
+        "key": "[replay] recording this match to %s",
+        "before": "",
+        "after": "[replay] đang ghi trận này vào %s"
+      },
+      {
+        "ordinal": 2947,
+        "key": "[replay] recording what this joiner hears to %s",
+        "before": "",
+        "after": "[replay] đang ghi dữ liệu người tham gia nhận vào %s"
+      },
+      {
+        "ordinal": 2948,
+        "key": "[replay] speed %s",
+        "before": "",
+        "after": "[replay] tốc độ %s"
+      },
+      {
+        "ordinal": 2949,
+        "key": "[replay] the battle's process records its window's match as single player's replay",
+        "before": "",
+        "after": "[replay] tiến trình trận ghi trận của cửa sổ dưới dạng phát lại chơi đơn"
+      },
+      {
+        "ordinal": 2950,
+        "key": "[replay] the battle's process records nothing: %s",
+        "before": "",
+        "after": "[replay] tiến trình trận không ghi gì: %s"
+      },
+      {
+        "ordinal": 2951,
+        "key": "[replay] the end: fed %d packets over %.1f s of the host's war (%s)",
+        "before": "",
+        "after": "[replay] kết thúc: đã nạp %d gói qua %.1f giây cuộc chiến của máy chủ (%s)"
+      },
+      {
+        "ordinal": 2952,
+        "key": "[replay] the file never reached LIVE: nothing to play",
+        "before": "",
+        "after": "[replay] tệp chưa bao giờ đạt TRỰC TIẾP: không có gì để phát"
+      },
+      {
+        "ordinal": 2953,
+        "key": "[replay] the game's own settings back after the replay",
+        "before": "",
+        "after": "[replay] khôi phục thiết lập riêng của game sau khi phát lại"
+      },
+      {
+        "ordinal": 2954,
+        "key": "[replay] the host records what joiner %d gets",
+        "before": "",
+        "after": "[replay] máy chủ ghi những gì người tham gia %d nhận được"
+      },
+      {
+        "ordinal": 2955,
+        "key": "[replay] the host's match offered; building it",
+        "before": "",
+        "after": "[replay] đã cung cấp trận của máy chủ; đang dựng"
+      },
+      {
+        "ordinal": 2957,
+        "key": "[replay] the recording ended (%s): %s, %d packets, %.1f MB",
+        "before": "",
+        "after": "[replay] ghi hình kết thúc (%s): %s, %d gói, %.1f MB"
+      },
+      {
+        "ordinal": 2958,
+        "key": "[replay] this build made the map differently from the one recorded (%s): %s",
+        "before": "",
+        "after": "[replay] bản dựng này tạo bản đồ khác bản đã ghi (%s): %s"
+      },
+      {
+        "ordinal": 2959,
+        "key": "[replay] to the menu",
+        "before": "",
+        "after": "[replay] về menu"
+      },
+      {
+        "ordinal": 2960,
+        "key": "[replay] tour: part %d at film %.1f s",
+        "before": "",
+        "after": "[replay] xem toàn cảnh: phần %d ở giây %.1f của phim"
+      },
+      {
+        "ordinal": 2962,
+        "key": "[report] --report asked for Sentry but addons/sentry is not loaded",
+        "before": "",
+        "after": "[report] --report yêu cầu Sentry nhưng addons/sentry chưa được nạp"
+      },
+      {
+        "ordinal": 2963,
+        "key": "[report] a run from source found a DSN in the project settings (a build in progress?): closed, nothing sent",
+        "before": "",
+        "after": "[report] phiên chạy từ nguồn có DSN trong thiết lập dự án (bản dựng đang thực hiện?): đã đóng, không gửi gì"
+      },
+      {
+        "ordinal": 2964,
+        "key": "[report] frame metrics off on this install (%s)",
+        "before": "",
+        "after": "[report] tắt số liệu khung hình ở bản cài này (%s)"
+      },
+      {
+        "ordinal": 2965,
+        "key": "[report] off (OPTIONS)",
+        "before": "",
+        "after": "[report] tắt (TÙY CHỌN)"
+      },
+      {
+        "ordinal": 2966,
+        "key": "[report] off by the tester's choice (OPTIONS)",
+        "before": "",
+        "after": "[report] người thử nghiệm đã tắt (TÙY CHỌN)"
+      },
+      {
+        "ordinal": 2967,
+        "key": "[report] on: %s",
+        "before": "",
+        "after": "[report] bật: %s"
+      },
+      {
+        "ordinal": 2968,
+        "key": "[report] Sentry did not start with the DSN given",
+        "before": "",
+        "after": "[report] Sentry không khởi chạy với DSN được cung cấp"
+      },
+      {
+        "ordinal": 2969,
+        "key": "[report] sentry/options/attach_log is on: every report carries the whole log as well",
+        "before": "",
+        "after": "[report] sentry/options/attach_log đang bật: mỗi báo cáo kèm toàn bộ nhật ký"
+      },
+      {
+        "ordinal": 2978,
+        "key": "[report] the demo's budget: every crash and freeze, each other error once a session (%d at most), no log lines",
+        "before": "",
+        "after": "[report] giới hạn bản demo: mọi sự cố và treo, mỗi lỗi khác một lần mỗi phiên (tối đa %d), không gửi dòng nhật ký"
+      },
+      {
+        "ordinal": 2979,
+        "key": "[report] the launch's budget: %s",
+        "before": "",
+        "after": "[report] giới hạn phiên này: %s"
+      },
+      {
+        "ordinal": 2980,
+        "key": "[report] this Sentry SDK has no _set_before_send: no error cap and the whole log on every report",
+        "before": "",
+        "after": "[report] SDK Sentry này không có _set_before_send: không giới hạn lỗi và mọi báo cáo kèm toàn bộ nhật ký"
+      },
+      {
+        "ordinal": 3106,
+        "key": "[saves]   ...and %d more",
+        "before": "",
+        "after": "[saves]   ...và thêm %d"
+      },
+      {
+        "ordinal": 3107,
+        "key": "[saves]   failed: %s",
+        "before": "",
+        "after": "[saves]   thất bại: %s"
+      },
+      {
+        "ordinal": 3108,
+        "key": "[saves]   missing: %d of %s",
+        "before": "",
+        "after": "[saves]   thiếu: %d trong %s"
+      },
+      {
+        "ordinal": 3109,
+        "key": "[saves] %d drawn batches made in play had no rows this process could read; a load lays them out empty: %s",
+        "before": "",
+        "after": "[saves] %d lô kết xuất tạo khi chơi không có dòng mà tiến trình này đọc được; khi tải, các lô đó sẽ trống: %s"
+      },
+      {
+        "ordinal": 3110,
+        "key": "[saves] a header holds something that is not plain data",
+        "before": "",
+        "after": "[saves] phần đầu chứa dữ liệu không phải dạng thuần"
+      },
+      {
+        "ordinal": 3111,
+        "key": "[saves] refused before anything was let go: a save from before a batch's rows were kept, %d drawn with none",
+        "before": "",
+        "after": "[saves] từ chối trước khi bỏ bất kỳ mục nào: bản lưu từ trước khi giữ các dòng của lô, %d lô kết xuất không có dòng"
+      },
+      {
+        "ordinal": 3112,
+        "key": "[saves] SAVE AND LOAD: %s",
+        "before": "",
+        "after": "[saves] LƯU VÀ TẢI: %s"
+      },
+      {
+        "ordinal": 3113,
+        "key": "[saves] SAVE GAME: %s",
+        "before": "",
+        "after": "[saves] LƯU GAME: %s"
+      },
+      {
+        "ordinal": 3114,
+        "key": "[saves] the deals the saved battle was played with, handed to its build: %s",
+        "before": "",
+        "after": "[saves] đã chuyển các thiết lập của trận lưu cho quá trình dựng: %s"
+      },
+      {
+        "ordinal": 3115,
+        "key": "[saves] the directory is too big",
+        "before": "",
+        "after": "[saves] thư mục quá lớn"
+      },
+      {
+        "ordinal": 3116,
+        "key": "[saves] the header is %d bytes (at most %d)",
+        "before": "",
+        "after": "[saves] phần đầu có %d byte (tối đa %d)"
+      },
+      {
+        "ordinal": 3117,
+        "key": "[saves] the load read back %d men who were in no section at the save, and left out %d leftovers of earlier matches and %d parts nobody in the battle owned",
+        "before": "",
+        "after": "[saves] khi tải, đã đọc lại %d binh sĩ không thuộc phân đội nào lúc lưu, bỏ qua %d mục còn sót từ trận trước và %d phần không ai sở hữu trong trận"
+      },
+      {
+        "ordinal": 3118,
+        "key": "[saves] the load refused: %d steps failed; %d of the game's own neither found nor made (%d missing in all)",
+        "before": "",
+        "after": "[saves] từ chối tải: %d bước thất bại; %d mục của game không tìm thấy hoặc không tạo được (tổng thiếu %d)"
+      },
+      {
+        "ordinal": 3119,
+        "key": "[saves] the replay the build began was let go: %s (%s)",
+        "before": "",
+        "after": "[saves] đã bỏ bản phát lại khởi tạo lúc dựng: %s (%s)"
+      },
+      {
+        "ordinal": 3120,
+        "key": "[saves] the sandbox's own settings were not taken: %s",
+        "before": "",
+        "after": "[saves] không áp dụng thiết lập riêng của chế độ Tự do: %s"
+      },
+      {
+        "ordinal": 3121,
+        "key": "[saves] the screen laid under the card: %d parts ran %d frames over the held battle",
+        "before": "",
+        "after": "[saves] màn hình dưới thẻ: %d phần chạy %d khung hình trên trận đang tạm dừng"
+      },
+      {
+        "ordinal": 3210,
+        "key": "[solosplit] not on a Mac build: macOS's Game Mode holds a second process back",
+        "before": "",
+        "after": "[solosplit] không hỗ trợ bản dựng Mac: Chế độ Game của macOS cản tiến trình thứ hai"
+      },
+      {
+        "ordinal": 3211,
+        "key": "[solosplit] the battle's process %d builds its window's match: mode %d, seed %d",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d dựng trận của cửa sổ: chế độ %d, seed %d"
+      },
+      {
+        "ordinal": 3212,
+        "key": "[solosplit] the battle's process %d did not end by itself: ended",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d không tự kết thúc: đã dừng"
+      },
+      {
+        "ordinal": 3213,
+        "key": "[solosplit] the battle's process %d outlived its window's link: ended",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d vẫn chạy sau khi kết nối cửa sổ đóng: đã dừng"
+      },
+      {
+        "ordinal": 3214,
+        "key": "[solosplit] the battle's process %d started: %s",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d đã bắt đầu: %s"
+      },
+      {
+        "ordinal": 3216,
+        "key": "[solosplit] the battle's process could not read its match (%s)",
+        "before": "",
+        "after": "[solosplit] tiến trình trận không thể đọc trận của mình (%s)"
+      },
+      {
+        "ordinal": 3217,
+        "key": "[solosplit] the battle's process could not write %s",
+        "before": "",
+        "after": "[solosplit] tiến trình trận không thể ghi %s"
+      },
+      {
+        "ordinal": 3218,
+        "key": "[solosplit] the battle's process ends: %s",
+        "before": "",
+        "after": "[solosplit] tiến trình trận kết thúc: %s"
+      },
+      {
+        "ordinal": 3219,
+        "key": "[solosplit] the battle's process found no free port from %d",
+        "before": "",
+        "after": "[solosplit] tiến trình trận không tìm được cổng trống từ %d"
+      },
+      {
+        "ordinal": 3223,
+        "key": "[solosplit] the match is built in this window instead: %s",
+        "before": "",
+        "after": "[solosplit] trận được dựng trong cửa sổ này: %s"
+      },
+      {
+        "ordinal": 3225,
+        "key": "[solosplit] the window asks its battle for save %d (%d men's wounds with it)",
+        "before": "",
+        "after": "[solosplit] cửa sổ yêu cầu trận lưu %d (kèm vết thương của %d binh sĩ)"
+      },
+      {
+        "ordinal": 3226,
+        "key": "[solosplit] the window asks its battle to stop (the battle's clock %d us)",
+        "before": "",
+        "after": "[solosplit] cửa sổ yêu cầu trận dừng (đồng hồ trận %d us)"
+      },
+      {
+        "ordinal": 3228,
+        "key": "[solosplit] the window leaves its battle for a saved game",
+        "before": "",
+        "after": "[solosplit] cửa sổ rời trận để mở bản lưu"
+      },
+      {
+        "ordinal": 3231,
+        "key": "[solosplit] the window's link to its battle closed (%s)",
+        "before": "",
+        "after": "[solosplit] kết nối cửa sổ tới trận đã đóng (%s)"
+      },
+      {
+        "ordinal": 3232,
+        "key": "[solosplit] the window's save %d: %s",
+        "before": "",
+        "after": "[solosplit] bản lưu cửa sổ %d: %s"
+      }
+    ],
+    "v0.1.275/05_Review.json": [
+      {
+        "ordinal": 8,
+        "key": "[ahead] the copy %d did not answer the match: ended, and a new one started",
+        "before": "",
+        "after": "[ahead] bản sao %d không phản hồi trận: đã dừng và khởi động bản mới"
+      },
+      {
+        "ordinal": 9,
+        "key": "[ahead] the copy %d did not end by itself: ended",
+        "before": "",
+        "after": "[ahead] bản sao %d không tự kết thúc: đã dừng"
+      },
+      {
+        "ordinal": 10,
+        "key": "[ahead] the copy %d has the match, %d ms after it was written; it was started %.1f s before",
+        "before": "",
+        "after": "[ahead] bản sao %d đã có trận, %d ms sau khi được ghi; đã khởi chạy trước đó %.1f giây"
+      },
+      {
+        "ordinal": 11,
+        "key": "[ahead] the copy %d is still starting, %.1f s in: the match waits for it",
+        "before": "",
+        "after": "[ahead] bản sao %d vẫn đang khởi chạy, đã qua %.1f giây: trận đang chờ"
+      },
+      {
+        "ordinal": 12,
+        "key": "[ahead] the copy ends after waiting %.1f s: %s",
+        "before": "",
+        "after": "[ahead] bản sao kết thúc sau khi đợi %.1f giây: %s"
+      },
+      {
+        "ordinal": 13,
+        "key": "[ahead] the copy for the battle, process %d, started as %s's page opened",
+        "before": "",
+        "after": "[ahead] bản sao trận, tiến trình %d, khởi chạy khi trang %s mở"
+      },
+      {
+        "ordinal": 46,
+        "key": "[campaign] %d of the player's orders go on",
+        "before": "",
+        "after": "[campaign] %d lệnh của người chơi tiếp tục được thực hiện"
+      },
+      {
+        "ordinal": 47,
+        "key": "[campaign] %s: %d sheds and posts back",
+        "before": "",
+        "after": "[campaign] %s: khôi phục %d công trình sản xuất và trạm"
+      },
+      {
+        "ordinal": 65,
+        "key": "[files] %s did not get its name in %d ms",
+        "before": "",
+        "after": "[files] %s chưa nhận tên trong %d ms"
+      },
+      {
+        "ordinal": 66,
+        "key": "[files] %s had its name after %d ms: something was reading it",
+        "before": "",
+        "after": "[files] %s nhận tên sau %d ms: có tiến trình đang đọc"
+      },
+      {
+        "ordinal": 101,
+        "key": "[load] shaders to build anew here: the card says so (%s)",
+        "before": "",
+        "after": "[load] cần dựng lại shader tại đây: thẻ đã thông báo (%s)"
+      },
+      {
+        "ordinal": 102,
+        "key": "[lobby] %s left the lobby before the match (it said \"%s\"): open again",
+        "before": "",
+        "after": "[lobby] %s đã rời phòng trước khi trận bắt đầu (thông báo \"%s\"): mở lại"
+      },
+      {
+        "ordinal": 103,
+        "key": "[lobby] the host is %s",
+        "before": "",
+        "after": "[lobby] chủ phòng là %s"
+      },
+      {
+        "ordinal": 111,
+        "key": "[mpsplit] joiner %d is back on a newer link: his old one here is left to Steam",
+        "before": "",
+        "after": "[mpsplit] người tham gia %d đã quay lại qua kết nối mới: để Steam xử lý kết nối cũ"
+      },
+      {
+        "ordinal": 112,
+        "key": "[mpsplit] the battle's process %d is gone under the match: %s",
+        "before": "",
+        "after": "[mpsplit] tiến trình trận %d đã dừng trong trận: %s"
+      },
+      {
+        "ordinal": 113,
+        "key": "[mpsplit] the battle's process ends: %s",
+        "before": "",
+        "after": "[mpsplit] tiến trình trận kết thúc: %s"
+      },
+      {
+        "ordinal": 114,
+        "key": "[mpsplit] the game closes over a war: its battle saves it and ends by itself",
+        "before": "",
+        "after": "[mpsplit] game đóng khi cuộc chiến đang diễn ra: trận tự lưu và kết thúc"
+      },
+      {
+        "ordinal": 115,
+        "key": "[mpsplit] the lobby is not the one START was pressed in, or no longer starting: not told",
+        "before": "",
+        "after": "[mpsplit] phòng chờ không phải nơi nhấn BẮT ĐẦU, hoặc không còn đang khởi chạy: không thông báo"
+      },
+      {
+        "ordinal": 116,
+        "key": "[mpsplit] the match closed before its map was up: the lobby is open again",
+        "before": "",
+        "after": "[mpsplit] trận đã đóng trước khi bản đồ sẵn sàng: phòng chờ mở lại"
+      },
+      {
+        "ordinal": 117,
+        "key": "[mpsplit] the war's battle %d did not end by itself: ended",
+        "before": "",
+        "after": "[mpsplit] trận %d không tự kết thúc: đã dừng"
+      },
+      {
+        "ordinal": 118,
+        "key": "[mpsplit] the window is ready and the lobby told: the wait for the players begins, %d of them this window one",
+        "before": "",
+        "after": "[mpsplit] cửa sổ đã sẵn sàng và thông báo phòng chờ: bắt đầu chờ %d người chơi, tính cả cửa sổ này"
+      },
+      {
+        "ordinal": 119,
+        "key": "[mpsplit] the window joins its battle on 127.0.0.1:%d, %.1f s after START; the joiners' host is open%s",
+        "before": "",
+        "after": "[mpsplit] cửa sổ kết nối trận qua 127.0.0.1:%d, %.1f giây sau BẮT ĐẦU; máy chủ cho người tham gia đã mở%s"
+      },
+      {
+        "ordinal": 120,
+        "key": "[mpsplit] this window's own map is up and it answers (%d quick frames in a row, %.1f s after its card went): the lobby hears it is ready",
+        "before": "",
+        "after": "[mpsplit] bản đồ của cửa sổ đã dựng và phản hồi (%d khung hình nhanh liên tiếp, %.1f giây sau khi thẻ biến mất): phòng chờ nhận trạng thái sẵn sàng"
+      },
+      {
+        "ordinal": 124,
+        "key": "[net] %s left the lobby before the match began (this game's stage %d): not waited for any longer",
+        "before": "",
+        "after": "[net] %s rời phòng chờ trước khi trận bắt đầu (giai đoạn của game %d): không chờ nữa"
+      },
+      {
+        "ordinal": 125,
+        "key": "[net] a %s of %d KB goes to %s in parts",
+        "before": "",
+        "after": "[net] %s có kích thước %d KB được gửi tới %s theo từng phần"
+      },
+      {
+        "ordinal": 126,
+        "key": "[net] back to the lobby's page: %s",
+        "before": "",
+        "after": "[net] trở về trang phòng chờ: %s"
+      },
+      {
+        "ordinal": 127,
+        "key": "[net] fingerprint mismatch from %d: %s (%s)",
+        "before": "",
+        "after": "[net] dấu vân tay không khớp từ %d: %s (%s)"
+      },
+      {
+        "ordinal": 128,
+        "key": "[net] in parts: %d sent, %d put together, %d given up, the longest %d KB",
+        "before": "",
+        "after": "[net] theo phần: đã gửi %d, ghép %d, bỏ %d, dài nhất %d KB"
+      },
+      {
+        "ordinal": 129,
+        "key": "[net] joiner %d's line is full (%d KB wait): %d of %d snapshots held back since the last such line",
+        "before": "",
+        "after": "[net] kết nối người tham gia %d đã đầy (%d KB đang chờ): giữ lại %d trong %d snapshot kể từ thông báo trước"
+      },
+      {
+        "ordinal": 130,
+        "key": "[net] part %d of %d of a message came out of its place",
+        "before": "",
+        "after": "[net] phần %d trong %d của thông báo đến sai thứ tự"
+      },
+      {
+        "ordinal": 131,
+        "key": "[net] READY not said: %s while this machine loaded (role %d, stage %d, \"%s\")",
+        "before": "",
+        "after": "[net] không gửi SẴN SÀNG: %s khi máy này tải (vai trò %d, giai đoạn %d, \"%s\")"
+      },
+      {
+        "ordinal": 132,
+        "key": "[net] the lobby's match is up and waits for this player, who was still loading at its START: joining it",
+        "before": "",
+        "after": "[net] trận của phòng chờ đã sẵn sàng và đang chờ người chơi này, người vẫn tải lúc BẮT ĐẦU: đang tham gia"
+      },
+      {
+        "ordinal": 133,
+        "key": "[net] the map changed under the loading card, after its round was laid: boxes %s, then %s",
+        "before": "",
+        "after": "[net] bản đồ thay đổi dưới thẻ tải sau khi dựng hiệp: các khối %s, sau đó %s"
+      },
+      {
+        "ordinal": 134,
+        "key": "[net] the match offered is on %s: %s",
+        "before": "",
+        "after": "[net] trận được mở trên %s: %s"
+      },
+      {
+        "ordinal": 195,
+        "key": "[saves] the reading gave up: %s",
+        "before": "",
+        "after": "[saves] đã ngừng đọc: %s"
+      },
+      {
+        "ordinal": 196,
+        "key": "[saves] the save could not be packed: %s",
+        "before": "",
+        "after": "[saves] không thể đóng gói bản lưu: %s"
+      },
+      {
+        "ordinal": 197,
+        "key": "[saves] the save written is not the one read back: %s; %s",
+        "before": "",
+        "after": "[saves] bản lưu ghi ra không khớp bản đọc lại: %s; %s"
+      },
+      {
+        "ordinal": 198,
+        "key": "[saves] the trenches dug in play open again: %d of the build's %d tiles of trench ground laid from the save, %d ms",
+        "before": "",
+        "after": "[saves] chiến hào đào trong trận mở lại: %d trong %d ô đất chiến hào của bản dựng được lấy từ bản lưu, %d ms"
+      },
+      {
+        "ordinal": 199,
+        "key": "[saves] the written save did not read back: %s; %s",
+        "before": "",
+        "after": "[saves] không đọc lại được bản lưu đã ghi: %s; %s"
+      },
+      {
+        "ordinal": 205,
+        "key": "[solosplit] a lobby's match began while the battle's process was loading: that process is let go",
+        "before": "",
+        "after": "[solosplit] trận của phòng chờ bắt đầu khi tiến trình trận đang tải: đã dừng tiến trình đó"
+      },
+      {
+        "ordinal": 206,
+        "key": "[solosplit] SAVE GAME, %.1f s after its press: %s",
+        "before": "",
+        "after": "[solosplit] LƯU GAME, %.1f giây sau khi nhấn: %s"
+      },
+      {
+        "ordinal": 207,
+        "key": "[solosplit] the battle's process %d builds its window's match %.1f s after its start: mode %d, seed %d",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d dựng trận của cửa sổ %.1f giây sau khi khởi chạy: chế độ %d, seed %d"
+      },
+      {
+        "ordinal": 208,
+        "key": "[solosplit] the battle's process %d has said nothing for %d s; it runs, so it is waited for",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d không phản hồi trong %d giây; vẫn chạy nên tiếp tục chờ"
+      },
+      {
+        "ordinal": 209,
+        "key": "[solosplit] the battle's process %d is gone before the match came",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d đã dừng trước khi trận xuất hiện"
+      },
+      {
+        "ordinal": 210,
+        "key": "[solosplit] the battle's process %d is gone under the match",
+        "before": "",
+        "after": "[solosplit] tiến trình trận %d đã dừng giữa trận"
+      },
+      {
+        "ordinal": 211,
+        "key": "[solosplit] the battle's process ends: its window's process is gone, the match not up yet",
+        "before": "",
+        "after": "[solosplit] tiến trình trận kết thúc: tiến trình cửa sổ đã dừng, trận chưa sẵn sàng"
+      },
+      {
+        "ordinal": 212,
+        "key": "[solosplit] the new content's switches are the window's: by its own launch this process had it the other way with %s",
+        "before": "",
+        "after": "[solosplit] công tắc nội dung mới theo cửa sổ: lúc khởi chạy, tiến trình này dùng thiết lập khác với %s"
+      },
+      {
+        "ordinal": 213,
+        "key": "[solosplit] the war is built in this window: %s",
+        "before": "",
+        "after": "[solosplit] cuộc chiến được dựng trong cửa sổ này: %s"
+      },
+      {
+        "ordinal": 214,
+        "key": "[solosplit] the war saved by its battle in %d ms (%s)",
+        "before": "",
+        "after": "[solosplit] trận đã lưu cuộc chiến trong %d ms (%s)"
+      },
+      {
+        "ordinal": 217,
+        "key": "[splitstage] a forward base of side %d at (%.0f, %.0f), built %s",
+        "before": "",
+        "after": "[splitstage] căn cứ tiền phương phe %d tại (%.0f, %.0f), đã xây %s"
+      },
+      {
+        "ordinal": 218,
+        "key": "[splitstage] BREAKTHROUGH's flags %s given to side %d, its attackers",
+        "before": "",
+        "after": "[splitstage] các cờ chế độ ĐỘT PHÁ %s được giao cho phe %d, phe tiến công"
+      },
+      {
+        "ordinal": 219,
+        "key": "[splitstage] no BREAKTHROUGH here: no line to give",
+        "before": "",
+        "after": "[splitstage] không có chế độ ĐỘT PHÁ tại đây: không có tuyến để giao"
+      },
+      {
+        "ordinal": 220,
+        "key": "[splitstage] no ground for a forward base of side %d",
+        "before": "",
+        "after": "[splitstage] không có địa hình dựng căn cứ tiền phương phe %d"
+      },
+      {
+        "ordinal": 221,
+        "key": "[splitstage] no hull of side %d to knock out",
+        "before": "",
+        "after": "[splitstage] không có xe phe %d để loại"
+      },
+      {
+        "ordinal": 222,
+        "key": "[splitstage] put down %d + %d men more",
+        "before": "",
+        "after": "[splitstage] triển khai thêm %d + %d binh sĩ"
+      },
+      {
+        "ordinal": 223,
+        "key": "[splitstage] side %d wins: %d base(s) of the others put down",
+        "before": "",
+        "after": "[splitstage] phe %d thắng: %d căn cứ phe khác bị hạ"
+      },
+      {
+        "ordinal": 224,
+        "key": "[splitstage] side %d wins: the others' tickets gone",
+        "before": "",
+        "after": "[splitstage] phe %d thắng: các phe khác cạn điểm lực lượng"
+      },
+      {
+        "ordinal": 225,
+        "key": "[splitstage] side %d's %s knocked out at %v: dead %s, burning loops %d",
+        "before": "",
+        "after": "[splitstage] phe %d có %s bị loại tại %v: đã chết %s, vòng lặp cháy %d"
+      }
+    ]
+  }
+}
