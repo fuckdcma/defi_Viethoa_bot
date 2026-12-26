@@ -170,3 +170,5 @@ Lô 80 (27/12 VN): Rà đối chiếu 33 biến thể chữ hoa/thường tên/m
 Lô 81 (27/12 VN): Cập nhật PROGRESS.json còn báo 19.045 khóa trống của 25/12: thay dữ liệu hiện tại 24.212/30.022, giữ báo cáo lịch sử riêng, thêm cảnh báo rõ QA nguồn cũ không phải tiến độ hiện tại. Không đổi file ngôn ngữ. Danh mục context/batches/V0275_081.json.
 
 Lô 82 (27/12 VN): Đối chiếu đúng build POT + tham chiếu PO cùng phiên bản, thêm 3 khóa (as bare, WALKING|, FAR OTHER) có ngữ cảnh; catalog 12.025 bản Việt khác nguồn, 382 giữ dạng, 29 chờ. Không sao chép bản dịch cộng đồng; chưa thử game. Danh mục context/batches/V0275_082.json.
+
+Lô 83 (27/12 VN): 3 hiệu đính có bằng chứng callsite và mẫu render: OUT=BỊ LOẠI (roster), STRIP=ĐƯỜNG BĂNG (sân bay), GHOST giữ nickname. Không dịch tên hiển thị người chơi. Catalog 12.024 khác nguồn, 383 giữ nguyên, 29 chờ. Danh mục context/batches/V0275_083.json.

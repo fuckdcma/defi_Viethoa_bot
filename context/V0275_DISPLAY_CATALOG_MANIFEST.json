@@ -7,8 +7,8 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "0584735584eb0895abc7efb98593b3d02f529e1e",
-    "note": "Cập nhật cùng lô 82; bản dịch hai nhãn `as bare` và `WALKING|`."
+    "project_main": "5345a69793d72b497a8e44cad1dccd282013c757",
+    "note": "Cập nhật lô 83 gồm 3 hiệu đính STRIP, OUT và tên GHOST; GHOST giữ nguyên vì danh xưng/nickname."
   },
   "coverage": {
     "radio_supplement": 479,
@@ -23,8 +23,8 @@
     "joined_pending": 2,
     "variant_pending": 8,
     "populated": 12033,
-    "changed_from_english": 12025,
-    "identical_value": 8,
+    "changed_from_english": 12024,
+    "identical_value": 9,
     "preserve_original_without_value": 374,
     "unresolved": 29,
     "duplicate_value_conflicts": 0
@@ -37,13 +37,13 @@
     },
     {
       "path": "context/display_catalog/part_02.json",
-      "keys": 3288,
-      "characters": 270102
+      "keys": 3287,
+      "characters": 270084
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 270144
+      "characters": 270150
     },
     {
       "path": "context/display_catalog/part_04.json",
@@ -7973,6 +7973,16 @@
         [
           "Translated/02_UI.json",
           2062
+        ]
+      ]
+    },
+    {
+      "key": "GHOST",
+      "type": "identical_value",
+      "source": [
+        [
+          "Translated/01_Game.json",
+          2199
         ]
       ]
     }

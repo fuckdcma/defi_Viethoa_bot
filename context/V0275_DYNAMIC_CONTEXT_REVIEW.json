@@ -1,0 +1,51 @@
+{
+  "source": "Pinned community POT and patterns.json build 27672840; English render examples used to infer context; not loader output",
+  "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+  "revised": [
+    {
+      "key": "OUT",
+      "before": "RA NGOÀI",
+      "after": "BỊ LOẠI",
+      "ref": "scripts/modes/royale_pact.gd:114,196; scripts/ui/conquest_hud.gd:198,372; scripts/ui/royale_roster.gd:88; scripts/ui/team_roster.gd:429,455",
+      "example": "BLUE  OUT",
+      "pattern": "side_out",
+      "reason": "Trạng thái phe/người chơi bị loại khỏi trận, không phải lệnh ra ngoài."
+    },
+    {
+      "key": "STRIP",
+      "before": "DẢI",
+      "after": "ĐƯỜNG BĂNG",
+      "ref": "scripts/ui/campaign_map_fires.gd:236 (same reference as AIRFIELD)",
+      "example": "STRIP LOST",
+      "pattern": "campaign_airfield_state",
+      "reason": "Đường băng dã chiến, không phải dải UI. Không đổi các biến thể Strip/strip chưa xác định nghĩa."
+    },
+    {
+      "key": "GHOST",
+      "before": "HÌNH MỜ",
+      "after": "GHOST",
+      "ref": "scripts/units/veterancy.gd:247, same list as HAWK and SPARROW",
+      "example": "WEST  GHOST",
+      "pattern": "hunt_roster_west",
+      "reason": "Tên gọi/nickname hoặc tên người chơi phải được giữ nguyên, không dịch cơ học HÌNH MỜ. Không đổi Ghost/ghost khác ngữ cảnh."
+    }
+  ],
+  "draft_context": [
+    {
+      "key": "TRAIN IN",
+      "flat": "TÀU ĐẾN SAU",
+      "example": "TRAIN IN +2",
+      "render_vi": "TÀU ĐÃ ĐẾN +2",
+      "pattern": "morale_delta",
+      "note": "Sự kiện tăng sĩ khí khác thời gian tàu tới; giữ giá trị flat, cần phân biệt lúc render."
+    },
+    {
+      "key": "SNIPER",
+      "flat": "LÍNH BẮN TỈA",
+      "example": "TEAM 2  SNIPER",
+      "render_vi": "ĐỘI 2  SNIPER",
+      "pattern": "hunt_roster_name",
+      "note": "Tên người chơi không phải vai trò quân sự."
+    }
+  ]
+}
