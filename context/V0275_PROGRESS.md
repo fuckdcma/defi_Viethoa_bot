@@ -112,3 +112,5 @@ Lô 51 (27/12 VN): Chốt đợt đối chiếu: 23.135/30.022 có giá trị (7
 Lô 52 (27/12 VN): Thêm bản nháp riêng 73 chuỗi UI/campaign/patch caption từ nhóm no-direct ngoài nguồn user, QA token và cạnh chuỗi đạt. Nguồn chính không đổi 23.135/30.022. Bổ sung tổng 552 mục ngoài 30.022, chưa xác minh import/runtime. Danh mục context/batches/V0275_052.json.
 
 Lô 53 (27/12 VN): Phát hiện 52 nhóm UI tách mảnh câu trong nguồn người dùng, 49 nhóm khớp đầy đủ với câu trong POT v0.1.275. Đã dịch thêm 36 phân mảnh UI, sửa 59 mảnh theo cả câu và 2 nhãn CTRL+CLICK/DRAG; tổng 23.173/30.022. QA cấu trúc đạt, chưa thử runtime. Bảng đối chiếu mảnh câu riêng. Danh mục context/batches/V0275_053.json.
+
+Lô 54 (27/12 VN): Dịch thêm 125 log đối chiếu máy chủ/máy khách (UI, điều khiển đơn vị, đồng bộ map, xây dựng, trạng thái hoạt ảnh và kết nối); giữ tag, nhãn điều khiển khớp 01_Game, mã tham số và số. Tổng 23.298/30.022; QA tĩnh đạt, không phải số câu thoại và chưa thử runtime. Danh mục context/batches/V0275_054.json.
