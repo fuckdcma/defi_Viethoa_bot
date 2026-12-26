@@ -242,3 +242,5 @@ Lô 116 (27/12 VN): Hiệu đính yểm trợ trong lời radio, nhãn tầng nh
 Lô 117 (27/12 VN): Hiệu đính mô tả ẩn mình vs lỗi mất hình, quân số AI, cảnh báo đợt và các nhãn nhiệm vụ; không thay đổi số hoặc placeholder. Danh mục context/batches/V0275_117.json.
 
 Lô 118 (27/12 VN): Sửa hướng dẫn phím 0 (chỉ khi không có tiểu đội thứ mười), mô tả chu kỳ AI và nhãn tổ chức tiểu đội, các thiết lập luân phiên. Danh mục context/batches/V0275_118.json.
+
+Lô 119 (27/12 VN): Sửa thuật ngữ thủ hiệu, trạng thái phương tiện, quân số chưa gục, giá trị tiếp tế và mô tả UI. Giữ cách viết số thập phân đã được duyệt trước. Danh mục context/batches/V0275_119.json.
