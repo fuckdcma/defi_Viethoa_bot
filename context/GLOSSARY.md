@@ -63,6 +63,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Army cap | Giới hạn lực lượng | Chỉ số game tính cả binh sĩ và phương tiện; khác MEN/Manpower là quân số. Nhãn mỗi vị trí người chơi/bot, không phải mỗi phe |
 | LIVE | Tức thời / Trực tiếp | TỨC THỜI khi bảng hiệu năng đối lập NEXT; TRỰC TIẾP khi chuyển sang xem trận theo thời gian thực |
 | The men's minds / mind's sliders | Xử lý AI binh lính / thanh điều chỉnh AI | Trong bảng hiệu năng và tần suất xử lý mô phỏng; không tự gán là tâm lý người thật |
+| MINDS / MIND / THINKING SPEED | XỬ LÝ AI / XỬ LÝ AI / TỐC ĐỘ XỬ LÝ AI | Tên trang và nhãn của bộ thử AI; bằng chứng trực tiếp: Four pages: MINDS, CHEATS, VIEW and SQUADS và THINKING SPEED on the MINDS page changes it. Không tự dịch mind ngoài ngữ cảnh này. |
 | Field note | Ghi chú hiện trường | Tính năng ghi chú trong giao diện game |
 | HUGE | Rất lớn | Nhãn kích thước bản đồ theo full source VILLAGES; không suy cách chọn IMMENSE khi chưa xác nhận |
 | RAW | Thiếu kinh nghiệm | Bậc kinh nghiệm của đơn vị trong game; DRILLED = Đã được huấn luyện, SEASONED = Từng trải, HARDENED = Dày dạn |
