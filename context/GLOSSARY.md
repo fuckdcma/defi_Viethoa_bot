@@ -27,7 +27,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Logistics | Hậu cần | |
 | Strength / men | Binh lực / quân số | Phân biệt sức mạnh tổng thể và số lượng người |
 | Pinned | Bị ghìm chân | Trạng thái của đơn vị trong game |
-| Credits | Điểm tín dụng | Đơn vị điểm game riêng; không phải điểm tiếp tế hoặc đội ngũ phát triển |
+| Credits | Điểm trang bị | Tiền dành cho bảng loadout (loadout_menu.gd:474,478,555); khác điểm tiếp tế, mục ghi công. Hiệu đính lô 126 từ Điểm tín dụng; không phải đơn vị tài chính. |
 | Section | Phân đội / tiểu đội | Phân đội khi chưa xác định cấp chính xác; tiểu đội khi chứng minh cùng cấp trong nhiệm vụ |
 | Support squad | Tiểu đội chi viện | Tên đơn vị |
 | Supply | Điểm tiếp tế / vật tư / tiếp tế | Tài nguyên tiền tệ trong Defilade là điểm tiếp tế; hành động/vật tư vật lý khác ngữ cảnh |
@@ -79,7 +79,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | FEW / SOME / MANY | Ít / Vừa / Nhiều | Các mức lựa chọn số lượng trong trình tạo bản đồ; SOME ngoài selector phụ thuộc ngữ cảnh |
 | Front command | Bộ tư lệnh mặt trận | Thuật ngữ tên cơ quan; các khóa 04 còn giữ trống vì chưa xác minh đây là nhãn hiển thị thay vì log. Không coi glossary là bằng chứng callsite |
 | POP SMOKE / SMOKE OUT | THẢ KHÓI / ĐÃ THẢ KHÓI | Nhãn lệnh và trạng thái ngắn trong game; SMOKE SCREEN vẫn là MÀN KHÓI. |
-| PATIENT | Chờ ngữ cảnh | Website chính thức dùng bên TEMPER trên thẻ minh họa tính khí (có thể là Kiên nhẫn/Điềm tĩnh), trong nguồn game PATIENTS cũng dùng cho thương binh; chưa có callsite chính xác |
+| PATIENT | Kiên nhẫn | service_record.gd:111 xác nhận nhóm tính khí, khác PATIENTS trong quân y. Hiệu đính lô 132. |
 
 - Giao diện: gọn, nhất quán với chữ in hoa trong nguồn, không tự mở rộng mã.
 - Tách nội dung hiển thị khỏi shader, tài nguyên, mã chương trình, tên riêng và log gỡ lỗi. Giữ nguyên khóa gốc, biến printf, $PLACE, thẻ BBCode, xuống dòng và mọi định dạng runtime. Chuỗi chưa chắc chắn để trống, không thay bằng chữ phỏng đoán.
@@ -116,3 +116,9 @@ Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước 
 - GET HIM (ui_guide_words:129) = CỨU THƯƠNG BINH; HAND UP (soldier_brain) = GIÚP ĐỨNG DẬY, khác HANDS UP = GIƠ TAY. DRAW tại match_end = HÒA, khác động tác vẽ. OUT ở roster = BỊ LOẠI. HULLS/hull/hulls đếm số xe trong AAR = PHƯƠNG TIỆN, khác thân xe vật lý.
 - `Made`, `was made`, `rose to` trong AAR thăng bậc = được thăng quân hàm / đạt bậc. `for his %s man down` là chiến công hạ gục đối phương, `%s` đã là số thứ tự để ghép. Không dịch thành 'đã được tạo' hoặc binh sĩ của chính nhân vật gục.
 - `HITS` stats (ui_guide_stats:103) = TỶ LỆ TRÚNG, khác HITS TAKEN = số lần trúng đạn; EARS stats = SAI SỐ NGHE. `HELD DOWN` trong hotkeys = GIỮ PHÍM; `ANSWERS IN` = phạm vi hiệu lực. AAR `BUILD UP` = tập kết lực lượng; campaign AI `FIX` = ghìm chân, `SHAPE` = tạo thế. Các mẫu động kiểm tại `V0275_DYNAMIC_DISPLAY_EXAMPLES.json`, chưa phải runtime PASS.
+
+## Hiệu đính lô 126–138
+- WAYPOINTS = MỐC LỘ TRÌNH; FORTIFY = GIA CỐ; HOLD FIRE = CHỜ LỆNH KHAI HỎA; REINFORCEMENTS = VIỆN BINH; kiểm cả nhãn và dòng Cẩm nang.
+- FROM ZOOM = THU PHÓNG BẮT ĐẦU (bảng hiệu năng và hướng dẫn ghép); THE LIVING FRONT = CHIẾN TUYẾN BIẾN ĐỘNG. IN THE FIELD mặc định TRÊN CHIẾN TRƯỜNG; riêng trạng thái đặc nhiệm = ĐANG LÀM NHIỆM VỤ theo POT context, chưa thử bộ nạp.
+- ATGM NO.2 = SỐ 2 TỔ TÊN LỬA CHỐNG TĂNG; THE GUNNER AND HIS NO. 2 = XẠ THỦ VÀ PHỤ XẠ THỦ SỐ 2; SPOTTER = QUAN SÁT VIÊN (thẻ nhân sự). Không suy cấp tổ chức/cơ chế ngoài game.
+- ANOTHER BUILD = KHÁC PHIÊN BẢN (replay/build_order); no FOBs left = đã dùng hết suất căn cứ tiền phương (front_zones), không phải đã mất mọi căn cứ.

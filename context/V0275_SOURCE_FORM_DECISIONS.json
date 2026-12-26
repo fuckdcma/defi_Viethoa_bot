@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
-  "note": "Các quyết định giữ nguyên ở đây dựa vào hình thức literal cụ thể hoặc đối chiếu POT; không đồng nghĩa các khóa không hiển thị. Các khóa còn lại chưa được quyết định, vẫn cần rà soát. Ordinal 1-based theo thứ tự khóa gốc, đối chiếu nguồn pin và V0275_REMAINING_AUDIT.json.",
+  "base": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
+  "note": "Quyết định từng khóa nguồn có bằng chứng dạng nguyên văn/tên/record, không coi là không hiển thị. Cần xác minh tại nơi hiển thị nếu có bằng chứng mới. Không điền giá trị chỉ để tăng số dịch.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -10,18 +10,20 @@
     "source_reference_or_code": 222,
     "regex_pattern": 72,
     "literal_identifier_format": 249,
-    "proper_name_or_credit_title": 132,
+    "proper_name_or_credit_title": 134,
     "structured_record_keep_and_localize_labels": 75,
     "literal_technical_name": 36,
     "recognized_personal_name": 257,
     "standalone_runtime_variable": 10,
     "verified_place_name": 1,
+    "keep_source_form_structured_record": 171,
     "file_or_resource_reference": 62,
+    "keep_source_form_compound_label": 92,
     "designation": 1,
     "accepted_loanword": 1
   },
-  "total": 1898,
-  "remaining_pending": 3869,
+  "total": 2163,
+  "remaining_pending": 3583,
   "row_fields": [
     "path",
     "ordinal",
@@ -2338,6 +2340,12 @@
       1361,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/02_UI.json",
+      1363,
+      "proper_name_or_credit_title",
+      "Tên tác giả trailer giai đoạn truy cập sớm, patch note tiếng Anh có nhắc Dullahan; giữ nguyên tên."
     ],
     [
       "Translated/02_UI.json",
@@ -5071,9 +5079,615 @@
     ],
     [
       "Translated/04_Extra.json",
+      307,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      311,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      312,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      313,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      315,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      316,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      324,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      328,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      329,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      333,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      334,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      335,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      337,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      338,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      341,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      346,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      347,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      351,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      353,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      354,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      362,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      364,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      369,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      370,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      373,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      378,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      381,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      390,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       391,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      398,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      399,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      400,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      401,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      403,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      404,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      405,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      407,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      409,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      410,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      412,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      413,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      417,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      418,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      422,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      426,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      427,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      429,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      430,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      431,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      432,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      434,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      450,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      451,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      452,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      454,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      458,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      459,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      460,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      461,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      462,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      463,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      464,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      465,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      468,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      474,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      477,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      482,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      483,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      484,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      489,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      498,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      500,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      501,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      502,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      503,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      506,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      509,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      512,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      514,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      516,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      517,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      520,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      521,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      525,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      526,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      529,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      530,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      531,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      537,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      538,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      540,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      541,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      542,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      544,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      545,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      546,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      547,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      548,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      549,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      551,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      557,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      558,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -5086,6 +5700,78 @@
       561,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      567,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      578,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      580,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      583,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      584,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      591,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      592,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      595,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      598,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      599,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      604,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      607,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -6091,6 +6777,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      2938,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       3009,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -6115,6 +6807,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3107,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       3114,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -6130,6 +6828,12 @@
       3119,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      3150,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -6943,6 +7647,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3361,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       3399,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7000,6 +7710,24 @@
       3724,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3737,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3740,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3741,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7069,6 +7797,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3875,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       3879,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7099,6 +7833,18 @@
     ],
     [
       "Translated/04_Extra.json",
+      4035,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4038,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       4091,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7120,6 +7866,12 @@
       4099,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4101,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7180,6 +7932,12 @@
       4373,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4391,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7369,6 +8127,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5154,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       5167,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7420,6 +8184,12 @@
       5443,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5465,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7723,6 +8493,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5832,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       5871,
       "literal_technical_name",
       "Tên kỹ thuật, font, hệ điều hành hoặc nền tảng xác định; giữ nguyên."
@@ -7756,6 +8532,24 @@
       5887,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      5892,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5906,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5925,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7795,6 +8589,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      5983,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       5984,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7804,6 +8604,12 @@
       5986,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6007,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7861,6 +8667,30 @@
     ],
     [
       "Translated/04_Extra.json",
+      6977,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6978,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      6979,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7018,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       7064,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -7888,6 +8718,12 @@
       7139,
       "keep_source_form_pot",
       "named"
+    ],
+    [
+      "Translated/04_Extra.json",
+      7155,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -7927,6 +8763,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      7220,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       7222,
       "file_or_resource_reference",
       "scheme or complete extension"
@@ -7936,6 +8778,12 @@
       7234,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7237,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -8158,6 +9006,12 @@
       7651,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      7665,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -9271,6 +10125,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      8457,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
       8463,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
@@ -9646,6 +10506,18 @@
       10289,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10343,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      10344,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/04_Extra.json",
@@ -10699,6 +11571,42 @@
     ],
     [
       "Translated/05_Review.json",
+      3656,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      3657,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      3677,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      3682,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      3694,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      3739,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       3758,
       "source_reference_or_code",
       "Đuôi tệp, giấy phép hoặc đoạn mã/JSON nguyên văn."
@@ -10726,6 +11634,12 @@
       3851,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      3891,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10777,6 +11691,12 @@
     ],
     [
       "Translated/05_Review.json",
+      3950,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       3969,
       "keep_source_form_pot",
       "code"
@@ -10804,6 +11724,42 @@
       4014,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      4033,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4053,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4074,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4108,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4109,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4162,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10837,9 +11793,93 @@
     ],
     [
       "Translated/05_Review.json",
+      4212,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4216,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4217,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4221,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4236,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       4242,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      4257,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4268,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4292,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4293,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4294,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4295,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4296,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4297,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4298,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10861,9 +11901,99 @@
     ],
     [
       "Translated/05_Review.json",
+      4404,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4405,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4406,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4414,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4418,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4419,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4498,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4499,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       4530,
       "keep_source_form_pot",
       "code"
+    ],
+    [
+      "Translated/05_Review.json",
+      4542,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4543,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4544,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4545,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4546,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4547,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4568,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10873,9 +12003,201 @@
     ],
     [
       "Translated/05_Review.json",
+      4635,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4642,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4643,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4650,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4651,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4652,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4672,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4682,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       4684,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4701,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4717,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4718,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4719,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4720,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4721,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4722,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4723,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4724,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4725,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4726,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4727,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4728,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4729,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4733,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4750,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4751,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4752,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4753,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4754,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4755,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4756,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4757,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4759,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10891,9 +12213,63 @@
     ],
     [
       "Translated/05_Review.json",
+      4787,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4858,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4878,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       4921,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      4950,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4951,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4952,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4953,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4962,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      4994,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10906,6 +12282,54 @@
       5021,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5043,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5044,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5049,
+      "proper_name_or_credit_title",
+      "Tên nhà phát triển chính thức của Defilade, xuất hiện trong copyright và trang game; giữ nguyên."
+    ],
+    [
+      "Translated/05_Review.json",
+      5126,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5127,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5148,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5149,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5167,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10930,6 +12354,48 @@
       5214,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/05_Review.json",
+      5236,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5237,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5238,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5239,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5240,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5280,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5308,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -10966,6 +12432,24 @@
       5342,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5353,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5377,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5381,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -11011,6 +12495,54 @@
     ],
     [
       "Translated/05_Review.json",
+      5477,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5491,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5538,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5543,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5544,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5545,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5546,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5602,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       5636,
       "literal_identifier_format",
       "Tên thành viên, tên tệp hoặc mẫu định danh có ký hiệu chính xác; giữ dạng nguồn."
@@ -11035,6 +12567,18 @@
     ],
     [
       "Translated/05_Review.json",
+      5715,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5716,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
       5749,
       "keep_source_form_pot",
       "code"
@@ -11056,6 +12600,30 @@
       5794,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/05_Review.json",
+      5799,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5800,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5801,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/05_Review.json",
+      5802,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "Translated/05_Review.json",
@@ -11212,6 +12780,12 @@
       20,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      26,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
     ],
     [
       "v0.1.275/04_Extra.json",
@@ -11410,6 +12984,24 @@
       1486,
       "shader_source",
       "Cú pháp GLSL/Godot shader với khai báo, biến tích hợp, phép gán hoặc tiền xử lý xác định rõ; giữ nguyên literal."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      262,
+      "keep_source_form_structured_record",
+      "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      263,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      264,
+      "keep_source_form_compound_label",
+      "Dạng bản ghi phân đoạn ':' không khoảng trắng, phù hợp họ khóa mode:/ghost:/ld:/pin: trong cùng Review; chưa chứng minh nơi dùng runtime."
     ],
     [
       "v0.1.275/05_Review.json",

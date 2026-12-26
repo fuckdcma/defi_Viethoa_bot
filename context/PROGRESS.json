@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
-  "updated_at": "2026-12-27T06:04:00+07:00",
+  "base_commit": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
+  "updated_at": "2026-12-27T06:34:00+07:00",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24255,
-    "changed_from_english": 24233,
+    "filled_keys": 24276,
+    "changed_from_english": 24254,
     "verbatim_nonblank": 22,
-    "blank_keys": 5767,
-    "filled_percent": 80.79,
+    "blank_keys": 5746,
+    "filled_percent": 80.86,
     "original": {
       "total": 27634,
-      "filled": 22223,
-      "blank": 5411
+      "filled": 22244,
+      "blank": 5390
     },
     "delta": {
       "total": 2388,
@@ -34,7 +34,7 @@
       "blank": 63,
       "verbatim_nonblank": 3,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "25c787358174ff5d7bf0938e464d21d1cd8d69e2"
+      "output_blob": "595d8babf16a629d1e5f0362b3812f26d7ab54f8"
     },
     {
       "file": "Translated/02_UI.json",
@@ -43,7 +43,7 @@
       "blank": 891,
       "verbatim_nonblank": 1,
       "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "a582975b461e4da1179ef3b3e56985431ed64104"
+      "output_blob": "014e1cf43c75f6e557922bc1c2ee3d22f9fe72fc"
     },
     {
       "file": "Translated/03_Missions.json",
@@ -57,11 +57,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8479,
-      "blank": 2137,
+      "filled": 8500,
+      "blank": 2116,
       "verbatim_nonblank": 4,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "c28fc8d3e3ad39b54584e0a33141a1b70ff6fb6d"
+      "output_blob": "8ab5bbf5f7c2cd95e317f867da4e125e3e6187fc"
     },
     {
       "file": "Translated/05_Review.json",
@@ -97,7 +97,7 @@
       "blank": 0,
       "verbatim_nonblank": 4,
       "source_blob": "bfd1bd3ab3cd7549a7772e8e4071f168fd689dd2",
-      "output_blob": "b0148f5eaf125a2195c46e0615d9261487099cc8"
+      "output_blob": "6809b4e12b0e5958eab5a635fd7012cc090a359e"
     },
     {
       "file": "v0.1.275/02_UI.json",
@@ -106,7 +106,7 @@
       "blank": 0,
       "verbatim_nonblank": 1,
       "source_blob": "81ed168d72b0ed3f4916f917806070234004c955",
-      "output_blob": "075585b5d0bcee97c7c6a220b98d75538ace3fa0"
+      "output_blob": "e01ff643b16ec571f3e8569023895b33d4194d95"
     },
     {
       "file": "v0.1.275/03_Missions.json",
@@ -124,7 +124,7 @@
       "blank": 219,
       "verbatim_nonblank": 4,
       "source_blob": "25fff04a68ee0926615d1cec7a682ab5848fd643",
-      "output_blob": "af71edb13855e89aa90d1031f8a50fb943acc851"
+      "output_blob": "8785f49005ea6633172c3c6276526dae4a17b7dc"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -155,13 +155,15 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "113–124",
-    "new": 23,
-    "modified": 219,
-    "verified_translation_commit": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
-    "run_ended_vn": "2026-12-27T06:04:00+07:00",
-    "review_scope": "1,187 direct POT Game/UI/Missions candidates >=60 chars screened (77 >=200, 476 100–199, 634 60–99), with longer guide cross-reference and targeted label corrections; 23 additional source-only clear labels. Not runtime QA.",
-    "notes": "Label corrections grounded in original English and POT callsites or matching source variants; new source-only labels not counted as POT coverage."
+    "batches": "126–138",
+    "new": 21,
+    "modified": 556,
+    "distinct_modified_keys": 555,
+    "supplement_modified": 138,
+    "verified_translation_commit": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
+    "run_ended_vn": "2026-12-27T06:34:00+07:00",
+    "review_scope": "Rà 1.583 direct Game/UI/Missions dài 28–59; 1.928 direct Extra/Review (1.206 <28; 534 28–59; 188 >=60); 1.226 line variants đối chiếu vị trí dòng (1 khác từ đồng nghĩa trước lô, không sai nghĩa); 115 joined với 113 khớp mảnh và 2 chờ; 479 radio, 146 UI supplement. 21 khóa source-only mới gồm 20 nhãn và 1 tài liệu SKIRMISH LAB 6.251 ký tự/63 dòng.",
+    "notes": "Không coi số khóa điền là số câu hay tỷ lệ runtime. 103 radio +34 UI +1 joined chỉnh riêng; chưa nghe audio."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -173,21 +175,24 @@
     "not_runtime_coverage": true
   },
   "remaining": {
-    "blank_keys": 5767,
-    "with_source_form_evidence": 1898,
-    "not_decided": 3869,
-    "note": "Không coi nhóm chưa dịch là đã hoàn thành. Nhóm có bằng chứng giữ dạng nguồn gồm cả bản ghi có nhãn hiển thị riêng, không đồng nghĩa không hiển thị.",
-    "explicit_test_markers_in_pending": 351
+    "blank_keys": 5746,
+    "with_source_form_evidence": 2163,
+    "not_decided": 3583,
+    "explicit_test_markers_in_pending": 351,
+    "note": "Không coi khóa còn trống đã hoàn thành; 265 quyết định giữ dạng nguồn mới (263 cấu trúc bản ghi/định danh phân đoạn, 2 tên có bằng chứng). Không khẳng định không hiển thị."
   },
   "qa": {
     "files": 14,
     "source_pins": 14,
     "structure_errors": 0,
-    "numeric_flags_preexisting": 115,
+    "numeric_flags_preexisting": 114,
+    "numeric_flags_resolved": 1,
     "display_catalog_structure_errors": 0,
-    "display_catalog_numeric_flags": 96,
+    "display_catalog_numeric_flags": 95,
     "keys_order_preserved": true,
-    "duplicates": 0
+    "duplicates": 0,
+    "cross_file_exact_duplicate_keys": 9,
+    "cross_file_conflicts": 0
   },
   "references": {
     "progress_log": "context/V0275_PROGRESS.md",
@@ -211,7 +216,7 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 54,
+    "pending": 67,
     "passed": 0
   }
 }

@@ -282,3 +282,8 @@ Lô 136 (27/12 VN): Rà toàn bộ 146 UI supplement; hiệu đính 34 khóa hi�
 Lô 137 (27/12 VN): đối chiếu 115 chuỗi ghép, 113 có bản dịch khớp đúng các mảnh và 2 chưa giải quyết; đồng bộ FROM ZOOM = THU PHÓNG BẮT ĐẦU tại 3 khóa nguồn và 1 chuỗi ghép. Danh mục context/batches/V0275_137.json.
 
 Lô 138 (27/12 VN): Dịch 1 khóa nguồn dài 6.251 ký tự, tài liệu giải thích nhật ký SKIRMISH LAB (63 dòng), giữ nguyên schema/biến/format và không tính vào POT. Danh mục context/batches/V0275_138.json.
+
+### 06:34 VN 27/12 – Audit lô 126–138
+- 24.276/30.022 khóa có giá trị (80,86%): 24.254 khác EN, 22 không đổi. 21 khóa mới, 556 lượt hiệu đính (555 khóa khác nhau); 138 hiệu đính danh mục bổ sung, không tính vào khóa chính. 13 commit dịch được xác minh.
+- 5.746 trống, 2.163 có quyết định giữ dạng nguồn cụ thể (tăng 265), 3.583 chưa quyết định. Không xác nhận không hiển thị hoặc hoàn thành. Danh mục POT 12.041 dịch khác, 368 giữ, 27 chờ; 229 mẫu động riêng.
+- 14 đích/14 pin nguồn; 0 lỗi cấu trúc, 114 cờ số cũ, giảm 1; danh mục POT 95 cờ số (giảm 1). 67 mục runtime PENDING, chưa chạy game. GPT-6.2 Astra Max yêu cầu nhưng chưa xác minh model.

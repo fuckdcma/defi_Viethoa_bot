@@ -1,7 +1,7 @@
 {
-  "base": "526428261c2e4ef6ee85b06d6503cb60bd98fcac",
+  "base": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
   "generated": "2026-12-27",
-  "disclaimer": "Mọi khóa trống từ main, đối chiếu nguồn pin. Không coi nhóm/cú pháp là không hiển thị. 375 blank exact POT: 357 giữ dạng nguồn, 18 chờ; danh mục riêng 12.025 bản Việt khác nguồn, 383 giữ nguyên, 28 chờ. 229 ví dụ dynamic riêng, chưa runtime. V0275_SOURCE_FORM_DECISIONS.json liệt kê quyết định giữ literal/tên/record có căn cứ.",
+  "disclaimer": "Mọi khóa trống từ main, đối chiếu nguồn pin. Không coi nhóm/cú pháp là không hiển thị. Danh mục POT riêng 12.041 bản Việt khác nguồn, 368 giữ nguyên, 27 chờ; 229 ví dụ dynamic riêng, chưa runtime. V0275_SOURCE_FORM_DECISIONS.json liệt kê 2163 quyết định giữ đúng dạng nguồn có căn cứ, 3583 chưa quyết định.",
   "files": {
     "Translated/01_Game.json": {
       "count": 63,
@@ -4938,15 +4938,15 @@
       ]
     },
     "Translated/04_Extra.json": {
-      "count": 2137,
+      "count": 2116,
       "groups": {
         "literal_code_syntax": 75,
         "natural_or_other_review": 492,
-        "format_text_review": 475,
+        "format_text_review": 474,
         "format_or_units_only": 128,
         "identifier_or_regex_candidate": 278,
         "single_identifier_candidate": 61,
-        "single_word_review": 566,
+        "single_word_review": 546,
         "asset_or_file_reference": 62
       },
       "rows": [
@@ -9656,11 +9656,6 @@
           "DEFILADE · THE SIMULATION LAB · THE CQB LAB'S RECORDS\nWritten by the game each time the lab opens (build %s, CQB code %s).\n\nA round: attackers (4 to 8) sent at one building held by defenders (1 to 4), to its end; what changes a round is in\nits \"vars\". Its name is its number and its scenario's letter: \"11B\" is the eleventh round of scenario B. Scenarios:\nB village house, D city block, F desert house, G soviet block, H autumn village house (A small house, C town house and\nE the parliament are no longer run; older records still name them).\n\nruns.jsonl    one line a round, JSON: id, round, letter, scene, ground, when, version, code, building {kind, size, rooms,\n              door, doors, deep}, outcome (cleared = the attackers won, held = the defenders won, stalemate = nobody in\n              150 s, or nothing at all for 45 s: \"quiet\" true; skipped), secs, times {stack, kick, bang, entry, first_in, clear ...: seconds from the order},\n              att and def {n, down, dead, shots, hits, dives, react_med, react_n, react_worst (seconds from seen to\n              rifle up), door_s (seconds stood in a doorway), dwell, cross_n, cross_med, cross_worst (metres off a\n              doorway's middle), stall_s, dither, prone_in_s, rifle_up (share of the walk inside with the rifle up)},\n              jam_s, surrenders, own_at_feet, own_stepped, dials (every variable's value), changed (those off the\n              game's own), switches, mark (mark_when \"during\" when it was cast while the round ran), notes;\n              vars {att, out, side, side_used, def, place, place_used, do, order, order_used, seed, start_m ...};\n              att and def also {spin_deg_s, half_turns, walked_in, gained_in, overlap_n, flips, short_stays,\n              idle_alive_s, rifle_off_s, slide_s, own_hurt, own_down (men hurt and put down by a grenade of their own\n              side's, 20 hp or more in the instant it burst)}; throws [{t, side, man, take, near_door, aim_in}], door_throws\n              {take: n}, burst_to_in, dive_log [{t, side, man, nade, thrower, m, wall}], def_end, stale_kind.\nruns.md       the same as a table.\ntracks/ID.json  one file a round: every man every 0.25 s as [t, x, y, z, state, speed, flags, hp, face, aim, take]\n              (face and aim in degrees; take an index into that man's own \"takes\"); \"flags\" and \"states\"\n              in the file say what the numbers mean; \"events\" is the round's own timeline [t, kind, text].\nmarks.jsonl   the votes: {id, mark (good, bad or best), when}. BEST also makes that round's variables the base.\nnotes.jsonl   the notes (L or N in the lab): the round, the second in it, the drill's stage, the camera, every man's\n              state, the variables, the words; its picture is notes/<round>_<time>_<n>.png.\ndials.json    the base the next round starts from: {\"dials\": {id: value}, \"rules\": {narrow, wait, doorpost},\n              \"explore\": bool, \"scenes\": \"BHFDG\", \"vary\": bool}. The lab reads it before every round, so writing this file\n              retunes the lab from the next round with the game untouched. A variable's id, range and meaning are in\n              every runs.jsonl line's \"dials\" and on the lab's page. \"learn\": true is LEARN BY ITSELF.\nlearn.json    THE LAB THAT LEARNS' sheet (only once LEARN BY ITSELF has been on): for each switch it deals -- the\n              order (AUTO or the plain click, from four attackers), the fire team outside (five or more, on the plain\n              click) and blind fire at the door -- [off, on] over its TRIAL rounds (each switch a fair coin on a round\n              that can take it): n, the sum of their scores, the sum of squares, the same by building letter;\n              \"sets\" every round by the exact set it played, \"kinds\" by kind (trial, best, base = the lab as it\n              is); \"learned\" says it all in words.\n              A round's score (0 to 1) is in its runs.jsonl line under \"learn\": did the squad take the building\n              (0.45), how many of it were left (0.25), how fast (0.10), how clean it looked, its own grenades counted\n              (0.20), moved by a vote. It scores the assault only, and it never changes the game: a winner is a recommendation.\n              A new build's code starts a new sheet (the old one is kept as learn_<code>.json), and so does a sheet of\n              an older kind. \"learn\" is on by itself in a build until the page or dials.json switches it off.\n\nA version is the set of variables and the CQB code a round ran with; it goes up by one whenever either changes.\nOne round is one sample: compare versions over many rounds of the same scenario.\n"
         ],
         [
-          3864,
-          "format_text_review",
-          "DEFILADE · THE SIMULATION LAB · THE SKIRMISH LAB'S RECORDS\nWritten by the game each time the lab opens (build %s, the general's code %s).\n\nA match: a whole skirmish (the game's SKIRMISH mode: bases, supply lorries, sheds, units bought with supply and men)\nwith nobody playing. The game's own AI general commands every side. It runs in real time, to its end: a side wins when\nthe others have no base left, or the lab stops it at its cap of minutes and records NO WINNER. A match's name is its\nnumber: \"12\" is the twelfth match this PC's lab has run.\n\nmatches.jsonl   one line a match, JSON: id, n, when, version, code, build, map, size, mapgen (the generated map's code,\n                else \"\"), sides (how many), seed, outcome (\"won\", \"no winner\" = the cap came first, \"skipped\" = NEXT\n                MATCH was pressed), winner (the side's number, -1 for none), winner_name, why (the game's own words),\n                secs (the match's length), cap_min, side (one entry a side: team, name, army, general, and as the match\n                ended: bank = supply in hand, men_bank = men it could still call up, men and hulls on the map, bases and\n                sheds built; over the whole match: earned and spent (supply), deliveries (lorry runs that arrived) and\n                delivered (supply they brought), lost (men), peak_men, peak_hulls), changed (the lab's numbers that were\n                off the game's own when the match was built, by id), changes (a number moved while the match ran:\n                m = the match second, id, from, to), watches (see HOW HE ADAPTS), flags (the rules it was flagged by),\n                mark, notes. Each side's entry also has, over the whole match: buys (what it bought: name -> how\n                many), spent_on (name -> supply), broke_s (seconds its bank was under the price of a rifle squad),\n                hoard_s (seconds its bank was over three rifle squads with nothing bought for 30 s), quiet_s (seconds\n                with nothing bought, no battle group formed or moved and nothing new said for 30 s), groups_formed,\n                groups_sent, attacks, bases_lost, lorries_lost, refused_s (why it bought nothing: the general's own\n                words -> seconds they stood) and said_s (every word of its spending -> seconds).\nmatches.md      the same as a table.\nmatch/ID.jsonl  one file a match, a line every 10 s of match: {\"k\":\"T\",\"m\": match seconds, \"sides\": one row a side\n                [team, bank, men_bank, men, hulls, bases, sheds, earned, spent, deliveries, lost], \"minds\": one entry a\n                side: \"rts\" and \"mind\" are the general's own status lines (what it is doing and why, in its own short\n                words), \"groups\" its battle groups (plan, phase, target, where, men)}. The first line (\"k\":\"head\") is the\n                match; lines with \"k\":\"E\" are things that happened (\"e\": what, \"m\": when): \"buy\" (team, what, price, bank\n                after), \"delivery\" (team, supply, bank), \"said\" (team, word: the general's spending pass said something\n                new), \"note\" (team, text: his own last note), \"group\" (team, id, plan, phase: FORM, MOVE, ATTACK, HOLD,\n                ENDED), \"base_lost\", \"lorry_lost\", \"change\" (a number moved: id, from, to), \"watch\", \"verdict\" and \"mind\" (team, text: a change\n                of that general's mind in plain words: a new main effort and why, a battle group formed, setting off,\n                attacking or over, a conclusion about the other side).\n                The newest 400 files are kept, and every match that has a vote, a note or a flag.\nflags.jsonl     the lab's own reports: {id, m, version, rule, number, from, to, why, when, first_today}.\nmarks.jsonl     the votes: {id, mark (good, bad or best), when}. BEST makes that match's numbers the base.\nnotes.jsonl     the notes written in the lab (L or REPORT): {id, m (match seconds), version, when, text}.\nlab.json        what the lab plays: {\"maps\": [names], \"sizes\": [names], \"sides\": [2, 3 or 6], \"cap_min\": minutes,\n                \"numbers\": {id: value}}. The lab reads it before every match, so writing this file changes what the\n                lab plays from the next match with the game untouched.\nversions.json   every set of numbers a match was built on, under its version's number: {\"3\": {\"numbers\": {id: value},\n                \"code\": the general's code stamp, \"when\"}}.\n\nTHE NUMBERS. An id is one number of the game's own balance sheet: \"truck_load\" (supply a lorry run brings),\n\"delivery_interval\" (seconds between lorry runs), \"truck_cost\", \"fob_cost\" (a new base), \"start_supply\", \"train_time\"\n(1 = the game's own, 2 = twice as long), \"build_rate\", \"mp_start\", \"mp_refill\" (men a minute), \"mp_max\",\n\"ai_bank_floor\" (supply the general keeps in hand), and a price \"cost:KEY\" for a unit or a building, KEY being the\ncard's own short name in capitals (\"cost:TANK\", \"cost:SQ_RIFLES\" the rifle squad, \"cost:BARRACKS\"). The lab offers only the numbers a check has proved do what they say; an id it does not\noffer is ignored. A number absent from \"numbers\" is at the game's own value.\n\nHOW HE ADAPTS. When a number is moved while a match runs, or the general loses lorries or a base, the lab watches his\nnext four minutes and gives a verdict a side: ADAPTED, DID NOT ADAPT, or NOT TESTED (he was not buying the thing, or the\nmatch ended first). The rules: \"price up\" (a unit's price raised a quarter or more: ADAPTED when the share of his\nspending on it falls by a fifth of what it was in the four minutes before), \"price down\" (lowered a fifth or more:\nADAPTED when he buys it a quarter more often), \"supply cut\" (a delivery's supply cut a quarter or more: ADAPTED when he\nbuys a lorry or stakes a base, or what he pays for a purchase falls by a fifth), \"lorries lost\" (two lost within a\nminute: ADAPTED when he buys one again), \"base lost\" (ADAPTED when he stakes another or forms a battle group). DID NOT\nADAPT flags the match: its line in matches.jsonl lists the rule under \"flags\", and flags.jsonl has the why.\n\nA version is the set of the lab's numbers and the general's code a match ran with; it goes up by one whenever either\nchanges. One match is one sample: compare versions over many matches on the same map and size.\n"
-        ],
-        [
           3865,
           "natural_or_other_review",
           "Defilade@"
@@ -10084,11 +10079,6 @@
           4290,
           "natural_or_other_review",
           "feed the blow"
-        ],
-        [
-          4293,
-          "single_word_review",
-          "Felled"
         ],
         [
           4295,
@@ -10926,21 +10916,6 @@
           "HC204"
         ],
         [
-          4803,
-          "single_word_review",
-          "Heap"
-        ],
-        [
-          4804,
-          "single_word_review",
-          "HEAP"
-        ],
-        [
-          4805,
-          "single_word_review",
-          "Heaps"
-        ],
-        [
           4816,
           "natural_or_other_review",
           "held -- firebase, flank, assault"
@@ -11009,11 +10984,6 @@
           4932,
           "asset_or_file_reference",
           "Hit/Hit Reaction.fbx"
-        ],
-        [
-          4933,
-          "single_word_review",
-          "HITCH"
         ],
         [
           4938,
@@ -11389,11 +11359,6 @@
           5489,
           "single_word_review",
           "Ken"
-        ],
-        [
-          5496,
-          "single_word_review",
-          "Kerb"
         ],
         [
           5497,
@@ -11804,16 +11769,6 @@
           5802,
           "single_word_review",
           "MARKOV"
-        ],
-        [
-          5808,
-          "single_word_review",
-          "Mast"
-        ],
-        [
-          5809,
-          "single_word_review",
-          "Masts"
         ],
         [
           5810,
@@ -12616,11 +12571,6 @@
           "PLATE"
         ],
         [
-          7275,
-          "single_word_review",
-          "Plinth"
-        ],
-        [
           7276,
           "single_word_review",
           "PLOUGH"
@@ -12649,11 +12599,6 @@
           7291,
           "single_word_review",
           "Pol"
-        ],
-        [
-          7292,
-          "single_word_review",
-          "Pole"
         ],
         [
           7293,
@@ -12759,16 +12704,6 @@
           7339,
           "asset_or_file_reference",
           "Prone To Crouch.fbx"
-        ],
-        [
-          7341,
-          "single_word_review",
-          "Prop"
-        ],
-        [
-          7350,
-          "single_word_review",
-          "Props"
         ],
         [
           7353,
@@ -12949,11 +12884,6 @@
           7448,
           "single_word_review",
           "Ram"
-        ],
-        [
-          7449,
-          "single_word_review",
-          "Ramp"
         ],
         [
           7453,
@@ -14501,11 +14431,6 @@
           "Tail"
         ],
         [
-          8466,
-          "single_word_review",
-          "Tailgate"
-        ],
-        [
           8467,
           "natural_or_other_review",
           "Tailscale "
@@ -14564,11 +14489,6 @@
           8533,
           "single_identifier_candidate",
           "Tent1"
-        ],
-        [
-          8534,
-          "single_word_review",
-          "Terraces"
         ],
         [
           8570,
@@ -14996,11 +14916,6 @@
           "Trawl"
         ],
         [
-          10045,
-          "single_word_review",
-          "Tray"
-        ],
-        [
           10075,
           "natural_or_other_review",
           "trigger: "
@@ -15021,19 +14936,9 @@
           "TROFIMOV"
         ],
         [
-          10080,
-          "single_word_review",
-          "Trunks"
-        ],
-        [
           10081,
           "single_word_review",
           "Trunnion"
-        ],
-        [
-          10082,
-          "single_word_review",
-          "Tufts"
         ],
         [
           10085,
@@ -15174,11 +15079,6 @@
           10203,
           "asset_or_file_reference",
           "Uppercut Jab.fbx"
-        ],
-        [
-          10207,
-          "single_word_review",
-          "USERNAME"
         ],
         [
           10208,
@@ -15514,11 +15414,6 @@
           10539,
           "single_word_review",
           "Yar"
-        ],
-        [
-          10540,
-          "single_word_review",
-          "Yard"
         ],
         [
           10542,
@@ -28975,12 +28870,12 @@
       "rows": []
     }
   },
-  "total": 5767,
+  "total": 5746,
   "groups": {
     "format_or_units_only": 520,
-    "format_text_review": 666,
+    "format_text_review": 665,
     "natural_or_other_review": 1040,
-    "single_word_review": 1692,
+    "single_word_review": 1672,
     "single_identifier_candidate": 483,
     "literal_code_syntax": 117,
     "tagged_human_review": 322,
