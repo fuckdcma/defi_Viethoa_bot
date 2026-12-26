@@ -186,3 +186,5 @@ Lô 88 (27/12 VN): 24 hiệu đính từ nguồn/callsite; GET HIM là cứu th�
 Lô 89 (27/12 VN): 16 hiệu đính tiếp: MAYOR quân hàm Thiếu tá, IN HAND điều khiển trực tiếp, in square ô bản đồ, LAST TRAIN chuyến trước, ITS MEN danh sách thành viên, IMMENSE/VAST phân biệt kích cỡ. Bổ sung ngữ cảnh IN/JUMP/LOST/LIVE và hai khóa đa nghĩa chưa có callsite chính xác. Không đổi LINE CUT vì nguồn xác nhận đường sắt. Danh mục context/batches/V0275_089.json.
 
 Lô 90 (27/12 VN): 19 hiệu đính nhãn UI và mode: NAVY xanh hải quân, Parks công viên, PICK-UP tăng tốc, PINS bán kính chế áp, OPERATION=TÁC CHIẾN đồng bộ nguyên câu ghép, ONLINE trạng thái hoạt động, RANGE trường bắn. PASS tách đèo và kết quả ĐẠT. Không đổi nguồn. Danh mục context/batches/V0275_090.json.
+
+Lô 91 (27/12 VN): 15 hiệu đính tiếp theo, RETURN stance=BẮN TRẢ, RPM=PHÁT/PHÚT trong bảng chỉ số game, RUNNER=người vận chuyển tiếp tế, ROLL=tạo ngẫu nhiên, SAVES=tiết kiệm hiệu năng, REACTS và SHAKE OFF đúng loại chỉ số. Không sửa logic game. Danh mục context/batches/V0275_091.json.
