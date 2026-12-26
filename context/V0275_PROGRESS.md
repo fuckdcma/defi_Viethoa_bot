@@ -210,3 +210,5 @@ Lô 100 (27/12 VN): Vietnamese progress: verify four additional veterancy nickna
 Lô 101 (27/12 VN): Vietnamese progress: neutral affiliation format with exact five placeholders preserved Danh mục context/batches/V0275_101.json.
 
 Lô 102 (27/12 VN): Vietnamese progress: correct surrender vs rescue dialogue, prisoner intel and HUD wording Danh mục context/batches/V0275_102.json.
+
+Lô 103 (27/12 VN): Vietnamese progress: correct prisoner exchange, supply income and fatigued prisoner dialogue Danh mục context/batches/V0275_103.json.
