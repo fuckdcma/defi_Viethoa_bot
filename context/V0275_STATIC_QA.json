@@ -1,7 +1,7 @@
 {
-  "parent": "041eb8e2c38f9e2645d06908625051f0546abb88",
-  "batch": 50,
-  "checked": "2026-12-27 03:33 VN",
+  "parent": "34dee55385f093a80e0d7f63534181e5105969fb",
+  "batch": 65,
+  "checked": "2026-12-27 04:05 VN",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -11,10 +11,10 @@
       "sourceRawkeys": 6656,
       "order": true,
       "matchingStore": true,
-      "filled": 6583,
-      "unfilled": 73,
+      "filled": 6586,
+      "unfilled": 70,
       "unchangedValues": 2,
-      "baseSha": "258ea8e5f313df5bfc1ef2d667ceafabe2f828c8",
+      "baseSha": "2e24acf13ac4ab9c3c9421d766fc96c95672c88a",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -25,10 +25,10 @@
       "sourceRawkeys": 3701,
       "order": true,
       "matchingStore": true,
-      "filled": 2701,
-      "unfilled": 1000,
+      "filled": 2808,
+      "unfilled": 893,
       "unchangedValues": 1,
-      "baseSha": "6db8235ff4da366f4015f20185f3e8e842d0b80f",
+      "baseSha": "ff4406e328c64771f83ef859a3c558f75bd6b7d9",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -53,10 +53,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8352,
-      "unfilled": 2264,
+      "filled": 8433,
+      "unfilled": 2183,
       "unchangedValues": 4,
-      "baseSha": "1836516e32b4d3c307114401242ad1f0c94480ae",
+      "baseSha": "073cf84a21dc6d13238db2fb9382b830468a88d2",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -67,10 +67,10 @@
       "sourceRawkeys": 5819,
       "order": true,
       "matchingStore": true,
-      "filled": 2679,
-      "unfilled": 3140,
-      "unchangedValues": 4,
-      "baseSha": "c7c89618022b8457aa6c46e5dedaa7ae37268092",
+      "filled": 3353,
+      "unfilled": 2466,
+      "unchangedValues": 5,
+      "baseSha": "f75d7ba6cb741b4b560590c98c5d65aa91cdb11e",
       "sourceSha": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88"
     },
     {
@@ -151,10 +151,10 @@
       "sourceRawkeys": 1533,
       "order": true,
       "matchingStore": true,
-      "filled": 1298,
-      "unfilled": 235,
+      "filled": 1310,
+      "unfilled": 223,
       "unchangedValues": 4,
-      "baseSha": "bdf8938fd18927595086727f0cfe4eb7b44bf13e",
+      "baseSha": "783e38f97e2d83430ee6d48fdb912e835ba80f1e",
       "sourceSha": "25fff04a68ee0926615d1cec7a682ab5848fd643"
     },
     {
@@ -165,10 +165,10 @@
       "sourceRawkeys": 360,
       "order": true,
       "matchingStore": true,
-      "filled": 215,
-      "unfilled": 145,
+      "filled": 223,
+      "unfilled": 137,
       "unchangedValues": 0,
-      "baseSha": "089970f588f95186f3ce14cbff790a77d718b7af",
+      "baseSha": "98f69c69e3fde8f5be8c9a2fda0f06d072a16006",
       "sourceSha": "78b5fed6e249a20efb9eb8a31310a4fa86879cbe"
     },
     {
@@ -202,14 +202,14 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 23135,
-    "unfilled": 6887,
-    "unchangedValues": 20
+    "filled": 24020,
+    "unfilled": 6002,
+    "unchangedValues": 21
   },
   "structuralErrors": [],
-  "numericFlags": 118,
+  "numericFlags": 117,
   "numericGroups": {
-    "decimal_or_thousands_locale": 57,
+    "decimal_or_thousands_locale": 56,
     "rank_month_or_number_word": 53,
     "order_changed_same_numbers": 5,
     "zero_explicit_from_source_none_or_timer": 2,
@@ -1053,23 +1053,6 @@
         "12",
         "6",
         "46"
-      ]
-    ],
-    [
-      "Translated/02_UI.json",
-      1041,
-      "decimal_or_thousands_locale",
-      [
-        "1130",
-        "50",
-        "80",
-        "14.5"
-      ],
-      [
-        "1130",
-        "50",
-        "80",
-        "14,5"
       ]
     ],
     [
@@ -2286,5 +2269,5 @@
       ]
     ]
   ],
-  "notes": "Fetched all 14 translated files and all 14 pinned source files; JSON parse, raw key counts, exact order, placeholders/tags/newlines/edges/NFC checked. 118 pre-existing numeric flags unchanged from earlier audit, not new fixes. No in-game validation. Source-gap radio supplement separately drafted, not part of counts."
+  "notes": "14 target and 14 pinned source files fetched; exact key/order and raw count no duplicate. 117 prior numeric flags remain (locale/spelled etc.), one fixed; no new numeric flags. Static not runtime. 625 independent gap draft items and 113 joined English exact full variants from Vietnamese fragments, not counted in main."
 }
