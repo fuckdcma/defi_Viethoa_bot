@@ -63,6 +63,9 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Army cap | Giới hạn lực lượng | Chỉ số game tính cả binh sĩ và phương tiện; khác MEN/Manpower là quân số. Nhãn mỗi vị trí người chơi/bot, không phải mỗi phe |
 | LIVE | Tức thời / Trực tiếp | TỨC THỜI khi bảng hiệu năng đối lập NEXT; TRỰC TIẾP khi chuyển sang xem trận theo thời gian thực |
 | The men's minds / mind's sliders | Xử lý AI binh lính / thanh điều chỉnh AI | Trong bảng hiệu năng và tần suất xử lý mô phỏng; không tự gán là tâm lý người thật |
+| UAV / Drone | UAV (nhãn ngắn), máy bay không người lái (mô tả) | QĐND dùng cả hai; chỉ áp dụng cho thiết bị bay, land drone vẫn là robot mặt đất/UGV theo ngữ cảnh. |
+| Marksman / Sniper | Xạ thủ thiện xạ / lính bắn tỉa | Hai vai trò tách biệt trong game (A marksman... trong tiểu đội/tổ trinh sát), không tự coi là cùng vai trò. |
+| TRAIN AMBULANCE / TRAIN MEDEVAC | MUA XE CỨU THƯƠNG / HUẤN LUYỆN TẢI THƯƠNG | Cẩm nang 02_UI nói trực tiếp nút ambulance mua xe, nút medevac huấn luyện người khiêng cáng; thống nhất nhãn và tham chiếu. |
 | MINDS / MIND / THINKING SPEED | XỬ LÝ AI / XỬ LÝ AI / TỐC ĐỘ XỬ LÝ AI | Tên trang và nhãn của bộ thử AI; bằng chứng trực tiếp: Four pages: MINDS, CHEATS, VIEW and SQUADS và THINKING SPEED on the MINDS page changes it. Không tự dịch mind ngoài ngữ cảnh này. |
 | Field note | Ghi chú hiện trường | Tính năng ghi chú trong giao diện game |
 | HUGE | Rất lớn | Nhãn kích thước bản đồ theo full source VILLAGES; không suy cách chọn IMMENSE khi chưa xác nhận |
@@ -102,4 +105,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 
 - Báo Quân đội nhân dân dùng tên xe cứu kéo: https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/rut-kinh-nghiem-sau-tong-hop-luyen-lan-1-dieu-binh-dieu-hanh-tai-quang-truong-ba-dinh-842539
 
-Tham chiếu ngày 24/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.
+- Báo Quân đội nhân dân, cách dùng tên UAV và máy bay không người lái: https://www.qdnd.vn/quan-su-the-gioi/vu-khi-trang-bi/reach-s-nen-tang-uav-tien-tien-cua-uae-772194 (chỉ tham chiếu cách gọi).
+- Báo Quân đội nhân dân, cách dùng cụm xạ thủ thiện xạ: https://www.qdnd.vn/phong-su-dieu-tra/cuoc-thi-nhung-tam-guong-binh-di-ma-cao-quy-lan-thu-15/chi-hang-tran-thi-giao-linh-nguoi-thap-sang-nhung-mua-trang-744869 (không dùng để quy định vai trò game).
+
+Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.
