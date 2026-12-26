@@ -152,3 +152,5 @@ Lô 71 (27/12 VN): Tạo danh mục candidate riêng theo 12.436 key unique POT 
 Lô 72 (27/12 VN): Dịch thêm 65 log đồng bộ hiển thị máy chủ/máy khách: hiệu ứng mô hình, trạng thái ẩn/hiện, thông báo cận cảnh, UAV trinh sát trong game và nhãn thao tác. QA kiểm thứ tự thông số BMP-3 100 mm và placeholder. Tổng 24.086/30.022. Không thử runtime. Danh mục context/batches/V0275_072.json.
 
 Lô 73 (27/12 VN): 66 nhật ký thử nghiệm hiển thị, trạng thái lệnh và hoạt ảnh trong trò chơi; kiểm tra placeholder, số, khoảng trắng và nguồn Danh mục context/batches/V0275_073.json.
+
+Lô 74 (27/12 VN): Đối chiếu 75 bản ghi Cẩm nang: 75 danh mục, 64 nhãn Việt, 11 danh xưng/mã; thêm bằng chứng giữ nguyên 839 khóa dạng literal hoặc bản ghi, không gộp vào số đã dịch Danh mục context/batches/V0275_074.json.
