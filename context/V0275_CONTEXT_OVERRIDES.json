@@ -1644,5 +1644,40 @@
       ],
       "notes": "Guide: men whose minds run at full speed. Khác lời radio 'đang suy nghĩ'."
     }
-  ]
+  ],
+  "rendered_example_candidates": [
+    {
+      "source_template": "A MINUTE, %d LORR%s",
+      "suffix": "IES",
+      "reference": "scripts/ui/fob_menu.gd:443",
+      "samples": [
+        {
+          "en": "A MINUTE, 1 LORRY",
+          "vi": "MỖI PHÚT, 1 XE TẢI"
+        },
+        {
+          "en": "A MINUTE, 2 LORRIES",
+          "vi": "MỖI PHÚT, 2 XE TẢI"
+        }
+      ],
+      "notes": "Hậu tố tiếng Anh dùng để ghép số ít/số nhiều; tiếng Việt không cần hậu tố. Dữ liệu minh họa sau khi format, không phải bản sửa bộ nạp hay kết quả chạy game."
+    },
+    {
+      "source_template": "%d MATCH%s SINCE THE GAME OPENED",
+      "suffix": "ES",
+      "reference": "scripts/ui/skirmish_lab_page.gd:423",
+      "samples": [
+        {
+          "en": "1 MATCH SINCE THE GAME OPENED",
+          "vi": "1 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI"
+        },
+        {
+          "en": "2 MATCHES SINCE THE GAME OPENED",
+          "vi": "2 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI"
+        }
+      ],
+      "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
+    }
+  ],
+  "checked_main": "1987e43cf1be37159ead91630164fce02a2ef02c"
 }

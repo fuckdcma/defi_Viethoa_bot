@@ -1,1 +1,2192 @@
-{"schema":1,"source":{"repo":"https://github.com/Minidoracat/Defilade_zh","commit":"9d29fd585ec340767ff916536cfd3155f81bdbe0","file":"data/patterns.json","author":"Minidoracat","build":"v0.1.275 build 27672840","source_notice":"https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/NOTICE-TRANSLATIONS.txt","note":"Chỉ dùng ví dụ input tiếng Anh và ID mẫu làm bằng chứng ngữ cảnh; bản dịch Việt độc lập từ tiếng Anh, không chép regex/chuỗi dịch tiếng Trung, không giả định được phép dùng bộ nạp hay dữ liệu dịch bên thứ ba."},"warning":"Danh mục QA render động, không phải file locale/importer. Không thêm các chuỗi ví dụ vào số khóa gốc 30.022 hoặc số khóa POT 12.436. Chưa thực hiện game runtime.","counts":{"pattern_ids":173,"samples":229,"changed":221,"preserve":4,"pending":4,"matching_primary_or_pot":5,"possible_source_template":38},"qa":{"structural_errors":0,"numeric_flags":2,"numeric_reason":"Tên tháng DEC/MAY được biểu thị bằng THÁNG 12/THÁNG 5; không đổi ngày hoặc giờ."},"examples":[{"pattern_id":"perf_disabled_count","sample_index":1,"english":"SWITCHED OFF: SHADOWS · +3 MORE","vi_candidate":"ĐÃ TẮT: BÓNG ĐỔ · +3 MỤC KHÁC","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":4890,"english":"SWITCHED OFF: %s","vi":"ĐÃ TẮT: %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"clip_size_time","sample_index":1,"english":"42 MB  ·  just now","vi_candidate":"42 MB  ·  vừa xong","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"clip_size_time","sample_index":2,"english":"1.2 GB  ·  3 hours ago","vi_candidate":"1.2 GB  ·  3 giờ trước","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_seat","sample_index":1,"english":"BLUE      you      40 men","vi_candidate":"XANH DƯƠNG      bạn      40 binh sĩ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_seat","sample_index":2,"english":"RED  AI  24","vi_candidate":"ĐỎ  AI  24","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_seat","sample_index":3,"english":"GREEN      empty","vi_candidate":"XANH LÁ      trống","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"reserve_vehicle","sample_index":1,"english":"1 VEHICLE","vi_candidate":"1 PHƯƠNG TIỆN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":930,"english":"%d VEHICLE","vi":"%d PHƯƠNG TIỆN","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"reserve_drives","sample_index":1,"english":"1 VEHICLE DRIVES HERE","vi_candidate":"1 PHƯƠNG TIỆN CHẠY TỚI ĐÂY","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"reserve_drives","sample_index":2,"english":"2 VEHICLES DRIVE HERE","vi_candidate":"2 PHƯƠNG TIỆN CHẠY TỚI ĐÂY","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"men_remaining","sample_index":1,"english":"2 MEN LEFT","vi_candidate":"CÒN 2 BINH SĨ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_plan","sample_index":1,"english":"A LOOK AT POINT A","vi_candidate":"TRINH SÁT ĐIỂM A","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_plan","sample_index":2,"english":"ASSAULT THE FARM","vi_candidate":"TIẾN CÔNG TRANG TRẠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_plan","sample_index":3,"english":"RAID THEIR STRUCTURE","vi_candidate":"TẬP KÍCH CÔNG TRÌNH ĐỊCH","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_plan","sample_index":4,"english":"ALL IN ON THEIR GUNS, 3 CREWS","vi_candidate":"TOÀN LỰC TẤN CÔNG PHÁO ĐỊCH, 3 KHẨU ĐỘI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_wave_in_down","sample_index":1,"english":"WAVE 3 IS IN  ·  DOWN YOUR LEFT","vi_candidate":"ĐỢT 3 ĐÃ TỚI  ·  DỌC PHÍA TRÁI CỦA BẠN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_wave_in_down","sample_index":2,"english":"THE LAST WAVE IS IN  ·  DOWN YOUR RIGHT AND THE MIDDLE","vi_candidate":"ĐỢT CUỐI ĐÃ TỚI  ·  DỌC PHÍA PHẢI VÀ CHÍNH GIỮA","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_wave_in","sample_index":1,"english":"WAVE 3 IS IN  ·  ALONG THE WHOLE LINE","vi_candidate":"ĐỢT 3 ĐÃ TỚI  ·  DỌC TOÀN TUYẾN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_wave_in","sample_index":2,"english":"WAVE 3 IS IN","vi_candidate":"ĐỢT 3 ĐÃ TỚI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_wave_in","sample_index":3,"english":"THE LAST WAVE IS IN","vi_candidate":"ĐỢT CUỐI ĐÃ TỚI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hotkeys_get3","sample_index":1,"english":"MOVE UP, MOVE DOWN AND LOOK UP GET CTRL+W.","vi_candidate":"DI CHUYỂN LÊN, DI CHUYỂN XUỐNG VÀ NHÌN LÊN ĐƯỢC GÁN CTRL+W.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hotkeys_get2","sample_index":1,"english":"MOVE UP AND MOVE DOWN GET MOUSE 4.","vi_candidate":"DI CHUYỂN LÊN VÀ DI CHUYỂN XUỐNG ĐƯỢC GÁN NÚT CHUỘT 4.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hotkeys_gets1","sample_index":1,"english":"HOLD HIS BREATH GETS DOWN.","vi_candidate":"NÍN THỞ ĐƯỢC GÁN PHÍM XUỐNG.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"faction_line","sample_index":1,"english":"REGULARS IN CAMOUFLAGE WITH THE T-90 AND BMP","vi_candidate":"QUÂN CHÍNH QUY MẶC QUÂN PHỤC NGỤY TRANG, CÓ T-90 VÀ BMP","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"city_map_tail","sample_index":1,"english":" A river runs down one side of it. The sea all round it.","vi_candidate":" Một con sông chạy dọc một bên. Biển bao quanh bốn phía.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"city_map_tail","sample_index":2,"english":" Cliffs all round it. Medium is all city and may lag on slower computers.","vi_candidate":" Vách đá bao quanh. Cỡ TRUNG BÌNH phủ kín đô thị và có thể gây giật trên máy yếu.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"city_map_tail_river","sample_index":1,"english":" A river runs down each side of it. Medium is all city and may lag on slower computers.","vi_candidate":" Một con sông chạy dọc mỗi bên. Cỡ TRUNG BÌNH phủ kín đô thị và có thể gây giật trên máy yếu.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_price_why","sample_index":1,"english":"THEY HOLD MORE OF OURS, AND WE ARE SHORT OF MEN","vi_candidate":"ĐỊCH GIỮ NHIỀU QUÂN TA HƠN, MÀ TA ĐANG THIẾU QUÂN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"squad_contact_place","sample_index":1,"english":"FRONT LEFT! IN THE TRENCH!","vi_candidate":"TRƯỚC MẶT BÊN TRÁI! TRONG CHIẾN HÀO!","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"squad_alternate_route","sample_index":1,"english":"SARGE, LEFT! USE THE WALLS!","vi_candidate":"TRUNG SĨ, BÊN TRÁI! DỰA VÀO CÁC BỨC TƯỜNG!","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"quick_match_search_count","sample_index":1,"english":"FINDING 2V2  ·  SKIRMISH RTS  ·  WORLDWIDE  ·  11:37  ·  12 searching","vi_candidate":"ĐANG TÌM 2V2  ·  GIAO TRANH RTS  ·  TOÀN THẾ GIỚI  ·  11:37  ·  12 người đang tìm","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/02_UI.json","ordinal":1507,"english":"FINDING %s  ·  %s  ·  %s  ·  %s","vi":"ĐANG TÌM %s  ·  %s  ·  %s  ·  %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"quick_match_clock","sample_index":1,"english":"0:09     Looking for a 1v1 on Steam ...","vi_candidate":"0:09     Đang tìm trận 1v1 trên Steam ...","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"quick_match_clock","sample_index":2,"english":"12:09     In a room: waiting for 1 more player ...     3 searching","vi_candidate":"12:09     Đã vào phòng: chờ thêm 1 người chơi ...     3 người đang tìm","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"quick_match_clock","sample_index":3,"english":"3:36     In a room: waiting for 2 more players ...     2 searching","vi_candidate":"3:36     Đã vào phòng: chờ thêm 2 người chơi ...     2 người đang tìm","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"quick_match_choice","sample_index":1,"english":"1V1  ·  ANY GAME","vi_candidate":"1V1  ·  BẤT KỲ TRẬN NÀO","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"quick_match_choice","sample_index":2,"english":"2V2  ·  FRONTLINES","vi_candidate":"2V2  ·  CHIẾN TUYẾN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"quick_match_again","sample_index":1,"english":"PLAY AGAIN  1V1","vi_candidate":"CHƠI LẠI  1V1","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_occupancy","sample_index":1,"english":"CO-OP   ·   1 of 2 in","vi_candidate":"PHỐI HỢP   ·   1/2 người đã vào","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_occupancy","sample_index":2,"english":"PvP   ·   2 in","vi_candidate":"PvP   ·   2 người đã vào","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_password","sample_index":1,"english":"PvP   ·   2 of 4 in   ·   password","vi_candidate":"PvP   ·   2/4 người đã vào   ·   có mật khẩu","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_password","sample_index":2,"english":"2 of 4 in   ·   password","vi_candidate":"2/4 người đã vào   ·   có mật khẩu","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_second_side","sample_index":1,"english":"EAST II","vi_candidate":"PHE PHƯƠNG ĐÔNG II","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","exact_primary_source":[{"path":"Translated/04_Extra.json","ordinal":4067,"vi":"PHE PHƯƠNG ĐÔNG II"}],"exact_pot_candidate":{"vi":"PHE PHƯƠNG ĐÔNG II","contexts":["script"]}},{"pattern_id":"lobby_two_sides","sample_index":1,"english":"WEST and EAST","vi_candidate":"PHE PHƯƠNG TÂY và PHE PHƯƠNG ĐÔNG","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_three_sides","sample_index":1,"english":"WEST II and EAST and REBELS","vi_candidate":"PHE PHƯƠNG TÂY II, PHE PHƯƠNG ĐÔNG và PHE NỔI DẬY","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_more_sides","sample_index":1,"english":"EAST and REBELS and WEST II and EAST II","vi_candidate":"PHE PHƯƠNG ĐÔNG, PHE NỔI DẬY, PHE PHƯƠNG TÂY II và PHE PHƯƠNG ĐÔNG II","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_more_sides","sample_index":2,"english":"WEST and EAST and REBELS and WEST II and MILITIA","vi_candidate":"PHE PHƯƠNG TÂY, PHE PHƯƠNG ĐÔNG, PHE NỔI DẬY, PHE PHƯƠNG TÂY II và DÂN QUÂN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"seats_summary","sample_index":1,"english":"1v1  ·  ECHELON","vi_candidate":"1v1  ·  ECHELON","status":"preserve_source_form","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"seats_summary","sample_index":2,"english":"2v2  ·  3 BOTS","vi_candidate":"2v2  ·  3 BOT","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"menu_hint_bar","sample_index":1,"english":"↑↓ choose      ENTER select      F11 fullscreen      F3 frame time","vi_candidate":"↑↓ di chuyển      ENTER chọn      F11 toàn màn hình      F3 thời gian khung hình","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","exact_primary_source":[{"path":"Translated/01_Game.json","ordinal":40,"vi":"↑↓ di chuyển      ENTER chọn      F11 toàn màn hình      F3 thời gian khung hình"}],"exact_pot_candidate":{"vi":"↑↓ di chuyển      ENTER chọn      F11 toàn màn hình      F3 thời gian khung hình","contexts":["ui"]}},{"pattern_id":"fpv_pilot_status","sample_index":1,"english":"FPV  AIRBORNE","vi_candidate":"FPV  ĐÃ CẤT CÁNH","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"graphics_renderer_note","sample_index":1,"english":"the men think, see and shoot the same at every preset. Renderer: vulkan","vi_candidate":"binh sĩ suy nghĩ, quan sát và khai hỏa giống nhau ở mọi mức thiết lập. Trình kết xuất: Vulkan","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_plan_result","sample_index":1,"english":"The raid is called off: it was not strong enough to win. Nobody came.","vi_candidate":"Cuộc tập kích bị hủy: lực lượng không đủ mạnh để thắng. Không ai tới.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/02_UI.json","ordinal":2992,"english":"The %s is %s: %s %s","vi":"Cuộc %s %s: %s %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_plan_result","sample_index":2,"english":"The assault is over: Its men broke. Too few.","vi_candidate":"Cuộc tiến công đã kết thúc: binh sĩ mất tinh thần. Lực lượng quá ít.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/02_UI.json","ordinal":2992,"english":"The %s is %s: %s %s","vi":"Cuộc %s %s: %s %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"pronoun_it","sample_index":1,"english":"it","vi_candidate":null,"status":"pending","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","reason":"Đại từ rời cần biết thực thể; rất dễ nhầm đối tượng nếu dịch flat."},{"pattern_id":"chapter_number","sample_index":1,"english":"1  ·  YOUR MEN","vi_candidate":"1  ·  BINH SĨ CỦA BẠN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"loading_sized_mission","sample_index":1,"english":"building a SMALL mission -- this takes longer ...","vi_candidate":"đang tạo nhiệm vụ NHỎ -- sẽ mất thêm thời gian ...","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":3329,"english":"building %s %s mission -- this takes longer ...","vi":"đang tạo nhiệm vụ %s %s -- việc này mất nhiều thời gian hơn ...","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"loading_sized_mission","sample_index":2,"english":"building a medium mission -- this takes longer ...","vi_candidate":"đang tạo nhiệm vụ trung bình -- sẽ mất thêm thời gian ...","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":3329,"english":"building %s %s mission -- this takes longer ...","vi":"đang tạo nhiệm vụ %s %s -- việc này mất nhiều thời gian hơn ...","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"loading_sized_mission","sample_index":3,"english":"building an extra large mission -- this takes longer ...","vi_candidate":"đang tạo nhiệm vụ cực lớn -- sẽ mất thêm thời gian ...","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":3329,"english":"building %s %s mission -- this takes longer ...","vi":"đang tạo nhiệm vụ %s %s -- việc này mất nhiều thời gian hơn ...","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"steam_lobby_off","sample_index":1,"english":"Steam is not running, so the online lobby is off. Start Steam and open the game again.","vi_candidate":"Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","exact_primary_source":[{"path":"Translated/01_Game.json","ordinal":4800,"vi":"Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi."}],"exact_pot_candidate":{"vi":"Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi.","contexts":["script"]}},{"pattern_id":"steam_lobby_off_lan","sample_index":1,"english":"Steam is not running, so the online lobby is off. Start Steam and open the game again, or play on this network.","vi_candidate":"Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi, hoặc chơi qua mạng nội bộ.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","exact_primary_source":[{"path":"Translated/01_Game.json","ordinal":4799,"vi":"Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi, hoặc chơi qua mạng nội bộ."}],"exact_pot_candidate":{"vi":"Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi, hoặc chơi qua mạng nội bộ.","contexts":["script"]}},{"pattern_id":"scope_readout_hold","sample_index":1,"english":"4x     ZERO 100     350 M     HOLD 1.2 UNDER","vi_candidate":null,"status":"pending","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","reason":"Nhãn thông số ngắm cần kiểm ngữ cảnh UI và tránh suy diễn hướng dẫn kỹ thuật."},{"pattern_id":"scope_readout","sample_index":1,"english":"4x     ZERO 100     R  LASE","vi_candidate":"4x     MỐC NGẮM 100     R  ĐO XA LASER","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"scope_readout","sample_index":2,"english":"8x     ZERO 300     420 M","vi_candidate":"8x     MỐC NGẮM 300     420 M","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"radio_vocal_prefix","sample_index":1,"english":"(BREATHING) CONTACT, MOVING","vi_candidate":"(THỞ) CHẠM ĐỊCH, ĐANG DI CHUYỂN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"radio_vocal_prefix","sample_index":2,"english":"HMM ... STAY LOW","vi_candidate":"ỪM ... NẰM THẤP","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"pause_renderer_note","sample_index":1,"english":"renderer vulkan","vi_candidate":"trình kết xuất Vulkan","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":4201,"english":"renderer %s","vi":"trình kết xuất %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"radio_join","sample_index":1,"english":"CONTACT, MOVING, STAY LOW","vi_candidate":"CHẠM ĐỊCH, ĐANG DI CHUYỂN, NẰM THẤP","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_their_target","sample_index":1,"english":"THEIR BARRACKS","vi_candidate":"DOANH TRẠI ĐỊCH","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"storey_hatch_up","sample_index":1,"english":"3 / 8 UP","vi_candidate":"3 / 8 LÊN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"storey_hatch_up","sample_index":2,"english":"3 / 8 UP, 2 WAIT","vi_candidate":"3 / 8 LÊN, 2 CHỜ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"storey_hatch_down","sample_index":1,"english":"0 / 4 DOWN","vi_candidate":"0 / 4 XUỐNG","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"storey_hatch_down","sample_index":2,"english":"1 / 4 DOWN, 3 WAIT","vi_candidate":"1 / 4 XUỐNG, 3 CHỜ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"ied_look_tab","sample_index":1,"english":"IED  ·  TYRES","vi_candidate":null,"status":"pending","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","reason":"Nhãn biến thể thiết bị nổ tự tạo nhạy cảm; chưa đưa vào bộ mẫu dịch."},{"pattern_id":"ied_look_tab","sample_index":2,"english":"IED  ·  BIN BAGS","vi_candidate":null,"status":"pending","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","reason":"Nhãn biến thể thiết bị nổ tự tạo nhạy cảm; chưa đưa vào bộ mẫu dịch."},{"pattern_id":"aar_say_build","sample_index":1,"english":"“Nothing I can win yet, so I am building up. The best there is: a raid on point A. Odds 1.2 to 1, want 1.4.”","vi_candidate":"“Chưa có mục tiêu nào tôi có thể thắng, nên đang tập kết lực lượng. Phương án tốt nhất: tập kích điểm A. Tương quan 1.2 trên 1, cần 1.4.”","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_say_gather","sample_index":1,"english":"“A raid on point A: 2 sections, 1 tank, 16 men, gathering here. Nobody holds it.”","vi_candidate":"“Tập kích điểm A: 2 phân đội, 1 xe tăng, 16 binh sĩ, đang tập hợp tại đây. Chưa ai giữ điểm.”","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/02_UI.json","ordinal":394,"english":"%s %s: %s, %s, gathering here. %s","vi":"%s %s: %s, %s, tập hợp tại đây. %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"nickname_quotes","sample_index":1,"english":"“CAT”","vi_candidate":"“CAT”","status":"preserve_source_form","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"fpv_callsign","sample_index":1,"english":"OWL 3","vi_candidate":"OWL 3","status":"preserve_source_form","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"fpv_callsign","sample_index":2,"english":"HORNET 12","vi_candidate":"HORNET 12","status":"preserve_source_form","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"roster_tags_you_host","sample_index":1,"english":"YOU  ·  HOST","vi_candidate":"BẠN  ·  CHỦ PHÒNG","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"roster_tags_you_host_out","sample_index":1,"english":"YOU  ·  HOST  ·  OUT","vi_candidate":"BẠN  ·  CHỦ PHÒNG  ·  BỊ LOẠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"roster_tags_host_out","sample_index":1,"english":"HOST  ·  OUT","vi_candidate":"CHỦ PHÒNG  ·  BỊ LOẠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"roster_tags_you_out","sample_index":1,"english":"YOU  ·  OUT","vi_candidate":"BẠN  ·  BỊ LOẠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"conquest_site_label","sample_index":1,"english":"A  THE FARM","vi_candidate":"A  TRANG TRẠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"conquest_site_label","sample_index":2,"english":"C  THE TRENCHES","vi_candidate":"C  CÁC CHIẾN HÀO","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"crash_airframe","sample_index":1,"english":"Walked away from a Hind crash","vi_candidate":"Sống sót sau vụ rơi trực thăng Hind","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":10324,"english":"Walked away from %s crash","vi":"Đã sống sót sau vụ rơi %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"board_plate","sample_index":1,"english":"BOARD 4  2 / 8 SEATS","vi_candidate":"LÊN XE 4  2 / 8 CHỖ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"board_plate_heli","sample_index":1,"english":"BOARD 4  2 / 8 SEATS   LANDED","vi_candidate":"LÊN XE 4  2 / 8 CHỖ   ĐÃ HẠ CÁNH","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"board_plate_heli","sample_index":2,"english":"BOARD 1  7 / 8 SEATS   ROPES DOWN TO THEM","vi_candidate":"LÊN XE 1  7 / 8 CHỖ   ĐÃ THẢ DÂY XUỐNG","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"on_top_plate","sample_index":1,"english":"ON TOP 2  1 / 4 PLACES","vi_candidate":"TRÊN NÓC 2  1 / 4 CHỖ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"on_top_plate","sample_index":2,"english":"ON TOP 2  1 / 4 PLACES   ROCKET RACK 3 / 6","vi_candidate":"TRÊN NÓC 2  1 / 4 CHỖ   GIÁ TREO RỐC-KÉT 3 / 6","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"side_out","sample_index":1,"english":"BLUE  OUT","vi_candidate":"XANH DƯƠNG  BỊ LOẠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"airfield_grid","sample_index":1,"english":"AIRFIELD A1","vi_candidate":"SÂN BAY A1","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"airfield_grid","sample_index":2,"english":"STRIP B2","vi_candidate":"ĐƯỜNG BĂNG B2","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"fob_progress","sample_index":1,"english":"45%, 1 MAN","vi_candidate":"45%, 1 BINH SĨ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"fob_progress","sample_index":2,"english":"45%, 4 MEN  (FULL)","vi_candidate":"45%, 4 BINH SĨ  (ĐỦ)","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"fob_progress_idle","sample_index":1,"english":"45%, NOBODY ON IT","vi_candidate":"45%, CHƯA CÓ AI LÀM","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hosting_mode","sample_index":1,"english":"HOSTING  VERSUS: you against them, one side each","vi_candidate":"CHỦ PHÒNG  ĐỐI KHÁNG: bạn đấu với họ, mỗi bên một phe","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hosting_mode","sample_index":2,"english":"HOSTING  CO-OP: you and them against the AI","vi_candidate":"CHỦ PHÒNG  PHỐI HỢP: bạn và họ cùng đấu AI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"invite_code","sample_index":1,"english":"Invite code:  DFL-ABCDE-12345","vi_candidate":"Mã mời:  DFL-ABCDE-12345","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"invite_code","sample_index":2,"english":"Invite code:  100.64.1.2:7777  (a Tailscale address: only for a player on your tailnet)","vi_candidate":"Mã mời:  100.64.1.2:7777  (địa chỉ Tailscale: chỉ dùng cho người chơi cùng mạng Tailscale của bạn)","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"promoted_rank","sample_index":1,"english":"Promoted to STAFF SERGEANT","vi_candidate":"Được thăng quân hàm THƯỢNG SĨ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_end_stats","sample_index":1,"english":"day 3  ·  14:20      towns 4 / 6\nkilled 120 / 95      hulls lost 8 / 12      prisoners taken 15 / 4","vi_candidate":"ngày 3  ·  14:20      thị trấn 4 / 6\ntiêu diệt 120 / 95      phương tiện bị mất 8 / 12      tù binh 15 / 4","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_end_stats","sample_index":2,"english":"day 1  ·  09:05\nkilled 40 / 55      hulls lost 2 / 4      prisoners taken 3 / 1","vi_candidate":"ngày 1  ·  09:05\ntiêu diệt 40 / 55      phương tiện bị mất 2 / 4      tù binh 3 / 1","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"workshop_fitted","sample_index":1,"english":"ON    1.5 t   120","vi_candidate":"BẬT    1.5 t   120","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_seat_men","sample_index":1,"english":"you   40 men","vi_candidate":"bạn   40 binh sĩ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"defend_seat_men","sample_index":2,"english":"AI   40 men","vi_candidate":"AI   40 binh sĩ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_roster_west","sample_index":1,"english":"WEST  GHOST","vi_candidate":"PHE PHƯƠNG TÂY  GHOST","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_roster_west","sample_index":2,"english":"WEST  YOU","vi_candidate":"PHE PHƯƠNG TÂY  BẠN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_roster_east","sample_index":1,"english":"EAST  A PLAYER","vi_candidate":"PHE PHƯƠNG ĐÔNG  MỘT NGƯỜI CHƠI","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_roster_name","sample_index":1,"english":"DEFENDERS  YOU","vi_candidate":"BÊN PHÒNG THỦ  BẠN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"hunt_roster_name","sample_index":2,"english":"TEAM 2  SNIPER","vi_candidate":"ĐỘI 2  SNIPER","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"royale_ally","sample_index":1,"english":"1  ALLY","vi_candidate":"1  ĐỒNG MINH","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_side_role","sample_index":1,"english":"REBELS'S MOVES","vi_candidate":"CÁC HOẠT ĐỘNG CỦA PHE NỔI DẬY","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_side_role","sample_index":2,"english":"REBELS'S GENERAL   ·   ECHELON","vi_candidate":"CHỈ HUY PHE NỔI DẬY   ·   ECHELON","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_side_role","sample_index":3,"english":"WEST'S GENERAL   ·   ECHELON","vi_candidate":"CHỈ HUY PHE PHƯƠNG TÂY   ·   ECHELON","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_phase_clock","sample_index":1,"english":"BARRAGE   H 06:00","vi_candidate":"BẮN DỒN DẬP   GIỜ H 06:00","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_airfield_state","sample_index":1,"english":"AIRFIELD BEING LAID","vi_candidate":"SÂN BAY ĐANG ĐƯỢC XÂY","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_airfield_state","sample_index":2,"english":"STRIP LOST","vi_candidate":"ĐƯỜNG BĂNG ĐÃ MẤT","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_airfield_state","sample_index":3,"english":"AIRFIELD  AIR 40%","vi_candidate":"SÂN BAY  TRÊN KHÔNG 40%","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_gun_reach","sample_index":1,"english":"REACH 7.5 KM","vi_candidate":"TẦM 7.5 KM","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_gun_reach","sample_index":2,"english":"REACH 12 KM","vi_candidate":"TẦM 12 KM","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_clock_tag","sample_index":1,"english":"WORKSHOP  3:05","vi_candidate":"XƯỞNG SỬA CHỮA  3:05","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_clock_tag","sample_index":2,"english":"SINCE 06:30","vi_candidate":"TỪ 06:30","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_unit_halted","sample_index":1,"english":"1st Rifles: cannot go forward, too shaken.","vi_candidate":"1st Rifles: không thể tiến lên, sĩ khí quá thấp.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_crossing_refused","sample_index":1,"english":"THE CROSSING THROUGH THE NEUTRAL -- 2 OF OURS HOME; NO EXCHANGE: THEY WANT MORE FOR THE MEN WE ASKED.","vi_candidate":"ĐIỂM VƯỢT QUA VÙNG TRUNG LẬP -- 2 NGƯỜI CỦA TA ĐÃ VỀ; KHÔNG TRAO ĐỔI: HỌ ĐÒI THÊM NGƯỜI ĐỂ ĐỔI LẤY SỐ NGƯỜI TA YÊU CẦU.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_crossing_line","sample_index":1,"english":"THE CROSSING THROUGH THE NEUTRAL -- 2 OF OURS HOME, 3 OF THEIRS SENT BACK.","vi_candidate":"ĐIỂM VƯỢT QUA VÙNG TRUNG LẬP -- 2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_crossing_line","sample_index":2,"english":"NO EXCHANGE AT THE CROSSING -- THEY WANT MORE FOR THE MEN WE ASKED.","vi_candidate":"KHÔNG TRAO ĐỔI TẠI ĐIỂM VƯỢT -- HỌ ĐÒI THÊM NGƯỜI ĐỂ ĐỔI LẤY SỐ NGƯỜI TA YÊU CẦU.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_parts4","sample_index":1,"english":"2 OF OURS HOME, 3 OF THEIRS SENT BACK, 1 OF OUR WOUNDED HOME FREE, 4 OF THEIR WOUNDED SENT BACK","vi_candidate":"2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ, 1 THƯƠNG BINH TA VỀ AN TOÀN, 4 THƯƠNG BINH HỌ ĐƯỢC TRAO TRẢ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_parts3","sample_index":1,"english":"2 OF OURS HOME, 3 OF THEIRS SENT BACK, 1 OF OUR WOUNDED HOME FREE","vi_candidate":"2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ, 1 THƯƠNG BINH TA VỀ AN TOÀN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"exchange_parts2","sample_index":1,"english":"2 OF OURS HOME, 3 OF THEIRS SENT BACK","vi_candidate":"2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_train_eta","sample_index":1,"english":"ON THE NEXT TRAIN IN 12 MIN","vi_candidate":"TRÊN CHUYẾN TÀU TIẾP THEO SAU 12 PHÚT","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_train_eta","sample_index":2,"english":"IN 1 H 05","vi_candidate":"SAU 1 GIỜ 05","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"campaign_walking_to","sample_index":1,"english":"WALKING TO KOVEL","vi_candidate":"ĐANG ĐI BỘ ĐẾN KOVEL","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"perf_ground_row","sample_index":1,"english":"Ground: a click steps it round. Soviet city","vi_candidate":"Địa hình: nhấp để lần lượt thay đổi. Thành phố kiểu Liên Xô","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":367,"english":"%s: a click steps it round. %s","vi":"%s: nhấp để xoay từng nấc. %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"battle_setup_map","sample_index":1,"english":"setting up the battle: standard on soviet city ...","vi_candidate":"đang thiết lập trận đấu: tiêu chuẩn trên bản đồ thành phố kiểu Liên Xô ...","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":4502,"english":"setting up the battle: %s%s ...","vi":"đang thiết lập trận đấu: %s%s ...","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"perf_builds","sample_index":1,"english":"Builds soviet city as a skirmish against the general, with your graphics, and opens this page on it. The last map took 12 s.","vi_candidate":"Tạo bản đồ thành phố kiểu Liên Xô ở chế độ Giao tranh chống chỉ huy AI theo thiết lập đồ họa của bạn, rồi mở trang này. Bản đồ trước mất 12 giây.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":1188,"english":"Builds %s %s, with your graphics, and opens this page on it%s.","vi":"Tạo %s %s bằng thiết lập đồ họa của bạn, rồi mở trang này trên đó%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"perf_reading","sample_index":1,"english":"cleared · 60 → 72 FPS · −2.1 ms · battle −1.0 ms · drawing +0.5 ms · the battle moved","vi_candidate":"đã xóa · 60 → 72 FPS · −2.1 ms · trận đấu −1.0 ms · kết xuất +0.5 ms · trận đấu đã tiến triển","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":250,"english":"%s %.1f ms · drawing %.1f ms · %s","vi":"%s %.1f ms · kết xuất %.1f ms · %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"perf_reading","sample_index":2,"english":"60 → 60 FPS · same","vi_candidate":"60 → 60 FPS · không đổi","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/02_UI.json","ordinal":339,"english":"%d → %d FPS · %s","vi":"","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"perf_reading_part","sample_index":1,"english":"drawing +0.5 ms","vi_candidate":"kết xuất +0.5 ms","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"perf_map_note_code","sample_index":1,"english":"Winter · 1.5 km · 1 city · 4 towns · 1 river. Code W1-1234.","vi_candidate":"Mùa đông · 1.5 km · 1 thành phố · 4 thị trấn · 1 con sông. Mã W1-1234.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"perf_zoom_now","sample_index":1,"english":"No vehicle or wreck casts into the sun's shadow. Now: 45 pieces out of the sun's shadow.","vi_candidate":"Không phương tiện hay xác xe nào đổ bóng dưới ánh nắng. Hiện có: 45 vật thể không đổ bóng.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"perf_runs_of","sample_index":1,"english":"4.5 of 10","vi_candidate":"4.5 trên 10","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"perf_chip","sample_index":1,"english":"PERFORMANCE · 2 OFF · MAP","vi_candidate":"HIỆU NĂNG · 2 MỤC ĐÃ TẮT · BẢN ĐỒ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_ground_value","sample_index":1,"english":"SOVIET CITY   1.5 KM","vi_candidate":"THÀNH PHỐ KIỂU LIÊN XÔ   1.5 KM","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_runs_on_auto","sample_index":1,"english":"AUTO  ·  SNIPER","vi_candidate":"TỰ ĐỘNG  ·  SNIPER","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_runs_on_auto","sample_index":2,"english":"AUTO  ·  YOU","vi_candidate":"TỰ ĐỘNG  ·  BẠN","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"lobby_army_cap","sample_index":1,"english":"120 total. Large armies can lower FPS and slow the battle.","vi_candidate":"Tổng 120. Lực lượng lớn có thể làm giảm FPS và khiến trận đấu chậm đi.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_men_hulls","sample_index":1,"english":"16 men and 2 hulls","vi_candidate":"16 binh sĩ và 2 phương tiện","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_sent","sample_index":1,"english":"Our general sent 16 men and 2 hulls from our base against their base.","vi_candidate":"Chỉ huy phe ta đã điều 16 binh sĩ và 2 phương tiện từ căn cứ ta tiến đánh căn cứ địch.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":3807,"english":"Our general sent %s%s%s.","vi":"Chỉ huy phe ta đã điều %s%s%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_sent","sample_index":2,"english":"Our general sent 8 men from north-east of B against A.","vi_candidate":"Chỉ huy phe ta đã điều 8 binh sĩ từ phía đông bắc điểm B tiến đánh điểm A.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":3807,"english":"Our general sent %s%s%s.","vi":"Chỉ huy phe ta đã điều %s%s%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_massed_at_at","sample_index":1,"english":"They massed 9 men at B and attacked at A.","vi_candidate":"Địch tập hợp 9 binh sĩ tại B và tiến công tại A.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":5586,"english":"They massed %s%s and attacked%s.","vi":"Địch tập hợp %s%s và tấn công%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_massed_at","sample_index":1,"english":"They massed 9 men and 2 hulls at B and attacked.","vi_candidate":"Địch tập hợp 9 binh sĩ và 2 phương tiện tại B rồi tiến công.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":5586,"english":"They massed %s%s and attacked%s.","vi":"Địch tập hợp %s%s và tấn công%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_massed_to_at","sample_index":1,"english":"They massed 16 men and 1 hull at their base and attacked at A.","vi_candidate":"Địch tập hợp 16 binh sĩ và 1 phương tiện tại căn cứ địch rồi tiến công tại A.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":5586,"english":"They massed %s%s and attacked%s.","vi":"Địch tập hợp %s%s và tấn công%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_massed","sample_index":1,"english":"They massed 9 men near C and attacked.","vi_candidate":"Địch tập hợp 9 binh sĩ gần C rồi tiến công.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":5586,"english":"They massed %s%s and attacked%s.","vi":"Địch tập hợp %s%s và tấn công%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_from_point","sample_index":1,"english":" from B","vi_candidate":" từ B","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_from_place","sample_index":1,"english":" from their base","vi_candidate":" từ căn cứ địch","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_against_point","sample_index":1,"english":" against A","vi_candidate":" tiến đánh A","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_against_place","sample_index":1,"english":" against near C","vi_candidate":" tiến đánh khu vực gần C","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_at_point","sample_index":1,"english":" at A","vi_candidate":" tại A","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_at_base","sample_index":1,"english":" at their base","vi_candidate":" tại căn cứ địch","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_near_point_sp","sample_index":1,"english":" near A","vi_candidate":" gần A","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_dir_point_sp","sample_index":1,"english":" south-west of D","vi_candidate":" phía tây nam D","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_near_place_sp","sample_index":1,"english":" in square C4","vi_candidate":" tại ô C4","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_near_place_comma","sample_index":1,"english":", near A","vi_candidate":", gần A","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_at_point_comma","sample_index":1,"english":", at B","vi_candidate":", tại B","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_base_comma","sample_index":1,"english":", at our base","vi_candidate":", tại căn cứ ta","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_dir_point_comma","sample_index":1,"english":", north-east of B","vi_candidate":", phía đông bắc B","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_our_base","sample_index":1,"english":"our base","vi_candidate":"căn cứ ta","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","exact_primary_source":[{"path":"Translated/04_Extra.json","ordinal":7075,"vi":"căn cứ ta"}]},{"pattern_id":"aar_near_point","sample_index":1,"english":"near C","vi_candidate":"gần C","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_dir_point","sample_index":1,"english":"north-east of B","vi_candidate":"phía đông bắc B","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_square","sample_index":1,"english":"in square C4","vi_candidate":"tại ô C4","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_start","sample_index":1,"english":"We began with 24 men and 2 tanks. They began with 30 and a Hind and 2 lorries.","vi_candidate":"Ta bắt đầu với 24 binh sĩ và 2 xe tăng. Địch bắt đầu với 30 binh sĩ, một chiếc Hind và 2 xe tải tiếp tế.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":6012,"english":"We began with %d men%s. They began with %d%s.","vi":"Ta bắt đầu với %d binh sĩ%s. Địch bắt đầu với %d binh sĩ%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_start","sample_index":2,"english":"We began with 24 men and a tank, 2 M2A3s and an AH-64. They began with 30 and 6 vehicles, 2 T-90s and a Hind among them.","vi_candidate":"Ta bắt đầu với 24 binh sĩ, một xe tăng, 2 M2A3 và một AH-64. Địch bắt đầu với 30 binh sĩ và 6 phương tiện, trong đó có 2 T-90 và một chiếc Hind.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":6012,"english":"We began with %d men%s. They began with %d%s.","vi":"Ta bắt đầu với %d binh sĩ%s. Địch bắt đầu với %d binh sĩ%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_hulls_big4","sample_index":1,"english":" and 9 vehicles, a tank, 2 T-90s, a T-72 and a Hind among them","vi_candidate":" và 9 phương tiện, trong đó có một xe tăng, 2 T-90, một T-72 và một chiếc Hind","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":317,"english":" and %d vehicle%s","vi":" và %d phương tiện%s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_hulls_big3","sample_index":1,"english":" and 7 vehicles, a tank, 2 T-90s and a Hind among them","vi_candidate":" và 7 phương tiện, trong đó có một xe tăng, 2 T-90 và một chiếc Hind","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":317,"english":" and %d vehicle%s","vi":" và %d phương tiện%s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_hulls_big2","sample_index":1,"english":" and 6 vehicles, 2 T-90s and a Hind among them","vi_candidate":" và 6 phương tiện, trong đó có 2 T-90 và một chiếc Hind","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":317,"english":" and %d vehicle%s","vi":" và %d phương tiện%s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_hulls_big1","sample_index":1,"english":" and 5 vehicles, 2 T-90s among them","vi_candidate":" và 5 phương tiện, trong đó có 2 T-90","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/04_Extra.json","ordinal":317,"english":" and %d vehicle%s","vi":" và %d phương tiện%s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_hulls_list3","sample_index":1,"english":" and a tank, 2 M2A3s and an AH-64","vi_candidate":" và một xe tăng, 2 M2A3 và một AH-64","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hulls_list2","sample_index":1,"english":" and a Hind and 2 lorries","vi_candidate":" và một chiếc Hind và 2 xe tải tiếp tế","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hulls_list1","sample_index":1,"english":" and 2 tanks","vi_candidate":" và 2 xe tăng","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_role_vehicle","sample_index":1,"english":"2 carriers","vi_candidate":"2 xe chở quân","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_role_team","sample_index":1,"english":"2 sections","vi_candidate":"2 phân đội","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_role_team","sample_index":2,"english":"2 batterys","vi_candidate":"2 khẩu đội pháo","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_role_aircraft","sample_index":1,"english":"1 aircraft","vi_candidate":"1 máy bay","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_one","sample_index":1,"english":"a digger","vi_candidate":"một máy xúc","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_many","sample_index":1,"english":"3 ammo trucks","vi_candidate":"3 xe chở đạn","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_lorries","sample_index":1,"english":"2 lorries","vi_candidate":"2 xe tải tiếp tế","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_code_one","sample_index":1,"english":"a M2A3","vi_candidate":"một chiếc M2A3","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_code_many","sample_index":1,"english":"2 T-90s","vi_candidate":"2 chiếc T-90","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_air_one","sample_index":1,"english":"a Hind","vi_candidate":"một chiếc Hind","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_air_many","sample_index":1,"english":"2 AH-64s","vi_candidate":"2 chiếc AH-64","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_gun","sample_index":1,"english":"2 M119 Howitzers","vi_candidate":"2 khẩu lựu pháo M119","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_hull_gun_one","sample_index":1,"english":"an M119 Howitzer","vi_candidate":"một khẩu lựu pháo M119","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_gather_body","sample_index":1,"english":"2 sections, 1 tank, 16 men. Gather here.","vi_candidate":"2 phân đội, 1 xe tăng, 16 binh sĩ. Tập hợp tại đây.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/02_UI.json","ordinal":461,"english":"%s, %s. Gather here.","vi":"%s, %s. Tập hợp tại đây.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_roles5","sample_index":1,"english":"2 sections, 1 technical, 1 tank, 1 mortar, 1 aircraft","vi_candidate":"2 phân đội, 1 xe bán tải vũ trang, 1 xe tăng, 1 khẩu đội súng cối, 1 máy bay","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_roles4","sample_index":1,"english":"2 sections, 1 tank, 1 mortar, 1 aircraft","vi_candidate":"2 phân đội, 1 xe tăng, 1 khẩu đội súng cối, 1 máy bay","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_roles3","sample_index":1,"english":"2 sections, 1 tank, 1 mortar","vi_candidate":"2 phân đội, 1 xe tăng, 1 khẩu đội súng cối","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_roles2","sample_index":1,"english":"2 sections, 1 tank","vi_candidate":"2 phân đội, 1 xe tăng","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_head_their_made","sample_index":1,"english":"Their Smith made Sergeant","vi_candidate":"Smith phe địch được thăng quân hàm Trung sĩ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_head_their_rose","sample_index":1,"english":"Their Ali rose to Veteran","vi_candidate":"Ali phe địch đạt bậc Lính kỳ cựu","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_head_made","sample_index":1,"english":"Smith made Staff Sergeant","vi_candidate":"Smith được thăng quân hàm Thượng sĩ","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_head_rose","sample_index":1,"english":"Ali rose to Veteran","vi_candidate":"Ali đạt bậc Lính kỳ cựu","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_how_destroyed","sample_index":1,"english":", for an AH-64 destroyed","vi_candidate":", vì phá hủy một chiếc AH-64","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_how_brought","sample_index":1,"english":", for bringing SGT Jones back","vi_candidate":", vì đã đưa Trung sĩ Jones trở về","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_how","sample_index":1,"english":", for putting a man down","vi_candidate":", vì đã hạ gục một binh sĩ địch","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_how_nth","sample_index":1,"english":"for his third man down","vi_candidate":"vì đã hạ gục binh sĩ địch thứ ba","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":2063,"english":"for his %s man down","vi":"vì đã hạ gục binh sĩ địch %s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_promo_line_made","sample_index":1,"english":"Made Corporal at 01:25 in square C4, for his third man down","vi_candidate":"Được thăng quân hàm Hạ sĩ lúc 01:25 tại ô C4, vì đã hạ gục binh sĩ địch thứ ba","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_line_rose","sample_index":1,"english":"Rose to Veteran at 12:30 near A","vi_candidate":"Đạt bậc Lính kỳ cựu lúc 12:30 gần A","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_body_theirs","sample_index":1,"english":"One of theirs, SGT Smith, was made Staff Sergeant at 12:30 near A, for putting a man down.","vi_candidate":"Một binh sĩ địch, Trung sĩ Smith, được thăng quân hàm Thượng sĩ lúc 12:30 gần A, vì đã hạ gục một binh sĩ địch.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":3714,"english":"One of theirs, %s %s, %s %s%s","vi":"Một binh sĩ địch, %s %s, %s %s%s","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_promo_body","sample_index":1,"english":"JR SGT Smith was made Sergeant at 1:02:30 at our base, for a tank destroyed.","vi_candidate":"Hạ sĩ Smith được thăng quân hàm Trung sĩ lúc 1:02:30 tại căn cứ ta, vì đã phá hủy một xe tăng.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_after_story","sample_index":1,"english":"CPL Smith took a man prisoner. Smith was made Sergeant for it.","vi_candidate":"Hạ sĩ Smith bắt một binh sĩ làm tù binh. Smith được thăng quân hàm Trung sĩ nhờ đó.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":327,"english":"%s took %s prisoner%s.","vi":"%s đã bắt %s làm tù binh%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_promo_after_story","sample_index":2,"english":"CPL Smith destroyed a tank from 300 m, near A. Smith was made Sergeant for it.","vi_candidate":"Hạ sĩ Smith phá hủy một xe tăng từ 300 m, gần A. Smith được thăng quân hàm Trung sĩ nhờ đó.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":265,"english":"%s destroyed %s from %d m%s.","vi":"%s phá hủy %s từ %d m%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_promo_after_story","sample_index":3,"english":"Fighter Ahmad put down 3 men in 12 seconds near A. Ahmad rose to Hardened for it.","vi_candidate":"Chiến binh Ahmad hạ gục 3 binh sĩ trong 12 giây gần A. Ahmad đạt bậc Dày dạn nhờ đó.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":317,"english":"%s put down %d men in %d seconds%s.","vi":"%s đã hạ gục %d binh sĩ trong %d giây%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_promo_tail_he","sample_index":1,"english":"He was made Corporal for it.","vi_candidate":"Người lính được thăng quân hàm Hạ sĩ nhờ đó.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_promo_tail","sample_index":1,"english":"Smith was made Corporal for it.","vi_candidate":"Smith được thăng quân hàm Hạ sĩ nhờ đó.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_end_card","sample_index":1,"english":"Blue has lost its last base. We lost 12 men and 2 vehicles. They lost 1 man.","vi_candidate":"Phe Xanh dương đã mất căn cứ cuối cùng. Ta mất 12 binh sĩ và 2 phương tiện. Địch mất 1 binh sĩ.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_end_card","sample_index":2,"english":"The defenders win: the last wave is beaten. We lost nobody. They lost 3 men and 1 vehicle.","vi_candidate":"Bên phòng thủ chiến thắng: đợt cuối đã bị đánh bại. Ta không mất ai. Địch mất 3 binh sĩ và 1 phương tiện.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"aar_lost_men_vehicles","sample_index":1,"english":"We lost 12 men and 2 vehicles.","vi_candidate":"Ta mất 12 binh sĩ và 2 phương tiện.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":6033,"english":"We lost %s%s.","vi":"Ta đã mất %s%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_lost_men","sample_index":1,"english":"We lost 1 man.","vi_candidate":"Ta mất 1 binh sĩ.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":6033,"english":"We lost %s%s.","vi":"Ta đã mất %s%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_they_lost_men_vehicles","sample_index":1,"english":"They lost 3 men and 1 vehicle.","vi_candidate":"Địch mất 3 binh sĩ và 1 phương tiện.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":5584,"english":"They lost %s%s.","vi":"Địch đã mất %s%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"aar_they_lost_men","sample_index":1,"english":"They lost 24 men.","vi_candidate":"Địch mất 24 binh sĩ.","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output.","possible_source_template":{"path":"Translated/01_Game.json","ordinal":5584,"english":"They lost %s%s.","vi":"Địch đã mất %s%s.","note":"Exact sample can fit printf format; no actual call stack claim."}},{"pattern_id":"list_today","sample_index":1,"english":"TODAY 06:12","vi_candidate":"HÔM NAY 06:12","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"list_yesterday","sample_index":1,"english":"YESTERDAY 23:10","vi_candidate":"HÔM QUA 23:10","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"list_date","sample_index":1,"english":"21 DEC 10:47","vi_candidate":"21 THÁNG 12 10:47","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"list_date","sample_index":2,"english":"3 MAY 08:05","vi_candidate":"3 THÁNG 5 08:05","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"save_newest_damaged","sample_index":1,"english":"NEWEST DAMAGED · SANDBOX · TODAY 06:12","vi_candidate":"BẢN MỚI NHẤT BỊ HỎNG · TỰ DO · HÔM NAY 06:12","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"map_code","sample_index":1,"english":"CODE  A2-1C4T-R0L2H1W0-F-BV49Z","vi_candidate":"MÃ  A2-1C4T-R0L2H1W0-F-BV49Z","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"morale_delta","sample_index":1,"english":"TRAIN IN +2","vi_candidate":"TÀU ĐÃ ĐẾN +2","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."},{"pattern_id":"morale_delta","sample_index":2,"english":"RIFLE SQUAD LOST -0.5","vi_candidate":"MẤT TIỂU ĐỘI BỘ BINH -0.5","status":"draft_render_example","evidence":"Community English pattern test sample, not a screenshot or user game's running output."}]}
+{
+  "schema": 1,
+  "source": {
+    "repo": "https://github.com/Minidoracat/Defilade_zh",
+    "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+    "file": "data/patterns.json",
+    "author": "Minidoracat",
+    "build": "v0.1.275 build 27672840",
+    "source_notice": "https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/NOTICE-TRANSLATIONS.txt",
+    "note": "Chỉ dùng ví dụ input tiếng Anh và ID mẫu làm bằng chứng ngữ cảnh; bản dịch Việt độc lập từ tiếng Anh, không chép regex/chuỗi dịch tiếng Trung, không giả định được phép dùng bộ nạp hay dữ liệu dịch bên thứ ba.",
+    "project_main": "1987e43cf1be37159ead91630164fce02a2ef02c"
+  },
+  "warning": "Danh mục QA render động, không phải file locale/importer. Không thêm các chuỗi ví dụ vào số khóa gốc 30.022 hoặc số khóa POT 12.436. Chưa thực hiện game runtime.",
+  "counts": {
+    "pattern_ids": 173,
+    "samples": 229,
+    "changed": 221,
+    "preserve": 4,
+    "pending": 4,
+    "matching_primary_or_pot": 5,
+    "possible_source_template": 38
+  },
+  "qa": {
+    "structural_errors": 0,
+    "numeric_flags": 2,
+    "numeric_reason": "Tên tháng DEC/MAY được biểu thị bằng THÁNG 12/THÁNG 5; không đổi ngày hoặc giờ.",
+    "latest_check": "2026-12-27 05:30 VN"
+  },
+  "examples": [
+    {
+      "pattern_id": "perf_disabled_count",
+      "sample_index": 1,
+      "english": "SWITCHED OFF: SHADOWS · +3 MORE",
+      "vi_candidate": "ĐÃ TẮT: BÓNG ĐỔ · +3 MỤC KHÁC",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4890,
+        "english": "SWITCHED OFF: %s",
+        "vi": "ĐÃ TẮT: %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "clip_size_time",
+      "sample_index": 1,
+      "english": "42 MB  ·  just now",
+      "vi_candidate": "42 MB  ·  vừa xong",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "clip_size_time",
+      "sample_index": 2,
+      "english": "1.2 GB  ·  3 hours ago",
+      "vi_candidate": "1.2 GB  ·  3 giờ trước",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_seat",
+      "sample_index": 1,
+      "english": "BLUE      you      40 men",
+      "vi_candidate": "XANH DƯƠNG      bạn      40 binh sĩ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_seat",
+      "sample_index": 2,
+      "english": "RED  AI  24",
+      "vi_candidate": "ĐỎ  AI  24",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_seat",
+      "sample_index": 3,
+      "english": "GREEN      empty",
+      "vi_candidate": "XANH LÁ      trống",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "reserve_vehicle",
+      "sample_index": 1,
+      "english": "1 VEHICLE",
+      "vi_candidate": "1 PHƯƠNG TIỆN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 930,
+        "english": "%d VEHICLE",
+        "vi": "%d PHƯƠNG TIỆN",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "reserve_drives",
+      "sample_index": 1,
+      "english": "1 VEHICLE DRIVES HERE",
+      "vi_candidate": "1 PHƯƠNG TIỆN CHẠY TỚI ĐÂY",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "reserve_drives",
+      "sample_index": 2,
+      "english": "2 VEHICLES DRIVE HERE",
+      "vi_candidate": "2 PHƯƠNG TIỆN CHẠY TỚI ĐÂY",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "men_remaining",
+      "sample_index": 1,
+      "english": "2 MEN LEFT",
+      "vi_candidate": "CÒN 2 BINH SĨ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_plan",
+      "sample_index": 1,
+      "english": "A LOOK AT POINT A",
+      "vi_candidate": "TRINH SÁT ĐIỂM A",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_plan",
+      "sample_index": 2,
+      "english": "ASSAULT THE FARM",
+      "vi_candidate": "TIẾN CÔNG TRANG TRẠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_plan",
+      "sample_index": 3,
+      "english": "RAID THEIR STRUCTURE",
+      "vi_candidate": "TẬP KÍCH CÔNG TRÌNH ĐỊCH",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_plan",
+      "sample_index": 4,
+      "english": "ALL IN ON THEIR GUNS, 3 CREWS",
+      "vi_candidate": "TOÀN LỰC TẤN CÔNG PHÁO ĐỊCH, 3 KHẨU ĐỘI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_wave_in_down",
+      "sample_index": 1,
+      "english": "WAVE 3 IS IN  ·  DOWN YOUR LEFT",
+      "vi_candidate": "ĐỢT 3 ĐÃ TỚI  ·  DỌC PHÍA TRÁI CỦA BẠN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_wave_in_down",
+      "sample_index": 2,
+      "english": "THE LAST WAVE IS IN  ·  DOWN YOUR RIGHT AND THE MIDDLE",
+      "vi_candidate": "ĐỢT CUỐI ĐÃ TỚI  ·  DỌC PHÍA PHẢI VÀ CHÍNH GIỮA",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_wave_in",
+      "sample_index": 1,
+      "english": "WAVE 3 IS IN  ·  ALONG THE WHOLE LINE",
+      "vi_candidate": "ĐỢT 3 ĐÃ TỚI  ·  DỌC TOÀN TUYẾN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_wave_in",
+      "sample_index": 2,
+      "english": "WAVE 3 IS IN",
+      "vi_candidate": "ĐỢT 3 ĐÃ TỚI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_wave_in",
+      "sample_index": 3,
+      "english": "THE LAST WAVE IS IN",
+      "vi_candidate": "ĐỢT CUỐI ĐÃ TỚI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hotkeys_get3",
+      "sample_index": 1,
+      "english": "MOVE UP, MOVE DOWN AND LOOK UP GET CTRL+W.",
+      "vi_candidate": "DI CHUYỂN LÊN, DI CHUYỂN XUỐNG VÀ NHÌN LÊN ĐƯỢC GÁN CTRL+W.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hotkeys_get2",
+      "sample_index": 1,
+      "english": "MOVE UP AND MOVE DOWN GET MOUSE 4.",
+      "vi_candidate": "DI CHUYỂN LÊN VÀ DI CHUYỂN XUỐNG ĐƯỢC GÁN NÚT CHUỘT 4.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hotkeys_gets1",
+      "sample_index": 1,
+      "english": "HOLD HIS BREATH GETS DOWN.",
+      "vi_candidate": "NÍN THỞ ĐƯỢC GÁN PHÍM XUỐNG.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "faction_line",
+      "sample_index": 1,
+      "english": "REGULARS IN CAMOUFLAGE WITH THE T-90 AND BMP",
+      "vi_candidate": "QUÂN CHÍNH QUY MẶC QUÂN PHỤC NGỤY TRANG, CÓ T-90 VÀ BMP",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "city_map_tail",
+      "sample_index": 1,
+      "english": " A river runs down one side of it. The sea all round it.",
+      "vi_candidate": " Một con sông chạy dọc một bên. Biển bao quanh bốn phía.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "city_map_tail",
+      "sample_index": 2,
+      "english": " Cliffs all round it. Medium is all city and may lag on slower computers.",
+      "vi_candidate": " Vách đá bao quanh. Cỡ TRUNG BÌNH phủ kín đô thị và có thể gây giật trên máy yếu.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "city_map_tail_river",
+      "sample_index": 1,
+      "english": " A river runs down each side of it. Medium is all city and may lag on slower computers.",
+      "vi_candidate": " Một con sông chạy dọc mỗi bên. Cỡ TRUNG BÌNH phủ kín đô thị và có thể gây giật trên máy yếu.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_price_why",
+      "sample_index": 1,
+      "english": "THEY HOLD MORE OF OURS, AND WE ARE SHORT OF MEN",
+      "vi_candidate": "ĐỊCH GIỮ NHIỀU QUÂN TA HƠN, MÀ TA ĐANG THIẾU QUÂN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "squad_contact_place",
+      "sample_index": 1,
+      "english": "FRONT LEFT! IN THE TRENCH!",
+      "vi_candidate": "TRƯỚC MẶT BÊN TRÁI! TRONG CHIẾN HÀO!",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "squad_alternate_route",
+      "sample_index": 1,
+      "english": "SARGE, LEFT! USE THE WALLS!",
+      "vi_candidate": "TRUNG SĨ, BÊN TRÁI! DỰA VÀO CÁC BỨC TƯỜNG!",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "quick_match_search_count",
+      "sample_index": 1,
+      "english": "FINDING 2V2  ·  SKIRMISH RTS  ·  WORLDWIDE  ·  11:37  ·  12 searching",
+      "vi_candidate": "ĐANG TÌM 2V2  ·  GIAO TRANH RTS  ·  TOÀN THẾ GIỚI  ·  11:37  ·  12 người đang tìm",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1507,
+        "english": "FINDING %s  ·  %s  ·  %s  ·  %s",
+        "vi": "ĐANG TÌM %s  ·  %s  ·  %s  ·  %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "quick_match_clock",
+      "sample_index": 1,
+      "english": "0:09     Looking for a 1v1 on Steam ...",
+      "vi_candidate": "0:09     Đang tìm trận 1v1 trên Steam ...",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "quick_match_clock",
+      "sample_index": 2,
+      "english": "12:09     In a room: waiting for 1 more player ...     3 searching",
+      "vi_candidate": "12:09     Đã vào phòng: chờ thêm 1 người chơi ...     3 người đang tìm",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "quick_match_clock",
+      "sample_index": 3,
+      "english": "3:36     In a room: waiting for 2 more players ...     2 searching",
+      "vi_candidate": "3:36     Đã vào phòng: chờ thêm 2 người chơi ...     2 người đang tìm",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "quick_match_choice",
+      "sample_index": 1,
+      "english": "1V1  ·  ANY GAME",
+      "vi_candidate": "1V1  ·  BẤT KỲ TRẬN NÀO",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "quick_match_choice",
+      "sample_index": 2,
+      "english": "2V2  ·  FRONTLINES",
+      "vi_candidate": "2V2  ·  CHIẾN TUYẾN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "quick_match_again",
+      "sample_index": 1,
+      "english": "PLAY AGAIN  1V1",
+      "vi_candidate": "CHƠI LẠI  1V1",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_occupancy",
+      "sample_index": 1,
+      "english": "CO-OP   ·   1 of 2 in",
+      "vi_candidate": "PHỐI HỢP   ·   1/2 người đã vào",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_occupancy",
+      "sample_index": 2,
+      "english": "PvP   ·   2 in",
+      "vi_candidate": "PvP   ·   2 người đã vào",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_password",
+      "sample_index": 1,
+      "english": "PvP   ·   2 of 4 in   ·   password",
+      "vi_candidate": "PvP   ·   2/4 người đã vào   ·   có mật khẩu",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_password",
+      "sample_index": 2,
+      "english": "2 of 4 in   ·   password",
+      "vi_candidate": "2/4 người đã vào   ·   có mật khẩu",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_second_side",
+      "sample_index": 1,
+      "english": "EAST II",
+      "vi_candidate": "PHE PHƯƠNG ĐÔNG II",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "exact_primary_source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4067,
+          "vi": "PHE PHƯƠNG ĐÔNG II"
+        }
+      ],
+      "exact_pot_candidate": {
+        "vi": "PHE PHƯƠNG ĐÔNG II",
+        "contexts": [
+          "script"
+        ]
+      }
+    },
+    {
+      "pattern_id": "lobby_two_sides",
+      "sample_index": 1,
+      "english": "WEST and EAST",
+      "vi_candidate": "PHE PHƯƠNG TÂY và PHE PHƯƠNG ĐÔNG",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_three_sides",
+      "sample_index": 1,
+      "english": "WEST II and EAST and REBELS",
+      "vi_candidate": "PHE PHƯƠNG TÂY II, PHE PHƯƠNG ĐÔNG và PHE NỔI DẬY",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_more_sides",
+      "sample_index": 1,
+      "english": "EAST and REBELS and WEST II and EAST II",
+      "vi_candidate": "PHE PHƯƠNG ĐÔNG, PHE NỔI DẬY, PHE PHƯƠNG TÂY II và PHE PHƯƠNG ĐÔNG II",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_more_sides",
+      "sample_index": 2,
+      "english": "WEST and EAST and REBELS and WEST II and MILITIA",
+      "vi_candidate": "PHE PHƯƠNG TÂY, PHE PHƯƠNG ĐÔNG, PHE NỔI DẬY, PHE PHƯƠNG TÂY II và DÂN QUÂN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "seats_summary",
+      "sample_index": 1,
+      "english": "1v1  ·  ECHELON",
+      "vi_candidate": "1v1  ·  ECHELON",
+      "status": "preserve_source_form",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "seats_summary",
+      "sample_index": 2,
+      "english": "2v2  ·  3 BOTS",
+      "vi_candidate": "2v2  ·  3 BOT",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "menu_hint_bar",
+      "sample_index": 1,
+      "english": "↑↓ choose      ENTER select      F11 fullscreen      F3 frame time",
+      "vi_candidate": "↑↓ di chuyển      ENTER chọn      F11 toàn màn hình      F3 thời gian khung hình",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "exact_primary_source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 40,
+          "vi": "↑↓ di chuyển      ENTER chọn      F11 toàn màn hình      F3 thời gian khung hình"
+        }
+      ],
+      "exact_pot_candidate": {
+        "vi": "↑↓ di chuyển      ENTER chọn      F11 toàn màn hình      F3 thời gian khung hình",
+        "contexts": [
+          "ui"
+        ]
+      }
+    },
+    {
+      "pattern_id": "fpv_pilot_status",
+      "sample_index": 1,
+      "english": "FPV  AIRBORNE",
+      "vi_candidate": "FPV  ĐÃ CẤT CÁNH",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "graphics_renderer_note",
+      "sample_index": 1,
+      "english": "the men think, see and shoot the same at every preset. Renderer: vulkan",
+      "vi_candidate": "binh sĩ suy nghĩ, quan sát và khai hỏa giống nhau ở mọi mức thiết lập. Trình kết xuất: Vulkan",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_plan_result",
+      "sample_index": 1,
+      "english": "The raid is called off: it was not strong enough to win. Nobody came.",
+      "vi_candidate": "Cuộc tập kích bị hủy: lực lượng không đủ mạnh để thắng. Không ai tới.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2992,
+        "english": "The %s is %s: %s %s",
+        "vi": "Cuộc %s %s: %s %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_plan_result",
+      "sample_index": 2,
+      "english": "The assault is over: Its men broke. Too few.",
+      "vi_candidate": "Cuộc tiến công đã kết thúc: binh sĩ mất tinh thần. Lực lượng quá ít.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2992,
+        "english": "The %s is %s: %s %s",
+        "vi": "Cuộc %s %s: %s %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "pronoun_it",
+      "sample_index": 1,
+      "english": "it",
+      "vi_candidate": null,
+      "status": "pending",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "reason": "Đại từ rời cần biết thực thể; rất dễ nhầm đối tượng nếu dịch flat."
+    },
+    {
+      "pattern_id": "chapter_number",
+      "sample_index": 1,
+      "english": "1  ·  YOUR MEN",
+      "vi_candidate": "1  ·  BINH SĨ CỦA BẠN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "loading_sized_mission",
+      "sample_index": 1,
+      "english": "building a SMALL mission -- this takes longer ...",
+      "vi_candidate": "đang tạo nhiệm vụ NHỎ -- sẽ mất thêm thời gian ...",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 3329,
+        "english": "building %s %s mission -- this takes longer ...",
+        "vi": "đang tạo nhiệm vụ %s %s -- việc này mất nhiều thời gian hơn ...",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "loading_sized_mission",
+      "sample_index": 2,
+      "english": "building a medium mission -- this takes longer ...",
+      "vi_candidate": "đang tạo nhiệm vụ trung bình -- sẽ mất thêm thời gian ...",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 3329,
+        "english": "building %s %s mission -- this takes longer ...",
+        "vi": "đang tạo nhiệm vụ %s %s -- việc này mất nhiều thời gian hơn ...",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "loading_sized_mission",
+      "sample_index": 3,
+      "english": "building an extra large mission -- this takes longer ...",
+      "vi_candidate": "đang tạo nhiệm vụ cực lớn -- sẽ mất thêm thời gian ...",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 3329,
+        "english": "building %s %s mission -- this takes longer ...",
+        "vi": "đang tạo nhiệm vụ %s %s -- việc này mất nhiều thời gian hơn ...",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "steam_lobby_off",
+      "sample_index": 1,
+      "english": "Steam is not running, so the online lobby is off. Start Steam and open the game again.",
+      "vi_candidate": "Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "exact_primary_source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4800,
+          "vi": "Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi."
+        }
+      ],
+      "exact_pot_candidate": {
+        "vi": "Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi.",
+        "contexts": [
+          "script"
+        ]
+      }
+    },
+    {
+      "pattern_id": "steam_lobby_off_lan",
+      "sample_index": 1,
+      "english": "Steam is not running, so the online lobby is off. Start Steam and open the game again, or play on this network.",
+      "vi_candidate": "Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi, hoặc chơi qua mạng nội bộ.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "exact_primary_source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4799,
+          "vi": "Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi, hoặc chơi qua mạng nội bộ."
+        }
+      ],
+      "exact_pot_candidate": {
+        "vi": "Steam chưa chạy nên phòng chờ trực tuyến không hoạt động. Hãy mở Steam rồi khởi động lại trò chơi, hoặc chơi qua mạng nội bộ.",
+        "contexts": [
+          "script"
+        ]
+      }
+    },
+    {
+      "pattern_id": "scope_readout_hold",
+      "sample_index": 1,
+      "english": "4x     ZERO 100     350 M     HOLD 1.2 UNDER",
+      "vi_candidate": null,
+      "status": "pending",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "reason": "Nhãn thông số ngắm cần kiểm ngữ cảnh UI và tránh suy diễn hướng dẫn kỹ thuật."
+    },
+    {
+      "pattern_id": "scope_readout",
+      "sample_index": 1,
+      "english": "4x     ZERO 100     R  LASE",
+      "vi_candidate": "4x     MỐC NGẮM 100     R  ĐO XA LASER",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "scope_readout",
+      "sample_index": 2,
+      "english": "8x     ZERO 300     420 M",
+      "vi_candidate": "8x     MỐC NGẮM 300     420 M",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "radio_vocal_prefix",
+      "sample_index": 1,
+      "english": "(BREATHING) CONTACT, MOVING",
+      "vi_candidate": "(THỞ) CHẠM ĐỊCH, ĐANG DI CHUYỂN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "radio_vocal_prefix",
+      "sample_index": 2,
+      "english": "HMM ... STAY LOW",
+      "vi_candidate": "ỪM ... HẠ THẤP NGƯỜI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "pause_renderer_note",
+      "sample_index": 1,
+      "english": "renderer vulkan",
+      "vi_candidate": "trình kết xuất Vulkan",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4201,
+        "english": "renderer %s",
+        "vi": "trình kết xuất %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "radio_join",
+      "sample_index": 1,
+      "english": "CONTACT, MOVING, STAY LOW",
+      "vi_candidate": "CHẠM ĐỊCH, ĐANG DI CHUYỂN, HẠ THẤP NGƯỜI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_their_target",
+      "sample_index": 1,
+      "english": "THEIR BARRACKS",
+      "vi_candidate": "DOANH TRẠI ĐỊCH",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "storey_hatch_up",
+      "sample_index": 1,
+      "english": "3 / 8 UP",
+      "vi_candidate": "3 / 8 LÊN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "storey_hatch_up",
+      "sample_index": 2,
+      "english": "3 / 8 UP, 2 WAIT",
+      "vi_candidate": "3 / 8 LÊN, 2 CHỜ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "storey_hatch_down",
+      "sample_index": 1,
+      "english": "0 / 4 DOWN",
+      "vi_candidate": "0 / 4 XUỐNG",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "storey_hatch_down",
+      "sample_index": 2,
+      "english": "1 / 4 DOWN, 3 WAIT",
+      "vi_candidate": "1 / 4 XUỐNG, 3 CHỜ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "ied_look_tab",
+      "sample_index": 1,
+      "english": "IED  ·  TYRES",
+      "vi_candidate": null,
+      "status": "pending",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "reason": "Nhãn biến thể thiết bị nổ tự tạo nhạy cảm; chưa đưa vào bộ mẫu dịch."
+    },
+    {
+      "pattern_id": "ied_look_tab",
+      "sample_index": 2,
+      "english": "IED  ·  BIN BAGS",
+      "vi_candidate": null,
+      "status": "pending",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "reason": "Nhãn biến thể thiết bị nổ tự tạo nhạy cảm; chưa đưa vào bộ mẫu dịch."
+    },
+    {
+      "pattern_id": "aar_say_build",
+      "sample_index": 1,
+      "english": "“Nothing I can win yet, so I am building up. The best there is: a raid on point A. Odds 1.2 to 1, want 1.4.”",
+      "vi_candidate": "“Chưa có mục tiêu nào tôi có thể thắng, nên đang tập kết lực lượng. Phương án tốt nhất: tập kích điểm A. Tương quan 1.2 trên 1, cần 1.4.”",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_say_gather",
+      "sample_index": 1,
+      "english": "“A raid on point A: 2 sections, 1 tank, 16 men, gathering here. Nobody holds it.”",
+      "vi_candidate": "“Tập kích điểm A: 2 phân đội, 1 xe tăng, 16 binh sĩ, đang tập hợp tại đây. Chưa ai giữ điểm.”",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/02_UI.json",
+        "ordinal": 394,
+        "english": "%s %s: %s, %s, gathering here. %s",
+        "vi": "%s %s: %s, %s, tập hợp tại đây. %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "nickname_quotes",
+      "sample_index": 1,
+      "english": "“CAT”",
+      "vi_candidate": "“CAT”",
+      "status": "preserve_source_form",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "fpv_callsign",
+      "sample_index": 1,
+      "english": "OWL 3",
+      "vi_candidate": "OWL 3",
+      "status": "preserve_source_form",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "fpv_callsign",
+      "sample_index": 2,
+      "english": "HORNET 12",
+      "vi_candidate": "HORNET 12",
+      "status": "preserve_source_form",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "roster_tags_you_host",
+      "sample_index": 1,
+      "english": "YOU  ·  HOST",
+      "vi_candidate": "BẠN  ·  CHỦ PHÒNG",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "roster_tags_you_host_out",
+      "sample_index": 1,
+      "english": "YOU  ·  HOST  ·  OUT",
+      "vi_candidate": "BẠN  ·  CHỦ PHÒNG  ·  BỊ LOẠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "roster_tags_host_out",
+      "sample_index": 1,
+      "english": "HOST  ·  OUT",
+      "vi_candidate": "CHỦ PHÒNG  ·  BỊ LOẠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "roster_tags_you_out",
+      "sample_index": 1,
+      "english": "YOU  ·  OUT",
+      "vi_candidate": "BẠN  ·  BỊ LOẠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "conquest_site_label",
+      "sample_index": 1,
+      "english": "A  THE FARM",
+      "vi_candidate": "A  TRANG TRẠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "conquest_site_label",
+      "sample_index": 2,
+      "english": "C  THE TRENCHES",
+      "vi_candidate": "C  CÁC CHIẾN HÀO",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "crash_airframe",
+      "sample_index": 1,
+      "english": "Walked away from a Hind crash",
+      "vi_candidate": "Sống sót sau vụ rơi trực thăng Hind",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 10324,
+        "english": "Walked away from %s crash",
+        "vi": "Đã sống sót sau vụ rơi %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "board_plate",
+      "sample_index": 1,
+      "english": "BOARD 4  2 / 8 SEATS",
+      "vi_candidate": "LÊN XE 4  2 / 8 CHỖ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "board_plate_heli",
+      "sample_index": 1,
+      "english": "BOARD 4  2 / 8 SEATS   LANDED",
+      "vi_candidate": "LÊN XE 4  2 / 8 CHỖ   ĐÃ HẠ CÁNH",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "board_plate_heli",
+      "sample_index": 2,
+      "english": "BOARD 1  7 / 8 SEATS   ROPES DOWN TO THEM",
+      "vi_candidate": "LÊN XE 1  7 / 8 CHỖ   ĐÃ THẢ DÂY XUỐNG",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "on_top_plate",
+      "sample_index": 1,
+      "english": "ON TOP 2  1 / 4 PLACES",
+      "vi_candidate": "TRÊN NÓC 2  1 / 4 CHỖ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "on_top_plate",
+      "sample_index": 2,
+      "english": "ON TOP 2  1 / 4 PLACES   ROCKET RACK 3 / 6",
+      "vi_candidate": "TRÊN NÓC 2  1 / 4 CHỖ   GIÁ TREO RỐC-KÉT 3 / 6",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "side_out",
+      "sample_index": 1,
+      "english": "BLUE  OUT",
+      "vi_candidate": "XANH DƯƠNG  BỊ LOẠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "airfield_grid",
+      "sample_index": 1,
+      "english": "AIRFIELD A1",
+      "vi_candidate": "SÂN BAY A1",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "airfield_grid",
+      "sample_index": 2,
+      "english": "STRIP B2",
+      "vi_candidate": "ĐƯỜNG BĂNG B2",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "fob_progress",
+      "sample_index": 1,
+      "english": "45%, 1 MAN",
+      "vi_candidate": "45%, 1 BINH SĨ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "fob_progress",
+      "sample_index": 2,
+      "english": "45%, 4 MEN  (FULL)",
+      "vi_candidate": "45%, 4 BINH SĨ  (ĐỦ)",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "fob_progress_idle",
+      "sample_index": 1,
+      "english": "45%, NOBODY ON IT",
+      "vi_candidate": "45%, CHƯA CÓ AI LÀM",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hosting_mode",
+      "sample_index": 1,
+      "english": "HOSTING  VERSUS: you against them, one side each",
+      "vi_candidate": "CHỦ PHÒNG  ĐỐI KHÁNG: bạn đấu với họ, mỗi bên một phe",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hosting_mode",
+      "sample_index": 2,
+      "english": "HOSTING  CO-OP: you and them against the AI",
+      "vi_candidate": "CHỦ PHÒNG  PHỐI HỢP: bạn và họ cùng đấu AI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "invite_code",
+      "sample_index": 1,
+      "english": "Invite code:  DFL-ABCDE-12345",
+      "vi_candidate": "Mã mời:  DFL-ABCDE-12345",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "invite_code",
+      "sample_index": 2,
+      "english": "Invite code:  100.64.1.2:7777  (a Tailscale address: only for a player on your tailnet)",
+      "vi_candidate": "Mã mời:  100.64.1.2:7777  (địa chỉ Tailscale: chỉ dùng cho người chơi cùng mạng Tailscale của bạn)",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "promoted_rank",
+      "sample_index": 1,
+      "english": "Promoted to STAFF SERGEANT",
+      "vi_candidate": "Được thăng quân hàm THƯỢNG SĨ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_end_stats",
+      "sample_index": 1,
+      "english": "day 3  ·  14:20      towns 4 / 6\nkilled 120 / 95      hulls lost 8 / 12      prisoners taken 15 / 4",
+      "vi_candidate": "ngày 3  ·  14:20      thị trấn 4 / 6\ntiêu diệt 120 / 95      phương tiện bị mất 8 / 12      tù binh 15 / 4",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_end_stats",
+      "sample_index": 2,
+      "english": "day 1  ·  09:05\nkilled 40 / 55      hulls lost 2 / 4      prisoners taken 3 / 1",
+      "vi_candidate": "ngày 1  ·  09:05\ntiêu diệt 40 / 55      phương tiện bị mất 2 / 4      tù binh 3 / 1",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "workshop_fitted",
+      "sample_index": 1,
+      "english": "ON    1.5 t   120",
+      "vi_candidate": "BẬT    1.5 t   120",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_seat_men",
+      "sample_index": 1,
+      "english": "you   40 men",
+      "vi_candidate": "bạn   40 binh sĩ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "defend_seat_men",
+      "sample_index": 2,
+      "english": "AI   40 men",
+      "vi_candidate": "AI   40 binh sĩ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_roster_west",
+      "sample_index": 1,
+      "english": "WEST  GHOST",
+      "vi_candidate": "PHE PHƯƠNG TÂY  GHOST",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_roster_west",
+      "sample_index": 2,
+      "english": "WEST  YOU",
+      "vi_candidate": "PHE PHƯƠNG TÂY  BẠN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_roster_east",
+      "sample_index": 1,
+      "english": "EAST  A PLAYER",
+      "vi_candidate": "PHE PHƯƠNG ĐÔNG  MỘT NGƯỜI CHƠI",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_roster_name",
+      "sample_index": 1,
+      "english": "DEFENDERS  YOU",
+      "vi_candidate": "BÊN PHÒNG THỦ  BẠN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "hunt_roster_name",
+      "sample_index": 2,
+      "english": "TEAM 2  SNIPER",
+      "vi_candidate": "ĐỘI 2  SNIPER",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "royale_ally",
+      "sample_index": 1,
+      "english": "1  ALLY",
+      "vi_candidate": "1  ĐỒNG MINH",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_side_role",
+      "sample_index": 1,
+      "english": "REBELS'S MOVES",
+      "vi_candidate": "CÁC HOẠT ĐỘNG CỦA PHE NỔI DẬY",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_side_role",
+      "sample_index": 2,
+      "english": "REBELS'S GENERAL   ·   ECHELON",
+      "vi_candidate": "CHỈ HUY PHE NỔI DẬY   ·   ECHELON",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_side_role",
+      "sample_index": 3,
+      "english": "WEST'S GENERAL   ·   ECHELON",
+      "vi_candidate": "CHỈ HUY PHE PHƯƠNG TÂY   ·   ECHELON",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_phase_clock",
+      "sample_index": 1,
+      "english": "BARRAGE   H 06:00",
+      "vi_candidate": "BẮN DỒN DẬP   GIỜ H 06:00",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_airfield_state",
+      "sample_index": 1,
+      "english": "AIRFIELD BEING LAID",
+      "vi_candidate": "SÂN BAY ĐANG ĐƯỢC XÂY",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_airfield_state",
+      "sample_index": 2,
+      "english": "STRIP LOST",
+      "vi_candidate": "ĐƯỜNG BĂNG ĐÃ MẤT",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_airfield_state",
+      "sample_index": 3,
+      "english": "AIRFIELD  AIR 40%",
+      "vi_candidate": "SÂN BAY  TRÊN KHÔNG 40%",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_gun_reach",
+      "sample_index": 1,
+      "english": "REACH 7.5 KM",
+      "vi_candidate": "TẦM 7.5 KM",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_gun_reach",
+      "sample_index": 2,
+      "english": "REACH 12 KM",
+      "vi_candidate": "TẦM 12 KM",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_clock_tag",
+      "sample_index": 1,
+      "english": "WORKSHOP  3:05",
+      "vi_candidate": "XƯỞNG SỬA CHỮA  3:05",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_clock_tag",
+      "sample_index": 2,
+      "english": "SINCE 06:30",
+      "vi_candidate": "TỪ 06:30",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_unit_halted",
+      "sample_index": 1,
+      "english": "1st Rifles: cannot go forward, too shaken.",
+      "vi_candidate": "1st Rifles: không thể tiến lên, sĩ khí quá thấp.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_crossing_refused",
+      "sample_index": 1,
+      "english": "THE CROSSING THROUGH THE NEUTRAL -- 2 OF OURS HOME; NO EXCHANGE: THEY WANT MORE FOR THE MEN WE ASKED.",
+      "vi_candidate": "ĐIỂM VƯỢT QUA VÙNG TRUNG LẬP -- 2 NGƯỜI CỦA TA ĐÃ VỀ; KHÔNG TRAO ĐỔI: HỌ ĐÒI THÊM NGƯỜI ĐỂ ĐỔI LẤY SỐ NGƯỜI TA YÊU CẦU.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_crossing_line",
+      "sample_index": 1,
+      "english": "THE CROSSING THROUGH THE NEUTRAL -- 2 OF OURS HOME, 3 OF THEIRS SENT BACK.",
+      "vi_candidate": "ĐIỂM VƯỢT QUA VÙNG TRUNG LẬP -- 2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_crossing_line",
+      "sample_index": 2,
+      "english": "NO EXCHANGE AT THE CROSSING -- THEY WANT MORE FOR THE MEN WE ASKED.",
+      "vi_candidate": "KHÔNG TRAO ĐỔI TẠI ĐIỂM VƯỢT -- HỌ ĐÒI THÊM NGƯỜI ĐỂ ĐỔI LẤY SỐ NGƯỜI TA YÊU CẦU.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_parts4",
+      "sample_index": 1,
+      "english": "2 OF OURS HOME, 3 OF THEIRS SENT BACK, 1 OF OUR WOUNDED HOME FREE, 4 OF THEIR WOUNDED SENT BACK",
+      "vi_candidate": "2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ, 1 THƯƠNG BINH TA ĐƯỢC TRAO TRẢ VÔ ĐIỀU KIỆN, 4 THƯƠNG BINH HỌ ĐƯỢC TRAO TRẢ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_parts3",
+      "sample_index": 1,
+      "english": "2 OF OURS HOME, 3 OF THEIRS SENT BACK, 1 OF OUR WOUNDED HOME FREE",
+      "vi_candidate": "2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ, 1 THƯƠNG BINH TA ĐƯỢC TRAO TRẢ VÔ ĐIỀU KIỆN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "exchange_parts2",
+      "sample_index": 1,
+      "english": "2 OF OURS HOME, 3 OF THEIRS SENT BACK",
+      "vi_candidate": "2 NGƯỜI CỦA TA ĐÃ VỀ, 3 NGƯỜI CỦA HỌ ĐƯỢC TRAO TRẢ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_train_eta",
+      "sample_index": 1,
+      "english": "ON THE NEXT TRAIN IN 12 MIN",
+      "vi_candidate": "TRÊN CHUYẾN TÀU TIẾP THEO SAU 12 PHÚT",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_train_eta",
+      "sample_index": 2,
+      "english": "IN 1 H 05",
+      "vi_candidate": "SAU 1 GIỜ 05",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "campaign_walking_to",
+      "sample_index": 1,
+      "english": "WALKING TO KOVEL",
+      "vi_candidate": "ĐANG ĐI BỘ ĐẾN KOVEL",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "perf_ground_row",
+      "sample_index": 1,
+      "english": "Ground: a click steps it round. Soviet city",
+      "vi_candidate": "Địa hình: nhấp để lần lượt thay đổi. Thành phố kiểu Liên Xô",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 367,
+        "english": "%s: a click steps it round. %s",
+        "vi": "%s: nhấp để xoay từng nấc. %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "battle_setup_map",
+      "sample_index": 1,
+      "english": "setting up the battle: standard on soviet city ...",
+      "vi_candidate": "đang thiết lập trận đấu: tiêu chuẩn trên bản đồ thành phố kiểu Liên Xô ...",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4502,
+        "english": "setting up the battle: %s%s ...",
+        "vi": "đang thiết lập trận đấu: %s%s ...",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "perf_builds",
+      "sample_index": 1,
+      "english": "Builds soviet city as a skirmish against the general, with your graphics, and opens this page on it. The last map took 12 s.",
+      "vi_candidate": "Tạo bản đồ thành phố kiểu Liên Xô ở chế độ Giao tranh chống chỉ huy AI theo thiết lập đồ họa của bạn, rồi mở trang này. Bản đồ trước mất 12 giây.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1188,
+        "english": "Builds %s %s, with your graphics, and opens this page on it%s.",
+        "vi": "Tạo %s %s bằng thiết lập đồ họa của bạn, rồi mở trang này trên đó%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "perf_reading",
+      "sample_index": 1,
+      "english": "cleared · 60 → 72 FPS · −2.1 ms · battle −1.0 ms · drawing +0.5 ms · the battle moved",
+      "vi_candidate": "đã xóa · 60 → 72 FPS · −2.1 ms · trận đấu −1.0 ms · kết xuất +0.5 ms · trận đấu đã tiến triển",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 250,
+        "english": "%s %.1f ms · drawing %.1f ms · %s",
+        "vi": "%s %.1f ms · kết xuất %.1f ms · %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "perf_reading",
+      "sample_index": 2,
+      "english": "60 → 60 FPS · same",
+      "vi_candidate": "60 → 60 FPS · không đổi",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/02_UI.json",
+        "ordinal": 339,
+        "english": "%d → %d FPS · %s",
+        "vi": "",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "perf_reading_part",
+      "sample_index": 1,
+      "english": "drawing +0.5 ms",
+      "vi_candidate": "kết xuất +0.5 ms",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "perf_map_note_code",
+      "sample_index": 1,
+      "english": "Winter · 1.5 km · 1 city · 4 towns · 1 river. Code W1-1234.",
+      "vi_candidate": "Mùa đông · 1.5 km · 1 thành phố · 4 thị trấn · 1 con sông. Mã W1-1234.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "perf_zoom_now",
+      "sample_index": 1,
+      "english": "No vehicle or wreck casts into the sun's shadow. Now: 45 pieces out of the sun's shadow.",
+      "vi_candidate": "Không phương tiện hay xác xe nào đổ bóng dưới ánh nắng. Hiện có: 45 vật thể không đổ bóng.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "perf_runs_of",
+      "sample_index": 1,
+      "english": "4.5 of 10",
+      "vi_candidate": "4.5 trên 10",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "perf_chip",
+      "sample_index": 1,
+      "english": "PERFORMANCE · 2 OFF · MAP",
+      "vi_candidate": "HIỆU NĂNG · 2 MỤC ĐÃ TẮT · BẢN ĐỒ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_ground_value",
+      "sample_index": 1,
+      "english": "SOVIET CITY   1.5 KM",
+      "vi_candidate": "THÀNH PHỐ KIỂU LIÊN XÔ   1.5 KM",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_runs_on_auto",
+      "sample_index": 1,
+      "english": "AUTO  ·  SNIPER",
+      "vi_candidate": "TỰ ĐỘNG  ·  SNIPER",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_runs_on_auto",
+      "sample_index": 2,
+      "english": "AUTO  ·  YOU",
+      "vi_candidate": "TỰ ĐỘNG  ·  BẠN",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "lobby_army_cap",
+      "sample_index": 1,
+      "english": "120 total. Large armies can lower FPS and slow the battle.",
+      "vi_candidate": "Tổng 120. Lực lượng lớn có thể làm giảm FPS và khiến trận đấu chậm đi.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_men_hulls",
+      "sample_index": 1,
+      "english": "16 men and 2 hulls",
+      "vi_candidate": "16 binh sĩ và 2 phương tiện",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_sent",
+      "sample_index": 1,
+      "english": "Our general sent 16 men and 2 hulls from our base against their base.",
+      "vi_candidate": "Chỉ huy phe ta đã điều 16 binh sĩ và 2 phương tiện từ căn cứ ta tiến đánh căn cứ địch.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3807,
+        "english": "Our general sent %s%s%s.",
+        "vi": "Chỉ huy phe ta đã điều %s%s%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_sent",
+      "sample_index": 2,
+      "english": "Our general sent 8 men from north-east of B against A.",
+      "vi_candidate": "Chỉ huy phe ta đã điều 8 binh sĩ từ phía đông bắc điểm B tiến đánh điểm A.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3807,
+        "english": "Our general sent %s%s%s.",
+        "vi": "Chỉ huy phe ta đã điều %s%s%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_massed_at_at",
+      "sample_index": 1,
+      "english": "They massed 9 men at B and attacked at A.",
+      "vi_candidate": "Địch tập hợp 9 binh sĩ tại B và tiến công tại A.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5586,
+        "english": "They massed %s%s and attacked%s.",
+        "vi": "Địch tập hợp %s%s và tấn công%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_massed_at",
+      "sample_index": 1,
+      "english": "They massed 9 men and 2 hulls at B and attacked.",
+      "vi_candidate": "Địch tập hợp 9 binh sĩ và 2 phương tiện tại B rồi tiến công.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5586,
+        "english": "They massed %s%s and attacked%s.",
+        "vi": "Địch tập hợp %s%s và tấn công%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_massed_to_at",
+      "sample_index": 1,
+      "english": "They massed 16 men and 1 hull at their base and attacked at A.",
+      "vi_candidate": "Địch tập hợp 16 binh sĩ và 1 phương tiện tại căn cứ địch rồi tiến công tại A.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5586,
+        "english": "They massed %s%s and attacked%s.",
+        "vi": "Địch tập hợp %s%s và tấn công%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_massed",
+      "sample_index": 1,
+      "english": "They massed 9 men near C and attacked.",
+      "vi_candidate": "Địch tập hợp 9 binh sĩ gần C rồi tiến công.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5586,
+        "english": "They massed %s%s and attacked%s.",
+        "vi": "Địch tập hợp %s%s và tấn công%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_from_point",
+      "sample_index": 1,
+      "english": " from B",
+      "vi_candidate": " từ B",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_from_place",
+      "sample_index": 1,
+      "english": " from their base",
+      "vi_candidate": " từ căn cứ địch",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_against_point",
+      "sample_index": 1,
+      "english": " against A",
+      "vi_candidate": " tiến đánh A",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_against_place",
+      "sample_index": 1,
+      "english": " against near C",
+      "vi_candidate": " tiến đánh khu vực gần C",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_at_point",
+      "sample_index": 1,
+      "english": " at A",
+      "vi_candidate": " tại A",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_at_base",
+      "sample_index": 1,
+      "english": " at their base",
+      "vi_candidate": " tại căn cứ địch",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_near_point_sp",
+      "sample_index": 1,
+      "english": " near A",
+      "vi_candidate": " gần A",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_dir_point_sp",
+      "sample_index": 1,
+      "english": " south-west of D",
+      "vi_candidate": " phía tây nam D",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_near_place_sp",
+      "sample_index": 1,
+      "english": " in square C4",
+      "vi_candidate": " tại ô C4",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_near_place_comma",
+      "sample_index": 1,
+      "english": ", near A",
+      "vi_candidate": ", gần A",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_at_point_comma",
+      "sample_index": 1,
+      "english": ", at B",
+      "vi_candidate": ", tại B",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_base_comma",
+      "sample_index": 1,
+      "english": ", at our base",
+      "vi_candidate": ", tại căn cứ ta",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_dir_point_comma",
+      "sample_index": 1,
+      "english": ", north-east of B",
+      "vi_candidate": ", phía đông bắc B",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_our_base",
+      "sample_index": 1,
+      "english": "our base",
+      "vi_candidate": "căn cứ ta",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "exact_primary_source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7075,
+          "vi": "căn cứ ta"
+        }
+      ]
+    },
+    {
+      "pattern_id": "aar_near_point",
+      "sample_index": 1,
+      "english": "near C",
+      "vi_candidate": "gần C",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_dir_point",
+      "sample_index": 1,
+      "english": "north-east of B",
+      "vi_candidate": "phía đông bắc B",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_square",
+      "sample_index": 1,
+      "english": "in square C4",
+      "vi_candidate": "tại ô C4",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_start",
+      "sample_index": 1,
+      "english": "We began with 24 men and 2 tanks. They began with 30 and a Hind and 2 lorries.",
+      "vi_candidate": "Ta bắt đầu với 24 binh sĩ và 2 xe tăng. Địch bắt đầu với 30 binh sĩ, một chiếc Hind và 2 xe tải tiếp tế.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6012,
+        "english": "We began with %d men%s. They began with %d%s.",
+        "vi": "Ta bắt đầu với %d binh sĩ%s. Địch bắt đầu với %d binh sĩ%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_start",
+      "sample_index": 2,
+      "english": "We began with 24 men and a tank, 2 M2A3s and an AH-64. They began with 30 and 6 vehicles, 2 T-90s and a Hind among them.",
+      "vi_candidate": "Ta bắt đầu với 24 binh sĩ, một xe tăng, 2 M2A3 và một AH-64. Địch bắt đầu với 30 binh sĩ và 6 phương tiện, trong đó có 2 T-90 và một chiếc Hind.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6012,
+        "english": "We began with %d men%s. They began with %d%s.",
+        "vi": "Ta bắt đầu với %d binh sĩ%s. Địch bắt đầu với %d binh sĩ%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_hulls_big4",
+      "sample_index": 1,
+      "english": " and 9 vehicles, a tank, 2 T-90s, a T-72 and a Hind among them",
+      "vi_candidate": " và 9 phương tiện, trong đó có một xe tăng, 2 T-90, một T-72 và một chiếc Hind",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 317,
+        "english": " and %d vehicle%s",
+        "vi": " và %d phương tiện%s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_hulls_big3",
+      "sample_index": 1,
+      "english": " and 7 vehicles, a tank, 2 T-90s and a Hind among them",
+      "vi_candidate": " và 7 phương tiện, trong đó có một xe tăng, 2 T-90 và một chiếc Hind",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 317,
+        "english": " and %d vehicle%s",
+        "vi": " và %d phương tiện%s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_hulls_big2",
+      "sample_index": 1,
+      "english": " and 6 vehicles, 2 T-90s and a Hind among them",
+      "vi_candidate": " và 6 phương tiện, trong đó có 2 T-90 và một chiếc Hind",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 317,
+        "english": " and %d vehicle%s",
+        "vi": " và %d phương tiện%s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_hulls_big1",
+      "sample_index": 1,
+      "english": " and 5 vehicles, 2 T-90s among them",
+      "vi_candidate": " và 5 phương tiện, trong đó có 2 T-90",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/04_Extra.json",
+        "ordinal": 317,
+        "english": " and %d vehicle%s",
+        "vi": " và %d phương tiện%s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_hulls_list3",
+      "sample_index": 1,
+      "english": " and a tank, 2 M2A3s and an AH-64",
+      "vi_candidate": " và một xe tăng, 2 M2A3 và một AH-64",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hulls_list2",
+      "sample_index": 1,
+      "english": " and a Hind and 2 lorries",
+      "vi_candidate": " và một chiếc Hind và 2 xe tải tiếp tế",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hulls_list1",
+      "sample_index": 1,
+      "english": " and 2 tanks",
+      "vi_candidate": " và 2 xe tăng",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_role_vehicle",
+      "sample_index": 1,
+      "english": "2 carriers",
+      "vi_candidate": "2 xe chở quân",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_role_team",
+      "sample_index": 1,
+      "english": "2 sections",
+      "vi_candidate": "2 phân đội",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_role_team",
+      "sample_index": 2,
+      "english": "2 batterys",
+      "vi_candidate": "2 khẩu đội pháo",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_role_aircraft",
+      "sample_index": 1,
+      "english": "1 aircraft",
+      "vi_candidate": "1 máy bay",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_one",
+      "sample_index": 1,
+      "english": "a digger",
+      "vi_candidate": "một máy xúc",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_many",
+      "sample_index": 1,
+      "english": "3 ammo trucks",
+      "vi_candidate": "3 xe chở đạn",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_lorries",
+      "sample_index": 1,
+      "english": "2 lorries",
+      "vi_candidate": "2 xe tải tiếp tế",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_code_one",
+      "sample_index": 1,
+      "english": "a M2A3",
+      "vi_candidate": "một chiếc M2A3",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_code_many",
+      "sample_index": 1,
+      "english": "2 T-90s",
+      "vi_candidate": "2 chiếc T-90",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_air_one",
+      "sample_index": 1,
+      "english": "a Hind",
+      "vi_candidate": "một chiếc Hind",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_air_many",
+      "sample_index": 1,
+      "english": "2 AH-64s",
+      "vi_candidate": "2 chiếc AH-64",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_gun",
+      "sample_index": 1,
+      "english": "2 M119 Howitzers",
+      "vi_candidate": "2 khẩu lựu pháo M119",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_hull_gun_one",
+      "sample_index": 1,
+      "english": "an M119 Howitzer",
+      "vi_candidate": "một khẩu lựu pháo M119",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_gather_body",
+      "sample_index": 1,
+      "english": "2 sections, 1 tank, 16 men. Gather here.",
+      "vi_candidate": "2 phân đội, 1 xe tăng, 16 binh sĩ. Tập hợp tại đây.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/02_UI.json",
+        "ordinal": 461,
+        "english": "%s, %s. Gather here.",
+        "vi": "%s, %s. Tập hợp tại đây.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_roles5",
+      "sample_index": 1,
+      "english": "2 sections, 1 technical, 1 tank, 1 mortar, 1 aircraft",
+      "vi_candidate": "2 phân đội, 1 xe bán tải vũ trang, 1 xe tăng, 1 khẩu đội súng cối, 1 máy bay",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_roles4",
+      "sample_index": 1,
+      "english": "2 sections, 1 tank, 1 mortar, 1 aircraft",
+      "vi_candidate": "2 phân đội, 1 xe tăng, 1 khẩu đội súng cối, 1 máy bay",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_roles3",
+      "sample_index": 1,
+      "english": "2 sections, 1 tank, 1 mortar",
+      "vi_candidate": "2 phân đội, 1 xe tăng, 1 khẩu đội súng cối",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_roles2",
+      "sample_index": 1,
+      "english": "2 sections, 1 tank",
+      "vi_candidate": "2 phân đội, 1 xe tăng",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_head_their_made",
+      "sample_index": 1,
+      "english": "Their Smith made Sergeant",
+      "vi_candidate": "Smith phe địch được thăng quân hàm Trung sĩ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_head_their_rose",
+      "sample_index": 1,
+      "english": "Their Ali rose to Veteran",
+      "vi_candidate": "Ali phe địch đạt bậc Lính kỳ cựu",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_head_made",
+      "sample_index": 1,
+      "english": "Smith made Staff Sergeant",
+      "vi_candidate": "Smith được thăng quân hàm Thượng sĩ",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_head_rose",
+      "sample_index": 1,
+      "english": "Ali rose to Veteran",
+      "vi_candidate": "Ali đạt bậc Lính kỳ cựu",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_how_destroyed",
+      "sample_index": 1,
+      "english": ", for an AH-64 destroyed",
+      "vi_candidate": ", vì phá hủy một chiếc AH-64",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_how_brought",
+      "sample_index": 1,
+      "english": ", for bringing SGT Jones back",
+      "vi_candidate": ", vì đã đưa Trung sĩ Jones trở về",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_how",
+      "sample_index": 1,
+      "english": ", for putting a man down",
+      "vi_candidate": ", vì đã hạ gục một binh sĩ địch",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_how_nth",
+      "sample_index": 1,
+      "english": "for his third man down",
+      "vi_candidate": "vì đã hạ gục binh sĩ địch thứ ba",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2063,
+        "english": "for his %s man down",
+        "vi": "vì đã hạ gục binh sĩ địch %s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_promo_line_made",
+      "sample_index": 1,
+      "english": "Made Corporal at 01:25 in square C4, for his third man down",
+      "vi_candidate": "Được thăng quân hàm Hạ sĩ lúc 01:25 tại ô C4, vì đã hạ gục binh sĩ địch thứ ba",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_line_rose",
+      "sample_index": 1,
+      "english": "Rose to Veteran at 12:30 near A",
+      "vi_candidate": "Đạt bậc Lính kỳ cựu lúc 12:30 gần A",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_body_theirs",
+      "sample_index": 1,
+      "english": "One of theirs, SGT Smith, was made Staff Sergeant at 12:30 near A, for putting a man down.",
+      "vi_candidate": "Một binh sĩ địch, Trung sĩ Smith, được thăng quân hàm Thượng sĩ lúc 12:30 gần A, vì đã hạ gục một binh sĩ địch.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3714,
+        "english": "One of theirs, %s %s, %s %s%s",
+        "vi": "Một binh sĩ địch, %s %s, %s %s%s",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_promo_body",
+      "sample_index": 1,
+      "english": "JR SGT Smith was made Sergeant at 1:02:30 at our base, for a tank destroyed.",
+      "vi_candidate": "Hạ sĩ Smith được thăng quân hàm Trung sĩ lúc 1:02:30 tại căn cứ ta, vì đã phá hủy một xe tăng.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_after_story",
+      "sample_index": 1,
+      "english": "CPL Smith took a man prisoner. Smith was made Sergeant for it.",
+      "vi_candidate": "Hạ sĩ Smith bắt một binh sĩ làm tù binh. Smith được thăng quân hàm Trung sĩ nhờ đó.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 327,
+        "english": "%s took %s prisoner%s.",
+        "vi": "%s đã bắt %s làm tù binh%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_promo_after_story",
+      "sample_index": 2,
+      "english": "CPL Smith destroyed a tank from 300 m, near A. Smith was made Sergeant for it.",
+      "vi_candidate": "Hạ sĩ Smith phá hủy một xe tăng từ 300 m, gần A. Smith được thăng quân hàm Trung sĩ nhờ đó.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 265,
+        "english": "%s destroyed %s from %d m%s.",
+        "vi": "%s phá hủy %s từ %d m%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_promo_after_story",
+      "sample_index": 3,
+      "english": "Fighter Ahmad put down 3 men in 12 seconds near A. Ahmad rose to Hardened for it.",
+      "vi_candidate": "Chiến binh Ahmad hạ gục 3 binh sĩ trong 12 giây gần A. Ahmad đạt bậc Dày dạn nhờ đó.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 317,
+        "english": "%s put down %d men in %d seconds%s.",
+        "vi": "%s đã hạ gục %d binh sĩ trong %d giây%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_promo_tail_he",
+      "sample_index": 1,
+      "english": "He was made Corporal for it.",
+      "vi_candidate": "Người lính được thăng quân hàm Hạ sĩ nhờ đó.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_promo_tail",
+      "sample_index": 1,
+      "english": "Smith was made Corporal for it.",
+      "vi_candidate": "Smith được thăng quân hàm Hạ sĩ nhờ đó.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_end_card",
+      "sample_index": 1,
+      "english": "Blue has lost its last base. We lost 12 men and 2 vehicles. They lost 1 man.",
+      "vi_candidate": "Phe Xanh dương đã mất căn cứ cuối cùng. Ta mất 12 binh sĩ và 2 phương tiện. Địch mất 1 binh sĩ.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_end_card",
+      "sample_index": 2,
+      "english": "The defenders win: the last wave is beaten. We lost nobody. They lost 3 men and 1 vehicle.",
+      "vi_candidate": "Bên phòng thủ chiến thắng: đợt cuối đã bị đánh bại. Ta không mất ai. Địch mất 3 binh sĩ và 1 phương tiện.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "aar_lost_men_vehicles",
+      "sample_index": 1,
+      "english": "We lost 12 men and 2 vehicles.",
+      "vi_candidate": "Ta mất 12 binh sĩ và 2 phương tiện.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6033,
+        "english": "We lost %s%s.",
+        "vi": "Ta đã mất %s%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_lost_men",
+      "sample_index": 1,
+      "english": "We lost 1 man.",
+      "vi_candidate": "Ta mất 1 binh sĩ.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6033,
+        "english": "We lost %s%s.",
+        "vi": "Ta đã mất %s%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_they_lost_men_vehicles",
+      "sample_index": 1,
+      "english": "They lost 3 men and 1 vehicle.",
+      "vi_candidate": "Địch mất 3 binh sĩ và 1 phương tiện.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5584,
+        "english": "They lost %s%s.",
+        "vi": "Địch đã mất %s%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "aar_they_lost_men",
+      "sample_index": 1,
+      "english": "They lost 24 men.",
+      "vi_candidate": "Địch mất 24 binh sĩ.",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output.",
+      "possible_source_template": {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5584,
+        "english": "They lost %s%s.",
+        "vi": "Địch đã mất %s%s.",
+        "note": "Exact sample can fit printf format; no actual call stack claim."
+      }
+    },
+    {
+      "pattern_id": "list_today",
+      "sample_index": 1,
+      "english": "TODAY 06:12",
+      "vi_candidate": "HÔM NAY 06:12",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "list_yesterday",
+      "sample_index": 1,
+      "english": "YESTERDAY 23:10",
+      "vi_candidate": "HÔM QUA 23:10",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "list_date",
+      "sample_index": 1,
+      "english": "21 DEC 10:47",
+      "vi_candidate": "21 THÁNG 12 10:47",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "list_date",
+      "sample_index": 2,
+      "english": "3 MAY 08:05",
+      "vi_candidate": "3 THÁNG 5 08:05",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "save_newest_damaged",
+      "sample_index": 1,
+      "english": "NEWEST DAMAGED · SANDBOX · TODAY 06:12",
+      "vi_candidate": "BẢN MỚI NHẤT BỊ HỎNG · TỰ DO · HÔM NAY 06:12",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "map_code",
+      "sample_index": 1,
+      "english": "CODE  A2-1C4T-R0L2H1W0-F-BV49Z",
+      "vi_candidate": "MÃ  A2-1C4T-R0L2H1W0-F-BV49Z",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "morale_delta",
+      "sample_index": 1,
+      "english": "TRAIN IN +2",
+      "vi_candidate": "TÀU ĐÃ ĐẾN +2",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    },
+    {
+      "pattern_id": "morale_delta",
+      "sample_index": 2,
+      "english": "RIFLE SQUAD LOST -0.5",
+      "vi_candidate": "MẤT TIỂU ĐỘI BỘ BINH -0.5",
+      "status": "draft_render_example",
+      "evidence": "Community English pattern test sample, not a screenshot or user game's running output."
+    }
+  ]
+}
