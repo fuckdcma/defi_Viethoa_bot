@@ -234,3 +234,5 @@ Lô 112 (27/12 VN): Kiểm tra lại sau đồng bộ thuật ngữ: tổng số
 Lô 113 (27/12 VN): Đồng bộ nhãn điều khiển với Cẩm nang: FIRE FREE, HOLD FIRE, ATTACK MOVE, GET OFF, SHELL, TRAIN MEDEVAC, A NEW WAR và các biến thể line. Danh mục context/batches/V0275_113.json.
 
 Lô 114 (27/12 VN): Đồng bộ Cẩm nang CHIẾN TUYẾN/PHÒNG THỦ, nhãn cảnh báo đếm ngược, menu bản đồ và thuật ngữ nhóm lực lượng. 3 cờ số có từ trước giữ nguyên cả dãy số; không thay đổi placeholder hoặc cấu trúc. Danh mục context/batches/V0275_114.json.
+
+Lô 115 (27/12 VN): Dịch thêm 23 khóa nguồn rõ nghĩa (nhãn cảnh quan, vật thể, hiệu ứng, chế độ và một nhãn tham số). Không cộng vào độ phủ POT; chưa xác minh hiển thị runtime. Danh mục context/batches/V0275_115.json.
