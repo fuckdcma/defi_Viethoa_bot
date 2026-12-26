@@ -7,25 +7,26 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "bef40c6942ccb51a381920d5ead5b09e5fd0de70"
+    "project_main": "9bf9ec25ddd61785085bc03885ac02d05beb3adb",
+    "note": "Bản cập nhật cùng lô 76 (thêm %d OFF)."
   },
   "coverage": {
     "radio_supplement": 479,
-    "direct": 10066,
+    "direct": 10067,
     "line_variant": 1226,
     "ui_supplement": 146,
-    "direct_preserve": 354,
-    "direct_pending": 25,
+    "direct_preserve": 357,
+    "direct_pending": 21,
     "supplement_preserve": 14,
     "joined_variant": 113,
     "variant_preserve": 3,
     "joined_pending": 2,
     "variant_pending": 8,
-    "populated": 12030,
-    "changed_from_english": 12022,
+    "populated": 12031,
+    "changed_from_english": 12023,
     "identical_value": 8,
-    "preserve_original_without_value": 371,
-    "unresolved": 35,
+    "preserve_original_without_value": 374,
+    "unresolved": 31,
     "duplicate_value_conflicts": 0
   },
   "parts": [
@@ -51,8 +52,8 @@
     },
     {
       "path": "context/display_catalog/part_05.json",
-      "keys": 108,
-      "characters": 12143
+      "keys": 109,
+      "characters": 12164
     }
   ],
   "context": "context/V0275_CONTEXT_OVERRIDES.json",
@@ -77,25 +78,6 @@
         [
           "Translated/01_Game.json",
           66
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "Assets/lang/zh_CN.json"
-          ]
-        }
-      ],
-      "evidence": "ambiguous"
-    },
-    {
-      "key": "%d OFF",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/01_Game.json",
-          193
         ]
       ],
       "refs": [
@@ -204,25 +186,6 @@
       "evidence": "ambiguous"
     },
     {
-      "key": "SPEARHEAD",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/01_Game.json",
-          4669
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "Assets/lang/zh_CN.json"
-          ]
-        }
-      ],
-      "evidence": "ambiguous"
-    },
-    {
       "key": "The map's",
       "type": "direct_pending",
       "source": [
@@ -306,25 +269,6 @@
       "evidence": "context_conflict"
     },
     {
-      "key": "TX",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/01_Game.json",
-          5853
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "scripts/ui/coach_screen.gd:522 scripts/ui/coach_screen.gd:523"
-          ]
-        }
-      ],
-      "evidence": "ambiguous"
-    },
-    {
       "key": "A grenade on a wire across a tunnel.",
       "type": "direct_pending",
       "source": [
@@ -380,25 +324,6 @@
         }
       ],
       "evidence": "restricted"
-    },
-    {
-      "key": "AR",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/02_UI.json",
-          948
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "scripts/ui/squad_pips.gd:100"
-          ]
-        }
-      ],
-      "evidence": "ambiguous"
     },
     {
       "key": "A bomb disguised as rubbish, with a trip wire. It goes off when the enemy crosses the wire, when it is shot, or when you press DETONATE.",
@@ -974,6 +899,25 @@
         }
       ],
       "evidence": "format"
+    },
+    {
+      "key": "SPEARHEAD",
+      "type": "direct_preserve",
+      "source": [
+        [
+          "Translated/01_Game.json",
+          4669
+        ]
+      ],
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "evidence": "named: tên chỉ huy AI xác nhận tại 01_Game với các chuỗi 'Bots play every seat. SPEARHEAD takes yours.' và danh sách chỉ huy."
     },
     {
       "key": "(%+.0f, %.0f)",
@@ -3867,6 +3811,25 @@
       "evidence": "code"
     },
     {
+      "key": "TX",
+      "type": "direct_preserve",
+      "source": [
+        [
+          "Translated/01_Game.json",
+          5853
+        ]
+      ],
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/coach_screen.gd:522 scripts/ui/coach_screen.gd:523"
+          ]
+        }
+      ],
+      "evidence": "abbreviation: nhãn ngắn ở coach_screen; giữ chữ viết tắt, chưa mở rộng khi thiếu màn hình."
+    },
+    {
       "key": "2A7V",
       "type": "direct_preserve",
       "source": [
@@ -4964,6 +4927,25 @@
         }
       ],
       "evidence": "format"
+    },
+    {
+      "key": "AR",
+      "type": "direct_preserve",
+      "source": [
+        [
+          "Translated/02_UI.json",
+          948
+        ]
+      ],
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:100"
+          ]
+        }
+      ],
+      "evidence": "abbreviation: nhãn pips tiểu đội; giữ nguyên mã vai trò ngắn, chưa mở rộng."
     },
     {
       "key": "1/%d",

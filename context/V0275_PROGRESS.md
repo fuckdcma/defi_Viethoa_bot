@@ -156,3 +156,5 @@ Lô 73 (27/12 VN): 66 nhật ký thử nghiệm hiển thị, trạng thái lệ
 Lô 74 (27/12 VN): Đối chiếu 75 bản ghi Cẩm nang: 75 danh mục, 64 nhãn Việt, 11 danh xưng/mã; thêm bằng chứng giữ nguyên 839 khóa dạng literal hoặc bản ghi, không gộp vào số đã dịch Danh mục context/batches/V0275_074.json.
 
 Lô 75 (27/12 VN): 44 dòng nhật ký trạng thái, hiển thị và đồng bộ trong game; ghi riêng 15 ứng viên chuỗi máy có thể mất khớp regex nếu dịch trước tầng parser, chưa xác nhận runtime Danh mục context/batches/V0275_075.json.
+
+Lô 76 (27/12 VN): 1 nhãn %d OFF theo mẫu hiệu năng; giữ SPEARHEAD (tên AI), TX/AR (nhãn viết tắt chưa đủ ngữ cảnh mở rộng). Danh mục hiển thị cập nhật 12.023 bản Việt khác nguồn, 382 giữ nguyên và 31 mục chờ; chưa thử runtime Danh mục context/batches/V0275_076.json.
