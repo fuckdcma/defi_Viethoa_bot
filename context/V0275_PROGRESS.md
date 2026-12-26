@@ -174,3 +174,5 @@ Lô 82 (27/12 VN): Đối chiếu đúng build POT + tham chiếu PO cùng phiê
 Lô 83 (27/12 VN): 3 hiệu đính có bằng chứng callsite và mẫu render: OUT=BỊ LOẠI (roster), STRIP=ĐƯỜNG BĂNG (sân bay), GHOST giữ nickname. Không dịch tên hiển thị người chơi. Catalog 12.024 khác nguồn, 383 giữ nguyên, 29 chờ. Danh mục context/batches/V0275_083.json.
 
 Lô 84 (27/12 VN): Mẫu AAR thăng quân hàm từ chuỗi render giúp giải quyết 1 khóa %s %s %s for it.; hiệu đính 11 dòng (was made, Made, rose to, for his %s man down, v.v.) theo nghĩa thăng bậc và chiến công, không còn dịch 'đã được tạo' hay 'binh sĩ của nhân vật đã gục'. Catalog 12.025 khác nguồn, 383 giữ nguyên, 28 chờ. Danh mục context/batches/V0275_084.json.
+
+Lô 85 (27/12 VN): Sửa HULLS/hull/hulls trong báo cáo quân số thành phương tiện thay vì thân xe. Đối chiếu 173 nhóm render động từ mẫu tiếng Anh cùng build: 229 mẫu, 221 Việt khác nguồn, 4 giữ nguyên tên, 4 chờ; 38 mẫu có thể khớp template gốc và 5 khớp exact cũ. Không coi là khóa gốc hoặc runtime PASS. Danh mục context/batches/V0275_085.json.
