@@ -1,0 +1,328 @@
+{
+  "base": "5de9161398d1e23108c6440429f9137c1152b62e",
+  "files": {
+    "Translated/01_Game.json": [
+      {
+        "ordinal": 4400,
+        "key": "Seat %d",
+        "before": "Chỗ %d",
+        "after": "Vị trí %d",
+        "reason": "POT seats_page.gd:224 là ô người chơi/AI, không phải chỗ ngồi của phương tiện."
+      },
+      {
+        "ordinal": 4923,
+        "key": "TAKE SEAT",
+        "before": "VÀO CHỖ",
+        "after": "CHỌN VỊ TRÍ",
+        "reason": "POT lobby_parts.gd:203, thao tác tham gia một vị trí chơi."
+      },
+      {
+        "ordinal": 6243,
+        "key": "Who is left in its seats. WHOLE: nobody missing.",
+        "before": "Thành viên còn lại ở từng chỗ ngồi. ĐỦ NGƯỜI: không thiếu ai.",
+        "after": "Thành viên kíp xe còn lại. NGUYÊN VẸN (ĐỦ NGƯỜI): không thiếu ai.",
+        "reason": "POT ui_guide_sandbox.gd:176. WHOLE cũng dùng cho hệ thống nguyên vẹn; ghi chú nhãn flat và cách hiểu của kíp xe."
+      },
+      {
+        "ordinal": 4334,
+        "key": "ROUNDS A GUNSHIP",
+        "before": "Số phát đạn hạ trực thăng vũ trang",
+        "after": "SỐ PHÁT ĐẠN HẠ TRỰC THĂNG VŨ TRANG",
+        "reason": "Đồng nhất kiểu chữ nhãn thống kê; POT ui_guide_stats.gd:96."
+      },
+      {
+        "ordinal": 6435,
+        "key": "YOUR STOCK",
+        "before": "KHO DỰ TRỮ CỦA BẠN",
+        "after": "TÀI NGUYÊN CỦA BẠN",
+        "reason": "POT ui_guide_words.gd:40 định nghĩa STOCK là điểm tiếp tế, quân số và điểm kiểm soát, không phải kho vật chất."
+      },
+      {
+        "ordinal": 6423,
+        "key": "YOUR SHARE",
+        "before": "PHẦN CỦA BẠN",
+        "after": "HẠN MỨC CỦA BẠN",
+        "reason": "POT hunt_hud.gd:291 và hunt_shop_view.gd:71 về suất bổ sung quân trong hạn mức."
+      },
+      {
+        "ordinal": 6442,
+        "key": "YOUR UNITS WEAR YOUR COLOUR",
+        "before": "ĐƠN VỊ CỦA BẠN MANG MÀU PHE BẠN",
+        "after": "ĐƠN VỊ CỦA BẠN MANG MÀU RIÊNG CỦA BẠN",
+        "reason": "POT team_roster.gd:475 và mục each player's colour, màu mỗi người chơi không chỉ là màu phe."
+      },
+      {
+        "ordinal": 5170,
+        "key": "THE FIRST WAVE IN",
+        "before": "ĐỢT ĐẦU TIÊN TIẾN VÀO",
+        "after": "ĐỢT ĐẦU TIÊN SAU",
+        "reason": "POT defend_hud.gd:286 cùng THE ATTACK IN; đồng hồ đếm ngược, khớp LAST WAVE IN/WAVE %d IN."
+      },
+      {
+        "ordinal": 5574,
+        "key": "THEY COME IN HERE",
+        "before": "HỌ TIẾN VÀO ĐÂY",
+        "after": "ĐỊCH TIẾN VÀO TỪ ĐÂY",
+        "reason": "POT defend_hud.gd:303 cặp THEY COME IN HERE / YOU COME IN HERE đánh dấu điểm vào bản đồ."
+      },
+      {
+        "ordinal": 5527,
+        "key": "THEIR RESERVES",
+        "before": "LỰC LƯỢNG DỰ BỊ CỦA HỌ",
+        "after": "QUÂN DỰ BỊ ĐỊCH",
+        "reason": "POT defend_hud.gd:441, cặp RESERVES / THEIR RESERVES; theo ngữ cảnh phe đối phương."
+      },
+      {
+        "ordinal": 6332,
+        "key": "YOU GO IN",
+        "before": "BẠN ĐI VÀO",
+        "after": "BẠN TIẾN VÀO",
+        "reason": "POT defend_hud.gd:460, trạng thái tiến vào của người chơi."
+      },
+      {
+        "ordinal": 4061,
+        "key": "Puts the vehicles picked right: full health, tracks and tyres mended, every crew seat filled again, any fire put out.",
+        "before": "Khôi phục phương tiện đã chọn: khôi phục độ bền tối đa, sửa xích và lốp, bổ sung đủ người cho kíp xe, dập đám cháy.",
+        "after": "Sửa chữa toàn bộ phương tiện đã chọn: khôi phục độ bền tối đa, sửa xích xe và lốp, bổ sung đủ người cho kíp xe, dập mọi đám cháy.",
+        "reason": "Giảm lặp khôi phục, bảo toàn đủ ý của chức năng phục hồi phương tiện trong game."
+      },
+      {
+        "ordinal": 5217,
+        "key": "The host's game is out of date. The host needs to restart it to update.",
+        "before": "Trò chơi của chủ phòng đã lỗi thời. Chủ phòng cần khởi động lại trò chơi để cập nhật.",
+        "after": "Chủ phòng đang dùng phiên bản cũ. Cần khởi động lại trò chơi trên máy của chủ phòng để cập nhật.",
+        "reason": "Nhất quán từ bản build/phiên bản."
+      },
+      {
+        "ordinal": 2141,
+        "key": "Full health, tracks and tyres mended, every crew seat filled again, any fire put out.",
+        "before": "Khôi phục độ bền tối đa, sửa xích xe và lốp, bổ sung đủ người cho kíp xe, dập mọi đám cháy.",
+        "after": "Khôi phục độ bền tối đa, sửa xích xe và lốp, bổ sung đủ người cho kíp xe và dập mọi đám cháy.",
+        "reason": "Diễn đạt mạch lạc mô tả hồi phục phương tiện."
+      }
+    ],
+    "Translated/02_UI.json": [
+      {
+        "ordinal": 1052,
+        "key": "BOT",
+        "before": "MÁY",
+        "after": "AI",
+        "reason": "POT lobby_page.gd:1237/1242: nhãn bot trong phòng, AI ngắn và phù hợp các nhãn AI khác."
+      },
+      {
+        "ordinal": 1172,
+        "key": "CLICK  BUY     RIGHT-CLICK  SELL BACK     SHIFT  FIVE     ESC  DONE",
+        "before": "NHẤP TRÁI  MUA     NHẤP PHẢI  BÁN LẠI     SHIFT  NĂM     ESC  XONG",
+        "after": "NHẤP TRÁI  MUA     NHẤP PHẢI  BÁN LẠI     SHIFT  MỖI LẦN NĂM     ESC  XONG",
+        "reason": "POT hunt_army_view.gd:210. SHIFT FIVE là thao tác theo nhóm năm, không phải tên phím NĂM."
+      }
+    ],
+    "Translated/06_PatchNotes.json": [
+      {
+        "ordinal": 125,
+        "key": "- if the battle can not start on its own for some reason, the host loads it the old way, so the match always starts",
+        "before": "- Nếu vì lý do nào đó trận không tự khởi động được, máy chủ phòng sẽ tải trận theo cách cũ để trận vẫn bắt đầu.",
+        "after": "- Nếu vì lý do nào đó trận không thể tự khởi động, máy của chủ phòng sẽ tải trận theo cách cũ để bảo đảm trận đấu vẫn bắt đầu.",
+        "reason": "Host trong bản chơi qua Steam là máy của chủ phòng, không phải cụm 'máy chủ phòng'."
+      },
+      {
+        "ordinal": 136,
+        "key": "- in a skirmish lobby the host puts a bot in any free seat with Bots on this side, on either team, up to 3v3. click a bot to change its personality",
+        "before": "- Trong phòng Giao tranh, chủ phòng có thể dùng mục Người chơi máy ở phe này để thêm bot vào chỗ trống của một trong hai đội, tối đa 3 đấu 3. Nhấp vào một bot để đổi tính cách của nó.",
+        "after": "- Trong phòng Giao tranh, chủ phòng có thể dùng mục Người chơi máy ở phe này để thêm bot vào chỗ trống của một trong hai đội, tối đa 3 đấu 3. Nhấp vào bot để đổi phong cách chỉ huy.",
+        "reason": "Khớp nhãn Bots on this side và cách gọi personality của AI commander."
+      },
+      {
+        "ordinal": 204,
+        "key": "- point at ARMY on the bar while it is holding and it says so, with the size it would be otherwise. the host is told it is their pc and the players who joined are told it is the hosts pc",
+        "before": "- Khi giới hạn quân số đang bị giữ ở mức thấp, rê chuột lên mục LỰC LƯỢNG trên thanh thông tin để xem thông báo và mức giới hạn thông thường. Chủ phòng sẽ thấy nguyên nhân là do máy mình, còn người vào phòng sẽ thấy nguyên nhân là do máy chủ phòng.",
+        "after": "- Khi giới hạn lực lượng đang bị giữ ở mức thấp, rê chuột lên mục LỰC LƯỢNG trên thanh thông tin để xem thông báo và mức giới hạn thông thường. Chủ phòng sẽ thấy nguyên nhân là do máy mình, còn người vào phòng sẽ thấy nguyên nhân là do máy của chủ phòng.",
+        "reason": "ARMY trên thanh là giới hạn lực lượng (có cả phương tiện), không đồng nhất với quân số."
+      },
+      {
+        "ordinal": 398,
+        "key": "- when the host cant take your order you now see why, a quiet word where you gave it, and the line goes",
+        "before": "- Khi máy chủ phòng không xử lý được lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường lệnh.",
+        "after": "- Khi máy của chủ phòng không thể nhận lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường biểu thị lệnh.",
+        "reason": "Host là máy của chủ phòng; 'line' chỉ đường hiển thị lệnh."
+      },
+      {
+        "ordinal": 201,
+        "key": "- pausing no longer freezes the front line, the unit markers, the reinforcement tags or the red line in DEFEND, and they no longer move with the camera while paused",
+        "before": "- Khi tạm dừng, đường tiền tuyến, ký hiệu đơn vị, nhãn quân tiếp viện và vạch đỏ trong PHÒNG THỦ không còn bị đứng hoặc trôi theo góc nhìn khi di chuyển camera.",
+        "after": "- Khi tạm dừng, đường tiền tuyến, ký hiệu đơn vị, nhãn viện binh và vạch đỏ trong PHÒNG THỦ không còn bị đứng khựng hay trôi theo góc nhìn khi di chuyển camera.",
+        "reason": "Giữ nghĩa lỗi render nhãn; nhất quán thuật ngữ viện binh."
+      }
+    ],
+    "v0.1.275/06_PatchNotes.json": [
+      {
+        "ordinal": 105,
+        "key": "- Joining an online match no longer gives up while the host is still loading the battle.",
+        "before": "- Tham gia trận trực tuyến không còn bị hủy bỏ khi chủ phòng vẫn đang tải trận.",
+        "after": "- Khi chủ phòng vẫn đang tải trận, quá trình tham gia trận trực tuyến sẽ tiếp tục chờ thay vì tự bỏ cuộc.",
+        "reason": "Joining no longer gives up là quá trình kết nối không tự hủy, diễn đạt rõ điều kiện."
+      },
+      {
+        "ordinal": 157,
+        "key": "- The after battle report no longer lags after a big battle.",
+        "before": "- Báo cáo sau trận không còn bị giật sau trận lớn.",
+        "after": "- Báo cáo sau trận lớn nay không còn bị trễ khi hiển thị.",
+        "reason": "Lag của bảng báo cáo, diễn đạt tự nhiên hơn bị giật sau trận lớn."
+      },
+      {
+        "ordinal": 36,
+        "key": "- A tank your engineers repaired gets its track back and drives at full speed again. It no longer stays immobilized.",
+        "before": "- Xe tăng được công binh sửa chữa nay có lại bánh xích và chạy với tốc độ tối đa, không còn bị bất động.",
+        "after": "- Xe tăng được công binh sửa chữa nay có lại dải xích và chạy với tốc độ tối đa, không còn bị bất động.",
+        "reason": "Track là xích xe/dải xích, không gọi là bánh xích trong mô tả phục hồi."
+      }
+    ]
+  },
+  "embedded": [
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 481,
+      "line": 9,
+      "english": "- if the battle can not start on its own for some reason, the host loads it the old way, so the match always starts",
+      "before": "- Nếu vì lý do nào đó trận không tự khởi động được, máy chủ phòng sẽ tải trận theo cách cũ để trận vẫn bắt đầu.",
+      "after": "- Nếu vì lý do nào đó trận không thể tự khởi động, máy của chủ phòng sẽ tải trận theo cách cũ để bảo đảm trận đấu vẫn bắt đầu."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 480,
+      "line": 12,
+      "english": "- in a skirmish lobby the host puts a bot in any free seat with Bots on this side, on either team, up to 3v3. click a bot to change its personality",
+      "before": "- Trong phòng Giao tranh, chủ phòng có thể dùng mục Người chơi máy ở phe này để thêm bot vào chỗ trống của một trong hai đội, tối đa 3 đấu 3. Nhấp vào một bot để đổi tính cách của nó.",
+      "after": "- Trong phòng Giao tranh, chủ phòng có thể dùng mục Người chơi máy ở phe này để thêm bot vào chỗ trống của một trong hai đội, tối đa 3 đấu 3. Nhấp vào bot để đổi phong cách chỉ huy."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 479,
+      "line": 31,
+      "english": "- point at ARMY on the bar while it is holding and it says so, with the size it would be otherwise. the host is told it is their pc and the players who joined are told it is the hosts pc",
+      "before": "- Khi giới hạn quân số đang bị giữ ở mức thấp, rê chuột lên mục LỰC LƯỢNG trên thanh thông tin để xem thông báo và mức giới hạn thông thường. Chủ phòng sẽ thấy nguyên nhân là do máy mình, còn người vào phòng sẽ thấy nguyên nhân là do máy chủ phòng.",
+      "after": "- Khi giới hạn lực lượng đang bị giữ ở mức thấp, rê chuột lên mục LỰC LƯỢNG trên thanh thông tin để xem thông báo và mức giới hạn thông thường. Chủ phòng sẽ thấy nguyên nhân là do máy mình, còn người vào phòng sẽ thấy nguyên nhân là do máy của chủ phòng."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 507,
+      "line": 23,
+      "english": "- when the host cant take your order you now see why, a quiet word where you gave it, and the line goes",
+      "before": "- Khi máy chủ phòng không xử lý được lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường lệnh.",
+      "after": "- Khi máy của chủ phòng không thể nhận lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường biểu thị lệnh."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 500,
+      "line": 15,
+      "english": "- pausing no longer freezes the front line, the unit markers, the reinforcement tags or the red line in DEFEND, and they no longer move with the camera while paused",
+      "before": "- Khi tạm dừng, đường tiền tuyến, ký hiệu đơn vị, nhãn quân tiếp viện và vạch đỏ trong PHÒNG THỦ không còn bị đứng hoặc trôi theo góc nhìn khi di chuyển camera.",
+      "after": "- Khi tạm dừng, đường tiền tuyến, ký hiệu đơn vị, nhãn viện binh và vạch đỏ trong PHÒNG THỦ không còn bị đứng khựng hay trôi theo góc nhìn khi di chuyển camera."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 248,
+      "line": 70,
+      "english": "- Joining an online match no longer gives up while the host is still loading the battle.",
+      "before": "- Tham gia trận trực tuyến không còn bị hủy bỏ khi chủ phòng vẫn đang tải trận.",
+      "after": "- Khi chủ phòng vẫn đang tải trận, quá trình tham gia trận trực tuyến sẽ tiếp tục chờ thay vì tự bỏ cuộc."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 248,
+      "line": 86,
+      "english": "- The after battle report no longer lags after a big battle.",
+      "before": "- Báo cáo sau trận không còn bị giật sau trận lớn.",
+      "after": "- Báo cáo sau trận lớn nay không còn bị trễ khi hiển thị."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 248,
+      "line": 99,
+      "english": "- A tank your engineers repaired gets its track back and drives at full speed again. It no longer stays immobilized.",
+      "before": "- Xe tăng được công binh sửa chữa nay có lại bánh xích và chạy với tốc độ tối đa, không còn bị bất động.",
+      "after": "- Xe tăng được công binh sửa chữa nay có lại dải xích và chạy với tốc độ tối đa, không còn bị bất động."
+    }
+  ],
+  "render_variants": [
+    {
+      "english": "if the battle can not start on its own for some reason, the host loads it the old way, so the match always starts",
+      "before": "Nếu vì lý do nào đó trận không tự khởi động được, máy chủ phòng sẽ tải trận theo cách cũ để trận vẫn bắt đầu.",
+      "after": "Nếu vì lý do nào đó trận không thể tự khởi động, máy của chủ phòng sẽ tải trận theo cách cũ để bảo đảm trận đấu vẫn bắt đầu."
+    },
+    {
+      "english": "in a skirmish lobby the host puts a bot in any free seat with Bots on this side, on either team, up to 3v3. click a bot to change its personality",
+      "before": "Trong phòng Giao tranh, chủ phòng có thể dùng mục Người chơi máy ở phe này để thêm bot vào chỗ trống của một trong hai đội, tối đa 3 đấu 3. Nhấp vào một bot để đổi tính cách của nó.",
+      "after": "Trong phòng Giao tranh, chủ phòng có thể dùng mục Người chơi máy ở phe này để thêm bot vào chỗ trống của một trong hai đội, tối đa 3 đấu 3. Nhấp vào bot để đổi phong cách chỉ huy."
+    },
+    {
+      "english": "when the host cant take your order you now see why, a quiet word where you gave it, and the line goes",
+      "before": "Khi máy chủ phòng không xử lý được lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường lệnh.",
+      "after": "Khi máy của chủ phòng không thể nhận lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường biểu thị lệnh."
+    },
+    {
+      "english": "pausing no longer freezes the front line, the unit markers, the reinforcement tags or the red line in DEFEND, and they no longer move with the camera while paused",
+      "before": "Khi tạm dừng, đường tiền tuyến, ký hiệu đơn vị, nhãn quân tiếp viện và vạch đỏ trong PHÒNG THỦ không còn bị đứng hoặc trôi theo góc nhìn khi di chuyển camera.",
+      "after": "Khi tạm dừng, đường tiền tuyến, ký hiệu đơn vị, nhãn viện binh và vạch đỏ trong PHÒNG THỦ không còn bị đứng khựng hay trôi theo góc nhìn khi di chuyển camera."
+    },
+    {
+      "english": "Joining an online match no longer gives up while the host is still loading the battle.",
+      "before": "Tham gia trận trực tuyến không còn bị hủy bỏ khi chủ phòng vẫn đang tải trận.",
+      "after": "Khi chủ phòng vẫn đang tải trận, quá trình tham gia trận trực tuyến sẽ tiếp tục chờ thay vì tự bỏ cuộc."
+    },
+    {
+      "english": "The after battle report no longer lags after a big battle.",
+      "before": "Báo cáo sau trận không còn bị giật sau trận lớn.",
+      "after": "Báo cáo sau trận lớn nay không còn bị trễ khi hiển thị."
+    },
+    {
+      "english": "A tank your engineers repaired gets its track back and drives at full speed again. It no longer stays immobilized.",
+      "before": "Xe tăng được công binh sửa chữa nay có lại bánh xích và chạy với tốc độ tối đa, không còn bị bất động.",
+      "after": "Xe tăng được công binh sửa chữa nay có lại dải xích và chạy với tốc độ tối đa, không còn bị bất động."
+    }
+  ],
+  "new_count": 0,
+  "revision_count": 30,
+  "context_override": {
+    "english": "SEATS",
+    "source": [
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4401,
+        "vi": "CHỖ"
+      }
+    ],
+    "reference": [
+      {
+        "ctx": "script",
+        "refs": [
+          "scripts/ui/stats_sheet.gd:371",
+          "scripts/ui/ui_guide_stats.gd:39"
+        ]
+      },
+      {
+        "ctx": "ui",
+        "refs": [
+          "scripts/ui/seats_page.gd:208",
+          "scripts/ui/wiki/wiki_words.gd:53"
+        ]
+      }
+    ],
+    "overrides": [
+      {
+        "context": "script",
+        "vi": "SỐ CHỖ NGỒI",
+        "matched_pot_context": true,
+        "status": "draft_contextual"
+      },
+      {
+        "context": "ui",
+        "vi": "VỊ TRÍ NGƯỜI CHƠI",
+        "matched_pot_context": true,
+        "status": "draft_contextual"
+      }
+    ],
+    "notes": "POT exact key ở trang thống kê phương tiện và trang chọn người chơi; không đổi flat CHỖ vì cả hai đều dùng được. Cần bộ nạp có ngữ cảnh."
+  },
+  "notes": "Đối chiếu cụ thể POT về tài nguyên, ô người chơi, màu mỗi người chơi và đếm ngược; đồng bộ patch note bản lẻ/bản ghép."
+}

@@ -295,3 +295,5 @@ Lô 141 (27/12 VN): +19 khóa source-only: thông báo AI game, nhãn ảnh thu 
 Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ thể (109 tên ghép khớp basename script POT, nhóm mã HC/CE/BS, tag log/printf, code, tên riêng và model). Không tính là dịch mới, không coi là không hiển thị. Danh mục context/batches/V0275_142.json.
 
 - Batch 143 (27/12, VN): 16 hiệu đính; xác minh nghĩa DOWN trong Hunt qua mô tả viện binh nhảy dù của cùng mode, nhãn sức chứa trong Royale, đồng nhất GARRISON và viện binh; cập nhật bản ghép Conquest và catalog exact. Không tăng số khóa.
+
+- Batch 144 (27/12 VN): 30 khóa hiệu đính (24 khóa riêng, 8 dòng trong 6 khóa bản ghép PatchNotes), 7 render variants cập nhật và 1 mục override SEATS phân ngữ cảnh UI/chỗ ngồi. Không tăng số khóa chính.

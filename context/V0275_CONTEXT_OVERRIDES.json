@@ -1863,6 +1863,47 @@
         }
       ],
       "notes": "Trạng thái đơn vị đặc nhiệm khác với tiêu đề Cẩm nang. Bản Trung cùng build chỉ là manh mối, cần xem UI thực tế. Flat mặc định trung tính."
+    },
+    {
+      "english": "SEATS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4401,
+          "vi": "CHỖ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/stats_sheet.gd:371",
+            "scripts/ui/ui_guide_stats.gd:39"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/seats_page.gd:208",
+            "scripts/ui/wiki/wiki_words.gd:53"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "SỐ CHỖ NGỒI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "VỊ TRÍ NGƯỜI CHƠI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT exact key ở trang thống kê phương tiện và trang chọn người chơi; không đổi flat CHỖ vì cả hai đều dùng được. Cần bộ nạp có ngữ cảnh."
     }
   ],
   "rendered_example_candidates": [
@@ -1899,5 +1940,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6"
+  "checked_main": "5de9161398d1e23108c6440429f9137c1152b62e"
 }
