@@ -1,3 +1,5 @@
+> **BẢN GHI LỊCH SỬ NGÀY 25/12, KHÔNG PHẢI TRẠNG THÁI HIỆN TẠI.** Dự án tiếp tục từ sau phản hồi của anh; xem [PROGRESS.json](PROGRESS.json), [V0275_PROGRESS.md](V0275_PROGRESS.md) và [V0275_STATIC_QA.json](V0275_STATIC_QA.json). Không dùng kết luận nguồn cũ để dừng dịch bản mới.
+
 # Defilade Việt hóa — chốt lượt chỉ dựa trên dữ liệu nguồn
 
 Ngày 25/12/2026 (giờ Việt Nam). Source gốc cố định tại `dfc28a04bafe1feef28fb1a3cd4eb4897f728272`. Changelog mới nhất trong tệp nguồn: v0.1.261 (21/12/2026); chưa xác minh phiên bản game chạy thực tế.

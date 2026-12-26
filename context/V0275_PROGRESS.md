@@ -166,3 +166,5 @@ Lô 78 (27/12 VN): 15 chuỗi trạng thái/miêu tả gameplay bổ sung; đố
 Lô 79 (27/12 VN): QA tĩnh 14/14 file + 14 nguồn pin: 24.212/30.022 có giá trị (80,65%), 21 nguyên văn, 5.810 trống; 842 có bằng chứng giữ dạng nguồn hoặc record, 4.968 còn rà soát. 12.023 bản Việt khác nguồn trong POT riêng, 382 giữ dạng nguồn, 31 chờ; 0 lỗi cấu trúc, 115 cờ số cũ và 96 cờ catalog đã ghi. Chưa thử runtime. Danh mục context/batches/V0275_079.json.
 
 Lô 80 (27/12 VN): Rà đối chiếu 33 biến thể chữ hoa/thường tên/mã với POT: 25 có khả năng giữ nguyên, 8 đa nghĩa; chưa tự động loại khỏi hàng chờ, cần callsite. Không đổi tổng đã dịch. Danh mục context/batches/V0275_080.json.
+
+Lô 81 (27/12 VN): Cập nhật PROGRESS.json còn báo 19.045 khóa trống của 25/12: thay dữ liệu hiện tại 24.212/30.022, giữ báo cáo lịch sử riêng, thêm cảnh báo rõ QA nguồn cũ không phải tiến độ hiện tại. Không đổi file ngôn ngữ. Danh mục context/batches/V0275_081.json.

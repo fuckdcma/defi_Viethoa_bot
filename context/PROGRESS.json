@@ -1,256 +1,200 @@
 {
+  "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
-  "base_commit": "fa955b9bbf53f02c9ed56e26556e893cca45ec51",
+  "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
+  "base_commit": "29a5c48db53b979abd252a7b2cbd40e041756ea0",
+  "updated_at": "2026-12-27T04:42:00+07:00",
+  "status": "in_progress",
+  "runtime_test": "NOT_TESTED",
+  "model_requested": "GPT-6.2 Astra Max",
+  "model_verified": false,
+  "summary": {
+    "total_keys": 30022,
+    "filled_keys": 24212,
+    "changed_from_english": 24191,
+    "verbatim_nonblank": 21,
+    "blank_keys": 5810,
+    "filled_percent": 80.65,
+    "original": {
+      "total": 27634,
+      "filled": 22180,
+      "blank": 5454
+    },
+    "delta": {
+      "total": 2388,
+      "filled": 2032,
+      "blank": 356
+    }
+  },
   "files": [
     {
-      "file": "01_Game.json",
+      "file": "Translated/01_Game.json",
       "total": 6656,
-      "before": 4489,
-      "new": 3,
-      "modified": 8,
-      "filled": 4492,
-      "blank": 2164,
-      "source_sha": "2a94ab1729756b77130806f3d15decb9548ed3f920ff420230b832eb4a1af39a",
-      "base_blob": "a97333c8f51cdae7fe71140b7cc61973104fa572",
-      "out_blob": "6949621874f05b51075757a9a9854560b33042ef",
-      "output_sha": "3ca41bf1f34bb2b642a993edfc1cd3deeace474252d824967c777f80e094aca4"
+      "filled": 6587,
+      "blank": 69,
+      "verbatim_nonblank": 2,
+      "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
+      "output_blob": "48b84f808075d35aaefa6fe080ddc0dda5e38d7e"
     },
     {
-      "file": "02_UI.json",
+      "file": "Translated/02_UI.json",
       "total": 3701,
-      "before": 2057,
-      "new": 0,
-      "modified": 11,
-      "filled": 2057,
-      "blank": 1644,
-      "source_sha": "43f171682ccab1982dd03932e9aed0b60b8c00f5a9e9413b865a7c71dc1f2a09",
-      "base_blob": "e5c8ffe537f678bcee24a5f5e3c6f6708a0dd1b1",
-      "out_blob": "0a5d5791268c19d9695192ce1eddf1a43ed7f77e",
-      "output_sha": "19ae8dd6c40a3ad0ce0a6f45d43df9ffccdc45abbc11bae395849854fffada5e"
+      "filled": 2808,
+      "blank": 893,
+      "verbatim_nonblank": 1,
+      "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
+      "output_blob": "01513889a8eaa659c51adcfbca175441c30bfd8d"
     },
     {
-      "file": "03_Missions.json",
+      "file": "Translated/03_Missions.json",
       "total": 332,
-      "before": 253,
-      "new": 0,
-      "modified": 5,
-      "filled": 253,
-      "blank": 79,
-      "source_sha": "be694f602c90a3f118e1a32db45c7486e5e03ee657926e2b323f27cdeeaece55",
-      "base_blob": "7ddb0396b80754359c773df601de7d39df2eb8c6",
-      "out_blob": "d4eccb27cb79e09d6ef9e66741e7508936da3d72",
-      "output_sha": "1ce64e4c7d6409b5fb06dc83401f1dd98bf29354a4c4abc7357949a1cf4867d8"
+      "filled": 306,
+      "blank": 26,
+      "verbatim_nonblank": 0,
+      "source_blob": "1907f41512c57f4ae702c2b4e4433cc902b05986",
+      "output_blob": "79129f9429538344756912dbbbffbae0722b3d48"
     },
     {
-      "file": "04_Extra.json",
+      "file": "Translated/04_Extra.json",
       "total": 10616,
-      "before": 1314,
-      "new": 46,
-      "modified": 4,
-      "filled": 1360,
-      "blank": 9256,
-      "source_sha": "38a9de063ff250e6dc12b13988aa13c1b109ade464d6aeedda8c85b3b085836d",
-      "base_blob": "ea3b91f64ba733dc19790bc6fdd813ec22794dd7",
-      "out_blob": "e6a6124904ac9589a74546e6df4ed3909bfac135",
-      "output_sha": "22c6cc83fe8f0636e074135aa25afe6593d418c6752210b9a5d1e581f010d2b2"
+      "filled": 8445,
+      "blank": 2171,
+      "verbatim_nonblank": 4,
+      "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
+      "output_blob": "8a79b1e695c177b42b22f1df89e4938f8d4a270a"
     },
     {
-      "file": "05_Review.json",
+      "file": "Translated/05_Review.json",
       "total": 5819,
-      "before": 9,
-      "new": 0,
-      "modified": 0,
-      "filled": 9,
-      "blank": 5810,
-      "source_sha": "c2d5b9c3d0e2cb836302e6829a9f7be7f775f2b73c4268671256864a6739d057",
-      "base_blob": "fe482150626114391bb4c41b70076aace6a7df7d",
-      "out_blob": "fe482150626114391bb4c41b70076aace6a7df7d",
-      "output_sha": "c2c7b2f5128f1ea86dfa521c777d85ecef02b79dee0f0b5a6bd6075f7f6a272e"
+      "filled": 3528,
+      "blank": 2291,
+      "verbatim_nonblank": 5,
+      "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
+      "output_blob": "332fa277153c914fd85bf35bb1efd15d4ef31469"
     },
     {
-      "file": "06_PatchNotes.json",
+      "file": "Translated/06_PatchNotes.json",
       "total": 510,
-      "before": 418,
-      "new": 0,
-      "modified": 0,
-      "filled": 418,
-      "blank": 92,
-      "source_sha": "b6c3fc50f0909995b3334ca0594e1a2a71d9911ec353e894e0aa1bed394d0b6f",
-      "base_blob": "dac944209f98a3f1ef4bfb545de2e24b4ca53309",
-      "out_blob": "dac944209f98a3f1ef4bfb545de2e24b4ca53309",
-      "output_sha": "61450ce90c4604228ff4a98f9775d142586ae51a26273f22f454fc1712a014b1"
+      "filled": 506,
+      "blank": 4,
+      "verbatim_nonblank": 0,
+      "source_blob": "975ef3a22099d564e484ab9254918783fd1cbdef",
+      "output_blob": "641526f06306446298266b63ad16a97fa076f70c"
     },
     {
-      "file": "07_Custom.json",
+      "file": "Translated/07_Custom.json",
       "total": 0,
-      "before": 0,
-      "new": 0,
-      "modified": 0,
       "filled": 0,
       "blank": 0,
-      "source_sha": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-      "base_blob": "0967ef424bce6791893e9a57bb952f80fd536e93",
-      "out_blob": "0967ef424bce6791893e9a57bb952f80fd536e93",
-      "output_sha": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
-    }
-  ],
-  "issues": [],
-  "case_variant_conflicts": [
-    {
-      "key": "new",
-      "values": [
-        [
-          "01_Game.json",
-          "NEW",
-          "MỚI"
-        ],
-        [
-          "06_PatchNotes.json",
-          "new",
-          "Tính năng mới"
-        ]
-      ]
+      "verbatim_nonblank": 0,
+      "source_blob": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "output_blob": "0967ef424bce6791893e9a57bb952f80fd536e93"
     },
     {
-      "key": "set up",
-      "values": [
-        [
-          "01_Game.json",
-          "SET UP",
-          "THIẾT LẬP"
-        ],
-        [
-          "02_UI.json",
-          "set up",
-          "đã triển khai"
-        ]
-      ]
+      "file": "v0.1.275/01_Game.json",
+      "total": 192,
+      "filled": 192,
+      "blank": 0,
+      "verbatim_nonblank": 4,
+      "source_blob": "bfd1bd3ab3cd7549a7772e8e4071f168fd689dd2",
+      "output_blob": "3b3e9de7d8931826e4509c8a98abf4b9756f609d"
+    },
+    {
+      "file": "v0.1.275/02_UI.json",
+      "total": 50,
+      "filled": 50,
+      "blank": 0,
+      "verbatim_nonblank": 1,
+      "source_blob": "81ed168d72b0ed3f4916f917806070234004c955",
+      "output_blob": "6f10d8ddb1e090c22690ff2748a77f09e0451726"
+    },
+    {
+      "file": "v0.1.275/03_Missions.json",
+      "total": 0,
+      "filled": 0,
+      "blank": 0,
+      "verbatim_nonblank": 0,
+      "source_blob": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "output_blob": "0967ef424bce6791893e9a57bb952f80fd536e93"
+    },
+    {
+      "file": "v0.1.275/04_Extra.json",
+      "total": 1533,
+      "filled": 1314,
+      "blank": 219,
+      "verbatim_nonblank": 4,
+      "source_blob": "25fff04a68ee0926615d1cec7a682ab5848fd643",
+      "output_blob": "ff468bb4ebd5ea576c32d2cb161389aea665f7dc"
+    },
+    {
+      "file": "v0.1.275/05_Review.json",
+      "total": 360,
+      "filled": 223,
+      "blank": 137,
+      "verbatim_nonblank": 0,
+      "source_blob": "78b5fed6e249a20efb9eb8a31310a4fa86879cbe",
+      "output_blob": "98f69c69e3fde8f5be8c9a2fda0f06d072a16006"
+    },
+    {
+      "file": "v0.1.275/06_PatchNotes.json",
+      "total": 251,
+      "filled": 251,
+      "blank": 0,
+      "verbatim_nonblank": 0,
+      "source_blob": "317dfa7f5b5d7276677443d6f87532f9cbe939b7",
+      "output_blob": "df3fda5d88a2b95f56bc6579c103b5e58b3bda61"
+    },
+    {
+      "file": "v0.1.275/07_Custom.json",
+      "total": 2,
+      "filled": 2,
+      "blank": 0,
+      "verbatim_nonblank": 0,
+      "source_blob": "aedb6893faf471145e2a8021f7b3d89d1b830110",
+      "output_blob": "8ce394cc80af18e36a63d0899a8009a2e658c0d9"
     }
   ],
-  "maps": [
-    "extra-batch5e.json",
-    "extra-batch5f.json",
-    "extra-batch5g-qa.json",
-    "extra-batch5h.json",
-    "extra-batch5i.json",
-    "extra-batch5j.json",
-    "extra-batch5k.json",
-    "extra-batch5l.json",
-    "extra-batch5m.json",
-    "extra-batch5n.json",
-    "extra-qafix5root-playlog.json",
-    "extra-qafix5root-armyfull.json",
-    "game-batch5b.json",
-    "game-batch5c.json",
-    "game-batch5d.json",
-    "game-qafix5f.json",
-    "game-qafix5g.json",
-    "game-qafix5h.json",
-    "game-qafix5i.json",
-    "game-qafix5root-armyfull.json",
-    "ui-qafix5d.json",
-    "ui-qafix5e.json",
-    "ui-qafix5f.json",
-    "ui-qafix5g.json",
-    "missions-qafix5a.json"
-  ],
-  "new": 49,
-  "modified": 28,
-  "status": "source_only_pass_complete_context_needed",
-  "runtime_test": "NOT_TESTED",
-  "model": "GPT-6.2 Astra Max translation workers; root exact-key QA",
-  "cumulative_new": 8533,
-  "cumulative_revised": 348,
-  "updated_at": "2026-12-24T17:58:30.457782+00:00",
-  "last_run": {
-    "started_utc": "2026-12-24T17:41:18Z",
-    "scheduled_utc": "2026-12-24T17:41:00Z",
-    "group": "0041-g2",
-    "new": 49,
-    "modified": 28,
-    "cumulative_this_run": 81,
-    "cumulative_this_run_revised": 90,
-    "scope": "Four translation/QA workers and independent focused review. Extra source-only 4,645 distinct ordinals manual screen, Game 36 eligible independent QA +4 new; UI 33 QA; Missions/patchnotes exact labels and root cross-file checks. Source-only credible candidate queues exhausted; runtime/callsite/context required for held items."
+  "latest_translation_run": {
+    "batches": "68–78",
+    "new": 192,
+    "modified": 36,
+    "verified_translation_commit": "49fc96b95cb581da65f1aeebfc76ad6b446d000c",
+    "audit_commit": "29a5c48db53b979abd252a7b2cbd40e041756ea0",
+    "run_ended_vn": "2026-12-27T04:35:00+07:00"
   },
-  "remaining": "19,045 blank keys include literal/code/ID/name/log, scope/context holds, and fragments without confirmed caller. Not the count of untranslated user-visible strings; no percentage of runtime coverage can be established. Source unchanged, runtime NOT_TESTED.",
-  "ledger": "context/batches/20261225_0041_g2.json",
-  "pending_review": [
-    {
-      "file": "04_Extra.json",
-      "key": "%d EACH",
-      "reason": "denominator unknown"
-    },
-    {
-      "file": "01_Game.json",
-      "key": "LOWER",
-      "reason": "control action vs comparative unclear"
-    },
-    {
-      "file": "02_UI.json",
-      "keys": [
-        "%d each"
-      ],
-      "reason": "denominator unknown"
-    },
-    {
-      "file": "01_Game.json",
-      "key": "%s taken",
-      "reason": "runtime placeholder referent unresolved, case variant in 04_Extra"
-    },
-    {
-      "file": "04_Extra.json",
-      "key": "%s TAKEN",
-      "reason": "existing status/action and placeholder subject/object ambiguity; requires runtime referent"
-    },
-    {
-      "file": "04_Extra.json",
-      "key": "PATIENT",
-      "reason": "Official website illustration uses Patient with Temper, but no game caller; source also PATIENTS as wounded patients. Need actual rendered context."
-    },
-    {
-      "file": "01_Game.json",
-      "key": "IMMENSE",
-      "reason": "02_UI uses CỰC LỚN in reference; same selector/usage of standalone key not established. Keep existing pending."
-    }
-  ],
-  "classification": {
-    "01_Game": "context/triage/01_Game.json",
-    "02_UI": "context/triage/02_UI.json",
-    "03_Missions": "context/QA_MISSIONS.md",
-    "04_Extra": "context/triage/04_Extra.json",
-    "05_Review": "context/review-classification.json",
-    "06_PatchNotes": "context/patchnotes-deferred.json",
-    "static_QA": "context/QA_STATIC.json",
-    "extra_lexical_next_priority": "context/triage/04_Extra_priority.json",
-    "source_only_QA": "context/QA_SOURCE_ONLY.md"
+  "display_catalog": {
+    "reference": "v0.1.275 build 27672840; third-party extracted POT",
+    "unique_keys": 12436,
+    "changed_from_english": 12023,
+    "preserved_original": 382,
+    "pending": 31,
+    "additional_screenshot_candidates": 2,
+    "not_runtime_coverage": true
   },
-  "resolved_case_notes": [
-    {
-      "key": "new",
-      "reason": "NEW is a generic UI control/status; new in patch notes is a section heading for new features."
-    },
-    {
-      "key": "set up",
-      "reason": "SET UP is an action/menu; lowercase set up is a deployment state. Context-sensitive translation, not a global substitution."
-    }
-  ],
-  "global_static_audit": {
-    "base_commit": "fa955b9bbf53f02c9ed56e26556e893cca45ec51",
-    "populated_checked": 8589,
-    "format_issues": 0,
-    "layout_warnings": 0,
-    "numeric_warnings_this_group": 3,
-    "numeric_review": "03 FIRST/SECOND/THIRD SECTION → PHÂN ĐỘI 1/2/3 preserves ordinal numbers; g1 0.55/0.45 → 0,55/0,45 preserves decimal values. No numeric changes identified.",
-    "upper_label_width_review_candidates": 172,
-    "runtime_test": "NOT_TESTED",
-    "report": "context/QA_STATIC.json"
+  "remaining": {
+    "blank_keys": 5810,
+    "with_source_form_evidence": 842,
+    "not_decided": 4968,
+    "note": "Không coi nhóm chưa dịch là đã hoàn thành. Nhóm có bằng chứng giữ dạng nguồn gồm cả bản ghi có nhãn hiển thị riêng, không đồng nghĩa không hiển thị."
   },
-  "source_context": "Latest patch note in pinned source v0.1.261, 2026-12-21. Repository contains extracted JSON, no callsite or runtime metadata.",
-  "resolved_context_evidence": [
-    {
-      "file": "01_Game.json",
-      "key": "%d EACH · %d TOTAL",
-      "source_evidence": "02_UI exact 2353 example 150 EACH · 300 TOTAL; split between seats; 2054 ARMY weight soldier 1 vehicle 2. Isolated %d EACH/%d each remain pending."
-    }
-  ]
+  "qa": {
+    "files": 14,
+    "source_pins": 14,
+    "structure_errors": 0,
+    "numeric_flags_preexisting": 115,
+    "display_catalog_structure_errors": 0,
+    "display_catalog_numeric_flags": 96,
+    "keys_order_preserved": true,
+    "duplicates": 0
+  },
+  "references": {
+    "progress_log": "context/V0275_PROGRESS.md",
+    "audit": "context/V0275_REMAINING_AUDIT.json",
+    "static_qa": "context/V0275_STATIC_QA.json",
+    "display_manifest": "context/V0275_DISPLAY_CATALOG_MANIFEST.json",
+    "source_form_decisions": "context/V0275_SOURCE_FORM_DECISIONS.json",
+    "runtime_checklist": "context/V0275_RUNTIME_CHECKLIST.tsv",
+    "previous_progress": "context/PROGRESS_SOURCE_ONLY_20261224.json"
+  },
+  "note": "Số liệu là khóa JSON, không phải số câu thoại hoặc tỷ lệ hiển thị trong game. Bản ghi cũ ngày 24/12 được lưu riêng để bảo toàn lịch sử, không dùng làm số liệu hiện tại."
 }
