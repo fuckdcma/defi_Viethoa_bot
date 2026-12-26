@@ -7,26 +7,26 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "9bf9ec25ddd61785085bc03885ac02d05beb3adb",
-    "note": "Bản cập nhật cùng lô 76 (thêm %d OFF)."
+    "project_main": "0584735584eb0895abc7efb98593b3d02f529e1e",
+    "note": "Cập nhật cùng lô 82; bản dịch hai nhãn `as bare` và `WALKING|`."
   },
   "coverage": {
     "radio_supplement": 479,
-    "direct": 10067,
+    "direct": 10069,
     "line_variant": 1226,
     "ui_supplement": 146,
     "direct_preserve": 357,
-    "direct_pending": 21,
+    "direct_pending": 19,
     "supplement_preserve": 14,
     "joined_variant": 113,
     "variant_preserve": 3,
     "joined_pending": 2,
     "variant_pending": 8,
-    "populated": 12031,
-    "changed_from_english": 12023,
+    "populated": 12033,
+    "changed_from_english": 12025,
     "identical_value": 8,
     "preserve_original_without_value": 374,
-    "unresolved": 31,
+    "unresolved": 29,
     "duplicate_value_conflicts": 0
   },
   "parts": [
@@ -52,8 +52,8 @@
     },
     {
       "path": "context/display_catalog/part_05.json",
-      "keys": 109,
-      "characters": 12164
+      "keys": 111,
+      "characters": 12219
     }
   ],
   "context": "context/V0275_CONTEXT_OVERRIDES.json",
@@ -250,25 +250,6 @@
       "evidence": "context_conflict"
     },
     {
-      "key": "WALKING|",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/02_UI.json",
-          3515
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "scripts/ui/campaign_prisoners_panel.gd:394"
-          ]
-        }
-      ],
-      "evidence": "context_conflict"
-    },
-    {
       "key": "A grenade on a wire across a tunnel.",
       "type": "direct_pending",
       "source": [
@@ -362,25 +343,6 @@
         }
       ],
       "evidence": "restricted"
-    },
-    {
-      "key": "as bare",
-      "type": "direct_pending",
-      "source": [
-        [
-          "Translated/01_Game.json",
-          935
-        ]
-      ],
-      "refs": [
-        {
-          "ctx": "script",
-          "refs": [
-            "scripts/ui/workshop_page.gd:491"
-          ]
-        }
-      ],
-      "evidence": "ambiguous"
     },
     {
       "key": "IES",

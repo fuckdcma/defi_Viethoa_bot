@@ -1,0 +1,60 @@
+{
+  "source": "POT and complementary community locale PO, same pinned build 27672840",
+  "repo": "https://github.com/Minidoracat/Defilade_zh",
+  "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+  "refs": {
+    "cn": "data/zh_CN.po",
+    "tw": "data/zh_TW.po"
+  },
+  "method": "Đối chiếu nghĩa và callsite, dịch trực tiếp từ EN gốc anh cung cấp; không sao chép bản dịch bên thứ ba. Bản PO cùng dự án không phải 2 nguồn độc lập hay kiểm thử runtime.",
+  "resolved": [
+    {
+      "key": "as bare",
+      "path": "Translated/01_Game.json",
+      "ordinal": 935,
+      "vi": "như xe nguyên bản",
+      "source_context": "workshop_page.gd:491, CREW OUT và +%d s, 01_Game %.1f bare; PO xác nhận so sánh xe nguyên bản."
+    },
+    {
+      "key": "WALKING|",
+      "path": "Translated/02_UI.json",
+      "ordinal": 3515,
+      "vi": "ĐANG ĐI BỘ|",
+      "source_context": "campaign_prisoners_panel.gd:394, PO xác nhận trạng thái đi bộ, giữ dấu | nguyên vị trí. Kiểm khi ghép runtime."
+    },
+    {
+      "key": "FAR OTHER",
+      "path": "Translated/03_Missions.json",
+      "ordinal": 97,
+      "vi": "PHÍA XA BÊN KIA",
+      "source_context": "Cùng nhóm FAR LEFT/RIGHT/SIDE của nhiệm vụ, không suy hướng trái/phải."
+    }
+  ],
+  "pending": [
+    {
+      "keys": [
+        "IES",
+        "ES"
+      ],
+      "reason": "POT ghép A MINUTE, %d LORR%s và %d MATCH%s SINCE THE GAME OPENED; xác nhận là hậu tố tiếng Anh. Không thay placeholder hoặc đổi blank thành ký tự tàng hình. Cần xử lý ở lúc hiển thị nguyên chuỗi."
+    },
+    {
+      "keys": [
+        "ARE",
+        "IS",
+        "The map's",
+        "...for",
+        " %s %s %s for it.",
+        "%s: %s of %s, %s.%s",
+        "THE "
+      ],
+      "reason": "PO cho nghĩa chung nhưng không xác nhận đầy đủ ngữ pháp sau khi runtime ghép; chưa nhập bản flat."
+    },
+    {
+      "keys": [
+        "TOW"
+      ],
+      "reason": "PO và callsite xác nhận mã TOW trong thống kê vs cứu kéo trên bản đồ. Xem context overrides."
+    }
+  ]
+}
