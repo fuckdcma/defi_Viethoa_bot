@@ -274,3 +274,5 @@ Lô 132 (27/12 VN): Rà 1.206 chuỗi direct Extra/Review ngắn; sửa 81 khóa
 Lô 133 (27/12 VN): Rà 534 chuỗi direct Extra/Review dài 28–59; 97 hiệu đính, gồm thương binh/tù binh, suất căn cứ tiền phương, kết nối phòng và CHIẾN TUYẾN BIẾN ĐỘNG. Danh mục context/batches/V0275_133.json.
 
 Lô 134 (27/12 VN): Rà 188 chuỗi direct Extra/Review dài >=60; 69 hiệu đính về đồ họa LOD, phòng chờ, báo cáo trận, thuật ngữ tiếp tế và quyền chỉ huy. Danh mục context/batches/V0275_134.json.
+
+Lô 135 (27/12 VN): Rà toàn bộ 479 radio supplement, hiệu đính 103 mục hiển thị bổ sung. Chưa nghe audio, không cộng khóa mới vào 30.022. Danh mục context/batches/V0275_135.json.
