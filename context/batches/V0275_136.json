@@ -1,0 +1,449 @@
+{
+  "base": "1a064514c625d6733f31be5808ef81c8dee7412d",
+  "files": {},
+  "supplement": "UI",
+  "records": [
+    {
+      "english": "The enemy is near our HQ. %s is going back to hold it.",
+      "before": "Địch đang ở gần sở chỉ huy ta. %s đang quay về giữ sở chỉ huy.",
+      "after": "Địch đang ở gần sở chỉ huy ta. %s đang quay về bảo vệ.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/front_general.gd:643"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Their HQ is thinly held. %s is going for it.",
+      "before": "Sở chỉ huy địch chỉ có ít quân bảo vệ. %s đang tiến về đó.",
+      "after": "Sở chỉ huy địch có ít quân bảo vệ. %s đang tiến về đó.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/front_general.gd:708"
+          ]
+        }
+      ]
+    },
+    {
+      "english": " -- ANOTHER PROTOCOL, it may not read",
+      "before": " -- GIAO THỨC KHÁC, có thể không đọc được",
+      "after": " -- KHÁC GIAO THỨC, có thể không đọc được",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/replay_play.gd:269"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "our railhead is theirs",
+      "before": "đầu mối đường sắt của ta đã rơi vào tay địch",
+      "after": "ga tiếp vận của ta đã rơi vào tay địch",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/campaign_victory.gd:163"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "our will is broken",
+      "before": "ý chí chiến đấu của ta đã sụp đổ",
+      "after": "ý chí chiến đấu của ta đã tan vỡ",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/campaign_will.gd:104"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Their men are on our HQ. Drive them off in %s or the war is lost.",
+      "before": "Quân địch đang ở sở chỉ huy ta. Đẩy lùi chúng trong %s nếu không sẽ thua cuộc.",
+      "after": "Quân địch đang ở sở chỉ huy ta. Đánh bật chúng trong %s nếu không sẽ thua cuộc chiến.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/front_morale.gd:367"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "We are on their HQ. Hold it %s and the war is ours.",
+      "before": "Ta đang ở sở chỉ huy địch. Giữ được %s thì ta thắng.",
+      "after": "Ta đang ở sở chỉ huy địch. Giữ vững trong %s là ta thắng cuộc chiến.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/front_morale.gd:368"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "DRIVEN OFF THEIR HQ",
+      "before": "ĐÃ BỊ ĐẨY KHỎI SỞ CHỈ HUY ĐỊCH",
+      "after": "ĐÃ BỊ ĐÁNH BẬT KHỎI SỞ CHỈ HUY ĐỊCH",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/front_morale.gd:383"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "%s is in reserve at the HQ.",
+      "before": "%s đang ở lực lượng dự bị tại sở chỉ huy.",
+      "after": "%s đang làm lực lượng dự bị tại sở chỉ huy.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/front_reserve.gd:123"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "spades",
+      "before": "xẻng",
+      "after": "công sự",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:366"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "LOST THEIR LAST BASE",
+      "before": "ĐÃ MẤT CĂN CỨ CUỐI CÙNG",
+      "after": "ĐỊCH ĐÃ MẤT CĂN CỨ CUỐI CÙNG",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/three_sides.gd:175"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "NO TRAIN UNTIL THE HQ IS OURS",
+      "before": "KHÔNG CÓ TÀU CHO ĐẾN KHI TA GIỮ SỞ CHỈ HUY",
+      "after": "CHƯA CÓ TÀU CHO ĐẾN KHI TA KIỂM SOÁT SỞ CHỈ HUY",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:598"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "%d ridges",
+      "before": "%d dãy đồi",
+      "after": "%d sống núi",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/map_gen.gd:481"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "%d ridges.",
+      "before": "%d dãy đồi.",
+      "after": "%d sống núi.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/map_gen.gd:481"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Ammo is not money, and you never spend it. Your men refill their magazines from the crates at the base, and their lorries keep those crates stocked. You also have an ammo truck. You can bring this to the front line, and it will automatically bring you ammo from the forward operating base closest to it.",
+      "before": "Đạn không phải tiền, và bạn không dùng đạn để mua gì cả. Binh sĩ bổ sung băng đạn từ các hòm đạn tại căn cứ, còn xe tải của họ đưa hàng tới để những hòm đó luôn đầy. Bạn còn có một xe tải đạn. Có thể đưa xe lên tiền tuyến, và nó sẽ tự động vận chuyển đạn từ căn cứ tiền phương gần nhất đến cho bạn.",
+      "after": "Đạn dược không phải tiền, và bạn không dùng nó để mua gì cả. Binh sĩ bổ sung đạn vào hộp tiếp đạn từ các hòm đạn tại căn cứ; xe tải tiếp tế giữ cho các hòm luôn đầy. Bạn còn có xe tải chở đạn. Có thể điều xe lên tiền tuyến; nó sẽ tự vận chuyển đạn từ căn cứ tiền phương gần nhất đến cho bạn.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Finish your base and you get two things: a road back to the edge of the map, and a free supply lorry. It drives in, drops its load, watch the number tick up, and heads back for more. That road is your lifeline. Treat it like one.",
+      "before": "Xây xong căn cứ, bạn có hai thứ: một con đường về mép bản đồ và một xe tải tiếp tế miễn phí. Xe chạy tới, dỡ hàng, hãy nhìn con số tăng lên, rồi quay lại lấy thêm. Con đường đó là mạch sống của bạn. Hãy coi trọng nó.",
+      "after": "Xây xong căn cứ, bạn sẽ có một tuyến đường nối về rìa bản đồ và một xe tải tiếp tế miễn phí. Xe chạy tới, giao hàng, con số tăng lên, rồi xe quay lại lấy thêm. Tuyến đường đó là huyết mạch của bạn. Hãy giữ gìn nó.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "It all starts with a forward base. Press B, or open the BASE tab and pick a spot. But nothing pops out of the ground. You're putting down pegs and tape, and your men have to walk over and dig by hand. One man with a shovel? Takes forever. A whole section? Much quicker. Send the lads!",
+      "before": "Mọi thứ bắt đầu từ một căn cứ tiền phương. Nhấn B hoặc mở thẻ CĂN CỨ rồi chọn vị trí. Nhưng không có gì tự mọc lên từ đất cả. Bạn mới chỉ đánh dấu bằng cọc và dây, binh sĩ phải đi tới và đào đắp bằng tay. Một người một cái xẻng? Lâu lắm. Cả một phân đội? Nhanh hơn nhiều. Điều quân tới đi!",
+      "after": "Mọi thứ bắt đầu từ một căn cứ tiền phương. Nhấn B hoặc mở mục CĂN CỨ rồi chọn vị trí. Nhưng công trình không tự nhiên mọc lên. Bạn mới chỉ cắm cọc và giăng dây đánh dấu; binh sĩ phải đi tới đào đắp bằng tay. Một người với một cái xẻng? Lâu lắm. Cả một phân đội? Nhanh hơn nhiều. Điều quân tới thôi!",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Lose your final base and you lose the match. An empty base gets captured fast, but when your men are standing on it, nobody's taking it. So never leave home unguarded. Forget something? Hit the question mark any time. Now go build a base, and make the enemy's lorries very, very late. Good luck, Commander.",
+      "before": "Mất căn cứ cuối cùng là thua trận. Căn cứ bỏ trống bị chiếm rất nhanh, nhưng khi binh sĩ bạn đang đứng giữ, chẳng ai chiếm được. Vậy nên đừng bao giờ bỏ căn cứ không người trông coi. Quên điều gì à? Nhấn dấu hỏi bất cứ lúc nào. Giờ hãy xây một căn cứ và khiến xe tải địch đến trễ thật, thật lâu. Chúc may mắn, Chỉ huy.",
+      "after": "Mất căn cứ cuối cùng là thua trận. Căn cứ bỏ trống rất dễ bị chiếm, nhưng lúc quân bạn đang trấn giữ thì không ai lấy được. Đừng bao giờ bỏ căn cứ không người canh gác. Quên điều gì à? Nhấn dấu hỏi bất cứ lúc nào. Giờ xây căn cứ đi, rồi khiến xe tải địch tới trễ thật, thật lâu. Chúc may mắn, thưa chỉ huy.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "See a town? Put your men on the square with no enemy nearby. And as soon as it's yours, every town you hold boosts every delivery you get. Then dig in. The defence tab has trenches, wire, mines and machine guns. Or right-click a house with men selected, and fortify it with sandbags.",
+      "before": "Thấy một thị trấn chứ? Đưa binh sĩ của mình tới quảng trường khi không có địch gần đó. Ngay khi chiếm được, mỗi thị trấn bạn giữ sẽ tăng lượng vật tư nhận được trong mọi chuyến tiếp tế. Sau đó xây công sự. Thẻ PHÒNG THỦ có chiến hào, dây thép gai, mìn và súng máy. Hoặc chọn binh sĩ rồi nhấp chuột phải vào một ngôi nhà để củng cố bằng bao cát.",
+      "after": "Thấy thị trấn kia không? Đưa binh sĩ tới quảng trường khi không có địch ở gần. Ngay khi chiếm được, mỗi thị trấn bạn giữ sẽ tăng điểm tiếp tế nhận được sau mỗi chuyến hàng. Rồi xây công sự. Mục CÔNG SỰ PHÒNG THỦ có chiến hào, dây thép gai, mìn và súng máy. Hoặc chọn binh sĩ rồi nhấp chuột phải vào một ngôi nhà để gia cố bằng bao cát.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "The barracks trains infantry. The factory rolls out vehicles. Research unlocks big toys, like tanks and marksmen. And the helipad gets you a Hind gunship, which is exactly as fun as it sounds. Who builds all this? Your men. By hand. Again.",
+      "before": "Doanh trại huấn luyện bộ binh. Nhà máy sản xuất phương tiện. Nghiên cứu mở khóa những món đồ chơi lớn, như xe tăng và xạ thủ thiện xạ. Bãi đáp trực thăng đem lại trực thăng vũ trang Hind, đúng là thú vị như tên gọi của nó. Ai xây tất cả? Binh sĩ của bạn. Bằng tay. Lại nữa.",
+      "after": "Doanh trại huấn luyện bộ binh. Nhà máy sản xuất phương tiện. Nghiên cứu sẽ mở khóa những món đồ chơi lớn, như xe tăng và xạ thủ thiện xạ. Còn bãi đáp trực thăng đem lại cho bạn trực thăng vũ trang Hind, nghe hấp dẫn thế nào thì chơi cũng thú vị thế ấy. Ai xây tất cả? Binh sĩ của bạn. Bằng tay. Lại thế nữa.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "This number is supply. It's your only currency. It buys everything. Bases, buildings, soldiers, tanks. Run out and you're finished. So watch it nervously. Constantly.",
+      "before": "Con số này là điểm tiếp tế. Đây là tiền tệ duy nhất của bạn. Dùng nó để mua mọi thứ: căn cứ, công trình, binh sĩ, xe tăng. Hết điểm là hết đường. Vậy nên hãy chăm chú theo dõi nó. Liên tục.",
+      "after": "Con số này là điểm tiếp tế, loại tiền tệ duy nhất của bạn. Mọi thứ đều mua bằng nó: căn cứ, công trình, binh sĩ, xe tăng. Cạn điểm là hết đường. Vậy nên hãy thấp thỏm để mắt đến con số đó. Liên tục.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Want more money? Click a base and buy another lorry. Up to three per base. But lorries can be shot, and a dead lorry loses its whole load. Worse, if the enemy cuts a road or takes a base, everything beyond it goes dark. No lorries, no ammo. So guard your roads, and cut theirs.",
+      "before": "Muốn có thêm tiền? Nhấp vào căn cứ và mua thêm xe tải. Mỗi căn cứ tối đa ba xe. Nhưng xe tải có thể bị bắn, và xe bị phá hủy sẽ mất toàn bộ hàng. Tệ hơn, nếu địch cắt đường hoặc chiếm căn cứ, mọi thứ xa hơn trên tuyến sẽ mất tiếp tế. Không có xe tải thì không có đạn. Vậy hãy bảo vệ tuyến đường của mình và cắt tuyến đường của địch trong game.",
+      "after": "Muốn có thêm điểm tiếp tế? Nhấp vào căn cứ và mua thêm xe tải. Mỗi căn cứ tối đa ba xe. Nhưng xe tải có thể bị bắn; xe bị phá hủy mất cả chuyến hàng. Tệ hơn, nếu địch cắt tuyến đường hoặc chiếm căn cứ thì toàn bộ căn cứ phía sau mất tiếp tế. Không xe tải, không đạn. Hãy giữ đường của mình, cắt đường của địch trong game.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Welcome back, Commander. Those little soldiers out there duck, dig, panic, drag their mates out of danger, all on their own. You don't aim their rifles. Your job is harder. Keep them armed and pointed the right way. Now let's go.",
+      "before": "Chào mừng trở lại, Chỉ huy. Những binh sĩ nhỏ bé ngoài kia tự cúi người, đào đắp, hoảng loạn, kéo đồng đội khỏi nguy hiểm. Bạn không ngắm súng thay họ. Nhiệm vụ của bạn khó hơn. Đảm bảo họ có vũ khí, đạn dược và được điều đúng hướng. Giờ lên đường thôi.",
+      "after": "Chào mừng trở lại, thưa chỉ huy. Những người lính bé xíu ngoài kia tự biết cúi tránh, đào hào, hoảng loạn và kéo đồng đội khỏi nguy hiểm. Bạn không ngắm súng thay họ. Việc của bạn khó hơn: đảm bảo họ luôn có đạn và đi đúng hướng. Giờ xuất phát thôi.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Where you build matters. A base near the objective flags earns far more per load than one hiding at the back. But the further forward you go, the easier you are cut off. Bases can't be crammed together either, and each one costs more than the last. Greed is good... until it isn't.",
+      "before": "Xây ở đâu cũng rất quan trọng. Căn cứ gần những cờ mục tiêu kiếm được nhiều điểm tiếp tế mỗi chuyến hơn căn cứ ẩn ở hậu phương. Nhưng càng tiến về trước, bạn càng dễ bị cắt tiếp tế. Các căn cứ không thể đặt sát nhau, và mỗi căn cứ lại đắt hơn căn cứ trước. Tham lam cũng tốt... cho tới khi không còn tốt nữa.",
+      "after": "Xây căn cứ ở đâu rất quan trọng. Căn cứ gần cờ mục tiêu mang lại nhiều điểm tiếp tế hơn mỗi chuyến hàng so với căn cứ ở tận hậu phương. Nhưng càng xây về phía trước, bạn càng dễ bị cắt tuyến tiếp tế. Các căn cứ cũng không thể chen sát nhau, và mỗi căn cứ mới đều đắt hơn căn cứ trước. Tham một chút thì tốt... cho đến lúc phải trả giá.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/tutorial/tutorial.json"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "You can now take down your own buildings, towers and outposts. Press PULL DOWN on one twice, then select some soldiers and right click it. You get half of a building's cost back once it is gone. A tower gives back the full value of what is left of it. The soldiers of an outpost return to your army.",
+      "before": "Giờ bạn có thể tháo dỡ công trình, tháp và tiền đồn của mình. Nhấn THÁO DỠ hai lần vào đối tượng, rồi chọn một số binh sĩ và nhấp chuột phải vào đó. Khi công trình biến mất, bạn được hoàn lại một nửa chi phí. Với tháp, bạn nhận lại toàn bộ giá trị phần còn lại của nó. Binh sĩ của tiền đồn trở về lực lượng của bạn.",
+      "after": "Giờ bạn có thể tháo dỡ công trình, tháp và tiền đồn của mình. Nhấn THÁO DỠ hai lần, rồi chọn một số binh sĩ và nhấp chuột phải vào công trình. Tháo dỡ xong, bạn nhận lại một nửa chi phí xây công trình. Với tháp, bạn nhận lại toàn bộ giá trị phần còn lại. Binh sĩ ở tiền đồn trở về lực lượng của bạn.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Building the map on the host's computer ...",
+      "before": "Đang tạo bản đồ trên máy tính chủ phòng ...",
+      "after": "Đang tạo bản đồ trên máy của chủ phòng ...",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/quick_match.gd:426"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "Joining the match on the host's computer ...",
+      "before": "Đang tham gia trận đấu trên máy tính chủ phòng ...",
+      "after": "Đang vào trận trên máy của chủ phòng ...",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/quick_match.gd:430"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "the wounds on the men -- where each round went in, soaking the cloth -- and the blood on the ground: pools, spatter, drops and the smear of a man dragged or crawling. OFF draws none of it and costs nothing. Remembered.",
+      "before": "vết thương trên binh sĩ -- nơi từng viên đạn găm vào, máu thấm vải -- và máu trên mặt đất: vũng máu, vệt bắn, giọt máu và vệt kéo khi binh sĩ bị kéo đi hoặc bò. TẮT sẽ không hiển thị các hiệu ứng đó và không tốn hiệu năng. Thiết lập được lưu.",
+      "after": "Vết thương trên binh sĩ -- nơi đạn găm vào, máu thấm qua vải -- và máu trên mặt đất: vũng, vệt bắn, giọt máu, dấu kéo lê khi binh sĩ bị kéo hoặc tự bò. TẮT không hiển thị và không tốn hiệu năng. Trò chơi ghi nhớ thiết lập.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:888"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "THE RIGHT DRAG",
+      "before": "KÉO CHUỘT PHẢI",
+      "after": "KÉO BẰNG CHUỘT PHẢI",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:106"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "WHO NEVER BREAKS",
+      "before": "ĐƠN VỊ KHÔNG BAO GIỜ TAN VỠ",
+      "after": "NHỮNG ĐƠN VỊ KHÔNG BAO GIỜ TAN RÃ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:111"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "STRETCHER BEARERS",
+      "before": "LÍNH KHIÊNG CÁNG",
+      "after": "NGƯỜI KHIÊNG CÁNG",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:117"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "WHAT A RANK GIVES",
+      "before": "LỢI ÍCH CỦA QUÂN HÀM",
+      "after": "TÁC DỤNG CỦA QUÂN HÀM",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:124"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "DROPS",
+      "before": "THẢ TIẾP TẾ",
+      "after": "THẢ HÀNG TIẾP TẾ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:61"
+          ]
+        }
+      ]
+    },
+    {
+      "english": "A LOST LORRY",
+      "before": "XE TẢI BỊ MẤT",
+      "after": "XE TẢI BỊ PHÁ HỦY",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:62"
+          ]
+        }
+      ]
+    }
+  ]
+}
