@@ -256,3 +256,5 @@ Lô 123 (27/12 VN): Hoàn tất rà 634 chuỗi 60–99 ký tự: sửa lỗi h�
 Lô 124 (27/12 VN): Sửa CLEAR BUILDING thành QUÉT ĐỊCH TRONG NHÀ và đồng bộ Cẩm nang; mở rộng checklist kiểm tra chữ trên HUD lên 54 mục, tất cả PENDING. Danh mục context/batches/V0275_124.json.
 
 Lô 125 (27/12 VN): Đọc lại 14 JSON và 14 nguồn pin: 24.255/30.022 khóa có giá trị (80,79%); +23 khóa mới, 219 lượt hiệu đính lô 113–124. 5.767 trống, 1.898 có căn cứ giữ dạng nguồn, 3.869 còn cần rà (351 có marker test/bench xác định, không suy ra không hiển thị). POT 12.041 bản Việt khác nguồn, 368 giữ, 27 chờ; QA tĩnh 0 lỗi, runtime PENDING 54 mục. Danh mục context/batches/V0275_125.json.
+
+Lô 126 (27/12 VN): Rà 420 chuỗi 28–59 ký tự đầu tiên; hiệu đính 63 khóa (gồm điểm trang bị, mốc lộ trình và nhãn HUD), không tăng số khóa điền. Danh mục context/batches/V0275_126.json.
