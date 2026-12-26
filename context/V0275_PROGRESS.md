@@ -262,3 +262,5 @@ Lô 126 (27/12 VN): Rà 420 chuỗi 28–59 ký tự đầu tiên; hiệu đính
 Lô 127 (27/12 VN): Rà 380 chuỗi 28–59 ký tự tiếp theo; 66 hiệu đính trên HUD, chiến dịch, điều khiển và khẩu lệnh. Danh mục context/batches/V0275_127.json.
 
 Lô 128 (27/12 VN): Rà 400 chuỗi 28–59 ký tự tiếp theo; 76 hiệu đính gồm giới hạn lực lượng, các đợt quân, tiếp tế và báo cáo. Danh mục context/batches/V0275_128.json.
+
+Lô 129 (27/12 VN): Rà 383 chuỗi cuối trong nhóm 28–59 ký tự; 91 hiệu đính. Toàn bộ 1.583 chuỗi direct Game/UI/Missions dài 28–59 đã được sàng lọc ngữ nghĩa. Danh mục context/batches/V0275_129.json.
