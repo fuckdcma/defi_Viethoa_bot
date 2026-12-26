@@ -118,3 +118,5 @@ Lô 54 (27/12 VN): Dịch thêm 125 log đối chiếu máy chủ/máy khách (U
 Lô 55 (27/12 VN): Dịch thêm 100 log Review về điều khiển, trạng thái xe/binh sĩ, đồng bộ tầng nhà, xây dựng, tù binh, hệ thống tiếp tế và tạo tiểu đội. Giữ mã, số, placeholder và thuật ngữ ĐỘT KÍCH ĐÔ THỊ. Tổng 23.398/30.022, QA tĩnh đạt, chưa kiểm runtime. Danh mục context/batches/V0275_055.json.
 
 Lô 56 (27/12 VN): Dịch thêm 99 log mạng về giao diện, điều khiển phương tiện, xây dựng, hiệu ứng, lựa chọn và các kiểm thử SKIP/PASS. Giữ mã dòng lệnh game và thuật ngữ nhãn. Tổng 23.497/30.022; QA tĩnh đạt, chưa thử runtime. Danh mục context/batches/V0275_056.json.
+
+Lô 57 (27/12 VN): Dịch thêm 51 báo cáo kiểm thử mạng về thao tác, đường hầm, trạng thái SKIP/FAIL, bản đồ và lựa chọn, không đổi mã kiểm thử. Tổng 23.548/30.022; kiểm kỹ cấu trúc đạt, chưa test runtime. Danh mục context/batches/V0275_057.json.
