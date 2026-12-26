@@ -1,0 +1,669 @@
+{
+  "base": "8252dde31191296d05fc841d9d245bd1ded6157d",
+  "files": {
+    "Translated/05_Review.json": [
+      {
+        "ordinal": 590,
+        "key": "[dragtest] host %s moved %.1f m/s with nobody's hands on him: crawling %s, vel %s, shot_fall %d, blast %d, on_floor %s, healed %s, stretcher %s, evac %s; near:%s",
+        "before": "",
+        "after": "[dragtest] host %s di chuyển %.1f m/s khi không ai giữ: đang bò %s, vận tốc %s, gục do đạn %d, nổ %d, trên sàn %s, đã chữa %s, cáng %s, tải thương %s; gần:%s"
+      },
+      {
+        "ordinal": 880,
+        "key": "[hindtest] lift: arrived after %.0fs with %d aboard -- unload",
+        "before": "",
+        "after": "[hindtest] lift: đã tới sau %.0fs với %d người trên máy bay -- cho xuống"
+      },
+      {
+        "ordinal": 881,
+        "key": "[hindtest] lift: everybody on the ground %.1fs after the unload, never more than %d on the ropes at once; aircraft state=%d alt=%.1f",
+        "before": "",
+        "after": "[hindtest] lift: tất cả ở mặt đất %.1fs sau khi cho xuống, không quá %d người trên dây cùng lúc; trạng thái máy bay=%d alt=%.1f"
+      },
+      {
+        "ordinal": 885,
+        "key": "[hindtest] lift: it is down, %.1fs after the unload; %d men still counted aboard; %d of ours on their feet",
+        "before": "",
+        "after": "[hindtest] lift: đã hạ xuống, %.1fs sau khi cho xuống; còn %d người được tính trên máy bay; %d quân ta đứng được"
+      },
+      {
+        "ordinal": 892,
+        "key": "[hindtest] lift: STUCK %.0fs after the unload (state=%d inside=%d on_ropes=%d)",
+        "before": "",
+        "after": "[hindtest] lift: BỊ KẸT %.0fs sau khi cho xuống (state=%d inside=%d on_ropes=%d)"
+      },
+      {
+        "ordinal": 1355,
+        "key": "[nettest] %s  ...and his DISMOUNT put them out: %d left on the host, %d drawn aboard on the joiner",
+        "before": "",
+        "after": "[nettest] %s  ...lệnh XUỐNG XE đã cho họ ra: %d còn lại trên máy chủ, %d được vẽ trên xe ở máy khách"
+      },
+      {
+        "ordinal": 1364,
+        "key": "[nettest] %s  ...and the joiner's card said MOVING INTO RANGE while its truck was under way",
+        "before": "",
+        "after": "[nettest] %s  ...thẻ của máy khách ghi ĐANG TIẾN VÀO TẦM BẮN khi xe tải đang đi"
+      },
+      {
+        "ordinal": 1365,
+        "key": "[nettest] %s  ...driven off with them aboard: %.1f m there (%d aboard on the move), %.1f on the host",
+        "before": "",
+        "after": "[nettest] %s  ...xe chạy đi với họ trên xe: %.1f m tại đó (%d người trên xe khi di chuyển), %.1f trên máy chủ"
+      },
+      {
+        "ordinal": 1372,
+        "key": "[nettest] %s  ...its %d men out of the back, each seen hidden under the roof first: %d on the joiner",
+        "before": "",
+        "after": "[nettest] %s  ...%d binh sĩ ra khỏi phía sau xe, từng người được thấy ẩn dưới nóc trước đó: %d trên máy khách"
+      },
+      {
+        "ordinal": 1378,
+        "key": "[nettest] %s  ...its men down about the drop: %d of %d on the host at most, %d on their feet there at most on the joiner's screen",
+        "before": "",
+        "after": "[nettest] %s  ...binh sĩ xuống quanh điểm hạ: tối đa %d trong %d trên máy chủ, tối đa %d đứng trên mặt đất ở màn hình máy khách"
+      },
+      {
+        "ordinal": 1380,
+        "key": "[nettest] %s  ...its ropes drawn on the joiner: %d ticks, out on the host %d",
+        "before": "",
+        "after": "[nettest] %s  ...dây được vẽ trên máy khách: %d nhịp, trên máy chủ thả %d"
+      },
+      {
+        "ordinal": 1384,
+        "key": "[nettest] %s  ...on the joiner's screen: its side's squad of %d with that number %s (its made squads %s), %d of its men by its barracks%s",
+        "before": "",
+        "after": "[nettest] %s  ...trên màn hình máy khách: tiểu đội phe mình gồm %d người có số %s (các tiểu đội đã lập %s), %d binh sĩ cạnh doanh trại%s"
+      },
+      {
+        "ordinal": 1385,
+        "key": "[nettest] %s  ...ON THE JOINER'S SCREEN: the war's Black Hawk drawn there as a BLACK HAWK %s, where the host's stood out on the pad (%.1f m off)",
+        "before": "",
+        "after": "[nettest] %s  ...TRÊN MÀN HÌNH MÁY KHÁCH: Black Hawk của chiến dịch được vẽ tại đó như BLACK HAWK %s, nơi máy chủ đặt trên bãi đáp (lệch %.1f m)"
+      },
+      {
+        "ordinal": 1389,
+        "key": "[nettest] %s  ...the four on the roof (host %d, joiner %d)",
+        "before": "",
+        "after": "[nettest] %s  ...bốn người trên nóc (máy chủ %d, máy khách %d)"
+      },
+      {
+        "ordinal": 1391,
+        "key": "[nettest] %s  ...the host trained it for the joiner's side %d: %s out of its barracks' door as one squad (%d supply the card said)",
+        "before": "",
+        "after": "[nettest] %s  ...máy chủ huấn luyện cho phe máy khách %d: %s ra khỏi cửa doanh trại thành một tiểu đội (thẻ ghi %d điểm tiếp tế)"
+      },
+      {
+        "ordinal": 1393,
+        "key": "[nettest] %s  ...the joiner's own copies of those %s ended at the burst: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  ...bản sao %s riêng của máy khách kết thúc khi hiệu ứng nổ xảy ra: %d trong %d"
+      },
+      {
+        "ordinal": 1394,
+        "key": "[nettest] %s  ...the men out of them, each seen hidden first: %d on the joiner",
+        "before": "",
+        "after": "[nettest] %s  ...binh sĩ ra khỏi chúng, từng người được thấy ẩn trước đó: %d trên máy khách"
+      },
+      {
+        "ordinal": 1397,
+        "key": "[nettest] %s  a bomber shot down on the joiner: %d of %d falls drawn, %d of %d wrecks built, wreck boxes %s (host %s)",
+        "before": "",
+        "after": "[nettest] %s  máy bay ném bom bị bắn hạ trên máy khách: vẽ %d trong %d lần rơi, dựng %d trong %d xác máy bay, khối va chạm xác máy bay %s (máy chủ %s)"
+      },
+      {
+        "ordinal": 1398,
+        "key": "[nettest] %s  a bridge tank's lay reaches the joiner: it drew the tank to %s, %d of %d laid, %d hanging the tank's own halves, %d tanks still holding a laid pair",
+        "before": "",
+        "after": "[nettest] %s  hoạt động đặt cầu của xe tăng bắc cầu đến máy khách: vẽ xe tới %s, %d trong %d cầu đã đặt, %d còn treo hai nửa cầu trên xe, %d xe còn giữ cặp cầu đã đặt"
+      },
+      {
+        "ordinal": 1399,
+        "key": "[nettest] %s  a bunker put down by each: the host's through its card %s, the joiner's through its layer %s (%s), %d bunker(s) of the joiner's on the host",
+        "before": "",
+        "after": "[nettest] %s  mỗi máy đặt một hầm chiến đấu: máy chủ qua thẻ %s, máy khách qua lớp điều khiển %s (%s), %d hầm của máy khách trên máy chủ"
+      },
+      {
+        "ordinal": 1400,
+        "key": "[nettest] %s  a dodge reaches the joiner: %d men seen mid-dodge there (host %d dodges)",
+        "before": "",
+        "after": "[nettest] %s  động tác né đến máy khách: %d binh sĩ được thấy giữa động tác (máy chủ %d lần né)"
+      },
+      {
+        "ordinal": 1401,
+        "key": "[nettest] %s  a drone's crash reaches the joiner: %d crashes drawn there (host %d; %d arrived for aircraft the joiner never had)",
+        "before": "",
+        "after": "[nettest] %s  UAV rơi được báo tới máy khách: %d lần rơi được vẽ (máy chủ %d; %d đến với phương tiện bay máy khách chưa từng có)"
+      },
+      {
+        "ordinal": 1405,
+        "key": "[nettest] %s  a hit hull's smoke and fire on the joiner match the host's: %d of %d hulls (smoking, burning, wreck, hole)",
+        "before": "",
+        "after": "[nettest] %s  khói và lửa của xe bị trúng đạn trên máy khách khớp máy chủ: %d trong %d xe (bốc khói, cháy, xác xe, lỗ thủng)"
+      },
+      {
+        "ordinal": 1407,
+        "key": "[nettest] %s  a hull's pose over a tank pit on the joiner matches the host's: %d of %d (steepest, drops, depth)",
+        "before": "",
+        "after": "[nettest] %s  tư thế xe trên hố xe tăng ở máy khách khớp máy chủ: %d trong %d (dốc nhất, độ hạ, độ sâu)"
+      },
+      {
+        "ordinal": 1410,
+        "key": "[nettest] %s  a man let fall from his medic falls as a body on the joiner: %d medics shot, the host's men fell %d (kept as drawn %d), the joiner's %d",
+        "before": "",
+        "after": "[nettest] %s  người bị quân y làm rơi ngã dưới dạng cơ thể vật lý trên máy khách: %d quân y bị bắn, binh sĩ máy chủ ngã %d (giữ nguyên hiển thị %d), máy khách %d"
+      },
+      {
+        "ordinal": 1416,
+        "key": "[nettest] %s  a tank's torn branches on the joiner match the host's: %d of %d hulls",
+        "before": "",
+        "after": "[nettest] %s  cành ngụy trang bị rách của xe tăng trên máy khách khớp máy chủ: %d trong %d xe"
+      },
+      {
+        "ordinal": 1419,
+        "key": "[nettest] %s  ammo seat%s: the joiner's truck, parked 40 s beside a bot seat's general, moved %.1f m",
+        "before": "",
+        "after": "[nettest] %s  vị trí đạn dược%s: xe tải máy khách đỗ 40 s cạnh chỉ huy của vị trí bot, dịch %.1f m"
+      },
+      {
+        "ordinal": 1420,
+        "key": "[nettest] %s  ammunition trucks on the joiner match the host's: %d of %d (load, tubes, door, alive, hull)",
+        "before": "",
+        "after": "[nettest] %s  xe chở đạn trên máy khách khớp máy chủ: %d trong %d (tải, ống, cửa, hoạt động, thân xe)"
+      },
+      {
+        "ordinal": 1421,
+        "key": "[nettest] %s  an eight-way dive's landing reaches the joiner: %d men seen landing flat there, %d of them a snapshot late (host: %d staged landed in time, %d up off the take; %d landings in all; %d dives seen there)",
+        "before": "",
+        "after": "[nettest] %s  tiếp đất khi nhào người theo tám hướng được báo đến máy khách: %d binh sĩ được thấy nằm xuống, %d người trễ một snapshot (máy chủ: %d mẫu tiếp đất đúng lúc, %d đã đứng khỏi hoạt ảnh; tổng %d lần tiếp đất; thấy %d lần nhào người tại đó)"
+      },
+      {
+        "ordinal": 1442,
+        "key": "[nettest] %s  drag: the host's %d casualties were taken hold of %d times (%d wanted at least; %d orders took a section off its man, %d rescues asked for by hand); its own drawing: pelvis %.2f m off the man at most, %.1f m/s, shoulders %.2f m off the hands, %d ticks past a bound",
+        "before": "",
+        "after": "[nettest] %s  kéo thương binh: %d thương binh của máy chủ được giữ %d lần (cần tối thiểu %d; %d lệnh điều phân đội rời người đang cứu, %d lần cứu yêu cầu thủ công); hiển thị riêng: khung chậu lệch tối đa %.2f m, %.1f m/s, vai cách tay %.2f m, %d nhịp vượt giới hạn"
+      },
+      {
+        "ordinal": 1444,
+        "key": "[nettest] %s  drawn lines staked, laid by crews and matched on the joiner: %d lines drawn, %d sections laid; lines/laid/trap boxes/box ids host %s, joiner %s%s",
+        "before": "",
+        "after": "[nettest] %s  các tuyến được vẽ, đánh dấu và xây bởi tổ công tác khớp máy khách: %d tuyến vẽ, %d đoạn xây; tuyến/đã xây/khối chướng ngại/ID khối máy chủ %s, máy khách %s%s"
+      },
+      {
+        "ordinal": 1449,
+        "key": "[nettest] %s  FLOOR HOLD: on the host's own screen its block opened once for its own side's men, its own cut to storey %d stood%s: %s",
+        "before": "",
+        "after": "[nettest] %s  GIỮ TẦNG: trên màn hình riêng máy chủ, tòa nhà mở một lần cho binh sĩ phe mình, mặt cắt riêng ở tầng %d được giữ%s: %s"
+      },
+      {
+        "ordinal": 1450,
+        "key": "[nettest] %s  FLOOR HOLD: on the joiner's screen (side %d) the block opened once at the ground storey when its own side's men went in -- none for the other side's two in it before them -- changed nothing while they climbed and fired and the host cut its own screen to storey %d, went whole once %.0f s after they left and opened once at storey 2 when they came back: %d changes: %s%s",
+        "before": "",
+        "after": "[nettest] %s  GIỮ TẦNG: trên màn hình máy khách (phe %d), tòa nhà mở một lần ở tầng trệt khi quân mình vào -- không mở cho hai quân phe kia vào trước -- không đổi gì khi họ leo và bắn và máy chủ cắt màn hình riêng tới tầng %d, khôi phục toàn bộ một lần %.0f s sau khi họ rời và mở một lần tại tầng 2 khi họ quay lại: %d thay đổi: %s%s"
+      },
+      {
+        "ordinal": 1456,
+        "key": "[nettest] %s  FRONTLINES' MODE: the joiner plays the host's %s off the match's config: CITY ASSAULT's rules for the units %s, %s (WEST/EAST) of the %d banned units let through its book, %d anti-air cards on its panel (the host's %s, %s, %s, %d)",
+        "before": "",
+        "after": "[nettest] %s  CHẾ ĐỘ CHIẾN TUYẾN: máy khách chơi %s của máy chủ theo cấu hình trận: luật đơn vị của ĐỘT KÍCH ĐÔ THỊ %s, %s (PHƯƠNG TÂY/PHƯƠNG ĐÔNG) trong %d đơn vị bị cấm vẫn qua danh sách, %d thẻ phòng không trên bảng (máy chủ %s, %s, %s, %d)"
+      },
+      {
+        "ordinal": 1458,
+        "key": "[nettest] %s  helmets blown off host %d joiner %d (applied %d, sent %d%s)",
+        "before": "",
+        "after": "[nettest] %s  mũ bảo hiểm bị hất văng máy chủ %d máy khách %d (áp dụng %d, gửi %d%s)"
+      },
+      {
+        "ordinal": 1460,
+        "key": "[nettest] %s  hescoline: every block the same on both machines, its height, its damage and the ruins (host %s, joiner %s)",
+        "before": "",
+        "after": "[nettest] %s  tuyến HESCO: mỗi khối giống nhau trên hai máy, độ cao, hư hại và đống đổ nát (máy chủ %s, máy khách %s)"
+      },
+      {
+        "ordinal": 1462,
+        "key": "[nettest] %s  hescoline: the joiner's wall staked here beside the host's (%d walls, sides %s)",
+        "before": "",
+        "after": "[nettest] %s  tuyến HESCO: tường máy khách được đánh dấu cạnh tường máy chủ (%d tường, phe %s)"
+      },
+      {
+        "ordinal": 1469,
+        "key": "[nettest] %s  INFANTRY'S UNITS OF 12-14: %s (WEST/EAST) IFV sections and ATGM teams let through the joiner's book, the MaxxPro at %.0f there; the host's %s, %.0f%s",
+        "before": "",
+        "after": "[nettest] %s  ĐƠN VỊ 12-14 NGƯỜI CỦA BỘ BINH: %s (PHƯƠNG TÂY/PHƯƠNG ĐÔNG) phân đội IFV và tổ ATGM lọt qua danh sách máy khách, MaxxPro giá %.0f ở đó; máy chủ %s, %.0f%s"
+      },
+      {
+        "ordinal": 1470,
+        "key": "[nettest] %s  intel leaked: the joiner's reveal ran %d (its side took him)",
+        "before": "",
+        "after": "[nettest] %s  lộ tình báo: máy khách chạy tiết lộ %d lần (phe nó bắt được người đó)"
+      },
+      {
+        "ordinal": 1471,
+        "key": "[nettest] %s  its men bound to their drill on the joiner: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  binh sĩ gắn với hoạt ảnh tác nghiệp trên máy khách: %d trong %d"
+      },
+      {
+        "ordinal": 1479,
+        "key": "[nettest] %s  kit: the host's fitted hulls %d, the joiner's %d, kind %d this part's",
+        "before": "",
+        "after": "[nettest] %s  trang bị: máy chủ có %d xe đã lắp trang bị, máy khách %d, loại %d của phần này"
+      },
+      {
+        "ordinal": 1483,
+        "key": "[nettest] %s  made force, %s: %s made player %d's (his own tape %d, the joiner is %d); the joiner's order %s; he went %s on the host, %s on the joiner's screen; the host's own hand %s him",
+        "before": "",
+        "after": "[nettest] %s  tạo lực lượng, %s: %s được tạo cho người chơi %d (dải nhận dạng riêng %d, máy khách là %d); lệnh máy khách %s; nhân vật đi %s trên máy chủ, %s trên màn hình máy khách; điều khiển riêng máy chủ %s nhân vật"
+      },
+      {
+        "ordinal": 1484,
+        "key": "[nettest] %s  made force: the joiner's attack-move drew its men's lines on its own screen as it was sent, in the attack's ink: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  tạo lực lượng: lệnh DI CHUYỂN CHIẾN ĐẤU máy khách vẽ đường đi của binh sĩ trên màn hình riêng ngay khi gửi, bằng màu lệnh: %d trong %d"
+      },
+      {
+        "ordinal": 1499,
+        "key": "[nettest] %s  pens host %d (%d men) joiner %d (%d men), the bounty's lines read on the joiner %d%s",
+        "before": "",
+        "after": "[nettest] %s  khu giam giữ máy chủ %d (%d người) máy khách %d (%d người), các dòng tiền thưởng được đọc trên máy khách %d%s"
+      },
+      {
+        "ordinal": 1503,
+        "key": "[nettest] %s  rifles the host's men picked up %d; on the joiner seen on the ground %d, taken up again %d%s",
+        "before": "",
+        "after": "[nettest] %s  súng trường mà binh sĩ máy chủ nhặt %d; trên máy khách thấy trên mặt đất %d, đã nhặt lại %d%s"
+      },
+      {
+        "ordinal": 1504,
+        "key": "[nettest] %s  run nets drawn by %d side(s) (want %d), up/torn/barrier cells host %d/%d/%d, joiner %d/%d/%d",
+        "before": "",
+        "after": "[nettest] %s  các tuyến lưới được vẽ bởi %d phe (cần %d), ô dựng/rách/chặn máy chủ %d/%d/%d, máy khách %d/%d/%d"
+      },
+      {
+        "ordinal": 1517,
+        "key": "[nettest] %s  supplylines: every base of side %d refuses a lorry in the host's words on both machines (%d of %d; joiner/host: %s)",
+        "before": "",
+        "after": "[nettest] %s  tuyến tiếp tế: mọi căn cứ phe %d từ chối xe tải theo thông báo máy chủ trên cả hai máy (%d trong %d; máy khách/máy chủ: %s)"
+      },
+      {
+        "ordinal": 1524,
+        "key": "[nettest] %s  taken in: the joiner got TAKEN_IN %d of the host's %d, the figure %d as the host paid %d%s",
+        "before": "",
+        "after": "[nettest] %s  tiếp nhận: máy khách nhận TAKEN_IN %d trong %d của máy chủ, số %d như máy chủ trả %d%s"
+      },
+      {
+        "ordinal": 1526,
+        "key": "[nettest] %s  the aircraft on the joiner: %d of %d the host's airframe and stores",
+        "before": "",
+        "after": "[nettest] %s  máy bay trên máy khách: %d trong %d khung máy bay và trang bị của máy chủ"
+      },
+      {
+        "ordinal": 1531,
+        "key": "[nettest] %s  THE ASSAULT PLAYS: DEFAULT ASSAULT picked by the joiner puts its squad back on the plain MOVE (on ATTACK MOVE by the host's word before: %s; MOVE on its own card at once: %s; MOVE by the host's word after: %s)",
+        "before": "",
+        "after": "[nettest] %s  CÁC KIỂU TIẾN CÔNG: chọn ĐỘT KÍCH MẶC ĐỊNH trên máy khách trả tiểu đội về DI CHUYỂN thường (DI CHUYỂN CHIẾN ĐẤU theo máy chủ trước đó: %s; DI CHUYỂN trên thẻ riêng ngay: %s; DI CHUYỂN theo máy chủ sau: %s)"
+      },
+      {
+        "ordinal": 1538,
+        "key": "[nettest] %s  the barrier's band on each machine's route grid: host %d cells, joiner %d",
+        "before": "",
+        "after": "[nettest] %s  dải chướng ngại trên lưới tìm đường mỗi máy: máy chủ %d ô, máy khách %d"
+      },
+      {
+        "ordinal": 1539,
+        "key": "[nettest] %s  the battle on the map, staged: %d rounds fired by %d men and %d blasts set off on the host (its map took %d and %d); the joiner's map %d rounds and %d blasts",
+        "before": "",
+        "after": "[nettest] %s  trận đánh trên bản đồ, tạo mẫu: %d phát bởi %d binh sĩ và %d vụ nổ trên máy chủ (bản đồ nhận %d và %d); bản đồ máy khách %d phát và %d vụ nổ"
+      },
+      {
+        "ordinal": 1540,
+        "key": "[nettest] %s  the battle on the map, the control (--nomapbattle): nothing recorded -- the host %d blasts, %d rounds; the joiner %d, %d",
+        "before": "",
+        "after": "[nettest] %s  trận đánh trên bản đồ, đối chứng (--nomapbattle): không ghi gì -- máy chủ %d vụ nổ, %d phát; máy khách %d, %d"
+      },
+      {
+        "ordinal": 1541,
+        "key": "[nettest] %s  the battle on the map: the joiner's last %d blasts and %d rounds are the host's (%d and %d found in the host's own); the joiner recorded %d blasts and %d rounds (%d of theirs kept off by its fog), the host %d and %d",
+        "before": "",
+        "after": "[nettest] %s  trận đánh trên bản đồ: %d vụ nổ và %d phát cuối của máy khách là của máy chủ (%d và %d tìm thấy trên máy chủ); máy khách ghi %d vụ nổ và %d phát (%d của địch bị sương che), máy chủ %d và %d"
+      },
+      {
+        "ordinal": 1542,
+        "key": "[nettest] %s  THE BLACK HAWK IN FRONTLINES, A JOINER'S ORDER: on the joiner's TRAIN panel %s, ordered through its door %s, taken on the host's war %s at %.0f, %.0f off the paying purse as it landed (3,000 wanted), paid by %s",
+        "before": "",
+        "after": "[nettest] %s  BLACK HAWK TRONG CHIẾN TUYẾN, LỆNH CỦA MÁY KHÁCH: trên bảng HUẤN LUYỆN máy khách %s, đặt lệnh qua cửa %s, được nhận trong chiến dịch máy chủ %s tại %.0f, trừ %.0f ngân sách trả khi hạ cánh (cần 3,000), do %s trả"
+      },
+      {
+        "ordinal": 1543,
+        "key": "[nettest] %s  THE BLACK HAWK IN FRONTLINES: %d Black Hawk cards on the joiner's TRAIN panel (its side may field %d), %d on the host's (%d), the switch %s on the joiner, %s on the host",
+        "before": "",
+        "after": "[nettest] %s  BLACK HAWK TRONG CHIẾN TUYẾN: %d thẻ Black Hawk trên bảng HUẤN LUYỆN của máy khách (phe nó có thể triển khai %d), %d trên bảng máy chủ (%d), công tắc %s trên máy khách, %s trên máy chủ"
+      },
+      {
+        "ordinal": 1546,
+        "key": "[nettest] %s  THE BRIDGE TANK IN FRONTLINES' INFANTRY: a river %s on the joiner, %s on the host; the bridge tank %s (WEST/EAST) on the joiner's book, %s on the host's (%s wanted); %d cards on the joiner's panel (its side %d), %d on the host's (%d)",
+        "before": "",
+        "after": "[nettest] %s  XE TĂNG BẮC CẦU TRONG BỘ BINH CHIẾN TUYẾN: sông %s trên máy khách, %s trên máy chủ; mục xe tăng bắc cầu %s (PHƯƠNG TÂY/PHƯƠNG ĐÔNG) trong danh sách máy khách, %s trên máy chủ (cần %s); %d thẻ trên bảng máy khách (phe nó %d), %d trên máy chủ (%d)"
+      },
+      {
+        "ordinal": 1549,
+        "key": "[nettest] %s  the bunkers the same on the joiner -- raised, shelled to rubble (%d rounds), their health and their boxes' ids: host [%s], joiner [%s]",
+        "before": "",
+        "after": "[nettest] %s  các hầm chiến đấu giống nhau trên máy khách -- dựng, bị phá thành đống đổ nát (%d phát), độ bền và ID các khối: máy chủ [%s], máy khách [%s]"
+      },
+      {
+        "ordinal": 1553,
+        "key": "[nettest] %s  the car a shell burnt out with the joiner in is a wreck on it: car %d (%d wrecks sent in all)",
+        "before": "",
+        "after": "[nettest] %s  xe dân sự bị đạn pháo thiêu cháy khi máy khách đã vào trở thành xác xe trên đó: xe %d (tổng %d xác xe được gửi)"
+      },
+      {
+        "ordinal": 1554,
+        "key": "[nettest] %s  the car the heavy gun wrecked is a wreck on the joiner: car %d",
+        "before": "",
+        "after": "[nettest] %s  ô tô bị súng hạng nặng phá hủy là xác xe trên máy khách: xe %d"
+      },
+      {
+        "ordinal": 1558,
+        "key": "[nettest] %s  THE CREW STAY: side %d's crewmen out of a wreck %.0f s ago kept (%d of %d clear) and on the map: joiner draws %d, host has %d",
+        "before": "",
+        "after": "[nettest] %s  KÍP XE Ở LẠI: kíp xe phe %d ra khỏi xác xe %.0f s trước được giữ (%d trong %d thoát) và trên bản đồ: máy khách vẽ %d, máy chủ có %d"
+      },
+      {
+        "ordinal": 1559,
+        "key": "[nettest] %s  the crew's net: %d section(s) laid by four men ordered onto it, up host %d, joiner %d",
+        "before": "",
+        "after": "[nettest] %s  lưới của kíp: %d đoạn được đặt bởi bốn người được điều tới, máy chủ dựng %d, máy khách %d"
+      },
+      {
+        "ordinal": 1560,
+        "key": "[nettest] %s  the DEPLOY switch: the joiner's OFF %s, the host's team %s, %s; the switch at the end host %s, joiner %s",
+        "before": "",
+        "after": "[nettest] %s  công tắc TRIỂN KHAI: TẮT của máy khách %s, tổ máy chủ %s, %s; công tắc cuối máy chủ %s, máy khách %s"
+      },
+      {
+        "ordinal": 1562,
+        "key": "[nettest] %s  THE DIG PARTY: %d cells staked with nobody sent; the joiner's tag counted %d works (the host's %d), most hands at the face %d (the host's %d, never past %d), %d left (the host's %d), DUG seen %s (the host %s), %d of its %d looks out of step (the host's %d of %d)",
+        "before": "",
+        "after": "[nettest] %s  TỔ ĐÀO: %d ô đánh dấu chưa điều người; nhãn máy khách đếm %d công trình (máy chủ %d), tối đa %d người ở mặt thi công (máy chủ %d, không quá %d), còn %d (máy chủ %d), thấy ĐÃ ĐÀO %s (máy chủ %s), %d trong %d lần quan sát lệch nhịp (máy chủ %d trong %d)"
+      },
+      {
+        "ordinal": 1567,
+        "key": "[nettest] %s  the drill's props on the joiner: %d men with the box and the magazine built (the host's trucks set down %d)",
+        "before": "",
+        "after": "[nettest] %s  đạo cụ hoạt ảnh trên máy khách: %d binh sĩ có hòm và hộp tiếp đạn được dựng (xe tải máy chủ đặt %d)"
+      },
+      {
+        "ordinal": 1570,
+        "key": "[nettest] %s  the flung pieces: the joiner found what the host found to throw on %d of %d bursts (the staged ones %d of %d, the match's own %d of %d)%s",
+        "before": "",
+        "after": "[nettest] %s  các mảnh văng: máy khách tìm được thứ máy chủ tìm để văng trong %d của %d vụ nổ (mẫu %d trong %d, riêng trận %d trong %d)%s"
+      },
+      {
+        "ordinal": 1572,
+        "key": "[nettest] %s  the flung pieces: the match's other bursts thrown the host's way on %d of %d (%d big pieces in all)%s",
+        "before": "",
+        "after": "[nettest] %s  các mảnh văng: những vụ nổ khác của trận văng theo cách máy chủ ở %d trong %d (%d mảnh lớn tổng cộng)%s"
+      },
+      {
+        "ordinal": 1586,
+        "key": "[nettest] %s  the host's man kicked a door open and the joiner played his kick: %d landed, %d seen there",
+        "before": "",
+        "after": "[nettest] %s  binh sĩ máy chủ đá cửa mở và máy khách phát hoạt ảnh đá: %d trúng, %d được thấy tại đó"
+      },
+      {
+        "ordinal": 1593,
+        "key": "[nettest] %s  the hull card: %d hulls on both screens, crews %d, rounds %d, re-arm and tallies %d alike; %d named, %d re-arming on the host; %d HULL messages applied%s",
+        "before": "",
+        "after": "[nettest] %s  thẻ xe: %d xe trên hai màn hình, kíp %d, đạn %d, tiếp đạn và số liệu %d giống nhau; %d được nêu, %d đang tiếp đạn trên máy chủ; áp dụng %d thông điệp HULL%s"
+      },
+      {
+        "ordinal": 1594,
+        "key": "[nettest] %s  the hulls the cars' boxes are, standing and gone, are the host's on the joiner (%d gone)",
+        "before": "",
+        "after": "[nettest] %s  thân xe tạo các khối ô tô, còn đứng hoặc đã mất, trên máy khách giống máy chủ (%d đã mất)"
+      },
+      {
+        "ordinal": 1596,
+        "key": "[nettest] %s  the jeep drawn as the host's: kind %d there, %d on the host",
+        "before": "",
+        "after": "[nettest] %s  xe jeep được vẽ giống máy chủ: loại %d tại đó, %d trên máy chủ"
+      },
+      {
+        "ordinal": 1600,
+        "key": "[nettest] %s  the joiner drew the host's men on the trench crouch set: %d of %d (%.0f%%)",
+        "before": "",
+        "after": "[nettest] %s  máy khách vẽ binh sĩ máy chủ với bộ tư thế khom trong hào: %d trong %d (%.0f%%)"
+      },
+      {
+        "ordinal": 1601,
+        "key": "[nettest] %s  the joiner drew the host's men on the trench stand-and-shoot take: %d of %d (%.0f%%)",
+        "before": "",
+        "after": "[nettest] %s  máy khách vẽ binh sĩ máy chủ với hoạt ảnh đứng bắn trong hào: %d trong %d (%.0f%%)"
+      },
+      {
+        "ordinal": 1610,
+        "key": "[nettest] %s  the joiner's bunker faces the side its drag picked (front . drag %.2f)",
+        "before": "",
+        "after": "[nettest] %s  hầm chiến đấu của máy khách hướng về phía đã chọn bằng kéo chuột (mặt trước . hướng kéo %.2f)"
+      },
+      {
+        "ordinal": 1617,
+        "key": "[nettest] %s  the joiner's mist took every wound it drew: %d of %d (%d drawn on its screen, %d as the baked burst)%s",
+        "before": "",
+        "after": "[nettest] %s  hiệu ứng sương máu máy khách nhận mọi vết thương được vẽ: %d trong %d (%d vẽ trên màn hình, %d bằng hiệu ứng nổ có sẵn)%s"
+      },
+      {
+        "ordinal": 1618,
+        "key": "[nettest] %s  the joiner's NETTING click on its pit's torn net: click sent %s, the net back up on the host %s, charged %.1f of %.0f, pitnets host %s joiner %s",
+        "before": "",
+        "after": "[nettest] %s  nhấp LƯỚI trên lưới rách ở hố của máy khách: gửi nhấp %s, dựng lại lưới trên máy chủ %s, tính %.1f trong %.0f, pitnets máy chủ %s máy khách %s"
+      },
+      {
+        "ordinal": 1619,
+        "key": "[nettest] %s  the joiner's own bridge tank: its ghost said \"%s\", and its right-click laid the bridge on the host (%d laid)",
+        "before": "",
+        "after": "[nettest] %s  xe tăng bắc cầu của máy khách: hình xem trước ghi \"%s\", nhấp phải đã đặt cầu trên máy chủ (%d đã đặt)"
+      },
+      {
+        "ordinal": 1636,
+        "key": "[nettest] %s  the pane a round broke and the window a grenade broke with the joiner in are broken on it: %d broken on both",
+        "before": "",
+        "after": "[nettest] %s  ô kính bị đạn phá và cửa sổ bị lựu đạn làm vỡ khi máy khách đã vào cũng vỡ trên máy khách: %d bị vỡ trên cả hai"
+      },
+      {
+        "ordinal": 1637,
+        "key": "[nettest] %s  the pane a round broke before the joiner was in is broken on it",
+        "before": "",
+        "after": "[nettest] %s  ô kính bị đạn phá trước khi máy khách vào cũng vỡ trên đó"
+      },
+      {
+        "ordinal": 1638,
+        "key": "[nettest] %s  the pieces a shell took before the joiner was in are down on it: %d taken then",
+        "before": "",
+        "after": "[nettest] %s  các mảnh bị đạn phá trước khi máy khách vào cũng sập trên đó: %d bị phá lúc đó"
+      },
+      {
+        "ordinal": 1639,
+        "key": "[nettest] %s  the pieces down and the glass broken on the joiner are the host's: %d down and %d windows there, %d and %d here (%d words sent)",
+        "before": "",
+        "after": "[nettest] %s  mảnh sập và kính vỡ trên máy khách giống máy chủ: %d sập và %d cửa sổ tại đó, %d và %d tại đây (%d thông điệp được gửi)"
+      },
+      {
+        "ordinal": 1641,
+        "key": "[nettest] %s  the pool and the drag staged in a house drawn on the joiner's floor: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  vũng máu và vệt kéo được tạo mẫu trong nhà, vẽ trên sàn máy khách: %d trong %d"
+      },
+      {
+        "ordinal": 1642,
+        "key": "[nettest] %s  the posts' sandbag blocks are the host's: the joiner %d up and %d blown, the host %d and %d",
+        "before": "",
+        "after": "[nettest] %s  các khối bao cát của chốt giống máy chủ: máy khách %d còn và %d bị phá, máy chủ %d và %d"
+      },
+      {
+        "ordinal": 1645,
+        "key": "[nettest] %s  THE RADAR TRUCK OUT OF FRONTLINES: %d radar cards on the joiner's TRAIN panel, %d on the host's (%d wanted: %s)",
+        "before": "",
+        "after": "[nettest] %s  XE RADAR NGOÀI CHIẾN TUYẾN: %d thẻ radar trên bảng HUẤN LUYỆN của máy khách, %d trên máy chủ (cần %d: %s)"
+      },
+      {
+        "ordinal": 1649,
+        "key": "[nettest] %s  the real explosions: the joiner heard %d blasts, %d whistles, %d reports, %d mortar bombs told from grenades; the host %d, %d, %d, %d%s",
+        "before": "",
+        "after": "[nettest] %s  âm thanh nổ thực tế: máy khách nghe %d tiếng nổ, %d tiếng rít, %d tiếng động, phân biệt đạn cối với lựu đạn %d; máy chủ %d, %d, %d, %d%s"
+      },
+      {
+        "ordinal": 1654,
+        "key": "[nettest] %s  THE ROOM'S OWN REPORT: on the joiner's screen, zoomed in on the building it cut, each staged man's round is heard as its room -- the storey cut to in the room's own take, a storey off through the wall, further off the field's (%d as they should be: %s); one real round on the cut storey started %d of the room's voices and %d of the field's%s",
+        "before": "",
+        "after": "[nettest] %s  ÂM THANH RIÊNG CỦA PHÒNG: trên màn hình máy khách phóng to tòa nhà đang cắt, tiếng phát của từng binh sĩ mẫu được nghe theo phòng -- tầng đang cắt dùng âm phòng, khác tầng nghe qua tường, xa hơn dùng âm ngoài trời (%d đúng như dự kiến: %s); một phát thật trên tầng đang cắt phát %d âm trong phòng và %d âm ngoài trời%s"
+      },
+      {
+        "ordinal": 1655,
+        "key": "[nettest] %s  the ropes drawn on the joiner: %d ticks, out on the host %d",
+        "before": "",
+        "after": "[nettest] %s  dây vẽ trên máy khách: %d nhịp, thả trên máy chủ %d"
+      },
+      {
+        "ordinal": 1656,
+        "key": "[nettest] %s  the round that drops a man is the pink mist on the joiner too: the host sent %d such and %d dust hits, the joiner took %d and %d (its screen drew %d pink mists and %d dust hits, %d by chance)%s",
+        "before": "",
+        "after": "[nettest] %s  phát đạn làm binh sĩ gục cũng tạo sương máu hồng trên máy khách: máy chủ gửi %d trường hợp đó và %d vệt bụi, máy khách nhận %d và %d (màn hình vẽ %d sương máu hồng và %d vệt bụi, %d ngẫu nhiên)%s"
+      },
+      {
+        "ordinal": 1661,
+        "key": "[nettest] %s  the screen's three smokes: three takes %s on the host, %s on the joiner",
+        "before": "",
+        "after": "[nettest] %s  ba màn khói: ba hoạt ảnh %s trên máy chủ, %s trên máy khách"
+      },
+      {
+        "ordinal": 1666,
+        "key": "[nettest] %s  the shells before and after the joiner came in took the same pieces on both: %d",
+        "before": "",
+        "after": "[nettest] %s  đạn pháo trước và sau khi máy khách vào phá cùng những mảnh trên cả hai: %d"
+      },
+      {
+        "ordinal": 1667,
+        "key": "[nettest] %s  the smoke in its room: the joiner judged the host's rooms, ways out, houses kept clear and size (%d of %d)%s",
+        "before": "",
+        "after": "[nettest] %s  khói trong phòng: máy khách nhận đúng phòng, lối ra, nhà không bị khói và kích thước trên máy chủ (%d trong %d)%s"
+      },
+      {
+        "ordinal": 1668,
+        "key": "[nettest] %s  the stack, the tank and the fence panel the host's shells took are down on the joiner: %d things down on both",
+        "before": "",
+        "after": "[nettest] %s  chồng vật thể, xe tăng và tấm hàng rào bị đạn pháo máy chủ phá cũng đổ trên máy khách: %d vật thể đổ trên cả hai"
+      },
+      {
+        "ordinal": 1669,
+        "key": "[nettest] %s  the staged pool and drag on the joiner as laid (sources, run, metres along): %d of %d",
+        "before": "",
+        "after": "[nettest] %s  vũng máu và vệt kéo mẫu trên máy khách đúng như đặt (nguồn, tuyến, số mét dọc tuyến): %d trong %d"
+      },
+      {
+        "ordinal": 1670,
+        "key": "[nettest] %s  the staged wall's and floor's marks on the joiner as laid: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  dấu mẫu trên tường và sàn máy khách đúng như đặt: %d trong %d"
+      },
+      {
+        "ordinal": 1674,
+        "key": "[nettest] %s  THE TUNNEL BARRACKS on the joiner: the room at (%d, %d) through side %d (the host's %s side %d), drawn %s, its kit %s",
+        "before": "",
+        "after": "[nettest] %s  DOANH TRẠI TRONG HẦM trên máy khách: phòng tại (%d, %d) qua phe %d (máy chủ %s phe %d), đã vẽ %s, bộ trang bị %s"
+      },
+      {
+        "ordinal": 1675,
+        "key": "[nettest] %s  THE TUNNEL BARRACKS placed by the joiner through its command layer, through the wall it was dragged to (%s)",
+        "before": "",
+        "after": "[nettest] %s  DOANH TRẠI TRONG HẦM đặt bởi máy khách qua lớp điều khiển, xuyên qua tường đã kéo tới (%s)"
+      },
+      {
+        "ordinal": 1676,
+        "key": "[nettest] %s  THE TUNNEL BARRACKS wrecked on the host is gone on the joiner (%d rooms seen, %d standing; wrecked %s)",
+        "before": "",
+        "after": "[nettest] %s  DOANH TRẠI TRONG HẦM bị phá trên máy chủ đã biến mất trên máy khách (%d phòng thấy, %d còn đứng; bị phá %s)"
+      },
+      {
+        "ordinal": 1677,
+        "key": "[nettest] %s  THE TUNNEL BARRACKS' book and clock on the joiner: %d on it, the front %d, %.0f%% (the host's %d, %d, %.0f%%)",
+        "before": "",
+        "after": "[nettest] %s  danh sách và đồng hồ DOANH TRẠI TRONG HẦM trên máy khách: %d trong danh sách, đầu hàng chờ %d, %.0f%% (máy chủ %d, %d, %.0f%%)"
+      },
+      {
+        "ordinal": 1678,
+        "key": "[nettest] %s  THE TUNNEL BARRACKS: the joiner's buy and rally on the host's room (joiner acted %d; the host's book reached %d, its rally %s, sent %s)",
+        "before": "",
+        "after": "[nettest] %s  DOANH TRẠI TRONG HẦM: mua và đặt điểm tập kết của máy khách trên phòng máy chủ (máy khách thao tác %d; danh sách máy chủ đạt %d, điểm tập kết %s, gửi %s)"
+      },
+      {
+        "ordinal": 1681,
+        "key": "[nettest] %s  the war table's trenches: %d staged (stroke %s), the last dug mid-war; on the joiner %d dug sections (the host's %d once the last was in), its marks %d from %d at its first report",
+        "before": "",
+        "after": "[nettest] %s  hào trên bàn chiến dịch: %d mẫu (nét %s), hào cuối đào giữa chiến dịch; trên máy khách %d đoạn đã đào (máy chủ %d khi đoạn cuối hoàn tất), dấu %d từ %d ở báo cáo đầu"
+      },
+      {
+        "ordinal": 1682,
+        "key": "[nettest] %s  the war table's trenches: the joiner draws what the host draws -- the joiner's %s %s; the host's at the end %d marks, %d corners, sum %d",
+        "before": "",
+        "after": "[nettest] %s  hào trên bàn chiến dịch: máy khách vẽ những gì máy chủ vẽ -- máy khách %s %s; máy chủ khi kết thúc %d dấu, %d góc, tổng %d"
+      },
+      {
+        "ordinal": 1756,
+        "key": "[nettest] child: a rifle squad bought at the tunnel barracks at %s",
+        "before": "[nettest] child: mua tiểu đội súng trường ở doanh trại ngầm tại %s",
+        "after": "[nettest] child: mua tiểu đội súng trường ở doanh trại trong hầm tại %s"
+      },
+      {
+        "ordinal": 1837,
+        "key": "[nettest] child: no tunnel barracks of its own placed: %s",
+        "before": "[nettest] child: không đặt được doanh trại ngầm riêng: %s",
+        "after": "[nettest] child: không đặt được doanh trại trong hầm riêng: %s"
+      },
+      {
+        "ordinal": 1879,
+        "key": "[nettest] child: the tunnel barracks' rally set on the deck at %v",
+        "before": "[nettest] child: đặt điểm tập kết doanh trại ngầm trên mặt đất tại %v",
+        "after": "[nettest] child: đặt điểm tập kết doanh trại trong hầm trên mặt đất tại %v"
+      },
+      {
+        "ordinal": 1988,
+        "key": "[nettest] FAIL  THE TUNNEL BARRACKS: nothing staged (%s)",
+        "before": "[nettest] FAIL  DOANH TRẠI NGẦM: không tạo mẫu gì (%s)",
+        "after": "[nettest] FAIL  DOANH TRẠI TRONG HẦM: không tạo mẫu gì (%s)"
+      },
+      {
+        "ordinal": 2664,
+        "key": "[nettest] SKIP  THE TUNNEL BARRACKS: %s",
+        "before": "[nettest] SKIP  DOANH TRẠI NGẦM: %s",
+        "after": "[nettest] SKIP  DOANH TRẠI TRONG HẦM: %s"
+      },
+      {
+        "ordinal": 2665,
+        "key": "[nettest] SKIP  THE TUNNEL BARRACKS: --notunnelbarracks",
+        "before": "[nettest] SKIP  DOANH TRẠI NGẦM: --notunnelbarracks",
+        "after": "[nettest] SKIP  DOANH TRẠI TRONG HẦM: --notunnelbarracks"
+      },
+      {
+        "ordinal": 2666,
+        "key": "[nettest] SKIP  THE TUNNEL BARRACKS: staged only under --tunneltest",
+        "before": "[nettest] SKIP  DOANH TRẠI NGẦM: chỉ tạo mẫu với --tunneltest",
+        "after": "[nettest] SKIP  DOANH TRẠI TRONG HẦM: chỉ tạo mẫu với --tunneltest"
+      }
+    ],
+    "v0.1.275/06_PatchNotes.json": [
+      {
+        "ordinal": 56,
+        "key": "- As the REBELS, you can now click a tunnel barracks in the tunnel view to select it, so you choose where a squad is trained.",
+        "before": "- Khi chơi phe NỔI DẬY, nay có thể nhấp vào doanh trại ngầm trong chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội.",
+        "after": "- Khi chơi phe NỔI DẬY, nay có thể nhấp vào doanh trại trong hầm trong chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội."
+      },
+      {
+        "ordinal": 250,
+        "key": "v0.1.277\n2026-12-26\n\n- This update is all about fixes. Most of them come straight from your reports. Thank you for sending them!\n\nNew\n- You can now zoom with the + and - keys.\n- As the REBELS, you can now click a tunnel barracks in the tunnel view to select it, so you choose where a squad is trained.\n- Point at a teammate's base or building to see whose it is.\n- A bug report now has room for 1,500 characters of your own words.\n- A bug report now also tells me what you had selected, how good your connection was and whether your game is modded.\n\nSaves\n- Fixed a save that never finished in long matches and froze the battle.\n- If a save ever gets stuck again, it now stops by itself after a few minutes and your battle goes on.\n- Soldiers get into vehicles and helicopters again after you load a save.\n- CARRY ON in FRONTLINES now keeps the concrete walls, helipads, medic tents, bunkers and outposts you built.\n- Soldiers no longer turn into outlines after you load a save.\n- The dug earth around your trenches is there again after you load a save.\n- Your Ctrl+number groups are now saved with the game.\n\nSoldiers\n- Soldiers now find their way out of houses with a walled yard. They no longer turn back at the gate again and again.\n- Soldiers who are shut in a yard with no way out now climb over its wall.\n- Soldiers and diggers no longer wall themselves in when they build a ring of concrete walls.\n- Soldiers from a new barracks now come out where they can walk away, even between houses and walls.\n- On desert maps, barrels and crates in a yard no longer block the door of a house and trap your soldiers inside.\n- Squads now walk around a mountain. They no longer stop at its foot.\n- Soldiers you drop by rope over a mountain now come down on open ground beside it.\n- The crew of a crashed helicopter no longer ends up inside a mountain or in a lake.\n- You can now click soldiers on their heads and arms too.\n- A squad you send at an enemy now keeps closing in when it comes under fire. It no longer lies down too far away to shoot back.\n- Soldiers no longer run at a target that is already destroyed, and a recon team stays where it is while its drone flies.\n- Soldiers now dig a trench forward from inside it when the enemy is near. They no longer climb out into the fire.\n- Soldiers in a tunnel no longer dig at a trench above their heads. They go up through the hatch first.\n- A click right beside a trench now sends your squad into it, and several squads share the trench.\n- Right click a planned tunnel to have your soldiers dig it. This now also works on one that was left half done.\n- When you cancel a hatch, the tunnel planned from it now goes too, and you get its supply back.\n- Soldiers you send into a tunnel now take the nearest hatch. They no longer attack across the open ground above it.\n- When the enemy shoots at the supply runners of an outpost, the runners now carry their crates bent down below the edge of the trench.\n- When you click a house again, the soldiers who already stand at its windows now stay there.\n- A soldier wounded inside a house is now treated there. Nobody drags him out into the open anymore.\n- Wounded soldiers now crawl to cover and lie on the stretcher when medics carry them. They no longer slide over the ground.\n- Hold right click on a damaged vehicle to repair it. Your engineers no longer climb in when you do that.\n- Engineers no longer run after a damaged supply truck and ignore your orders.\n- Right click your own damaged forward base to put soldiers into it. Hold right click to repair it.\n- A squad that falls back because its morale broke now says so.\n- ATGM teams now fire on their own at targets they can see.\n- ATGM teams can now pick up missiles at a base while a tank is waiting there for its ammo.\n- A new ATGM gunner now pairs up with the soldier who came with him, so the two can set up their launcher.\n- Mortar teams no longer wait at a base whose ammo is already meant for somebody else.\n- Sniper teams now walk to the rally point of their barracks.\n- In matches with 3 or more sides, bases and ammo trucks now resupply the soldiers of every side.\n- The medic of an outpost no longer runs around in circles.\n- A sniper on a roof now sees the real view through his scope. The building below him stays whole.\n- Orders to very large groups are now spread over several frames, so the click itself no longer makes the game stutter.\n- Having hundreds of soldiers selected now costs far less FPS.\n\nVehicles\n- A vehicle you send to a spot right beside it now parks there. It no longer drives in circles.\n- Vehicles no longer drive into a river when its bridge is broken.\n- Diggers can now cross a bridge that a bridge tank has laid.\n- Your supply trucks now use a bridge that your own bridge tank has laid when it makes their way shorter or safer.\n- Rocket launchers now fire at targets close to them. They no longer say A WALL IN THE WAY on open ground.\n- The gunner on the roof of a MAXXPRO or a KOZAK is now back at his gun a few seconds after the enemy stops shooting at him.\n- Soldiers with rocket launchers who ride on a vehicle now also fire at supply trucks when there is nothing more dangerous around.\n- An IFV that shells a spot now reloads and uses up its ammo.\n- SHELL now tells you when a spot is out of range. An APC or IFV with such an order now still shoots at the enemies around it.\n- An ammo truck you send to one of your bases now fills up there.\n- A vehicle that waits at a base without enough ammo now takes it from an ammo truck beside it.\n- A tank that leaves its tank trench to get ammo now drives back into it.\n- A tank in its tank trench can now be repaired and get a new driver.\n- When the driver dies, a soldier who rides inside now takes over.\n- A vehicle you send away no longer waits for soldiers who are still far from it.\n- Soldiers no longer turn invisible after they get out of a vehicle or survive a helicopter crash.\n- A helicopter that only carries soldiers now says so.\n- A digger no longer comes out of its factory into a walled yard that it cannot leave.\n- A digger no longer picks work that it cannot drive to.\n- Planes no longer stutter as they fly across the map.\n\nBuilding and supply\n- An outpost, bunker or machine gun you place with a quick click now faces the enemy.\n- A bunker you place on a trench now faces the same way as the trench.\n- When an outpost cannot be built at a spot, the game now tells you. It no longer shows green and then does nothing.\n- An outpost now always faces the way its blueprint shows.\n- The trench between an outpost and its base can no longer be erased by accident.\n- There is now room for buildings around a forward base inside a long house.\n- A digger you send to lay mines, dig a tunnel or repair something now tells you that this is a job for soldiers.\n- When you cancel a helipad, its circle and its H now disappear from the ground.\n- On maps with a river, supply trucks no longer take a long way around past another base.\n- On maps with a river, your new base now connects to your own supply route and not to a teammate's.\n- The name and the capture timer of a town now stand over the flag you have to hold.\n- In SKIRMISH, a beaten enemy now builds up again if it can and gives up if it cannot. A match no longer goes on with nobody left to fight.\n\nDEFEND and FRONTLINES\n- Fixed the first diggers of FRONTLINES and the first squads of DEFEND being placed in a lake or inside a mountain.\n- Your first base in DEFEND no longer stands in a river or on a bridge.\n- A base you take down in FRONTLINES or DEFEND no longer comes back.\n- In DEFEND, the bar now shows the wave that is attacking you, and that wave now brings its aircraft too.\n- In DEFEND, a wave no longer stops and stands still at the edge of the map.\n- In DEFEND, you can no longer build on the attackers' ground, where your soldiers are not allowed to go.\n- In DEFEND, the FOB setting FAR now puts your forward base in front of your own HQ.\n- When your soldiers reach the enemy's main base in FRONTLINES, the game now tells you what is missing to take it.\n- The defeat screen no longer says that the enemy's HQ has fallen when it was yours.\n\nOnline and teammates\n- If you lose the connection and come back right away, you now get your own units back.\n- If you come back into a long match, the map is no longer empty.\n- In very large online matches, players who joined should see less delay.\n- In FRONTLINES and DEFEND, an ammo truck now belongs to the player who bought it.\n- An air strike, jet or bomb you buy is now yours alone. An AI teammate no longer uses it.\n- An AI teammate no longer puts its own ambulance at your medic tent.\n- Against the REBELS, your vehicles and your soldiers now wear the same color.\n- The map now colors the ground of every side in matches with 3 or more sides.\n\nScreen and menus\n- Fixed the build menu that kept flickering between two pages so that nothing could be bought.\n- Fixed explosions, smoke grenades, fires and rocket trails that were not shown when the game runs on OPENGL.\n- Fixed the missing red squares around enemy FPV drones.\n- With FOG OF WAR on, you can again see the enemies your vehicles are firing at.\n- Desert markets should no longer flash white when you zoom out.\n- Zooming while the game is paused no longer costs a lot of FPS or leaves units invisible.\n- You can now switch between the floors of a house while the game is paused.\n- The number of the floor you are looking at now has a gold frame.\n- The timer for the next supply truck now stops while the game is paused.\n- When you hide the unit markers with F4, the game now tells you how to get them back.\n- An air strike or a trench you were about to place no longer follows the mouse after the match has ended.\n- The trench bar no longer covers the START bar in SANDBOX.\n- Alerts no longer appear underneath the open PERFORMANCE LAB.\n- The subtitles of the tutorial are now in Chinese when you play in Chinese.\n",
+        "before": "v0.1.277\n2026-12-26\n\n- Bản cập nhật này tập trung sửa lỗi. Hầu hết lỗi được ghi nhận trực tiếp từ báo cáo của các bạn. Cảm ơn các bạn đã gửi báo cáo!\n\nTính năng mới\n- Nay có thể thu phóng bằng phím + và -.\n- Khi chơi phe NỔI DẬY, nay có thể nhấp vào doanh trại ngầm trong chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội.\n- Trỏ chuột vào căn cứ hoặc công trình đồng đội để biết chủ sở hữu.\n- Báo cáo lỗi nay cho phép nhập mô tả tối đa 1.500 ký tự.\n- Báo cáo lỗi nay cho biết bạn đã chọn gì, chất lượng kết nối và game có cài mod hay không.\n\nLưu trò chơi\n- Sửa lỗi lưu không bao giờ hoàn tất trong trận dài và làm treo trận.\n- Nếu quá trình lưu lại bị kẹt, nay nó tự dừng sau vài phút và trận đấu tiếp tục.\n- Binh sĩ lại có thể lên phương tiện và trực thăng sau khi tải bản lưu.\n- TIẾP TỤC trong CHIẾN TUYẾN nay giữ lại tường bê tông, bãi đáp trực thăng, lều quân y, lô cốt và tiền đồn đã xây.\n- Binh sĩ không còn biến thành hình viền sau khi tải bản lưu.\n- Đất đào quanh chiến hào xuất hiện trở lại sau khi tải bản lưu.\n- Các nhóm Ctrl+số nay được lưu cùng trò chơi.\n\nBinh sĩ\n- Binh sĩ nay tìm được lối ra khỏi nhà có sân tường bao, không còn liên tục quay lại trước cổng.\n- Binh sĩ bị kẹt trong sân không có lối ra nay trèo qua tường.\n- Binh sĩ và máy xúc không còn tự nhốt mình khi xây tường bê tông thành vòng kín.\n- Binh sĩ từ doanh trại mới nay xuất phát ở nơi có lối đi, kể cả giữa nhà và tường.\n- Trên bản đồ sa mạc, thùng phuy và hòm trong sân không còn chặn cửa nhà, khiến binh sĩ kẹt bên trong.\n- Tiểu đội nay đi vòng qua núi, không còn dừng ở chân núi.\n- Binh sĩ được thả dây từ trên núi nay hạ xuống đất trống bên cạnh núi.\n- Kíp trực thăng bị rơi không còn xuất hiện trong núi hoặc hồ.\n- Nay có thể nhấp cả đầu và tay binh sĩ.\n- Tiểu đội được điều đến địch nay tiếp tục tiến gần khi bị bắn; không còn nằm xuống ở quá xa để đáp trả.\n- Binh sĩ không còn chạy về phía mục tiêu đã bị tiêu diệt; tổ trinh sát giữ nguyên vị trí trong lúc UAV bay.\n- Trong game, binh sĩ nay đào tiếp chiến hào từ bên trong hào khi địch ở gần, không còn trèo lên vùng đang bị bắn.\n- Binh sĩ trong đường hầm không còn đào chiến hào ngay phía trên đầu; họ lên qua cửa hầm trước.\n- Nhấp ngay cạnh chiến hào nay điều tiểu đội vào hào; nhiều tiểu đội có thể dùng chung chiến hào.\n- Nhấp chuột phải vào đường hầm đã lên kế hoạch để binh sĩ đào; nay cũng hoạt động với đường hầm đang đào dở.\n- Khi hủy cửa hầm, đường hầm được lên kế hoạch từ đó cũng bị hủy và điểm tiếp tế được hoàn lại.\n- Binh sĩ được điều vào đường hầm nay tìm cửa hầm gần nhất, không còn tấn công qua đất trống phía trên.\n- Khi địch bắn vào binh sĩ vận chuyển tiếp tế của tiền đồn, trong game họ nay cúi người mang hòm dưới mép chiến hào.\n- Khi nhấp vào ngôi nhà lần nữa, binh sĩ đã đứng ở cửa sổ nay giữ nguyên vị trí.\n- Binh sĩ bị thương trong nhà nay được điều trị tại đó, không còn bị kéo ra nơi trống trải.\n- Thương binh nay bò tới chỗ nấp, nằm trên cáng khi nhân viên quân y vận chuyển, không còn trượt trên mặt đất.\n- Giữ chuột phải trên phương tiện hư hỏng để sửa chữa. Công binh không còn trèo lên phương tiện khi bạn làm vậy.\n- Công binh không còn chạy theo xe tiếp tế hư hỏng mà phớt lờ mệnh lệnh của bạn.\n- Nhấp chuột phải căn cứ tiền phương hư hỏng của bạn để đưa binh sĩ vào; giữ chuột phải để sửa chữa.\n- Tiểu đội rút lui do mất sĩ khí nay hiển thị lý do.\n- Tổ tên lửa chống tăng có điều khiển nay tự bắn vào mục tiêu nhìn thấy trong game.\n- Tổ tên lửa chống tăng có điều khiển nay nhận tên lửa tại căn cứ ngay cả khi xe tăng đang chờ tiếp đạn tại đó.\n- Xạ thủ tên lửa chống tăng mới nay ghép với binh sĩ đi cùng để hai người có thể triển khai ống phóng trong game.\n- Khẩu đội súng cối không còn chờ tại căn cứ có đạn đã được dành cho đơn vị khác.\n- Tổ bắn tỉa nay đi tới điểm tập kết của doanh trại.\n- Trong trận có từ 3 phe trở lên, căn cứ và xe chở đạn nay tiếp đạn cho binh sĩ của mọi phe.\n- Nhân viên quân y của tiền đồn không còn chạy vòng tròn.\n- Lính bắn tỉa trên mái nhà nay thấy hình ảnh thực qua ống ngắm; công trình bên dưới vẫn nguyên vẹn.\n- Lệnh cho nhóm rất lớn nay được phân bổ qua nhiều khung hình, nên thao tác nhấp không còn làm game giật.\n- Việc chọn hàng trăm binh sĩ nay ít ảnh hưởng đến FPS hơn nhiều.\n\nPhương tiện\n- Phương tiện được điều tới vị trí ngay bên cạnh nay đỗ tại đó, không còn chạy vòng tròn.\n- Phương tiện không còn lao xuống sông khi cầu bị phá hủy.\n- Máy xúc nay đi qua được cầu do xe tăng bắc cầu đặt.\n- Xe tiếp tế của bạn nay đi qua cầu do xe tăng bắc cầu của bạn đặt khi tuyến đường ngắn hơn hoặc an toàn hơn.\n- Trong game, giàn phóng rốc-két nay bắn được mục tiêu gần. Chúng không còn báo CÓ TƯỜNG CHẮN trên đất trống.\n- Xạ thủ trên nóc MAXXPRO hoặc KOZAK nay trở lại vị trí súng vài giây sau khi địch ngừng bắn vào anh ta.\n- Binh sĩ mang ống phóng rốc-két đang ngồi trên phương tiện nay cũng bắn xe tiếp tế nếu không có đối tượng nguy hiểm hơn xung quanh trong game.\n- Xe chiến đấu bộ binh pháo kích một điểm nay nạp đạn và tiêu hao đạn dược.\n- PHÁO KÍCH nay báo khi một điểm nằm ngoài tầm bắn. Xe bọc thép chở quân hoặc xe chiến đấu bộ binh nhận lệnh đó vẫn bắn địch xung quanh.\n- Xe chở đạn được điều về một căn cứ của bạn nay sẽ nạp đầy tại đó.\n- Phương tiện đang chờ ở căn cứ thiếu đạn nay nhận đạn từ xe chở đạn bên cạnh.\n- Xe tăng rời hào để tiếp đạn nay quay lại hào.\n- Xe tăng trong hào xe tăng nay có thể được sửa chữa và bổ sung lái xe mới.\n- Khi lái xe tử trận, một binh sĩ ngồi bên trong nay tiếp quản.\n- Phương tiện được lệnh rời đi không còn chờ binh sĩ ở quá xa.\n- Binh sĩ không còn tàng hình sau khi xuống phương tiện hoặc sống sót sau khi trực thăng rơi.\n- Trực thăng chỉ chở binh sĩ nay được ghi rõ chức năng này.\n- Máy xúc không còn xuất phát khỏi nhà máy vào sân có tường bao mà không thể thoát ra.\n- Máy xúc không còn nhận công việc ở nơi không thể lái tới.\n- Máy bay không còn giật khi bay qua bản đồ.\n\nXây dựng và tiếp tế\n- Tiền đồn, lô cốt hoặc súng máy đặt bằng thao tác nhấp nhanh nay hướng về địch.\n- Lô cốt đặt trên chiến hào nay hướng cùng chiều với hào.\n- Khi không thể xây tiền đồn tại một vị trí, game nay thông báo thay vì hiện màu xanh rồi không làm gì.\n- Tiền đồn nay luôn quay đúng hướng bản thiết kế.\n- Chiến hào nối tiền đồn với căn cứ không còn bị xóa nhầm.\n- Nay có chỗ xây công trình quanh căn cứ tiền phương nằm trong một ngôi nhà dài.\n- Khi bạn điều máy xúc đi rải mìn, đào đường hầm hoặc sửa chữa, game sẽ báo đó là công việc của binh sĩ.\n- Khi hủy bãi đáp trực thăng, vòng tròn và chữ H biến mất khỏi mặt đất.\n- Trên bản đồ có sông, xe tiếp tế không còn đi vòng xa qua căn cứ khác.\n- Trên bản đồ có sông, căn cứ mới của bạn nay kết nối với tuyến tiếp tế của bạn thay vì đồng đội.\n- Tên thị trấn và bộ đếm thời gian chiếm giữ nay hiển thị trên lá cờ cần giữ.\n- Trong GIAO TRANH, địch bị đánh bại nay tái lập lực lượng nếu có thể và bỏ cuộc nếu không. Trận không còn kéo dài khi chẳng còn ai để giao chiến.\n\nPHÒNG THỦ và CHIẾN TUYẾN\n- Sửa lỗi máy xúc đầu tiên của CHIẾN TUYẾN và tiểu đội đầu tiên của PHÒNG THỦ xuất hiện trong hồ hoặc bên trong núi.\n- Căn cứ đầu tiên của bạn trong PHÒNG THỦ không còn nằm trong sông hoặc trên cầu.\n- Căn cứ bị tháo dỡ trong CHIẾN TUYẾN hoặc PHÒNG THỦ không còn xuất hiện trở lại.\n- Trong PHÒNG THỦ, thanh hiển thị đợt đang tấn công bạn, và đợt đó nay cũng có máy bay.\n- Trong PHÒNG THỦ, đợt tấn công không còn dừng đứng yên ở mép bản đồ.\n- Trong PHÒNG THỦ, không còn xây trên địa bàn của bên tấn công, nơi binh sĩ bạn không được phép đi vào.\n- Trong PHÒNG THỦ, thiết lập căn cứ tiền phương XA nay đặt căn cứ trước sở chỉ huy của bạn.\n- Khi binh sĩ của bạn tới căn cứ chính của địch trong CHIẾN TUYẾN, game nay cho biết điều kiện còn thiếu để chiếm.\n- Màn hình thất bại không còn báo sở chỉ huy địch thất thủ khi thực ra sở chỉ huy của bạn bị mất.\n\nTrực tuyến và đồng đội\n- Nếu mất kết nối rồi vào lại ngay, nay bạn nhận lại các đơn vị của mình.\n- Khi vào lại trận dài, bản đồ không còn trống.\n- Trong các trận trực tuyến rất lớn, người tham gia phòng sẽ thấy độ trễ thấp hơn.\n- Trong CHIẾN TUYẾN và PHÒNG THỦ, xe chở đạn nay thuộc người chơi đã mua.\n- Không kích, máy bay phản lực hoặc bom đã mua nay thuộc riêng bạn; đồng đội AI không còn sử dụng chúng.\n- Đồng đội AI không còn đặt xe cứu thương của họ tại lều quân y của bạn.\n- Khi đấu với phe NỔI DẬY, phương tiện và binh sĩ của bạn nay dùng cùng màu sắc.\n- Bản đồ nay tô màu địa bàn của mọi phe trong trận có từ 3 phe trở lên.\n\nMàn hình và menu\n- Sửa lỗi menu xây dựng nhấp nháy qua lại giữa hai trang khiến không thể mua gì.\n- Sửa lỗi hiệu ứng nổ, lựu đạn khói, đám cháy và vệt rốc-két không hiển thị khi game chạy bằng OPENGL.\n- Sửa lỗi thiếu khung đỏ quanh UAV FPV địch.\n- Khi bật SƯƠNG MÙ CHIẾN TRANH, nay bạn lại thấy được địch mà phương tiện đang bắn.\n- Các khu chợ sa mạc không còn lóe trắng khi thu nhỏ góc nhìn.\n- Thu phóng khi game tạm dừng không còn làm giảm FPS mạnh hoặc khiến đơn vị tàng hình.\n- Nay có thể chuyển tầng của ngôi nhà khi game đang tạm dừng.\n- Số tầng đang xem nay có viền vàng.\n- Bộ đếm đến chuyến xe tiếp tế kế tiếp nay dừng khi game tạm dừng.\n- Khi ẩn biểu tượng đơn vị bằng F4, game nay hướng dẫn cách hiển thị lại.\n- Lệnh không kích hoặc chiến hào đang đặt dở không còn bám theo con trỏ sau khi trận kết thúc.\n- Thanh chiến hào không còn che thanh BẮT ĐẦU trong TỰ DO.\n- Cảnh báo không còn xuất hiện bên dưới PHÒNG THỬ HIỆU NĂNG đang mở.\n- Phụ đề hướng dẫn nay hiển thị tiếng Trung khi chơi bằng tiếng Trung.\n",
+        "after": "v0.1.277\n2026-12-26\n\n- Bản cập nhật này tập trung sửa lỗi. Hầu hết lỗi được ghi nhận trực tiếp từ báo cáo của các bạn. Cảm ơn các bạn đã gửi báo cáo!\n\nTính năng mới\n- Nay có thể thu phóng bằng phím + và -.\n- Khi chơi phe NỔI DẬY, nay có thể nhấp vào doanh trại trong hầm trong chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội.\n- Trỏ chuột vào căn cứ hoặc công trình đồng đội để biết chủ sở hữu.\n- Báo cáo lỗi nay cho phép nhập mô tả tối đa 1.500 ký tự.\n- Báo cáo lỗi nay cho biết bạn đã chọn gì, chất lượng kết nối và game có cài mod hay không.\n\nLưu trò chơi\n- Sửa lỗi lưu không bao giờ hoàn tất trong trận dài và làm treo trận.\n- Nếu quá trình lưu lại bị kẹt, nay nó tự dừng sau vài phút và trận đấu tiếp tục.\n- Binh sĩ lại có thể lên phương tiện và trực thăng sau khi tải bản lưu.\n- TIẾP TỤC trong CHIẾN TUYẾN nay giữ lại tường bê tông, bãi đáp trực thăng, lều quân y, lô cốt và tiền đồn đã xây.\n- Binh sĩ không còn biến thành hình viền sau khi tải bản lưu.\n- Đất đào quanh chiến hào xuất hiện trở lại sau khi tải bản lưu.\n- Các nhóm Ctrl+số nay được lưu cùng trò chơi.\n\nBinh sĩ\n- Binh sĩ nay tìm được lối ra khỏi nhà có sân tường bao, không còn liên tục quay lại trước cổng.\n- Binh sĩ bị kẹt trong sân không có lối ra nay trèo qua tường.\n- Binh sĩ và máy xúc không còn tự nhốt mình khi xây tường bê tông thành vòng kín.\n- Binh sĩ từ doanh trại mới nay xuất phát ở nơi có lối đi, kể cả giữa nhà và tường.\n- Trên bản đồ sa mạc, thùng phuy và hòm trong sân không còn chặn cửa nhà, khiến binh sĩ kẹt bên trong.\n- Tiểu đội nay đi vòng qua núi, không còn dừng ở chân núi.\n- Binh sĩ được thả dây từ trên núi nay hạ xuống đất trống bên cạnh núi.\n- Kíp trực thăng bị rơi không còn xuất hiện trong núi hoặc hồ.\n- Nay có thể nhấp cả đầu và tay binh sĩ.\n- Tiểu đội được điều đến địch nay tiếp tục tiến gần khi bị bắn; không còn nằm xuống ở quá xa để đáp trả.\n- Binh sĩ không còn chạy về phía mục tiêu đã bị tiêu diệt; tổ trinh sát giữ nguyên vị trí trong lúc UAV bay.\n- Trong game, binh sĩ nay đào tiếp chiến hào từ bên trong hào khi địch ở gần, không còn trèo lên vùng đang bị bắn.\n- Binh sĩ trong đường hầm không còn đào chiến hào ngay phía trên đầu; họ lên qua cửa hầm trước.\n- Nhấp ngay cạnh chiến hào nay điều tiểu đội vào hào; nhiều tiểu đội có thể dùng chung chiến hào.\n- Nhấp chuột phải vào đường hầm đã lên kế hoạch để binh sĩ đào; nay cũng hoạt động với đường hầm đang đào dở.\n- Khi hủy cửa hầm, đường hầm được lên kế hoạch từ đó cũng bị hủy và điểm tiếp tế được hoàn lại.\n- Binh sĩ được điều vào đường hầm nay tìm cửa hầm gần nhất, không còn tấn công qua đất trống phía trên.\n- Khi địch bắn vào binh sĩ vận chuyển tiếp tế của tiền đồn, trong game họ nay cúi người mang hòm dưới mép chiến hào.\n- Khi nhấp vào ngôi nhà lần nữa, binh sĩ đã đứng ở cửa sổ nay giữ nguyên vị trí.\n- Binh sĩ bị thương trong nhà nay được điều trị tại đó, không còn bị kéo ra nơi trống trải.\n- Thương binh nay bò tới chỗ nấp, nằm trên cáng khi nhân viên quân y vận chuyển, không còn trượt trên mặt đất.\n- Giữ chuột phải trên phương tiện hư hỏng để sửa chữa. Công binh không còn trèo lên phương tiện khi bạn làm vậy.\n- Công binh không còn chạy theo xe tiếp tế hư hỏng mà phớt lờ mệnh lệnh của bạn.\n- Nhấp chuột phải căn cứ tiền phương hư hỏng của bạn để đưa binh sĩ vào; giữ chuột phải để sửa chữa.\n- Tiểu đội rút lui do mất sĩ khí nay hiển thị lý do.\n- Tổ tên lửa chống tăng có điều khiển nay tự bắn vào mục tiêu nhìn thấy trong game.\n- Tổ tên lửa chống tăng có điều khiển nay nhận tên lửa tại căn cứ ngay cả khi xe tăng đang chờ tiếp đạn tại đó.\n- Xạ thủ tên lửa chống tăng mới nay ghép với binh sĩ đi cùng để hai người có thể triển khai ống phóng trong game.\n- Khẩu đội súng cối không còn chờ tại căn cứ có đạn đã được dành cho đơn vị khác.\n- Tổ bắn tỉa nay đi tới điểm tập kết của doanh trại.\n- Trong trận có từ 3 phe trở lên, căn cứ và xe chở đạn nay tiếp đạn cho binh sĩ của mọi phe.\n- Nhân viên quân y của tiền đồn không còn chạy vòng tròn.\n- Lính bắn tỉa trên mái nhà nay thấy hình ảnh thực qua ống ngắm; công trình bên dưới vẫn nguyên vẹn.\n- Lệnh cho nhóm rất lớn nay được phân bổ qua nhiều khung hình, nên thao tác nhấp không còn làm game giật.\n- Việc chọn hàng trăm binh sĩ nay ít ảnh hưởng đến FPS hơn nhiều.\n\nPhương tiện\n- Phương tiện được điều tới vị trí ngay bên cạnh nay đỗ tại đó, không còn chạy vòng tròn.\n- Phương tiện không còn lao xuống sông khi cầu bị phá hủy.\n- Máy xúc nay đi qua được cầu do xe tăng bắc cầu đặt.\n- Xe tiếp tế của bạn nay đi qua cầu do xe tăng bắc cầu của bạn đặt khi tuyến đường ngắn hơn hoặc an toàn hơn.\n- Trong game, giàn phóng rốc-két nay bắn được mục tiêu gần. Chúng không còn báo CÓ TƯỜNG CHẮN trên đất trống.\n- Xạ thủ trên nóc MAXXPRO hoặc KOZAK nay trở lại vị trí súng vài giây sau khi địch ngừng bắn vào anh ta.\n- Binh sĩ mang ống phóng rốc-két đang ngồi trên phương tiện nay cũng bắn xe tiếp tế nếu không có đối tượng nguy hiểm hơn xung quanh trong game.\n- Xe chiến đấu bộ binh pháo kích một điểm nay nạp đạn và tiêu hao đạn dược.\n- PHÁO KÍCH nay báo khi một điểm nằm ngoài tầm bắn. Xe bọc thép chở quân hoặc xe chiến đấu bộ binh nhận lệnh đó vẫn bắn địch xung quanh.\n- Xe chở đạn được điều về một căn cứ của bạn nay sẽ nạp đầy tại đó.\n- Phương tiện đang chờ ở căn cứ thiếu đạn nay nhận đạn từ xe chở đạn bên cạnh.\n- Xe tăng rời hào để tiếp đạn nay quay lại hào.\n- Xe tăng trong hào xe tăng nay có thể được sửa chữa và bổ sung lái xe mới.\n- Khi lái xe tử trận, một binh sĩ ngồi bên trong nay tiếp quản.\n- Phương tiện được lệnh rời đi không còn chờ binh sĩ ở quá xa.\n- Binh sĩ không còn tàng hình sau khi xuống phương tiện hoặc sống sót sau khi trực thăng rơi.\n- Trực thăng chỉ chở binh sĩ nay được ghi rõ chức năng này.\n- Máy xúc không còn xuất phát khỏi nhà máy vào sân có tường bao mà không thể thoát ra.\n- Máy xúc không còn nhận công việc ở nơi không thể lái tới.\n- Máy bay không còn giật khi bay qua bản đồ.\n\nXây dựng và tiếp tế\n- Tiền đồn, lô cốt hoặc súng máy đặt bằng thao tác nhấp nhanh nay hướng về địch.\n- Lô cốt đặt trên chiến hào nay hướng cùng chiều với hào.\n- Khi không thể xây tiền đồn tại một vị trí, game nay thông báo thay vì hiện màu xanh rồi không làm gì.\n- Tiền đồn nay luôn quay đúng hướng bản thiết kế.\n- Chiến hào nối tiền đồn với căn cứ không còn bị xóa nhầm.\n- Nay có chỗ xây công trình quanh căn cứ tiền phương nằm trong một ngôi nhà dài.\n- Khi bạn điều máy xúc đi rải mìn, đào đường hầm hoặc sửa chữa, game sẽ báo đó là công việc của binh sĩ.\n- Khi hủy bãi đáp trực thăng, vòng tròn và chữ H biến mất khỏi mặt đất.\n- Trên bản đồ có sông, xe tiếp tế không còn đi vòng xa qua căn cứ khác.\n- Trên bản đồ có sông, căn cứ mới của bạn nay kết nối với tuyến tiếp tế của bạn thay vì đồng đội.\n- Tên thị trấn và bộ đếm thời gian chiếm giữ nay hiển thị trên lá cờ cần giữ.\n- Trong GIAO TRANH, địch bị đánh bại nay tái lập lực lượng nếu có thể và bỏ cuộc nếu không. Trận không còn kéo dài khi chẳng còn ai để giao chiến.\n\nPHÒNG THỦ và CHIẾN TUYẾN\n- Sửa lỗi máy xúc đầu tiên của CHIẾN TUYẾN và tiểu đội đầu tiên của PHÒNG THỦ xuất hiện trong hồ hoặc bên trong núi.\n- Căn cứ đầu tiên của bạn trong PHÒNG THỦ không còn nằm trong sông hoặc trên cầu.\n- Căn cứ bị tháo dỡ trong CHIẾN TUYẾN hoặc PHÒNG THỦ không còn xuất hiện trở lại.\n- Trong PHÒNG THỦ, thanh hiển thị đợt đang tấn công bạn, và đợt đó nay cũng có máy bay.\n- Trong PHÒNG THỦ, đợt tấn công không còn dừng đứng yên ở mép bản đồ.\n- Trong PHÒNG THỦ, không còn xây trên địa bàn của bên tấn công, nơi binh sĩ bạn không được phép đi vào.\n- Trong PHÒNG THỦ, thiết lập căn cứ tiền phương XA nay đặt căn cứ trước sở chỉ huy của bạn.\n- Khi binh sĩ của bạn tới căn cứ chính của địch trong CHIẾN TUYẾN, game nay cho biết điều kiện còn thiếu để chiếm.\n- Màn hình thất bại không còn báo sở chỉ huy địch thất thủ khi thực ra sở chỉ huy của bạn bị mất.\n\nTrực tuyến và đồng đội\n- Nếu mất kết nối rồi vào lại ngay, nay bạn nhận lại các đơn vị của mình.\n- Khi vào lại trận dài, bản đồ không còn trống.\n- Trong các trận trực tuyến rất lớn, người tham gia phòng sẽ thấy độ trễ thấp hơn.\n- Trong CHIẾN TUYẾN và PHÒNG THỦ, xe chở đạn nay thuộc người chơi đã mua.\n- Không kích, máy bay phản lực hoặc bom đã mua nay thuộc riêng bạn; đồng đội AI không còn sử dụng chúng.\n- Đồng đội AI không còn đặt xe cứu thương của họ tại lều quân y của bạn.\n- Khi đấu với phe NỔI DẬY, phương tiện và binh sĩ của bạn nay dùng cùng màu sắc.\n- Bản đồ nay tô màu địa bàn của mọi phe trong trận có từ 3 phe trở lên.\n\nMàn hình và menu\n- Sửa lỗi menu xây dựng nhấp nháy qua lại giữa hai trang khiến không thể mua gì.\n- Sửa lỗi hiệu ứng nổ, lựu đạn khói, đám cháy và vệt rốc-két không hiển thị khi game chạy bằng OPENGL.\n- Sửa lỗi thiếu khung đỏ quanh UAV FPV địch.\n- Khi bật SƯƠNG MÙ CHIẾN TRANH, nay bạn lại thấy được địch mà phương tiện đang bắn.\n- Các khu chợ sa mạc không còn lóe trắng khi thu nhỏ góc nhìn.\n- Thu phóng khi game tạm dừng không còn làm giảm FPS mạnh hoặc khiến đơn vị tàng hình.\n- Nay có thể chuyển tầng của ngôi nhà khi game đang tạm dừng.\n- Số tầng đang xem nay có viền vàng.\n- Bộ đếm đến chuyến xe tiếp tế kế tiếp nay dừng khi game tạm dừng.\n- Khi ẩn biểu tượng đơn vị bằng F4, game nay hướng dẫn cách hiển thị lại.\n- Lệnh không kích hoặc chiến hào đang đặt dở không còn bám theo con trỏ sau khi trận kết thúc.\n- Thanh chiến hào không còn che thanh BẮT ĐẦU trong TỰ DO.\n- Cảnh báo không còn xuất hiện bên dưới PHÒNG THỬ HIỆU NĂNG đang mở.\n- Phụ đề hướng dẫn nay hiển thị tiếng Trung khi chơi bằng tiếng Trung.\n"
+      }
+    ]
+  }
+}
