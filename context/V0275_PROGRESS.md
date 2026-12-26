@@ -134,3 +134,5 @@ Lô 62 (27/12 VN): Đối chiếu ngược các câu POT không exact: 115 nguy�
 Lô 63 (27/12 VN): Dịch thêm 132 log Review về xử lý AI, quân y, điều hướng, vật lý/hoạt ảnh, hiển thị, báo lỗi, người chơi, hệ thống đối thoại và cấu trúc. Kiểm placeholder phát hiện một dòng thứ tự sai và sửa trước khi ghi. Tổng 23.885/30.022. QA tĩnh đạt. Danh mục context/batches/V0275_063.json.
 
 Lô 64 (27/12 VN): Thêm 111 giá trị Extra/Review cũ và delta: trạng thái điều khiển hầm, giao diện hiển thị, mô phỏng tuyến đường, hiệu năng và AI game. QA giữ cú pháp bracket/placeholder, sửa một dòng thứ tự biến. Tổng 23.996/30.022 (79,93%). Chưa test runtime. Danh mục context/batches/V0275_064.json.
+
+Lô 65 (27/12 VN): Thêm 24 trạng thái/chuỗi hiển thị chẩn đoán Extra có nghĩa (điểm tiếp tế, quân số, hoạt ảnh, UI và công sự), giữ nguyên mã biến/placeholder. Tổng 24.020/30.022 khóa điền, vượt 80%; các mục giữ nguyên văn và log không đồng nghĩa câu thoại hoặc độ phủ game. QA tĩnh đạt. Danh mục context/batches/V0275_065.json.
