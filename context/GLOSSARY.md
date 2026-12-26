@@ -74,6 +74,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | BIOME | Kiểu môi trường | Bộ chọn môi trường bản đồ; không dịch máy móc thành quần xã sinh vật |
 | FEW / SOME / MANY | Ít / Vừa / Nhiều | Các mức lựa chọn số lượng trong trình tạo bản đồ; SOME ngoài selector phụ thuộc ngữ cảnh |
 | Front command | Bộ tư lệnh mặt trận | Thuật ngữ tên cơ quan; các khóa 04 còn giữ trống vì chưa xác minh đây là nhãn hiển thị thay vì log. Không coi glossary là bằng chứng callsite |
+| POP SMOKE / SMOKE OUT | THẢ KHÓI / ĐÃ THẢ KHÓI | Nhãn lệnh và trạng thái ngắn trong game; SMOKE SCREEN vẫn là MÀN KHÓI. |
 | PATIENT | Chờ ngữ cảnh | Website chính thức dùng bên TEMPER trên thẻ minh họa tính khí (có thể là Kiên nhẫn/Điềm tĩnh), trong nguồn game PATIENTS cũng dùng cho thương binh; chưa có callsite chính xác |
 
 - Giao diện: gọn, nhất quán với chữ in hoa trong nguồn, không tự mở rộng mã.
