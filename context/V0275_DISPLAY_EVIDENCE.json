@@ -1,0 +1,7041 @@
+{
+  "provenance": {
+    "repo": "https://github.com/Minidoracat/Defilade_zh",
+    "ref": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+    "extract": "data/defilade.pot",
+    "blob": "1ec942b11cc5ca266bf0b7581ef67dd8ebf8a2e2",
+    "build": "v0.1.275 Build 27672840",
+    "entries": 12772,
+    "unique_english_keys": 12436,
+    "limitations": "Third-party extraction, not a runtime/screenshot test. Only exact matching English keys from the user's source are included. No translations copied from the third party. A script reference is evidence of context, not proof of actual display in v0.1.277; missing entries do not prove invisibility."
+  },
+  "matched_keys_by_target": {
+    "Translated/01_Game.json": 6557,
+    "Translated/02_UI.json": 1644,
+    "Translated/03_Missions.json": 28,
+    "Translated/04_Extra.json": 1859,
+    "Translated/05_Review.json": 125,
+    "Translated/06_PatchNotes.json": 13,
+    "Translated/07_Custom.json": 0,
+    "v0.1.275/01_Game.json": 168,
+    "v0.1.275/02_UI.json": 16,
+    "v0.1.275/03_Missions.json": 0,
+    "v0.1.275/04_Extra.json": 42,
+    "v0.1.275/05_Review.json": 0,
+    "v0.1.275/06_PatchNotes.json": 1,
+    "v0.1.275/07_Custom.json": 1
+  },
+  "matched_blank_before": 475,
+  "translated_this_batch": 48,
+  "remaining_matched_blank": 427,
+  "rows": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 66,
+      "english": " %s %s %s for it.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 109,
+      "english": "%.1f km",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 110,
+      "english": "%.1f ms",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_overlay.gd:384"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 161,
+      "english": "%d M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_fire.gd:251 scripts/ui/outpost_place.gd:581",
+            "scripts/ui/outpost_place.gd:601 scripts/ui/post_units_drop.gd:207",
+            "scripts/ui/sandbox_mind.gd:1003 scripts/ui/sandbox_mind.gd:1285",
+            "scripts/ui/sandbox_view.gd:312 scripts/ui/sandbox_view.gd:347",
+            "scripts/ui/sandbox_view.gd:396 scripts/ui/war_table.gd:1261",
+            "scripts/weapons/scope_view.gd:1079"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/outpost_panel.gd:289"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 193,
+      "english": "%d OFF",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 227,
+      "english": "%d,%03d M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 235,
+      "english": "%s   %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 239,
+      "english": "%s  %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 241,
+      "english": "%s  ·  %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 335,
+      "english": "%s · %d→%d fps",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_zoom_page.gd:127"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 336,
+      "english": "%s · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 337,
+      "english": "%s · %s · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 338,
+      "english": "%s · %s · %s · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 339,
+      "english": "%s · %s · %s · %s · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 340,
+      "english": "%s · %s · %s · %s · %s · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 341,
+      "english": "%s · %s · %s · %s · %s · %s · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 349,
+      "english": "%s, %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 366,
+      "english": "%s: %s of %s, %s.%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 409,
+      "english": "...for",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 412,
+      "english": "0 ms",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:230"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 417,
+      "english": "100 MM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_stats.gd:123 scripts/ui/unit_stats.gd:431"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 428,
+      "english": "35 MM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hull_readout.gd:626"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 449,
+      "english": "A bomb disguised as rubbish, with a trip wire. It goes off when the enemy crosses the wire, when it is shot, or when you press DETONATE.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:324"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 450,
+      "english": "A bomb dressed as rubbish, with a trip wire. It goes off when the enemy crosses the wire, when it is shot, or when you DETONATE it.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 451,
+      "english": "A bomb dressed as rubbish. Drag out its trip wire as you place it; click it to DETONATE.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:827"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 493,
+      "english": "A grenade on a wire across a tunnel.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:786"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 513,
+      "english": "A land drone with two bombs strapped on its back and nobody aboard. Drive it up to them and press DETONATE.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:413"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 602,
+      "english": "A robot with two mortar bombs strapped on. Drive it in close and DETONATE: a blast twice a TOS rocket's. One rocket stops it.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:824"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 729,
+      "english": "AI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/rts_lobby.gd:478 scripts/ui/sandbox_mind.gd:1553",
+            "scripts/ui/sandbox_mind.gd:1563 scripts/ui/sandbox_mind.gd:85",
+            "scripts/ui/ui_guide_sandbox.gd:108 scripts/ui/ui_guide_sandbox.gd:206"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/defend_page.gd:181 scripts/ui/hunt_page.gd:155",
+            "scripts/ui/lobby_page.gd:1381 scripts/ui/lobby_page.gd:1618",
+            "scripts/ui/tester_menu.gd:1554"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 730,
+      "english": "AI %d",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:1541"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 780,
+      "english": "ALL DOWN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:885"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TẤT CẢ MỨC THẤP"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 783,
+      "english": "ALL FREE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_build_panel.gd:219"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TẤT CẢ MIỄN PHÍ"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 785,
+      "english": "ALL HALF",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:885"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TẤT CẢ MỨC GIỮA"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 786,
+      "english": "ALL IN ON",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:217"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "DỒN HẾT VÀO"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 795,
+      "english": "ALL UP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:885"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TẤT CẢ MỨC CAO"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 798,
+      "english": "ALPHA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:1545"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 802,
+      "english": "ALT+1-9",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:239"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 890,
+      "english": "ANVIL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:37"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 905,
+      "english": "ARE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 935,
+      "english": "as bare",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/workshop_page.gd:491"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 948,
+      "english": "AT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1399 scripts/ui/aar_story.gd:547",
+            "scripts/ui/campaign_arrivals.gd:158 scripts/ui/campaign_glass.gd:576"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/modes/royale_loot.gd:27"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1005,
+      "english": "BACK UP AT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/stats_sheet.gd:284 scripts/ui/ui_guide_stats.gd:27"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "ĐỨNG DẬY LẠI KHI ĐẠT"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1122,
+      "english": "BRAVO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:1545"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1276,
+      "english": "CHARLIE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:1545"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1504,
+      "english": "CTRL+CLICK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_sandbox.gd:223"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1505,
+      "english": "CTRL+DRAG",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:514"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1522,
+      "english": "DEADFALL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:213"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1564,
+      "english": "DELTA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:1545"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1754,
+      "english": "ECHELON",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:207 scripts/ui/campaign_page.gd:662"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2027,
+      "english": "FLAKPANZER",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:195"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2264,
+      "english": "GPU %.1f ms",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:599"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2272,
+      "english": "GRAD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:46 scripts/ui/campaign_arrivals.gd:160",
+            "scripts/ui/campaign_glass.gd:582 scripts/ui/campaign_glass.gd:589",
+            "scripts/ui/campaign_glass.gd:641 scripts/ui/campaign_glass.gd:642",
+            "scripts/ui/campaign_map_guns.gd:491 scripts/ui/command.gd:198",
+            "scripts/ui/ui_guide_words.gd:342 scripts/vehicles/vehicle.gd:168"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:80 scripts/ui/loadout_menu.gd:37",
+            "scripts/ui/wiki/wiki_words.gd:215 scripts/ui/wiki/wiki_words.gd:98"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2273,
+      "english": "Grad",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2335,
+      "english": "HAMMER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:37 scripts/units/veterancy.gd:994"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2356,
+      "english": "HARROW",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:37"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2359,
+      "english": "HAWK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:247"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2410,
+      "english": "HELLFIRE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:568 scripts/ui/hull_readout.gd:634"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2440,
+      "english": "Hind",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1294 scripts/ui/aar_story.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2726,
+      "english": "IN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_arrivals.gd:430 scripts/ui/campaign_arrivals.gd:582",
+            "scripts/ui/campaign_arrivals.gd:620 scripts/ui/campaign_arrivals.gd:664",
+            "scripts/ui/campaign_arrivals.gd:713 scripts/ui/campaign_arrivals.gd:715",
+            "scripts/ui/campaign_arrivals.gd:836"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/match_wait_card.gd:107"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "SAU"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2727,
+      "english": "IN ",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_plate.gd:264 scripts/ui/campaign_prisoners_panel.gd:311",
+            "scripts/ui/campaign_prisoners_panel.gd:912",
+            "scripts/ui/onemap_reinf_tags.gd:98"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "SAU "
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2807,
+      "english": "IS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2875,
+      "english": "K / L",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_mind.gd:1368 scripts/ui/ui_guide_sandbox.gd:158"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2879,
+      "english": "KATYUSHA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:293 scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:217 scripts/ui/wiki/wiki_words.gd:98"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2963,
+      "english": "LEAD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_card.gd:458 scripts/ui/ui_guide_words.gd:104"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "CHỈ HUY"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2964,
+      "english": "lead backer",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/credits_page.gd:164"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "nhà tài trợ chính"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3081,
+      "english": "M/S",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_stats.gd:37"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3152,
+      "english": "Master",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sound_rows.gd:23"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:56"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "Âm lượng tổng"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3340,
+      "english": "NAPALM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:313 scripts/ui/ui_guide_words.gd:391"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:100 scripts/ui/wiki/wiki_words.gd:214"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3957,
+      "english": "Playing the rebels you can plant IEDs dressed up as rubbish, a bin, an old tyre, a pile of bin bags, drag out the trip wire when you place it or click its tag and press DETONATE whenever you want.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loading_tips.gd:106"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4072,
+      "english": "QUARTER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_zoom.gd:54 scripts/core/perf_zoom.gd:60"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "MỘT PHẦN TƯ"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4100,
+      "english": "RAVEN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:37 scripts/units/veterancy.gd:248",
+            "scripts/weapons/fpv_pilot.gd:219"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4344,
+      "english": "RTS",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/match_config.gd:78"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4370,
+      "english": "SAP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:19918 scripts/ui/trench_bar.gd:42"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "HÀO TIẾP CẬN"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4379,
+      "english": "SAWTOOTH",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:19924"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "RĂNG CƯA"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4390,
+      "english": "SCUD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Campaign/book/units.json:scud scripts/logistics/high_command.gd:206",
+            "scripts/ui/aar_story.gd:46 scripts/ui/campaign_map_guns.gd:489",
+            "scripts/ui/command.gd:295 scripts/ui/ui_guide_words.gd:415",
+            "scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:218 scripts/ui/wiki/wiki_words.gd:98"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4391,
+      "english": "Scud",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4631,
+      "english": "SNAKE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:19924"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "UỐN LƯỢN"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4667,
+      "english": "SPARROW",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:247"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4668,
+      "english": "SPEAR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:37"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4669,
+      "english": "SPEARHEAD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5263,
+      "english": "The map's",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5363,
+      "english": "The REBELS' land drone: a robot with two mortar bombs strapped on. Drive it in close and detonate it: a blast twice a TOS rocket's. One rocket stops it, and its bombs go up where it is.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:288"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5458,
+      "english": "THE TURTLE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:464"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5491,
+      "english": "THE WILD CARD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:503"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5492,
+      "english": "THE WOLF",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:247"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5726,
+      "english": "TOW",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_roads.gd:102 scripts/ui/ui_guide_stats.gd:124",
+            "scripts/ui/unit_stats.gd:435"
+          ]
+        },
+        {
+          "ctx": "script:scripts/ui/campaign_map_roads.gd",
+          "refs": [
+            "scripts/ui/campaign_map_roads.gd:102"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5821,
+      "english": "TURTLE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:45"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "CO CỤM PHÒNG THỦ"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5853,
+      "english": "TX",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/coach_screen.gd:522 scripts/ui/coach_screen.gd:523"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 8,
+      "english": "\n[color=#6f7780]%s[/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:395 scripts/ui/loadout_menu.gd:490",
+            "scripts/ui/menu.gd:1236"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 10,
+      "english": "\n[color=#9fd27a]%s[/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:293"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 11,
+      "english": "\n[color=#9fd27a][b]ENTER[/b]  %s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:294"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 54,
+      "english": "   [color=#ffa34d]%s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:306"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 67,
+      "english": "  %s%s %-5s %-9s hp[color=%s]%3d[/color] %s %s%s%s%s\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:811"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 75,
+      "english": "  +%d",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:686"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 78,
+      "english": "  [color=#2aa]fpv%d[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:810"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 123,
+      "english": " %s=%dx%.0fus(max %d)",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/black_fog.gd:429"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 129,
+      "english": " (--oldworldfront)",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/war_map_front.gd:593"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 141,
+      "english": " [color=#c92]%d%%[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:672"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 177,
+      "english": " · %d M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:20889"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 228,
+      "english": "%.1f GB",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/clip_share_panel.gd:188"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 229,
+      "english": "%.1f KM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_guns.gd:483"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 230,
+      "english": "%.1f M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_mind.gd:1285 scripts/ui/sandbox_view.gd:396"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 231,
+      "english": "%.1f m",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/unit_stats.gd:285"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 232,
+      "english": "%.1f MB/s%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/clip_share_panel.gd:405"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 233,
+      "english": "%.1f MS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_mind.gd:1466 scripts/ui/sandbox_mind.gd:1467",
+            "scripts/ui/sandbox_mind.gd:1468"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 236,
+      "english": "%.1f s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:399 scripts/ui/unit_stats.gd:288",
+            "scripts/ui/unit_stats.gd:291 scripts/ui/unit_stats.gd:419"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 237,
+      "english": "%.1f t",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/workshop_page.gd:479"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 238,
+      "english": "%.1f x %.1f KM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/war_table.gd:1242"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 239,
+      "english": "%.2f s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_mind.gd:1001"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 240,
+      "english": "%.2f S / %.2f S",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_squads.gd:183"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 274,
+      "english": "%d fps",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:500"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 275,
+      "english": "%d FPS",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2412"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 279,
+      "english": "%d H %02d",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_pens.gd:179",
+            "scripts/ui/campaign_prisoners_panel.gd:691"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 285,
+      "english": "%d KM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_guns.gd:482"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 287,
+      "english": "%d m",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_map.gd:788 scripts/ui/workshop_page.gd:486",
+            "scripts/ui/workshop_page.gd:489"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 288,
+      "english": "%d M  %d%%",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/outpost_panel.gd:296"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 291,
+      "english": "%d MB",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/clip_share_panel.gd:189"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 333,
+      "english": "%d x %d KM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/war_table.gd:1240"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 339,
+      "english": "%d → %d FPS · %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_loads.gd:467 scripts/ui/perf_map_page.gd:300"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 342,
+      "english": "%dh  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/chat_box.gd:709"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 349,
+      "english": "%s   %d M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_squads.gd:162 scripts/ui/sandbox_squads.gd:206"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 352,
+      "english": "%s   +%d",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/zone_ring.gd:102"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 358,
+      "english": "%s  %d M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/outpost_place.gd:533"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 360,
+      "english": "%s  %ds",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/town_banner.gd:247"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 386,
+      "english": "%s %s %s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1117"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 393,
+      "english": "%s %s. %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:277"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 396,
+      "english": "%s (%.0f px)",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_page.gd:1152"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 428,
+      "english": "%s of %s rocket men. %s of their vehicles known.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:496"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 440,
+      "english": "%s to their line, then in first: to draw the fire.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:160"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 447,
+      "english": "%s%.1f ms",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:231 scripts/ui/perf_map_page.gd:301"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 451,
+      "english": "%s'S %s%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/after_action.gd:756"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 452,
+      "english": "%s's %s%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/after_action.gd:454"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 460,
+      "english": "%s, %s, rushes round the flank into %s: %s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:433"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 469,
+      "english": "%s. %s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:989"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 498,
+      "english": "+%d s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/workshop_page.gd:491"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 501,
+      "english": "+%s t",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/workshop_page.gd:480"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 507,
+      "english": ", 4x MSAA",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2579"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 508,
+      "english": ", 8x MSAA",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2579"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 540,
+      "english": "1 KM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/war_table.gd:1261"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 598,
+      "english": "1V1",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/lobby_page.gd:736"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 604,
+      "english": "2A7V",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:206 scripts/vehicles/vehicle.gd:169"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:45 scripts/ui/wiki/wiki_words.gd:206",
+            "scripts/ui/wiki/wiki_words.gd:93"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 605,
+      "english": "2S35",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:46 scripts/vehicles/vehicle.gd:168"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:650"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 606,
+      "english": "2V2",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/lobby_page.gd:736"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 609,
+      "english": "4X4",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:91"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 621,
+      "english": "[/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:430"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 623,
+      "english": "[/table]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:367 scripts/ui/force_menu.gd:485"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 638,
+      "english": "[color=#444]%s[/color] ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:688"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 657,
+      "english": "[color=#6f7780]%s[/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:291 scripts/ui/hud.gd:472"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 660,
+      "english": "[color=#7d848c]         [/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:333 scripts/ui/force_menu.gd:464"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 661,
+      "english": "[color=#7d848c]      %-11s %6s %8s %8s[/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:510"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 662,
+      "english": "[color=#7d848c]   %s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:335"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 669,
+      "english": "[color=#888]%s[/color] ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:690 scripts/ui/hud.gd:740"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 724,
+      "english": "[color=#bbb]%s[/color] ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:738"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 732,
+      "english": "[color=#c9a227]%d %s%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:650"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 733,
+      "english": "[color=#c9a227]%d 2A7V%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:653"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 736,
+      "english": "[color=#c9a227]%d BMP%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:656"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 737,
+      "english": "[color=#c9a227]%d Grad%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:644"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 738,
+      "english": "[color=#c9a227]%d KA-52%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:670"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 739,
+      "english": "[color=#c9a227]%d M1A2%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:668"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 740,
+      "english": "[color=#c9a227]%d M2A3%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:659"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 741,
+      "english": "[color=#c9a227]%d T-90%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:662"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 742,
+      "english": "[color=#c9a227]%d T-90M%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:665"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 747,
+      "english": "[color=%s]   %s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:384 scripts/ui/army_menu.gd:393",
+            "scripts/ui/force_menu.gd:528 scripts/ui/force_menu.gd:529"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 749,
+      "english": "[color=%s]%s  %-18s [b]%s[/b][/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:1231"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 750,
+      "english": "[color=%s]%s %-11s %6d %8s %8d[/color]\n",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:567"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 751,
+      "english": "[color=%s]%s [/color][color=%s]%s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:377 scripts/ui/army_menu.gd:391",
+            "scripts/ui/force_menu.gd:526"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 753,
+      "english": "[color=%s]%s[/color] ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:622"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 757,
+      "english": "[color=%s][b]%s[/b][/color] ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:686 scripts/ui/hud.gd:736"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 856,
+      "english": "A-10",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:199 scripts/ui/ui_guide_words.gd:440",
+            "scripts/ui/ui_guide_words.gd:452"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 858,
+      "english": "AA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_arrivals.gd:161 scripts/ui/campaign_glass.gd:584"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "PK"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 861,
+      "english": "ABCDEFGHJKLMNOPQRSTUVWXYZ 0123456789",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_table.gd:127"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 875,
+      "english": "ADEBAYO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 885,
+      "english": "AH-64",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1294 scripts/ui/aar_story.gd:46",
+            "scripts/ui/ui_guide_words.gd:449 scripts/vehicles/vehicle.gd:170"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 900,
+      "english": "AKHTAR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 909,
+      "english": "ALT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:25 scripts/ui/hotkeys_page.gd:1039",
+            "scripts/ui/ui_guide.gd:1077"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 936,
+      "english": "Andrei",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 945,
+      "english": "APACHE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:590 scripts/ui/ui_guide_words.gd:355",
+            "scripts/ui/ui_guide_words.gd:450"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 948,
+      "english": "AR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:100"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 958,
+      "english": "Arthur",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 994,
+      "english": "BACKSPACE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:26 scripts/ui/hotkey_words.gd:102",
+            "scripts/ui/hotkey_words.gd:84 scripts/ui/map_pencil.gd:152",
+            "scripts/ui/ui_guide.gd:1077 scripts/ui/ui_guide_sandbox.gd:141",
+            "scripts/ui/ui_guide_sandbox.gd:211 scripts/ui/ui_guide_words.gd:499"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 996,
+      "english": "BAKER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1006,
+      "english": "BATTERY FIXED",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_roads.gd:147"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1038,
+      "english": "BLACKHAWK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:592 scripts/ui/ui_guide_words.gd:399"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1046,
+      "english": "BMP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/royale_shop.gd:55 scripts/ui/campaign_glass.gd:594",
+            "scripts/ui/command.gd:206 scripts/ui/royale_hud.gd:1138",
+            "scripts/ui/ui_guide_words.gd:369"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:196"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1047,
+      "english": "BMP-3",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1294 scripts/vehicles/vehicle.gd:169"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1056,
+      "english": "BRADLEY",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:594 scripts/ui/ui_guide_words.gd:372"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1060,
+      "english": "BRENNAN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1068,
+      "english": "BTR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:599 scripts/ui/ui_guide_words.gd:371"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1069,
+      "english": "BTR-80",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:273 scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:197"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1134,
+      "english": "CAPS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:25"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1155,
+      "english": "Charles",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1159,
+      "english": "CHF",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:73"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TL"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1195,
+      "english": "CMD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:103"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1196,
+      "english": "CNOTE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_note.gd:177"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1201,
+      "english": "cold:m4 s3 l4 z0 v1 r1 t2 E",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/load_progress_ref.gd:18 scripts/ui/load_progress_ref.gd:30"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1244,
+      "english": "CPU",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_mind.gd:1467 scripts/ui/ui_guide_sandbox.gd:91"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1258,
+      "english": "CTRL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:25 scripts/ui/hotkey_words.gd:100",
+            "scripts/ui/hotkey_words.gd:66 scripts/ui/hotkeys_page.gd:1039",
+            "scripts/ui/key_tips.gd:29 scripts/ui/ui_guide.gd:1077",
+            "scripts/ui/ui_guide_words.gd:134 scripts/ui/ui_guide_words.gd:580",
+            "scripts/ui/ui_guide_words.gd:585"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1260,
+      "english": "CTRL+",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_words.gd:322 scripts/ui/hotkey_words.gd:375"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1261,
+      "english": "CTRL+1-9",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_words.gd:321 scripts/ui/hotkey_words.gd:374",
+            "scripts/ui/ui_guide_words.gd:498 scripts/ui/ui_guide_words.gd:599",
+            "scripts/ui/ui_guide_words.gd:74"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1265,
+      "english": "CWALL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:349"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1300,
+      "english": "DEFILADE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:588 scripts/ui/survival_page.gd:212"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:295 scripts/ui/menu_logo.gd:52",
+            "scripts/ui/tv_card.gd:115"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1302,
+      "english": "DEL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:26"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1332,
+      "english": "DIRECT3D 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2404"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1333,
+      "english": "Direct3D 12",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2404"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1336,
+      "english": "Dmitri",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:47"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1361,
+      "english": "DUBOIS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1382,
+      "english": "Edward",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1407,
+      "english": "ENTER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_note.gd:666 scripts/ui/hotkey_board.gd:26",
+            "scripts/ui/hotkey_words.gd:101 scripts/ui/hotkey_words.gd:78",
+            "scripts/ui/key_tips.gd:31 scripts/ui/report_guide.gd:85",
+            "scripts/ui/ui_guide.gd:1077 scripts/ui/ui_guide_words.gd:242",
+            "scripts/ui/ui_guide_words.gd:615"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1416,
+      "english": "ES",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:423"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1417,
+      "english": "ESC",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_note.gd:666 scripts/ui/hotkey_board.gd:25",
+            "scripts/ui/report_guide.gd:85 scripts/ui/ui_guide.gd:1077",
+            "scripts/ui/ui_guide.gd:123 scripts/ui/ui_guide_sandbox.gd:134",
+            "scripts/ui/ui_guide_sandbox.gd:215 scripts/ui/ui_guide_sandbox.gd:247",
+            "scripts/ui/ui_guide_words.gd:164 scripts/ui/ui_guide_words.gd:210",
+            "scripts/ui/ui_guide_words.gd:212 scripts/ui/ui_guide_words.gd:22",
+            "scripts/ui/ui_guide_words.gd:242 scripts/ui/ui_guide_words.gd:248",
+            "scripts/ui/ui_guide_words.gd:27 scripts/ui/ui_guide_words.gd:503",
+            "scripts/ui/ui_guide_words.gd:54 scripts/ui/ui_guide_words.gd:606"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_board.gd:102 scripts/ui/match_finale.gd:139",
+            "scripts/ui/match_finale.gd:147 scripts/ui/sim_lab_chooser.gd:99"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1419,
+      "english": "ETA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_eta.gd:128"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "DỰ KIẾN ĐẾN"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1478,
+      "english": "F1   N   R",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:624"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1480,
+      "english": "F3",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:35 scripts/ui/ui_guide_words.gd:616"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1481,
+      "english": "F4",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:594"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1483,
+      "english": "F6",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:270 scripts/ui/perf_lab_panel.gd:281",
+            "scripts/ui/perf_lab_panel.gd:282 scripts/ui/perf_lab_panel.gd:526"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1563,
+      "english": "FPS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_lab_panel.gd:594 scripts/ui/perf_loads_page.gd:70",
+            "scripts/ui/perf_map_page.gd:81 scripts/ui/perf_zoom_page.gd:66",
+            "scripts/ui/sandbox_mind.gd:1464 scripts/ui/ui_guide_sandbox.gd:85"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1565,
+      "english": "FPV  %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:870"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/drone_panel.gd:286"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1567,
+      "english": "Francis",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1589,
+      "english": "FTR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:73"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "CB"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1595,
+      "english": "Fyodor",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:47"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1608,
+      "english": "George",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1627,
+      "english": "Godot Engine",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/credits_page.gd:205"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1635,
+      "english": "GPU",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_loads.gd:469 scripts/ui/sandbox_mind.gd:1468",
+            "scripts/ui/ui_guide_sandbox.gd:95"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1667,
+      "english": "HAIDER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1672,
+      "english": "HANSEN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1694,
+      "english": "Henry",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1696,
+      "english": "HESCO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:357"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1705,
+      "english": "HIND",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:46 scripts/ui/campaign_glass.gd:590",
+            "scripts/ui/ui_guide_words.gd:352 scripts/ui/ui_guide_words.gd:449",
+            "scripts/units/veterancy.gd:666 scripts/vehicles/vehicle.gd:169"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1750,
+      "english": "HRD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:73"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "D.DẠN"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1754,
+      "english": "Hugh",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1761,
+      "english": "Hunting %s with %s section%s and %s rocket%s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:521"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1768,
+      "english": "IES",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/fob_menu.gd:443"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1770,
+      "english": "ILIC",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1796,
+      "english": "INS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:26"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1837,
+      "english": "Ivan",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1843,
+      "english": "James",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1846,
+      "english": "JDAM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:385"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1859,
+      "english": "JSGT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:74"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "HS"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1866,
+      "english": "KA-52",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Campaign/book/units.json:ka52 scripts/ui/command.gd:313",
+            "scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:72 scripts/ui/wiki/wiki_words.gd:222",
+            "scripts/ui/wiki/wiki_words.gd:99"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1880,
+      "english": "KIM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1888,
+      "english": "KOVAL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1889,
+      "english": "KOWALSKI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1890,
+      "english": "KOZAK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:598 scripts/ui/ui_guide_words.gd:345"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1894,
+      "english": "KUB",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:195"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1941,
+      "english": "LEOPARD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:592 scripts/ui/ui_guide_words.gd:367"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1943,
+      "english": "Lev",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:47"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1951,
+      "english": "LINDQVIST",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1983,
+      "english": "m%d s%d l%d z%d v%d r%d t%d",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/load_progress.gd:225"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1992,
+      "english": "m4 s3 l4 z0 v1 r1 t2 E",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/load_progress_ref.gd:26 scripts/ui/load_progress_ref.gd:29"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2033,
+      "english": "MARTIN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2046,
+      "english": "MAXXPRO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:598 scripts/ui/ui_guide_words.gd:346"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2073,
+      "english": "Mikhail",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2079,
+      "english": "mini_chromium (in Crashpad)",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/credits_roll.gd"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2091,
+      "english": "MORENO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2104,
+      "english": "MRAP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/royale_shop.gd:33 scripts/modes/royale_shop.gd:53",
+            "scripts/ui/aar_story.gd:45 scripts/ui/command.gd:270",
+            "scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:58 scripts/ui/loadout_menu.gd:59",
+            "scripts/ui/wiki/wiki_words.gd:200 scripts/ui/wiki/wiki_words.gd:91"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2107,
+      "english": "My rocket men go against their armour: %s of %s, with %s of their vehicles known.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:497"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2148,
+      "english": "Nikolai",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:47"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2250,
+      "english": "NOVAK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2275,
+      "english": "OKAFOR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2277,
+      "english": "Oleg",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2327,
+      "english": "OSEI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2380,
+      "english": "Pavel",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2389,
+      "english": "PETROV",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2390,
+      "english": "PG DN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2391,
+      "english": "PG UP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:27"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2476,
+      "english": "Q   E",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:520"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2506,
+      "english": "RCT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:73"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TB"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2553,
+      "english": "REYES",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2554,
+      "english": "Richard",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2583,
+      "english": "Robert",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2593,
+      "english": "ROSSI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:314"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2600,
+      "english": "RPG",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/sandbox.gd:2170",
+            "scripts/ui/command.gd:201 scripts/ui/royale_page.gd:26",
+            "scripts/ui/squad_pips.gd:100 scripts/vehicles/kit_armour.gd:31"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2614,
+      "english": "SAM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:591 scripts/ui/ui_guide_words.gd:395"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2620,
+      "english": "SANTOS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2641,
+      "english": "SCHMIDT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2682,
+      "english": "Sergei",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2732,
+      "english": "SHIFT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:25 scripts/ui/hotkeys_page.gd:1039",
+            "scripts/ui/ui_guide.gd:1077"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2734,
+      "english": "SHIFT ENTER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_note.gd:666"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2736,
+      "english": "SHIFT+S",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_words.gd:101 scripts/ui/hotkey_words.gd:72",
+            "scripts/ui/key_tips.gd:31 scripts/ui/ui_guide_words.gd:596",
+            "scripts/ui/ui_guide_words.gd:77"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2802,
+      "english": "SOUSA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2803,
+      "english": "SPACE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/tactical_pause.gd:479 scripts/modes/tactical_pause.gd:492",
+            "scripts/ui/hotkey_words.gd:112 scripts/ui/hotkey_words.gd:113",
+            "scripts/ui/hotkey_words.gd:93 scripts/ui/ui_guide.gd:1077",
+            "scripts/ui/ui_guide_words.gd:29 scripts/ui/ui_guide_words.gd:33",
+            "scripts/ui/ui_guide_words.gd:605 scripts/ui/ui_guide_words.gd:620"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:114"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2822,
+      "english": "SSGT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:74"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "TS"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2872,
+      "english": "STRYKER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:599 scripts/ui/ui_guide_words.gd:370"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2874,
+      "english": "SU-35",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/jet_chip.gd:11 scripts/ui/ui_guide_words.gd:196"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2893,
+      "english": "T-72",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:291 scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:208 scripts/ui/wiki/wiki_words.gd:93"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2894,
+      "english": "T-90",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:222 scripts/vehicles/vehicle.gd:169"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:49 scripts/ui/wiki/wiki_words.gd:209",
+            "scripts/ui/wiki/wiki_words.gd:93"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2895,
+      "english": "T-90M",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:309 scripts/vehicles/vehicle.gd:171"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:69 scripts/ui/wiki/wiki_words.gd:207"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2932,
+      "english": "TAB",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_board.gd:25 scripts/ui/hotkey_words.gd:100",
+            "scripts/ui/hotkey_words.gd:92 scripts/ui/key_tips.gd:29",
+            "scripts/ui/ui_guide.gd:1077 scripts/ui/ui_guide_words.gd:120",
+            "scripts/ui/ui_guide_words.gd:122 scripts/ui/ui_guide_words.gd:583",
+            "scripts/ui/ui_guide_words.gd:621"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2949,
+      "english": "TANAKA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:313"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2991,
+      "english": "THE ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_board.gd:359 scripts/ui/general_match_pick.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2995,
+      "english": "the ActorCore M4",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/credits_roll.gd"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3103,
+      "english": "the grenade through the door",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/credits_roll.gd"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3187,
+      "english": "The one to fight from: firing posts on the enemy's side.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/trench_bar.gd:44"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "Chiến hào dùng để giao chiến: vị trí bắn ở phía hướng địch."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3197,
+      "english": "The pin goes in first and holds their eyes.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:162"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3345,
+      "english": "Thomas",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3397,
+      "english": "TOS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:597 scripts/ui/campaign_map_guns.gd:491",
+            "scripts/ui/ui_guide_words.gd:343"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3398,
+      "english": "TOS-1A",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Campaign/book/units.json:tos scripts/ui/command.gd:267",
+            "scripts/vehicles/vehicle.gd:170"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:56 scripts/ui/wiki/wiki_words.gd:219",
+            "scripts/ui/wiki/wiki_words.gd:98"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3449,
+      "english": "UGV",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_glass.gd:600 scripts/ui/ui_guide_words.gd:413"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3450,
+      "english": "UH-60",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1294 scripts/ui/aar_story.gd:46",
+            "scripts/ui/command.gd:240 scripts/vehicles/vehicle.gd:170"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:53 scripts/ui/wiki/wiki_words.gd:223",
+            "scripts/ui/wiki/wiki_words.gd:99"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3494,
+      "english": "VET",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/squad_pips.gd:73"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "K.CỰU"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3495,
+      "english": "Viktor",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3508,
+      "english": "VULKAN",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2404"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3509,
+      "english": "Vulkan",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2399 scripts/ui/tester_menu.gd:2404"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3510,
+      "english": "W A S D",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkey_words.gd:312 scripts/ui/hotkey_words.gd:59",
+            "scripts/ui/hotkey_words.gd:83 scripts/ui/ui_guide_words.gd:493",
+            "scripts/ui/ui_guide_words.gd:518"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3515,
+      "english": "WALKING|",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_prisoners_panel.gd:394"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3522,
+      "english": "Walter",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:45"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3548,
+      "english": "Wayland",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/key_tips.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3598,
+      "english": "Windows",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/key_tips.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3621,
+      "english": "X   C   G",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:579"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3622,
+      "english": "X   C   V",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:586"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3666,
+      "english": "Yuri",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3685,
+      "english": "{DIR}! {PLACE}!",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:304"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3687,
+      "english": "{LEADER}, {ALT}! {ALT_ROUTE}!",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:336"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3689,
+      "english": "{NAME}!",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:459"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3690,
+      "english": "{NAME}.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:266"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3692,
+      "english": "{UNIT}.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:269"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3693,
+      "english": "§m ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/chat_box.gd:113"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3694,
+      "english": "§t ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/chat_box.gd:112"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 66,
+      "english": "Black Hawk",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Campaign/book/units.json:blackhawk"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 166,
+      "english": " %s(%d,%d)%.2f",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/conquest_sites.gd:200"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 641,
+      "english": " · LAUNCH",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/vehicles/scud_launcher.gd:395"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": " · ĐANG PHÓNG"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 647,
+      "english": " · PACKING",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/vehicles/heavy_artillery_launcher.gd:332",
+            "scripts/vehicles/howitzer_launcher.gd:661"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": " · ĐANG THU DỌN"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 829,
+      "english": "%d MS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/net_game.gd:4233"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1038,
+      "english": "%s %s s%.2f%s%s %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/assault_play.gd:3675"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1606,
+      "english": "(%+.0f, %.0f)",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/assault_play.gd:300"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1725,
+      "english": ", objective ",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/campaign_generals.gd:1128"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": ", mục tiêu "
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2075,
+      "english": "30 CM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_zoom.gd:42"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2081,
+      "english": "500MW",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:1438"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2083,
+      "english": "80 CM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_zoom.gd:42"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2087,
+      "english": ": counter-battery fire on it",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/campaign_radar.gd:198"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2097,
+      "english": "; %s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:333"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2614,
+      "english": "AEIOU",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:1318"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2806,
+      "english": "ARTY",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:46"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3119,
+      "english": "BOTFOR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:401"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3164,
+      "english": "BRIDLE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:39"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3355,
+      "english": "BULWARK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:39"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3489,
+      "english": "CAT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:990"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3773,
+      "english": "CROSSBOW",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3851,
+      "english": "Defilade",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/steam_gate.gd:107"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3873,
+      "english": "DEM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:375"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4189,
+      "english": "EXPLOIT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_mind_intent.gd:63"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "KHAI THÁC THỜI CƠ"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4270,
+      "english": "FALCON",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:248"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4366,
+      "english": "Flies from the back corner of the pit, below the lip",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/outpost_garrison.gd:78"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4468,
+      "english": "FURROW",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4546,
+      "english": "GONE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/royale_loot.gd:321 scripts/vehicles/grad_launcher.gd:601",
+            "scripts/vehicles/heavy_artillery_launcher.gd:249",
+            "scripts/vehicles/heli_barrage.gd:177",
+            "scripts/vehicles/howitzer_launcher.gd:218",
+            "scripts/vehicles/scud_launcher.gd:324 scripts/vehicles/tos_launcher.gd:425"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "ĐÃ HẾT"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4681,
+      "english": "HAWKEYE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:996"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4974,
+      "english": "HORNET",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:219"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5046,
+      "english": "how much he likes the trench rush: sections in carriers to the lip of their trench",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:154"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5498,
+      "english": "KESTREL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:38 scripts/weapons/fpv_pilot.gd:219"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5572,
+      "english": "LAUNCHING",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/vehicles/scud_launcher.gd:328"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "ĐANG PHÓNG"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5730,
+      "english": "LQ %2d",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:1443"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5762,
+      "english": "MAGPIE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:219"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5887,
+      "english": "MILLSTONE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5996,
+      "english": "NEEDLE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:249"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6021,
+      "english": "never comes the way your trenches face: goes round your flank, sits on your roads and kills your lorries, and takes the flags you left thin",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:475"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6956,
+      "english": "On the glasses at the front: sees 150 m, and the mortar falls tighter on what he has eyes on",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/outpost_garrison.gd:76"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7045,
+      "english": "Operation %s: H-hour -- engineers going forward to cut a lane through their wire at %s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_conductor.gd:295"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7046,
+      "english": "Operation %s: H-hour -- the armour is going in at %s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_conductor.gd:301"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "Chiến dịch %s: giờ G -- lực lượng thiết giáp đang tiến vào %s."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7047,
+      "english": "Operation %s: no guns in reach of %s -- no preparation.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:1279"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7048,
+      "english": "Operation %s: no lane through their wire at %s -- the armour goes in without one.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_conductor.gd:618"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7139,
+      "english": "OWL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:220"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7154,
+      "english": "PACKED",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/atgm_team.gd:492"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "ĐÃ THU DỌN"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7276,
+      "english": "PLOUGH",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7381,
+      "english": "puts his sections in carriers and rushes your trench line, attacks sooner and at worse odds, keeps almost nobody home and digs little",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:453"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7622,
+      "english": "ROCK",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/trench_fit.gd:596 scripts/world/trench_fit.gd:602"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "ĐÁ"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7670,
+      "english": "ROYALE",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/match_config.gd:223"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "SINH TỒN"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7857,
+      "english": "RUSHER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:45"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "XUNG PHONG SỚM"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7923,
+      "english": "SCORPION",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:249"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8065,
+      "english": "SICKLE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:39"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8151,
+      "english": "SND",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/match_config.gd:224"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8306,
+      "english": "STATIC",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:44"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "ĐỨNG YÊN"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8418,
+      "english": "supply lines default with armour first and combined-arms pushes: tanks and loaded carriers in the main effort, smoke at H-hour",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:351"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8444,
+      "english": "SWIFT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:220"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8455,
+      "english": "t%d busy=%s refusal='%s' ready=%s auto=%s waits=%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/assault_play.gd:5018"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8467,
+      "english": "Tailscale ",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/net.gd:3179"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8497,
+      "english": "takes the flags near him and digs them in deep, bleeds your attacks on his works and his mortars, then hits back from the flank when you fail",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:465"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8508,
+      "english": "TALON",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:39"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8528,
+      "english": "TEMPEST",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/campaign_hq.gd:39"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8616,
+      "english": "THE BAKER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:249"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8821,
+      "english": "THE EXPERIMENTAL",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:226"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8822,
+      "english": "THE EXPERIMENTAL B",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:262"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8826,
+      "english": "THE EXPERIMENTAL V2S",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:425"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8873,
+      "english": "THE FOX",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:249"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9280,
+      "english": "the mines he lays on the ways in",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:138"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9320,
+      "english": "THE OLD MAN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:248"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9338,
+      "english": "the outposts he digs across the approach",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:139"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9531,
+      "english": "THE SPEARHEAD",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:299"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9572,
+      "english": "THE TAILOR",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:248"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9884,
+      "english": "THUMB",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/match_config.gd:223"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9887,
+      "english": "THUNDER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:249"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9912,
+      "english": "TIN-OPENER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:986"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10144,
+      "english": "UNDER",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/scope_view.gd:1082"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10215,
+      "english": "V2 with the trench rush, combined attacks and rockets",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:425"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10342,
+      "english": "wants his factory early and his strength in vehicles, attacks with armour, and puts his infantry into your trench from their carriers",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:484"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10348,
+      "english": "WARDEN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/units/veterancy.gd:992"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10362,
+      "english": "WASP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/weapons/fpv_pilot.gd:219"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 18,
+      "english": "#%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:306"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 19,
+      "english": "#2a8",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:757 scripts/ui/hud.gd:839"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 20,
+      "english": "#4a5058",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:381 scripts/ui/force_menu.gd:516",
+            "scripts/ui/loadout_menu.gd:565 scripts/ui/loadout_menu.gd:632"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 21,
+      "english": "#7d848c",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:310 scripts/ui/army_menu.gd:376",
+            "scripts/ui/army_menu.gd:390 scripts/ui/force_menu.gd:413",
+            "scripts/ui/force_menu.gd:423 scripts/ui/force_menu.gd:515",
+            "scripts/ui/loadout_menu.gd:472 scripts/ui/loadout_menu.gd:565",
+            "scripts/ui/loadout_menu.gd:631 scripts/ui/menu.gd:1232"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 22,
+      "english": "#8a6a1c",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:264"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 23,
+      "english": "#8fbcd4",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:359 scripts/ui/army_menu.gd:392",
+            "scripts/ui/force_menu.gd:482 scripts/ui/force_menu.gd:484"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 24,
+      "english": "#999b90",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:264"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 25,
+      "english": "#9fd27a",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:472"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 26,
+      "english": "#a9b0b8",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:383 scripts/ui/army_menu.gd:394",
+            "scripts/ui/force_menu.gd:520 scripts/ui/force_menu.gd:522"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 27,
+      "english": "#b8a47c",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:264"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 28,
+      "english": "#c05a4a",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:632"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 29,
+      "english": "#c33",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:608 scripts/ui/hud.gd:757 scripts/ui/hud.gd:797",
+            "scripts/ui/hud.gd:842"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 30,
+      "english": "#c92",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:610 scripts/ui/hud.gd:757 scripts/ui/hud.gd:797",
+            "scripts/ui/hud.gd:841"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 31,
+      "english": "#c9a227",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:351 scripts/ui/force_menu.gd:478"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 32,
+      "english": "#ffffff",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:376 scripts/ui/army_menu.gd:378",
+            "scripts/ui/army_menu.gd:383 scripts/ui/army_menu.gd:390",
+            "scripts/ui/army_menu.gd:392 scripts/ui/army_menu.gd:394",
+            "scripts/ui/force_menu.gd:413 scripts/ui/force_menu.gd:423",
+            "scripts/ui/force_menu.gd:515 scripts/ui/force_menu.gd:520",
+            "scripts/ui/force_menu.gd:522 scripts/ui/force_menu.gd:527",
+            "scripts/ui/loadout_menu.gd:565 scripts/ui/loadout_menu.gd:631",
+            "scripts/ui/menu.gd:1232"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 48,
+      "english": "%d+",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/workshop_page.gd:523"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 53,
+      "english": "%d,%d>%d,%d,%d;",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/front_reserve_chip.gd:614"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 81,
+      "english": "%d°",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/workshop_page.gd:485"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 84,
+      "english": "%s#%d",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide.gd:655"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 90,
+      "english": "%s.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:895 scripts/ai/interrogation.gd:911",
+            "scripts/ui/aar_general.gd:447 scripts/ui/aar_general.gd:520"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 104,
+      "english": "%s–%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_base_panel.gd:329 scripts/ui/campaign_map_staff.gd:166"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 114,
+      "english": "+%d",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/outpost_fight.gd:248 scripts/logistics/salvage.gd:220",
+            "scripts/ui/base_worth.gd:378 scripts/ui/base_worth.gd:383",
+            "scripts/ui/build_ring.gd:838 scripts/ui/campaign_base_panel.gd:647",
+            "scripts/ui/hotkey_board.gd:240 scripts/ui/one_world_zones.gd:139",
+            "scripts/ui/prisoner_intel.gd:272 scripts/ui/pull_down.gd:147",
+            "scripts/ui/pull_down.gd:385 scripts/ui/take_down.gd:285"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/fob_menu.gd:437 scripts/ui/fob_menu.gd:444"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 115,
+      "english": "+%d%%",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/supply_net.gd:8102 scripts/ui/campaign_delivery.gd:512",
+            "scripts/ui/rts_radar.gd:2570 scripts/ui/rts_sidebar.gd:955",
+            "scripts/ui/town_banner.gd:213 scripts/ui/town_banner.gd:223"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 125,
+      "english": "1-%d",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:501"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 126,
+      "english": "1/%d",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/stats_sheet.gd:298"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 144,
+      "english": "1v1",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/quick_match.gd:162 scripts/core/quick_match.gd:288",
+            "scripts/core/quick_match.gd:352 scripts/core/quick_match.gd:76",
+            "scripts/ui/lobby_page.gd:736 scripts/ui/lobby_page.gd:758"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 145,
+      "english": "2026-11-26T10:%02d:%02d",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_board.gd:306"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 146,
+      "english": "2v2",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/quick_match.gd:352 scripts/core/quick_match.gd:76",
+            "scripts/ui/lobby_page.gd:758"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 440,
+      "english": "[color=#1c5f8a]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:505"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 442,
+      "english": "[color=#888]----[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:785"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 444,
+      "english": "[color=#fc0]≣[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:787"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 445,
+      "english": "[color=%s]%3d[/color]/%d",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:796"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 446,
+      "english": "[color=%s]%d[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:666"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 447,
+      "english": "[color=%s]%s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:771"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3341,
+      "english": "[table=%d]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:332"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3342,
+      "english": "[table=3]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:463"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3687,
+      "english": "battle",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_loads.gd:469"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "trận đánh"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3713,
+      "english": "blasts",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_lab.gd:170"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "vụ nổ"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3844,
+      "english": "challenger-7",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_pane.gd:257 scripts/ui/general_league_pane.gd:258"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3846,
+      "english": "champion-2",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_pane.gd:254"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3953,
+      "english": "crews",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1406"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "kíp vận hành"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3969,
+      "english": "d%d,%d>%d,%d,%d;",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/front_reserve_chip.gd:641"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4011,
+      "english": "depots.%s.hour",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_ground.gd:214",
+            "scripts/ui/campaign_supply_card.gd:338"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4012,
+      "english": "depots.%s.supply",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_ground.gd:213"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4013,
+      "english": "depots.ammo.stock",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_ground.gd:208 scripts/ui/campaign_map_ground.gd:217"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4014,
+      "english": "depots.fuel.fuel",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_ground.gd:212"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4062,
+      "english": "drawing",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_loads.gd:469"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "kết xuất hình ảnh"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4094,
+      "english": "effort",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:301 scripts/logistics/general_mind.gd:408",
+            "scripts/logistics/general_mind.gd:427"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "hướng chủ yếu"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4123,
+      "english": "everybody",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/chat_box.gd:767"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "mọi người"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4530,
+      "english": "last=",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:92"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4627,
+      "english": "macOS",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/key_tips.gd:38"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5020,
+      "english": "PvP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/net_game.gd:3420 scripts/core/net_game.gd:3470"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:1105 scripts/ui/lobby_page.gd:1130",
+            "scripts/ui/lobby_page.gd:1142"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5175,
+      "english": "said_F04|attack_over",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/first_battle_steps.gd:99"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5176,
+      "english": "said_K01|house_down",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/first_battle_steps.gd:167"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5180,
+      "english": "same",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_map_page.gd:301"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "không đổi"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5259,
+      "english": "sheds",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/perf_lab.gd:1510 scripts/core/perf_lab.gd:1531"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "nhà kho"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5520,
+      "english": "them",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:378"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "địch"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5732,
+      "english": "We",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_story.gd:1079 scripts/ui/aar_story.gd:1166"
+          ]
+        }
+      ],
+      "status": "translated_this_batch",
+      "vi": "Ta"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5749,
+      "english": "why=",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/aar_general.gd:89"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5794,
+      "english": "Z[/color]/",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:524"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5807,
+      "english": "{%s}",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/squad_talk.gd:1005"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5808,
+      "english": "{%s}=%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:474"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5818,
+      "english": "“%s”",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/after_action.gd:477 scripts/ui/after_action.gd:898",
+            "scripts/ui/dossier.gd:1055 scripts/ui/hull_card.gd:312"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 442,
+      "english": "mac",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 457,
+      "english": "SHAHED",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:337"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 580,
+      "english": "GAMBIT",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:217"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 616,
+      "english": "GAMBIT V1",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_roster.gd:219"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 713,
+      "english": "I GELSI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/breakthrough_valley.gd:14"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 719,
+      "english": "IL FRUTTETO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/borgo_plan.gd:279"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 811,
+      "english": "LE FONTI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/italian_valleys.gd:95"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 812,
+      "english": "LE FORNAIE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/breakthrough_valley.gd:8"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 820,
+      "english": "LIMONAIA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/breakthrough_valley.gd:10"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 995,
+      "english": "OLMO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/italian_valleys.gd:95"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1037,
+      "english": "PIAZZA DEL SOLE",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/borgo_plan.gd:278"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1056,
+      "english": "PRATO LUNGO",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/italian_valleys.gd:88"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1069,
+      "english": "RIVA EST",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/italian_valleys.gd:87"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1070,
+      "english": "RIVA OVEST",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/italian_valleys.gd:87"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1085,
+      "english": "SAN LUCA",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/italian_valleys.gd:88"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1475,
+      "english": "VIA DEI FIORI",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/world/borgo_plan.gd:216"
+          ]
+        }
+      ],
+      "status": "review_with_callsite"
+    }
+  ]
+}
