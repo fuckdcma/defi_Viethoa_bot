@@ -1557,6 +1557,32 @@
       ],
       "overrides": [],
       "notes": "PO lowercase là loại hạng nhẹ, khác Light/LIGHT ánh sáng trong các mục đồ họa. Chưa chạy game."
+    },
+    {
+      "english": "PASS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 0
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map_rock.gd:151 scripts/ui/fog_ground.gd:309"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/campaign_map_rock.gd:151",
+          "vi": "ĐÈO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Địa danh đèo trên bản đồ khác PASS trong kiểm tra sương mù (CONTROL/PASS/FAIL, ĐẠT)."
     }
   ]
 }

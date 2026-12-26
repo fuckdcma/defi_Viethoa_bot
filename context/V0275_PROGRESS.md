@@ -184,3 +184,5 @@ Lô 87 (27/12 VN): 18 hiệu đính có source ref: DRAW=HÒA (kết quả), BRO
 Lô 88 (27/12 VN): 24 hiệu đính từ nguồn/callsite; GET HIM là cứu thương binh, HAND UP là giúp đứng dậy, FIELD/XẠ GIỚI và CLEAR FIELD/XÓA XẠ GIỚI, HITS=tỷ lệ trúng, GOING UP=đang xây, HELD DOWN=giữ phím. Ghi căn cứ thuật ngữ QĐND, 3 trường hợp đa nghĩa dự kiến kiểm runtime. Danh mục context/batches/V0275_088.json.
 
 Lô 89 (27/12 VN): 16 hiệu đính tiếp: MAYOR quân hàm Thiếu tá, IN HAND điều khiển trực tiếp, in square ô bản đồ, LAST TRAIN chuyến trước, ITS MEN danh sách thành viên, IMMENSE/VAST phân biệt kích cỡ. Bổ sung ngữ cảnh IN/JUMP/LOST/LIVE và hai khóa đa nghĩa chưa có callsite chính xác. Không đổi LINE CUT vì nguồn xác nhận đường sắt. Danh mục context/batches/V0275_089.json.
+
+Lô 90 (27/12 VN): 19 hiệu đính nhãn UI và mode: NAVY xanh hải quân, Parks công viên, PICK-UP tăng tốc, PINS bán kính chế áp, OPERATION=TÁC CHIẾN đồng bộ nguyên câu ghép, ONLINE trạng thái hoạt động, RANGE trường bắn. PASS tách đèo và kết quả ĐẠT. Không đổi nguồn. Danh mục context/batches/V0275_090.json.
