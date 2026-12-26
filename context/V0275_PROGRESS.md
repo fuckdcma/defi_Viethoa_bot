@@ -137,4 +137,6 @@ Lô 64 (27/12 VN): Thêm 111 giá trị Extra/Review cũ và delta: trạng thá
 
 Lô 65 (27/12 VN): Thêm 24 trạng thái/chuỗi hiển thị chẩn đoán Extra có nghĩa (điểm tiếp tế, quân số, hoạt ảnh, UI và công sự), giữ nguyên mã biến/placeholder. Tổng 24.020/30.022 khóa điền, vượt 80%; các mục giữ nguyên văn và log không đồng nghĩa câu thoại hoặc độ phủ game. QA tĩnh đạt. Danh mục context/batches/V0275_065.json.
 
-Lô 66 (27/12 VN): Chốt đợt: 24.020/30.022 khóa có giá trị (80,01%), 23.999 khác nguồn, 21 giữ nguyên, 6.002 trống. Từ đầu đợt +885 giá trị nguồn chính, 176 hiệu đính, 625 bản nháp ngoài nguồn chính, 113 câu nguyên văn ghép từ mảnh đã dịch không tính là mới. Đọc lại 14/14 đích và 14/14 nguồn pin; raw key và thứ tự đúng, 0 lỗi placeholder/tag/newline/edge/NFC, 117 cờ số cũ (giảm 1, không thêm mới). Không test trong game. Danh mục context/batches/V0275_066.json.
+Lô 66 (27/12 VN): Chốt đợt: 24.020/30.022 khóa có giá trị (80,01%), 23.999 khác nguồn, 21 giữ nguyên, 6.002 trống. Từ đầu đợt +885 giá trị nguồn chính, 116 hiệu đính, 625 bản nháp ngoài nguồn chính, 113 câu nguyên văn ghép từ mảnh đã dịch không tính là mới. Đọc lại 14/14 đích và 14/14 nguồn pin; raw key và thứ tự đúng, 0 lỗi placeholder/tag/newline/edge/NFC, 117 cờ số cũ (giảm 1, không thêm mới). Không test trong game. Danh mục context/batches/V0275_066.json.
+
+Lô 67 (27/12 VN): Đính chính số hiệu đính từ ledger từng lô: 116 (59 ở lô 53 + 57 ở lô 60), không phải 176. Số khóa đã điền 24.020, 6.002 trống, 625 nháp riêng không đổi. Danh mục context/batches/V0275_067.json.
