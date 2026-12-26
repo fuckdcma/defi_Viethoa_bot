@@ -272,3 +272,5 @@ Lô 131 (27/12 VN): Đối chiếu toàn bộ 1.226 line_variant với đúng d�
 Lô 132 (27/12 VN): Rà 1.206 chuỗi direct Extra/Review ngắn; sửa 81 khóa, gồm PATIENT là KIÊN NHẪN (service_record), ATGM NO.2, thông báo save, trạng thái quyền kiểm soát; IN THE FIELD tách 2 ngữ cảnh. Danh mục context/batches/V0275_132.json.
 
 Lô 133 (27/12 VN): Rà 534 chuỗi direct Extra/Review dài 28–59; 97 hiệu đính, gồm thương binh/tù binh, suất căn cứ tiền phương, kết nối phòng và CHIẾN TUYẾN BIẾN ĐỘNG. Danh mục context/batches/V0275_133.json.
+
+Lô 134 (27/12 VN): Rà 188 chuỗi direct Extra/Review dài >=60; 69 hiệu đính về đồ họa LOD, phòng chờ, báo cáo trận, thuật ngữ tiếp tế và quyền chỉ huy. Danh mục context/batches/V0275_134.json.
