@@ -212,3 +212,5 @@ Lô 101 (27/12 VN): Vietnamese progress: neutral affiliation format with exact f
 Lô 102 (27/12 VN): Vietnamese progress: correct surrender vs rescue dialogue, prisoner intel and HUD wording Danh mục context/batches/V0275_102.json.
 
 Lô 103 (27/12 VN): Vietnamese progress: correct prisoner exchange, supply income and fatigued prisoner dialogue Danh mục context/batches/V0275_103.json.
+
+Lô 104 (27/12 VN): Vietnamese progress: improve tutorial notification, vehicle occupancy, rescue and POW status Danh mục context/batches/V0275_104.json.
