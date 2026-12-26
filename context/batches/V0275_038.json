@@ -1,0 +1,1969 @@
+{
+  "base": "d93195f77a6e4e10e30c44bc9a0cc6ccb27baf2a",
+  "files": {
+    "Translated/05_Review.json": [
+      {
+        "ordinal": 239,
+        "key": "[armytest] no armies screen -- it is built with the ",
+        "before": "",
+        "after": "[armytest] không có màn hình lực lượng -- màn hình được dựng cùng "
+      },
+      {
+        "ordinal": 299,
+        "key": "[blocktest] roof: the cursor at %v meets the roof at %v (garrison cue: %s)",
+        "before": "",
+        "after": "[blocktest] mái: con trỏ tại %v chạm mái tại %v (gợi ý trú quân: %s)"
+      },
+      {
+        "ordinal": 591,
+        "key": "[dragtest] joiner: %d frames of its screen saved in %s",
+        "before": "",
+        "after": "[dragtest] máy khách: lưu %d khung hình màn hình vào %s"
+      },
+      {
+        "ordinal": 592,
+        "key": "[dragtest] joiner: filming its screen from %s going down",
+        "before": "",
+        "after": "[dragtest] máy khách: quay màn hình từ %s đang gục xuống"
+      },
+      {
+        "ordinal": 690,
+        "key": "[fobtest] glow %s, build mode %s",
+        "before": "",
+        "after": "[fobtest] phát sáng %s, chế độ xây dựng %s"
+      },
+      {
+        "ordinal": 1147,
+        "key": "[modetest] hosting=%s mode=%s focus=%s",
+        "before": "",
+        "after": "[modetest] chủ phòng=%s chế độ=%s tâm nhìn=%s"
+      },
+      {
+        "ordinal": 1343,
+        "key": "[nettest]   the joiner lacks %s: %s, team %d, at (%.0f, %.0f), dead %s; told of it %s, passed over %s; host id %d, first sent %.1f s ago",
+        "before": "",
+        "after": "[nettest]   máy khách thiếu %s: %s, phe %d, tại (%.0f, %.0f), đã chết %s; đã báo %s, bỏ qua %s; ID máy chủ %d, gửi lần đầu %.1f s trước"
+      },
+      {
+        "ordinal": 1352,
+        "key": "[nettest] %s  ...and %s where the host's did: %d of %d%s",
+        "before": "",
+        "after": "[nettest] %s  ...và %s ở nơi tương ứng với máy chủ: %d trong %d%s"
+      },
+      {
+        "ordinal": 1353,
+        "key": "[nettest] %s  ...and died the same death (host %s, joiner %s)",
+        "before": "",
+        "after": "[nettest] %s  ...và chết giống nhau (máy chủ %s, máy khách %s)"
+      },
+      {
+        "ordinal": 1356,
+        "key": "[nettest] %s  ...and its drawn pelvis never jumped while %s had him: worst step %.2f m a 60th of a second between drawn frames (%s; the host's own %.2f, %s), %.2f allowed; between frames as they came %.2f m (host %.2f)",
+        "before": "",
+        "after": "[nettest] %s  ...và khung chậu được vẽ không nhảy khi %s giữ: bước lớn nhất %.2f m mỗi phần 60 của giây giữa các khung đã vẽ (%s; máy chủ %.2f, %s), cho phép %.2f; giữa các khung khi tới %.2f m (máy chủ %.2f)"
+      },
+      {
+        "ordinal": 1357,
+        "key": "[nettest] %s  ...and never slid them: %d of %d frames a copy on the set moved over %.2f m/s its take was moving him (%.0f%%)%s",
+        "before": "",
+        "after": "[nettest] %s  ...không bao giờ trượt: %d trong %d khung hình có bản sao trên bộ hoạt ảnh di chuyển hơn %.2f m/s so với hoạt ảnh (%.0f%%)%s"
+      },
+      {
+        "ordinal": 1366,
+        "key": "[nettest] %s  ...each made whole seen whole on the joiner: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  ...mỗi đối tượng được phục hồi nguyên vẹn cũng hiển thị nguyên vẹn trên máy khách: %d trong %d"
+      },
+      {
+        "ordinal": 1369,
+        "key": "[nettest] %s  ...his map up over them: %d pairs of chips near each other, the stack's part jumped %d times in %d frames",
+        "before": "",
+        "after": "[nettest] %s  ...bản đồ hiện phía trên: %d cặp dấu gần nhau, phần xếp chồng nhảy %d lần trong %d khung hình"
+      },
+      {
+        "ordinal": 1373,
+        "key": "[nettest] %s  ...its crates inside: %d there, %d on the host",
+        "before": "",
+        "after": "[nettest] %s  ...các hòm bên trong: %d tại đây, %d trên máy chủ"
+      },
+      {
+        "ordinal": 1374,
+        "key": "[nettest] %s  ...its doors opened on the joiner (to %.2f)",
+        "before": "",
+        "after": "[nettest] %s  ...cửa đã mở trên máy khách (tới %.2f)"
+      },
+      {
+        "ordinal": 1375,
+        "key": "[nettest] %s  ...its driver at the wheel on the joiner",
+        "before": "",
+        "after": "[nettest] %s  ...lái xe ngồi ở vô lăng trên máy khách"
+      },
+      {
+        "ordinal": 1379,
+        "key": "[nettest] %s  ...its rear door opened on the joiner (to %.2f)",
+        "before": "",
+        "after": "[nettest] %s  ...cửa sau đã mở trên máy khách (tới %.2f)"
+      },
+      {
+        "ordinal": 1381,
+        "key": "[nettest] %s  ...its supply and men as the host's: the joiner reads %.0f supply and %.1f men, the host %.0f and %.1f",
+        "before": "",
+        "after": "[nettest] %s  ...điểm tiếp tế và quân số như máy chủ: máy khách đọc %.0f điểm tiếp tế và %.1f quân số, máy chủ %.0f và %.1f"
+      },
+      {
+        "ordinal": 1382,
+        "key": "[nettest] %s  ...its three aboard: %d there, %d on the host",
+        "before": "",
+        "after": "[nettest] %s  ...ba người trên xe: %d tại đây, %d trên máy chủ"
+      },
+      {
+        "ordinal": 1395,
+        "key": "[nettest] %s  ...the passenger sat and two standing in the bed: %d sat, %d standing there (host %s)",
+        "before": "",
+        "after": "[nettest] %s  ...hành khách ngồi và hai người đứng ở thùng xe: %d ngồi, %d đứng tại đây (máy chủ %s)"
+      },
+      {
+        "ordinal": 1396,
+        "key": "[nettest] %s  a base's owner on the joiner: %d of %d the host's",
+        "before": "",
+        "after": "[nettest] %s  chủ sở hữu căn cứ trên máy khách: %d trong %d khớp máy chủ"
+      },
+      {
+        "ordinal": 1406,
+        "key": "[nettest] %s  a hull's order reaches the joiner's interface: %s (host %s)",
+        "before": "",
+        "after": "[nettest] %s  lệnh của xe tới giao diện máy khách: %s (máy chủ %s)"
+      },
+      {
+        "ordinal": 1409,
+        "key": "[nettest] %s  a joiner's note: %s",
+        "before": "",
+        "after": "[nettest] %s  ghi chú của máy khách: %s"
+      },
+      {
+        "ordinal": 1412,
+        "key": "[nettest] %s  a medic's carry on the joiner: the host sent %d, the joiner had %d and drew %d on the takes%s%s",
+        "before": "",
+        "after": "[nettest] %s  quân y khiêng thương binh trên máy khách: máy chủ gửi %d, máy khách có %d và vẽ %d trên hoạt ảnh%s%s"
+      },
+      {
+        "ordinal": 1418,
+        "key": "[nettest] %s  aid takes: the joiner's men played the host's acts -- host %d joiner %d%s",
+        "before": "",
+        "after": "[nettest] %s  hoạt ảnh cứu thương: binh sĩ máy khách phát hoạt động của máy chủ -- máy chủ %d máy khách %d%s"
+      },
+      {
+        "ordinal": 1422,
+        "key": "[nettest] %s  balaclavas under them host %d joiner %d",
+        "before": "",
+        "after": "[nettest] %s  khăn trùm đầu bên dưới: máy chủ %d máy khách %d"
+      },
+      {
+        "ordinal": 1423,
+        "key": "[nettest] %s  blood on walls and floors: %d marks on the host, %d on the joiner, %d alike number for number (sent %d, taken %d)",
+        "before": "",
+        "after": "[nettest] %s  máu trên tường và sàn: %d dấu trên máy chủ, %d trên máy khách, %d khớp từng số (gửi %d, nhận %d)"
+      },
+      {
+        "ordinal": 1424,
+        "key": "[nettest] %s  blood primitives host %d joiner %d (applied %d, sent %d)",
+        "before": "",
+        "after": "[nettest] %s  đối tượng cơ sở hiệu ứng máu: máy chủ %d máy khách %d (áp dụng %d, gửi %d)"
+      },
+      {
+        "ordinal": 1425,
+        "key": "[nettest] %s  blood shapes on the joiner are the host's, number for number: %d of %d",
+        "before": "",
+        "after": "[nettest] %s  hình vết máu trên máy khách khớp từng số với máy chủ: %d trong %d"
+      },
+      {
+        "ordinal": 1426,
+        "key": "[nettest] %s  blood that lies on floors: %d on the host, %d on the joiner; of the %d it holds as the host does %d on the same floor%s",
+        "before": "",
+        "after": "[nettest] %s  máu trên sàn: %d trên máy chủ, %d trên máy khách; trong %d dấu, giữ %d trên cùng tầng như máy chủ%s"
+      },
+      {
+        "ordinal": 1427,
+        "key": "[nettest] %s  body falls host sent %d, joiner began %d (%d on a rig of its own)%s",
+        "before": "",
+        "after": "[nettest] %s  cơ thể gục xuống: máy chủ gửi %d, máy khách bắt đầu %d (%d trên khung xương riêng)%s"
+      },
+      {
+        "ordinal": 1428,
+        "key": "[nettest] %s  body throws host sent %d, joiner received %d (%d on a body of its own)%s",
+        "before": "",
+        "after": "[nettest] %s  cơ thể bị hất: máy chủ gửi %d, máy khách nhận %d (%d trên cơ thể riêng)%s"
+      },
+      {
+        "ordinal": 1429,
+        "key": "[nettest] %s  brush: every stroke the same on both machines (host %s, joiner %s)",
+        "before": "",
+        "after": "[nettest] %s  cọ: mọi nét giống nhau trên cả hai máy (máy chủ %s, máy khách %s)"
+      },
+      {
+        "ordinal": 1430,
+        "key": "[nettest] %s  brush: the joiner's strokes staked here, in its presets (%d: %s)",
+        "before": "",
+        "after": "[nettest] %s  cọ: nét của máy khách được đặt ở đây, trong cấu hình mẫu (%d: %s)"
+      },
+      {
+        "ordinal": 1433,
+        "key": "[nettest] %s  CITY ASSAULT: the joiner's city is the host's, off the config: %s, %d panel blocks where the host's stand (the host's %s, %d)",
+        "before": "",
+        "after": "[nettest] %s  TẤN CÔNG ĐÔ THỊ: thành phố của máy khách khớp máy chủ, từ cấu hình: %s, %d khu nhà lắp ghép tại vị trí của máy chủ (máy chủ %s, %d)"
+      },
+      {
+        "ordinal": 1434,
+        "key": "[nettest] %s  DEFEND, A BUDDY: the joiner on the %s side; the host counts %d player%s on the defenders' side, the waves x%.1f (x%.1f a buddy)",
+        "before": "",
+        "after": "[nettest] %s  PHÒNG THỦ, BẠN CHƠI: máy khách ở phe %s; máy chủ đếm %d người chơi%s ở phe phòng thủ, các đợt x%.1f (x%.1f mỗi bạn chơi)"
+      },
+      {
+        "ordinal": 1435,
+        "key": "[nettest] %s  DEFEND, START NOW: the joiner's plate offered %s through the quiet; the host's war %s",
+        "before": "",
+        "after": "[nettest] %s  PHÒNG THỦ, BẮT ĐẦU NGAY: bảng máy khách đưa ra %s trong khoảng lặng; cuộc chiến máy chủ %s"
+      },
+      {
+        "ordinal": 1436,
+        "key": "[nettest] %s  DEFEND, THE MARKER ARROWS: the joiner lays %d arrow%s (the host %d)%s",
+        "before": "",
+        "after": "[nettest] %s  PHÒNG THỦ, MŨI TÊN ĐÁNH DẤU: máy khách đặt %d mũi tên%s (máy chủ %d)%s"
+      },
+      {
+        "ordinal": 1437,
+        "key": "[nettest] %s  DEFEND: the joiner sees the host's war -- DEFEND %s, wave %d (the host's %d), x%.2f (the host's x%.2f), its plate %s, its warning %s (%d gate%s warned, the host's snapshot %d)",
+        "before": "",
+        "after": "[nettest] %s  PHÒNG THỦ: máy khách thấy cuộc chiến máy chủ -- PHÒNG THỦ %s, đợt %d (máy chủ %d), x%.2f (máy chủ x%.2f), bảng %s, cảnh báo %s (%d lối vào%s được báo, snapshot máy chủ %d)"
+      },
+      {
+        "ordinal": 1439,
+        "key": "[nettest] %s  drag: a casualty's drawn body stays with the man on the joiner: his pelvis %.2f m off him at most (%.2f allowed; the host's own %.2f)",
+        "before": "",
+        "after": "[nettest] %s  kéo thương binh: hình cơ thể thương binh đi cùng nhân vật trên máy khách: khung chậu lệch tối đa %.2f m (cho phép %.2f; máy chủ %.2f)"
+      },
+      {
+        "ordinal": 1440,
+        "key": "[nettest] %s  drag: his shoulders are in the hands that hold him on the joiner: %.2f m off them at most (%.2f allowed; the host's own %.2f)",
+        "before": "",
+        "after": "[nettest] %s  kéo thương binh: vai nằm trong tay người giữ trên máy khách: lệch tối đa %.2f m (cho phép %.2f; máy chủ %.2f)"
+      },
+      {
+        "ordinal": 1441,
+        "key": "[nettest] %s  drag: nobody's body is thrown on the joiner: its pace %.1f m/s at most (%.1f allowed; the host's own %.1f)",
+        "before": "",
+        "after": "[nettest] %s  kéo thương binh: không cơ thể nào bị hất trên máy khách: tốc độ tối đa %.1f m/s (cho phép %.1f; máy chủ %.1f)"
+      },
+      {
+        "ordinal": 1443,
+        "key": "[nettest] %s  drag: the joiner saw %d casualties on the end of a drag, taken hold of %d times (the host's %d, %d)",
+        "before": "",
+        "after": "[nettest] %s  kéo thương binh: máy khách thấy %d thương binh được kéo, giữ lấy %d lần (máy chủ %d, %d)"
+      },
+      {
+        "ordinal": 1447,
+        "key": "[nettest] %s  every car's state on the joiner is the host's (as the host's stood %s): %d parked, %d wrecks, %d flat, %d gone%s",
+        "before": "",
+        "after": "[nettest] %s  trạng thái mỗi xe trên máy khách giống máy chủ (khi máy chủ %s): %d đỗ, %d xác xe, %d bị ép bẹp, %d đã mất%s"
+      },
+      {
+        "ordinal": 1452,
+        "key": "[nettest] %s  FLOOR VIEW: on the joiner's screen, cut to storey %d, every staged man on another storey is a line and none on it is (%d of the %d still alive as they should be, of %d staged, read mesh by mesh: %d meshes; %d of them hidden by its fog%s)",
+        "before": "",
+        "after": "[nettest] %s  XEM TẦNG: trên màn hình máy khách, cắt đến tầng %d, mọi binh sĩ mẫu ở tầng khác là đường viền, không ai ở tầng này là đường viền (%d trong %d còn sống như dự kiến, trong %d mẫu, đọc từng lưới: %d lưới; %d bị sương che%s)"
+      },
+      {
+        "ordinal": 1453,
+        "key": "[nettest] %s  FLOOR VIEW: the cut put back on the joiner's screen: nobody is a line (%d)",
+        "before": "",
+        "after": "[nettest] %s  XEM TẦNG: khôi phục mặt cắt trên màn hình máy khách: không ai còn là đường viền (%d)"
+      },
+      {
+        "ordinal": 1454,
+        "key": "[nettest] %s  FLOOR VIEW: the joiner's building view is up, its line %s and its numbers %s, as the host's",
+        "before": "",
+        "after": "[nettest] %s  XEM TẦNG: chế độ xem công trình trên máy khách đang mở, đường viền %s và số liệu %s như máy chủ"
+      },
+      {
+        "ordinal": 1455,
+        "key": "[nettest] %s  FLOOR VIEW: the joiner's numbers count its own side (%d) as yours and of the others only the men its fog shows: yours %s, theirs %s (wanted %s and %s; %d of its own staged; numbers up on its screen: %s)",
+        "before": "",
+        "after": "[nettest] %s  XEM TẦNG: số liệu máy khách tính quân phe mình (%d) là quân ta và phe khác chỉ tính người thấy qua sương: quân ta %s, địch %s (mong đợi %s và %s; %d người phe mình được tạo mẫu; số trên màn hình: %s)"
+      },
+      {
+        "ordinal": 1463,
+        "key": "[nettest] %s  hill base: a barracks beside it on the top, y %.2f, built %s",
+        "before": "",
+        "after": "[nettest] %s  căn cứ trên đồi: doanh trại cạnh đó trên đỉnh, y %.2f, đã xây %s"
+      },
+      {
+        "ordinal": 1465,
+        "key": "[nettest] %s  hill base: side 0's base on terrace %d at (%.0f, %.0f), y %.2f of the top's %.2f, built %s",
+        "before": "",
+        "after": "[nettest] %s  căn cứ trên đồi: căn cứ phe 0 trên bậc %d tại (%.0f, %.0f), y %.2f trên đỉnh %.2f, đã xây %s"
+      },
+      {
+        "ordinal": 1466,
+        "key": "[nettest] %s  hulls on the joiner: %d, host has %d",
+        "before": "",
+        "after": "[nettest] %s  số xe trên máy khách: %d, máy chủ có %d"
+      },
+      {
+        "ordinal": 1467,
+        "key": "[nettest] %s  hulls' running gear and crews on the joiner match the host's: %d of %d (tracks, tyres, seats, chains)",
+        "before": "",
+        "after": "[nettest] %s  hệ thống di chuyển và kíp xe trên máy khách khớp máy chủ: %d trong %d (xích, lốp, ghế, dây xích)"
+      },
+      {
+        "ordinal": 1468,
+        "key": "[nettest] %s  INDUSTRIAL TOWN: the joiner laid the host's works, off the config: %s, plan %s, %d sheds raised (the host's %s, plan %s, %d)",
+        "before": "",
+        "after": "[nettest] %s  THỊ TRẤN CÔNG NGHIỆP: máy khách dựng công trình máy chủ từ cấu hình: %s, sơ đồ %s, dựng %d nhà kho (máy chủ %s, sơ đồ %s, %d)"
+      },
+      {
+        "ordinal": 1473,
+        "key": "[nettest] %s  joiner applied every works event: %d events, %d refused",
+        "before": "",
+        "after": "[nettest] %s  máy khách áp dụng mọi sự kiện công trình: %d sự kiện, từ chối %d"
+      },
+      {
+        "ordinal": 1474,
+        "key": "[nettest] %s  joiner's boxes on the ground and men at them matched the host's: %d of %d reports, %d of them with a box down%s",
+        "before": "",
+        "after": "[nettest] %s  hòm trên mặt đất và người bên cạnh trên máy khách khớp máy chủ: %d trong %d báo cáo, %d có hòm được đặt%s"
+      },
+      {
+        "ordinal": 1475,
+        "key": "[nettest] %s  joiner's stretchers matched the host's: %d of %d reports, %d of them with a stretcher in use%s",
+        "before": "",
+        "after": "[nettest] %s  cáng trên máy khách khớp máy chủ: %d trong %d báo cáo, %d có cáng đang dùng%s"
+      },
+      {
+        "ordinal": 1476,
+        "key": "[nettest] %s  joiner's works matched the host's: %d of %d reports%s",
+        "before": "",
+        "after": "[nettest] %s  công trình trên máy khách khớp máy chủ: %d trong %d báo cáo%s"
+      },
+      {
+        "ordinal": 1478,
+        "key": "[nettest] %s  kit: hull %s's design on the joiner (mask %s, skin '%s', model shows it %s, coat %s)",
+        "before": "",
+        "after": "[nettest] %s  mẫu thiết kế xe %s trên máy khách (mặt nạ %s, skin '%s', mô hình hiển thị %s, lớp sơn %s)"
+      },
+      {
+        "ordinal": 1482,
+        "key": "[nettest] %s  limping men on the joiner %d%s: drawn on the injured pack %d, on the right leg's set %d, seen walking on it %d%s",
+        "before": "",
+        "after": "[nettest] %s  binh sĩ đi khập khiễng trên máy khách %d%s: vẽ bằng bộ hoạt ảnh bị thương %d, bằng bộ chân phải %d, thấy đang đi %d%s"
+      },
+      {
+        "ordinal": 1485,
+        "key": "[nettest] %s  MAP GENERATOR: the joiner laid the host's map, off its code: %s, %.0f m across%s (the host's %s, %.0f m%s)",
+        "before": "",
+        "after": "[nettest] %s  TRÌNH TẠO BẢN ĐỒ: máy khách dựng bản đồ máy chủ từ mã: %s, rộng %.0f m%s (máy chủ %s, %.0f m%s)"
+      },
+      {
+        "ordinal": 1486,
+        "key": "[nettest] %s  MAP GENERATOR: the joiner lit and built the host's look: %s (the host's %s; hour/towns/city/snow/autumn)",
+        "before": "",
+        "after": "[nettest] %s  TRÌNH TẠO BẢN ĐỒ: máy khách thiết lập ánh sáng và dựng cảnh máy chủ: %s (máy chủ %s; giờ/thị trấn/thành phố/tuyết/mùa thu)"
+      },
+      {
+        "ordinal": 1487,
+        "key": "[nettest] %s  men aboard hulls, as the joiner's interface counts them: most %d (host %d)",
+        "before": "",
+        "after": "[nettest] %s  người trên xe theo giao diện máy khách đếm: tối đa %d (máy chủ %d)"
+      },
+      {
+        "ordinal": 1488,
+        "key": "[nettest] %s  men up on their feet with a body or a lie on the joiner's copy %d%s; joiner handed back %d",
+        "before": "",
+        "after": "[nettest] %s  binh sĩ đứng trên chân nhưng có cơ thể vật lý hoặc tư thế nằm trên bản sao máy khách %d%s; máy khách trả lại %d"
+      },
+      {
+        "ordinal": 1489,
+        "key": "[nettest] %s  MISSION: the men the mission seated in its carriers, hull by hull, as the host had them: %d of %d hulls (the host %d inside and %d on top, the joiner's screen %d and %d)",
+        "before": "",
+        "after": "[nettest] %s  NHIỆM VỤ: binh sĩ nhiệm vụ xếp trên xe chở quân, từng xe như máy chủ: %d trong %d xe (máy chủ %d bên trong và %d trên nóc, màn hình máy khách %d và %d)"
+      },
+      {
+        "ordinal": 1494,
+        "key": "[nettest] %s  ORDERED AS A SQUAD (--oldorderedsquad): frontlines: the joiner's unit off its lorry is a section on its screen, its card the roster with CREATE SQUAD -- the report (seen %s, formed %s, CREATE SQUAD %s)",
+        "before": "",
+        "after": "[nettest] %s  ĐƯỢC ĐIỀU THEO TIỂU ĐỘI (--oldorderedsquad): Chiến tuyến: đơn vị máy khách xuống xe là phân đội trên màn hình, thẻ là danh sách có TẠO TIỂU ĐỘI -- báo cáo (thấy %s, đã lập %s, TẠO TIỂU ĐỘI %s)"
+      },
+      {
+        "ordinal": 1500,
+        "key": "[nettest] %s  porter kits on the joiner: %d, host %d (joiner's last: %s)",
+        "before": "",
+        "after": "[nettest] %s  bộ dụng cụ vận chuyển trên máy khách: %d, máy chủ %d (cuối máy khách: %s)"
+      },
+      {
+        "ordinal": 1502,
+        "key": "[nettest] %s  rejoin%s: %d of his kept at his leaving, %d given back when he was live again; his own screen holds %d men of his own",
+        "before": "",
+        "after": "[nettest] %s  kết nối lại%s: giữ %d khi rời, trả %d khi hoạt động lại; màn hình máy khách giữ %d binh sĩ của mình"
+      },
+      {
+        "ordinal": 1505,
+        "key": "[nettest] %s  runners with crates: the host sent %d, the joiner had %d with crates and drew %d of them on the takes%s",
+        "before": "",
+        "after": "[nettest] %s  liên lạc viên mang hòm: máy chủ gửi %d, máy khách có %d người mang hòm và vẽ %d trên hoạt ảnh%s"
+      },
+      {
+        "ordinal": 1506,
+        "key": "[nettest] %s  self-aid: dressings and tourniquets on host %d joiner %d (applied %d, sent %d)",
+        "before": "",
+        "after": "[nettest] %s  tự sơ cứu: băng và garô trên máy chủ %d máy khách %d (áp dụng %d, gửi %d)"
+      },
+      {
+        "ordinal": 1509,
+        "key": "[nettest] %s  SQUAD RECRUITMENT: the joiner bought a %s through the command layer (it bought: %s)",
+        "before": "",
+        "after": "[nettest] %s  TUYỂN TIỂU ĐỘI: máy khách mua %s qua lớp điều khiển (đã mua: %s)"
+      },
+      {
+        "ordinal": 1512,
+        "key": "[nettest] %s  stop (the control, --oldstop): no STOP went over the wire (heard %d, the joiner sent %s)",
+        "before": "",
+        "after": "[nettest] %s  dừng (đối chứng, --oldstop): không có lệnh DỪNG qua mạng (nghe %d, máy khách gửi %s)"
+      },
+      {
+        "ordinal": 1513,
+        "key": "[nettest] %s  stop: the joiner's men stopped where they stood and held (%s)",
+        "before": "",
+        "after": "[nettest] %s  dừng: binh sĩ máy khách dừng tại chỗ và giữ nguyên (%s)"
+      },
+      {
+        "ordinal": 1514,
+        "key": "[nettest] %s  stop: the joiner's screen has them where the host has them (%.1f m apart)",
+        "before": "",
+        "after": "[nettest] %s  dừng: màn hình máy khách hiện họ tại vị trí máy chủ (cách %.1f m)"
+      },
+      {
+        "ordinal": 1515,
+        "key": "[nettest] %s  stop: the joiner's STOP reached the host and was made there (heard %d, %d men)",
+        "before": "",
+        "after": "[nettest] %s  dừng: lệnh DỪNG của máy khách đến máy chủ và được thực hiện (nhận %d, %d binh sĩ)"
+      },
+      {
+        "ordinal": 1516,
+        "key": "[nettest] %s  stretchers on the joiner: %d, host %d",
+        "before": "",
+        "after": "[nettest] %s  cáng trên máy khách: %d, máy chủ %d"
+      },
+      {
+        "ordinal": 1518,
+        "key": "[nettest] %s  supplylines: no general's tally on the joiner (a joiner has no general, so sends Sentry no general's line)",
+        "before": "",
+        "after": "[nettest] %s  tuyến tiếp tế: không có số liệu chỉ huy trên máy khách (máy khách không có chỉ huy, nên không gửi dòng chỉ huy cho Sentry)"
+      },
+      {
+        "ordinal": 1519,
+        "key": "[nettest] %s  supplylines: the joiner plays SUPPLY LINES off the match's config (joiner %s, host %s; the joiner's side %d, the host has it as %d)",
+        "before": "",
+        "after": "[nettest] %s  tuyến tiếp tế: máy khách chơi TUYẾN TIẾP TẾ từ cấu hình trận (máy khách %s, máy chủ %s; phe máy khách %d, máy chủ lưu là %d)"
+      },
+      {
+        "ordinal": 1520,
+        "key": "[nettest] %s  supplylines: the joiner's lorry, asked for as a click does, %s; bought for side %d on the host: %d, standing bought: %d",
+        "before": "",
+        "after": "[nettest] %s  tuyến tiếp tế: xe tải máy khách yêu cầu như thao tác nhấp, %s; mua cho phe %d trên máy chủ: %d, đã mua và đứng %d"
+      },
+      {
+        "ordinal": 1521,
+        "key": "[nettest] %s  supplylines: the lost lorry back by itself %s after it was lost, the joiner %s; living lorries of side %d: joiner %d, host %d",
+        "before": "",
+        "after": "[nettest] %s  tuyến tiếp tế: xe tải mất tự quay lại %s sau khi mất, máy khách %s; xe tải còn hoạt động phe %d: máy khách %d, máy chủ %d"
+      },
+      {
+        "ordinal": 1522,
+        "key": "[nettest] %s  supplylines: the lost lorry's clock on the joiner's base panel, 5 s after each heard of it: joiner %s, host %s (base %d here, %d there)%s",
+        "before": "",
+        "after": "[nettest] %s  tuyến tiếp tế: bộ đếm xe tải mất trên bảng căn cứ máy khách, 5 s sau khi mỗi bên được báo: máy khách %s, máy chủ %s (căn cứ %d tại đây, %d tại đó)%s"
+      },
+      {
+        "ordinal": 1523,
+        "key": "[nettest] %s  taken in, the purse: the joiner's side reads %d on the joiner, %d on the host (within %d)",
+        "before": "",
+        "after": "[nettest] %s  tiếp nhận, ngân sách: phe máy khách đọc %d trên máy khách, %d trên máy chủ (trong mức %d)"
+      },
+      {
+        "ordinal": 1527,
+        "key": "[nettest] %s  the alarm the host set off sounded on the joiner: car %d for 14 s (%d sent, the joiner's %s)",
+        "before": "",
+        "after": "[nettest] %s  cảnh báo máy chủ kích hoạt vang trên máy khách: xe %d trong 14 s (%d đã gửi, máy khách %s)"
+      },
+      {
+        "ordinal": 1528,
+        "key": "[nettest] %s  the ambulance's medics on the joiner: the host named %d, the joiner had %d, %d of them unarmed",
+        "before": "",
+        "after": "[nettest] %s  quân y xe cứu thương trên máy khách: máy chủ nêu %d, máy khách có %d, %d không vũ trang"
+      },
+      {
+        "ordinal": 1547,
+        "key": "[nettest] %s  the building exhales: the joiner planned the host's puffs -- foot, size, take, moment (%d of %d, the joiner %d: %s%s)%s",
+        "before": "",
+        "after": "[nettest] %s  tòa nhà phả bụi: máy khách lập hiệu ứng bụi của máy chủ -- chân, kích thước, hoạt ảnh, thời điểm (%d trong %d, máy khách %d: %s%s)%s"
+      },
+      {
+        "ordinal": 1551,
+        "key": "[nettest] %s  the car a hull drove over is flat on the joiner and its hull gone: car %d",
+        "before": "",
+        "after": "[nettest] %s  xe dân sự bị xe quân sự cán đã bẹp trên máy khách và thân xe biến mất: xe %d"
+      },
+      {
+        "ordinal": 1555,
+        "key": "[nettest] %s  the casualties in a tent's beds, on the joiner: the host had up to %d, the joiner %d",
+        "before": "",
+        "after": "[nettest] %s  thương binh trên giường lều quân y, trên máy khách: máy chủ có tối đa %d, máy khách %d"
+      },
+      {
+        "ordinal": 1556,
+        "key": "[nettest] %s  the chain on the host: %s",
+        "before": "",
+        "after": "[nettest] %s  dây chuyền trên máy chủ: %s"
+      },
+      {
+        "ordinal": 1564,
+        "key": "[nettest] %s  the door pushed open before the joiner was in is open on it",
+        "before": "",
+        "after": "[nettest] %s  cửa được đẩy mở trước khi máy khách vào cũng mở trên máy khách"
+      },
+      {
+        "ordinal": 1565,
+        "key": "[nettest] %s  the doors knocked flat lie on the joiner as on the host: %d the same%s",
+        "before": "",
+        "after": "[nettest] %s  cửa bị đánh đổ nằm trên máy khách như máy chủ: %d cái giống nhau%s"
+      },
+      {
+        "ordinal": 1566,
+        "key": "[nettest] %s  the doors open on the joiner are the ones open on the host: %d shut there, %d here",
+        "before": "",
+        "after": "[nettest] %s  cửa mở trên máy khách đúng là cửa mở trên máy chủ: %d đóng tại đó, %d tại đây"
+      },
+      {
+        "ordinal": 1573,
+        "key": "[nettest] %s  THE FORCES IN THE RTS: the RIFLE SQUAD trained for the joiner's force came out as force %d's of team %d (squads out by force: %s)",
+        "before": "",
+        "after": "[nettest] %s  LỰC LƯỢNG TRONG RTS: TIỂU ĐỘI SÚNG TRƯỜNG huấn luyện cho lực lượng máy khách xuất hiện thuộc lực lượng %d của phe %d (tiểu đội ra theo lực lượng: %s)"
+      },
+      {
+        "ordinal": 1575,
+        "key": "[nettest] %s  THE GENERATOR'S ZONES: the joiner has the host's zones (each ring's middle and radius too): %d lettered %s, %d forward bases a side, its base card counts against %d, %d of %d towns drawn as their zone (the host's %d lettered %s, %d a side)",
+        "before": "",
+        "after": "[nettest] %s  CÁC KHU VỰC CỦA TRÌNH TẠO: máy khách có các khu vực của máy chủ (cả tâm và bán kính từng vòng): %d mang chữ %s, %d căn cứ tiền phương mỗi phe, thẻ căn cứ đếm theo %d, %d trong %d thị trấn vẽ thành khu vực của chúng (máy chủ %d mang chữ %s, %d mỗi phe)"
+      },
+      {
+        "ordinal": 1579,
+        "key": "[nettest] %s  the green crosses the joiner would draw over its own men: up to %d at once",
+        "before": "",
+        "after": "[nettest] %s  dấu cộng xanh máy khách sẽ vẽ trên quân mình: tối đa %d cùng lúc"
+      },
+      {
+        "ordinal": 1585,
+        "key": "[nettest] %s  the hold let go with the joiner in (%d live)",
+        "before": "",
+        "after": "[nettest] %s  giải phóng trạng thái chờ khi máy khách đã vào (%d đang hoạt động)"
+      },
+      {
+        "ordinal": 1588,
+        "key": "[nettest] %s  the house hits: the joiner laid each pair's one shadow as the host did (%d of %d)%s",
+        "before": "",
+        "after": "[nettest] %s  vết trúng trên nhà: máy khách đặt bóng đơn của mỗi cặp như máy chủ (%d trong %d)%s"
+      },
+      {
+        "ordinal": 1591,
+        "key": "[nettest] %s  the HQ raised again: %d of the %d HQs raised again have their three on the host%s",
+        "before": "",
+        "after": "[nettest] %s  sở chỉ huy dựng lại: %d trong %d sở chỉ huy dựng lại có đủ ba người trên máy chủ%s"
+      },
+      {
+        "ordinal": 1592,
+        "key": "[nettest] %s  the HQ's three: the joiner's screen has %d of the host's %d men in their HQs, each his kind within %.1f m of his place%s",
+        "before": "",
+        "after": "[nettest] %s  ba người của sở chỉ huy: màn hình máy khách có %d trong %d binh sĩ của máy chủ tại các sở chỉ huy, mỗi loại đúng trong phạm vi %.1f m quanh vị trí%s"
+      },
+      {
+        "ordinal": 1598,
+        "key": "[nettest] %s  the joiner bought a medevac man through its command layer (bought: %s) and team 1's tent reads %d of %d on the host; the joiner's last report: rolls %s",
+        "before": "",
+        "after": "[nettest] %s  máy khách mua nhân viên tải thương qua lớp điều khiển (mua: %s) và lều quân y của phe 1 đọc %d trong %d trên máy chủ; báo cáo cuối máy khách: lượt %s"
+      },
+      {
+        "ordinal": 1599,
+        "key": "[nettest] %s  the joiner drew the host's men on %s: %d of %d (%.0f%%)%s%s",
+        "before": "",
+        "after": "[nettest] %s  máy khách vẽ binh sĩ máy chủ trên %s: %d trong %d (%.0f%%)%s%s"
+      },
+      {
+        "ordinal": 1602,
+        "key": "[nettest] %s  the joiner glazed the host's village windows: %d panes there, %d here",
+        "before": "",
+        "after": "[nettest] %s  máy khách lắp kính cửa sổ làng của máy chủ: %d tấm tại đó, %d tại đây"
+      },
+      {
+        "ordinal": 1603,
+        "key": "[nettest] %s  the joiner glazed the host's windows: %d there, %d here",
+        "before": "",
+        "after": "[nettest] %s  máy khách lắp kính cửa sổ máy chủ: %d tại đó, %d tại đây"
+      },
+      {
+        "ordinal": 1604,
+        "key": "[nettest] %s  the joiner hung the host's village doors: %d there, %d here",
+        "before": "",
+        "after": "[nettest] %s  máy khách lắp cửa làng của máy chủ: %d tại đó, %d tại đây"
+      },
+      {
+        "ordinal": 1606,
+        "key": "[nettest] %s  the joiner parked the host's cars: %d there, %d here, what stands where %s",
+        "before": "",
+        "after": "[nettest] %s  máy khách đỗ ô tô của máy chủ: %d tại đó, %d tại đây, vật ở vị trí nào %s"
+      },
+      {
+        "ordinal": 1607,
+        "key": "[nettest] %s  the joiner raised the host's parliament: %d pieces there, %d here",
+        "before": "",
+        "after": "[nettest] %s  máy khách dựng nghị viện của máy chủ: %d mảnh tại đó, %d tại đây"
+      },
+      {
+        "ordinal": 1608,
+        "key": "[nettest] %s  the joiner raised the host's works: %d sheds there, %d here, their pieces and the yards' things %s",
+        "before": "",
+        "after": "[nettest] %s  máy khách dựng công trình máy chủ: %d nhà kho tại đó, %d tại đây, các mảnh và vật thể trong sân %s"
+      },
+      {
+        "ordinal": 1613,
+        "key": "[nettest] %s  the joiner's hand carried out onto its map: the pick %s, want [%d]",
+        "before": "",
+        "after": "[nettest] %s  lựa chọn trên bản đồ máy khách được chuyển vào điều khiển: đã chọn %s, mong đợi [%d]"
+      },
+      {
+        "ordinal": 1614,
+        "key": "[nettest] %s  the joiner's lorries are the host's trucks: %d of %d (model, colour, boxes)",
+        "before": "",
+        "after": "[nettest] %s  xe tải của máy khách là xe tải máy chủ: %d trong %d (mô hình, màu, hòm)"
+      },
+      {
+        "ordinal": 1615,
+        "key": "[nettest] %s  the joiner's map pick carried into its hand (`CampaignSelCarry`): unit %d, %d of its men held in %d ms",
+        "before": "",
+        "after": "[nettest] %s  lựa chọn bản đồ máy khách chuyển vào điều khiển (`CampaignSelCarry`): đơn vị %d, giữ %d binh sĩ trong %d ms"
+      },
+      {
+        "ordinal": 1616,
+        "key": "[nettest] %s  the joiner's masts are the host's, standing and down: the joiner %s, the host %s",
+        "before": "",
+        "after": "[nettest] %s  cột của máy khách giống máy chủ, còn đứng và đã đổ: máy khách %s, máy chủ %s"
+      },
+      {
+        "ordinal": 1620,
+        "key": "[nettest] %s  the joiner's posts and their runners are the host's: the joiner %d posts %d runners, the host %d and %d",
+        "before": "",
+        "after": "[nettest] %s  chốt và liên lạc viên của máy khách giống máy chủ: máy khách %d chốt %d liên lạc viên, máy chủ %d và %d"
+      },
+      {
+        "ordinal": 1621,
+        "key": "[nettest] %s  the joiner's right-click on its map taken by the host: unit %d's goal %s, the click %s (%d ms)",
+        "before": "",
+        "after": "[nettest] %s  nhấp phải trên bản đồ máy khách được máy chủ nhận: mục đích đơn vị %d %s, lần nhấp %s (%d ms)"
+      },
+      {
+        "ordinal": 1622,
+        "key": "[nettest] %s  the joiner's side's %s drawn as the host's",
+        "before": "",
+        "after": "[nettest] %s  %s của phe máy khách được vẽ như máy chủ"
+      },
+      {
+        "ordinal": 1623,
+        "key": "[nettest] %s  the joiner's side's carrier came with its rifles in it: %d there, %d on the host",
+        "before": "",
+        "after": "[nettest] %s  xe chở quân của phe máy khách đến cùng lính súng trường bên trong: %d tại đó, %d trên máy chủ"
+      },
+      {
+        "ordinal": 1624,
+        "key": "[nettest] %s  the joiner's side's technical drawn as the host's: %s there, %s on the host",
+        "before": "",
+        "after": "[nettest] %s  xe bán tải vũ trang của phe máy khách được vẽ như máy chủ: %s tại đó, %s trên máy chủ"
+      },
+      {
+        "ordinal": 1625,
+        "key": "[nettest] %s  the joiner's side's UTILITY VEHICLE drawn as the host's: %s there, %s on the host",
+        "before": "",
+        "after": "[nettest] %s  XE ĐA DỤNG của phe máy khách được vẽ như máy chủ: %s tại đó, %s trên máy chủ"
+      },
+      {
+        "ordinal": 1630,
+        "key": "[nettest] %s  the match's drones option reaches the joiner: %s (host %s)",
+        "before": "",
+        "after": "[nettest] %s  tùy chọn UAV của trận đến máy khách: %s (máy chủ %s)"
+      },
+      {
+        "ordinal": 1631,
+        "key": "[nettest] %s  the mechanised squad's fourteen aboard on the joiner as on the host (host %d, joiner %d)",
+        "before": "",
+        "after": "[nettest] %s  mười bốn lính tiểu đội cơ giới trên xe ở máy khách như máy chủ (máy chủ %d, máy khách %d)"
+      },
+      {
+        "ordinal": 1632,
+        "key": "[nettest] %s  the men a tent healed beside it, on the joiner: the host sent %d words naming %d men, the joiner had %d words naming %d",
+        "before": "",
+        "after": "[nettest] %s  binh sĩ được lều quân y chữa gần đó, trên máy khách: máy chủ gửi %d thông điệp nêu %d người, máy khách có %d thông điệp nêu %d người"
+      },
+      {
+        "ordinal": 1634,
+        "key": "[nettest] %s  the men on the roof: %d of %d on the host, %d on the joiner's screen",
+        "before": "",
+        "after": "[nettest] %s  binh sĩ trên mái: %d trong %d trên máy chủ, %d trên màn hình máy khách"
+      },
+      {
+        "ordinal": 1643,
+        "key": "[nettest] %s  THE PRICES ON A JOINER'S SCREEN (%s): %s %d%s; the host charges that side %d%s",
+        "before": "",
+        "after": "[nettest] %s  GIÁ TRÊN MÀN HÌNH MÁY KHÁCH (%s): %s %d%s; máy chủ tính phe đó %d%s"
+      },
+      {
+        "ordinal": 1644,
+        "key": "[nettest] %s  THE QUIET UNITS: %s",
+        "before": "",
+        "after": "[nettest] %s  CÁC ĐƠN VỊ TRONG KHOẢNG LẶNG: %s"
+      },
+      {
+        "ordinal": 1664,
+        "key": "[nettest] %s  THE SHED'S CARDS%s: the joiner's click on its %s: its console %s -> %s (want %s), %s",
+        "before": "",
+        "after": "[nettest] %s  THẺ NHÀ KHO%s: máy khách nhấp %s: bảng điều khiển %s -> %s (mong đợi %s), %s"
+      },
+      {
+        "ordinal": 1665,
+        "key": "[nettest] %s  THE SHED'S OWNER ON THE JOINER: %d of the host's sheds on its copy, %s",
+        "before": "",
+        "after": "[nettest] %s  CHỦ SỞ HỮU NHÀ KHO TRÊN MÁY KHÁCH: %d nhà kho máy chủ trên bản sao, %s"
+      },
+      {
+        "ordinal": 1679,
+        "key": "[nettest] %s  the village panes broken on the joiner are the ones broken on the host: %d there, %d here (%d words sent)",
+        "before": "",
+        "after": "[nettest] %s  kính làng vỡ trên máy khách giống máy chủ: %d tại đó, %d tại đây (%d thông điệp đã gửi)"
+      },
+      {
+        "ordinal": 1687,
+        "key": "[nettest] %s  the windows broken on the joiner are the ones broken on the host: %d there, %d here (%d words sent)",
+        "before": "",
+        "after": "[nettest] %s  cửa sổ vỡ trên máy khách giống máy chủ: %d tại đó, %d tại đây (%d thông điệp đã gửi)"
+      },
+      {
+        "ordinal": 1691,
+        "key": "[nettest] %s  UNIT MARKS: every squad's figure on the joiner's screen is the host's (%d the same%s%s)",
+        "before": "",
+        "after": "[nettest] %s  DẤU ĐƠN VỊ: hình mỗi tiểu đội trên màn hình máy khách giống máy chủ (%d giống%s%s)"
+      },
+      {
+        "ordinal": 1692,
+        "key": "[nettest] %s  UNIT MARKS: on the joiner's screen a mark stands on its drawn unit (%.3f px out at most over %d readings, %d of them over a pixel, a unit going up to %.2f m a tick; the worst: %s)",
+        "before": "",
+        "after": "[nettest] %s  DẤU ĐƠN VỊ: dấu trên màn hình máy khách nằm trên đơn vị được vẽ (lệch tối đa %.3f px qua %d lần đọc, %d quá một pixel, đơn vị dịch tới %.2f m mỗi nhịp; tệ nhất: %s)"
+      },
+      {
+        "ordinal": 1693,
+        "key": "[nettest] %s  UNIT MARKS: the joiner's marks and list are up (%d marks of its side, %d in its list)",
+        "before": "",
+        "after": "[nettest] %s  DẤU ĐƠN VỊ: dấu và danh sách máy khách đang hiện (%d dấu phe mình, %d trong danh sách)"
+      },
+      {
+        "ordinal": 1694,
+        "key": "[nettest] %s  UNIT UI: the joiner's own switch hides the marks on its screen (%d up with it on, %d with it off), the host's screen keeps its own%s",
+        "before": "",
+        "after": "[nettest] %s  GIAO DIỆN ĐƠN VỊ: công tắc riêng máy khách ẩn dấu trên màn hình (%d hiện khi bật, %d khi tắt), màn hình máy chủ giữ riêng%s"
+      },
+      {
+        "ordinal": 1695,
+        "key": "[nettest] %s  veterans: grades summed host %d joiner %d (records sent %d, applied %d)",
+        "before": "",
+        "after": "[nettest] %s  cựu binh: tổng cấp bậc máy chủ %d máy khách %d (gửi %d bản ghi, áp dụng %d)"
+      },
+      {
+        "ordinal": 1696,
+        "key": "[nettest] %s  veterans: the joiner's men carry records %d of %d (host %d of %d)",
+        "before": "",
+        "after": "[nettest] %s  cựu binh: binh sĩ máy khách mang %d trong %d bản ghi (máy chủ %d trong %d)"
+      },
+      {
+        "ordinal": 1697,
+        "key": "[nettest] %s  veterans: the joiner's men wear their grade's kit, %d wrong of %d",
+        "before": "",
+        "after": "[nettest] %s  cựu binh: binh sĩ máy khách mặc trang bị theo cấp bậc, sai %d trong %d"
+      },
+      {
+        "ordinal": 1700,
+        "key": "[nettest] %s  WALLS DOWN AND LAMPS: on the joiner's screen the building it looked into has its walls down (%s) and %d of its rooms' lamps lit, %d casting",
+        "before": "",
+        "after": "[nettest] %s  TƯỜNG HẠ VÀ ĐÈN: trên màn hình máy khách, tòa nhà đang xem bên trong đã hạ tường (%s) và %d đèn phòng sáng, %d đổ bóng"
+      },
+      {
+        "ordinal": 1706,
+        "key": "[nettest] %s colours: the host's own men wear their seats' colours (%d)",
+        "before": "",
+        "after": "[nettest] %s màu sắc: binh sĩ máy chủ mang màu vị trí người chơi (%d)"
+      },
+      {
+        "ordinal": 1707,
+        "key": "[nettest] %s colours: the joiner read the host's seats' colours (%s; host %s)",
+        "before": "",
+        "after": "[nettest] %s màu sắc: máy khách đọc màu vị trí người chơi từ máy chủ (%s; máy chủ %s)"
+      },
+      {
+        "ordinal": 1708,
+        "key": "[nettest] %s colours: the joiner's men wear the host's tape, %d sides' players alike%s",
+        "before": "",
+        "after": "[nettest] %s màu sắc: binh sĩ máy khách mang dải màu của máy chủ, người chơi %d phe giống nhau%s"
+      },
+      {
+        "ordinal": 1709,
+        "key": "[nettest] %s MAP MARKS, BIG AND LOUD: the host's ping (the other side's) neither heard nor drawn on the joiner's machine (beeps %d, screen %d, radar/paper %d; the host's ping made: %s)",
+        "before": "",
+        "after": "[nettest] %s DẤU BẢN ĐỒ, LỚN VÀ RÕ: tín hiệu đánh dấu máy chủ (phe khác) không nghe hoặc vẽ trên máy khách (tiếng báo %d, màn hình %d, radar/bản đồ giấy %d; dấu máy chủ đã tạo: %s)"
+      },
+      {
+        "ordinal": 1710,
+        "key": "[nettest] %s MAP MARKS, BIG AND LOUD: the host's ping heard on its team-mate's machine, the joiner's (beeps for a team-mate's %d of %d; its badge drawn on the screen %d frames, the radar/paper %d; the joiner's own drawn %d/%d)",
+        "before": "",
+        "after": "[nettest] %s DẤU BẢN ĐỒ, LỚN VÀ RÕ: tín hiệu đánh dấu máy chủ nghe trên máy đồng đội, tức máy khách (tiếng báo đồng đội %d trong %d; huy hiệu vẽ trên màn hình %d khung, radar/bản đồ giấy %d; dấu riêng máy khách %d/%d)"
+      },
+      {
+        "ordinal": 1711,
+        "key": "[nettest] %s MAP MARKS, BIG AND LOUD: the joiner's ping (the other side's) neither heard nor drawn on the host's machine (beeps %d, screen %d, radar/paper %d)",
+        "before": "",
+        "after": "[nettest] %s DẤU BẢN ĐỒ, LỚN VÀ RÕ: tín hiệu đánh dấu máy khách (phe khác) không nghe hoặc vẽ trên máy chủ (tiếng báo %d, màn hình %d, radar/bản đồ giấy %d)"
+      },
+      {
+        "ordinal": 1712,
+        "key": "[nettest] %s MAP MARKS, BIG AND LOUD: the joiner's ping heard on its team-mate's machine, the host's (beeps for a team-mate's %d of %d; its badge drawn on the screen %d frames, the radar/paper %d)",
+        "before": "",
+        "after": "[nettest] %s DẤU BẢN ĐỒ, LỚN VÀ RÕ: tín hiệu đánh dấu máy khách nghe trên máy đồng đội, tức máy chủ (tiếng báo đồng đội %d trong %d; huy hiệu vẽ trên màn hình %d khung, radar/bản đồ giấy %d)"
+      },
+      {
+        "ordinal": 1713,
+        "key": "[nettest] %s MAP MARKS: the joiner's ping reached the host and came back (%d made on the host, %d lists read by the joiner, %d of a joiner's still live)",
+        "before": "",
+        "after": "[nettest] %s DẤU BẢN ĐỒ: tín hiệu máy khách đến máy chủ và quay lại (%d tạo trên máy chủ, %d danh sách máy khách đọc, %d dấu máy khách còn hoạt động)"
+      },
+      {
+        "ordinal": 1714,
+        "key": "[nettest] %s MAP MARKS: the joiner's stroke reached the host and its paper reads the host's (%d made, %d read, %d on the joiner's paper, %d on the host's)",
+        "before": "",
+        "after": "[nettest] %s DẤU BẢN ĐỒ: nét máy khách đến máy chủ và bản đồ giấy đọc của máy chủ (%d tạo, %d đọc, %d trên bản đồ giấy máy khách, %d trên máy chủ)"
+      },
+      {
+        "ordinal": 1727,
+        "key": "[nettest] %s the joiner was told it was paid (host paid %d, joiner told %d)",
+        "before": "",
+        "after": "[nettest] %s máy khách được báo đã thanh toán (máy chủ trả %d, báo máy khách %d)"
+      },
+      {
+        "ordinal": 1729,
+        "key": "[nettest] %s the joiner was told who is in (%d of %d, %d entries)",
+        "before": "",
+        "after": "[nettest] %s máy khách được báo ai đã vào (%d trong %d, %d mục)"
+      },
+      {
+        "ordinal": 1732,
+        "key": "[nettest] %s the joiner's crate came down (seen %d, down %d)",
+        "before": "",
+        "after": "[nettest] %s hòm máy khách đã rơi xuống (thấy %d, xuống %d)"
+      },
+      {
+        "ordinal": 1738,
+        "key": "[nettest] %s: a %.0f ms frame -- %d ticks, phys %.1f, proc %.1f (cb %.1f tail %.1f), the longest run %s %.1f ms, before Game._process %.1f, nodes %+d | %s",
+        "before": "",
+        "after": "[nettest] %s: khung hình %.0f ms -- %d nhịp, vật lý %.1f, xử lý %.1f (cb %.1f phần cuối %.1f), lượt dài nhất %s %.1f ms, trước Game._process %.1f, nút %+d | %s"
+      },
+      {
+        "ordinal": 1742,
+        "key": "[nettest] ----  AFTER ACTION: no ground in this story (a mode that holds none, or nothing built)",
+        "before": "",
+        "after": "[nettest] ----  SAU TRẬN: không có địa bàn trong báo cáo này (chế độ không giữ địa bàn hoặc chưa xây gì)"
+      },
+      {
+        "ordinal": 1765,
+        "key": "[nettest] child: chips %s jumped: the stack's part %s -> %s, frame %d",
+        "before": "",
+        "after": "[nettest] child: dấu %s nhảy: phần xếp chồng %s -> %s, khung %d"
+      },
+      {
+        "ordinal": 1792,
+        "key": "[nettest] child: END BATTLE sent through the pause menu's path, team %d",
+        "before": "",
+        "after": "[nettest] child: KẾT THÚC TRẬN gửi qua đường menu tạm dừng, phe %d"
+      },
+      {
+        "ordinal": 1793,
+        "key": "[nettest] child: FORFEIT sent through the pause menu's path, team %d",
+        "before": "",
+        "after": "[nettest] child: ĐẦU HÀNG gửi qua đường menu tạm dừng, phe %d"
+      },
+      {
+        "ordinal": 1830,
+        "key": "[nettest] child: no answer -- RETURN CODE %s handed to the host",
+        "before": "",
+        "after": "[nettest] child: không có phản hồi -- MÃ TRẢ VỀ %s chuyển cho máy chủ"
+      },
+      {
+        "ordinal": 1847,
+        "key": "[nettest] child: rideclick: %d riflemen held, the empty carrier right-clicked (%s), a menu %s",
+        "before": "",
+        "after": "[nettest] child: rideclick: chọn %d lính súng trường, nhấp phải xe chở quân trống (%s), menu %s"
+      },
+      {
+        "ordinal": 1848,
+        "key": "[nettest] child: rideclick: no empty carrier by the riflemen on this screen",
+        "before": "",
+        "after": "[nettest] child: rideclick: không có xe chở quân trống cạnh lính súng trường trên màn hình này"
+      },
+      {
+        "ordinal": 1849,
+        "key": "[nettest] child: rideclick: nobody aboard for the double click on this screen",
+        "before": "",
+        "after": "[nettest] child: rideclick: không có ai trên xe để nhấp đúp trên màn hình này"
+      },
+      {
+        "ordinal": 1850,
+        "key": "[nettest] child: rideclick: nobody aboard to hold on this screen",
+        "before": "",
+        "after": "[nettest] child: rideclick: không có ai trên xe để chọn trên màn hình này"
+      },
+      {
+        "ordinal": 1851,
+        "key": "[nettest] child: rideclick: not staged on this screen (%d riflemen, %d riders)",
+        "before": "",
+        "after": "[nettest] child: rideclick: chưa tạo mẫu trên màn hình này (%d lính súng trường, %d người đi xe)"
+      },
+      {
+        "ordinal": 1870,
+        "key": "[nettest] child: the host took them: %s",
+        "before": "",
+        "after": "[nettest] child: máy chủ nhận: %s"
+      },
+      {
+        "ordinal": 1873,
+        "key": "[nettest] child: THE QUIET UNITS: camera %d down over %s, %.0f m from where it was",
+        "before": "",
+        "after": "[nettest] child: CÁC ĐƠN VỊ TRONG KHOẢNG LẶNG: camera %d ở trên %s, cách vị trí cũ %.0f m"
+      },
+      {
+        "ordinal": 1892,
+        "key": "[nettest] ctrl groups: no command part to ask for the joiner's side",
+        "before": "",
+        "after": "[nettest] nhóm CTRL: không có phần điều khiển để hỏi phe máy khách"
+      },
+      {
+        "ordinal": 1919,
+        "key": "[nettest] FAIL  --nettest-cars: the joiner reported %d cars' states, the host has %d",
+        "before": "",
+        "after": "[nettest] FAIL  --nettest-cars: máy khách báo trạng thái %d xe, máy chủ có %d"
+      },
+      {
+        "ordinal": 1927,
+        "key": "[nettest] FAIL  DEFEND, A BUDDY: no DEFEND war on the host",
+        "before": "",
+        "after": "[nettest] FAIL  PHÒNG THỦ, BẠN CHƠI: không có cuộc chiến PHÒNG THỦ trên máy chủ"
+      },
+      {
+        "ordinal": 1929,
+        "key": "[nettest] FAIL  FLOOR HOLD: the joiner never reported its block",
+        "before": "",
+        "after": "[nettest] FAIL  GIỮ TẦNG: máy khách không báo về tòa nhà"
+      },
+      {
+        "ordinal": 1930,
+        "key": "[nettest] FAIL  FLOOR VIEW: the joiner never read its building view (its step %d)",
+        "before": "",
+        "after": "[nettest] FAIL  XEM TẦNG: máy khách không đọc chế độ xem công trình (bước %d)"
+      },
+      {
+        "ordinal": 1936,
+        "key": "[nettest] FAIL  HIGH COMMAND'S ALERTS: the joiner sent no report",
+        "before": "",
+        "after": "[nettest] FAIL  CẢNH BÁO BỘ CHỈ HUY: máy khách không gửi báo cáo"
+      },
+      {
+        "ordinal": 1945,
+        "key": "[nettest] FAIL  MISSION: the joiner never read the host's mission (the host sent it %d times)",
+        "before": "",
+        "after": "[nettest] FAIL  NHIỆM VỤ: máy khách không đọc nhiệm vụ máy chủ (máy chủ gửi %d lần)"
+      },
+      {
+        "ordinal": 1946,
+        "key": "[nettest] FAIL  MISSION: the joiner's objectives are none the host sent",
+        "before": "",
+        "after": "[nettest] FAIL  NHIỆM VỤ: không mục tiêu nào máy khách nhận được khớp máy chủ gửi"
+      },
+      {
+        "ordinal": 1952,
+        "key": "[nettest] FAIL  rejoin: the joiner never left (run --nettest=200 or longer)",
+        "before": "",
+        "after": "[nettest] FAIL  kết nối lại: máy khách chưa rời (chạy --nettest=200 hoặc lâu hơn)"
+      },
+      {
+        "ordinal": 1970,
+        "key": "[nettest] FAIL  the joiner left the match",
+        "before": "",
+        "after": "[nettest] FAIL  máy khách đã rời trận"
+      },
+      {
+        "ordinal": 1971,
+        "key": "[nettest] FAIL  the joiner never went live",
+        "before": "",
+        "after": "[nettest] FAIL  máy khách chưa hoạt động"
+      },
+      {
+        "ordinal": 1977,
+        "key": "[nettest] FAIL  the joiner's process ended before the test did",
+        "before": "",
+        "after": "[nettest] FAIL  tiến trình máy khách kết thúc trước bài thử"
+      },
+      {
+        "ordinal": 1984,
+        "key": "[nettest] FAIL  the real explosions: the joiner reported nothing it heard",
+        "before": "",
+        "after": "[nettest] FAIL  âm thanh nổ thực tế: máy khách không báo gì đã nghe"
+      },
+      {
+        "ordinal": 1985,
+        "key": "[nettest] FAIL  THE ROOM'S OWN REPORT: the joiner read nothing of it",
+        "before": "",
+        "after": "[nettest] FAIL  ÂM THANH RIÊNG CỦA PHÒNG: máy khách không đọc được gì"
+      },
+      {
+        "ordinal": 1987,
+        "key": "[nettest] FAIL  THE SHED'S CARDS: the joiner never clicked its %s (it clicked %s)",
+        "before": "",
+        "after": "[nettest] FAIL  THẺ NHÀ KHO: máy khách không nhấp %s (đã nhấp %s)"
+      },
+      {
+        "ordinal": 1994,
+        "key": "[nettest] FAIL  VICTORY (joiner): no words %.0f s into the end",
+        "before": "",
+        "after": "[nettest] FAIL  CHIẾN THẮNG (máy khách): không có thông báo sau %.0f s kể từ kết thúc"
+      },
+      {
+        "ordinal": 1995,
+        "key": "[nettest] FAIL  WALLS DOWN AND LAMPS: the joiner read nothing of them",
+        "before": "",
+        "after": "[nettest] FAIL  TƯỜNG HẠ VÀ ĐÈN: máy khách không đọc được gì"
+      },
+      {
+        "ordinal": 2001,
+        "key": "[nettest] host: %.0f s in, spawning the joiner late",
+        "before": "",
+        "after": "[nettest] host: sau %.0f s, khởi tạo máy khách muộn"
+      },
+      {
+        "ordinal": 2085,
+        "key": "[nettest] host: all five seated at %.0f s",
+        "before": "",
+        "after": "[nettest] host: cả năm đã vào vị trí ở %.0f s"
+      },
+      {
+        "ordinal": 2132,
+        "key": "[nettest] host: holding the joiner back %.0f s",
+        "before": "",
+        "after": "[nettest] host: chặn máy khách trong %.0f s"
+      },
+      {
+        "ordinal": 2149,
+        "key": "[nettest] host: LET PLAYER IN with %s -- %s",
+        "before": "",
+        "after": "[nettest] host: CHO NGƯỜI CHƠI VÀO với %s -- %s"
+      },
+      {
+        "ordinal": 2152,
+        "key": "[nettest] host: made force: the joiner is side %d, player %d; %d squads of its stand",
+        "before": "",
+        "after": "[nettest] host: tạo lực lượng: máy khách là phe %d, người chơi %d; %d tiểu đội của máy khách còn đứng"
+      },
+      {
+        "ordinal": 2153,
+        "key": "[nettest] host: made force: the joiner's squads looked for again: %d (%s)",
+        "before": "",
+        "after": "[nettest] host: tạo lực lượng: tìm lại tiểu đội máy khách: %d (%s)"
+      },
+      {
+        "ordinal": 2154,
+        "key": "[nettest] host: made force: the post's base keeps force %d, its builder %d",
+        "before": "",
+        "after": "[nettest] host: tạo lực lượng: căn cứ của chốt giữ lực lượng %d, người xây %d"
+      },
+      {
+        "ordinal": 2155,
+        "key": "[nettest] host: MAP MARKS' stage: a ping of the host's own (%s), %s",
+        "before": "",
+        "after": "[nettest] host: chuẩn bị DẤU BẢN ĐỒ: dấu riêng máy chủ (%s), %s"
+      },
+      {
+        "ordinal": 2173,
+        "key": "[nettest] host: no block of three sections on this map; the block's fall is not staged",
+        "before": "",
+        "after": "[nettest] host: không có tòa nhà ba khối trên bản đồ này; không tạo mẫu tòa nhà sập"
+      },
+      {
+        "ordinal": 2174,
+        "key": "[nettest] host: no blood field to stage in",
+        "before": "",
+        "after": "[nettest] host: không có trường hiệu ứng máu để tạo mẫu"
+      },
+      {
+        "ordinal": 2176,
+        "key": "[nettest] host: no frame to bring the house down",
+        "before": "",
+        "after": "[nettest] host: không có khung để làm nhà sập"
+      },
+      {
+        "ordinal": 2177,
+        "key": "[nettest] host: no generic hull could be put on the map",
+        "before": "",
+        "after": "[nettest] host: không đặt được xe loại chung trên bản đồ"
+      },
+      {
+        "ordinal": 2179,
+        "key": "[nettest] host: no house on this map to lay blood in",
+        "before": "",
+        "after": "[nettest] host: không có nhà trên bản đồ này để đặt vết máu"
+      },
+      {
+        "ordinal": 2181,
+        "key": "[nettest] host: no house with open ground beside it on this map",
+        "before": "",
+        "after": "[nettest] host: không có nhà có mặt đất trống bên cạnh trên bản đồ này"
+      },
+      {
+        "ordinal": 2183,
+        "key": "[nettest] host: no man on the ground to stage blood beside",
+        "before": "",
+        "after": "[nettest] host: không có binh sĩ trên mặt đất để đặt mẫu máu bên cạnh"
+      },
+      {
+        "ordinal": 2188,
+        "key": "[nettest] host: no panel block on this map to bring down",
+        "before": "",
+        "after": "[nettest] host: không có khu nhà lắp ghép trên bản đồ để làm sập"
+      },
+      {
+        "ordinal": 2194,
+        "key": "[nettest] host: no river to drown anybody in",
+        "before": "",
+        "after": "[nettest] host: không có sông để thử hiệu ứng đuối nước"
+      },
+      {
+        "ordinal": 2215,
+        "key": "[nettest] host: PAUSE FOR EVERYONE through its own card (offered %s, taken %s)",
+        "before": "",
+        "after": "[nettest] host: TẠM DỪNG CHO MỌI NGƯỜI qua thẻ riêng (đề nghị %s, nhận %s)"
+      },
+      {
+        "ordinal": 2216,
+        "key": "[nettest] host: PLAY on the tester menu, as a tester would",
+        "before": "",
+        "after": "[nettest] host: CHƠI trên menu thử nghiệm, như người thử sẽ làm"
+      },
+      {
+        "ordinal": 2218,
+        "key": "[nettest] host: rejoin: the joiner left; a second joiner starts, for its seat",
+        "before": "",
+        "after": "[nettest] host: kết nối lại: máy khách đã rời; máy khách thứ hai khởi động cho vị trí đó"
+      },
+      {
+        "ordinal": 2221,
+        "key": "[nettest] host: RESUME after %.0f s held (%s); %d joiner(s) in, %d cut",
+        "before": "",
+        "after": "[nettest] host: TIẾP TỤC sau khi giữ %.0f s (%s); %d máy khách vào, %d bị ngắt"
+      },
+      {
+        "ordinal": 2234,
+        "key": "[nettest] host: silent from here, %.0f s of the hold to go",
+        "before": "",
+        "after": "[nettest] host: im lặng từ đây, còn %.0f s chờ"
+      },
+      {
+        "ordinal": 2237,
+        "key": "[nettest] host: spawned the joiner, pid %d",
+        "before": "",
+        "after": "[nettest] host: khởi tạo máy khách, pid %d"
+      },
+      {
+        "ordinal": 2241,
+        "key": "[nettest] host: START, %.1f s after the armies went down",
+        "before": "",
+        "after": "[nettest] host: BẮT ĐẦU, %.1f s sau khi đặt các lực lượng"
+      },
+      {
+        "ordinal": 2242,
+        "key": "[nettest] host: STOP watched: %s",
+        "before": "",
+        "after": "[nettest] host: quan sát lệnh DỪNG: %s"
+      },
+      {
+        "ordinal": 2272,
+        "key": "[nettest] host: the joiner comes %.0f s late",
+        "before": "",
+        "after": "[nettest] host: máy khách đến muộn %.0f s"
+      },
+      {
+        "ordinal": 2273,
+        "key": "[nettest] host: the joiner is live",
+        "before": "",
+        "after": "[nettest] host: máy khách đang hoạt động"
+      },
+      {
+        "ordinal": 2300,
+        "key": "[nettest] host: the SANDBOX's PLAY, as a tester would, %s",
+        "before": "",
+        "after": "[nettest] host: CHƠI của SANDBOX như người thử sẽ làm, %s"
+      },
+      {
+        "ordinal": 2301,
+        "key": "[nettest] host: the seat filled again (%d rounds while it was empty)",
+        "before": "",
+        "after": "[nettest] host: vị trí người chơi được lấp lại (%d lượt trong khi trống)"
+      },
+      {
+        "ordinal": 2306,
+        "key": "[nettest] host: the stage over -- %s; sections down on the block %d, pieces lost %d",
+        "before": "",
+        "after": "[nettest] host: kết thúc tạo mẫu -- %s; khối sập của tòa nhà %d, mất %d mảnh"
+      },
+      {
+        "ordinal": 2324,
+        "key": "[nettest] host: unit marks: bought for side %d on their cards: %s",
+        "before": "",
+        "after": "[nettest] host: dấu đơn vị: đã mua cho phe %d trên thẻ của chúng: %s"
+      },
+      {
+        "ordinal": 2328,
+        "key": "[nettest] INFO  order delay on the host: first step for %d, median %d ms after the order arrived, slowest %d",
+        "before": "",
+        "after": "[nettest] INFO  độ trễ lệnh trên máy chủ: bước đầu của %d, trung vị %d ms sau khi lệnh tới, chậm nhất %d"
+      },
+      {
+        "ordinal": 2329,
+        "key": "[nettest] INFO  order delay on the joiner's screen: %d answered, median %d ms, slowest %d; first step seen for %d, median %d ms after the click, slowest %d",
+        "before": "",
+        "after": "[nettest] INFO  độ trễ lệnh trên màn hình máy khách: %d được phản hồi, trung vị %d ms, chậm nhất %d; thấy bước đầu của %d, trung vị %d ms sau lần nhấp, chậm nhất %d"
+      },
+      {
+        "ordinal": 2330,
+        "key": "[nettest] INFO  refusals said on the joiner's screen: %d %s",
+        "before": "",
+        "after": "[nettest] INFO  từ chối hiển thị trên màn hình máy khách: %d %s"
+      },
+      {
+        "ordinal": 2334,
+        "key": "[nettest] joiner: a note's context taken: %s",
+        "before": "",
+        "after": "[nettest] joiner: lấy ngữ cảnh ghi chú: %s"
+      },
+      {
+        "ordinal": 2338,
+        "key": "[nettest] joiner: a watcher -- told \"%s\", its orders off %s, the console put away %s, the fog %s: %s",
+        "before": "",
+        "after": "[nettest] joiner: người quan sát -- được báo \"%s\", tắt lệnh %s, ẩn bảng điều khiển %s, sương mù %s: %s"
+      },
+      {
+        "ordinal": 2340,
+        "key": "[nettest] joiner: BUILD on the deployment (%s, its layer %s)",
+        "before": "",
+        "after": "[nettest] joiner: XÂY trong triển khai (%s, lớp điều khiển %s)"
+      },
+      {
+        "ordinal": 2341,
+        "key": "[nettest] joiner: CANCEL on the sawtooth's marker %s",
+        "before": "",
+        "after": "[nettest] joiner: HỦY trên dấu răng cưa %s"
+      },
+      {
+        "ordinal": 2349,
+        "key": "[nettest] joiner: leaving the match 12 s in, as a player quitting does",
+        "before": "",
+        "after": "[nettest] joiner: rời trận sau 12 s, như người chơi thoát"
+      },
+      {
+        "ordinal": 2355,
+        "key": "[nettest] joiner: MAP MARKS' stage: a ping (%d) and a stroke (%d) sent",
+        "before": "",
+        "after": "[nettest] joiner: chuẩn bị DẤU BẢN ĐỒ: gửi tín hiệu (%d) và nét (%d)"
+      },
+      {
+        "ordinal": 2356,
+        "key": "[nettest] joiner: MAP MARKS' stage: no command layer",
+        "before": "",
+        "after": "[nettest] joiner: chuẩn bị DẤU BẢN ĐỒ: không có lớp điều khiển"
+      },
+      {
+        "ordinal": 2358,
+        "key": "[nettest] joiner: no ground for the brush's lines",
+        "before": "",
+        "after": "[nettest] joiner: không có địa hình cho nét cọ"
+      },
+      {
+        "ordinal": 2359,
+        "key": "[nettest] joiner: no open ground for its own line (own works)",
+        "before": "",
+        "after": "[nettest] joiner: không có đất trống cho tuyến của mình (công trình riêng)"
+      },
+      {
+        "ordinal": 2361,
+        "key": "[nettest] joiner: nobody commands here -- no lines drawn",
+        "before": "",
+        "after": "[nettest] joiner: không ai điều khiển tại đây -- không vẽ tuyến"
+      },
+      {
+        "ordinal": 2362,
+        "key": "[nettest] joiner: nobody commands here -- no net drawn",
+        "before": "",
+        "after": "[nettest] joiner: không ai điều khiển tại đây -- không vẽ lưới"
+      },
+      {
+        "ordinal": 2365,
+        "key": "[nettest] joiner: rejoin: leaving 12 s in with %d men of my own",
+        "before": "",
+        "after": "[nettest] joiner: kết nối lại: rời sau 12 s với %d binh sĩ của mình"
+      },
+      {
+        "ordinal": 2366,
+        "key": "[nettest] joiner: RING let go at (%.0f, %.0f)",
+        "before": "",
+        "after": "[nettest] joiner: nhả VÒNG tại (%.0f, %.0f)"
+      },
+      {
+        "ordinal": 2367,
+        "key": "[nettest] joiner: SAWTOOTH let go at (%.0f, %.0f)",
+        "before": "",
+        "after": "[nettest] joiner: nhả RĂNG CƯA tại (%.0f, %.0f)"
+      },
+      {
+        "ordinal": 2368,
+        "key": "[nettest] joiner: STOP could not be staged: %s",
+        "before": "",
+        "after": "[nettest] joiner: không tạo được mẫu DỪNG: %s"
+      },
+      {
+        "ordinal": 2369,
+        "key": "[nettest] joiner: STOP pressed with %d men held: %s",
+        "before": "",
+        "after": "[nettest] joiner: nhấn DỪNG khi chọn %d binh sĩ: %s"
+      },
+      {
+        "ordinal": 2370,
+        "key": "[nettest] joiner: STOP's %d men sent %d m off through the command layer",
+        "before": "",
+        "after": "[nettest] joiner: %d binh sĩ của lệnh DỪNG được điều đi %d m qua lớp điều khiển"
+      },
+      {
+        "ordinal": 2372,
+        "key": "[nettest] joiner: STRAIGHT let go at (%.0f, %.0f)",
+        "before": "",
+        "after": "[nettest] joiner: nhả ĐƯỜNG THẲNG tại (%.0f, %.0f)"
+      },
+      {
+        "ordinal": 2373,
+        "key": "[nettest] joiner: supplylines: a lorry asked for as a click does: %s (its card: %s)%s",
+        "before": "",
+        "after": "[nettest] joiner: tuyến tiếp tế: yêu cầu xe tải như thao tác nhấp: %s (thẻ: %s)%s"
+      },
+      {
+        "ordinal": 2374,
+        "key": "[nettest] joiner: supplylines: base %d's clock 5 s after: %.1f s",
+        "before": "",
+        "after": "[nettest] joiner: tuyến tiếp tế: bộ đếm căn cứ %d sau 5 s: %.1f s"
+      },
+      {
+        "ordinal": 2375,
+        "key": "[nettest] joiner: supplylines: base %d's own lorry back",
+        "before": "",
+        "after": "[nettest] joiner: tuyến tiếp tế: xe tải riêng của căn cứ %d đã quay lại"
+      },
+      {
+        "ordinal": 2376,
+        "key": "[nettest] joiner: supplylines: base %d's own lorry lost, its clock %.1f s",
+        "before": "",
+        "after": "[nettest] joiner: tuyến tiếp tế: mất xe tải riêng căn cứ %d, bộ đếm %.1f s"
+      },
+      {
+        "ordinal": 2377,
+        "key": "[nettest] joiner: TACTICAL RETREAT's stage: no command layer",
+        "before": "",
+        "after": "[nettest] joiner: chuẩn bị RÚT LUI CHIẾN THUẬT: không có lớp điều khiển"
+      },
+      {
+        "ordinal": 2382,
+        "key": "[nettest] joiner: the quiet window before -- %s",
+        "before": "",
+        "after": "[nettest] joiner: cửa sổ khoảng lặng trước -- %s"
+      },
+      {
+        "ordinal": 2383,
+        "key": "[nettest] joiner: the shed's cards clicked: %s",
+        "before": "",
+        "after": "[nettest] joiner: đã nhấp thẻ nhà kho: %s"
+      },
+      {
+        "ordinal": 2387,
+        "key": "[nettest] joiner: TRAIN %s sent",
+        "before": "",
+        "after": "[nettest] joiner: đã gửi HUẤN LUYỆN %s"
+      },
+      {
+        "ordinal": 2388,
+        "key": "[nettest] joiner: UNDO, the last line %s",
+        "before": "",
+        "after": "[nettest] joiner: HOÀN TÁC, tuyến cuối %s"
+      },
+      {
+        "ordinal": 2389,
+        "key": "[nettest] leave: the leaver's side %s force %d, the host's %s, the rule says %s; the match %s, winner %s, %d of his men still his",
+        "before": "",
+        "after": "[nettest] leave: phe người rời %s lực lượng %d, máy chủ %s, quy tắc cho biết %s; trận %s, người thắng %s, %d binh sĩ vẫn thuộc người đó"
+      },
+      {
+        "ordinal": 2390,
+        "key": "[nettest] leave: three sides, the leaver's side %s, the host's %s; out now %s (%s), the match %s",
+        "before": "",
+        "after": "[nettest] leave: ba phe, phe người rời %s, máy chủ %s; hiện đã ra %s (%s), trận %s"
+      },
+      {
+        "ordinal": 2399,
+        "key": "[nettest] note  digger: no base of its side on the joiner's screen, so no base panel to buy at",
+        "before": "",
+        "after": "[nettest] note  máy xúc: không có căn cứ phe mình trên màn hình máy khách, nên không có bảng căn cứ để mua"
+      },
+      {
+        "ordinal": 2404,
+        "key": "[nettest] paper: past the joiner's last report: %s",
+        "before": "",
+        "after": "[nettest] paper: sau báo cáo cuối máy khách: %s"
+      },
+      {
+        "ordinal": 2405,
+        "key": "[nettest] paper: the host's strokes, lines, sum of line ids, pits, bunkers %s; the joiner's %s; the joiner's refusals %d",
+        "before": "",
+        "after": "[nettest] paper: nét, tuyến, tổng ID tuyến, hố, hầm của máy chủ %s; máy khách %s; số từ chối của máy khách %d"
+      },
+      {
+        "ordinal": 2407,
+        "key": "[nettest] PASS  made force: a refused order's lines were taken away on the joiner's screen at the host's answer: %d lines, of %d of its %d refused orders",
+        "before": "",
+        "after": "[nettest] PASS  tạo lực lượng: đường lệnh bị từ chối đã xóa trên màn hình máy khách khi máy chủ trả lời: %d đường, của %d trong %d lệnh bị từ chối"
+      },
+      {
+        "ordinal": 2408,
+        "key": "[nettest] PASS  MISSION: the joiner read the host's mission %d times (%d objectives, %d notes)",
+        "before": "",
+        "after": "[nettest] PASS  NHIỆM VỤ: máy khách đọc nhiệm vụ máy chủ %d lần (%d mục tiêu, %d ghi chú)"
+      },
+      {
+        "ordinal": 2409,
+        "key": "[nettest] PASS  MISSION: the joiner's objectives are the host's (as the host sent them)",
+        "before": "",
+        "after": "[nettest] PASS  NHIỆM VỤ: mục tiêu máy khách khớp máy chủ (như máy chủ đã gửi)"
+      },
+      {
+        "ordinal": 2417,
+        "key": "[nettest] repair: the joiner holds %d, the right-click's menu %s, REPAIR on it %s",
+        "before": "",
+        "after": "[nettest] repair: máy khách chọn %d, menu nhấp phải %s, SỬA CHỮA trên đó %s"
+      },
+      {
+        "ordinal": 2418,
+        "key": "[nettest] repair: the men held by force %s; the joiner's own force %d, the hull's %d",
+        "before": "",
+        "after": "[nettest] repair: binh sĩ chọn theo lực lượng %s; lực lượng riêng máy khách %d, của xe %d"
+      },
+      {
+        "ordinal": 2426,
+        "key": "[nettest] SKIP  %s -- nothing of theirs drawn whole: the staged men stood off the joiner's screen (a light record %d ticks)",
+        "before": "",
+        "after": "[nettest] SKIP  %s -- không có đối tượng địch nào được vẽ đầy đủ: binh sĩ mẫu đứng ngoài màn hình máy khách (bản ghi rút gọn %d nhịp)"
+      },
+      {
+        "ordinal": 2427,
+        "key": "[nettest] SKIP  %s: no man of the host's came onto it",
+        "before": "",
+        "after": "[nettest] SKIP  %s: không binh sĩ máy chủ nào đi lên đó"
+      },
+      {
+        "ordinal": 2438,
+        "key": "[nettest] SKIP  ...the joiner's marks: none of its side's squads with a book on its screen",
+        "before": "",
+        "after": "[nettest] SKIP  ...dấu của máy khách: không tiểu đội phe nó có danh sách trên màn hình"
+      },
+      {
+        "ordinal": 2440,
+        "key": "[nettest] SKIP  ...the post's mark on the joiner: the post is the other side's there (VERSUS)",
+        "before": "",
+        "after": "[nettest] SKIP  ...dấu của chốt trên máy khách: chốt thuộc phe kia ở đó (ĐỐI KHÁNG)"
+      },
+      {
+        "ordinal": 2443,
+        "key": "[nettest] SKIP  ...the words over it on the joiner: the post is under its fog",
+        "before": "",
+        "after": "[nettest] SKIP  ...chữ phía trên trên máy khách: chốt bị sương che"
+      },
+      {
+        "ordinal": 2446,
+        "key": "[nettest] SKIP  a cancel from the joiner: %s",
+        "before": "",
+        "after": "[nettest] SKIP  hủy từ máy khách: %s"
+      },
+      {
+        "ordinal": 2452,
+        "key": "[nettest] SKIP  a joiner's note: not a campaign",
+        "before": "",
+        "after": "[nettest] SKIP  ghi chú máy khách: không phải chiến dịch"
+      },
+      {
+        "ordinal": 2454,
+        "key": "[nettest] SKIP  a man given to the squad: the joiner had nobody else to give it",
+        "before": "",
+        "after": "[nettest] SKIP  bổ sung người cho tiểu đội: máy khách không có ai khác để bổ sung"
+      },
+      {
+        "ordinal": 2456,
+        "key": "[nettest] SKIP  a medic's carry on the joiner: none carried on the host in this run",
+        "before": "",
+        "after": "[nettest] SKIP  quân y khiêng trên máy khách: không ai được khiêng trên máy chủ trong lượt này"
+      },
+      {
+        "ordinal": 2457,
+        "key": "[nettest] SKIP  a purchase from the joiner: %s",
+        "before": "",
+        "after": "[nettest] SKIP  mua từ máy khách: %s"
+      },
+      {
+        "ordinal": 2458,
+        "key": "[nettest] SKIP  a runner's crates on the joiner: none carried on the host in this run",
+        "before": "",
+        "after": "[nettest] SKIP  hòm của liên lạc viên trên máy khách: không ai mang trên máy chủ trong lượt này"
+      },
+      {
+        "ordinal": 2467,
+        "key": "[nettest] SKIP  ammo seat: the joiner's truck was lost before it was judged",
+        "before": "",
+        "after": "[nettest] SKIP  vị trí đạn dược: xe tải máy khách mất trước khi đánh giá"
+      },
+      {
+        "ordinal": 2480,
+        "key": "[nettest] SKIP  chat flood limit: the run is too short to reach it",
+        "before": "",
+        "after": "[nettest] SKIP  giới hạn tràn chat: lượt chạy quá ngắn để chạm ngưỡng"
+      },
+      {
+        "ordinal": 2483,
+        "key": "[nettest] SKIP  DEFEND WARNING: the countdown at the end, the match not in the same quiet on both (%s, %s)",
+        "before": "",
+        "after": "[nettest] SKIP  CẢNH BÁO PHÒNG THỦ: bộ đếm khi kết thúc, trận không ở cùng khoảng lặng trên hai máy (%s, %s)"
+      },
+      {
+        "ordinal": 2484,
+        "key": "[nettest] SKIP  DEFEND WARNING: the countdown's run, %d quiet reports",
+        "before": "",
+        "after": "[nettest] SKIP  CẢNH BÁO PHÒNG THỦ: bộ đếm chạy, %d báo cáo khoảng lặng"
+      },
+      {
+        "ordinal": 2485,
+        "key": "[nettest] SKIP  DEFEND WARNING: the plan turned over in the report's second (serial %d, host %d)",
+        "before": "",
+        "after": "[nettest] SKIP  CẢNH BÁO PHÒNG THỦ: kế hoạch đổi trong giây của báo cáo (số thứ tự %d, máy chủ %d)"
+      },
+      {
+        "ordinal": 2486,
+        "key": "[nettest] SKIP  DEFEND, START NOW: the joiner saw no quiet (the host's war %s)",
+        "before": "",
+        "after": "[nettest] SKIP  PHÒNG THỦ, BẮT ĐẦU NGAY: máy khách không thấy khoảng lặng (cuộc chiến máy chủ %s)"
+      },
+      {
+        "ordinal": 2487,
+        "key": "[nettest] SKIP  DEFEND: the joiner's card was never open to it (%s, %d)",
+        "before": "",
+        "after": "[nettest] SKIP  PHÒNG THỦ: thẻ máy khách chưa mở với nó (%s, %d)"
+      },
+      {
+        "ordinal": 2488,
+        "key": "[nettest] SKIP  deliveries typed on the joiner: no lorry reached a base",
+        "before": "",
+        "after": "[nettest] SKIP  giao hàng được ghi trên máy khách: không xe tải nào tới căn cứ"
+      },
+      {
+        "ordinal": 2493,
+        "key": "[nettest] SKIP  FLOOR HOLD: --floorstays or --flooronce on the joiner: the default rule's lines are not asked (its changes: %s)",
+        "before": "",
+        "after": "[nettest] SKIP  GIỮ TẦNG: --floorstays hoặc --flooronce trên máy khách: không yêu cầu trường hợp quy tắc mặc định (thay đổi: %s)"
+      },
+      {
+        "ordinal": 2496,
+        "key": "[nettest] SKIP  FLOOR VIEW: the cut put back (a house the joiner's own man is in stays open)",
+        "before": "",
+        "after": "[nettest] SKIP  XEM TẦNG: phục hồi mặt cắt (nhà có binh sĩ của máy khách ở trong vẫn mở)"
+      },
+      {
+        "ordinal": 2516,
+        "key": "[nettest] SKIP  made force: no refused order of the joiner's had a line drawn (%d refused)",
+        "before": "",
+        "after": "[nettest] SKIP  tạo lực lượng: không lệnh bị từ chối nào của máy khách có đường vẽ (%d bị từ chối)"
+      },
+      {
+        "ordinal": 2519,
+        "key": "[nettest] SKIP  MAP MARKS: the joiner pinged nothing (`--nettest-ping` stages a ping)",
+        "before": "",
+        "after": "[nettest] SKIP  DẤU BẢN ĐỒ: máy khách chưa tạo dấu (`--nettest-ping` tạo mẫu dấu)"
+      },
+      {
+        "ordinal": 2524,
+        "key": "[nettest] SKIP  ONE MAP's flags: no flags staged on the host (not ONE MAP, or --noonemapflags)",
+        "before": "",
+        "after": "[nettest] SKIP  cờ MỘT BẢN ĐỒ: không tạo mẫu cờ trên máy chủ (không phải MỘT BẢN ĐỒ hoặc --noonemapflags)"
+      },
+      {
+        "ordinal": 2525,
+        "key": "[nettest] SKIP  ORDERED AS A SQUAD: the joiner reported nothing of it -- a longer --nettest=",
+        "before": "",
+        "after": "[nettest] SKIP  ĐƯỢC ĐIỀU THEO TIỂU ĐỘI: máy khách không báo gì -- --nettest= dài hơn"
+      },
+      {
+        "ordinal": 2527,
+        "key": "[nettest] SKIP  outpost: the joiner had no base of its own to put one down from",
+        "before": "",
+        "after": "[nettest] SKIP  tiền đồn: máy khách không có căn cứ riêng để đặt tiền đồn từ đó"
+      },
+      {
+        "ordinal": 2528,
+        "key": "[nettest] SKIP  outpost: the joiner's own (not asked of a late joiner)",
+        "before": "",
+        "after": "[nettest] SKIP  tiền đồn: của riêng máy khách (không yêu cầu máy khách vào muộn)"
+      },
+      {
+        "ordinal": 2537,
+        "key": "[nettest] SKIP  SANDBOX BUILD: off (--nosandboxbuild)",
+        "before": "",
+        "after": "[nettest] SKIP  XÂY SANDBOX: tắt (--nosandboxbuild)"
+      },
+      {
+        "ordinal": 2542,
+        "key": "[nettest] SKIP  SQUAD RECRUITMENT: %s",
+        "before": "",
+        "after": "[nettest] SKIP  TUYỂN TIỂU ĐỘI: %s"
+      },
+      {
+        "ordinal": 2543,
+        "key": "[nettest] SKIP  SQUAD RECRUITMENT: the stage did not finish (step %d) -- a longer --nettest=",
+        "before": "",
+        "after": "[nettest] SKIP  TUYỂN TIỂU ĐỘI: chưa hoàn thành bước thử (bước %d) -- --nettest= dài hơn"
+      },
+      {
+        "ordinal": 2554,
+        "key": "[nettest] SKIP  the ambulance's medics: no medic of a run on the host in this run",
+        "before": "",
+        "after": "[nettest] SKIP  quân y xe cứu thương: không có quân y đang vận chuyển trên máy chủ trong lượt này"
+      },
+      {
+        "ordinal": 2556,
+        "key": "[nettest] SKIP  the ammunition on the cards: the joiner sent no counts (%s)",
+        "before": "",
+        "after": "[nettest] SKIP  đạn dược trên thẻ: máy khách không gửi số lượng (%s)"
+      },
+      {
+        "ordinal": 2572,
+        "key": "[nettest] SKIP  THE CAP SHARED: the joiner's side has one purse on the paper",
+        "before": "",
+        "after": "[nettest] SKIP  GIỚI HẠN DÙNG CHUNG: phe máy khách có một ngân sách trên bản đồ giấy"
+      },
+      {
+        "ordinal": 2573,
+        "key": "[nettest] SKIP  THE CAP SHARED: the joiner's snap carried no forces (%s)",
+        "before": "",
+        "after": "[nettest] SKIP  GIỚI HẠN DÙNG CHUNG: snapshot máy khách không chứa lực lượng (%s)"
+      },
+      {
+        "ordinal": 2574,
+        "key": "[nettest] SKIP  THE CARD TELLS: no squad with a book on both screens",
+        "before": "",
+        "after": "[nettest] SKIP  THẺ HIỂN THỊ: không có tiểu đội có danh sách trên cả hai màn hình"
+      },
+      {
+        "ordinal": 2577,
+        "key": "[nettest] SKIP  the casualties in a tent's beds, on the joiner: none in a bed on the host in this run",
+        "before": "",
+        "after": "[nettest] SKIP  thương binh trên giường lều quân y, trên máy khách: không ai trên giường ở máy chủ trong lượt này"
+      },
+      {
+        "ordinal": 2587,
+        "key": "[nettest] SKIP  the depots: none built on the host (not ONE MAP, or --noonemapdepots)",
+        "before": "",
+        "after": "[nettest] SKIP  các kho: không xây kho nào trên máy chủ (không phải MỘT BẢN ĐỒ hoặc --noonemapdepots)"
+      },
+      {
+        "ordinal": 2591,
+        "key": "[nettest] SKIP  the East's own voices on the joiner: --oldeastvoices",
+        "before": "",
+        "after": "[nettest] SKIP  giọng riêng phe Phương Đông trên máy khách: --oldeastvoices"
+      },
+      {
+        "ordinal": 2592,
+        "key": "[nettest] SKIP  the East's own voices on the joiner: its radio said nothing in this run",
+        "before": "",
+        "after": "[nettest] SKIP  giọng riêng phe Phương Đông trên máy khách: vô tuyến không phát gì trong lượt này"
+      },
+      {
+        "ordinal": 2593,
+        "key": "[nettest] SKIP  the East's own voices on the joiner: team %d is not the East",
+        "before": "",
+        "after": "[nettest] SKIP  giọng riêng phe Phương Đông trên máy khách: phe %d không phải Phương Đông"
+      },
+      {
+        "ordinal": 2596,
+        "key": "[nettest] SKIP  THE FORCE'S PURSE, the cancel: the joiner cancelled nothing the host could weigh",
+        "before": "",
+        "after": "[nettest] SKIP  NGÂN SÁCH LỰC LƯỢNG, hủy: máy khách không hủy gì để máy chủ đánh giá"
+      },
+      {
+        "ordinal": 2597,
+        "key": "[nettest] SKIP  THE FORCE'S PURSE: the joiner made no purchase the host could weigh",
+        "before": "",
+        "after": "[nettest] SKIP  NGÂN SÁCH LỰC LƯỢNG: máy khách không mua gì để máy chủ đánh giá"
+      },
+      {
+        "ordinal": 2602,
+        "key": "[nettest] SKIP  the green crosses the joiner would draw: the staged men are not the joiner's side",
+        "before": "",
+        "after": "[nettest] SKIP  dấu cộng xanh máy khách sẽ vẽ: binh sĩ mẫu không thuộc phe máy khách"
+      },
+      {
+        "ordinal": 2603,
+        "key": "[nettest] SKIP  the green under a building on the joiner: %s",
+        "before": "",
+        "after": "[nettest] SKIP  màu xanh dưới nhà trên máy khách: %s"
+      },
+      {
+        "ordinal": 2609,
+        "key": "[nettest] SKIP  the HQ's three: none in an HQ on the host (--nohqguard, or no HQ this match)",
+        "before": "",
+        "after": "[nettest] SKIP  ba người của sở chỉ huy: không ai trong sở chỉ huy trên máy chủ (--nohqguard hoặc trận không có sở chỉ huy)"
+      },
+      {
+        "ordinal": 2616,
+        "key": "[nettest] SKIP  the joiner's orders: nobody commands in this match (%s)",
+        "before": "",
+        "after": "[nettest] SKIP  lệnh máy khách: không ai điều khiển trong trận này (%s)"
+      },
+      {
+        "ordinal": 2617,
+        "key": "[nettest] SKIP  THE JOINER'S UNIT TO HIS RALLY POINT: none of his came out of training in the run",
+        "before": "",
+        "after": "[nettest] SKIP  ĐƠN VỊ MÁY KHÁCH ĐẾN ĐIỂM TẬP KẾT: không đơn vị nào ra khỏi huấn luyện trong lượt"
+      },
+      {
+        "ordinal": 2622,
+        "key": "[nettest] SKIP  THE NEW ORDERS: the stage did not finish (%s) -- a longer --nettest=, and --newcommandui",
+        "before": "",
+        "after": "[nettest] SKIP  LỆNH MỚI: chưa hoàn thành bước thử (%s) -- --nettest= dài hơn, và --newcommandui"
+      },
+      {
+        "ordinal": 2623,
+        "key": "[nettest] SKIP  the observation posts' runners: no post on the host",
+        "before": "",
+        "after": "[nettest] SKIP  liên lạc viên của chốt quan sát: không có chốt trên máy chủ"
+      },
+      {
+        "ordinal": 2628,
+        "key": "[nettest] SKIP  THE PARTNER'S MEN on the joiner: none of its partner's men were drawn in the run",
+        "before": "",
+        "after": "[nettest] SKIP  BINH SĨ ĐỒNG ĐỘI trên máy khách: không binh sĩ đồng đội nào được vẽ trong lượt"
+      },
+      {
+        "ordinal": 2631,
+        "key": "[nettest] SKIP  the player's orders: the joiner had no men of its order left to give them",
+        "before": "",
+        "after": "[nettest] SKIP  lệnh người chơi: máy khách không còn binh sĩ thuộc quyền để ra lệnh"
+      },
+      {
+        "ordinal": 2635,
+        "key": "[nettest] SKIP  THE POST'S UNITS UNDER ITS MARK: no unit of the post on the host's book",
+        "before": "",
+        "after": "[nettest] SKIP  ĐƠN VỊ CỦA CHỐT DƯỚI DẤU CHỐT: không có đơn vị nào của chốt trong danh sách máy chủ"
+      },
+      {
+        "ordinal": 2638,
+        "key": "[nettest] SKIP  THE QUIET UNITS: none on the host (not ONE MAP)",
+        "before": "",
+        "after": "[nettest] SKIP  CÁC ĐƠN VỊ TRONG KHOẢNG LẶNG: không có trên máy chủ (không phải MỘT BẢN ĐỒ)"
+      },
+      {
+        "ordinal": 2639,
+        "key": "[nettest] SKIP  THE QUIET UNITS: the switch is off on the host",
+        "before": "",
+        "after": "[nettest] SKIP  CÁC ĐƠN VỊ TRONG KHOẢNG LẶNG: công tắc tắt trên máy chủ"
+      },
+      {
+        "ordinal": 2640,
+        "key": "[nettest] SKIP  the radio's lines on the joiner: no radio there (--noradio)",
+        "before": "",
+        "after": "[nettest] SKIP  thoại vô tuyến trên máy khách: không có vô tuyến (--noradio)"
+      },
+      {
+        "ordinal": 2641,
+        "key": "[nettest] SKIP  the radio's lines on the joiner: team %d said nothing the radio speaks",
+        "before": "",
+        "after": "[nettest] SKIP  thoại vô tuyến trên máy khách: phe %d không nói gì qua vô tuyến"
+      },
+      {
+        "ordinal": 2650,
+        "key": "[nettest] SKIP  THE SHED'S CARDS: the host never staged it -- a longer --nettest=",
+        "before": "",
+        "after": "[nettest] SKIP  THẺ NHÀ KHO: máy chủ không tạo mẫu -- --nettest= dài hơn"
+      },
+      {
+        "ordinal": 2651,
+        "key": "[nettest] SKIP  the skirmish's balance on the joiner: no report of it",
+        "before": "",
+        "after": "[nettest] SKIP  cân bằng giao tranh trên máy khách: không có báo cáo"
+      },
+      {
+        "ordinal": 2653,
+        "key": "[nettest] SKIP  the squad talk on the joiner: --nosquadtalk",
+        "before": "",
+        "after": "[nettest] SKIP  thoại tiểu đội trên máy khách: --nosquadtalk"
+      },
+      {
+        "ordinal": 2654,
+        "key": "[nettest] SKIP  the squad talk on the joiner: team %d said nothing in this run",
+        "before": "",
+        "after": "[nettest] SKIP  thoại tiểu đội trên máy khách: phe %d không nói gì trong lượt này"
+      },
+      {
+        "ordinal": 2656,
+        "key": "[nettest] SKIP  the squads: the joiner had no men of its order left to make one of",
+        "before": "",
+        "after": "[nettest] SKIP  các tiểu đội: máy khách không còn binh sĩ thuộc quyền để lập tiểu đội"
+      },
+      {
+        "ordinal": 2659,
+        "key": "[nettest] SKIP  the standing order's chip: the joiner had no squad left to try it on",
+        "before": "",
+        "after": "[nettest] SKIP  dấu lệnh thường trực: máy khách không còn tiểu đội để thử"
+      },
+      {
+        "ordinal": 2661,
+        "key": "[nettest] SKIP  the tent's care: no tent had anyone in its care on the host in this run",
+        "before": "",
+        "after": "[nettest] SKIP  chăm sóc tại lều: không lều nào có người đang chăm sóc trên máy chủ trong lượt này"
+      },
+      {
+        "ordinal": 2680,
+        "key": "[nettest] SKIP  UNIT UI: the joiner did not report seven times",
+        "before": "",
+        "after": "[nettest] SKIP  GIAO DIỆN ĐƠN VỊ: máy khách chưa báo đủ bảy lần"
+      },
+      {
+        "ordinal": 2681,
+        "key": "[nettest] SKIP  UNIT UI: the joiner started with its UNIT UI or UNIT MARKERS off (its display.cfg): nothing to hide",
+        "before": "",
+        "after": "[nettest] SKIP  GIAO DIỆN ĐƠN VỊ: máy khách khởi đầu với GIAO DIỆN ĐƠN VỊ hoặc DẤU ĐƠN VỊ tắt (display.cfg): không có gì để ẩn"
+      },
+      {
+        "ordinal": 2684,
+        "key": "[nettest] SKIP  WALLS DOWN AND LAMPS: --nowallcut or --noroomlights on the joiner",
+        "before": "",
+        "after": "[nettest] SKIP  TƯỜNG HẠ VÀ ĐÈN: --nowallcut hoặc --noroomlights trên máy khách"
+      },
+      {
+        "ordinal": 2692,
+        "key": "[nettest] the host staged %s",
+        "before": "",
+        "after": "[nettest] máy chủ đã tạo mẫu %s"
+      },
+      {
+        "ordinal": 2694,
+        "key": "[nettest] the host's quiet %.0f s before it: %s",
+        "before": "",
+        "after": "[nettest] khoảng lặng máy chủ %.0f s trước: %s"
+      },
+      {
+        "ordinal": 2695,
+        "key": "[nettest] the joiner is in: the wait for the second seat ends in %.0f s",
+        "before": "",
+        "after": "[nettest] máy khách đã vào: kết thúc chờ vị trí thứ hai sau %.0f s"
+      },
+      {
+        "ordinal": 2697,
+        "key": "[nettest] the joiner's quiet window before the salvo: %d frames, %d over 33 ms, %d over 100 ms, the longest %.0f ms",
+        "before": "",
+        "after": "[nettest] cửa sổ khoảng lặng máy khách trước đợt: %d khung hình, %d trên 33 ms, %d trên 100 ms, dài nhất %.0f ms"
+      },
+      {
+        "ordinal": 2698,
+        "key": "[nettest] the match is held for %d joiner(s) (tree paused %s)",
+        "before": "",
+        "after": "[nettest] trận được giữ chờ %d máy khách (cây cảnh tạm dừng %s)"
+      },
+      {
+        "ordinal": 2702,
+        "key": "[nettest] vary off: %s (%s) host %s, joiner %s",
+        "before": "",
+        "after": "[nettest] tắt biến thể: %s (%s) máy chủ %s, máy khách %s"
+      },
+      {
+        "ordinal": 2709,
+        "key": "[nettest] vaulttake: the joiner found no wall a take crosses to look at (%d asked)",
+        "before": "",
+        "after": "[nettest] vaulttake: máy khách không tìm thấy tường mà hoạt ảnh vượt qua để xem (%d yêu cầu)"
+      },
+      {
+        "ordinal": 2710,
+        "key": "[nettest] vaulttake: the joiner looks at the wall at %s, %.0f m from where it looked",
+        "before": "",
+        "after": "[nettest] vaulttake: máy khách nhìn tường tại %s, cách chỗ nhìn trước %.0f m"
+      },
+      {
+        "ordinal": 2711,
+        "key": "[nettest] vaulttake: the joiner's man %d stepped at %s",
+        "before": "",
+        "after": "[nettest] vaulttake: binh sĩ %d máy khách bước tại %s"
+      },
+      {
+        "ordinal": 2712,
+        "key": "[nettest] vaulttake: the joiner's man %d's fastest drawn step: %s",
+        "before": "",
+        "after": "[nettest] vaulttake: bước vẽ nhanh nhất của binh sĩ %d máy khách: %s"
+      },
+      {
+        "ordinal": 2713,
+        "key": "[nettest] vaulttake: the joiner's man %d's worst palm frame: %s",
+        "before": "",
+        "after": "[nettest] vaulttake: khung lòng bàn tay tệ nhất của binh sĩ %d máy khách: %s"
+      },
+      {
+        "ordinal": 2714,
+        "key": "[nettest] vaulttake: waiting for the joiner's camera at a wall (it looks at %s, the nearest wall %s)",
+        "before": "",
+        "after": "[nettest] vaulttake: đợi camera máy khách tại tường (nhìn %s, tường gần nhất %s)"
+      },
+      {
+        "ordinal": 2792,
+        "key": "[parltest] film %s: %d pieces down at once, the rest on their warning; dust takes warm %d; at frame %d",
+        "before": "",
+        "after": "[parltest] phim %s: %d mảnh sập ngay, phần còn lại sau cảnh báo; %d hoạt ảnh bụi nạp trước; tại khung %d"
+      },
+      {
+        "ordinal": 2981,
+        "key": "[reqtest] no requisition screen -- it is built with the ",
+        "before": "",
+        "after": "[reqtest] không có màn hình yêu cầu tiếp tế -- màn hình được dựng cùng "
+      },
+      {
+        "ordinal": 2982,
+        "key": "[reqtest] requisition open",
+        "before": "",
+        "after": "[reqtest] đã mở màn hình yêu cầu tiếp tế"
+      }
+    ]
+  }
+}
