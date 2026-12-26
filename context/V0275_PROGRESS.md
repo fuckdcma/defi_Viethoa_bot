@@ -260,3 +260,5 @@ Lô 125 (27/12 VN): Đọc lại 14 JSON và 14 nguồn pin: 24.255/30.022 khóa
 Lô 126 (27/12 VN): Rà 420 chuỗi 28–59 ký tự đầu tiên; hiệu đính 63 khóa (gồm điểm trang bị, mốc lộ trình và nhãn HUD), không tăng số khóa điền. Danh mục context/batches/V0275_126.json.
 
 Lô 127 (27/12 VN): Rà 380 chuỗi 28–59 ký tự tiếp theo; 66 hiệu đính trên HUD, chiến dịch, điều khiển và khẩu lệnh. Danh mục context/batches/V0275_127.json.
+
+Lô 128 (27/12 VN): Rà 400 chuỗi 28–59 ký tự tiếp theo; 76 hiệu đính gồm giới hạn lực lượng, các đợt quân, tiếp tế và báo cáo. Danh mục context/batches/V0275_128.json.
