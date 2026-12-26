@@ -200,3 +200,5 @@ Lô 95 (27/12 VN): 24 hiệu đính cụm ngắn và hội thoại: XP còn thi�
 Lô 96 (27/12 VN): 23 hiệu đính ngắn: dự bị bên tiến công, BASE TAKEN -%d là căn cứ bị chiếm, KHÔI PHỤC TẤT CẢ trong bảng hiệu năng, hầm chiến đấu, hủy vị trí xây dựng, gọi viện binh. Đối chiếu cả cụm thoại cứu người bằng dây (squad_talk 543–549), không dịch nhầm thành phát bắn/lựu đạn. Danh mục context/batches/V0275_096.json.
 
 Lô 97 (27/12 VN): Vietnamese progress: clarify visibility layer, AI readout, and speech labels Danh mục context/batches/V0275_097.json.
+
+Lô 98 (27/12 VN): Vietnamese progress: rescue lines, labels, lighting presets and ammunition context Danh mục context/batches/V0275_098.json.
