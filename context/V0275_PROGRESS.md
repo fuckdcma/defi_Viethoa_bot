@@ -232,3 +232,5 @@ Lô 111 (27/12 VN): Vietnamese progress: synchronize UI labels in all related fr
 Lô 112 (27/12 VN): Kiểm tra lại sau đồng bộ thuật ngữ: tổng số không đổi 24.232/30.022 (80,71%); lô 93–109, 111 thêm 16, hiệu đính 261 lượt. 14 JSON cùng catalog 12.041 thay đổi: không lỗi cấu trúc, các cờ số từ trước không tăng. Chưa test trong game. Danh mục context/batches/V0275_112.json.
 
 Lô 113 (27/12 VN): Đồng bộ nhãn điều khiển với Cẩm nang: FIRE FREE, HOLD FIRE, ATTACK MOVE, GET OFF, SHELL, TRAIN MEDEVAC, A NEW WAR và các biến thể line. Danh mục context/batches/V0275_113.json.
+
+Lô 114 (27/12 VN): Đồng bộ Cẩm nang CHIẾN TUYẾN/PHÒNG THỦ, nhãn cảnh báo đếm ngược, menu bản đồ và thuật ngữ nhóm lực lượng. 3 cờ số có từ trước giữ nguyên cả dãy số; không thay đổi placeholder hoặc cấu trúc. Danh mục context/batches/V0275_114.json.
