@@ -270,3 +270,5 @@ Lô 130 (27/12 VN): Thêm 20 khóa source-only có nghĩa rõ, gồm bó vỉa, 
 Lô 131 (27/12 VN): Đối chiếu toàn bộ 1.226 line_variant với đúng dòng nguồn; 3 nhãn Cẩm nang đồng bộ theo GIA CỐ/CHỜ LỆNH KHAI HỎA/VIỆN BINH, 10 khóa chính hiệu đính. Danh mục context/batches/V0275_131.json.
 
 Lô 132 (27/12 VN): Rà 1.206 chuỗi direct Extra/Review ngắn; sửa 81 khóa, gồm PATIENT là KIÊN NHẪN (service_record), ATGM NO.2, thông báo save, trạng thái quyền kiểm soát; IN THE FIELD tách 2 ngữ cảnh. Danh mục context/batches/V0275_132.json.
+
+Lô 133 (27/12 VN): Rà 534 chuỗi direct Extra/Review dài 28–59; 97 hiệu đính, gồm thương binh/tù binh, suất căn cứ tiền phương, kết nối phòng và CHIẾN TUYẾN BIẾN ĐỘNG. Danh mục context/batches/V0275_133.json.
