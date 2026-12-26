@@ -120,3 +120,5 @@ Lô 55 (27/12 VN): Dịch thêm 100 log Review về điều khiển, trạng th�
 Lô 56 (27/12 VN): Dịch thêm 99 log mạng về giao diện, điều khiển phương tiện, xây dựng, hiệu ứng, lựa chọn và các kiểm thử SKIP/PASS. Giữ mã dòng lệnh game và thuật ngữ nhãn. Tổng 23.497/30.022; QA tĩnh đạt, chưa thử runtime. Danh mục context/batches/V0275_056.json.
 
 Lô 57 (27/12 VN): Dịch thêm 51 báo cáo kiểm thử mạng về thao tác, đường hầm, trạng thái SKIP/FAIL, bản đồ và lựa chọn, không đổi mã kiểm thử. Tổng 23.548/30.022; kiểm kỹ cấu trúc đạt, chưa test runtime. Danh mục context/batches/V0275_057.json.
+
+Lô 58 (27/12 VN): Dịch thêm 19 khóa có callsite: tường bê tông/campaign note, trạng thái khẩu đội được xác định (đối chiếu Radar has fixed a battery...), tên chế độ, nhãn công sự và mô tả tính cách AI trong game. Tổng 23.567/30.022. Giữ mã nội bộ, không thêm hướng dẫn thực tế. QA tĩnh đạt. Danh mục context/batches/V0275_058.json.
