@@ -246,3 +246,5 @@ Lô 118 (27/12 VN): Sửa hướng dẫn phím 0 (chỉ khi không có tiểu đ
 Lô 119 (27/12 VN): Sửa thuật ngữ thủ hiệu, trạng thái phương tiện, quân số chưa gục, giá trị tiếp tế và mô tả UI. Giữ cách viết số thập phân đã được duyệt trước. Danh mục context/batches/V0275_119.json.
 
 Lô 120 (27/12 VN): Hoàn tất lượt rà 476 chuỗi Game/UI/Missions dài 100–199 ký tự; sửa nhãn tầm nhìn, trạng thái xích xe, cứu thương và mô tả tài nguyên. Không thay đổi thông số. Danh mục context/batches/V0275_120.json.
+
+Lô 121 (27/12 VN): Chuẩn hóa người chơi AI, hướng chủ yếu, hộp tiếp đạn và nhãn hiệu năng; thêm 9 ứng viên ngữ cảnh riêng cho COMMAND/HOLD/FREE/WATCH/LIGHT/EVERYTHING/SQUADS/COVER, không sửa bộ nạp. Danh mục context/batches/V0275_121.json.

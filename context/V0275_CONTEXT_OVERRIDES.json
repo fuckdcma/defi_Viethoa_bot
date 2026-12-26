@@ -540,9 +540,15 @@
           "vi": "TỰ DO",
           "matched_pot_context": true,
           "status": "review_required"
+        },
+        {
+          "context": "candidate:scripts/ui/stance_menu.gd:74",
+          "vi": "TỰ DO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
-      "notes": "Command wheel paired with HOLD; exact mode meaning not proven by extracted refs. Proposed neutral compact label."
+      "notes": "Command wheel paired with HOLD; exact mode meaning not proven by extracted refs. Proposed neutral compact label. Cùng dòng 74 với HOLD và RETURN, nhãn khai hỏa rút gọn."
     },
     {
       "english": "TRAIN",
@@ -732,9 +738,15 @@
           "vi": "GIỮ",
           "matched_pot_context": true,
           "status": "review_required"
+        },
+        {
+          "context": "candidate:scripts/ui/stance_menu.gd:74",
+          "vi": "CHỜ LỆNH",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
-      "notes": "Command wheel paired with FREE; whether hold fire or hold stance unresolved. proposed neutral compact label."
+      "notes": "Command wheel paired with FREE; whether hold fire or hold stance unresolved. proposed neutral compact label. Cùng dòng 74 FREE/HOLD/RETURN là nhãn rút gọn của FIRE FREE/HOLD FIRE/RETURN FIRE (dòng 52); khác GIỮ VỊ TRÍ ở nhiệm vụ."
     },
     {
       "english": "CLEAR",
@@ -1037,9 +1049,21 @@
           "vi": "LỆNH",
           "matched_pot_context": true,
           "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/radio_chip.gd:33",
+          "vi": "CHỈ HUY",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/ui_guide_sandbox.gd:32",
+          "vi": "CHỈ HUY",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
-      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable. Guide 'COMMAND the officers above them' xác nhận kênh vô tuyến chỉ huy; không đồng nhất với nhóm phím LỆNH. Guide 'COMMAND on the top row switches the side' xác nhận nút chuyển quyền chỉ huy trong Tự do."
     },
     {
       "english": "LIVE",
@@ -1144,9 +1168,15 @@
           "vi": "TIỂU ĐỘI",
           "matched_pot_context": true,
           "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:radio network selection",
+          "vi": "CÁC TIỂU ĐỘI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
-      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+      "notes": "Separate by display context; keep physical key name/action conventional where applicable. Guide 'SQUADS all of yours' là mạng vô tuyến toàn các tiểu đội, khác tên chế độ chơi TIỂU ĐỘI."
     },
     {
       "english": "SNOW",
@@ -1643,6 +1673,120 @@
         }
       ],
       "notes": "Guide: men whose minds run at full speed. Khác lời radio 'đang suy nghĩ'."
+    },
+    {
+      "english": "WATCH",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5971,
+          "vi": "XEM"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:895 scripts/ui/dossier.gd:1228",
+            "scripts/ui/hull_card.gd:538 scripts/ui/ui_guide_words.gd:84"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:AI squad job in UI guide",
+          "vi": "CẢNH GIỚI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Guide 'WATCH covers them' mô tả vai trò tổ trong AI, khác XEM trận hoặc hồ sơ. Không có context mã riêng trong POT."
+    },
+    {
+      "english": "LIGHT",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5650,
+          "vi": "ÁNH SÁNG"
+        },
+        {
+          "path": "v0.1.275/01_Game.json",
+          "ordinal": 75,
+          "vi": "ÁNH SÁNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:PERFORMANCE preset",
+          "vi": "NHẸ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Guide PERFORMANCE 'pick LIGHT, STANDARD or HEAVY' xác nhận mức tải NHẸ, khác ÁNH SÁNG ở cài đặt đồ họa. POT chỉ có tham chiếu zh_CN; chưa xác nhận điểm lookup."
+    },
+    {
+      "english": "EVERYTHING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1910,
+          "vi": "TẤT CẢ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:DEFEND wave plan",
+          "vi": "TOÀN LỰC",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Guide danh sách các phương án đợt có EVERYTHING; giữ TẤT CẢ ở ngữ cảnh tổng quát."
+    },
+    {
+      "english": "COVER",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1471,
+          "vi": "CHỖ ẨN NẤP"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:110"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:vehicle cover command",
+          "vi": "DÙNG XE CHE CHẮN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Guide 'select cover' trong ngữ cảnh phối hợp xe/bộ binh; không đổi mục wiki CHỖ ẨN NẤP. Chưa có tham chiếu key chính xác cho lệnh."
     }
   ],
   "rendered_example_candidates": [
@@ -1679,5 +1823,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "2b3af880c77f070f2ccf04a83a6e908b077df0ab"
+  "checked_main": "d89ed45e9d7db42871aee3c9d807c27a07a8837d"
 }
