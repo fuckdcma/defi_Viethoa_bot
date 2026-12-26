@@ -1384,6 +1384,73 @@
         }
       ],
       "notes": "Nhãn mục trong Cẩm nang khác từ khẩu lệnh radio. Chỉ danh từ nhãn, không dịch hướng dẫn hoặc cách dùng."
+    },
+    {
+      "english": "DRY",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1710,
+          "vi": "CẠN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/ammo_readout.gd:56 scripts/ui/campaign_map_roads.gd:199"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/ammo_readout.gd:56",
+          "vi": "HẾT ĐẠN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Giá trị flat CẠN dùng cho trạng thái tài nguyên; riêng đọc đạn là hết đạn, không suy loại tài nguyên đường tiếp vận."
+    },
+    {
+      "english": "FILE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1970,
+          "vi": "HÀNG MỘT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [],
+      "notes": "Bản zh cùng build nghĩa đội hình hàng dọc; nguồn SINGLE FILE! và FILE ON ME! xác nhận trường nghĩa. Nếu UI thật dùng file máy tính, phải giữ TỆP theo callsite."
+    },
+    {
+      "english": "FAIR",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1939,
+          "vi": "QUANG ĐÃNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [],
+      "notes": "PO cùng build nghĩa trời quang, callsite gốc chỉ Assets/lang/zh_CN. Kiểm lại nếu xuất hiện trong ngữ cảnh so sánh/công bằng."
     }
   ]
 }

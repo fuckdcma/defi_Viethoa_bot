@@ -180,3 +180,5 @@ Lô 85 (27/12 VN): Sửa HULLS/hull/hulls trong báo cáo quân số thành phư
 Lô 86 (27/12 VN): 12 hiệu đính nhãn: trạng thái bị loại, đợt đã tới, trinh sát, mỗi xe/viên, đổ bộ đường không, phạm vi phím có hiệu lực, thả đạn và trạng thái ARMED, tên đối thủ AI. AIRBORNE và TRAIN IN có 2 context candidate bổ sung, chưa thử loader. Danh mục context/batches/V0275_086.json.
 
 Lô 87 (27/12 VN): 18 hiệu đính có source ref: DRAW=HÒA (kết quả), BROKEN=suy sụp sĩ khí, BUILD UP=tập kết lực lượng, CLOSING=vùng thu hẹp, CABIN=khoang chở quân, DAMAGE=sát thương, DRIVEN BY điều khiển bởi AI/người chơi. Tách 2 ngữ cảnh CHARGE và LAYING, chưa kiểm runtime. Danh mục context/batches/V0275_087.json.
+
+Lô 88 (27/12 VN): 24 hiệu đính từ nguồn/callsite; GET HIM là cứu thương binh, HAND UP là giúp đứng dậy, FIELD/XẠ GIỚI và CLEAR FIELD/XÓA XẠ GIỚI, HITS=tỷ lệ trúng, GOING UP=đang xây, HELD DOWN=giữ phím. Ghi căn cứ thuật ngữ QĐND, 3 trường hợp đa nghĩa dự kiến kiểm runtime. Danh mục context/batches/V0275_088.json.

@@ -109,3 +109,10 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 - Báo Quân đội nhân dân, cách dùng cụm xạ thủ thiện xạ: https://www.qdnd.vn/phong-su-dieu-tra/cuoc-thi-nhung-tam-guong-binh-di-ma-cao-quy-lan-thu-15/chi-hang-tran-thi-giao-linh-nguoi-thap-sang-nhung-mua-trang-744869 (không dùng để quy định vai trò game).
 
 Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước dịch game, không phải giáo trình quân sự.
+
+
+## QA theo ngữ cảnh hiển thị .275/.277 (27/12)
+- FIELD OF FIRE / FIELD tại stance_menu, direct_strip = **xạ giới**; CLEAR FIELD = **xóa xạ giới**, không phải địa hình trống. Thuật ngữ xạ giới có sử dụng trong [Báo Quân đội nhân dân](https://www.qdnd.vn/tuong-linh-viet-nam/ky-uc-cua-thuong-tuong-le-chiem-ve-mot-tran-danh-ac-liet-1062124); chỉ dùng ở nhãn trong game. FIELD địa hình/văn bản khác vẫn dịch theo nghĩa riêng.
+- GET HIM (ui_guide_words:129) = CỨU THƯƠNG BINH; HAND UP (soldier_brain) = GIÚP ĐỨNG DẬY, khác HANDS UP = GIƠ TAY. DRAW tại match_end = HÒA, khác động tác vẽ. OUT ở roster = BỊ LOẠI. HULLS/hull/hulls đếm số xe trong AAR = PHƯƠNG TIỆN, khác thân xe vật lý.
+- `Made`, `was made`, `rose to` trong AAR thăng bậc = được thăng quân hàm / đạt bậc. `for his %s man down` là chiến công hạ gục đối phương, `%s` đã là số thứ tự để ghép. Không dịch thành 'đã được tạo' hoặc binh sĩ của chính nhân vật gục.
+- `HITS` stats (ui_guide_stats:103) = TỶ LỆ TRÚNG, khác HITS TAKEN = số lần trúng đạn; EARS stats = SAI SỐ NGHE. `HELD DOWN` trong hotkeys = GIỮ PHÍM; `ANSWERS IN` = phạm vi hiệu lực. AAR `BUILD UP` = tập kết lực lượng; campaign AI `FIX` = ghìm chân, `SHAPE` = tạo thế. Các mẫu động kiểm tại `V0275_DYNAMIC_DISPLAY_EXAMPLES.json`, chưa phải runtime PASS.
