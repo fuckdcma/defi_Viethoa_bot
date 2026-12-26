@@ -278,3 +278,5 @@ Lô 134 (27/12 VN): Rà 188 chuỗi direct Extra/Review dài >=60; 69 hiệu đ�
 Lô 135 (27/12 VN): Rà toàn bộ 479 radio supplement, hiệu đính 103 mục hiển thị bổ sung. Chưa nghe audio, không cộng khóa mới vào 30.022. Danh mục context/batches/V0275_135.json.
 
 Lô 136 (27/12 VN): Rà toàn bộ 146 UI supplement; hiệu đính 34 khóa hiển thị ngoài nguồn, nhất là hướng dẫn về tiếp tế, công sự, nhãn Cẩm nang. Không cộng vào 30.022. Danh mục context/batches/V0275_136.json.
+
+Lô 137 (27/12 VN): đối chiếu 115 chuỗi ghép, 113 có bản dịch khớp đúng các mảnh và 2 chưa giải quyết; đồng bộ FROM ZOOM = THU PHÓNG BẮT ĐẦU tại 3 khóa nguồn và 1 chuỗi ghép. Danh mục context/batches/V0275_137.json.
