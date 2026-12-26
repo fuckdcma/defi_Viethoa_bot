@@ -226,3 +226,5 @@ Lô 108 (27/12 VN): Vietnamese progress: fix rescue line, reinforcement waiting 
 Lô 109 (27/12 VN): Vietnamese progress: finish 11–27 character UI/radio review slice and correct ambiguous stats Danh mục context/batches/V0275_109.json.
 
 Lô 110 (27/12 VN): Đọc lại 14 JSON và 14 nguồn pin: 24.232/30.022 khóa có giá trị (80,71%), +16 khóa mới và 251 lượt sửa lô 93–109; 5.790 trống; 1.561 bằng chứng giữ dạng nguồn, 4.229 vẫn cần quyết định. Catalog tham chiếu 12.041/12.436 đã Việt hóa khác nguồn, 368 giữ nguyên, 27 cần xử lý. Không có lỗi cấu trúc; chưa kiểm thử trong game. Danh mục context/batches/V0275_110.json.
+
+Lô 111 (27/12 VN): Vietnamese progress: synchronize UI labels in all related fragments and joined strings; correct direction of visibility wording Danh mục context/batches/V0275_111.json.
