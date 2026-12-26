@@ -110,3 +110,5 @@ Lô 50 (27/12 VN): +8 bản dịch, 1 sửa thuật ngữ trực tiếp từ cal
 Lô 51 (27/12 VN): Chốt đợt đối chiếu: 23.135/30.022 có giá trị (77,06%), gồm 20 giá trị giữ nguyên, 23.115 khác nguồn, 6.887 trống. Từ đầu đợt +484 giá trị trong nguồn chính; 479 mục radio bổ sung ở tệp ngữ cảnh riêng, không cộng vào tiến độ. Đọc lại 14/14 đích và 14/14 nguồn đã pin; khóa/thứ tự/không trùng đúng, QA placeholder/tag/newline/edge/NFC 0 lỗi, 118 cờ số cũ không đổi. Không thử runtime. Danh mục context/batches/V0275_051.json.
 
 Lô 52 (27/12 VN): Thêm bản nháp riêng 73 chuỗi UI/campaign/patch caption từ nhóm no-direct ngoài nguồn user, QA token và cạnh chuỗi đạt. Nguồn chính không đổi 23.135/30.022. Bổ sung tổng 552 mục ngoài 30.022, chưa xác minh import/runtime. Danh mục context/batches/V0275_052.json.
+
+Lô 53 (27/12 VN): Phát hiện 52 nhóm UI tách mảnh câu trong nguồn người dùng, 49 nhóm khớp đầy đủ với câu trong POT v0.1.275. Đã dịch thêm 36 phân mảnh UI, sửa 59 mảnh theo cả câu và 2 nhãn CTRL+CLICK/DRAG; tổng 23.173/30.022. QA cấu trúc đạt, chưa thử runtime. Bảng đối chiếu mảnh câu riêng. Danh mục context/batches/V0275_053.json.
