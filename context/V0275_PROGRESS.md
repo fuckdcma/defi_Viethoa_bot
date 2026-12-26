@@ -222,3 +222,5 @@ Lô 106 (27/12 VN): Vietnamese progress: ammunition interrogation, prisoner hand
 Lô 107 (27/12 VN): Vietnamese progress: match the visibility layer label and refine campaign POW terminology Danh mục context/batches/V0275_107.json.
 
 Lô 108 (27/12 VN): Vietnamese progress: fix rescue line, reinforcement waiting state and manpower pool Danh mục context/batches/V0275_108.json.
+
+Lô 109 (27/12 VN): Vietnamese progress: finish 11–27 character UI/radio review slice and correct ambiguous stats Danh mục context/batches/V0275_109.json.
