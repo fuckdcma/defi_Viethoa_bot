@@ -204,3 +204,5 @@ Lô 97 (27/12 VN): Vietnamese progress: clarify visibility layer, AI readout, an
 Lô 98 (27/12 VN): Vietnamese progress: rescue lines, labels, lighting presets and ammunition context Danh mục context/batches/V0275_098.json.
 
 Lô 99 (27/12 VN): Vietnamese progress: 11 verified veteran display nicknames, no blanket exclusion of proper-name candidates Danh mục context/batches/V0275_099.json.
+
+Lô 100 (27/12 VN): Vietnamese progress: verify four additional veterancy nicknames Danh mục context/batches/V0275_100.json.
