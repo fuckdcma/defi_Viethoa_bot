@@ -1,0 +1,679 @@
+{
+  "base": "e5070ab0c0aaa26945f253bb349dcccf978b7570",
+  "files": {
+    "Translated/04_Extra.json": [
+      {
+        "ordinal": 100,
+        "key": "  %s dragged=%s carried=%s",
+        "before": "",
+        "after": "  %s được kéo=%s được khiêng=%s"
+      },
+      {
+        "ordinal": 123,
+        "key": "  drivable=%.0f%%  fallback=%d/%d  %s",
+        "before": "",
+        "after": "  đi xe được=%.0f%%  dự phòng=%d/%d  %s"
+      },
+      {
+        "ordinal": 128,
+        "key": "  from=(%.0f,%.0f) to=(%.0f,%.0f)",
+        "before": "",
+        "after": "  từ=(%.0f,%.0f) đến=(%.0f,%.0f)"
+      },
+      {
+        "ordinal": 145,
+        "key": "  site:%d best=%.2f (%s)",
+        "before": "",
+        "after": "  vị trí:%d tốt nhất=%.2f (%s)"
+      },
+      {
+        "ordinal": 149,
+        "key": "  tickets=%d flags=%d",
+        "before": "",
+        "after": "  điểm lực lượng=%d cờ=%d"
+      },
+      {
+        "ordinal": 340,
+        "key": " bunker=%d(%d up, %d posted)",
+        "before": "",
+        "after": " hầm chiến đấu=%d(%d dựng, %d bố trí quân)"
+      },
+      {
+        "ordinal": 363,
+        "key": " digging=%s dragged=%s moving=%s v=%.1f",
+        "before": "",
+        "after": " đang đào=%s được kéo=%s di chuyển=%s v=%.1f"
+      },
+      {
+        "ordinal": 376,
+        "key": " exact=%d(%.1fms,worst %.1f) relabel=%d build=%.0fms",
+        "before": "",
+        "after": " chính xác=%d(%.1fms,cao nhất %.1f) gắn lại nhãn=%d dựng=%.0fms"
+      },
+      {
+        "ordinal": 414,
+        "key": " half=%d  cells=%d reached=%s legs=%d  comp a=%d b=%d  ring again: %s",
+        "before": "",
+        "after": " nửa=%d  ô=%d đã đến=%s chặng=%d  thành phần a=%d b=%d  vòng lại: %s"
+      },
+      {
+        "ordinal": 456,
+        "key": " known=%d walked=%d",
+        "before": "",
+        "after": " đã biết=%d đi bộ=%d"
+      },
+      {
+        "ordinal": 476,
+        "key": " mind=%.1fms/pass@%.1fs",
+        "before": "",
+        "after": " xử lý AI=%.1fms/lượt@%.1fs"
+      },
+      {
+        "ordinal": 478,
+        "key": " missions=%d paid=%.0f:%.0f open=%d",
+        "before": "",
+        "after": " nhiệm vụ=%d đã trả=%.0f:%.0f mở=%d"
+      },
+      {
+        "ordinal": 508,
+        "key": " pool=%d/%d+%.1f lost=%d back=%d%s",
+        "before": "",
+        "after": " quân số dự bị=%d/%d+%.1f mất=%d trở lại=%d%s"
+      },
+      {
+        "ordinal": 513,
+        "key": " purses=[%s]%s",
+        "before": "",
+        "after": " điểm tiếp tế=[%s]%s"
+      },
+      {
+        "ordinal": 518,
+        "key": " rcpu=%.2fms win=%dx%d rt=%dx%d res3d=%dx%d(%.2fM px) cap=%d vsync=%d panel=%.0fHz",
+        "before": "",
+        "after": " rcpu=%.2fms cửa sổ=%dx%d rt=%dx%d res3d=%dx%d(%.2fM px) giới hạn=%d vsync=%d màn hình=%.0fHz"
+      },
+      {
+        "ordinal": 522,
+        "key": " recon[bought=%d posted=%d moved=%d]",
+        "before": "",
+        "after": " trinh sát[bought=%d posted=%d moved=%d]"
+      },
+      {
+        "ordinal": 536,
+        "key": " scout[%s looks=%d contact=%d detours=%d given_up=%d lost=%d]",
+        "before": "",
+        "after": " trinh sát[%s quan sát=%d chạm địch=%d đi vòng=%d bỏ cuộc=%d mất=%d]"
+      },
+      {
+        "ordinal": 582,
+        "key": " towns=%d/%d@%.0fs",
+        "before": "",
+        "after": " thị trấn=%d/%d@%.0fs"
+      },
+      {
+        "ordinal": 590,
+        "key": " walk=%d led %d at the break %d called off",
+        "before": "",
+        "after": " đi bộ=%d dẫn %d tại điểm đột phá %d đã hủy"
+      },
+      {
+        "ordinal": 614,
+        "key": " | drawer state=%s at_dump=%s ammo=%d",
+        "before": "",
+        "after": " | người lấy đạn trạng thái=%s tại_kho=%s đạn=%d"
+      },
+      {
+        "ordinal": 626,
+        "key": " | win upd %.1f load %.1f wgt %.1f search %.1f",
+        "before": "",
+        "after": " | cửa sổ cập nhật %.1f tải %.1f trọng số %.1f tìm kiếm %.1f"
+      },
+      {
+        "ordinal": 628,
+        "key": " || men=%d(+%d dead,%d ret) nodes=%d draw=%d prim=%dk vram=%dM phys=%.1f proc=%.1fms %s",
+        "before": "",
+        "after": " || binh sĩ=%d(+%d chết,%d trở lại) nút=%d lượt vẽ=%d primitive=%dk vram=%dM vật lý=%.1f xử lý=%.1fms %s"
+      },
+      {
+        "ordinal": 944,
+        "key": "%d/%d jobs=%d in=%d out=%d fit=%d",
+        "before": "",
+        "after": "%d/%d công việc=%d vào=%d ra=%d phù hợp=%d"
+      },
+      {
+        "ordinal": 1308,
+        "key": "%s rooms=%d (alone %d, blend %d) field-cut=%d closed=%d none=%d room[hall=%d cafeteria=%d catacombs=%d corridor=%d] tier[near=%d room=%d next=%d] zoom=%.0f w=%.2f wheel=%.0f%% from=%.0f%% full=%.0f%%",
+        "before": "",
+        "after": "%s phòng=%d (riêng %d, hòa trộn %d) cắt trường=%d đóng=%d không=%d phòng[hall=%d cafeteria=%d catacombs=%d corridor=%d] tầng[near=%d room=%d next=%d] thu phóng=%.0f w=%.2f cuộn chuột=%.0f%% từ=%.0f%% đầy=%.0f%%"
+      },
+      {
+        "ordinal": 1352,
+        "key": "%s w%d p%d fetched=%d admitted=%d revived=%d carried=%d",
+        "before": "",
+        "after": "%s w%d p%d đã đón=%d đã tiếp nhận=%d hồi phục=%d đã khiêng=%d"
+      },
+      {
+        "ordinal": 1399,
+        "key": "%s's %s",
+        "before": "",
+        "after": "%s: %s"
+      },
+      {
+        "ordinal": 2103,
+        "key": "; grand %s; gap room %s; physics %s; speed %.2f; fold %s",
+        "before": "",
+        "after": "; cầu thang lớn %s; khoảng trống phòng %s; vật lý %s; tốc độ %.2f; gập %s"
+      },
+      {
+        "ordinal": 2855,
+        "key": "at 60%",
+        "before": "",
+        "after": "ở mức 60%"
+      },
+      {
+        "ordinal": 3616,
+        "key": "coming? one of theirs %.1f m nearer in %.1f s: known %s -> %s, he is at %s, %s",
+        "before": "",
+        "after": "đang tới? một quân địch gần hơn %.1f m trong %.1f s: đã biết %s -> %s, đang ở %s, %s"
+      },
+      {
+        "ordinal": 4422,
+        "key": "frame=%.2f/%.2f/%.2fms(med/p95/p99) worst=%.2fms over16.67=%d(%.1f%%) ",
+        "before": "",
+        "after": "khung hình=%.2f/%.2f/%.2fms(trung vị/p95/p99) cao nhất=%.2fms trên16.67=%d(%.1f%%) "
+      },
+      {
+        "ordinal": 4460,
+        "key": "frontal mixed=%d foot=%d vehicles_moved=%d unconfirmed=%d review=%d pause=%d reroutes=%d pressure=%d",
+        "before": "",
+        "after": "chính diện hỗn hợp=%d bộ binh=%d xe_di chuyển=%d chưa xác nhận=%d xem lại=%d tạm dừng=%d đổi đường=%d áp lực=%d"
+      },
+      {
+        "ordinal": 5102,
+        "key": "hullroute=%d(miss%d,ref%d,part%d,fall%d) avg=%.2fms worst=%.2fms",
+        "before": "",
+        "after": "tuyến xe=%d(thiếu%d,từ chối%d,một phần%d,dự phòng%d) trung bình=%.2fms cao nhất=%.2fms"
+      },
+      {
+        "ordinal": 5645,
+        "key": "lift=%+.1f dB under %d Hz (gain %.3f) %s, reports on its bus=%d",
+        "before": "",
+        "after": "tăng=%+.1f dB dưới %d Hz (gain %.3f) %s, báo cáo trên bus âm thanh=%d"
+      },
+      {
+        "ordinal": 6924,
+        "key": "on a wall, the pair x%.2f",
+        "before": "",
+        "after": "trên tường, cặp x%.2f"
+      },
+      {
+        "ordinal": 7014,
+        "key": "op%d flare",
+        "before": "",
+        "after": "chiến dịch%d pháo sáng"
+      },
+      {
+        "ordinal": 7015,
+        "key": "op%d pass",
+        "before": "",
+        "after": "chiến dịch%d lượt"
+      },
+      {
+        "ordinal": 7016,
+        "key": "op%d time",
+        "before": "",
+        "after": "chiến dịch%d thời gian"
+      },
+      {
+        "ordinal": 7305,
+        "key": "posts built=%d chained=%d lines=%d runners=%d medevacs=%d held=%d relieved=%d stormed=%d",
+        "before": "",
+        "after": "tiền đồn đã xây=%d đã nối=%d tuyến=%d người chạy=%d tải thương=%d giữ=%d giải vây=%d đột kích=%d"
+      },
+      {
+        "ordinal": 7463,
+        "key": "reach[%d/%d kept %d none %d%s; cost %d us in all, worst %d; sprint %d/%d closer %d toward %d cost %d us; passed over: %s]",
+        "before": "",
+        "after": "tầm tiếp cận[%d/%d giữ %d không %d%s; tổng chi phí %d us, cao nhất %d; chạy %d/%d gần hơn %d về phía %d chi phí %d us; đã bỏ qua: %s]"
+      },
+      {
+        "ordinal": 7613,
+        "key": "rivers=%d%s rockcover=%d belt=%dk/%d",
+        "before": "",
+        "after": "sông=%d%s che chắn đá=%d dải=%dk/%d"
+      },
+      {
+        "ordinal": 7666,
+        "key": "rounds=%d told=%d ran=%d down=%d",
+        "before": "",
+        "after": "lượt bắn=%d đã báo=%d chạy=%d gục=%d"
+      }
+    ],
+    "v0.1.275/04_Extra.json": [
+      {
+        "ordinal": 192,
+        "key": "%s %d of %d",
+        "before": "",
+        "after": "%s %d trong %d"
+      },
+      {
+        "ordinal": 222,
+        "key": "%s on %s: ours %d m, theirs %d, from %s, lets go %d:%02d",
+        "before": "",
+        "after": "%s trên %s: quân ta %d m, quân địch %d, từ %s, rời đi %d:%02d"
+      },
+      {
+        "ordinal": 362,
+        "key": "a squad is posted at (%d,%d), not at (%d,%d): %s at (%d,%d) has that place in its lane, %d m off",
+        "before": "",
+        "after": "tiểu đội được bố trí tại (%d,%d), không phải (%d,%d): %s tại (%d,%d) có vị trí đó trong tuyến của mình, cách %d m"
+      },
+      {
+        "ordinal": 405,
+        "key": "an even race to flag %s: he lies in wait by it",
+        "before": "",
+        "after": "cuộc đua ngang sức đến cờ %s: bên đó nằm chờ ở gần"
+      },
+      {
+        "ordinal": 588,
+        "key": "GAMBIT F%d comes at %s from behind, F%d in front: %d men, %d m",
+        "before": "",
+        "after": "GAMBIT F%d tiếp cận %s từ phía sau, F%d ở phía trước: %d binh sĩ, %d m"
+      },
+      {
+        "ordinal": 589,
+        "key": "GAMBIT F%d goes round to the other side of %s with F%d: %d men, %d m, %d degrees, %+d s behind it",
+        "before": "",
+        "after": "GAMBIT F%d vòng sang phía bên kia %s cùng F%d: %d binh sĩ, %d m, %d độ, chậm hơn %+d s"
+      },
+      {
+        "ordinal": 597,
+        "key": "GAMBIT foot flank %s to %s: %s, %d men, %d m round the edge",
+        "before": "",
+        "after": "GAMBIT bộ binh vu hồi %s tới %s: %s, %d binh sĩ, vòng theo rìa %d m"
+      },
+      {
+        "ordinal": 599,
+        "key": "GAMBIT from behind, with F%d",
+        "before": "",
+        "after": "GAMBIT từ phía sau, cùng F%d"
+      },
+      {
+        "ordinal": 629,
+        "key": "goes in on %d of theirs, %d m short of %s: %d of ours, %d squads and %d vehicles",
+        "before": "",
+        "after": "tiến vào nơi có %d quân địch, cách %d m trước %s: %d quân ta, %d tiểu đội và %d phương tiện"
+      },
+      {
+        "ordinal": 632,
+        "key": "goes round their vehicle %d m off, %d m to the %s of it, %d m longer; straight on came within %d m of it",
+        "before": "",
+        "after": "vòng qua xe địch cách %d m, lệch %d m về phía %s của xe, dài hơn %d m; đường thẳng tiến gần xe trong phạm vi %d m"
+      },
+      {
+        "ordinal": 662,
+        "key": "has nobody of theirs in its arc and somebody within %d m: %s",
+        "before": "",
+        "after": "không có địch trong cung quan sát nhưng có người trong phạm vi %d m: %s"
+      },
+      {
+        "ordinal": 924,
+        "key": "no way round them: %d hands go in at %d",
+        "before": "",
+        "after": "không có đường vòng qua chúng: %d người đi vào tại %d"
+      }
+    ],
+    "v0.1.275/05_Review.json": [
+      {
+        "ordinal": 135,
+        "key": "[nettest]   %s  both kinds of flare drawn on the joiner's screen, over the same ground (%.1f m from the man)",
+        "before": "",
+        "after": "[nettest]   %s  cả hai loại pháo sáng hiển thị trên màn hình máy khách, trên cùng vùng đất (cách binh sĩ %.1f m)"
+      },
+      {
+        "ordinal": 137,
+        "key": "[nettest] %s  Breach Squad / posts, hits, snapshots, split %s",
+        "before": "",
+        "after": "[nettest] %s  Tiểu đội đột kích / vị trí, lượt trúng, bản chụp trạng thái, chia %s"
+      },
+      {
+        "ordinal": 138,
+        "key": "[nettest] %s  Breach Squad / the plate half shot away and knocked down on the joiner's screen: %d of 255 worn, %.2f down",
+        "before": "",
+        "after": "[nettest] %s  Tiểu đội đột kích / tấm chắn bị bắn mòn một nửa rồi đổ trên màn hình máy khách: %d trong 255 đã mòn, %.2f đổ"
+      },
+      {
+        "ordinal": 139,
+        "key": "[nettest] %s  Breach Squad / the robot turns evenly on the joiner's screen: %.2f rad in all, %.4f at the most in one tick (the snapshots came up to %.4f apart)",
+        "before": "",
+        "after": "[nettest] %s  Tiểu đội đột kích / robot quay đều trên màn hình máy khách: tổng %.2f rad, tối đa %.4f trong một nhịp (bản chụp trạng thái cách nhau tối đa %.4f)"
+      },
+      {
+        "ordinal": 141,
+        "key": "[nettest] %s  the drones in the air are on the joiner's list, a square round each: %d at once (host staged %d)",
+        "before": "",
+        "after": "[nettest] %s  UAV đang bay có trong danh sách máy khách, mỗi chiếc có một ô vuông bao quanh: %d cùng lúc (máy chủ tạo %d)"
+      },
+      {
+        "ordinal": 147,
+        "key": "[nettest] flares: the host put up %d, the joiner drew %d",
+        "before": "",
+        "after": "[nettest] pháo sáng: máy chủ thả %d, máy khách vẽ %d"
+      },
+      {
+        "ordinal": 148,
+        "key": "[nettest] host: flare %d over %s",
+        "before": "",
+        "after": "[nettest] máy chủ: pháo sáng %d phía trên %s"
+      },
+      {
+        "ordinal": 160,
+        "key": "[nettest] SKIP  THE GREY: no hull was in a fight, nothing to tell",
+        "before": "",
+        "after": "[nettest] SKIP  MÀU XÁM: không xe nào giao chiến, không có gì để báo"
+      }
+    ],
+    "Translated/05_Review.json": [
+      {
+        "ordinal": 3379,
+        "key": "[towernav] cover %s: %d/%d holding a slot on the tower |%s   (T=tower o=other, H=lean L=crouch, @=metres from the shaft)",
+        "before": "",
+        "after": "[towernav] che chắn %s: %d/%d giữ chỗ trên tháp |%s   (T=tháp o=khác, H=nghiêng L=khom, @=mét cách trục tháp)"
+      },
+      {
+        "ordinal": 3380,
+        "key": "[towernav] cover on the shaft and stubs: %d lean (HIGH), %d crouch (LOW); %d parapet stations findable by `near`",
+        "before": "",
+        "after": "[towernav] che chắn trên trục và phần nhô: %d tư thế nghiêng (CAO), %d khom (THẤP); %d vị trí bờ chắn tìm được bằng `near`"
+      },
+      {
+        "ordinal": 3382,
+        "key": "[towernav] grid  shaft solid %d/%d  ring free %d/%d  ladder foot free=%s  hull grid: centre blocked=%s, ring %d/16 drivable",
+        "before": "",
+        "after": "[towernav] lưới  trục đặc %d/%d  vòng trống %d/%d  chân thang trống=%s  lưới xe: tâm bị chặn=%s, vòng %d/16 đi được"
+      },
+      {
+        "ordinal": 3386,
+        "key": "[towertest] %d men ordered up a tower at %v (%d stations)",
+        "before": "",
+        "after": "[towertest] %d binh sĩ được lệnh lên tháp tại %v (%d vị trí)"
+      },
+      {
+        "ordinal": 3391,
+        "key": "[towertest] staked at %v, leaving it to the working party",
+        "before": "",
+        "after": "[towertest] đặt tại %v, giao cho tổ thi công"
+      },
+      {
+        "ordinal": 3392,
+        "key": "[towertest] t=%3d deck=%d rungs=%d walking=%d hp=%.1f stage=%d fallen=%s |%s",
+        "before": "",
+        "after": "[towertest] t=%3d sàn=%d bậc thang=%d đang đi=%d sức khỏe=%.1f giai đoạn=%d đã sập=%s |%s"
+      },
+      {
+        "ordinal": 3398,
+        "key": "[treeblast] test: no trees on this map",
+        "before": "",
+        "after": "[treeblast] thử: bản đồ này không có cây"
+      },
+      {
+        "ordinal": 3399,
+        "key": "[treeblast] test: the stand at (%.1f, %.1f); --at=%.0f,%.0f frames it",
+        "before": "",
+        "after": "[treeblast] thử: cụm cây tại (%.1f, %.1f); --at=%.0f,%.0f đưa vào khung hình"
+      },
+      {
+        "ordinal": 3412,
+        "key": "[trenchadapt] side %d: a line refused (%s) at %s, own %.2f",
+        "before": "",
+        "after": "[trenchadapt] phe %d: tuyến bị từ chối (%s) tại %s, phe mình %.2f"
+      },
+      {
+        "ordinal": 3415,
+        "key": "[trenches] %s wave=%d t=%.0f  cells=%d slots=%d  in=%d/%d exposed=%d breach=%.0f%% ride=%d/%d",
+        "before": "",
+        "after": "[trenches] %s đợt=%d t=%.0f  ô=%d chỗ=%d  trong=%d/%d lộ=%d đột phá=%.0f%% trên xe=%d/%d"
+      },
+      {
+        "ordinal": 3416,
+        "key": "[trenches] dug %d cells -> %d slots, access any lip, %d net, %d wire, %d mines",
+        "before": "",
+        "after": "[trenches] đào %d ô -> %d vị trí, tiếp cận được từ mọi mép hào, %d lưới, %d dây thép gai, %d mìn"
+      },
+      {
+        "ordinal": 3419,
+        "key": "[trenchwar] no man's land put down on the sector built before it: %d",
+        "before": "",
+        "after": "[trenchwar] vùng đất không người được đặt trên khu vực đã xây trước đó: %d"
+      },
+      {
+        "ordinal": 3425,
+        "key": "[tunnel] no_cell_up #%d: %s at %v below=%s ladder=%d state=%s lent=%s dest=%v",
+        "before": "",
+        "after": "[tunnel] no_cell_up #%d: %s tại %v dưới đất=%s thang=%d trạng thái=%s cho mượn=%s đích=%v"
+      },
+      {
+        "ordinal": 3427,
+        "key": "[tunneltest] %d men ordered back up",
+        "before": "",
+        "after": "[tunneltest] %d binh sĩ được lệnh quay lên"
+      },
+      {
+        "ordinal": 3433,
+        "key": "[tunneltest] aid t=%3d post: %s | doctor %s | cas:%s | barracks: %s | men %d (+%d, %d new below)",
+        "before": "",
+        "after": "[tunneltest] cứu chữa t=%3d tiền đồn: %s | quân y %s | thương binh:%s | doanh trại: %s | binh sĩ %d (+%d, %d mới dưới hầm)"
+      },
+      {
+        "ordinal": 3434,
+        "key": "[tunneltest] aid: %d of the section downed in the channel at t=%d",
+        "before": "",
+        "after": "[tunneltest] cứu chữa: %d binh sĩ phân đội gục trong đường hầm tại t=%d"
+      },
+      {
+        "ordinal": 3436,
+        "key": "[tunneltest] all %d below at t=%d; right-click on the ladder's foot: cue %s, spent %s",
+        "before": "",
+        "after": "[tunneltest] tất cả %d binh sĩ ở dưới tại t=%d; nhấp chuột phải vào chân thang: tín hiệu %s, đã dùng %s"
+      },
+      {
+        "ordinal": 3441,
+        "key": "[tunneltest] base for the porters at %v, %.0f crates",
+        "before": "",
+        "after": "[tunneltest] căn cứ cho tổ vận chuyển tại %v, %.0f hòm"
+      },
+      {
+        "ordinal": 3452,
+        "key": "[tunneltest] dump t=%3d %s delivered=%.0f hoists=%d%s",
+        "before": "",
+        "after": "[tunneltest] kho t=%3d %s đã giao=%.0f lượt nâng=%d%s"
+      },
+      {
+        "ordinal": 3453,
+        "key": "[tunneltest] enemy picket:%s",
+        "before": "",
+        "after": "[tunneltest] chốt canh địch:%s"
+      },
+      {
+        "ordinal": 3454,
+        "key": "[tunneltest] enemy t=%3d all %d below; ordered on to the far end (known %d/%d)",
+        "before": "",
+        "after": "[tunneltest] địch t=%3d tất cả %d ở dưới; được lệnh tới đầu xa (đã biết %d/%d)"
+      },
+      {
+        "ordinal": 3455,
+        "key": "[tunneltest] enemy t=%3d hatch=%s known_cells=%d/%d below=%d rungs=%d up=%d picket=%d alive %d drawn view=%s shots=%d",
+        "before": "",
+        "after": "[tunneltest] địch t=%3d cửa hầm=%s ô_đã_biết=%d/%d dưới=%d bậc_thang=%d trên=%d chốt=%d còn sống %d hiển thị góc nhìn=%s lượt bắn=%d"
+      },
+      {
+        "ordinal": 3456,
+        "key": "[tunneltest] enemy t=%3d their hatch is KNOWN; right-click on it: cue %s, spent %s, %d men sent down it",
+        "before": "",
+        "after": "[tunneltest] địch t=%3d cửa hầm của chúng ĐÃ BIẾT; nhấp chuột phải: tín hiệu %s, đã dùng %s, %d binh sĩ được đưa xuống"
+      },
+      {
+        "ordinal": 3458,
+        "key": "[tunneltest] hatch staked at %v, %d of %d cells staked, %d men set to dig",
+        "before": "",
+        "after": "[tunneltest] đặt cửa hầm tại %v, %d trong %d ô đã đặt, %d binh sĩ được điều đào"
+      },
+      {
+        "ordinal": 3462,
+        "key": "[tunneltest] no exit could be sunk along the run's end",
+        "before": "",
+        "after": "[tunneltest] không đào được lối ra dọc cuối tuyến"
+      },
+      {
+        "ordinal": 3468,
+        "key": "[tunneltest] nowhere near %v would take a hatch of theirs",
+        "before": "",
+        "after": "[tunneltest] không nơi nào gần %v đặt được cửa hầm của địch"
+      },
+      {
+        "ordinal": 3469,
+        "key": "[tunneltest] nowhere near %v would take a trench with a hatch in it",
+        "before": "",
+        "after": "[tunneltest] không nơi nào gần %v đặt được chiến hào có cửa hầm"
+      },
+      {
+        "ordinal": 3470,
+        "key": "[tunneltest] party:%s",
+        "before": "",
+        "after": "[tunneltest] tổ:%s"
+      },
+      {
+        "ordinal": 3471,
+        "key": "[tunneltest] prisoner t=%3d phase=%s man=%s%s%s guard=%s talk=%s answers=%d held=%d%s",
+        "before": "",
+        "after": "[tunneltest] tù binh t=%3d giai đoạn=%s binh sĩ=%s%s%s lính canh=%s trò chuyện=%s trả lời=%d đang giữ=%d%s"
+      },
+      {
+        "ordinal": 3472,
+        "key": "[tunneltest] prisoner: one of theirs staged %.0f m from the hatch and forced; three of ours round him",
+        "before": "",
+        "after": "[tunneltest] tù binh: một quân địch tạo mẫu cách cửa hầm %.0f m và đã ép kích hoạt; ba quân ta quanh người đó"
+      },
+      {
+        "ordinal": 3473,
+        "key": "[tunneltest] prisoner: staged but could not be forced (%s)",
+        "before": "",
+        "after": "[tunneltest] tù binh: đã tạo mẫu nhưng không ép kích hoạt được (%s)"
+      },
+      {
+        "ordinal": 3474,
+        "key": "[tunneltest] t=%3d hatch=%s dug=%d/%d below=%d rungs=%d up=%d view=%s |%s",
+        "before": "",
+        "after": "[tunneltest] t=%3d cửa hầm=%s đã đào=%d/%d dưới=%d bậc thang=%d trên=%d góc nhìn=%s |%s"
+      },
+      {
+        "ordinal": 3475,
+        "key": "[tunneltest] team 1 is not a digging faction: run with --enemy=rebels",
+        "before": "",
+        "after": "[tunneltest] phe 1 không phải phe đào hầm: chạy với --enemy=rebels"
+      },
+      {
+        "ordinal": 3481,
+        "key": "[tunneltest] theirs:%s",
+        "before": "",
+        "after": "[tunneltest] quân địch:%s"
+      },
+      {
+        "ordinal": 3487,
+        "key": "[tunneltest] trench of %d bays dug at %v; hatch on its floor at %v, rungs toward %v, landing %s, deck %.2f",
+        "before": "",
+        "after": "[tunneltest] chiến hào %d đoạn đã đào tại %v; cửa hầm trên sàn tại %v, bậc thang hướng %v, điểm tiếp đất %s, sàn %.2f"
+      },
+      {
+        "ordinal": 3488,
+        "key": "[tunneltest] tunnel through after %.1f s; %d men ordered to %v",
+        "before": "",
+        "after": "[tunneltest] xuyên xong đường hầm sau %.1f s; %d binh sĩ được lệnh tới %v"
+      },
+      {
+        "ordinal": 3489,
+        "key": "[tunneltest] tunnel through after %.1f s; right-click on the hatch: cue %s, spent %s, %d men",
+        "before": "",
+        "after": "[tunneltest] xuyên xong đường hầm sau %.1f s; nhấp chuột phải vào cửa hầm: tín hiệu %s, đã dùng %s, %d binh sĩ"
+      },
+      {
+        "ordinal": 3507,
+        "key": "[unitview] %5.1f s  mode=%d  %s",
+        "before": "",
+        "after": "[unitview] %5.1f s  chế độ=%d  %s"
+      },
+      {
+        "ordinal": 3523,
+        "key": "[vault] %d men ordered across: %s",
+        "before": "",
+        "after": "[vault] %d binh sĩ được lệnh vượt qua: %s"
+      },
+      {
+        "ordinal": 3524,
+        "key": "[vault] crossed=%d now=%d approaching=%d",
+        "before": "",
+        "after": "[vault] đã vượt=%d hiện=%d đang tới=%d"
+      },
+      {
+        "ordinal": 3525,
+        "key": "[vehplan]   corridor %.1f ms (%s) | blocked_by_fixed %.1f ms (%s, ram %s) | boxes_crossed %.1f ms (%d) | line_crosses_building %.1f ms (%s) | boxes %d (%d live, %d fixed), buildings %d",
+        "before": "",
+        "after": "[vehplan]   hành lang %.1f ms (%s) | chặn_bởi_vật_cố_định %.1f ms (%s, đâm %s) | hộp_đã_vượt %.1f ms (%d) | tuyến_cắt_công_trình %.1f ms (%s) | hộp %d (%d động, %d cố định), công trình %d"
+      },
+      {
+        "ordinal": 3526,
+        "key": "[vehplan] %.1f ms %s team %d: (%.0f,%.0f) -> (%.0f,%.0f) %.0f m | paths+%d fallbacks+%d",
+        "before": "",
+        "after": "[vehplan] %.1f ms %s phe %d: (%.0f,%.0f) -> (%.0f,%.0f) %.0f m | đường+%d phương án dự phòng+%d"
+      },
+      {
+        "ordinal": 3529,
+        "key": "[vet] t=%.0f promo=%d %s walking=%d kept=%d in=%d pooled=%d drawn=%d air_alive=%d fallen=%d",
+        "before": "",
+        "after": "[vet] t=%.0f thăng cấp=%d %s đi bộ=%d giữ=%d trong=%d pool=%d hiển thị=%d trên không sống=%d đã ngã=%d"
+      },
+      {
+        "ordinal": 3534,
+        "key": "[walk] walks=%d taken_in=%d rear=%d hull_freed=%d stuck=%d paid=%.0f",
+        "before": "",
+        "after": "[walk] đi bộ=%d đã đưa vào=%d sau=%d xe giải phóng=%d mắc kẹt=%d đã trả=%.0f"
+      },
+      {
+        "ordinal": 3535,
+        "key": "[wall] staked %d cells, %d men ordered onto it",
+        "before": "",
+        "after": "[wall] đặt %d ô, %d binh sĩ được lệnh tới"
+      },
+      {
+        "ordinal": 3542,
+        "key": "[wayback] trace: %s ended hull %d's way by %s, %.1f m of it left, at (%.0f, %.0f)",
+        "before": "",
+        "after": "[wayback] truy vết: %s chấm dứt đường của xe %d bởi %s, còn %.1f m, tại (%.0f, %.0f)"
+      },
+      {
+        "ordinal": 3543,
+        "key": "[wayback] trace: %s stopped short (%s) at (%.0f, %.0f), %.1f m of its way left",
+        "before": "",
+        "after": "[wayback] truy vết: %s dừng sớm (%s) tại (%.0f, %.0f), còn %.1f m đường"
+      },
+      {
+        "ordinal": 3544,
+        "key": "[wayback] trace: %s's way cut %.1f m along it (%s) at (%.0f, %.0f), %.1f m of it kept",
+        "before": "",
+        "after": "[wayback] truy vết: đường của %s bị cắt tại %.1f m dọc tuyến (%s) ở (%.0f, %.0f), giữ %.1f m"
+      },
+      {
+        "ordinal": 3548,
+        "key": "[wirefast] %s: %d values of the state just written differ from his sample, the first %s (mask %d)",
+        "before": "",
+        "after": "[wirefast] %s: %d giá trị trạng thái vừa ghi khác mẫu của binh sĩ, đầu tiên %s (mask %d)"
+      },
+      {
+        "ordinal": 3553,
+        "key": "[xgcompress] %s %s: %dx%d, %.1f MB, %d ms",
+        "before": "",
+        "after": "[xgcompress] %s %s: %dx%d, %.1f MB, %d ms"
+      }
+    ]
+  }
+}
