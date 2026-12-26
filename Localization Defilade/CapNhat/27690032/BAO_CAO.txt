@@ -1,0 +1,37 @@
+﻿DEFILADE VI | Pjzno v1.0 + DefiladeSE 1.3.0 | v0.1.277
+Steam 27568766 → 27690032
+
+BẢNG NGÔN NGỮ TRONG GAME
+6656 → 6853 khóa tiếng Anh. Thêm 197, bỏ 0.
+Trong phần mới, 5 khóa đã có bản dịch và 192 khóa còn trống.
+Toàn bảng có 4033/6853 khóa được ánh xạ. Còn 2820 khóa.
+Giá trị lines trong dữ liệu game là 6751. Công cụ đếm trực tiếp 6853 khóa trong messages.
+
+CẦN DỊCH TRONG BẢN CẬP NHẬT
+  Dich\01_Game.json    192 mục
+  Dich\02_UI.json    50 mục
+  Dich\03_Missions.json    0 mục
+  Dich\04_Extra.json    1533 mục
+  Dich\05_Review.json    360 mục
+  Dich\06_PatchNotes.json    251 mục
+  Dich\07_Custom.json    2 mục
+Ưu tiên 01_Game rồi đến 02_UI. ConLai chứa các mục cũ chưa dịch.
+04_Extra và 05_Review có cả chuỗi kỹ thuật. Chỉ dịch khi đã biết ngữ cảnh hiển thị.
+06_PatchNotes có cả đoạn và từng dòng. 07_Custom dành cho chữ ghép trên menu nếu tìm thấy.
+Xem nguồn của từng câu mới trong DoiChieu\nguon_moi.json.
+
+ĐỐI CHIẾU
+2212 script, 293 cảnh, 312 tệp dữ liệu khác, 5 font.
+Bộ lọc chọn 29907 chuỗi để xem xét. Thêm 2379, ra khỏi danh mục 121.
+Một khóa có thể chuyển nhóm khi trở thành khóa chính thức. Các nhóm không cộng trực tiếp vào bảng game.
+Nguồn v1.0 có 5491 cặp. Không còn thấy 2 khóa trong dữ liệu tĩnh, vẫn giữ để tra cứu.
+DoiChieu\cung_vi_tri.json chỉ gợi ý câu thay đổi. Không chuyển lời dịch theo vị trí.
+Tổng số cặp sau khi ghép bản dịch đã điền là 5491. Số này bao gồm cả chuỗi ngoài bảng game.
+Các giao diện script được kiểm tra giữ nguyên chữ ký và thuộc tính.
+Font gốc thay đổi — không có.
+Hiệu chỉnh đường dẫn riêng khi tạo ZIP — PermanentMarker.ttf → Origin/permanent-marker-vn-regular.ttf
+
+CÁCH DÙNG
+Chỉ điền phần giá trị tiếng Việt trong Dich. Giữ nguyên khóa, thẻ, biến, khoảng trắng đầu và cuối.
+Chạy DONG_GOI_CAP_NHAT.cmd để kiểm tra và tạo ZIP. Thư mục v1.0 gốc và game được giữ nguyên.
+Bản quét không chứng minh mọi chuỗi đều hiện được. Chữ vẽ trực tiếp hoặc ghép lúc chơi cần kiểm tra riêng.

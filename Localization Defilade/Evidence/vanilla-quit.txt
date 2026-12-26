@@ -1,0 +1,8 @@
+WARNING: The separate rendering thread feature is experimental. Feel free to try it since it will eventually become a stable feature.
+However, bear in mind that at the moment it can lead to project crashes or instability.
+So, unless you want to test the engine, set the "rendering/driver/threads/thread_model" project setting to 'Safe'.
+   at: setup2 (main/main.cpp:3524)
+WARNING: 2049 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2565)
+ERROR: 485 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

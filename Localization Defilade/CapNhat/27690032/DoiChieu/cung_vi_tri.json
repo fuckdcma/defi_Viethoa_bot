@@ -1,0 +1,86 @@
+[
+  {
+    "old": "21 Dec 10:47",
+    "new": "26 Dec 12:20",
+    "old_vi": "",
+    "path": "res://scripts/core/build_stamp.gdc",
+    "location": "String#0"
+  },
+  {
+    "old": "BLUE's M113 or RED's MT-LB, unarmed. It takes your wounded back, your prisoners ",
+    "new": "BLUE's M113 or RED's MT-LB, unarmed. It takes your wounded back and ",
+    "old_vi": "",
+    "path": "res://scripts/ui/loadout_menu.gdc",
+    "location": "String#89"
+  },
+  {
+    "old": "Click one man and you have the whole squad; Shift-click takes just him. ",
+    "new": "Click a man to select just him, double-click him for his whole squad. ",
+    "old_vi": "Nhấn vào một lính để chọn cả tiểu đội. Giữ Shift rồi nhấn để chỉ chọn người đó. ",
+    "path": "res://scripts/ui/help_panel.gdc",
+    "location": "String#117"
+  },
+  {
+    "old": "[mpsplit] the battle's process %d started: %s",
+    "new": "[mpsplit] the lobby is not the one START was pressed in, or no longer starting: not told",
+    "old_vi": "",
+    "path": "res://scripts/core/mp_split.gdc",
+    "location": "String#61"
+  },
+  {
+    "old": "[solosplit] the battle's process %d started: %s",
+    "new": "[%s] the battle's process %d started: %s",
+    "old_vi": "",
+    "path": "res://scripts/core/solo_split.gdc",
+    "location": "String#150"
+  },
+  {
+    "old": "building\n- select soldiers, click a card on the BASE tab, then click the ground. the soldiers you selected build it, and right click cancels\n- only the soldiers you send build your buildings. more soldiers build faster, but each extra soldier on a building adds less than the one before\n- in a skirmish everything goes up 20% faster than in the other modes\n- right drag over your own work to take it back. you get the full price back while it is only staked out, and up to half once it stands\n- you can never take back the work of another player on your side, or your last finished base\n\nwhich side builds what\n- every side can build the FORWARD BASE, the OUTPOST, the BARRACKS, the FACTORY and the MEDIC TENT\n- only the West and the East build the RESEARCH building and the HELIPAD\n\nin the other modes\n- in FRONTLINES you can build the FORWARD BASE, the OUTPOST, the MEDIC TENT, the HELIPAD and the defences. there is no BARRACKS, FACTORY or RESEARCH there\n- DEFEND sells the defences and the MEDIC TENT\n- the INFANTRY mode has no HELIPAD",
+    "new": "building\n- select soldiers, click a card on the BASE tab, then click the ground. the soldiers you selected build it, and right click cancels\n- only the soldiers you send build your buildings. more soldiers build faster, but each extra soldier on a building adds less than the one before\n- in a skirmish everything goes up 20% faster than in the other modes\n- right drag over your own work to take it back. you get the full price back while it is only staked out\n- a building that stands is taken down by your soldiers. press PULL DOWN on it twice or right drag over it, then select some and right click the building. up to half its price comes back when it is gone\n- the work stops while the enemy is in the base, and slips back when nobody is at it\n- you can never take back the work of another player on your side, or your last finished base\n\nwhich side builds what\n- every side can build the FORWARD BASE, the OUTPOST, the BARRACKS, the FACTORY and the MEDIC TENT\n- only the West and the East build the RESEARCH building and the HELIPAD\n\nin the other modes\n- in FRONTLINES you can build the FORWARD BASE, the OUTPOST, the MEDIC TENT, the HELIPAD and the defences. there is no BARRACKS, FACTORY or RESEARCH there\n- DEFEND sells the defences and the MEDIC TENT\n- the INFANTRY mode has no HELIPAD",
+    "old_vi": "",
+    "path": "res://scripts/ui/wiki/wiki_words.gdc",
+    "location": "String#88"
+  },
+  {
+    "old": "engineers\n- the squad has six soldiers, four engineers and two riflemen\n- they repair the buildings and vehicles near them on their own, within 60 m of where you sent them. an engineer repairs as fast as three other soldiers\n- they dig 2.5 times as fast as other soldiers\n- to repair a building, right click it with an engineer held. on a vehicle, hold the right mouse button and pick REPAIR. the whole squad goes\n- in FRONTLINES it costs 500 supply and 6 MEN\n\nmortar section\n- the section has four soldiers with two 60 mm mortars, each with its gunner and an ammunition bearer\n- their reach is 42 to 250 m in every mode but FRONTLINES, where it is 80 to 1400 m\n- they fire on their own when they stand still. with them held, right click an enemy, a vehicle, a building or a base for a fire mission\n- re-arming takes 3 ammunition crates\n- in FRONTLINES it is MORTARS and costs 450 supply and 4 MEN, with 72 rounds\n\nmedevac\n- a medevac is one stretcher bearer, trained at the MEDIC TENT\n- he brings the wounded and the dead back to the tent, and the wounded are treated there",
+    "new": "engineers\n- the squad has six soldiers, four engineers and two riflemen\n- they repair the buildings and vehicles near them on their own, within 60 m of where you sent them. an engineer repairs as fast as three other soldiers\n- they dig 2.5 times as fast as other soldiers\n- to repair a building, right click it with an engineer held. on a damaged vehicle, hold the right mouse button. the whole squad goes\n- in FRONTLINES it costs 500 supply and 6 MEN\n\nmortar section\n- the section has four soldiers with two 60 mm mortars, each with its gunner and an ammunition bearer\n- their reach is 42 to 250 m in every mode but FRONTLINES, where it is 80 to 1400 m\n- they fire on their own when they stand still. with them held, right click an enemy, a vehicle, a building or a base for a fire mission\n- re-arming takes 3 ammunition crates\n- in FRONTLINES it is MORTARS and costs 450 supply and 4 MEN, with 72 rounds\n\nmedevac\n- a medevac is one stretcher bearer, trained at the MEDIC TENT\n- he brings the wounded and the dead back to the tent, and the wounded are treated there",
+    "old_vi": "",
+    "path": "res://scripts/ui/wiki/wiki_words.gdc",
+    "location": "String#111"
+  },
+  {
+    "old": "men\n- MEN on the top bar is how many more soldiers you can put on the map. a squad takes one for each soldier in it, and a vehicle one for each of its crew\n- the lorry, the ammo truck and air strikes take none\n- in a skirmish the West starts with 30, the East with 36 and the REBELS with 45\n- MEN refills by itself, about 3 a minute in the first minutes and slower after ten minutes. every flag you hold adds 3 a minute\n- it refills only up to 16 for the West, 20 for the East and 26 for the REBELS in a 1v1. you start above that, so it refills only once you have spent below it\n- with two players on a side, each side can hold up to 100, shared between its players\n- a crew that gets out of a wreck alive goes back into MEN\n- with too few MEN a card says NO MEN and how long until you have enough\n\narmy\n- ARMY on the top bar counts your army against its cap. each soldier counts 1 and each vehicle 2\n- ARMY CAP on the seats page sets the cap. left alone it gives the whole map 300, so each player has 150 in a 1v1\n- the wounded, the dead, prisoners and the three guards of your HQ do not count, and neither do the lorry, the ammo truck or the digger\n- with the army full a card says ARMY FULL\n\nthe generals\n- AI SUPPLY gives the generals 50% to 200% of each load their lorries bring. at 100% they get the same as you\n- apart from that a general plays by the same supply rules as you",
+    "new": "men\n- MEN on the top bar is how many more soldiers you can put on the map. a squad takes one for each soldier in it, and a vehicle one for each of its crew\n- the lorry, the ammo truck and air strikes take none\n- in a skirmish the West starts with 30, the East with 36 and the REBELS with 45\n- MEN refills by itself, about 3 a minute in the first minutes and slower after ten minutes. every flag you hold adds 3 a minute\n- it refills only up to 16 for the West, 20 for the East and 26 for the REBELS in a 1v1. you start above that, so it refills only once you have spent below it\n- with two players on a side, each side can hold up to 100, shared between its players\n- a crew that gets out of a wreck alive goes back into MEN\n- with too few MEN a card says NO MEN and how long until you have enough\n\narmy\n- ARMY CAP on the seats page sets how big an army can get. it is OFF unless you set one\n- with a cap set, ARMY on the top bar counts your army against it. each soldier counts 1 and each vehicle 2\n- the wounded, the dead, prisoners and the three guards of your HQ do not count, and neither do the lorry, the ammo truck or the digger\n- with the army full a card says ARMY FULL\n\nthe generals\n- AI SUPPLY gives the generals 50% to 200% of each load their lorries bring. at 100% they get the same as you\n- apart from that a general plays by the same supply rules as you",
+    "old_vi": "",
+    "path": "res://scripts/ui/wiki/wiki_words.gdc",
+    "location": "String#87"
+  },
+  {
+    "old": "overview\n- this is the full game. you build bases, bring up supply and train an army\n- it is played against generals, with friends against generals, or against other players\n\nsetup\n- the map comes first. the first card is MAP GENERATOR, which makes a new map for the match. the other cards are fixed maps\n- the next page has YOUR SIDE, ENEMY, MODE, FOG OF WAR, MAP SIZE and the seats\n- ENEMY is one side, or THE OTHER TWO and THE OTHER FIVE when three or six sides play\n- MODE is LEGACY or CONQUEST\n- FOG OF WAR is OFF, ON or BLACK. under BLACK the ground nobody has seen is black, trees included\n- AI SUPPLY sets how much the generals earn, from 50% to 200%\n- WATCH THE AI PLAY gives your side to a general as well, and you watch\n- ARMY CAP, on the seats page, is the largest army each player can have. it reads like 150 EACH · 300 TOTAL. left alone it splits 300 between the seats, and its last step is UNLIMITED. in a lobby every player has to agree before it goes past 300 in all\n\nseats\n- the seats can be 1v1, 2v2, 3v3, three sides, three sides of two, or six sides\n- each seat is empty, a player, or a bot with its own general. a bot can also sit on your side\n- every side has at least one player or bot\n\ngenerals\n- every bot seat has its own general. ECHELON is the first on the row, and it pairs its infantry squads with vehicles\n- the others on the row are EXPERIMENTAL, SPEARHEAD, DEM, PLAYER 1 and DEFAULT\n- a general sees only what its own soldiers see, and pays the same prices as you\n\nlegacy\n- a side wins by taking or destroying every enemy base\n- a side with no base left has lost\n\nconquest\n- each side has 150 tickets at the start, or 200, 400, 600 or 800 if you change the row\n- the side holding fewer flags loses tickets over time\n- every soldier lost costs 1 ticket and a base costs 25\n- losing a tank or a helicopter takes 4 tickets, an armoured carrier 3, a supply vehicle 1 and any other vehicle 2\n- there are 3 flags in a 1v1 and 5 when a side has two players. a warning shows when your tickets drop under a quarter\n- a side with no tickets left has lost",
+    "new": "overview\n- this is the full game. you build bases, bring up supply and train an army\n- it is played against generals, with friends against generals, or against other players\n\nsetup\n- the map comes first. the first card is MAP GENERATOR, which makes a new map for the match. the other cards are fixed maps\n- the next page has YOUR SIDE, ENEMY, MODE, FOG OF WAR, MAP SIZE and the seats\n- ENEMY is one side, or THE OTHER TWO and THE OTHER FIVE when three or six sides play\n- MODE is LEGACY or CONQUEST\n- FOG OF WAR is OFF, ON or BLACK. under BLACK the ground nobody has seen is black, trees included\n- AI SUPPLY sets how much the generals earn, from 50% to 200%\n- WATCH THE AI PLAY gives your side to a general as well, and you watch\n- ARMY CAP, on the seats page, is the largest army each player can have. it is OFF unless you set one, and a cap reads like 150 EACH · 300 TOTAL\n\nseats\n- the seats can be 1v1, 2v2, 3v3, three sides, three sides of two, or six sides\n- each seat is empty, a player, or a bot with its own general. a bot can also sit on your side\n- every side has at least one player or bot\n\ngenerals\n- every bot seat has its own general. ECHELON is the first on the row, and it pairs its infantry squads with vehicles\n- the others on the row are EXPERIMENTAL, SPEARHEAD, DEM, PLAYER 1 and DEFAULT\n- a general sees only what its own soldiers see, and pays the same prices as you\n\nlegacy\n- a side wins by taking or destroying every enemy base\n- a side with no base left has lost\n- an enemy general with next to nobody left gives the match up. it holds no flag and one base at most then, and has a handful of soldiers against your army for three minutes\n\nconquest\n- each side has 150 tickets at the start, or 200, 400, 600 or 800 if you change the row\n- the side holding fewer flags loses tickets over time\n- every soldier lost costs 1 ticket and a base costs 25\n- losing a tank or a helicopter takes 4 tickets, an armoured carrier 3, a supply vehicle 1 and any other vehicle 2\n- there are 3 flags in a 1v1 and 5 when a side has two players. a warning shows when your tickets drop under a quarter\n- a side with no tickets left has lost",
+    "old_vi": "",
+    "path": "res://scripts/ui/wiki/wiki_words.gdc",
+    "location": "String#70"
+  },
+  {
+    "old": "placing them\n- select soldiers, click a card, then click or drag on the ground. the soldiers you selected build it\n- defences are on the DEFENCES tab. every soldier you send adds his full share of the work\n- right drag over your own work to take it back\n\nin the other modes\n- DEFEND and FRONTLINES sell the defences too, at the same prices",
+    "new": "placing them\n- select soldiers, click a card, then click or drag on the ground. the soldiers you selected build it\n- defences are on the DEFENCES tab. every soldier you send adds his full share of the work\n- right drag over your own work to take it back. a tower, a bunker or a tank trench that stands needs your soldiers for it, as a building does\n\nin the other modes\n- DEFEND and FRONTLINES sell the defences too, at the same prices",
+    "old_vi": "",
+    "path": "res://scripts/ui/wiki/wiki_words.gdc",
+    "location": "String#93"
+  },
+  {
+    "old": "selecting\n- click a soldier to select his whole squad. ALT and a click selects that soldier alone\n- click one of your vehicles to select it. a vehicle that belongs to a squad brings its squad with it\n- drag a box to select every squad it touches and the vehicles inside it. with ALT the box takes only the soldiers inside it\n- CTRL and a click adds a squad or takes it out. SHIFT and a click adds one soldier or takes him out\n- double click a soldier or a vehicle to select every unit of the same kind on the screen\n- click empty ground to let go of everyone\n\nsquads and groups\n- MAKE A SQUAD turns the selected soldiers into squads of up to 12. vehicles selected on their own become a group\n- BREAK UP THE SQUAD breaks up the squads you have selected\n- SQUAD OR GROUP 1 to 10 selects that squad or group, and a second press moves the camera to it. with CTRL it remembers what you have selected under that number, and with SHIFT it adds to what you have selected\n- the keys are on the SQUADS AND GROUPS page of CONTROLS\n- you can give orders while the game is paused",
+    "new": "selecting\n- click a soldier or a vehicle to select only that one. your orders go to him alone and the rest of his squad carries on\n- click a squad on the list at the top left, or its mark on the battlefield, to select the whole squad. a double click on one of its soldiers does the same\n- drag a box to select the soldiers and vehicles inside it\n- SHIFT or CTRL and a click adds one or takes him out\n- double click a mark on the battlefield to select every unit of the same kind on the screen\n- the two soldiers of an ATGM or a mortar are one unit. a click on either selects both\n- zoomed far out, where you see only the marks, a click and a box take whole squads\n- click empty ground to let go of everyone\n\nsquads and groups\n- MAKE A SQUAD turns the selected soldiers into squads of up to 12. vehicles selected on their own become a group\n- BREAK UP THE SQUAD breaks up the squads you have selected\n- SQUAD OR GROUP 1 to 10 selects that squad or group, and a second press moves the camera to it. with CTRL it remembers what you have selected under that number, and with SHIFT it adds to what you have selected\n- the keys are on the SQUADS AND GROUPS page of CONTROLS\n- you can give orders while the game is paused",
+    "old_vi": "",
+    "path": "res://scripts/ui/wiki/wiki_words.gdc",
+    "location": "String#132"
+  },
+  {
+    "old": "to the pen and ammunition up to the line.",
+    "new": "ammunition up to the line.",
+    "old_vi": "",
+    "path": "res://scripts/ui/loadout_menu.gdc",
+    "location": "String#90"
+  }
+]

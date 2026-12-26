@@ -1,0 +1,46 @@
+DEFILADE VIỆT HÓA BỞI PJZNO | v1.0 + DefiladeSE
+
+1. QUÉT SAU KHI STEAM CẬP NHẬT
+
+Đóng game, đợi Steam tải xong rồi nhấp đúp QUET_CAP_NHAT.cmd ở thư mục dự án.
+Công cụ đọc game ở D:\SteamLibrary\steamapps\common\Defilade. Bản sao tạm dùng
+DefiladeSE 1.3.0 trong Runtime và hồ sơ riêng. Không cần cài SE vào Steam để quét.
+
+Mỗi build có một thư mục CapNhat\<build>. Mở BAO_CAO.txt trong đó.
+Lần đầu so với build 27568766. Lần sau so với build gần nhất đã quét có số nhỏ hơn.
+Nếu game chưa đổi, công cụ kiểm tra lại dữ liệu và giữ nguyên các tệp đang dịch.
+
+2. DỊCH
+
+Mở CapNhat\<build>\Dich. Ưu tiên 01_Game.json và 02_UI.json.
+07_Custom.json có tiêu đề game ghép khi chạy. ConLai chứa phần cũ còn trống.
+04_Extra và 05_Review có cả tên nội bộ. Để trống các mục chưa rõ ngữ cảnh.
+Để tìm nơi xuất hiện của câu, xem DoiChieu\nguon_moi.json. Các câu cùng vị trí
+trong DoiChieu\cung_vi_tri.json có thể đã đổi nghĩa, không ghép theo số dòng.
+
+Giữ nguyên khóa tiếng Anh bên trái và chỉ điền chuỗi bên phải. Ví dụ
+    "ZOOM IN": "PHÓNG TO"
+Giữ nguyên dấu phẩy giữa các mục, biến như %s, %d, thẻ, ký hiệu xuống dòng \n
+và khoảng trắng đầu hoặc cuối. Lưu UTF-8. Không đổi tên, xóa hay thêm khóa.
+Dữ liệu của người dịch nằm trong Dich. Không sửa các tệp DuLieu và DoiChieu.
+
+3. ĐÓNG GÓI
+
+Chạy DONG_GOI_CAP_NHAT.cmd ở thư mục dự án. Công cụ lấy bản gốc tại
+Release\Defilade-VI-v1.0\defilade_vn, ghép những câu đã dịch theo khóa trùng khít
+từ các lần quét và bỏ qua giá trị trống. Hai bản dịch khác nhau cho cùng một khóa
+sẽ làm dừng đóng gói để tránh ghi đè. Không cần dịch xong hết mới đóng gói.
+
+Công cụ thử ZIP trong bản sao game, kiểm tra menu, phím tắt và font. Kiểm tra đạt
+thì lưu ZIP ở CapNhat\<build>. Nếu đã có ZIP cũ, ZIP mới có thêm ngày giờ.
+Xem ảnh menu và nhật ký trong KiemTra. Kiểm tra này không bao gồm trận đấu.
+
+4. DÙNG MOD
+
+Game thật cần cài DefiladeSE. ZIP chỉ có thư mục defilade_vn. Khi game đã đóng,
+giải nén vào mods, giữ một bản mod dịch. Cấu trúc đúng là mods\defilade_vn\mod.json.
+Mở game sẽ tự bật tiếng Việt. Ctrl+Alt+V bật hoặc tắt trong phiên. Ctrl+Alt+R
+nạp lại bản dịch và font của bản đang cài. Phím này không quét bản cập nhật.
+
+Giữ cả thư mục dự án. DICH.cmd, KIEM_TRA.cmd và CHOI_VI.cmd thuộc bộ cũ
+cho build 27568766, không dùng để quét hay đóng gói bản cập nhật.

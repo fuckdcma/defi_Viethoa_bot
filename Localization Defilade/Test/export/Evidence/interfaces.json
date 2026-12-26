@@ -1,0 +1,961 @@
+{
+  "console_look": {
+    "constants": {
+      "CAT_GLYPH": "[&\"defences\", &\"base\", &\"man\", &\"armour\"]",
+      "CAT_WORD": "[\"DEFENCES\", \"BASE\", \"INFANTRY\", \"ARMOUR\"]",
+      "DENSITY": "0.84",
+      "FIG_PX": "17",
+      "GLASS": "(res://scripts/ui/campaign_glass.gd):<GDScript#-9223371336808657274>",
+      "HOST_ROOM": "(res://scripts/logistics/host_room.gd):<GDScript#-9223371069027512032>",
+      "HUD_LOOK": "(res://scripts/ui/hud_look.gd):<GDScript#-9223372005028395633>",
+      "MAP_PHOTO": "(res://scripts/ui/map_photo.gd):<GDScript#-9223371815731066699>",
+      "Painter": "():<GDScript#-9223370643439873108>",
+      "RADAR_INSET": "9.0",
+      "RING_R": "8.0",
+      "SHROUD_LIFT": "0.52",
+      "SIDE_INK": "(res://scripts/ui/side_ink.gd):<GDScript#-9223371834538325908>",
+      "STRIP_FB": "25.0",
+      "STRIP_GAP": "15.0",
+      "STRIP_GAP_LEAN": "10.0",
+      "STRIP_H": "48.0",
+      "STRIP_LEANS": "5",
+      "STRIP_PAD": "15.0",
+      "TABLE_HEAD": "22.0",
+      "TABLE_KY": "0.6",
+      "TABLE_SLAB": "10.0",
+      "TACTICAL_HEAD": "34.0",
+      "TACTICAL_PAD": "16.0"
+    },
+    "methods": {
+      "@OURS_getter": [
+        [],
+        33
+      ],
+      "@THEIRS_getter": [
+        [],
+        33
+      ],
+      "_army_fig": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_army_full": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_army_of": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_army_on": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_army_word": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_foot_lines": [
+        [
+          "word",
+          "px",
+          "room"
+        ],
+        33
+      ],
+      "_men_fig": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_men_line": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_men_rate": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_paint_tab": [
+        [
+          "c",
+          "b",
+          "cat"
+        ],
+        1
+      ],
+      "_ring_at": [
+        [
+          "size"
+        ],
+        33
+      ],
+      "_strip_end": [
+        [
+          "s",
+          "lean"
+        ],
+        1
+      ],
+      "_strip_gap": [
+        [
+          "lean"
+        ],
+        1
+      ],
+      "_strip_lean": [
+        [
+          "s",
+          "r"
+        ],
+        1
+      ],
+      "_strip_word": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "_tactical_glass": [
+        [
+          "map"
+        ],
+        1
+      ],
+      "_tone": [
+        [
+          "card",
+          "hot"
+        ],
+        1
+      ],
+      "bay_box": [
+        [],
+        1
+      ],
+      "bay_pad": [
+        [],
+        1
+      ],
+      "build_header": [
+        [
+          "sb"
+        ],
+        1
+      ],
+      "card_cols": [
+        [],
+        1
+      ],
+      "card_gap": [
+        [],
+        1
+      ],
+      "card_h": [
+        [],
+        1
+      ],
+      "current": [
+        [],
+        33
+      ],
+      "curtain_color": [
+        [],
+        1
+      ],
+      "draw_card": [
+        [
+          "face",
+          "card"
+        ],
+        1
+      ],
+      "draw_clock": [
+        [
+          "clock",
+          "amount",
+          "queued",
+          "running"
+        ],
+        1
+      ],
+      "draw_man": [
+        [
+          "ci",
+          "foot",
+          "h",
+          "col"
+        ],
+        33
+      ],
+      "draw_radar_base": [
+        [
+          "r",
+          "cv",
+          "outer",
+          "map"
+        ],
+        1
+      ],
+      "draw_radar_bezel": [
+        [
+          "r",
+          "cv",
+          "_outer",
+          "_map"
+        ],
+        1
+      ],
+      "draw_radar_camera": [
+        [
+          "r",
+          "cv",
+          "poly"
+        ],
+        1
+      ],
+      "draw_radar_scan": [
+        [
+          "_r",
+          "_cv",
+          "_map"
+        ],
+        1
+      ],
+      "draw_strip": [
+        [
+          "s"
+        ],
+        1
+      ],
+      "draw_tuck": [
+        [
+          "tab",
+          "tucked",
+          "hot"
+        ],
+        1
+      ],
+      "dress_bay": [
+        [
+          "_sb",
+          "bay"
+        ],
+        1
+      ],
+      "dress_card": [
+        [
+          "card"
+        ],
+        1
+      ],
+      "dress_field_radar": [
+        [
+          "_plate"
+        ],
+        1
+      ],
+      "dress_scroll": [
+        [
+          "scroll"
+        ],
+        1
+      ],
+      "dress_tab": [
+        [
+          "_sb",
+          "b",
+          "cat"
+        ],
+        1
+      ],
+      "field_radar_box": [
+        [],
+        1
+      ],
+      "inter": [
+        [
+          "weight",
+          "opsz",
+          "track",
+          "tnum"
+        ],
+        33
+      ],
+      "network_words": [
+        [
+          "total",
+          "built",
+          "live"
+        ],
+        1
+      ],
+      "panel_box": [
+        [],
+        1
+      ],
+      "panel_gap": [
+        [],
+        1
+      ],
+      "radar_clip": [
+        [],
+        1
+      ],
+      "radar_close_rect": [
+        [
+          "r"
+        ],
+        1
+      ],
+      "radar_compact_zoom": [
+        [
+          "r"
+        ],
+        1
+      ],
+      "radar_expanded_rect": [
+        [
+          "r"
+        ],
+        1
+      ],
+      "radar_fog_outside": [
+        [],
+        1
+      ],
+      "radar_font": [
+        [
+          "weight"
+        ],
+        1
+      ],
+      "radar_host_box": [
+        [],
+        1
+      ],
+      "radar_host_h": [
+        [],
+        1
+      ],
+      "radar_map_rect": [
+        [
+          "r"
+        ],
+        1
+      ],
+      "radar_palette": [
+        [],
+        1
+      ],
+      "radar_round": [
+        [
+          "_r"
+        ],
+        1
+      ],
+      "radar_shroud_material": [
+        [],
+        1
+      ],
+      "state_color": [
+        [
+          "state"
+        ],
+        1
+      ],
+      "strip_h": [
+        [],
+        1
+      ],
+      "strip_hit": [
+        [
+          "s",
+          "p"
+        ],
+        1
+      ],
+      "table": [
+        [
+          "r"
+        ],
+        33
+      ],
+      "tabs_gap": [
+        [],
+        1
+      ],
+      "tabs_h": [
+        [],
+        1
+      ],
+      "thousands": [
+        [
+          "n"
+        ],
+        33
+      ],
+      "tuck_box": [
+        [
+          "_state"
+        ],
+        1
+      ],
+      "tuck_overlap": [
+        [],
+        1
+      ],
+      "ui_look_changed": [
+        [],
+        33
+      ],
+      "update_card": [
+        [
+          "card"
+        ],
+        1
+      ],
+      "warm": [
+        [],
+        1
+      ]
+    },
+    "properties": {}
+  },
+  "hand_font": {
+    "constants": {
+      "HAND_PATH": "res://Assets/UI/fonts/Caveat.ttf",
+      "LETTERS": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,:;!?'()-/%+…’“”",
+      "MARKER_PATH": "res://Assets/UI/fonts/PermanentMarker.ttf"
+    },
+    "methods": {
+      "_close": [
+        [
+          "v",
+          "tight"
+        ],
+        33
+      ],
+      "faces_in": [
+        [],
+        33
+      ],
+      "hand": [
+        [
+          "weight",
+          "tight"
+        ],
+        33
+      ],
+      "marker": [
+        [
+          "tight"
+        ],
+        33
+      ],
+      "warm": [
+        [
+          "faces",
+          "sizes"
+        ],
+        33
+      ]
+    },
+    "properties": {}
+  },
+  "hud_look": {
+    "constants": {
+      "DEAD": "5",
+      "EDGE": "8.0",
+      "HOLD": "3",
+      "HOT": "4",
+      "ON": "2",
+      "PAD": "7.0",
+      "PLAIN": "0",
+      "QUIET": "1",
+      "R_CAP": "3",
+      "R_PANE": "7",
+      "R_TILE": "4"
+    },
+    "methods": {
+      "_dress_pane": [
+        [
+          "b",
+          "density"
+        ],
+        33
+      ],
+      "_dress_tile": [
+        [
+          "b",
+          "state"
+        ],
+        33
+      ],
+      "_pane_box": [
+        [
+          "density"
+        ],
+        33
+      ],
+      "_tile_box": [
+        [
+          "state"
+        ],
+        33
+      ],
+      "cap": [
+        [
+          "c",
+          "right_x",
+          "mid_y",
+          "k",
+          "a"
+        ],
+        33
+      ],
+      "cap_w": [
+        [
+          "k"
+        ],
+        33
+      ],
+      "hair": [
+        [
+          "c",
+          "x0",
+          "x1",
+          "y",
+          "a"
+        ],
+        33
+      ],
+      "pane": [
+        [
+          "c",
+          "r",
+          "density",
+          "inner"
+        ],
+        33
+      ],
+      "rim": [
+        [
+          "c",
+          "r",
+          "a"
+        ],
+        33
+      ],
+      "tile": [
+        [
+          "c",
+          "r",
+          "state"
+        ],
+        33
+      ],
+      "tile_box": [
+        [
+          "state"
+        ],
+        33
+      ],
+      "ui_look_changed": [
+        [],
+        33
+      ],
+      "well": [
+        [
+          "c",
+          "r"
+        ],
+        33
+      ]
+    },
+    "properties": {}
+  },
+  "lang_translation": {
+    "constants": {},
+    "methods": {
+      "_get_message": [
+        [
+          "src_message",
+          "_context"
+        ],
+        1
+      ]
+    },
+    "properties": {}
+  },
+  "language": {
+    "constants": {
+      "JOINTS": "[\"   \", \"  ·  \", \" · \", \", \", \"  \"]",
+      "KEY": "language",
+      "LANGS": "[{ \"id\": \"en\", \"name\": \"ENGLISH\" }, { \"id\": \"zh_CN\", \"name\": \"简体中文\", \"file\": \"res://Assets/lang/zh_CN.json\", \"font\": \"res://Assets/UI/fonts/",
+      "SEEN_MAX": "4096",
+      "SHIP": "true",
+      "_MARK": "%(?:%|[-+0#]*\\d*(?:\\.\\d+)?[sdifxXeEgGc])|\\{\\w+\\}"
+    },
+    "methods": {
+      "_bases": [
+        [],
+        33
+      ],
+      "_compile": [
+        [
+          "map"
+        ],
+        33
+      ],
+      "_esc": [
+        [
+          "s"
+        ],
+        33
+      ],
+      "_fill": [
+        [
+          "zh",
+          "names",
+          "r"
+        ],
+        33
+      ],
+      "_fit": [
+        [
+          "s"
+        ],
+        33
+      ],
+      "_font_off": [
+        [],
+        33
+      ],
+      "_font_on": [
+        [
+          "path"
+        ],
+        33
+      ],
+      "_off": [
+        [],
+        33
+      ],
+      "_prefs_path": [
+        [],
+        33
+      ],
+      "_suffix": [
+        [
+          "piece",
+          "pat"
+        ],
+        33
+      ],
+      "as_word": [
+        [
+          "kind",
+          "s"
+        ],
+        33
+      ],
+      "boot": [
+        [],
+        33
+      ],
+      "choose": [
+        [
+          "id"
+        ],
+        33
+      ],
+      "entry": [
+        [
+          "id"
+        ],
+        33
+      ],
+      "look": [
+        [
+          "s"
+        ],
+        33
+      ],
+      "offered": [
+        [],
+        33
+      ],
+      "players_game": [
+        [],
+        33
+      ],
+      "use": [
+        [
+          "id"
+        ],
+        33
+      ]
+    },
+    "properties": {}
+  },
+  "language_row": {
+    "constants": {
+      "LANGUAGE": "(res://scripts/ui/language.gd):<GDScript#-9223371723557041525>"
+    },
+    "methods": {
+      "_light": [
+        [
+          "bs"
+        ],
+        33
+      ],
+      "_own_type": [
+        [
+          "b",
+          "path"
+        ],
+        33
+      ],
+      "_pick": [
+        [
+          "id",
+          "bs"
+        ],
+        33
+      ],
+      "_redraw": [
+        [
+          "n"
+        ],
+        33
+      ],
+      "line": [
+        [
+          "heading",
+          "buttons",
+          "focused"
+        ],
+        33
+      ]
+    },
+    "properties": {}
+  },
+  "menu_style": {
+    "constants": {
+      "AXIS_OPSZ": "1869640570",
+      "AXIS_WGHT": "2003265652",
+      "FONT_PATH": "res://Assets/UI/fonts/Inter.woff2",
+      "HUD_LOOK": "(res://scripts/ui/hud_look.gd):<GDScript#-9223372005028395633>",
+      "SIZE_HEADING": "13",
+      "SIZE_HINT": "11",
+      "SIZE_ITEM": "21",
+      "SIZE_NOTE": "13",
+      "SIZE_VALUE": "15",
+      "SIZE_WORDMARK": "62"
+    },
+    "methods": {
+      "_knob": [
+        [
+          "c"
+        ],
+        33
+      ],
+      "_light": [
+        [
+          "s",
+          "on"
+        ],
+        33
+      ],
+      "_row_box": [
+        [
+          "fill",
+          "bar",
+          "pad_x",
+          "pad_y"
+        ],
+        33
+      ],
+      "_track": [
+        [
+          "c"
+        ],
+        33
+      ],
+      "arrow": [
+        [
+          "text"
+        ],
+        33
+      ],
+      "chip": [
+        [
+          "b",
+          "text"
+        ],
+        33
+      ],
+      "field": [
+        [
+          "placeholder",
+          "width"
+        ],
+        33
+      ],
+      "font": [
+        [
+          "weight",
+          "opsz",
+          "track"
+        ],
+        33
+      ],
+      "gap": [
+        [
+          "px"
+        ],
+        33
+      ],
+      "heading": [
+        [
+          "text",
+          "colour"
+        ],
+        33
+      ],
+      "hint": [
+        [
+          "text"
+        ],
+        33
+      ],
+      "item": [
+        [
+          "text",
+          "width",
+          "compact"
+        ],
+        33
+      ],
+      "note": [
+        [
+          "text",
+          "colour",
+          "wrap_px"
+        ],
+        33
+      ],
+      "option_row": [
+        [
+          "label",
+          "value",
+          "width"
+        ],
+        33
+      ],
+      "pane_panel": [
+        [
+          "panel",
+          "pad",
+          "tint"
+        ],
+        33
+      ],
+      "panel_box": [
+        [
+          "pad",
+          "tint"
+        ],
+        33
+      ],
+      "percent": [
+        [
+          "x"
+        ],
+        33
+      ],
+      "rule": [
+        [
+          "width",
+          "colour"
+        ],
+        33
+      ],
+      "section": [
+        [
+          "text"
+        ],
+        33
+      ],
+      "set_slider": [
+        [
+          "row",
+          "value"
+        ],
+        33
+      ],
+      "set_value": [
+        [
+          "row",
+          "value",
+          "colour"
+        ],
+        33
+      ],
+      "slab": [
+        [
+          "width",
+          "alpha"
+        ],
+        33
+      ],
+      "slider_row": [
+        [
+          "label",
+          "value",
+          "changed",
+          "width"
+        ],
+        33
+      ],
+      "stepper_row": [
+        [
+          "label",
+          "value",
+          "step",
+          "width"
+        ],
+        33
+      ],
+      "vignette": [
+        [
+          "alpha"
+        ],
+        33
+      ],
+      "wordmark": [
+        [
+          "text"
+        ],
+        33
+      ]
+    },
+    "properties": {}
+  }
+}

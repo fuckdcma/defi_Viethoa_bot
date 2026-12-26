@@ -1,0 +1,67 @@
+SCRIPT ERROR: Parse Error: Could not find type "SentryFeedback" in the current scope.
+   at: GDScript::reload (res://addons/sentry/user_feedback/user_feedback_form.gd:22)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+SCRIPT ERROR: Parse Error: Identifier "SentryFeedback" not declared in the current scope.
+   at: GDScript::reload (res://addons/sentry/user_feedback/user_feedback_form.gd:74)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "feedback" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://addons/sentry/user_feedback/user_feedback_form.gd:74)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+SCRIPT ERROR: Parse Error: Identifier "SentrySDK" not declared in the current scope.
+   at: GDScript::reload (res://addons/sentry/user_feedback/user_feedback_form.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+ERROR: Failed to load script "res://addons/sentry/user_feedback/user_feedback_form.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+SCRIPT ERROR: Parse Error: Could not find type "SentryFeedback" in the current scope.
+   at: GDScript::reload (res://addons/sentry/user_feedback/user_feedback_gui.gd:119)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+ERROR: Failed to load script "res://addons/sentry/user_feedback/user_feedback_gui.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] read_scene (gdscript://-9223368757160694124.gd:84)
+       [1] run (gdscript://-9223368757160694124.gd:143)
+       [2] _mod_init (gdscript://-9223368757211025770.gd:31)
+       [3] _load_single_mod (gdscript://-9223368757815005536.gd:522)
+       [4] discover_and_load_mods (gdscript://-9223368757815005536.gd:445)
+       [5] _ready (gdscript://-9223368757815005536.gd:172)
+WARNING: 2048 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2565)
+ERROR: 1638 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
