@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "checked_main": "77d4ea8099c514816779655b94a422adeea83df9",
+  "scope": "Reviewed all 332 source rows in old mission file, including 5 unresolved short fragments and source-form decisions; 15 contextual wording revisions. No changes to mission data or runtime commands. Story linkage from exact recurring Bilanka/Grad mission text and clear vs take source labels.",
+  "source_pin": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
+  "edits": [
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 67,
+      "key": "BREACH AND CLEAR",
+      "before": "MỞ CỬA VÀ ĐÁNH CHIẾM",
+      "after": "ĐỘT PHÁ VÀ QUÉT ĐỊCH",
+      "reason": "Breach means opening a way through an obstacle/defence, not merely opening a door; source mission 69 explicitly uses wire. Clear means removing hostile presence, not necessarily occupation."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 68,
+      "key": "BREACH AT $PLACE",
+      "before": "MỞ CỬA TẠI $PLACE",
+      "after": "ĐỘT PHÁ TẠI $PLACE",
+      "reason": "Generic breach at a location; mission 69 confirms barrier context, 01_Game BREACH = ĐỘT PHÁ."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 76,
+      "key": "CLEAR $PLACE",
+      "before": "ĐÁNH CHIẾM $PLACE",
+      "after": "QUÉT ĐỊCH TẠI $PLACE",
+      "reason": "Adjacent mission objective 77 explicitly explains clear as clearing rooms, separate from TAKE $PLACE (202)."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 78,
+      "key": "CLEAR THE BUILDING",
+      "before": "ĐÁNH CHIẾM TÒA NHÀ",
+      "after": "QUÉT ĐỊCH TRONG TÒA NHÀ",
+      "reason": "Clear building (not simply capture); align 01_Game:1303 and mission 77."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 79,
+      "key": "CLEAR THE CORNER HOUSE",
+      "before": "ĐÁNH CHIẾM NGÔI NHÀ Ở GÓC PHỐ",
+      "after": "QUÉT ĐỊCH TRONG NHÀ GÓC PHỐ",
+      "reason": "Same clear-objective distinction; adjacent source 80 CLEAR THE SCHOOL already uses QUÉT ĐỊCH."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 162,
+      "key": "Our drone has found their rockets, north-west of Bilanka. They're yours.",
+      "before": "UAV của ta đã phát hiện rốc-két địch ở phía tây bắc Bilanka. Giao cho các cậu.",
+      "after": "UAV của ta đã phát hiện pháo phản lực địch ở phía tây bắc Bilanka. Giao mục tiêu cho các cậu.",
+      "reason": "Mission 291 explicitly identifies same location and drone discovery as THEIR GRADS; rockets refers to rocket artillery units, not individual munitions."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 173,
+      "key": "RAID $PLACE",
+      "before": "TẬP KÍCH $PLACE",
+      "after": "ĐỘT KÍCH $PLACE",
+      "reason": "Same exact mission 174 uses Đột kích; established RAID term 01_Game:4087."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 185,
+      "key": "Rockets destroyed. Now the railhead. Everything they have left is up there.",
+      "before": "Rốc-két đã bị phá hủy. Giờ tới ga tiếp vận. Toàn bộ lực lượng địch còn lại ở trên đó.",
+      "after": "Pháo phản lực địch đã bị phá hủy. Giờ tới ga tiếp vận. Toàn bộ lực lượng địch còn lại ở phía đó.",
+      "reason": "Mission 239 THE GRADS ARE GONE, 87 DESTROY THEIR GRADS and 290 identify rocket artillery units."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 213,
+      "key": "Tanks are with you. Now the square. Their command post is on the north side of it. Someone in there knows where their rockets are.",
+      "before": "Xe tăng đã đến cùng các cậu. Giờ tới quảng trường. Sở chỉ huy địch ở phía bắc quảng trường. Có người ở đó biết rốc-két của họ ở đâu.",
+      "after": "Xe tăng đã đến cùng các cậu. Giờ tới quảng trường. Sở chỉ huy địch ở phía bắc quảng trường. Có người ở đó biết pháo phản lực của địch ở đâu.",
+      "reason": "Mission 260 and 292 explicitly identify rocket artillery location told by prisoner, same mission chain."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 231,
+      "key": "THE EAST BLOCK",
+      "before": "TÒA NHÀ PHÍA ĐÔNG",
+      "after": "KHỐI NHÀ PHÍA ĐÔNG",
+      "reason": "Adjacent 232 same East Block garrison and 279 both blocks; avoid assuming single building."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 239,
+      "key": "THE GRADS ARE GONE",
+      "before": "CÁC DÀN PHÁO PHẢN LỰC GRAD ĐÃ BỊ PHÁ HỦY",
+      "after": "CÁC XE PHÁO PHẢN LỰC GRAD ĐÃ BỊ PHÁ HỦY",
+      "reason": "Plural GRADS means game vehicle designations; same mission 87/290–292, not a generic 'dàn pháo'."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 253,
+      "key": "The mission system's own test: clear a house, hold it, beat the counterattack. Not a mission of his.",
+      "before": "Bài thử của hệ thống nhiệm vụ: đánh chiếm một ngôi nhà, giữ vững vị trí rồi đẩy lùi đợt phản kích. Không phải nhiệm vụ do anh ấy thiết kế.",
+      "after": "Bài thử của hệ thống nhiệm vụ: quét địch trong một ngôi nhà, giữ vững vị trí rồi đẩy lùi đợt phản kích. Không phải nhiệm vụ do anh ấy thiết kế.",
+      "reason": "Same clear versus take distinction; keep author pronoun and sequence."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 260,
+      "key": "The prisoner's talking. Their rockets are north-west of Bilanka. Go and get them.",
+      "before": "Tù binh đã khai. Rốc-két địch ở phía tây bắc Bilanka. Tiến đến tiêu diệt.",
+      "after": "Tù binh đã khai. Pháo phản lực địch ở phía tây bắc Bilanka. Tiến đến tiêu diệt.",
+      "reason": "Mission 292 explicit same prisoner location and THEIR GRADS, 291 same UAV location."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 291,
+      "key": "THEIR GRADS. The drone found them north-west of Bilanka.",
+      "before": "GIÀN PHÓNG GRAD ĐỊCH. UAV phát hiện chúng ở phía tây bắc Bilanka.",
+      "after": "PHÁO PHẢN LỰC GRAD ĐỊCH. UAV phát hiện chúng ở phía tây bắc Bilanka.",
+      "reason": "Prefix matches 290 THEIR GRADS; retain named designation."
+    },
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 292,
+      "key": "THEIR GRADS. The prisoner drew it for us: north-west of Bilanka, by their airstrip.",
+      "before": "GIÀN PHÓNG GRAD ĐỊCH. Tù binh đã vẽ vị trí cho ta: phía tây bắc Bilanka, cạnh sân bay.",
+      "after": "PHÁO PHẢN LỰC GRAD ĐỊCH. Tù binh đã vẽ vị trí cho ta: phía tây bắc Bilanka, cạnh sân bay.",
+      "reason": "Prefix matches 290 THEIR GRADS; same location as 260."
+    }
+  ],
+  "reviewed_rows": 332,
+  "new_fills": 0,
+  "modified": 15,
+  "unresolved_fragments": [
+    130,
+    131,
+    132,
+    155,
+    156
+  ],
+  "why_unresolved": "Short in/on + numeral fragments; exact intended concatenation unavailable, no unsupported translation or non-display claim.",
+  "runtime": "NOT_TESTED"
+}
