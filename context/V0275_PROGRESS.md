@@ -238,3 +238,5 @@ Lô 114 (27/12 VN): Đồng bộ Cẩm nang CHIẾN TUYẾN/PHÒNG THỦ, nhãn 
 Lô 115 (27/12 VN): Dịch thêm 23 khóa nguồn rõ nghĩa (nhãn cảnh quan, vật thể, hiệu ứng, chế độ và một nhãn tham số). Không cộng vào độ phủ POT; chưa xác minh hiển thị runtime. Danh mục context/batches/V0275_115.json.
 
 Lô 116 (27/12 VN): Hiệu đính yểm trợ trong lời radio, nhãn tầng nhà, lời về tù binh và mô tả trận huấn luyện AI; giữ 1 cờ số có từ trước với dãy số không đổi. Danh mục context/batches/V0275_116.json.
+
+Lô 117 (27/12 VN): Hiệu đính mô tả ẩn mình vs lỗi mất hình, quân số AI, cảnh báo đợt và các nhãn nhiệm vụ; không thay đổi số hoặc placeholder. Danh mục context/batches/V0275_117.json.
