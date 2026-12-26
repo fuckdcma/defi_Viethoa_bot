@@ -214,3 +214,5 @@ Lô 102 (27/12 VN): Vietnamese progress: correct surrender vs rescue dialogue, p
 Lô 103 (27/12 VN): Vietnamese progress: correct prisoner exchange, supply income and fatigued prisoner dialogue Danh mục context/batches/V0275_103.json.
 
 Lô 104 (27/12 VN): Vietnamese progress: improve tutorial notification, vehicle occupancy, rescue and POW status Danh mục context/batches/V0275_104.json.
+
+Lô 105 (27/12 VN): Vietnamese progress: fix logistics runner role, vehicle mobility and rescue calls Danh mục context/batches/V0275_105.json.
