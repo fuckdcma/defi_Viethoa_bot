@@ -154,3 +154,5 @@ Lô 72 (27/12 VN): Dịch thêm 65 log đồng bộ hiển thị máy chủ/máy
 Lô 73 (27/12 VN): 66 nhật ký thử nghiệm hiển thị, trạng thái lệnh và hoạt ảnh trong trò chơi; kiểm tra placeholder, số, khoảng trắng và nguồn Danh mục context/batches/V0275_073.json.
 
 Lô 74 (27/12 VN): Đối chiếu 75 bản ghi Cẩm nang: 75 danh mục, 64 nhãn Việt, 11 danh xưng/mã; thêm bằng chứng giữ nguyên 839 khóa dạng literal hoặc bản ghi, không gộp vào số đã dịch Danh mục context/batches/V0275_074.json.
+
+Lô 75 (27/12 VN): 44 dòng nhật ký trạng thái, hiển thị và đồng bộ trong game; ghi riêng 15 ứng viên chuỗi máy có thể mất khớp regex nếu dịch trước tầng parser, chưa xác nhận runtime Danh mục context/batches/V0275_075.json.

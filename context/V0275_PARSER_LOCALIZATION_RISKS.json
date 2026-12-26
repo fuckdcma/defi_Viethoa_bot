@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "source_head": "c4113b8aacb8df15f5ab90e84c0366d1a9f0d289",
+  "scope": "Kiểm tra tương thích bản dịch với biểu thức nhận diện trong dữ liệu gốc. Chỉ kiểm tra chuỗi văn bản tại chỗ; không sửa regex, loader, log hay logic trò chơi. Không xác nhận regex được chạy trên log đã Việt hóa.",
+  "method": "Đối với mẫu regex có dấu hiệu parser, thay placeholder trong khóa Anh và giá trị Việt bằng literal trung tính giống nhau rồi so khớp; loại mẫu rộng như ^(.+?) at vì nhiều khả năng trùng ngẫu nhiên. Các kết quả chỉ là ứng viên cần xác minh với importer thực tế, khuyến nghị giữ khóa/luồng máy ở nguyên văn và dịch bản sao hiển thị.",
+  "specific_patterns": 13,
+  "unique_candidate_templates": 15,
+  "patterns": [
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 143,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4219
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 156,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          9692
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 172,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          1300
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 512,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4222
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 764,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4224
+        ],
+        [
+          "Translated/04_Extra.json",
+          4225
+        ],
+        [
+          "Translated/04_Extra.json",
+          9220
+        ],
+        [
+          "Translated/04_Extra.json",
+          9348
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 765,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          2402
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 767,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4218
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 768,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4219
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 769,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4222
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 772,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          4539
+        ],
+        [
+          "v0.1.275/04_Extra.json",
+          635
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 774,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          7620
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 777,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          8503
+        ]
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 778,
+      "templates": [
+        [
+          "Translated/04_Extra.json",
+          10112
+        ]
+      ]
+    }
+  ],
+  "note": "Mẫu tổng quát không dùng để quyết định loại bỏ bất kỳ chuỗi nào. Không làm thay đổi đếm bản dịch."
+}
