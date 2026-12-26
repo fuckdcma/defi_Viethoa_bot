@@ -46,3 +46,5 @@ Lô 20 (01:51 VN 27/12): 183 Review cũ, 22 UI cũ. Review sàng lọc 143 báo 
 
 
 Lô 21 (01:55 VN 27/12): thêm 120 Extra delta, trạng thái/báo cáo và nhãn rõ nghĩa, giữ token nguyên vẹn. Sàng lọc 507 ứng viên còn trống, không điền test/mã hoặc cụm thiếu ngữ cảnh. Cũ 15.263/27.634, delta 1.632/2.388, tổng 16.895/30.022; Extra delta 970/1.533. QA tĩnh key/order, số, placeholder/tag, newline, whitespace, NFC đạt; chưa test game. Danh mục context/batches/V0275_021.json.
+
+Lô 22 (02:01 VN 27/12): thêm 298 giá trị gồm Game cũ 2, UI cũ 81, Extra cũ 166, Review cũ 44, Extra delta 3, Review delta 2. Rà 374 mảnh có dấu/whitespace của Extra cũ, 98 chuỗi multiline, 315 mẫu format UI, 166 ứng viên đối chiếu chữ hoa/thường, dấu cuối và whitespace xuyên tệp. Chọn nghĩa rõ, giữ nguyên mã/shader và các mảnh không có căn cứ; không suy diễn toàn bộ là nội dung hiển thị. Cũ 15.556/27.634, delta 1.637/2.388, tổng 17.193/30.022. QA tĩnh key/order, số, placeholder/tag, newline, whitespace, NFC đạt; chưa test runtime. Danh mục context/batches/V0275_022.json.
