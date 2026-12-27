@@ -1,0 +1,1398 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "scope": "Separate noncanonical one-word inventory. Verified engine serialization class names, map codec types and scene node names, not an exclusion based on lexical appearance. Not canonical translations, original source and V02 unchanged.",
+  "decisions": [
+    {
+      "key": "AnimationNodeAnimation",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot animation node class names in save_graph #20–31 class table. Preserve machine class identifier, not displayed animation label.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 20,
+          "line": 108458
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 20,
+          "neighbor_coordinates": [
+            18,
+            20,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AnimationNodeTimeScale",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot animation node class names in save_graph #20–31 class table. Preserve machine class identifier, not displayed animation label.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 27,
+          "line": 108742
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 27,
+          "neighbor_coordinates": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AnimationNodeTimeSeek",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot animation node class names in save_graph #20–31 class table. Preserve machine class identifier, not displayed animation label.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 28,
+          "line": 108746
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 28,
+          "neighbor_coordinates": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AnimationNodeOneShot",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot animation node class names in save_graph #20–31 class table. Preserve machine class identifier, not displayed animation label.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 29,
+          "line": 108750
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_graph.gdc",
+          "constant": 29,
+          "neighbor_coordinates": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ArrayMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 959,
+          "line": 113244
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 959,
+          "neighbor_coordinates": [
+            957,
+            958,
+            959,
+            960,
+            961
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BoxMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 961,
+          "line": 113256
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 961,
+          "neighbor_coordinates": [
+            959,
+            960,
+            961,
+            962,
+            963
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CylinderMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 962,
+          "line": 113260
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 962,
+          "neighbor_coordinates": [
+            960,
+            961,
+            962,
+            963,
+            964
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SphereMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 963,
+          "line": 113264
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 963,
+          "neighbor_coordinates": [
+            961,
+            962,
+            963,
+            964,
+            965
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CapsuleMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 964,
+          "line": 113268
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 964,
+          "neighbor_coordinates": [
+            962,
+            963,
+            964,
+            965,
+            966
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PlaneMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 965,
+          "line": 113272
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 965,
+          "neighbor_coordinates": [
+            963,
+            964,
+            965,
+            966,
+            967
+          ]
+        }
+      ]
+    },
+    {
+      "key": "QuadMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 966,
+          "line": 113276
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 966,
+          "neighbor_coordinates": [
+            964,
+            965,
+            966,
+            967,
+            968
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PrismMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 967,
+          "line": 113280
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 967,
+          "neighbor_coordinates": [
+            965,
+            966,
+            967,
+            968,
+            969
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TorusMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 968,
+          "line": 113284
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 968,
+          "neighbor_coordinates": [
+            966,
+            967,
+            968,
+            969,
+            970
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RibbonTrailMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 969,
+          "line": 113288
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 969,
+          "neighbor_coordinates": [
+            967,
+            968,
+            969,
+            970,
+            971
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TubeTrailMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 970,
+          "line": 113296
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 970,
+          "neighbor_coordinates": [
+            968,
+            969,
+            970,
+            971,
+            972
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ShaderMaterial",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 973,
+          "line": 113308
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 973,
+          "neighbor_coordinates": [
+            971,
+            972,
+            973,
+            974,
+            975
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ParticleProcessMaterial",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 974,
+          "line": 113312
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 974,
+          "neighbor_coordinates": [
+            972,
+            973,
+            974,
+            975,
+            976
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PhysicsMaterial",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 984,
+          "line": 113356
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 984,
+          "neighbor_coordinates": [
+            982,
+            983,
+            984,
+            985,
+            986
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ImageTexture",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 985,
+          "line": 113360
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 985,
+          "neighbor_coordinates": [
+            983,
+            984,
+            985,
+            986,
+            987
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CurveTexture",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 989,
+          "line": 113376
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 989,
+          "neighbor_coordinates": [
+            987,
+            988,
+            989,
+            990,
+            991
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CurveXYZTexture",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Godot mesh/material/texture class names in save_rules #957–991 serialization table. Preserve resource class identifier exactly.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 990,
+          "line": 113384
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 990,
+          "neighbor_coordinates": [
+            988,
+            989,
+            990,
+            991,
+            992
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CampaignFront",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 0,
+          "line": 242255
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 0,
+          "neighbor_coordinates": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FrontNature",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 1,
+          "line": 242259
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 1,
+          "neighbor_coordinates": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TownPlan",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 2,
+          "line": 242303
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 2,
+          "neighbor_coordinates": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FarmPlan",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 3,
+          "line": 242331
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 3,
+          "neighbor_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VillagePlan",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 4,
+          "line": 242367
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 4,
+          "neighbor_coordinates": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VillagesPlan",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 5,
+          "line": 242391
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 5,
+          "neighbor_coordinates": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TerraceSet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 6,
+          "line": 242395
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 6,
+          "neighbor_coordinates": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HillSites",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 7,
+          "line": 242399
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 7,
+          "neighbor_coordinates": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DesertRiver",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 8,
+          "line": 242403
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 8,
+          "neighbor_coordinates": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FieldWarp",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 9,
+          "line": 242407
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 9,
+          "neighbor_coordinates": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "key": "IndustrialTown",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 10,
+          "line": 242263
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 10,
+          "neighbor_coordinates": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "key": "OneMapPlan",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 11,
+          "line": 242267
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 11,
+          "neighbor_coordinates": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "key": "OneMapFront",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 12,
+          "line": 242271
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 12,
+          "neighbor_coordinates": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PointSites",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 13,
+          "line": 242275
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 13,
+          "neighbor_coordinates": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WarScars",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 14,
+          "line": 242279
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 14,
+          "neighbor_coordinates": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CityPlan",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 15,
+          "line": 242283
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 15,
+          "neighbor_coordinates": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TownBlocks",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 16,
+          "line": 242287
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 16,
+          "neighbor_coordinates": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PanelLayout",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 17,
+          "line": 242291
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 17,
+          "neighbor_coordinates": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "key": "EastTowns",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact map-codec serialized object/class names in kept_map_codec #0–24, adjacent nested type names and __kept_obj__/__kept_rng__. Preserve source type identifiers; display labels are separate.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 18,
+          "line": 242295
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/kept_map_codec.gdc",
+          "constant": 18,
+          "neighbor_coordinates": [
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DeckTiles",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 51,
+          "line": 99698
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 51,
+          "neighbor_coordinates": [
+            49,
+            50,
+            51,
+            52,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WaterNet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 59,
+          "line": 99730
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 59,
+          "neighbor_coordinates": [
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "key": "IndGlass",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 66,
+          "line": 99762
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 66,
+          "neighbor_coordinates": [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RoofBridge",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 70,
+          "line": 99782
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 70,
+          "neighbor_coordinates": [
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HillRuins",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 72,
+          "line": 99790
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 72,
+          "neighbor_coordinates": [
+            70,
+            71,
+            72,
+            73,
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TrenchNet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 88,
+          "line": 99858
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 88,
+          "neighbor_coordinates": [
+            86,
+            87,
+            88,
+            89,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RunNets",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 94,
+          "line": 99886
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 94,
+          "neighbor_coordinates": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TunnelEntrance",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 95,
+          "line": 99890
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 95,
+          "neighbor_coordinates": [
+            93,
+            94,
+            95,
+            96,
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TunnelNet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 96,
+          "line": 99894
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 96,
+          "neighbor_coordinates": [
+            94,
+            95,
+            96,
+            97,
+            98
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CapturePost",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 100,
+          "line": 98530
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 100,
+          "neighbor_coordinates": [
+            98,
+            99,
+            100,
+            101,
+            102
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WallNet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 102,
+          "line": 98538
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 102,
+          "neighbor_coordinates": [
+            100,
+            101,
+            102,
+            103,
+            104
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TrenchRats",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene/performance-map component names in perf_map_parts #49–104 alongside other reviewed geometry names. Preserve node/filter identifier; possible diagnostic display uses original identifier.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 99,
+          "line": 99906
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 99,
+          "neighbor_coordinates": [
+            97,
+            98,
+            99,
+            100,
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PerfLab",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact performance panel/scene node identifiers, with separate human headings (PerfLab #129 adjacent PARTS OF THE MAP; WorkMark #140; PerfLoads #75 adjacent NO MATCH/SINGLE PLAYER ONLY; PerfZoom #80 adjacent BENCH). Preserve exact component name.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 129,
+          "line": 96076
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 129,
+          "neighbor_coordinates": [
+            129,
+            130,
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WorkMark",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact performance panel/scene node identifiers, with separate human headings (PerfLab #129 adjacent PARTS OF THE MAP; WorkMark #140; PerfLoads #75 adjacent NO MATCH/SINGLE PLAYER ONLY; PerfZoom #80 adjacent BENCH). Preserve exact component name.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 140,
+          "line": 96116
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 140,
+          "neighbor_coordinates": [
+            139,
+            140,
+            141,
+            142
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PerfLoads",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact performance panel/scene node identifiers, with separate human headings (PerfLab #129 adjacent PARTS OF THE MAP; WorkMark #140; PerfLoads #75 adjacent NO MATCH/SINGLE PLAYER ONLY; PerfZoom #80 adjacent BENCH). Preserve exact component name.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": 75,
+          "line": 98424
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": 75,
+          "neighbor_coordinates": [
+            75,
+            76,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PerfZoom",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact performance panel/scene node identifiers, with separate human headings (PerfLab #129 adjacent PARTS OF THE MAP; WorkMark #140; PerfLoads #75 adjacent NO MATCH/SINGLE PLAYER ONLY; PerfZoom #80 adjacent BENCH). Preserve exact component name.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_zoom.gdc",
+          "constant": 80,
+          "line": 100418
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_zoom.gdc",
+          "constant": 80,
+          "neighbor_coordinates": [
+            78,
+            80
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed_this_batch": 56,
+  "total_exact_source_form_reviewed": 311,
+  "remaining_inventory_pending_including_proposals": 3514,
+  "unresolved_excluding_four_separate_proposals": 3510,
+  "V02_frozen": true
+}
