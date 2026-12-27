@@ -16740,6 +16740,56 @@
         }
       ],
       "status": "SHARED_SOURCE_CONTEXT_PENDING"
+    },
+    {
+      "key": "CAPTURED",
+      "current_vi": "Bị bắt",
+      "reason": "Exact label is used in campaign_map_roads #100 next to lowercase captured #98, units/fuel/DRY and campaign recovery records; possible vehicle/road status requiring Chiếm giữ or Bị chiếm. Other exact sources include dossier and historical report, official Chinese 被俘, for people captured. Existing Bị bắt fits people; native display binding for vehicle state not proven. Do not change global translation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "341",
+          "type": "String",
+          "line": 101466
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 104022
+        },
+        {
+          "script": "res://scripts/core/steam_clips.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 136484
+        },
+        {
+          "script": "res://scripts/logistics/outpost_fight.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 216635
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "299",
+          "type": "String",
+          "line": 277685
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_roads.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 284171
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "358",
+          "type": "String",
+          "line": 302044
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
     }
   ],
   "superseded_proposals": [
