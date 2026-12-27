@@ -1,0 +1,914 @@
+{
+  "scope": "Review exact UI inspector, seats, hotkey and lobby text. Nine source-supported wording refinements, original release preserved.",
+  "distinct_existing_keys_reviewed": 171,
+  "source_constant_refs_by_script": {
+    "seats_page.gdc": 16,
+    "pull_down.gdc": 20,
+    "level_tab.gdc": 22,
+    "lobby_parts.gdc": 19,
+    "load_progress_ref.gdc": 19,
+    "ui_panel.gdc": 55,
+    "hotkey_board.gdc": 19,
+    "key_tips.gdc": 21
+  },
+  "source_constant_refs_reviewed": 191,
+  "canonical_revisions": [
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 8,
+      "english": "a plate over the building the player holds, wherever that is on the screen",
+      "old_vi": "nhãn trên công trình mà người chơi kiểm soát, bất kể vị trí trên màn hình",
+      "new_vi": "nhãn phía trên công trình người chơi đang chọn, dù công trình ở đâu trên màn hình",
+      "reason": "Exact selection-overlay diagnostic; holds means current selection here, not territory ownership.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pull_down.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 326808
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 353,
+      "english": "AI general",
+      "old_vi": "tướng AI",
+      "new_vi": "chỉ huy AI",
+      "reason": "Match game roster and simulation glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 318513
+        }
+      ],
+      "chinese_reference": "AI 将领"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1434,
+      "english": "MADE FROM THOSE, AND MOVED WITH THEM (the source does this by itself)",
+      "old_vi": "TẠO TỪ NHỮNG ĐỐI TƯỢNG ĐÓ VÀ DI CHUYỂN CÙNG CHÚNG (nguồn tự làm việc này)",
+      "new_vi": "ĐƯỢC SUY RA TỪ CÁC MÀU ĐÓ VÀ THAY ĐỔI THEO CHÚNG (mã nguồn tự xử lý việc này)",
+      "reason": "Derived color properties in UI color editor, not moving objects physically.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "191",
+          "type": "String",
+          "line": 350955
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1696,
+      "english": "PICK: nothing on the panel drew that (%s)",
+      "old_vi": "CHỌN: không có gì trên bảng vẽ mục đó (%s)",
+      "new_vi": "CHỌN: không có mục nào trong bảng kết xuất thành phần đó (%s)",
+      "reason": "Exact UI inspector picking status, not physical drawing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "166",
+          "type": "String",
+          "line": 350843
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2162,
+      "english": "the colour, its alpha in the picker too",
+      "old_vi": "màu sắc, kể cả độ trong suốt trong bảng chọn màu",
+      "new_vi": "màu sắc, kể cả giá trị alpha trong bảng chọn màu",
+      "reason": "Exact color picker alpha channel, no unsupported transparency inversion.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 350791
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2190,
+      "english": "the glass · every panel",
+      "old_vi": "kính · mọi tấm",
+      "new_vi": "lớp kính · mọi bảng",
+      "reason": "Exact UI color panel category, consistent panel terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 351075
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2419,
+      "english": "transparency: 0 clear, 1 solid",
+      "old_vi": "độ trong suốt: 0 trong, 1 đục",
+      "new_vi": "độ đục: 0 trong suốt, 1 đục hoàn toàn",
+      "reason": "Exact source specifies zero clear and one solid; Vietnamese opacity term preserves direction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 350799
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "KICK",
+      "base_vi": "Mời ra",
+      "proposed_vi": "Loại khỏi phòng",
+      "reason": "Exact lobby removal action, match existing related removal messages.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 318529
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CONFIRM KICK",
+      "base_vi": "Xác nhận mời ra",
+      "proposed_vi": "Xác nhận loại khỏi phòng",
+      "reason": "Same lobby removal action, exact confirmation label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 318525
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 681,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "doc",
+      "current_vi": "quân y",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 351207
+        }
+      ],
+      "reason": "Inspector and keyboard meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "fill",
+      "current_vi": "lấp đầy",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/real_look.gdc",
+          "constant": "129",
+          "type": "StringName",
+          "line": 156443
+        },
+        {
+          "script": "res://scripts/logistics/gambit_foothold.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 191117
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 288916
+        },
+        {
+          "script": "res://scripts/ui/hull_card.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 312101
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 313181
+        },
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 351111
+        }
+      ],
+      "reason": "Inspector and keyboard meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "head",
+      "current_vi": "đầu",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/front_dig.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 16302
+        },
+        {
+          "script": "res://scripts/core/campaign_mind_journal.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 34184
+        },
+        {
+          "script": "res://scripts/core/clip_cut.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 35760
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "2006",
+          "type": "String",
+          "line": 42233
+        },
+        {
+          "script": "res://scripts/core/match_record.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 52839
+        },
+        {
+          "script": "res://scripts/core/net_after_action.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 55597
+        },
+        {
+          "script": "res://scripts/core/replay_file.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 103018
+        },
+        {
+          "script": "res://scripts/core/replay_play.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 103328
+        },
+        {
+          "script": "res://scripts/logistics/exp_general.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 175893
+        },
+        {
+          "script": "res://scripts/logistics/gambit_assault.gdc",
+          "constant": "128",
+          "type": "String",
+          "line": 184873
+        },
+        {
+          "script": "res://scripts/logistics/gambit_plan.gdc",
+          "constant": "157",
+          "type": "String",
+          "line": 200901
+        },
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 209795
+        },
+        {
+          "script": "res://scripts/logistics/general_roster.gdc",
+          "constant": "402",
+          "type": "String",
+          "line": 211757
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "139",
+          "type": "String",
+          "line": 239793
+        },
+        {
+          "script": "res://scripts/modes/skirmish_lab.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 271156
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 275051
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "141",
+          "type": "String",
+          "line": 275855
+        },
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 279243
+        },
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 280685
+        },
+        {
+          "script": "res://scripts/ui/campaign_delivery.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 281257
+        },
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 281573
+        },
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 285063
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 286613
+        },
+        {
+          "script": "res://scripts/ui/coach.gdc",
+          "constant": "263",
+          "type": "String",
+          "line": 290344
+        },
+        {
+          "script": "res://scripts/ui/credits_page.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 296222
+        },
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "164",
+          "type": "String",
+          "line": 297054
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "211",
+          "type": "String",
+          "line": 301700
+        },
+        {
+          "script": "res://scripts/ui/general_mind_pane.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 307655
+        },
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 309819
+        },
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 327333
+        },
+        {
+          "script": "res://scripts/ui/sandbox_note.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 331619
+        },
+        {
+          "script": "res://scripts/ui/skirmish_note.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 335105
+        },
+        {
+          "script": "res://scripts/ui/tent_care_list.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 339393
+        },
+        {
+          "script": "res://scripts/ui/ui_guide.gdc",
+          "constant": "175",
+          "type": "String",
+          "line": 342371
+        },
+        {
+          "script": "res://scripts/units/body_fall.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 359059
+        },
+        {
+          "script": "res://scripts/units/fall_carry.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 362736
+        },
+        {
+          "script": "res://scripts/units/helmet_off.gdc",
+          "constant": "157",
+          "type": "String",
+          "line": 364092
+        },
+        {
+          "script": "res://scripts/units/hurt_take.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 364851
+        },
+        {
+          "script": "res://scripts/units/lip_take.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 366007
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 366865
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 367119
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 367239
+        },
+        {
+          "script": "res://scripts/units/wound_stay.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 380568
+        },
+        {
+          "script": "res://scripts/world/borgo_terrace.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 404068
+        },
+        {
+          "script": "res://scripts/world/building.gdc",
+          "constant": "434",
+          "type": "String",
+          "line": 405042
+        },
+        {
+          "script": "res://scripts/world/desert_hamlets.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 410133
+        }
+      ],
+      "reason": "Inspector and keyboard meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "focus",
+      "current_vi": "tiêu điểm",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "295",
+          "type": "String",
+          "line": 101286
+        },
+        {
+          "script": "res://scripts/fx/tiltshift/tiltshift_tuner.gdc",
+          "constant": "167",
+          "type": "String",
+          "line": 159985
+        },
+        {
+          "script": "res://scripts/logistics/gambit_plan.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 201221
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 239833
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 240379
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_outline.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 241613
+        },
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 269018
+        },
+        {
+          "script": "res://scripts/modes/tactical_pause.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 273382
+        },
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "151",
+          "type": "String",
+          "line": 278751
+        },
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 284975
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "125",
+          "type": "String",
+          "line": 295570
+        },
+        {
+          "script": "res://scripts/ui/end_face.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 302768
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 304346
+        },
+        {
+          "script": "res://scripts/ui/gun_panel.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 307997
+        },
+        {
+          "script": "res://scripts/ui/jet_chip.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 313889
+        },
+        {
+          "script": "res://scripts/ui/lobby_friend_part.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 317315
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "64",
+          "type": "StringName",
+          "line": 318363
+        },
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 318593
+        },
+        {
+          "script": "res://scripts/ui/menu_style.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 322207
+        },
+        {
+          "script": "res://scripts/ui/outpost_panel.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 323291
+        },
+        {
+          "script": "res://scripts/ui/panel_tuck.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 323591
+        },
+        {
+          "script": "res://scripts/ui/patch_notes_view.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 323747
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 325213
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 325243
+        },
+        {
+          "script": "res://scripts/ui/radio_chip.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 327074
+        },
+        {
+          "script": "res://scripts/ui/renderer_line.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 327245
+        },
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 327651
+        },
+        {
+          "script": "res://scripts/ui/ride_menu.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 327883
+        },
+        {
+          "script": "res://scripts/ui/sandbox_card_tuck.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 330563
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 330865
+        },
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 332811
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 334199
+        },
+        {
+          "script": "res://scripts/ui/step_way.gdc",
+          "constant": "42",
+          "type": "StringName",
+          "line": 338613
+        },
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 339463
+        },
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 351095
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 353875
+        },
+        {
+          "script": "res://scripts/world/trench.gdc",
+          "constant": "196",
+          "type": "StringName",
+          "line": 435400
+        }
+      ],
+      "reason": "Inspector and keyboard meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "DOWN",
+      "current_vi": "XUỐNG",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 2056
+        },
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 13014
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "561",
+          "type": "String",
+          "line": 24877
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "817",
+          "type": "String",
+          "line": 47729
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 50673
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 100738
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 217378
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 239181
+        },
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "constant": "184",
+          "type": "String",
+          "line": 258338
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 288772
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "374",
+          "type": "String",
+          "line": 302096
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 309049
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 310835
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 312817
+        },
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 314691
+        },
+        {
+          "script": "res://scripts/weapons/airburst_harm.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 392965
+        },
+        {
+          "script": "res://scripts/weapons/scout_drone.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 396931
+        }
+      ],
+      "reason": "Inspector and keyboard meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "UP",
+      "current_vi": "Lên",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1158",
+          "type": "String",
+          "line": 39157
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 50665
+        },
+        {
+          "script": "res://scripts/core/net_ride_click_test.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 85580
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 100734
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 239197
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 309045
+        },
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 314695
+        },
+        {
+          "script": "res://scripts/vehicles/hatch_gunner.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 384405
+        }
+      ],
+      "reason": "Inspector and keyboard meaning may differ from other contexts; no global override without actual display/source binding."
+    }
+  ],
+  "new_context_collisions": []
+}

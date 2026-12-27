@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 679,
+  "proposed_count": 681,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -14053,6 +14053,38 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "KICK",
+      "base_vi": "Mời ra",
+      "proposed_vi": "Loại khỏi phòng",
+      "reason": "Exact lobby removal action, match existing related removal messages.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 318529
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CONFIRM KICK",
+      "base_vi": "Xác nhận mời ra",
+      "proposed_vi": "Xác nhận loại khỏi phòng",
+      "reason": "Same lobby removal action, exact confirmation label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 318525
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -16230,9 +16262,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 566,
+    "seq": 567,
     "new": 2,
-    "V02_frozen": true,
-    "existing_revised": 1
+    "V02_frozen": true
   }
 }
