@@ -419,3 +419,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 204 — rút gọn nhãn UI theo callsite chính xác
 - 16 sửa cũ: A DELIVERY, MEDEVACS, NEW DICE, KICK, NO ALLY, THEIR BEST và thống nhất runner ở tiền đồn = LÍNH TIẾP TẾ (văn xuôi: chiến sĩ tiếp tế).
+
+### Lô 205 — sắc độ và nhãn chẩn đoán; rà dạng định danh
+- 1 mới, 2 sửa màu. Đối chiếu 12 định danh cặp CamelCase ở nguồn, giữ dạng nguồn có căn cứ theo từng cặp, không coi là không hiển thị. Rút một quyết định exe cũ vì đã dịch nhãn đọc được ở lô 203.

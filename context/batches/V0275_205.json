@@ -1,0 +1,46 @@
+{
+  "batch": 205,
+  "base": "a18914dba7a1d5ab3f687369864e5dcc02755c40",
+  "mode": "translation_review",
+  "new": 1,
+  "revised": 2,
+  "notes": [
+    "Hai sắc độ trong palette, XANH DƯƠNG ĐẬM/XANH CỔ VỊT; không liên quan tên binh chủng. Một mảnh nhãn stack nguồn-only, không dịch mã."
+  ],
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3345,
+      "key": "NAVY",
+      "before": "XANH HẢI QUÂN",
+      "after": "XANH DƯƠNG ĐẬM",
+      "reason": "Color selector family BLUE/CYAN/LIME/OLIVE/TEAL; Navy is color, not military branch."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4987,
+      "key": "TEAL",
+      "before": "XANH MÒNG KÉT",
+      "after": "XANH CỔ VỊT",
+      "reason": "Color selector family, natural Vietnamese design color name and distinct from CYAN."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 62,
+      "key": " | stack:",
+      "before": "",
+      "after": " | ngăn xếp:",
+      "reason": "Adjacent compact diagnostic labels | exe, | menu, resource fields. Generic debug label, provisional, preserve pipe/colon."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "755dea0791a5da37f9daaddb21b8ed256069d311",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị.",
+  "base": "a18914dba7a1d5ab3f687369864e5dcc02755c40",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị. Lô 205: 12 cặp dạng định danh giao diện có bằng chứng exact cặp trong nguồn (không phải bằng chứng không hiển thị), rút 1 quyết định exe cũ vì lô 203 đã điền bản Việt cho nhãn đọc được; kiểm partition ở audit.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -25,7 +25,7 @@
     "standalone_runtime_variable": 10,
     "keep_source_form_exact_code": 41,
     "verified_place_name": 3,
-    "keep_source_form_compact_format": 43,
+    "keep_source_form_compact_format": 42,
     "keep_source_form_structured_record": 179,
     "keep_source_form_log_or_template": 121,
     "keep_source_form_alphabet": 5,
@@ -43,10 +43,11 @@
     "designation": 1,
     "accepted_loanword": 3,
     "keep_source_form_stylized_name": 31,
-    "keep_source_form_roman_numeral": 9
+    "keep_source_form_roman_numeral": 9,
+    "keep_source_form_paired_identifier": 12
   },
-  "total": 3036,
-  "remaining_pending": 2299,
+  "total": 3047,
+  "remaining_pending": 2256,
   "row_fields": [
     "path",
     "ordinal",
@@ -17900,12 +17901,6 @@
     ],
     [
       "v0.1.275/04_Extra.json",
-      60,
-      "keep_source_form_compact_format",
-      "Cụm trạng thái exe %s với dấu |; exe là viết tắt thực thi, giữ nguyên mảnh định dạng."
-    ],
-    [
-      "v0.1.275/04_Extra.json",
       71,
       "keep_source_form_compact_format",
       "Tuple số tọa độ với trục y và specifier; giữ nguyên format."
@@ -18269,6 +18264,78 @@
       3871,
       "accepted_loanword",
       "clip là từ vay mượn trong phần ghi hình/hoạt ảnh; 01_Game:4149 và 04_Extra:3853 giữ clip. Giữ chữ nguồn, không tính bản dịch mới."
+    ],
+    [
+      "Translated/05_Review.json",
+      3911,
+      "keep_source_form_paired_identifier",
+      "Exact CompactRadar và CompactRadarHost tại Translated/05_Review.json:3912; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      3912,
+      "keep_source_form_paired_identifier",
+      "Exact CompactRadarHost và CompactRadar tại Translated/05_Review.json:3911; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      4129,
+      "keep_source_form_paired_identifier",
+      "Exact ExpandedRadar và ExpandedRadarOverlay tại Translated/05_Review.json:4130; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      4130,
+      "keep_source_form_paired_identifier",
+      "Exact ExpandedRadarOverlay và ExpandedRadar tại Translated/05_Review.json:4129; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      3997,
+      "keep_source_form_paired_identifier",
+      "Exact DefendArrows và DefendArrowsLayer tại Translated/05_Review.json:3998; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      3998,
+      "keep_source_form_paired_identifier",
+      "Exact DefendArrowsLayer và DefendArrows tại Translated/05_Review.json:3997; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      4689,
+      "keep_source_form_paired_identifier",
+      "Exact MenuPicture và MenuPictureGone tại Translated/05_Review.json:4690; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      4690,
+      "keep_source_form_paired_identifier",
+      "Exact MenuPictureGone và MenuPicture tại Translated/05_Review.json:4689; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      5294,
+      "keep_source_form_paired_identifier",
+      "Exact SimLabLastRound và SimLabLastRounds tại Translated/05_Review.json:5295; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      5295,
+      "keep_source_form_paired_identifier",
+      "Exact SimLabLastRounds và SimLabLastRound tại Translated/05_Review.json:5294; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      5314,
+      "keep_source_form_paired_identifier",
+      "Exact SkirmishLabLastMatch và SkirmishLabLastMatches tại Translated/05_Review.json:5315; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/05_Review.json",
+      5315,
+      "keep_source_form_paired_identifier",
+      "Exact SkirmishLabLastMatches và SkirmishLabLastMatch tại Translated/05_Review.json:5314; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
     ]
   ]
 }
