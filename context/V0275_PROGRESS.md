@@ -497,3 +497,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 239: rà chéo SEATS xác nhận dùng cả thống kê chỗ ngồi phương tiện và vị trí người chơi; giữ flat CHỖ, context đã tách chính xác.
 
 - 240: đọc lại main + QA độc lập 24.785/30.022 (82,56%), +14 key và 9 chỉnh sửa thuần trong đợt. Giảm 6 lượt lệch dòng tiêu đề ngắn (34→28), 20 khác biệt distinct còn cần context. 328 runtime PENDING; chưa thử trực tiếp.
+
+- 241: đối chiếu 3.019 key từ bản Nga .261, 12 chuỗi ngoài primary/POT/195 khớp fingerprint .275 chính xác, tự dịch và xuất riêng (không tăng số primary). Chưa runtime.

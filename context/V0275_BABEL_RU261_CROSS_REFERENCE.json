@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "checked_main": "dc311668078abf843e5a82ba5dead0846b5e591e",
+  "scope": "12 ứng viên theo chuỗi Anh exact trong mod Nga .261 và fingerprint khớp bảng .275. Chuyển ngữ trực tiếp, không chép bản Nga hoặc bản Việt của Babel; không phải xác nhận game .277 hiển thị.",
+  "references": {
+    "ru": {
+      "repo": "griskom599-blip/defilade-ru",
+      "commit": "6ab1f21770b6c9076eb7ef6c6de6df43f1e8630c",
+      "path": "mods/ru_localization/translations_ru.json",
+      "blob": "7bc0f0e26333154836d3c27f0787094bd0181f64",
+      "reported_build": "v0.1.261",
+      "readme": "https://github.com/griskom599-blip/defilade-ru/blob/6ab1f21770b6c9076eb7ef6c6de6df43f1e8630c/README.md#L8"
+    },
+    "babel": {
+      "repo": "devjoi2018/defilade-babel",
+      "commit": "80deac40dd2c5a65b4b59962624e0b2acb1d28e5",
+      "index_blob": "aa7cdeb9ef7a348f59779f628c335f7596d69f45",
+      "reported_build": "v0.1.275",
+      "hash_algorithm": "MD5 UTF-8 first 16 hex"
+    }
+  },
+  "counts": {
+    "ru_dictionary": 3019,
+    "primary_exact": 1838,
+    "primary_exact_blank": 53,
+    "undecided": 5,
+    "novel_after_primary_pot_current_old_alias": 912,
+    "current_fingerprint_matches": 12
+  },
+  "candidates": [
+    {
+      "english": "Enemy outpost located.",
+      "vi": "Đã xác định vị trí tiền đồn địch.",
+      "ru_key_ordinal": 765,
+      "babel_fingerprint": "630421ddc490bf96",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1808,
+          "en": "Enemy outpost spotted.",
+          "vi": "Đã phát hiện tiền đồn địch."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "Hostile",
+      "vi": "Địch",
+      "ru_key_ordinal": 1086,
+      "babel_fingerprint": "a62a927d0ab6a08f",
+      "source_context": [],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "Our forward base is under attack!",
+      "vi": "Căn cứ tiền phương của ta đang bị tấn công!",
+      "ru_key_ordinal": 1585,
+      "babel_fingerprint": "cf900809707d564e",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3805,
+          "en": "Our forward base is under attack.",
+          "vi": "Căn cứ tiền phương của ta đang bị tấn công."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "That's an enemy forward base.",
+      "vi": "Đó là căn cứ tiền phương của địch.",
+      "ru_key_ordinal": 2290,
+      "babel_fingerprint": "6ce7dfd214222739",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1796,
+          "en": "Enemy forward base spotted.",
+          "vi": "Đã phát hiện căn cứ tiền phương của địch."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "The enemy is attacking our forward base.",
+      "vi": "Địch đang tấn công căn cứ tiền phương của ta.",
+      "ru_key_ordinal": 2309,
+      "babel_fingerprint": "84d44d77a6a48f09",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3805,
+          "en": "Our forward base is under attack.",
+          "vi": "Căn cứ tiền phương của ta đang bị tấn công."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "The prisoner talked. They've located our base.",
+      "vi": "Tù binh đã khai. Địch đã tìm ra căn cứ của ta.",
+      "ru_key_ordinal": 2340,
+      "babel_fingerprint": "c0b4b665a65ed276",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5343,
+          "en": "The prisoner talked. Enemy base located.",
+          "vi": "Tù binh đã khai. Phát hiện căn cứ địch."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "The town is ours.",
+      "vi": "Thị trấn thuộc về ta.",
+      "ru_key_ordinal": 2360,
+      "babel_fingerprint": "4d24c2a212128a3b",
+      "source_context": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2537,
+          "en": "a tunnel toward %s given up where it stands: the town is ours",
+          "vi": "đã hủy đường hầm hướng tới %s tại chỗ: thị trấn thuộc về ta"
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "We won the war.",
+      "vi": "Ta đã thắng cuộc chiến.",
+      "ru_key_ordinal": 2610,
+      "babel_fingerprint": "a3fde2fb7d838a69",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5472,
+          "en": "The war is won.",
+          "vi": "Đã giành thắng lợi trong cuộc chiến."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "We've found an enemy outpost!",
+      "vi": "Ta đã phát hiện một tiền đồn địch!",
+      "ru_key_ordinal": 2612,
+      "babel_fingerprint": "5677f49860499aa5",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1808,
+          "en": "Enemy outpost spotted.",
+          "vi": "Đã phát hiện tiền đồn địch."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "We've lost the war.",
+      "vi": "Ta đã thua cuộc chiến.",
+      "ru_key_ordinal": 2613,
+      "babel_fingerprint": "96a2756f44e7c68b",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5470,
+          "en": "The war is lost.",
+          "vi": "Đã thua cuộc chiến."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "We've taken a prisoner!",
+      "vi": "Ta đã bắt một tù binh!",
+      "ru_key_ordinal": 2614,
+      "babel_fingerprint": "58c2f3b1f8735380",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6079,
+          "en": "We've taken a prisoner.",
+          "vi": "Ta đã bắt một tù binh."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "We've won the war.",
+      "vi": "Ta đã thắng cuộc chiến.",
+      "ru_key_ordinal": 2616,
+      "babel_fingerprint": "80bd238972de4864",
+      "source_context": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5472,
+          "en": "The war is won.",
+          "vi": "Đã giành thắng lợi trong cuộc chiến."
+        }
+      ],
+      "evidence": "Exact external English and independent .275 hash; source context references anchor terminology (not exact sentence except punctuation variants).",
+      "runtime": "PENDING"
+    }
+  ],
+  "primary_overlap": 0,
+  "pot_overlap": 0,
+  "current195_overlap": 0,
+  "older174_overlap": 0,
+  "export": "context/render_supplement/V0275_BABEL_RU261_EXACT_RENDER.json"
+}
