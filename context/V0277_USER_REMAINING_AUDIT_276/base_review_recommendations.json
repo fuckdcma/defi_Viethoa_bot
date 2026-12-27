@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 84,
+  "proposed_count": 96,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -1660,6 +1660,254 @@
       ],
       "official_zh": "作战日志，含双方士气",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "1LT",
+      "base_vi": "1LT",
+      "proposed_vi": "TRUNG ÚY",
+      "reason": "Lieutenant rank code, veterancy.gdc #39, official Chinese 中尉. Digit is part of grade designation, not an independent numerical variable. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 379774
+        }
+      ],
+      "official_zh": "中尉",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "number_exception": "Exact rank code 1LT/2LT is semantic grade, not numeric quantity. Chinese and existing full rank verify intended term."
+    },
+    {
+      "english": "2LT",
+      "base_vi": "2LT",
+      "proposed_vi": "THIẾU ÚY",
+      "reason": "Second lieutenant grade, veterancy.gdc #38, official Chinese 少尉. Digit belongs to rank designation. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 379730
+        }
+      ],
+      "official_zh": "少尉",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "number_exception": "Exact rank code 1LT/2LT is semantic grade, not numeric quantity. Chinese and existing full rank verify intended term."
+    },
+    {
+      "english": "CPL",
+      "base_vi": "CPL",
+      "proposed_vi": "HẠ SĨ",
+      "reason": "Corporal grade, veterancy #17; existing CORPORAL and MLADSHIY SERZHANT translations match. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 378802
+        }
+      ],
+      "official_zh": "下士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CPT",
+      "base_vi": "CPT",
+      "proposed_vi": "ĐẠI ÚY",
+      "reason": "Captain grade, veterancy #40; existing CAPTAIN/KAPITAN equivalents. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 379818
+        }
+      ],
+      "official_zh": "上尉",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "LTC",
+      "base_vi": "LTC",
+      "proposed_vi": "TRUNG TÁ",
+      "reason": "Lieutenant colonel grade, veterancy #42; existing LT COL/PODPOLKOVNIK equivalents. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 379906
+        }
+      ],
+      "official_zh": "中校",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAJ",
+      "base_vi": "MAJ",
+      "proposed_vi": "THIẾU TÁ",
+      "reason": "Major grade, veterancy #41, campaign_generals and officer_insignia; existing MAJOR. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 167161
+        },
+        {
+          "script": "res://scripts/ui/officer_insignia.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 322859
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 379862
+        }
+      ],
+      "official_zh": "少校",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MENU",
+      "base_vi": "MENU",
+      "proposed_vi": "TRÌNH ĐƠN",
+      "reason": "Exact pause_menu.gdc #23 after MenuButton and menu_page #8, official Chinese 菜单. Current English loan can be localized, test width because short original label. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "474",
+          "type": "String",
+          "line": 46701
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "282",
+          "type": "String",
+          "line": 49555
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 101018
+        },
+        {
+          "script": "res://scripts/core/vsync_guard.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 138181
+        },
+        {
+          "script": "res://scripts/ui/menu_page.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 322009
+        },
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 324041
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 347409
+        }
+      ],
+      "official_zh": "菜单",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PFC",
+      "base_vi": "PFC",
+      "proposed_vi": "BINH NHẤT",
+      "reason": "Private first class grade, veterancy #16; existing PRIVATE FIRST CLASS and Chinese 一等兵. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 378758
+        }
+      ],
+      "official_zh": "一等兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PVT",
+      "base_vi": "PVT",
+      "proposed_vi": "BINH NHÌ",
+      "reason": "Private grade, veterancy #15; existing PRIVATE/RYADOVOY. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 378714
+        }
+      ],
+      "official_zh": "列兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RPM",
+      "base_vi": "RPM",
+      "proposed_vi": "PHÁT/PHÚT",
+      "reason": "stats_sheet.gdc #74 and ui_guide_stats #4 describe weapon rounds per minute, not motor revolutions. Compact unit label; official Chinese 射速. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 338447
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 346871
+        }
+      ],
+      "official_zh": "射速",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SGT",
+      "base_vi": "SGT",
+      "proposed_vi": "TRUNG SĨ",
+      "reason": "Sergeant grade, veterancy #18; existing SERGEANT/SERZHANT. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 378846
+        }
+      ],
+      "official_zh": "中士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SSG",
+      "base_vi": "SSG",
+      "proposed_vi": "THƯỢNG SĨ",
+      "reason": "Staff sergeant grade, veterancy #19; existing STAFF SERGEANT/STARSHIY SERZHANT. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 378890
+        }
+      ],
+      "official_zh": "上士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -2012,8 +2260,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 310,
-    "new": 17,
+    "seq": 313,
+    "new": 12,
     "V02_frozen": true
   }
 }

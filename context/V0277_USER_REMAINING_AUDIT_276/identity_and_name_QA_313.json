@@ -1,0 +1,991 @@
+{
+  "build": "27690032",
+  "identity_review": [
+    {
+      "english": " M",
+      "base_vi": " M",
+      "reason": "Exact unit/numeric format or punctuation string; preserve spacing, tokens and standard unit abbreviation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 279207
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "+%d%% %s",
+      "base_vi": "+%d%% %s",
+      "reason": "Exact unit/numeric format or punctuation string; preserve spacing, tokens and standard unit abbreviation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "407",
+          "type": "String",
+          "line": 238671
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "0 ms",
+      "base_vi": "0 ms",
+      "reason": "Exact unit/numeric format or punctuation string; preserve spacing, tokens and standard unit abbreviation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 325157
+        }
+      ],
+      "official_zh": "0 毫秒",
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "1LT",
+      "base_vi": "1LT",
+      "proposed_vi": "TRUNG ÚY",
+      "reason": "Lieutenant rank code, veterancy.gdc #39, official Chinese 中尉. Digit is part of grade designation, not an independent numerical variable. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 379774
+        }
+      ],
+      "official_zh": "中尉",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "number_exception": "Exact rank code 1LT/2LT is semantic grade, not numeric quantity. Chinese and existing full rank verify intended term.",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "2LT",
+      "base_vi": "2LT",
+      "proposed_vi": "THIẾU ÚY",
+      "reason": "Second lieutenant grade, veterancy.gdc #38, official Chinese 少尉. Digit belongs to rank designation. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 379730
+        }
+      ],
+      "official_zh": "少尉",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "number_exception": "Exact rank code 1LT/2LT is semantic grade, not numeric quantity. Chinese and existing full rank verify intended term.",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "AI",
+      "base_vi": "AI",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 35938
+        },
+        {
+          "script": "res://scripts/modes/hunt.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 264418
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 268738
+        },
+        {
+          "script": "res://scripts/ui/defend_page.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 298698
+        },
+        {
+          "script": "res://scripts/ui/hunt_page.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 313471
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "245",
+          "type": "String",
+          "line": 318031
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 331013
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "273",
+          "type": "String",
+          "line": 340175
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 343203
+        }
+      ],
+      "official_zh": "AI",
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "AMM",
+      "base_vi": "AMM",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 376633
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "AT2",
+      "base_vi": "AT2",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 376665
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "ATG",
+      "base_vi": "ATG",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 376661
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "CPL",
+      "base_vi": "CPL",
+      "proposed_vi": "HẠ SĨ",
+      "reason": "Corporal grade, veterancy #17; existing CORPORAL and MLADSHIY SERZHANT translations match. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 378802
+        }
+      ],
+      "official_zh": "下士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "CPT",
+      "base_vi": "CPT",
+      "proposed_vi": "ĐẠI ÚY",
+      "reason": "Captain grade, veterancy #40; existing CAPTAIN/KAPITAN equivalents. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 379818
+        }
+      ],
+      "official_zh": "上尉",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "CRW",
+      "base_vi": "CRW",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 376645
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "DMR",
+      "base_vi": "DMR",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 376601
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "ENG",
+      "base_vi": "ENG",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 376641
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "EVC",
+      "base_vi": "EVC",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 376637
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "F3",
+      "base_vi": "F3",
+      "reason": "Keyboard key literal, preserve.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 309651
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 339675
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 348341
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "F6",
+      "base_vi": "F6",
+      "reason": "Keyboard key literal, preserve.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "78",
+          "type": "String",
+          "line": 325217
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "FPS",
+      "base_vi": "FPS",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "142",
+          "type": "String",
+          "line": 324485
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 325311
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 325593
+        },
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 325961
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "305",
+          "type": "String",
+          "line": 331193
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 343043
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "FPV",
+      "base_vi": "FPV",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 35942
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 376625
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "FPV  %s",
+      "base_vi": "FPV  %s",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/drone_panel.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 302670
+        },
+        {
+          "script": "res://scripts/weapons/fpv_pilot.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 393823
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "GPU",
+      "base_vi": "GPU",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 98120
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "313",
+          "type": "String",
+          "line": 331229
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "127",
+          "type": "String",
+          "line": 343107
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "HP",
+      "base_vi": "HP",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": "238",
+          "type": "String",
+          "line": 94228
+        },
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 338511
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 346339
+        }
+      ],
+      "official_zh": "生命值",
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "IFV",
+      "base_vi": "IFV",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/gambit_arms.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 184123
+        },
+        {
+          "script": "res://scripts/ui/campaign_arrivals.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 280103
+        },
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 281901
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "LMG",
+      "base_vi": "LMG",
+      "reason": "Recognizable game abbreviation/technical model or class label; preserve compact code, use full Vietnamese descriptive labels where separate string exists.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 35014
+        },
+        {
+          "script": "res://scripts/ui/squad_pips.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 337313
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 376593
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "LTC",
+      "base_vi": "LTC",
+      "proposed_vi": "TRUNG TÁ",
+      "reason": "Lieutenant colonel grade, veterancy #42; existing LT COL/PODPOLKOVNIK equivalents. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 379906
+        }
+      ],
+      "official_zh": "中校",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "MAJ",
+      "base_vi": "MAJ",
+      "proposed_vi": "THIẾU TÁ",
+      "reason": "Major grade, veterancy #41, campaign_generals and officer_insignia; existing MAJOR. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 167161
+        },
+        {
+          "script": "res://scripts/ui/officer_insignia.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 322859
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 379862
+        }
+      ],
+      "official_zh": "少校",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "MENU",
+      "base_vi": "MENU",
+      "proposed_vi": "TRÌNH ĐƠN",
+      "reason": "Exact pause_menu.gdc #23 after MenuButton and menu_page #8, official Chinese 菜单. Current English loan can be localized, test width because short original label. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "474",
+          "type": "String",
+          "line": 46701
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "282",
+          "type": "String",
+          "line": 49555
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 101018
+        },
+        {
+          "script": "res://scripts/core/vsync_guard.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 138181
+        },
+        {
+          "script": "res://scripts/ui/menu_page.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 322009
+        },
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 324041
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 347409
+        }
+      ],
+      "official_zh": "菜单",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "MTR",
+      "base_vi": "MTR",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 376629
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "PFC",
+      "base_vi": "PFC",
+      "proposed_vi": "BINH NHẤT",
+      "reason": "Private first class grade, veterancy #16; existing PRIVATE FIRST CLASS and Chinese 一等兵. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 378758
+        }
+      ],
+      "official_zh": "一等兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "PTR",
+      "base_vi": "PTR",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 376653
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "PVT",
+      "base_vi": "PVT",
+      "proposed_vi": "BINH NHÌ",
+      "reason": "Private grade, veterancy #15; existing PRIVATE/RYADOVOY. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 378714
+        }
+      ],
+      "official_zh": "列兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "RPM",
+      "base_vi": "RPM",
+      "proposed_vi": "PHÁT/PHÚT",
+      "reason": "stats_sheet.gdc #74 and ui_guide_stats #4 describe weapon rounds per minute, not motor revolutions. Compact unit label; official Chinese 射速. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 338447
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 346871
+        }
+      ],
+      "official_zh": "射速",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "SGT",
+      "base_vi": "SGT",
+      "proposed_vi": "TRUNG SĨ",
+      "reason": "Sergeant grade, veterancy #18; existing SERGEANT/SERZHANT. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 378846
+        }
+      ],
+      "official_zh": "中士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "SNP",
+      "base_vi": "SNP",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 376669
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "SPT",
+      "base_vi": "SPT",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 376673
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "SSG",
+      "base_vi": "SSG",
+      "proposed_vi": "THƯỢNG SĨ",
+      "reason": "Staff sergeant grade, veterancy #19; existing STAFF SERGEANT/STARSHIY SERZHANT. This is a readable rank/label candidate, not an in-game width-tested replacement. Original compact UI badge may require a shorter form if clipped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 378890
+        }
+      ],
+      "official_zh": "上士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "identity_decision": "LOCALIZATION_PROPOSAL"
+    },
+    {
+      "english": "SUP",
+      "base_vi": "SUP",
+      "reason": "Exact soldier_class badge code; compact role abbreviation distinct from full localized role labels. Preserve original code.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 376617
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    },
+    {
+      "english": "x%.1f",
+      "base_vi": "x%.1f",
+      "reason": "Exact unit/numeric format or punctuation string; preserve spacing, tokens and standard unit abbreviation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 279199
+        },
+        {
+          "script": "res://scripts/ui/defend_front_plate.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 298248
+        }
+      ],
+      "official_zh": null,
+      "identity_decision": "KEEP_SOURCE_FORM"
+    }
+  ],
+  "named_blank_review": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 400,
+      "english": "ANVIL",
+      "reason": "campaign_hq.gdc #11 is an operation codename in the same list as SPEAR/HAMMER and adjacent to Operation %s reporting templates. Preserve exact fictional operation name, not an assertion that it is never displayed.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_hq.gdc",
+          "11",
+          "String",
+          3186
+        ]
+      ],
+      "official_zh": "铁砧"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 909,
+      "english": "Grad",
+      "reason": "Exact named equipment Grad in grad_cookoff #49 and aar_story #33. Preserve named model designation, not literal weather phenomenon.",
+      "script_refs": [
+        [
+          "res://scripts/fx/grad_cookoff.gdc",
+          "49",
+          "String",
+          148626
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "33",
+          "String",
+          276515
+        ]
+      ],
+      "official_zh": "冰雹"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 943,
+      "english": "HAMMER",
+      "reason": "campaign_hq #9 and front_plan #2 operation/plan designation; veterancy #530 also a nickname next to WARDEN/HAWKEYE. Shared flat key, preserve codename/nickname across contexts.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_hq.gdc",
+          "9",
+          "String",
+          3702
+        ],
+        [
+          "res://scripts/ai/front_plan.gdc",
+          "2",
+          "String",
+          17620
+        ],
+        [
+          "res://scripts/units/veterancy.gdc",
+          "530",
+          "String",
+          380274
+        ]
+      ],
+      "official_zh": "铁锤"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 957,
+      "english": "HARROW",
+      "reason": "campaign_hq.gdc #17 is a fictional operation codename in the same list. Keep exact codename rather than translate as an agricultural implement.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_hq.gdc",
+          "17",
+          "String",
+          3378
+        ]
+      ],
+      "official_zh": "铁耙"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 987,
+      "english": "Hind",
+      "reason": "aar_story.gdc #35, named helicopter reporting designation. Preserve proper designation, not literal animal name.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "35",
+          "String",
+          276599
+        ]
+      ],
+      "official_zh": "雌鹿"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1131,
+      "english": "KATYUSHA",
+      "reason": "Exact equipment title in command #111, wiki_words #595 beside BM13 and katyusha asset, vehicle #26. Preserve established proper designation, not a generic equipment term.",
+      "script_refs": [
+        [
+          "res://scripts/ui/command.gdc",
+          "111",
+          "String",
+          291346
+        ],
+        [
+          "res://scripts/ui/wiki/wiki_words.gdc",
+          "595",
+          "String",
+          355937
+        ],
+        [
+          "res://scripts/vehicles/vehicle.gdc",
+          "26",
+          "String",
+          390595
+        ]
+      ],
+      "official_zh": "喀秋莎"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1569,
+      "english": "RAVEN",
+      "reason": "campaign_hq #15 operation codename; veterancy #417 nickname between SMOKE and THE OLD MAN; fpv_pilot #68 callsign between MAGPIE and SWIFT. Shared flat key, preserve original designation.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_hq.gdc",
+          "15",
+          "String",
+          3314
+        ],
+        [
+          "res://scripts/units/veterancy.gdc",
+          "417",
+          "String",
+          379894
+        ],
+        [
+          "res://scripts/weapons/fpv_pilot.gdc",
+          "68",
+          "String",
+          394139
+        ]
+      ],
+      "official_zh": "渡鸦"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1678,
+      "english": "Scud",
+      "reason": "aar_story.gdc #38 named reporting designation, preserve original name.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "38",
+          "String",
+          276731
+        ]
+      ],
+      "official_zh": "飞毛腿"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1756,
+      "english": "SPEAR",
+      "reason": "campaign_hq.gdc #10 is a fictional operation codename near the breakthrough/pincer mode identifiers and Operation %s templates. Keep source codename.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_hq.gdc",
+          "10",
+          "String",
+          3150
+        ]
+      ],
+      "official_zh": "长矛"
+    }
+  ],
+  "note": "Unchanged source text is not automatically a translation. Twelve base labels/grades proposed for localization; other 26 retained for code/unit/compact role label. Proposals and reason refinements do not alter original base or V02."
+}
