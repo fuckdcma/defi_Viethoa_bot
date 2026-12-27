@@ -285,11 +285,13 @@
       "vi": "{cmp_train}=HUẤN LUYỆN",
       "zh": "列车",
       "prefix": "{cmp_train}=",
-      "proposed_value": "HUẤN LUYỆN",
+      "proposed_value": "ĐOÀN TÀU",
       "source_rhs": "TRAIN",
       "old_marker_pass": false,
       "rhs_marker_pass": true,
-      "unchanged_name": false
+      "unchanged_name": false,
+      "current_canonical_prefixed_value": "{cmp_train}=ĐOÀN TÀU",
+      "semantic_reason": "Exact official Chinese reference means railway train (列车), also used by {rail}=TRAIN. Do not confuse noun with training action. V01 frozen original retained for audit."
     },
     {
       "key": "{DIR}=FRONT",
