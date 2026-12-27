@@ -1,0 +1,277 @@
+{
+  "build": "27690032",
+  "scope": "Exact game campaign railway terminology and after-action text; review-only, frozen V02 unchanged.",
+  "new_base_proposals": [
+    {
+      "english": "AT THE RAILHEAD",
+      "base_vi": "Tại đầu mối đường sắt",
+      "proposed_vi": "Tại ga tiếp vận",
+      "reason": "campaign_top_bar #181. Current canonical RAILHEAD=GA TIẾP VẬN and campaign guide uses ga tiếp vận. Align same game node.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "181",
+          "type": "String",
+          "line": 288442
+        }
+      ],
+      "official_zh": "在铁路终点站",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AT THEIR RAILHEAD",
+      "base_vi": "Tại đầu mối đường sắt địch",
+      "proposed_vi": "Tại ga tiếp vận địch",
+      "reason": "campaign_prisoners_panel #142. Match canonical RAILHEAD and prisoner transport context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "142",
+          "type": "String",
+          "line": 286313
+        }
+      ],
+      "official_zh": "在敌方铁路终点站",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO TRAIN UNTIL THE RAILHEAD IS OURS",
+      "base_vi": "Phải chiếm đầu mối đường sắt mới có tàu",
+      "proposed_vi": "Chưa kiểm soát ga tiếp vận thì chưa có tàu",
+      "reason": "campaign_supply_card #187 and campaign_top_bar #170. Train availability is conditional on ownership; align canonical ga tiếp vận.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "187",
+          "type": "String",
+          "line": 287854
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "170",
+          "type": "String",
+          "line": 288398
+        }
+      ],
+      "official_zh": "铁路终点站归我方之前不会有列车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON THE TRUCKS TO THE RAILHEAD",
+      "base_vi": "Trên xe đến đầu mối đường sắt",
+      "proposed_vi": "Đang trên xe tải đến ga tiếp vận",
+      "reason": "campaign_prisoners_panel #136. In transit by truck, not simply generic vehicle or train.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 286289
+        }
+      ],
+      "official_zh": "正用卡车运往铁路终点站",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "OUR RAILHEAD FALLS",
+      "base_vi": "Đầu mối đường sắt ta thất thủ",
+      "proposed_vi": "Ga tiếp vận ta thất thủ",
+      "reason": "front_line_bar #79 same campaign objective, align RAILHEAD.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 306297
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE RAILHEAD",
+      "base_vi": "Đầu mối đường sắt",
+      "proposed_vi": "Ga tiếp vận",
+      "reason": "campaign_supply_card #133 rail supply node, consistent with canonical RAILHEAD and handbook.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "133",
+          "type": "String",
+          "line": 287682
+        }
+      ],
+      "official_zh": "铁路终点站",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEIR RAILHEAD FALLS",
+      "base_vi": "Đầu mối đường sắt địch thất thủ",
+      "proposed_vi": "Ga tiếp vận địch thất thủ",
+      "reason": "front_line_bar #118 same campaign node, align glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 306109
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TO THE RAILHEAD",
+      "base_vi": "Đến đầu mối đường sắt",
+      "proposed_vi": "Đến ga tiếp vận",
+      "reason": "campaign_prisoners #83, prisoner panel #5 and campaign_top_bar #82. Align canonical railhead term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 169977
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 286533
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 288690
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TO THE RAILHEAD IN ",
+      "base_vi": "Đến đầu mối đường sắt sau ",
+      "proposed_vi": "Đến ga tiếp vận sau ",
+      "reason": "campaign_prisoners_panel #135 timer prefix; align existing TO THE RAILHEAD IN %s. Preserve trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "135",
+          "type": "String",
+          "line": 286285
+        }
+      ],
+      "official_zh": "送往铁路终点站，剩余 ",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": " My army had stood idle, so it goes now.",
+      "base_vi": " Quân tôi đã chờ quá lâu, giờ phải tiến lên.",
+      "proposed_vi": " Lực lượng của tôi đã đứng yên, giờ sẽ tiến lên.",
+      "reason": "aar_general statement. Source does not specify excessive waiting; preserve causal relation and edge space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "164",
+          "type": "String",
+          "line": 209839
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "164",
+          "type": "String",
+          "line": 274231
+        }
+      ],
+      "official_zh": "我的部队一直按兵不动，所以现在出动。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "From here they had fewer men standing than we did, and never caught up.",
+      "base_vi": "Kể từ lúc này, số lính địch còn chiến đấu được ít hơn quân ta và không bao giờ bắt kịp.",
+      "proposed_vi": "Kể từ lúc này, số lính địch còn đứng được ít hơn quân ta và không bao giờ bắt kịp.",
+      "reason": "aar_story comparison of standing personnel rather than readiness; match downed/standing distinction in roster.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "342",
+          "type": "String",
+          "line": 276567
+        }
+      ],
+      "official_zh": "从这一刻起，敌方尚能作战的人数一直少于我方，此后再也没能追平。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "From here we had fewer men standing than they did, and never caught up.",
+      "base_vi": "Kể từ lúc này, số lính ta còn chiến đấu được ít hơn địch và không bao giờ bắt kịp.",
+      "proposed_vi": "Kể từ lúc này, số lính ta còn đứng được ít hơn địch và không bao giờ bắt kịp.",
+      "reason": "aar_story mirrored comparison; same standing vs downed distinction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "343",
+          "type": "String",
+          "line": 276571
+        }
+      ],
+      "official_zh": "从这一刻起，我方尚能作战的人数一直少于敌方，此后再也没能追平。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No general's mind to read here: what each side did, read off the battle -- where it pushed, where it fell back.",
+      "base_vi": "Không có ghi chép của chỉ huy. Có thể xem diễn biến trận đấu để biết từng phe đã tiến công và rút lui ở đâu.",
+      "proposed_vi": "Không xem được suy nghĩ của chỉ huy ở đây: chỉ có thể dựa vào diễn biến trận đấu để biết mỗi phe đã làm gì -- tiến quân ở đâu, rút lui ở đâu.",
+      "reason": "after_action report explains absent AI mind information and data inferred from battle, not missing handwritten notes.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 277301
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Nothing I can win yet, so I am building up.",
+      "base_vi": "Chưa có mục tiêu nào tôi đủ sức chiếm. Tôi sẽ củng cố lực lượng.",
+      "proposed_vi": "Chưa có trận nào tôi đủ khả năng thắng, nên tôi đang củng cố lực lượng.",
+      "reason": "aar_general statement, official 没有能打赢的仗. Not necessarily capturing a specific objective.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 209815
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "157",
+          "type": "String",
+          "line": 274199
+        }
+      ],
+      "official_zh": "眼下还没有能打赢的仗，所以我先积蓄兵力。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Two men of a section go ahead to stake a new base.",
+      "base_vi": "Hai lính trong tổ đi trước đánh dấu vị trí căn cứ mới.",
+      "proposed_vi": "Hai lính thuộc một phân đội đi trước đánh dấu vị trí căn cứ mới.",
+      "reason": "aar_general game narrative, match section=phân đội, not tổ.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "249",
+          "type": "String",
+          "line": 274583
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
