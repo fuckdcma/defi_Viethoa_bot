@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 682,
+  "proposed_count": 685,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -14106,6 +14106,78 @@
       "chinese_reference": "升为",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
       "previous_proposal_vi": "Được thăng quân hàm lên"
+    },
+    {
+      "english": "JR SGT",
+      "base_vi": "Trung sĩ",
+      "proposed_vi": "Hạ sĩ",
+      "reason": "Exact official Chinese 下士 and adjacent compact badge JSGT = HS; preserve distinction from SGT and SR SGT.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/squad_pips.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 337285
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 378978
+        }
+      ],
+      "chinese_reference": "下士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "VETERAN",
+      "base_vi": "Dày dạn",
+      "proposed_vi": "Kỳ cựu",
+      "reason": "Exact veterancy ladder and VET badge K.CỰU; distinguish HARDENED = Dày dạn.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/squad_pips.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 337265
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 379198
+        }
+      ],
+      "chinese_reference": "老兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CHIEF",
+      "base_vi": "Trưởng nhóm",
+      "proposed_vi": "Thủ lĩnh",
+      "reason": "Exact named rebels/veterancy grade and compact CHF badge TL; also natural as squad address, not an invented rank.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 28247
+        },
+        {
+          "script": "res://scripts/ui/squad_pips.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 337277
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 379242
+        }
+      ],
+      "chinese_reference": "头儿",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -16252,6 +16324,292 @@
         }
       ],
       "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "mine",
+      "current_vi": "mìn",
+      "reason": "Unit roster/marks ownership fields versus mine item/designation in other scripts. Flat exact key has potentially different senses; no proof that ownership field itself is displayed.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_lines.gdc",
+          "constant": "125",
+          "type": "String",
+          "line": 3828
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "313",
+          "type": "String",
+          "line": 6544
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_thrust.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 9632
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_works.gdc",
+          "constant": "306",
+          "type": "String",
+          "line": 10660
+        },
+        {
+          "script": "res://scripts/ai/commander.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 11272
+        },
+        {
+          "script": "res://scripts/ai/front_botfor.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 15922
+        },
+        {
+          "script": "res://scripts/core/net_floor_view.gdc",
+          "constant": "70",
+          "type": "String",
+          "line": 67391
+        },
+        {
+          "script": "res://scripts/core/net_hunt.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 77227
+        },
+        {
+          "script": "res://scripts/core/net_ordered_test.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 82707
+        },
+        {
+          "script": "res://scripts/core/net_royale.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 86496
+        },
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 98284
+        },
+        {
+          "script": "res://scripts/logistics/gambit_drop.gdc",
+          "constant": "116",
+          "type": "String",
+          "line": 189191
+        },
+        {
+          "script": "res://scripts/logistics/gambit_grab.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 192329
+        },
+        {
+          "script": "res://scripts/logistics/gambit_long_way.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 196617
+        },
+        {
+          "script": "res://scripts/logistics/gambit_missing.gdc",
+          "constant": "70",
+          "type": "String",
+          "line": 198119
+        },
+        {
+          "script": "res://scripts/logistics/gambit_race.gdc",
+          "constant": "131",
+          "type": "String",
+          "line": 202471
+        },
+        {
+          "script": "res://scripts/logistics/gambit_rear.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 203469
+        },
+        {
+          "script": "res://scripts/logistics/gambit_tent.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 207805
+        },
+        {
+          "script": "res://scripts/logistics/rebel_works.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 220174
+        },
+        {
+          "script": "res://scripts/logistics/rts_economy.gdc",
+          "constant": "139",
+          "type": "String",
+          "line": 225831
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "106",
+          "type": "String",
+          "line": 226535
+        },
+        {
+          "script": "res://scripts/mission/mission_works.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 244617
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_front.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 283200
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "892",
+          "type": "String",
+          "line": 294598
+        },
+        {
+          "script": "res://scripts/ui/man_pick.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 318667
+        },
+        {
+          "script": "res://scripts/ui/mark_crowd.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 319355
+        },
+        {
+          "script": "res://scripts/ui/one_world_front.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 322897
+        },
+        {
+          "script": "res://scripts/ui/post_units.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 326478
+        },
+        {
+          "script": "res://scripts/ui/unit_marks.gdc",
+          "constant": "106",
+          "type": "String",
+          "line": 351549
+        },
+        {
+          "script": "res://scripts/ui/unit_roster.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 351907
+        },
+        {
+          "script": "res://scripts/world/trench.gdc",
+          "constant": "212",
+          "type": "String",
+          "line": 435444
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
+    },
+    {
+      "key": "level",
+      "current_vi": "ngang bằng",
+      "reason": "Vehicle card and floor/grade/league states share key; ngang bằng is plausible for league level result but not generic floor or rank. No display binding for all contexts.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1877",
+          "type": "String",
+          "line": 41681
+        },
+        {
+          "script": "res://scripts/core/lost_card.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 52431
+        },
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "227",
+          "type": "String",
+          "line": 167037
+        },
+        {
+          "script": "res://scripts/logistics/exp_general.gdc",
+          "constant": "102",
+          "type": "String",
+          "line": 175561
+        },
+        {
+          "script": "res://scripts/modes/general_learn.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 264344
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 287048
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 288812
+        },
+        {
+          "script": "res://scripts/ui/coach_screen.gdc",
+          "constant": "81",
+          "type": "StringName",
+          "line": 290972
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "232",
+          "type": "String",
+          "line": 301736
+        },
+        {
+          "script": "res://scripts/ui/general_league_pane.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 307423
+        },
+        {
+          "script": "res://scripts/ui/hull_card.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 312213
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "207",
+          "type": "String",
+          "line": 312861
+        },
+        {
+          "script": "res://scripts/world/house_deal.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 418206
+        },
+        {
+          "script": "res://scripts/world/parliament_stage.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 427108
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
     }
   ],
   "superseded_proposals": [
@@ -16319,10 +16677,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 571,
-    "new": 0,
-    "existing_revised": 5,
-    "superseded": 1,
+    "seq": 576,
+    "new": 3,
     "V02_frozen": true
   }
 }
