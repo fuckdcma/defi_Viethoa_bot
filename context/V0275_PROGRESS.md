@@ -370,3 +370,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 Lô 181 (27/12, 09:17 VN): thêm 10 giá trị có đối chiếu nguồn, hiệu đính 32 nhãn/câu (quầng sáng, xe đa dụng, ghi/phát lại, phòng chờ, lượng từ, nhật ký máy khách). Đồng bộ 16+ giá trị catalog exact. Rà các dấu hiệu biến thể chuẩn hóa/lexical và giữ mục còn đa nghĩa. QA cấu trúc và đối số của mục thay đổi đạt; chưa kiểm trực tiếp trong game. Chi tiết context/batches/V0275_181.json.
 
 Lô 182: sửa 19 mục quân hàm, quân y/tải thương và tên cài đặt đồ họa, đồng nhất cụm đầy đủ với mảnh ghép. Chi tiết context/batches/V0275_182.json; QA tĩnh từng mục, chưa thử game.
+
+Lô 185: rút gọn ĐÃ THĂNG HÀM và QUẦNG SÁNG theo phép đo chữ Inter 18 px; chưa xác minh kích thước nút trong game. Chi tiết context/batches/V0275_185.json.

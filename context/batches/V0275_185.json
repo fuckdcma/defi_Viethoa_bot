@@ -1,0 +1,32 @@
+{
+  "batch": 185,
+  "base": "599a3b8a3509293066d44f27b354fee31b527eb2",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 2,
+  "notes": "Kiểm width Inter 18 px mới, giảm hai nhãn dài mà không thay nghĩa. Đo độc lập, chưa xác định font/theme game.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4015,
+      "key": "PROMOTED",
+      "before": "ĐÃ THĂNG QUÂN HÀM",
+      "after": "ĐÃ THĂNG HÀM",
+      "reason": "AAR nhãn đã thăng quân hàm, rút gọn không mất trạng thái. Inter 18 px: 200,12 -> 142,27 px; ratio với EN 101,77 px từ 1,97 xuống 1,40. Không phải in-game fit test."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 441,
+      "key": "BLOOM",
+      "before": "HIỆU ỨNG QUẦNG SÁNG",
+      "after": "QUẦNG SÁNG",
+      "reason": "Nhãn đồ họa rút gọn; Inter 18 px: 215,14 -> 122,27 px, EN 65,23 px. Tooltip vẫn hiệu ứng quầng sáng; không phải fit test."
+    }
+  ]
+}
