@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 670,
+  "proposed_count": 671,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13889,6 +13889,22 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "turns it off",
+      "base_vi": "Tắt nó đi",
+      "proposed_vi": "Tắt hướng dẫn",
+      "reason": "Exact ESC action in tutorial overlay, replace unclear pronoun.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 342511
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15734,8 +15750,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 545,
-    "new": 0,
+    "seq": 546,
+    "new": 1,
     "V02_frozen": true
   }
 }
