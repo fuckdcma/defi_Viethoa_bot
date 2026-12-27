@@ -1,0 +1,199 @@
+{
+  "build": "27690032",
+  "new_canonical_fragments": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 547,
+      "english": " STORE",
+      "old_vi": "",
+      "new_vi": " - CỬA HÀNG",
+      "reason": "mall_gen #94–98, paired NORTH/SOUTH and COURT/STORE generated location descriptors; punctuation preserves prefix-first fragment assembly while readable in Vietnamese. A full natural word-order alias is separately proposed.",
+      "script_refs": [
+        [
+          "res://scripts/world/mall_gen.gdc",
+          "98",
+          "String",
+          421684
+        ]
+      ],
+      "runtime": "NEEDS_GENERATED_LOCATION_RENDER_CHECK"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 548,
+      "english": " store",
+      "old_vi": "",
+      "new_vi": " - cửa hàng",
+      "reason": "mall_gen #103–106, store mall-front/service/loading descriptors, lower-case location suffix. Use a separator to preserve direction/name prefix; natural joined phrase candidate separate.",
+      "script_refs": [
+        [
+          "res://scripts/world/mall_gen.gdc",
+          "106",
+          "String",
+          421432
+        ]
+      ],
+      "runtime": "NEEDS_GENERATED_LOCATION_RENDER_CHECK"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1584,
+      "english": "'s court front",
+      "old_vi": "",
+      "new_vi": ": mặt tiền giáp sân",
+      "reason": "mall_gen #111–113 a shop, service-bay, court-front location fragment; preserve relation via label separator.",
+      "script_refs": [
+        [
+          "res://scripts/world/mall_gen.gdc",
+          "113",
+          "String",
+          421448
+        ]
+      ],
+      "runtime": "NEEDS_GENERATED_LOCATION_RENDER_CHECK"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1586,
+      "english": "'s front",
+      "old_vi": "",
+      "new_vi": ": mặt tiền",
+      "reason": "mall_gen #91–93, FOOD COURT/CINEMA name followed by English possessive-front fragment. Colon links named place to its front without requiring an added leading space.",
+      "script_refs": [
+        [
+          "res://scripts/world/mall_gen.gdc",
+          "93",
+          "String",
+          421664
+        ]
+      ],
+      "runtime": "NEEDS_GENERATED_LOCATION_RENDER_CHECK"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1589,
+      "english": "'s service bay",
+      "old_vi": "",
+      "new_vi": ": khu hậu cần",
+      "reason": "mall_gen #111–113 a shop and service-bay location fragment; preserve named-place relation through colon.",
+      "script_refs": [
+        [
+          "res://scripts/world/mall_gen.gdc",
+          "112",
+          "String",
+          421444
+        ]
+      ],
+      "runtime": "NEEDS_GENERATED_LOCATION_RENDER_CHECK"
+    }
+  ],
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 354,
+      "english": " COURT",
+      "old_vi": " SÂN",
+      "new_vi": " - SÂN",
+      "reason": "Exact mall_gen #96 paired with NORTH/SOUTH and store suffix; punctuation ensures readable prefix-first label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": "172",
+          "type": "String",
+          "line": 420096
+        },
+        {
+          "script": "res://scripts/world/mall_gen.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 421676
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 355,
+      "english": " court",
+      "old_vi": " sân",
+      "new_vi": " - sân",
+      "reason": "Exact mall_gen #97 lower-case suffix, same composition pattern.",
+      "script_refs": [
+        {
+          "script": "res://scripts/world/mall_gen.gdc",
+          "constant": "97",
+          "type": "String",
+          "line": 421680
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8448,
+      "english": "the centre court",
+      "old_vi": "sân giữa",
+      "new_vi": "sân trung tâm",
+      "reason": "Exact mall_gen #88 lowercase location name, match CENTRE COURT = SÂN TRUNG TÂM.",
+      "script_refs": [
+        {
+          "script": "res://scripts/world/mall_gen.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 421652
+        }
+      ]
+    }
+  ],
+  "optional_full_name_candidates": [
+    {
+      "key": "NORTH COURT",
+      "value": "SÂN PHÍA BẮC",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "north court",
+      "value": "sân phía bắc",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "NORTH STORE",
+      "value": "CỬA HÀNG PHÍA BẮC",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "north store",
+      "value": "cửa hàng phía bắc",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "SOUTH COURT",
+      "value": "SÂN PHÍA NAM",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "south court",
+      "value": "sân phía nam",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "SOUTH STORE",
+      "value": "CỬA HÀNG PHÍA NAM",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    },
+    {
+      "key": "south store",
+      "value": "cửa hàng phía nam",
+      "status": "INFERRED_COMPOSITION_CANDIDATE_NOT_OBSERVED",
+      "source_evidence": "mall_gen.gdc #94–98/NORTH,SOUTH, COURT,court, STORE; #106 store; actual concatenation/rendering not available. Full-name sidecar only, no canonical count."
+    }
+  ],
+  "source_evidence": "Exact user extracted mall_gen String constants in one location-generation neighborhood. Fragment translation uses separator to preserve source prefix ordering; full name proposals are conditional, actual join not proven. No source asset or loader edits.",
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
