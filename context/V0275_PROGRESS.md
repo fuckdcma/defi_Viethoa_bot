@@ -513,3 +513,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 247: lập ưu tiên 1.466 key novel .277 chưa khớp. 144 exact substring qua biên từ, gồm 95 suffix/cụm cuối câu có thể đối chiếu ngay; 4 exact .261 (3 trùng substring, 1 riêng), 846 formatted, 475 context. Đây là tín hiệu rà, không phải quyết định không hiển thị. Không đổi số dịch.
 
 - 248: xử lý 145 exact .277 render fragments: 95 source suffix, 49 source substring, 1 older .261 cross-reference + parallel user status. 0 lỗi định dạng/số, tất cả có anchor user-source. Tổng 1.638 .277 candidates, 1.321 novel chưa đối chiếu +7 aligned pending +8 preserve. Không cộng primary, chưa runtime.
+
+- 249: 13 sửa primary theo exact POT interrogation + current .277 compass variants. FROM THE TOP → NÓI LẠI TỪ ĐẦU; where you took me → chỗ tôi bị bắt; hướng địa lý không phải tên phe.

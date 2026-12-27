@@ -1,0 +1,128 @@
+{
+  "batch": 249,
+  "base": "cb9d6a71dbd6db0dda8079cc50547e4e228108f0",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 13,
+  "notes": "Exact current .277 generated interrogation strings and same-build POT references clarify compass substitutions and prisoner context. Preserve placeholder sequence and underlying source; no weapon technical additions.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 8
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2121,
+      "key": "FROM THE TOP.",
+      "before": "TỪ TRÊN XUỐNG.",
+      "after": "NÓI LẠI TỪ ĐẦU.",
+      "reason": "Exact POT interrogation.gd:256 beside repeat-question prompts; idiom refers to restarting answer, not physical top."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 722,
+      "key": "AGAIN.",
+      "before": "LẠI NỮA.",
+      "after": "NÓI LẠI.",
+      "reason": "Exact POT interrogation.gd:255; terse repeat-answer command, not generic recurrence."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 298,
+      "key": "%d METRES TO THE %s.",
+      "before": "%d MÉT ĐẾN %s.",
+      "after": "%d MÉT VỀ PHÍA %s.",
+      "reason": "Exact interrogation.gd:925 and eight .277 current compass variants; %s is direction, not destination object."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 402,
+      "key": "%s ALONG THE LINE THERE. %d METRES %s.",
+      "before": "%s DỌC TUYẾN ĐÓ. %d MÉT %s.",
+      "after": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact .277 generated compass direction variants; source interrogation context."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 434,
+      "key": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+      "before": "%s QUANH NƠI BẠN ĐÃ ĐƯA TÔI TỚI. %d MÉT %s.",
+      "after": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact POT interrogation.gd:819; captured soldier refers to location of capture, not where interrogator transported him. Current .277 compass render."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 462,
+      "key": "%s, ABOUT %d METRES %s OF HERE.",
+      "before": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ %s.",
+      "after": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact .277 compass render variants; natural geographical direction wording."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 466,
+      "key": "%s. %d METRES %s OF HERE.",
+      "before": "%s. CÁCH ĐÂY %d MÉT VỀ %s.",
+      "after": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact .277 compass render variants; natural geographic direction wording."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 805,
+      "key": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+      "before": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ %s. ĐỪNG XUỐNG ĐÓ.",
+      "after": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ.",
+      "reason": "Exact POT interrogation.gd:1022 compass substitution, generic fictional warning."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 865,
+      "key": "ABOUT %d METRES %s OF HERE.",
+      "before": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ %s.",
+      "after": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact .277 compass render variants, direction not destination."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2108,
+      "key": "MY SECTION. %s, %d METRES %s.",
+      "before": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT %s.",
+      "after": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact interrogation.gd:816 and all eight current compass aliases."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2154,
+      "key": "NO BASE. THE REST ARE %s.",
+      "before": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI LÀ %s.",
+      "after": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s.",
+      "reason": "POT interrogation.gd:937 plus exact .277 direction variants; ARE indicates position, not identity."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3302,
+      "key": "THERE'S A HOLE %d METRES %s OF HERE.",
+      "before": "CÓ MỘT CÁI HỐ CÁCH %d MÉT VỀ PHÍA %s.",
+      "after": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s.",
+      "reason": "Exact source of here; current generated directional keys verify meaning."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3318,
+      "key": "THEY'RE MASSING %s OF YOUR BASE.",
+      "before": "CHÚNG ĐANG TẬP TRUNG QUÂN VỀ PHÍA %s CĂN CỨ CỦA BẠN.",
+      "after": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN.",
+      "reason": "Exact interrogation.gd:971 and current .277 compass variants; north of base is location, not movement toward named base."
+    }
+  ]
+}
