@@ -1,0 +1,72 @@
+{
+  "batch": 184,
+  "base": "645310e790a75050af41b07de4c6405a2840cce3",
+  "type": "joined_sync",
+  "new_primary": 0,
+  "revised_primary": 0,
+  "updated_joined": 3,
+  "updated_catalog": 3,
+  "rows": [
+    {
+      "key": "a saved matchup: every side's army under one name. ←→ walks the list, ENTER loads it over both columns, DELETE throws it away. Presets live on this machine only -- nothing headless can read one, so a value you want a benchmark to see belongs in the source.",
+      "before": "trận đối đầu đã lưu: lực lượng của mọi phe được lưu dưới một tên. Dùng ←→ để duyệt danh sách, nhấn ENTER để tải sang cả hai cột, DELETE để xóa. Các cấu hình sẵn chỉ lưu trên máy này -- chế độ không giao diện không đọc được chúng, vì vậy giá trị cần phép thử hiệu năng sử dụng phải được ghi trong tệp nguồn.",
+      "after": "trận đối đầu đã lưu: lực lượng của mọi phe được lưu dưới một tên. Dùng ←→ để duyệt danh sách, nhấn ENTER để tải vào cả hai cột, DELETE để xóa. Các cấu hình sẵn chỉ lưu trên máy này -- chế độ không giao diện không đọc được chúng, vì vậy giá trị cần phép thử hiệu năng sử dụng phải được ghi trong tệp nguồn.",
+      "segments": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 840
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1409
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1958
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3479
+        }
+      ]
+    },
+    {
+      "key": "no SSAO, no bloom, no grade, a million pixels upscaled, kit and IK dropped early. At battle zoom a man is a few pixels and almost none of that is visible on him.",
+      "before": "không SSAO, không hào quang, không chỉnh màu, một triệu điểm ảnh được nâng độ phân giải, trang bị và động học nghịch được cắt giảm từ sớm. Ở độ thu phóng trong trận, binh sĩ chỉ có vài điểm ảnh và hầu như không thấy được những chi tiết đó trên người lính.",
+      "after": "không SSAO, tắt quầng sáng, không chỉnh màu, một triệu điểm ảnh được nâng độ phân giải, trang bị và động học nghịch được cắt giảm từ sớm. Ở độ thu phóng trong trận, binh sĩ chỉ có vài điểm ảnh và hầu như không thấy được những chi tiết đó trên người lính.",
+      "segments": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2191
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1883
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2409
+        }
+      ]
+    },
+    {
+      "key": "1.44 M pixels upscaled with FSR (native on a small window), bloom back, 4096 shadows. This is the one a hundred a side is meant to run at, and here it does.",
+      "before": "1,44 triệu điểm ảnh được nâng độ phân giải bằng FSR (độ phân giải gốc khi cửa sổ có kích thước nhỏ), bật lại hiệu ứng chói sáng, bóng đổ 4096. Đây là mức được thiết kế cho một trăm quân mỗi phe, và ở đây vẫn chạy được.",
+      "after": "1,44 triệu điểm ảnh được nâng độ phân giải bằng FSR (độ phân giải gốc khi cửa sổ có kích thước nhỏ), bật lại hiệu ứng quầng sáng, bóng đổ 4096. Đây là mức được thiết kế cho một trăm quân mỗi phe, và ở đây vẫn chạy được.",
+      "segments": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 546
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3597
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1760
+        }
+      ]
+    }
+  ]
+}

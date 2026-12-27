@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp của anh. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10079 trùng chính, 0 khác giá trị; tổng hợp 26487 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
+  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10.079 trùng chính, 0 khác giá trị; 26.551 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -7,8 +7,8 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "57b331623a9cf26ea74815266530b63a0f712e40",
-    "note": "Audit 159: 12.041 khác nguồn, 368 giữ, 27 chờ. Bổ sung QA các nhãn minh họa official site, không tăng số catalog."
+    "project_main": "645310e790a75050af41b07de4c6405a2840cce3",
+    "note": "Đồng bộ lô 181–182 và QA ghép 184, không đổi số lượng khóa catalog: 12.042 khác nguồn, 367 giữ, 27 chờ."
   },
   "coverage": {
     "radio_supplement": 479,
@@ -33,22 +33,22 @@
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 283488
+      "characters": 283532
     },
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3288,
-      "characters": 283932
+      "characters": 283983
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 283612
+      "characters": 283646
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 282619
+      "characters": 282617
     },
     {
       "path": "context/display_catalog/part_05.json",
@@ -71,7 +71,7 @@
     "numeric_note": "59 cờ nguồn chính, 19 dòng variant, 5 joined và 12 ngày tháng (cờ cũ); đã xử lý 1 SECOND SQUAD dùng HAI thay số 2. Chưa runtime.",
     "primary_overlap": 10079,
     "primary_catalog_value_conflicts": 0,
-    "combined_unique_nonblank_candidates": 26487
+    "combined_unique_nonblank_candidates": 26551
   },
   "unresolved": [
     {
