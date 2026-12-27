@@ -386,3 +386,5 @@ Lô 191: hiệu đính 8 nhãn Map Generator, căn cứ nguồn và ảnh/ghi ch
 Lô 192: điền 14 nhãn/cụm nguồn-only có đối chiếu, sửa LEAVE THE GAME tại màn hình kết quả = THOÁT TRẬN. Bản dịch đúng nghĩa từ nguồn ngắn, chưa xác minh callsite runtime. Chi tiết context/batches/V0275_192.json.
 
 Lô 193: thêm 12 quyết định dạng nguồn có bằng chứng (tên bản đồ, mẫu mã/định dạng, tên riêng/loanword), 10 điểm kiểm runtime Map Generator/kết quả trận; tách 2 ứng viên nhãn từ ảnh v0.1.277 và 1 ứng viên context FACING tại context/V0277_SCREENSHOT_LABEL_CANDIDATES.json. Không ghép vào 14 JSON hoặc catalog .275. Công cụ QA độc lập kiểm riêng file này, 17/17 ca kiểm tổng hợp đạt. Chưa thử trong game.
+
+Lô 194: thêm 18 nhãn/cụm nguồn-only theo nghĩa cụ thể của vật thể, UI và quân y, kèm refs/ghi rõ chưa xác nhận callsite. Chi tiết context/batches/V0275_194.json.
