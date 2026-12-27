@@ -1,0 +1,39 @@
+{
+  "build": "27690032",
+  "scope": "Campaign prisoner and logistics labels; review-only, release preserved.",
+  "new_base_proposals": [
+    {
+      "english": "TAKEN BACK BY THEM",
+      "base_vi": "Địch đã chiếm lại",
+      "proposed_vi": "Bị địch bắt lại",
+      "reason": "Prisoner map #74 follows %d OF OURS; captured personnel, not territory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 284071
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A TRAIN",
+      "base_vi": "Một chuyến tàu",
+      "proposed_vi": "Mỗi chuyến tàu",
+      "reason": "Campaign plate logistics quantities, official 每班列车 expresses per train rather than one train.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "110",
+          "type": "String",
+          "line": 285911
+        }
+      ],
+      "official_zh": "每班列车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}

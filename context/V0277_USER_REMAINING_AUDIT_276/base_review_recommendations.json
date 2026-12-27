@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 520,
+  "proposed_count": 522,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -10348,6 +10348,38 @@
       ],
       "official_zh": "x1 是游戏本来的速度。对大量士兵调高会降低帧率，下方的【运行中】会显示降了多少。",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TAKEN BACK BY THEM",
+      "base_vi": "Địch đã chiếm lại",
+      "proposed_vi": "Bị địch bắt lại",
+      "reason": "Prisoner map #74 follows %d OF OURS; captured personnel, not territory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 284071
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A TRAIN",
+      "base_vi": "Một chuyến tàu",
+      "proposed_vi": "Mỗi chuyến tàu",
+      "reason": "Campaign plate logistics quantities, official 每班列车 expresses per train rather than one train.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "110",
+          "type": "String",
+          "line": 285911
+        }
+      ],
+      "official_zh": "每班列车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -11521,8 +11553,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 414,
-    "new": 5,
+    "seq": 417,
+    "new": 2,
     "V02_frozen": true
   }
 }
