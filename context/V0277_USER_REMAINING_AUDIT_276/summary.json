@@ -3905,5 +3905,60 @@
     "actual_audio_listened": false,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "russian_english_semantic_QA_511": {
+    "scope": "All 261 distinct Russian heard-metadata / supplied English caption pairs from 514 exact ID + line-ID matched East voice takes, independently read against existing Vietnamese English-based reference. Russian metadata may be automatic transcription and is not verified audio. Retain source conflicts, suspected artifacts, and independent Russian-specific alternative references; never overwrite global key or import to scratch.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "pairs_reviewed": 261,
+    "take_metadata_records_reviewed": 514,
+    "status_counts": {
+      "SEMANTIC_AGREEMENT_KEEP_CAPTION": 172,
+      "RUSSIAN_SPECIFIC_REFERENCE_ALTERNATIVE": 49,
+      "UNRESOLVED_SOURCE_MEANING": 8,
+      "NONVERBAL_CUE_KEEP_CAPTION": 8,
+      "LIKELY_ASR_ARTIFACT_KEEP_CAPTION": 19,
+      "SOURCE_CONFLICT_AUDIO_NEEDED": 5
+    },
+    "take_status_counts": {
+      "SEMANTIC_AGREEMENT_KEEP_CAPTION": 370,
+      "RUSSIAN_SPECIFIC_REFERENCE_ALTERNATIVE": 90,
+      "UNRESOLVED_SOURCE_MEANING": 16,
+      "NONVERBAL_CUE_KEEP_CAPTION": 9,
+      "LIKELY_ASR_ARTIFACT_KEEP_CAPTION": 23,
+      "SOURCE_CONFLICT_AUDIO_NEEDED": 6
+    },
+    "russian_specific_reference_alternatives": 49,
+    "unresolved_pairs": 13,
+    "new_unreviewed_pair_count": 0,
+    "actual_audio_listened": false,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "east_unmatched_semantic_QA_512": {
+    "scope": "187 East shout audio filenames without exact take-caption ID in separate radio source: 152 nonempty heard-metadata rows in 80 distinct Russian/generic-English pairs reviewed, 35 empty heard records inventoried without inventing transcript. Generic source may be dictionary exact, uppercase, or reference-only. No runtime lookup proof and no actual audio listening.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "unmatched_take_rows": 187,
+    "nonempty_heard_rows_reviewed": 152,
+    "distinct_pairs_reviewed": 80,
+    "unmatched_empty_rows": 35,
+    "status_counts": {
+      "RUSSIAN_SPECIFIC_REFERENCE_ALTERNATIVE": 27,
+      "SEMANTIC_AGREEMENT_GENERIC_REFERENCE": 44,
+      "LIKELY_ASR_ARTIFACT_KEEP_GENERIC": 7,
+      "SOURCE_CONFLICT_AUDIO_NEEDED": 2
+    },
+    "take_status_counts": {
+      "RUSSIAN_SPECIFIC_REFERENCE_ALTERNATIVE": 50,
+      "SEMANTIC_AGREEMENT_GENERIC_REFERENCE": 85,
+      "LIKELY_ASR_ARTIFACT_KEEP_GENERIC": 13,
+      "SOURCE_CONFLICT_AUDIO_NEEDED": 4
+    },
+    "generic_reference_coverage": {
+      "SCRATCH_UPPERCASE": 112,
+      "QA463_REFERENCE_ONLY": 75
+    },
+    "audio_listened": false,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
