@@ -1,0 +1,1218 @@
+{
+  "build": "27690032",
+  "decisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 125,
+      "english": " v ",
+      "source_ordinal": 170,
+      "status": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_seats.gdc",
+          "id": 26,
+          "line": 87020,
+          "total": 6,
+          "nearby": [
+            [
+              22,
+              "String",
+              "spawns"
+            ],
+            [
+              23,
+              "String",
+              "purses"
+            ],
+            [
+              24,
+              "String",
+              "THE SEATS: the joiner's report holds no layout"
+            ],
+            [
+              25,
+              "String",
+              "THE SEATS: the joiner's match is the host's layout (%s, %s; the joiner's %s)"
+            ],
+            [
+              28,
+              "String",
+              "THE SEATS: the joiner's map has the host's starts, one a side (%d)"
+            ],
+            [
+              30,
+              "String",
+              "team"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "id": 194,
+          "line": 277473,
+          "total": 6,
+          "nearby": [
+            [
+              190,
+              "String",
+              "mode"
+            ],
+            [
+              191,
+              "String",
+              "date"
+            ],
+            [
+              192,
+              "String",
+              "%d MIN %02d"
+            ],
+            [
+              195,
+              "String",
+              "   ·   "
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "id": 200,
+          "line": 311415,
+          "total": 6,
+          "nearby": [
+            [
+              196,
+              "String",
+              "▼"
+            ],
+            [
+              198,
+              "String",
+              "[color=%s]%d[/color]"
+            ],
+            [
+              199,
+              "String",
+              "[b]%s[/b] %s"
+            ],
+            [
+              202,
+              "String",
+              " [color=#c92]%d%%[/color]"
+            ],
+            [
+              203,
+              "String",
+              " [color=#666]deadlocked[/color]"
+            ],
+            [
+              204,
+              "String",
+              "   "
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/skirmish_note.gdc",
+          "id": 48,
+          "line": 335101,
+          "total": 6,
+          "nearby": [
+            [
+              44,
+              "String",
+              "%d FPS"
+            ],
+            [
+              45,
+              "String",
+              "%s · %s%s · m%s%s · %s · %s · %d fps, %.1f ms a frame · %s · camera %.0f,%.0f zoom %.0f"
+            ],
+            [
+              46,
+              "String",
+              " "
+            ],
+            [
+              47,
+              "String",
+              " · wave %d"
+            ],
+            [
+              49,
+              "String",
+              "head"
+            ],
+            [
+              50,
+              "String",
+              "where"
+            ],
+            [
+              51,
+              "String",
+              "map"
+            ],
+            [
+              52,
+              "String",
+              "size"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "Exact comparison separator in network seat/three-side game reports, after_action and hud score formatting; v is the versus delimiter rather than a prose word. Preserve delimiter for consistent records; may be visible in HUD."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 581,
+      "english": "A ",
+      "vi": "MỘT ",
+      "source_ordinal": 783,
+      "status": "TRANSLATED",
+      "refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "id": 482,
+          "line": 20178,
+          "total": 1,
+          "nearby": [
+            [
+              478,
+              "String",
+              "retired"
+            ],
+            [
+              480,
+              "String",
+              "A NEW BASE"
+            ],
+            [
+              481,
+              "String",
+              "facilities"
+            ],
+            [
+              483,
+              "String",
+              "rich"
+            ],
+            [
+              484,
+              "String",
+              "TANK"
+            ],
+            [
+              485,
+              "String",
+              "TANKS"
+            ],
+            [
+              486,
+              "String",
+              "CARRIER"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "interrogation.gdc #482 quantity/article prefix beside A NEW BASE, facilities and singular/plural unit names. Preserve capitalization and trailing space."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 582,
+      "english": "a ",
+      "vi": "một ",
+      "source_ordinal": 784,
+      "status": "TRANSLATED",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 272,
+          "line": 276263,
+          "total": 2,
+          "nearby": [
+            [
+              268,
+              "String",
+              "The end"
+            ],
+            [
+              269,
+              "String",
+              "Nobody won."
+            ],
+            [
+              270,
+              "String",
+              "Defeat"
+            ],
+            [
+              271,
+              "String",
+              "We lost."
+            ],
+            [
+              273,
+              "String",
+              "First man down"
+            ],
+            [
+              274,
+              "String",
+              "%s put down %s from %d m%s. The first man down."
+            ],
+            [
+              275,
+              "String",
+              "We put down %s%s. The first man down."
+            ],
+            [
+              276,
+              "String",
+              "%s was the first man down, hit from %d m%s."
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "id": 558,
+          "line": 380370,
+          "total": 2,
+          "nearby": [
+            [
+              556,
+              "String",
+              "an "
+            ],
+            [
+              557,
+              "String",
+              "AEIOU"
+            ],
+            [
+              559,
+              "String",
+              "Walked away from %s crash"
+            ],
+            [
+              560,
+              "String",
+              "Got out of a burning %s"
+            ],
+            [
+              562,
+              "String",
+              "PILOT DOWN  ·  %s  ·  %d OF 2 ALIVE"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "aar_story.gdc #272 and veterancy.gdc #558 indefinite article construction beside an/AEIOU and event narration. Vietnamese uses the same article for vowel/consonant."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 671,
+      "english": "an ",
+      "vi": "một ",
+      "source_ordinal": 921,
+      "status": "TRANSLATED",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 428,
+          "line": 276931,
+          "total": 2,
+          "nearby": [
+            [
+              424,
+              "String",
+              "one"
+            ],
+            [
+              425,
+              "String",
+              "fhlmnrsx"
+            ],
+            [
+              426,
+              "String",
+              "0"
+            ],
+            [
+              427,
+              "String",
+              "9"
+            ],
+            [
+              430,
+              "String",
+              "%d:%02d:%02d"
+            ],
+            [
+              432,
+              "String",
+              "%02d:%02d"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "id": 556,
+          "line": 380362,
+          "total": 2,
+          "nearby": [
+            [
+              552,
+              "String",
+              "vehicles"
+            ],
+            [
+              553,
+              "String",
+              "spawn_crewman"
+            ],
+            [
+              557,
+              "String",
+              "AEIOU"
+            ],
+            [
+              558,
+              "String",
+              "a "
+            ],
+            [
+              559,
+              "String",
+              "Walked away from %s crash"
+            ],
+            [
+              560,
+              "String",
+              "Got out of a burning %s"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "aar_story.gdc #428 and veterancy.gdc #556 indefinite article before names, paired with a and AEIOU. Preserve trailing space."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1192,
+      "english": "gun: shell_at %s, aim %s, reload %.1f, laid %.1f, sees %s, a friend in it %s, rounds %s",
+      "source_ordinal": 1671,
+      "status": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "id": 199,
+          "line": 258394,
+          "total": 1,
+          "nearby": [
+            [
+              195,
+              "String",
+              "_muzzle_point"
+            ],
+            [
+              196,
+              "String",
+              "the tank: laid again on a point its gun sees, %s"
+            ],
+            [
+              197,
+              "String",
+              "_forced_aim"
+            ],
+            [
+              198,
+              "String",
+              "_sees_point"
+            ],
+            [
+              200,
+              "String",
+              "-"
+            ],
+            [
+              201,
+              "String",
+              "_laid_t"
+            ],
+            [
+              202,
+              "String",
+              "?"
+            ],
+            [
+              203,
+              "String",
+              "the tank: seen %.0f s after it was put down, %.0f m from his trench"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "first_battle_acts.gdc #199 compact diagnostic field format adjacent _forced_aim, _sees_point, _laid_t; field labels and tokens preserved for diagnostic record, no evidence of ordinary UI."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1609,
+      "english": "off the top: %d launcher men down",
+      "vi": "xuống khỏi nóc: %d lính mang ống phóng đã xuống",
+      "source_ordinal": 2289,
+      "status": "TRANSLATED",
+      "refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 960,
+          "line": 294878,
+          "total": 1,
+          "nearby": [
+            [
+              956,
+              "String",
+              "mount_top"
+            ],
+            [
+              957,
+              "String",
+              "body"
+            ],
+            [
+              958,
+              "String",
+              "on top: %d launcher men onto the %s"
+            ],
+            [
+              959,
+              "String",
+              "get_off_top"
+            ],
+            [
+              961,
+              "String",
+              "map"
+            ],
+            [
+              962,
+              "String",
+              "some"
+            ],
+            [
+              963,
+              "String",
+              "n"
+            ],
+            [
+              964,
+              "String",
+              "firing"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "command.gdc #960 adjacent get_off_top #959 and on top #958. Down here means dismounted from the vehicle roof, not injured or killed."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2310,
+      "english": "the tank: PUT at %s for the check (--tutorialtankbehind), %.0f m from the house, %.0f m from %s where his AT team was always sent",
+      "source_ordinal": 3282,
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "id": 282,
+          "line": 258654,
+          "total": 1,
+          "nearby": [
+            [
+              278,
+              "String",
+              "--tutorialtankfrom="
+            ],
+            [
+              279,
+              "String",
+              ","
+            ],
+            [
+              280,
+              "String",
+              "--tutorialtankbehind="
+            ],
+            [
+              281,
+              "String",
+              "--tutorialtankbehind"
+            ],
+            [
+              283,
+              "String",
+              "fight_on"
+            ],
+            [
+              284,
+              "String",
+              "C07"
+            ],
+            [
+              285,
+              "String",
+              "a fresh squad (%d) after his was lost"
+            ],
+            [
+              286,
+              "String",
+              "his squad lost twice"
+            ]
+          ],
+          "exact": true
+        }
+      ],
+      "reason": "Exact first_battle_acts.gdc #282 includes --tutorialtankbehind test flag, neighboring #278–281 alternate test configuration. Preserve original test report."
+    }
+  ],
+  "pending_exact_ui": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 715,
+      "english": "ATGM: set up at (%.0f, %.1f, %.0f), %d team%s",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact game event format %d team%s; last %s is English plural suffix (neighbor s). Vietnamese does not pluralize the noun. Retain pending rather than create a malformed Vietnamese suffix or alter global s parser token.",
+      "script_refs": [
+        [
+          "res://scripts/ui/command.gdc",
+          "1008",
+          "String",
+          291006
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 896,
+      "english": "counterattack: %d sections from %s on %s, %.0f m out, %s, his eyes on its way in to %.0f m",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle.gdc",
+          "153",
+          "String",
+          256784
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1293,
+      "english": "into a rocket's reach of the tank (%.0f m from it)",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "254",
+          "String",
+          258586
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1817,
+      "english": "rocket by hand at (%.0f,%.0f), %.0f m",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/ui/command.gdc",
+          "989",
+          "String",
+          294986
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2115,
+      "english": "THE ",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact shared English article/name prefix across general roster, three_sides, and mall context. Correct Vietnamese usually omits it, but empty value is interpreted as untranslated by loader. Need render-context evidence; do not force a wrong Vietnamese noun.",
+      "pot_ref": [
+        [
+          "#: scripts/ui/general_league_board.gd:359 scripts/ui/general_match_pick.gd:45",
+          "msgctxt \"ui\""
+        ]
+      ],
+      "script_refs": [
+        [
+          "res://scripts/logistics/ai_general_pick.gdc",
+          "15",
+          "String",
+          162345
+        ],
+        [
+          "res://scripts/logistics/rts_seat.gdc",
+          "19",
+          "String",
+          233537
+        ],
+        [
+          "res://scripts/modes/three_sides.gdc",
+          "30",
+          "String",
+          273472
+        ],
+        [
+          "res://scripts/ui/general_league_board.gdc",
+          "166",
+          "String",
+          306785
+        ],
+        [
+          "res://scripts/ui/general_match_pick.gdc",
+          "5",
+          "String",
+          307577
+        ],
+        [
+          "res://scripts/world/mall_arcade.gdc",
+          "101",
+          "String",
+          419908
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2133,
+      "english": "the AT team: from %s its line to the tank at %s is behind a building; it fires from %s (%.0f degrees round the tank, %.0f m from it)",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "127",
+          "String",
+          258130
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2134,
+      "english": "the AT team: from %s the tank at %s is %.0f m off, past a rocket's reach; it fires from %s, %.0f m from it",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "128",
+          "String",
+          258134
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2135,
+      "english": "the AT team: its line to the tank at %s is behind a building and no place within %.0f degrees of it is clear; sent as before",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "126",
+          "String",
+          258126
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2305,
+      "english": "the tank: free to shell the house %.0f s after it stopped, %.0f s after he was told, %d of his men in it",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "220",
+          "String",
+          258478
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2308,
+      "english": "the tank: laid again on a point its gun sees, %s",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "196",
+          "String",
+          258382
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2309,
+      "english": "the tank: laid for its first round %.0f s after it stopped, %s",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "221",
+          "String",
+          258482
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2313,
+      "english": "the tank: shell %d on the house, %.0f s after it was free to",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact tutorial/command diagnostic wording with gameplay action context. Source occurrence is verified; actual human-facing render path and contextual argument meanings not yet established. Not excluded as unnecessary.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_acts.gdc",
+          "204",
+          "String",
+          258418
+        ]
+      ],
+      "subgroup": "OTHER_SOURCE_CONTEXT"
+    }
+  ],
+  "shared_key_conflicts": [
+    {
+      "english": "HOST",
+      "current_vi": "CHỦ PHÒNG",
+      "official_zh": "创建房间",
+      "observed_context": "lobby_page #227, royale_roster #37 and team_roster #101 explicitly use HOST beside YOU/BOT; official Chinese is verb 创建房间. Existing CHỦ PHÒNG is correct for roster. Tester menu may use button action; no global change.",
+      "proposal_only": "Use CHỦ PHÒNG in roster; TẠO PHÒNG only when exact button context is verified.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": 399,
+          "line": 101710
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": 227,
+          "line": 317955
+        },
+        {
+          "script": "res://scripts/ui/royale_roster.gdc",
+          "constant": 37,
+          "line": 328737
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": 101,
+          "line": 339175
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": 208,
+          "line": 339931
+        }
+      ]
+    },
+    {
+      "english": "COMMAND",
+      "current_vi": "Chỉ huy",
+      "official_zh": "指挥",
+      "observed_context": "hotkeys_page #170 column header COMMAND / KEY / SECOND KEY, while radio_chatter #3 and radio_chip #2 represent command channel. Existing Chỉ huy fits radio but not precise hotkey column.",
+      "proposal_only": "LỆNH in hotkey column, CHỈ HUY on radio; requires context-specific lookup, not duplicate JSON key.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/radio_chatter.gdc",
+          "constant": 3,
+          "line": 155317
+        },
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": 170,
+          "line": 309923
+        },
+        {
+          "script": "res://scripts/ui/radio_chip.gdc",
+          "constant": 2,
+          "line": 327078
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": 20,
+          "line": 343431
+        }
+      ]
+    },
+    {
+      "english": "EAST",
+      "current_vi": "Phe Đông",
+      "official_zh": "东方",
+      "observed_context": "Faction label and direction key shared; fob_doors #3 beside NORTH/SOUTH/WEST, conquest_sites #9 beside SOUTH/WEST; after_action and team_roster are faction contexts.",
+      "proposal_only": "Potential short shared label ĐÔNG, fully qualified PHE PHƯƠNG ĐÔNG in compound faction-specific keys. Need runtime proof before replacing current Phe Đông.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": 276,
+          "line": 19414
+        },
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": 75,
+          "line": 51857
+        },
+        {
+          "script": "res://scripts/core/net_lobby.gdc",
+          "constant": 109,
+          "line": 78765
+        },
+        {
+          "script": "res://scripts/logistics/fob_doors.gdc",
+          "constant": 3,
+          "line": 178269
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": 126,
+          "line": 239745
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 277,
+          "line": 240827
+        },
+        {
+          "script": "res://scripts/mission/mission_file.gdc",
+          "constant": 93,
+          "line": 243089
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": 67,
+          "line": 244299
+        },
+        {
+          "script": "res://scripts/mission/missions.gdc",
+          "constant": 24,
+          "line": 244753
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": 261,
+          "line": 246047
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": 24,
+          "line": 247021
+        },
+        {
+          "script": "res://scripts/modes/defend_arrive.gdc",
+          "constant": 55,
+          "line": 255346
+        },
+        {
+          "script": "res://scripts/modes/hunt_slots.gdc",
+          "constant": 37,
+          "line": 264958
+        },
+        {
+          "script": "res://scripts/modes/royale.gdc",
+          "constant": 179,
+          "line": 266872
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 19,
+          "line": 268594
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": 82,
+          "line": 273096
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": 31,
+          "line": 277737
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": 49,
+          "line": 285733
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": 45,
+          "line": 313215
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": 159,
+          "line": 317699
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "constant": 85,
+          "line": 323561
+        },
+        {
+          "script": "res://scripts/ui/quick_match_card.gdc",
+          "constant": 48,
+          "line": 326988
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": 101,
+          "line": 328495
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": 65,
+          "line": 339335
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 229,
+          "line": 354705
+        },
+        {
+          "script": "res://scripts/vehicles/kit_book.gdc",
+          "constant": 18,
+          "line": 387073
+        },
+        {
+          "script": "res://scripts/world/conquest_sites.gdc",
+          "constant": 9,
+          "line": 408969
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 170,
+          "line": 420092
+        }
+      ]
+    },
+    {
+      "english": "WEST",
+      "current_vi": "Phe Tây",
+      "official_zh": "西方",
+      "observed_context": "Faction label and direction key shared; fob_doors #5 and conquest_sites #8 beside cardinal directions; after_action and team_roster are faction contexts.",
+      "proposal_only": "Potential short shared label TÂY, fully qualified PHE PHƯƠNG TÂY in compound faction-specific keys. Need runtime proof before replacing current Phe Tây.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": 280,
+          "line": 19430
+        },
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": 74,
+          "line": 51853
+        },
+        {
+          "script": "res://scripts/core/net_lobby.gdc",
+          "constant": 108,
+          "line": 78761
+        },
+        {
+          "script": "res://scripts/logistics/fob_doors.gdc",
+          "constant": 5,
+          "line": 178277
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": 90,
+          "line": 240301
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 127,
+          "line": 240443
+        },
+        {
+          "script": "res://scripts/mission/mission_file.gdc",
+          "constant": 89,
+          "line": 243073
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": 66,
+          "line": 244295
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": 260,
+          "line": 246043
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": 22,
+          "line": 247017
+        },
+        {
+          "script": "res://scripts/modes/defend_arrive.gdc",
+          "constant": 59,
+          "line": 255362
+        },
+        {
+          "script": "res://scripts/modes/hunt_slots.gdc",
+          "constant": 38,
+          "line": 264962
+        },
+        {
+          "script": "res://scripts/modes/royale.gdc",
+          "constant": 183,
+          "line": 266888
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 18,
+          "line": 268590
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": 86,
+          "line": 273112
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": 30,
+          "line": 277693
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": 48,
+          "line": 285729
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": 44,
+          "line": 313211
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": 158,
+          "line": 317695
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "constant": 89,
+          "line": 323577
+        },
+        {
+          "script": "res://scripts/ui/quick_match_card.gdc",
+          "constant": 47,
+          "line": 326984
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": 100,
+          "line": 328491
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": 64,
+          "line": 339331
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 226,
+          "line": 354693
+        },
+        {
+          "script": "res://scripts/world/conquest_sites.gdc",
+          "constant": 8,
+          "line": 408965
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 169,
+          "line": 420084
+        }
+      ]
+    },
+    {
+      "english": "HIDDEN",
+      "current_vi": "Đã ẩn",
+      "official_zh": "隐蔽",
+      "observed_context": "lobby_page #129 password visibility HIDDEN/SHOWN; soldier_brain #553 and recon_team #38 unit concealment state. Existing Đã ẩn is understandable across both.",
+      "proposal_only": "Do not globally replace with ẨN NẤP; keep shorter shared ẨN only if UI screenshot justifies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": 553,
+          "line": 24845
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": 129,
+          "line": 317579
+        },
+        {
+          "script": "res://scripts/units/recon_team.gdc",
+          "constant": 38,
+          "line": 369427
+        }
+      ]
+    },
+    {
+      "english": "LIGHT",
+      "current_vi": "NHẸ",
+      "official_zh": "时段",
+      "observed_context": "front_start #7/benchmark #2 and airburst_harm #44 use distinct concepts, official Chinese refers to time-of-day. Existing NHẸ matches some contexts only.",
+      "proposal_only": "Retain until exact displayed context; no global dictionary replacement.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/front_start.gdc",
+          "constant": 7,
+          "line": 180771
+        },
+        {
+          "script": "res://scripts/modes/benchmark.gdc",
+          "constant": 2,
+          "line": 248203
+        },
+        {
+          "script": "res://scripts/weapons/airburst_harm.gdc",
+          "constant": 44,
+          "line": 392961
+        }
+      ]
+    }
+  ],
+  "note": "Canonical exact original keys and unchanged runtime package. Context-dependent alternatives are audit notes only; no changes to game logic or loader."
+}
