@@ -1,0 +1,82 @@
+{
+  "batch": 208,
+  "base": "cb69b1f2231a13e9c24185d338036e9ac3452267",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 7,
+  "notes": [
+    "Chuẩn thuật ngữ nhãn trong game: CHỐNG TĂNG cho nhóm AT, UAV FPV đồng nhất FPV DRONE(S), GIẾNG PHÓNG cho công trình SILO. Nguồn thuật ngữ tiếng Việt: QĐND https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/mui-nhon-dot-pha-xay-dung-quan-doi-hien-dai-1022882 và https://www.qdnd.vn/quan-su-the-gioi/khoa-hoc-quan-su/nga-nguyen-mau-icbm-samat-da-duoc-che-tao-252828. Chỉ dùng tên gọi, không dùng chi tiết kỹ thuật. Không sửa silo công nghiệp hoặc ID."
+  ],
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 948,
+      "key": "AT",
+      "before": "CT",
+      "after": "CHỐNG TĂNG",
+      "reason": "POT aar_story + royale_loot, generic anti-tank category; avoids ambiguous CT acronym, not technical instructions."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2097,
+      "key": "FPV DRONES",
+      "before": "UAV GÓC NHÌN THỨ NHẤT",
+      "after": "UAV FPV",
+      "reason": "POT wiki and UI stat category; align FPV DRONE exact and common QĐND terminology UAV FPV."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2756,
+      "key": "SILO",
+      "before": "HẦM PHÓNG",
+      "after": "GIẾNG PHÓNG",
+      "reason": "POT wiki_page/guide, existing MISSILE SILO = GIẾNG PHÓNG TÊN LỬA. QĐND terminology, building label only."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9720,
+      "key": "their silo is counting down",
+      "before": "hầm phóng địch đang đếm ngược",
+      "after": "giếng phóng địch đang đếm ngược",
+      "reason": "Align building name in existing fictional game status."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9721,
+      "key": "their silo is counting down (%.0f s): %s at it",
+      "before": "hầm phóng địch đang đếm ngược (%.0f giây): %s tại đó",
+      "after": "giếng phóng địch đang đếm ngược (%.0f giây): %s tại đó",
+      "reason": "Align building name in existing status, no other change."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 250,
+      "key": "- the ai no longer builds in the river. its barracks, factory, research centre, helipad, medic tent and silo always go on dry ground away from the water and the riverbank",
+      "before": "- AI không còn xây công trình giữa sông. Doanh trại, nhà máy, trung tâm nghiên cứu, bãi đáp trực thăng, lều quân y và hầm phóng của AI nay luôn nằm trên đất khô, cách xa mép nước và bờ sông.",
+      "after": "- AI không còn xây công trình giữa sông. Doanh trại, nhà máy, trung tâm nghiên cứu, bãi đáp trực thăng, lều quân y và giếng phóng của AI nay luôn nằm trên đất khô, cách xa mép nước và bờ sông.",
+      "reason": "Align building name in existing patch description, no actual operation change."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 301,
+      "key": "- the HELIPAD, DOCKS and SILO look the same as before",
+      "before": "- BÃI ĐÁP TRỰC THĂNG, BẾN TÀU và HẦM PHÓNG vẫn giữ nguyên diện mạo.",
+      "after": "- BÃI ĐÁP TRỰC THĂNG, BẾN TÀU và GIẾNG PHÓNG vẫn giữ nguyên diện mạo.",
+      "reason": "Align building name in existing appearance patch note."
+    }
+  ]
+}
