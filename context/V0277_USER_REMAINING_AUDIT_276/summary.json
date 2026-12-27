@@ -1424,5 +1424,68 @@
     "new_fills": 0,
     "canonical_counts_unchanged": true,
     "V02_frozen": true
+  },
+  "scratch_overlay_QA_397": {
+    "entries": 25683,
+    "base_overlay_candidates": 492,
+    "new_proposals_since_QA376": 81,
+    "canonical_new_fills": 5,
+    "canonical_revisions": 38,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "scratch_overlay_QA_398": {
+    "report": "scratch_overlay_QA_398.json",
+    "entries": 25683,
+    "actual_messages_accepted": 25683,
+    "loader_errors": 0,
+    "base_overlay_candidates": 492,
+    "short_labels_measured": 444,
+    "relative_width_warnings": 96,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "scratch_overlay_retest_399": {
+    "entries": 25683,
+    "actual_Godot_messages_accepted": 25683,
+    "loader_errors": 0,
+    "source_sha256": "2170417cf39523d3b37a8588314467a3acf50dba060b45bf663a95389007a216",
+    "short_labels_measured": 444,
+    "relative_width_warnings": 96,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_399": {
+    "file": "static_QA_399.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
+  },
+  "pending_priority_QA_400": {
+    "report": "pending_priority_QA_400.json",
+    "queue_priority_counts": {
+      "P1_OTHER_KEYS_WITH_UI_REFERENCE": 107,
+      "P1_REMAINING_UI_TARGET_KEYS": 12,
+      "P2_POSSIBLE_RENDERED_FRAGMENT_OR_REPORT": 2,
+      "P2_TIMED_TUTORIAL_RENDER": 22,
+      "P3_OTHER_EXACT_SOURCE_CONTEXT": 300,
+      "P3_SHARED_KEY_CONTEXT": 21,
+      "P3_TAGGED_LOG_VERIFY_SINK": 218
+    },
+    "official_coverage": {
+      "total": 6853,
+      "populated": 6815,
+      "source_different": 6800,
+      "source_form_populated": 15,
+      "source_form_blank": 33,
+      "old_loader_blocked": 5
+    },
+    "canonical_counts_unchanged": true,
+    "V02_frozen": true
   }
 }
