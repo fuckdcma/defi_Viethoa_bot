@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 522,
+  "proposed_count": 524,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -10380,6 +10380,38 @@
       ],
       "official_zh": "每班列车",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Every cut waits while CHECK MY PC runs.",
+      "base_vi": "Chờ kiểm tra máy xong mới có thể giảm chi tiết.",
+      "proposed_vi": "Các mức giảm chi tiết tạm ngưng khi chạy KIỂM TRA MÁY.",
+      "reason": "Official Chinese specifies reductions pause during benchmark, not simply unavailable for configuration. Match existing button label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 326101
+        }
+      ],
+      "official_zh": "【检测我的电脑】运行期间，所有削减都会暂停。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A unit of an AI side you give an order stays yours until you hand it back: BACKSPACE, or GIVE ALL BACK on the SQUADS page.",
+      "base_vi": "Khi bạn ra lệnh cho một đơn vị AI, bạn sẽ giữ quyền điều khiển đến khi nhấn Backspace hoặc chọn Trả tất cả cho AI trong thẻ Tiểu đội.",
+      "proposed_vi": "Khi ra lệnh cho một đơn vị của phe AI, bạn giữ quyền chỉ huy cho tới khi trả lại: nhấn Backspace hoặc chọn TRẢ LẠI TẤT CẢ trong thẻ TIỂU ĐỘI.",
+      "reason": "Match actual sandbox_mind GIVE ALL BACK (%d) and SQUADS translated button labels; preserve exact control.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 343563
+        }
+      ],
+      "official_zh": "你给 AI 一方的单位下达命令后，它就归你指挥，直到你交还：按 BACKSPACE，或在【小队】页点击【全部交还】。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -11553,7 +11585,7 @@
     }
   ],
   "latest_batch": {
-    "seq": 417,
+    "seq": 420,
     "new": 2,
     "V02_frozen": true
   }

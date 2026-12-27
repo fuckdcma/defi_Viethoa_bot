@@ -1,0 +1,24 @@
+{
+  "build": "27690032",
+  "scope": "Generic graphics and performance display text and exact navigation labels; no game mechanics or weapon parameter changes.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 586,
+      "english": "A click turns a system off or back on. Savings come from CHECK MY PC, or from the frames either side of your click, ",
+      "old_vi": "Nhấp để bật hoặc tắt một hệ thống. Mức tiết kiệm được lấy từ KIỂM TRA MÁY TÍNH hoặc từ các khung hình trước và sau thao tác nhấp. ",
+      "new_vi": "Nhấp để tắt hoặc bật lại một hệ thống. Mức tiết kiệm được đo từ KIỂM TRA MÁY hoặc các khung hình ngay trước và sau thao tác, ",
+      "reason": "Exact CHECK MY PC translated caption; keep comma and trailing space for subsequent joined report text.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 324665
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
