@@ -1,0 +1,192 @@
+{
+  "scope": "Review exact populated hotkey page/words, supply help and pause menu. Refine eight clear UI cases; retain shared COMMAND/HOME key collision and unchanged source placeholders. No native rendering tested.",
+  "distinct_existing_keys_reviewed": 331,
+  "source_constant_refs_by_script": {
+    "hotkeys_page.gdc": 108,
+    "pause_menu.gdc": 73,
+    "help_panel.gdc": 100,
+    "hotkey_words.gdc": 57
+  },
+  "source_constant_refs_reviewed": 338,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 106,
+      "english": "%d of them are left with no key.",
+      "old_vi": "%d lệnh trong số đó không còn phím gán.",
+      "new_vi": "%d lệnh trong số đó không còn được gán phím.",
+      "reason": "Natural count heading, preserve number and referent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "138",
+          "type": "String",
+          "line": 309875
+        }
+      ],
+      "chinese_reference": "其中 %d 个将不再有按键。"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 154,
+      "english": "%s are left with no key.",
+      "old_vi": "%s không còn phím gán.",
+      "new_vi": "%s không còn được gán phím.",
+      "reason": "Vietnamese number-neutral wording for plural message; retain placeholder.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 309867
+        }
+      ],
+      "chinese_reference": "%s 将不再有按键。"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 175,
+      "english": "%s is left with no key.",
+      "old_vi": "%s không còn phím gán.",
+      "new_vi": "%s không còn được gán phím.",
+      "reason": "Natural Vietnamese, preserve command argument.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 309859
+        }
+      ],
+      "chinese_reference": "%s 将不再有按键。"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1411,
+      "english": "On it now: %s.",
+      "old_vi": "Hiện được gán cho: %s.",
+      "new_vi": "Lệnh hiện tại: %s.",
+      "reason": "Exact hotkey assignment tooltip; Chinese 当前指令 corroborates command label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "219",
+          "type": "String",
+          "line": 310059
+        }
+      ],
+      "chinese_reference": "当前指令：%s。"
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "AIR STRIKE",
+      "base_vi": "Không kích.",
+      "proposed_vi": "Không kích",
+      "reason": "Exact button/guide label has no sentence punctuation; remove erroneous terminal period, no added mechanics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "215",
+          "type": "String",
+          "line": 49259
+        },
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 269354
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 294202
+        },
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 309407
+        },
+        {
+          "script": "res://scripts/ui/key_tips.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 313983
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "344",
+          "type": "String",
+          "line": 348229
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "557",
+          "type": "String",
+          "line": 355817
+        }
+      ],
+      "chinese_reference": "空袭",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PAUSE FOR EVERYONE",
+      "base_vi": "Tạm dừng cho mọi người",
+      "proposed_vi": "Tạm dừng trận cho mọi người",
+      "reason": "Multiplayer pause action; distinguish from personal interface pause.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 324101
+        }
+      ],
+      "chinese_reference": "为所有人暂停",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RESUME FOR EVERYONE",
+      "base_vi": "Tiếp tục cho mọi người",
+      "proposed_vi": "Tiếp tục trận cho mọi người",
+      "reason": "Paired multiplayer resume action; consistent with pause.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 323905
+        }
+      ],
+      "chinese_reference": "为所有人继续",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the counter at the top of the console is what you have.",
+      "base_vi": "Số dư hiện trên thanh phía trên.",
+      "proposed_vi": "Số dư hiện trên thanh điều khiển phía trên.",
+      "reason": "Help panel currency account; console label refers to upper HUD, more natural.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 308353
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 636,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

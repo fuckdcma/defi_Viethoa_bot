@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 632,
+  "proposed_count": 641,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13209,6 +13209,192 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AIR STRIKE",
+      "base_vi": "Không kích.",
+      "proposed_vi": "Không kích",
+      "reason": "Exact button/guide label has no sentence punctuation; remove erroneous terminal period, no added mechanics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "215",
+          "type": "String",
+          "line": 49259
+        },
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 269354
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 294202
+        },
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 309407
+        },
+        {
+          "script": "res://scripts/ui/key_tips.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 313983
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "344",
+          "type": "String",
+          "line": 348229
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "557",
+          "type": "String",
+          "line": 355817
+        }
+      ],
+      "chinese_reference": "空袭",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PAUSE FOR EVERYONE",
+      "base_vi": "Tạm dừng cho mọi người",
+      "proposed_vi": "Tạm dừng trận cho mọi người",
+      "reason": "Multiplayer pause action; distinguish from personal interface pause.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 324101
+        }
+      ],
+      "chinese_reference": "为所有人暂停",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RESUME FOR EVERYONE",
+      "base_vi": "Tiếp tục cho mọi người",
+      "proposed_vi": "Tiếp tục trận cho mọi người",
+      "reason": "Paired multiplayer resume action; consistent with pause.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 323905
+        }
+      ],
+      "chinese_reference": "为所有人继续",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the counter at the top of the console is what you have.",
+      "base_vi": "Số dư hiện trên thanh phía trên.",
+      "proposed_vi": "Số dư hiện trên thanh điều khiển phía trên.",
+      "reason": "Help panel currency account; console label refers to upper HUD, more natural.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 308353
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Build supplies",
+      "base_vi": "Vật tư xây dựng",
+      "proposed_vi": "Ngân sách xây dựng",
+      "reason": "Menu build-stage expenditure label; exact nearby source description what you have to spend on the position, not physical material inventory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 320423
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Reinforcement gap",
+      "base_vi": "Giãn cách viện quân",
+      "proposed_vi": "Thời gian chờ tăng viện",
+      "reason": "Exact setting description time between call-ins, natural Vietnamese military/UI term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 320819
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Delivery interval",
+      "base_vi": "Chu kỳ giao hàng",
+      "proposed_vi": "Chu kỳ tiếp tế",
+      "reason": "Exact interval setting explicitly between supply loads, not generic commercial delivery.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 320995
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Requisition",
+      "base_vi": "Trưng dụng",
+      "proposed_vi": "Ngân sách trang bị",
+      "reason": "Menu purchase budget heading; adjacent source text describes spending on force and opening purchase screen, not seizure/trưng dụng.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "333",
+          "type": "String",
+          "line": 46189
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 320595
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Wave strength",
+      "base_vi": "Sức mạnh mỗi đợt",
+      "proposed_vi": "Quy mô mỗi đợt",
+      "reason": "Exact menu description number of squads and how rapidly waves grow; concise label for game mode.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 320507
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -14898,8 +15084,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 523,
-    "new": 7,
+    "seq": 525,
+    "new": 5,
     "V02_frozen": true
   }
 }

@@ -1,0 +1,176 @@
+{
+  "scope": "Review exact populated short menu settings, graphics/options labels, map-description fragments and RTS sidebar keys. Refine nine clear wording/compound map text issues; no global internal identifier or gameplay mechanic changes.",
+  "distinct_existing_keys_reviewed": 311,
+  "source_constant_refs_by_script": {
+    "menu.gdc": 237,
+    "rts_sidebar.gdc": 76
+  },
+  "source_constant_refs_reviewed": 313,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 975,
+      "english": "down both sides of every line, and the front dug into them.",
+      "old_vi": "dọc hai bên mỗi tuyến, và mặt trận được đào vào chúng.",
+      "new_vi": "dọc hai bên từng hàng cây, còn chiến tuyến được đào men theo chúng.",
+      "reason": "Exact map description joins #274 tree lines; literal mặt trận được đào vào chúng is unnatural.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "275",
+          "type": "String",
+          "line": 321063
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1636,
+      "english": "operation is over.",
+      "old_vi": "chiến dịch kết thúc.",
+      "new_vi": "trận đấu kết thúc.",
+      "reason": "Exact continuation of ticket-loss condition; operation here is game match, not broader campaign.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 320719
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2164,
+      "english": "the countryside at twice the size, with a river system cut ",
+      "old_vi": "vùng nông thôn rộng gấp đôi, với hệ thống sông bị chia cắt ",
+      "new_vi": "vùng nông thôn rộng gấp đôi, có hệ thống sông chảy ",
+      "reason": "Exact joined map description #280–281; river system runs through countryside, not itself divided. Preserve trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "280",
+          "type": "String",
+          "line": 321087
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2380,
+      "english": "through it and the sea along one edge. Three or four ",
+      "old_vi": "xuyên qua đó và biển dọc một rìa. Ba hoặc bốn ",
+      "new_vi": "xuyên qua và biển nằm dọc một rìa. Ba hoặc bốn ",
+      "reason": "Continuation of #280, natural joined sentence, preserve numeric distinction and trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "281",
+          "type": "String",
+          "line": 321091
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "Build supplies",
+      "base_vi": "Vật tư xây dựng",
+      "proposed_vi": "Ngân sách xây dựng",
+      "reason": "Menu build-stage expenditure label; exact nearby source description what you have to spend on the position, not physical material inventory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 320423
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Reinforcement gap",
+      "base_vi": "Giãn cách viện quân",
+      "proposed_vi": "Thời gian chờ tăng viện",
+      "reason": "Exact setting description time between call-ins, natural Vietnamese military/UI term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 320819
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Delivery interval",
+      "base_vi": "Chu kỳ giao hàng",
+      "proposed_vi": "Chu kỳ tiếp tế",
+      "reason": "Exact interval setting explicitly between supply loads, not generic commercial delivery.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 320995
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Requisition",
+      "base_vi": "Trưng dụng",
+      "proposed_vi": "Ngân sách trang bị",
+      "reason": "Menu purchase budget heading; adjacent source text describes spending on force and opening purchase screen, not seizure/trưng dụng.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "333",
+          "type": "String",
+          "line": 46189
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 320595
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Wave strength",
+      "base_vi": "Sức mạnh mỗi đợt",
+      "proposed_vi": "Quy mô mỗi đợt",
+      "reason": "Exact menu description number of squads and how rapidly waves grow; concise label for game mode.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 320507
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 641,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
