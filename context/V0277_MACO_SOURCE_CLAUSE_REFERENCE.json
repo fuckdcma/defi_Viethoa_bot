@@ -1,0 +1,2356 @@
+{
+  "schema": 1,
+  "checked_main": "9932034abcac84473db9f66702a1af90c9be0bb4",
+  "scope": "Exact .277 render fragments selected from boundary-checked primary source suffixes/substrings; user-provided translated paragraphs anchor each value. Standalone variants preserve their own subject and formatting; no new game mechanics or third-party translated values. Not runtime-tested.",
+  "reference": {
+    "repo": "maco27/defilade-translation-performance",
+    "commit": "225c45d9e0eb5f9c6545f03af8c422762b06ce5d",
+    "path": "mods/plus/lang/ja.json",
+    "blob": "f1b0800dce9ffd5901c100ab4286aea170957f57",
+    "schema": "messages",
+    "reported_build": "v0.1.277; v0.4.11",
+    "readme": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/README.md#L77",
+    "changelog": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/CHANGELOG.md#L4",
+    "license": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/LICENSE.txt; author notes game English belongs to RBGames and translations noncommercial; only source key membership and source-derived Vietnamese used."
+  },
+  "evidence_index": "context/V0277_MACO_RESIDUAL_EVIDENCE_INDEX.json",
+  "counts": {
+    "new": 145,
+    "source_suffix": 95,
+    "source_substring": 49,
+    "older_exact_parallel": 1,
+    "remaining_unmatched": 1321,
+    "old_source_form_preserve": 8,
+    "aligned_pending": 7,
+    "maco_current_total": 1638
+  },
+  "qa": {
+    "format_errors": 0,
+    "numeric_flags": 0,
+    "source_anchors_verified": true,
+    "runtime": "NOT_TESTED"
+  },
+  "candidates": [
+    {
+      "english": "~%d SUPPLY  ·  %.1f MEN A MINUTE HERE  ·  %d%% FORWARD",
+      "vi": "~%d ĐIỂM TIẾP TẾ  ·  %.1f BINH SĨ MỖI PHÚT TẠI ĐÂY  ·  %d%% TIỀN PHƯƠNG",
+      "external_ordinal": 10764,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10616,
+          "line": 0,
+          "english": "~%d SUPPLY  ·  %.1f MEN A MINUTE HERE  ·  %d%% FORWARD%s",
+          "vi": "~%d ĐIỂM TIẾP TẾ  ·  %.1f BINH SĨ MỖI PHÚT TẠI ĐÂY  ·  %d%% TIỀN PHƯƠNG%s"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "right-click puts it back",
+      "vi": "nhấp chuột phải để thu hồi",
+      "external_ordinal": 11242,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1361,
+          "line": 0,
+          "english": "Click to put %s down there. Right-click puts it back.",
+          "vi": "Nhấp để đặt %s ở đó. Nhấp chuột phải để thu hồi."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "+%s FROM %d SECTOR",
+      "vi": "+%s TỪ %d KHU VỰC",
+      "external_ordinal": 11740,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 397,
+          "line": 0,
+          "english": "+%s FROM %d SECTOR%s",
+          "vi": "+%s TỪ %d KHU VỰC%s"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "DOWN THE MIDDLE",
+      "vi": "TIẾN GIỮA",
+      "external_ordinal": 11806,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/06_PatchNotes.json",
+          "ordinal": 104,
+          "line": 0,
+          "english": "- FRONTAL sends squads in pairs. when vehicles are ready it gives each pair one before sending a second. it can come straight down the middle, swing wide or send groups on both sides at once",
+          "vi": "- FRONTAL điều tiểu đội theo cặp; khi có phương tiện, mỗi cặp nhận một xe trước khi điều xe thứ hai. Trong game, có thể tiến giữa, vòng rộng hoặc điều nhóm đi cả hai phía cùng lúc"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "you are watching this match",
+      "vi": "bạn đang xem trận đấu này",
+      "external_ordinal": 11920,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10550,
+          "line": 0,
+          "english": "you are watching this match: every army in it has its player",
+          "vi": "bạn đang xem trận vì mỗi bên đều đã có người chỉ huy"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Every army in it has its player",
+      "vi": "Mỗi lực lượng trong trận đều đã có người chơi điều khiển",
+      "external_ordinal": 11921,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10550,
+          "line": 0,
+          "english": "you are watching this match: every army in it has its player",
+          "vi": "bạn đang xem trận vì mỗi bên đều đã có người chỉ huy"
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s was hit by a drone on the road.",
+      "vi": "%s bị UAV đánh trúng trên đường.",
+      "external_ordinal": 12005,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2491,
+          "line": 0,
+          "english": "A supply lorry bound for %s was hit by a drone on the road.",
+          "vi": "Xe tải tiếp tế đến %s bị UAV đánh trúng trên đường."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s was ambushed on the road.",
+      "vi": "%s bị phục kích trên đường.",
+      "external_ordinal": 12006,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2489,
+          "line": 0,
+          "english": "A supply lorry bound for %s was ambushed on the road.",
+          "vi": "Xe tải tiếp tế đến %s bị phục kích trên đường."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s was hit on the road.",
+      "vi": "%s bị đánh trúng trên đường.",
+      "external_ordinal": 12007,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2492,
+          "line": 0,
+          "english": "A supply lorry bound for %s was hit on the road.",
+          "vi": "Xe tải tiếp tế đến %s bị đánh trúng trên đường."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Operation %s goes in with %d units.",
+      "vi": "Chiến dịch %s tiến vào với %d đơn vị.",
+      "external_ordinal": 12048,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4628,
+          "line": 0,
+          "english": "H-hour: Operation %s goes in with %d units.",
+          "vi": "Giờ G: Chiến dịch %s tiến vào với %d đơn vị."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "Nothing moves until the war begins.",
+      "vi": "Mọi lực lượng đứng yên cho đến khi cuộc chiến bắt đầu.",
+      "external_ordinal": 12081,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4740,
+          "line": 0,
+          "english": "Staff: nothing moves until the war begins.",
+          "vi": "Ban tham mưu: mọi lực lượng đứng yên cho đến khi cuộc chiến bắt đầu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "Your generals stand down. Nothing of yours moves but on your orders.",
+      "vi": "Các tướng của bạn ngừng điều quân. Mọi đơn vị của bạn chỉ di chuyển theo lệnh của bạn.",
+      "external_ordinal": 12082,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4466,
+          "line": 0,
+          "english": "Full control: your generals stand down. Nothing of yours moves but on your orders.",
+          "vi": "Toàn quyền điều khiển: các tướng của bạn ngừng điều quân. Mọi đơn vị của bạn chỉ di chuyển theo lệnh của bạn."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "Hold fire. Fire missions only.",
+      "vi": "Chờ lệnh khai hỏa. Chỉ bắn khi nhận nhiệm vụ hỏa lực.",
+      "external_ordinal": 12083,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2959,
+          "line": 0,
+          "english": "Batteries: hold fire. Fire missions only.",
+          "vi": "Các khẩu đội: chờ lệnh khai hỏa. Chỉ bắn khi nhận nhiệm vụ hỏa lực."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "FROM THE NORTH-EAST",
+      "vi": "TỪ HƯỚNG ĐÔNG BẮC",
+      "external_ordinal": 12104,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3542,
+          "line": 0,
+          "english": "WAVE NEXT SEND NOW BEST FROM THE NORTH-EAST SOUTH-WEST LEFT OF YOURS THE TOWN IS FALLING HELD",
+          "vi": "ĐỢT TIẾP THEO GỬI NGAY TỐT NHẤT TỪ HƯỚNG ĐÔNG BẮC TÂY NAM BÊN TRÁI CỦA TA THỊ TRẤN SẮP THẤT THỦ ĐANG GIỮ"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "THE FRONT HAS MOVED ON, A FOB IS GOING UP AT %s",
+      "vi": "MẶT TRẬN ĐÃ DỊCH CHUYỂN, CĂN CỨ TIỀN PHƯƠNG ĐANG XÂY TẠI %s",
+      "external_ordinal": 12129,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1560,
+          "line": 0,
+          "english": "%s: the front has moved on, a FOB is going up at %s.",
+          "vi": "%s: mặt trận đã dịch chuyển, căn cứ tiền phương đang xây tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "ATTACKING AT %s WITH %d UNITS",
+      "vi": "ĐANG TIẾN CÔNG TẠI %s VỚI %d ĐƠN VỊ",
+      "external_ordinal": 12130,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1503,
+          "line": 0,
+          "english": "%s: attacking at %s with %d units.",
+          "vi": "%s: đang tiến công tại %s với %d đơn vị."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THEY ARE IN OUR LINE AT %s -- COUNTERATTACKING WITH %d UNITS",
+      "vi": "ĐỊCH Ở TRONG TUYẾN CỦA TA TẠI %s -- PHẢN CÔNG VỚI %d ĐƠN VỊ",
+      "external_ordinal": 12131,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1574,
+          "line": 0,
+          "english": "%s: they are in our line at %s -- counterattacking with %d units.",
+          "vi": "%s: địch ở trong tuyến của ta tại %s -- phản công với %d đơn vị."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "NOBODY FIT TO CARRY OUT THE ATTACK",
+      "vi": "KHÔNG CÓ AI ĐỦ ĐIỀU KIỆN THAM GIA TIẾN CÔNG",
+      "external_ordinal": 12133,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1536,
+          "line": 0,
+          "english": "%s: nobody fit to carry out the attack.",
+          "vi": "%s: không có ai đủ điều kiện tham gia tiến công."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "GOING IN AT %s WITH %d UNITS, AS YOU PLANNED",
+      "vi": "TIẾN VÀO TẠI %s VỚI %d ĐƠN VỊ, THEO KẾ HOẠCH CỦA BẠN",
+      "external_ordinal": 12134,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1510,
+          "line": 0,
+          "english": "%s: going in at %s with %d units, as you planned.",
+          "vi": "%s: tiến vào tại %s với %d đơn vị, theo kế hoạch của bạn."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "H-HOUR -- ENGINEERS GOING FORWARD TO CUT A LANE THROUGH THEIR WIRE AT %s",
+      "vi": "GIỜ G -- CÔNG BINH TIẾN LÊN MỞ ĐƯỜNG QUA HÀNG RÀO ĐỊCH TẠI %s",
+      "external_ordinal": 12136,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7045,
+          "line": 0,
+          "english": "Operation %s: H-hour -- engineers going forward to cut a lane through their wire at %s.",
+          "vi": "Chiến dịch %s: giờ G -- công binh tiến lên mở đường qua hàng rào địch tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "H-HOUR -- THE ARMOUR IS GOING IN AT %s",
+      "vi": "GIỜ G -- LỰC LƯỢNG THIẾT GIÁP ĐANG TIẾN VÀO %s",
+      "external_ordinal": 12137,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7046,
+          "line": 0,
+          "english": "Operation %s: H-hour -- the armour is going in at %s.",
+          "vi": "Chiến dịch %s: giờ G -- lực lượng thiết giáp đang tiến vào %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE ASSAULT AT %s IS CALLED OFF, FALLING BACK",
+      "vi": "HỦY ĐỢT TIẾN CÔNG TẠI %s, ĐANG RÚT LUI",
+      "external_ordinal": 12138,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7049,
+          "line": 0,
+          "english": "Operation %s: the assault at %s is called off, falling back.",
+          "vi": "Chiến dịch %s: hủy đợt tiến công tại %s, đang rút lui."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE OBJECTIVE AT %s IS TAKEN",
+      "vi": "ĐÃ CHIẾM MỤC TIÊU TẠI %s",
+      "external_ordinal": 12139,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7051,
+          "line": 0,
+          "english": "Operation %s: the objective at %s is taken.",
+          "vi": "Chiến dịch %s: đã chiếm mục tiêu tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "NO LANE THROUGH THEIR WIRE AT %s -- THE ARMOUR GOES IN WITHOUT ONE",
+      "vi": "KHÔNG CÓ ĐƯỜNG QUA HÀNG RÀO ĐỊCH TẠI %s -- THIẾT GIÁP TIẾN VÀO MÀ KHÔNG CÓ LỐI MỞ",
+      "external_ordinal": 12140,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7048,
+          "line": 0,
+          "english": "Operation %s: no lane through their wire at %s -- the armour goes in without one.",
+          "vi": "Chiến dịch %s: không có đường qua hàng rào địch tại %s -- thiết giáp tiến vào mà không có lối mở."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "SENDING %s TO TAKE %s",
+      "vi": "CỬ %s ĐI CHIẾM %s",
+      "external_ordinal": 12143,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1550,
+          "line": 0,
+          "english": "%s: sending %s to take %s.",
+          "vi": "%s: cử %s đi chiếm %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "A FOB IS GOING UP BEHIND OUR GROUND AT %s",
+      "vi": "MỘT CĂN CỨ TIỀN PHƯƠNG ĐANG ĐƯỢC XÂY PHÍA SAU ĐỊA BÀN TA TẠI %s",
+      "external_ordinal": 12144,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1492,
+          "line": 0,
+          "english": "%s: a FOB is going up behind our ground at %s.",
+          "vi": "%s: một căn cứ tiền phương đang được xây phía sau địa bàn ta tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE ENEMY IS MASSING AT %s -- RESERVES TO MEET HIM, DIG IN",
+      "vi": "ĐỊCH ĐANG TẬP TRUNG TẠI %s -- LỰC LƯỢNG DỰ BỊ ĐẾN ỨNG PHÓ, ĐÀO CÔNG SỰ",
+      "external_ordinal": 12146,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4451,
+          "line": 0,
+          "english": "Front command: the enemy is massing at %s -- reserves to meet him, dig in.",
+          "vi": "Bộ tư lệnh mặt trận: địch đang tập trung tại %s -- lực lượng dự bị đến ứng phó, đào công sự."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OPERATION %s -- A COUNTERBLOW AT %s WHILE THEY ARE SPENT, %d UNITS",
+      "vi": "CHIẾN DỊCH %s -- PHẢN KÍCH TẠI %s KHI ĐỊCH ĐÃ SUY YẾU, %d ĐƠN VỊ",
+      "external_ordinal": 12147,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4446,
+          "line": 0,
+          "english": "Front command: Operation %s -- a counterblow at %s while they are spent, %d units.",
+          "vi": "Bộ tư lệnh mặt trận: Chiến dịch %s -- phản kích tại %s khi địch đã suy yếu, %d đơn vị."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OPERATION %s, A BREAKTHROUGH AT %s TOWARD %s, %d UNITS ASSEMBLING. H-HOUR %s",
+      "vi": "CHIẾN DỊCH %s, ĐỘT PHÁ TẠI %s HƯỚNG TỚI %s, %d ĐƠN VỊ ĐANG TẬP HỢP. GIỜ G %s",
+      "external_ordinal": 12148,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4448,
+          "line": 0,
+          "english": "Front command: Operation %s, a breakthrough at %s toward %s, %d units assembling. H-hour %s.",
+          "vi": "Bộ tư lệnh mặt trận: Chiến dịch %s, đột phá tại %s hướng tới %s, %d đơn vị đang tập hợp. Giờ G %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OPERATION %s -- A BREAKTHROUGH AT %s FOR %s, %d UNITS ASSEMBLING. H-HOUR %s",
+      "vi": "CHIẾN DỊCH %s -- ĐỘT PHÁ TẠI %s NHẰM VÀO %s, %d ĐƠN VỊ ĐANG TẬP HỢP. GIỜ G %s",
+      "external_ordinal": 12149,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4444,
+          "line": 0,
+          "english": "Front command: Operation %s -- a breakthrough at %s for %s, %d units assembling. H-hour %s.",
+          "vi": "Bộ tư lệnh mặt trận: Chiến dịch %s -- đột phá tại %s vì %s, %d đơn vị đang tập hợp. Giờ G %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OPERATION %s -- A BREAKTHROUGH AT %s, %d UNITS ASSEMBLING. H-HOUR %s",
+      "vi": "CHIẾN DỊCH %s -- ĐỘT PHÁ TẠI %s, %d ĐƠN VỊ ĐANG TẬP HỢP. GIỜ G %s",
+      "external_ordinal": 12150,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4445,
+          "line": 0,
+          "english": "Front command: Operation %s -- a breakthrough at %s, %d units assembling. H-hour %s.",
+          "vi": "Bộ tư lệnh mặt trận: Chiến dịch %s -- đột phá tại %s, %d đơn vị đang tập hợp. Giờ G %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OPERATION %s -- A PINCER, ARMS AT %s AND %s TO CLOSE BEHIND %s. %d UNITS ASSEMBLING",
+      "vi": "CHIẾN DỊCH %s -- GỌNG KÌM Ở %s VÀ %s, KHÉP LẠI SAU %s. %d ĐƠN VỊ ĐANG TẬP HỢP",
+      "external_ordinal": 12151,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4447,
+          "line": 0,
+          "english": "Front command: Operation %s -- a pincer, arms at %s and %s to close behind %s. %d units assembling.",
+          "vi": "Bộ tư lệnh mặt trận: Chiến dịch %s -- gọng kìm ở %s và %s, khép lại sau %s. %d đơn vị đang tập hợp."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "A DUMP IS GOING UP BEHIND THE START LINE AT %s",
+      "vi": "ĐANG XÂY KHO PHÍA SAU TUYẾN XUẤT PHÁT TẠI %s",
+      "external_ordinal": 12152,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4441,
+          "line": 0,
+          "english": "Front command: a dump is going up behind the start line at %s.",
+          "vi": "Bộ tư lệnh mặt trận: đang xây kho phía sau tuyến xuất phát tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE BARRAGE IS FALLING ON %s",
+      "vi": "ĐANG PHÁO KÍCH DỒN DẬP VÀO %s",
+      "external_ordinal": 12153,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7050,
+          "line": 0,
+          "english": "Operation %s: the barrage is falling on %s.",
+          "vi": "Chiến dịch %s: đang pháo kích dồn dập vào %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "NO GUNS IN REACH OF %s -- NO PREPARATION",
+      "vi": "KHÔNG CÓ PHÁO TRONG TẦM %s -- KHÔNG CÓ HỎA LỰC CHUẨN BỊ",
+      "external_ordinal": 12154,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7047,
+          "line": 0,
+          "english": "Operation %s: no guns in reach of %s -- no preparation.",
+          "vi": "Chiến dịch %s: không có pháo trong tầm %s -- không có hỏa lực chuẩn bị."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE POCKET BEHIND %s IS CLOSED -- %d OF THEIRS CUT OFF",
+      "vi": "VÒNG VÂY PHÍA SAU %s ĐÃ KHÉP -- %d QUÂN ĐỊCH BỊ CÔ LẬP",
+      "external_ordinal": 12157,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7055,
+          "line": 0,
+          "english": "Operation %s: the pocket behind %s is closed -- %d of theirs cut off.",
+          "vi": "Chiến dịch %s: vòng vây phía sau %s đã khép -- %d quân địch bị cô lập."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "WE GO OVER TO THE DEFENCE. EVERY FRONT HOLDS WHAT IT HAS",
+      "vi": "CHUYỂN SANG PHÒNG NGỰ. MỌI MẶT TRẬN GIỮ VỮNG ĐỊA BÀN ĐANG KIỂM SOÁT",
+      "external_ordinal": 12160,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8436,
+          "line": 0,
+          "english": "Supreme command: we go over to the defence. Every front holds what it has.",
+          "vi": "Bộ chỉ huy tối cao: chuyển sang phòng ngự. Mọi mặt trận giữ vững địa bàn đang kiểm soát."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "SENDING %s TO FLAG %s",
+      "vi": "CỬ %s TỚI CỜ %s",
+      "external_ordinal": 12163,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1549,
+          "line": 0,
+          "english": "%s: sending %s to flag %s.",
+          "vi": "%s: cử %s tới cờ %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "A FOB IS GOING UP BEHIND THE CITY",
+      "vi": "MỘT CĂN CỨ TIỀN PHƯƠNG ĐANG ĐƯỢC XÂY PHÍA SAU THÀNH PHỐ",
+      "external_ordinal": 12164,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1493,
+          "line": 0,
+          "english": "%s: a FOB is going up behind the city.",
+          "vi": "%s: một căn cứ tiền phương đang được xây phía sau thành phố."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "ITS AIRCRAFT ARE LOST WITH IT",
+      "vi": "MÁY BAY TẠI ĐÓ CŨNG BỊ MẤT",
+      "external_ordinal": 12176,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1157,
+          "line": 0,
+          "english": "%s has been overrun: its aircraft are lost with it.",
+          "vi": "%s đã thất thủ: máy bay tại đó cũng bị mất."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "ITS FIRST AIRCRAFT ARE COMING IN",
+      "vi": "NHỮNG MÁY BAY ĐẦU TIÊN ĐANG ĐẾN",
+      "external_ordinal": 12180,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1226,
+          "line": 0,
+          "english": "%s is open: its first aircraft are coming in.",
+          "vi": "%s đã đi vào hoạt động: những máy bay đầu tiên đang đến."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "AIR STRIKE ON %s",
+      "vi": "KHÔNG KÍCH %s",
+      "external_ordinal": 12183,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2658,
+          "line": 0,
+          "english": "Air strike on %s called off over the target: our own men are under every run. The sortie is back on the field.",
+          "vi": "Đã hủy không kích %s khi đến mục tiêu: quân ta đang nằm dưới mọi đường bay. Lượt xuất kích được hoàn lại."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%d OF ITS BOMBS HELD OFF OUR OWN MEN",
+      "vi": "KHÔNG THẢ %d QUẢ BOM ĐỂ TRÁNH QUÂN TA BÊN DƯỚI",
+      "external_ordinal": 12184,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2660,
+          "line": 0,
+          "english": "Air strike on %s: %d of its bombs held off our own men.",
+          "vi": "Không kích %s: không thả %d quả bom để tránh quân ta bên dưới."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "AIR STRIKE ON %s FROM %s",
+      "vi": "KHÔNG KÍCH %s TỪ %s",
+      "external_ordinal": 12185,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2659,
+          "line": 0,
+          "english": "Air strike on %s from %s: over the target in %d s.",
+          "vi": "Không kích %s từ %s: tới mục tiêu sau %d giây."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "OVER THE TARGET IN %d S",
+      "vi": "TỚI MỤC TIÊU SAU %d GIÂY",
+      "external_ordinal": 12186,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2659,
+          "line": 0,
+          "english": "Air strike on %s from %s: over the target in %d s.",
+          "vi": "Không kích %s từ %s: tới mục tiêu sau %d giây."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS BEING LAID",
+      "vi": "%s ĐANG ĐƯỢC XÂY DỰNG",
+      "external_ordinal": 12188,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1198,
+          "line": 0,
+          "english": "%s is being laid: open in %d minutes.",
+          "vi": "%s đang được xây dựng: sử dụng được sau %d phút."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "OPEN IN %d MINUTES",
+      "vi": "SỬ DỤNG ĐƯỢC SAU %d PHÚT",
+      "external_ordinal": 12189,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1198,
+          "line": 0,
+          "english": "%s is being laid: open in %d minutes.",
+          "vi": "%s đang được xây dựng: sử dụng được sau %d phút."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THEIR AIRCRAFT ARE OVER US",
+      "vi": "MÁY BAY ĐỊCH ĐANG BAY TRÊN ĐẦU TA",
+      "external_ordinal": 12195,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9688,
+          "line": 0,
+          "english": "Their aircraft are over us: an air-defence team is training.",
+          "vi": "Máy bay địch đang trên đầu ta: một tổ phòng không đang được huấn luyện."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "AN AIR-DEFENCE TEAM IS TRAINING",
+      "vi": "MỘT TỔ PHÒNG KHÔNG ĐANG ĐƯỢC HUẤN LUYỆN",
+      "external_ordinal": 12196,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9688,
+          "line": 0,
+          "english": "Their aircraft are over us: an air-defence team is training.",
+          "vi": "Máy bay địch đang trên đầu ta: một tổ phòng không đang được huấn luyện."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "HOLD FIRE. FIRE MISSIONS ONLY",
+      "vi": "CHỜ LỆNH KHAI HỎA. CHỈ BẮN KHI NHẬN NHIỆM VỤ HỎA LỰC",
+      "external_ordinal": 12199,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2959,
+          "line": 0,
+          "english": "Batteries: hold fire. Fire missions only.",
+          "vi": "Các khẩu đội: chờ lệnh khai hỏa. Chỉ bắn khi nhận nhiệm vụ hỏa lực."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "STOPPED AT THEIR ANTI-TANK DITCH AT %s, WAITING FOR ENGINEERS TO BRIDGE IT",
+      "vi": "DỪNG TẠI HÀO CHỐNG TĂNG CỦA ĐỊCH Ở %s, ĐANG CHỜ CÔNG BINH BẮC CẦU",
+      "external_ordinal": 12200,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1552,
+          "line": 0,
+          "english": "%s: stopped at their anti-tank ditch at %s, waiting for engineers to bridge it.",
+          "vi": "%s: dừng tại hào chống tăng của địch ở %s, đang chờ công binh bắc cầu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "LOW ON FUEL, GOING BACK TO FILL UP",
+      "vi": "SẮP HẾT NHIÊN LIỆU, QUAY VỀ TIẾP NHIÊN LIỆU",
+      "external_ordinal": 12220,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1523,
+          "line": 0,
+          "english": "%s: low on fuel, going back to fill up.",
+          "vi": "%s: sắp hết nhiên liệu, quay về tiếp nhiên liệu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OUT OF FUEL HERE, WAITING ON A FUEL TRUCK",
+      "vi": "HẾT NHIÊN LIỆU TẠI ĐÂY, ĐANG ĐỢI XE CHỞ NHIÊN LIỆU",
+      "external_ordinal": 12221,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1545,
+          "line": 0,
+          "english": "%s: out of fuel here, waiting on a fuel truck.",
+          "vi": "%s: hết nhiên liệu tại đây, đang đợi xe chở nhiên liệu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS OURS. OBJECTIVE TAKEN",
+      "vi": "%s ĐÃ THUỘC VỀ TA. ĐÃ CHIẾM MỤC TIÊU",
+      "external_ordinal": 12223,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1480,
+          "line": 0,
+          "english": "%s: %s is ours. Objective taken.",
+          "vi": "%s: %s đã thuộc về ta. Đã chiếm mục tiêu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%d FOBS DOWN FOR THE OPENING, ONE BEHIND EVERY STRETCH",
+      "vi": "ĐẶT %d CĂN CỨ TIỀN PHƯƠNG LÚC MỞ MÀN, MỖI ĐOẠN TUYẾN CÓ MỘT CĂN CỨ PHÍA SAU",
+      "external_ordinal": 12224,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8433,
+          "line": 0,
+          "english": "Supreme command: %d FOBs down for the opening, one behind every stretch.",
+          "vi": "Bộ chỉ huy tối cao: đặt %d căn cứ tiền phương lúc mở màn, mỗi đoạn tuyến có một căn cứ phía sau."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "LIFTING OFF, GOING IN AT %s",
+      "vi": "ĐANG CẤT CÁNH, TIẾN TỚI %s",
+      "external_ordinal": 12226,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1520,
+          "line": 0,
+          "english": "%s: lifting off, going in at %s.",
+          "vi": "%s: đang cất cánh, tiến tới %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE ENEMY IS ON ITS ROAD",
+      "vi": "ĐỊCH ĐÃ CHẶN ĐƯỜNG",
+      "external_ordinal": 12230,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1204,
+          "line": 0,
+          "english": "%s is cut off: the enemy is on its road.",
+          "vi": "%s bị cô lập: địch đã chặn đường."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "STORES ON THEIR WAY UP",
+      "vi": "VẬT TƯ ĐANG TRÊN ĐƯỜNG TỚI",
+      "external_ordinal": 12236,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1553,
+          "line": 0,
+          "english": "%s: stores on their way up.",
+          "vi": "%s: vật tư đang trên đường tới."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "FALLING BACK TO %s",
+      "vi": "RÚT VỀ %s",
+      "external_ordinal": 12239,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1160,
+          "line": 0,
+          "english": "%s has broken: falling back to %s.",
+          "vi": "%s đã tan rã: rút về %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s HAS FOUND A WAY BACK",
+      "vi": "%s ĐÃ TÌM ĐƯỢC ĐƯỜNG VỀ",
+      "external_ordinal": 12240,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1165,
+          "line": 0,
+          "english": "%s has found a way back: falling back to %s.",
+          "vi": "%s tìm được đường về: rút về %s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "AN EXCHANGE OF PRISONERS",
+      "vi": "TRAO ĐỔI TÙ BINH",
+      "external_ordinal": 12248,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2731,
+          "line": 0,
+          "english": "An exchange of prisoners: %d of ours are home.",
+          "vi": "Trao đổi tù binh: %d người của ta đã trở về."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%d OF OURS ARE HOME",
+      "vi": "%d NGƯỜI CỦA TA ĐÃ TRỞ VỀ",
+      "external_ordinal": 12249,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2731,
+          "line": 0,
+          "english": "An exchange of prisoners: %d of ours are home.",
+          "vi": "Trao đổi tù binh: %d người của ta đã trở về."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE RAID AT %s CAME TO NOTHING",
+      "vi": "ĐỢT ĐỘT KÍCH TẠI %s KHÔNG ĐẠT KẾT QUẢ",
+      "external_ordinal": 12253,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1567,
+          "line": 0,
+          "english": "%s: the raid at %s came to nothing.",
+          "vi": "%s: đợt đột kích tại %s không đạt kết quả."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s BROKE ON THE WAY",
+      "vi": "%s ĐÃ TAN VỠ TRÊN ĐƯỜNG",
+      "external_ordinal": 12254,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1111,
+          "line": 0,
+          "english": "%s broke on the way: the raid at %s is off.",
+          "vi": "%s tan vỡ trên đường: hủy cuộc đột kích tại %s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "THE RAID AT %s IS OFF",
+      "vi": "HỦY CUỘC ĐỘT KÍCH TẠI %s",
+      "external_ordinal": 12255,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1111,
+          "line": 0,
+          "english": "%s broke on the way: the raid at %s is off.",
+          "vi": "%s tan vỡ trên đường: hủy cuộc đột kích tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE PEN AT %s IS EMPTY",
+      "vi": "NƠI GIAM GIỮ TẠI %s ĐÃ TRỐNG",
+      "external_ordinal": 12257,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1566,
+          "line": 0,
+          "english": "%s: the pen at %s is empty.",
+          "vi": "%s: nơi giam giữ tại %s đã trống."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE RAID ON %s WAS BEATEN OFF",
+      "vi": "ĐỢT ĐỘT KÍCH VÀO %s BỊ ĐẨY LÙI",
+      "external_ordinal": 12259,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1568,
+          "line": 0,
+          "english": "%s: the raid on %s was beaten off.",
+          "vi": "%s: đợt đột kích vào %s bị đẩy lùi."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "GOING TO RECOVER A WRECKED %s AT %s",
+      "vi": "ĐANG ĐI THU HỒI XÁC %s TẠI %s",
+      "external_ordinal": 12263,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1512,
+          "line": 0,
+          "english": "%s: going to recover a wrecked %s at %s.",
+          "vi": "%s: đang đi thu hồi xác %s tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "NO BRIDGE STANDING OVER THE %s -- WAITING ON THE BANK",
+      "vi": "KHÔNG CÓ CẦU BẮC QUA %s -- ĐANG CHỜ Ở BỜ",
+      "external_ordinal": 12266,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1526,
+          "line": 0,
+          "english": "%s: no bridge standing over the %s -- waiting on the bank.",
+          "vi": "%s: không có cầu bắc qua %s -- đang chờ ở bờ."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "GOING TO FILL THE CRATERS ON THE ROAD AT %s",
+      "vi": "ĐANG ĐI LẤP HỐ ĐẠN TRÊN ĐƯỜNG TẠI %s",
+      "external_ordinal": 12270,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1511,
+          "line": 0,
+          "english": "%s: going to fill the craters on the road at %s.",
+          "vi": "%s: đang đi lấp hố đạn trên đường tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OUR GROUND ALL ROUND IT",
+      "vi": "ĐỊA HÌNH XUNG QUANH ĐỀU DO TA GIỮ",
+      "external_ordinal": 12272,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1231,
+          "line": 0,
+          "english": "%s is ours: our ground all round it.",
+          "vi": "%s thuộc về ta: địa hình xung quanh đều do ta giữ."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS NO LONGER OURS",
+      "vi": "%s KHÔNG CÒN THUỘC VỀ TA",
+      "external_ordinal": 12274,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1218,
+          "line": 0,
+          "english": "%s is no longer ours: the fight is in it.",
+          "vi": "%s không còn thuộc về ta: đang giao tranh tại đó."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "THE FIGHT IS IN IT",
+      "vi": "ĐANG GIAO TRANH TẠI ĐÓ",
+      "external_ordinal": 12275,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1218,
+          "line": 0,
+          "english": "%s is no longer ours: the fight is in it.",
+          "vi": "%s không còn thuộc về ta: đang giao tranh tại đó."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "EVERY POINT OF IT HELD",
+      "vi": "ĐÃ KIỂM SOÁT MỌI ĐIỂM",
+      "external_ordinal": 12277,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1229,
+          "line": 0,
+          "english": "%s is ours: every point of it held.",
+          "vi": "%s thuộc về ta: đã kiểm soát mọi điểm."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS NO LONGER WHOLLY OURS",
+      "vi": "%s KHÔNG CÒN HOÀN TOÀN THUỘC VỀ TA",
+      "external_ordinal": 12278,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1219,
+          "line": 0,
+          "english": "%s is no longer wholly ours: point %s lost.",
+          "vi": "%s không còn hoàn toàn thuộc về ta: đã mất điểm %s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "STILL ABOARD. DISMOUNT TO TAKE IT",
+      "vi": "VẪN ĐANG TRÊN XE. XUỐNG XE ĐỂ CHIẾM",
+      "external_ordinal": 12281,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1446,
+          "line": 0,
+          "english": "%s, flag %s: still aboard. Dismount to take it.",
+          "vi": "%s, cờ %s: vẫn đang trên xe. Xuống xe để chiếm."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "WE ARE IN THEIR LINE AT %s",
+      "vi": "TA ĐÃ VÀO TUYẾN ĐỊCH TẠI %s",
+      "external_ordinal": 12283,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10378,
+          "line": 0,
+          "english": "We are in their line at %s: a strongpoint taken.",
+          "vi": "Ta đã vào tuyến địch tại %s: đã chiếm một cứ điểm."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "A STRONGPOINT TAKEN",
+      "vi": "ĐÃ CHIẾM MỘT CỨ ĐIỂM",
+      "external_ordinal": 12284,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10378,
+          "line": 0,
+          "english": "We are in their line at %s: a strongpoint taken.",
+          "vi": "Ta đã vào tuyến địch tại %s: đã chiếm một cứ điểm."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE HOLD ON THE CITY IS BROKEN",
+      "vi": "KHÔNG CÒN KIỂM SOÁT TOÀN BỘ THÀNH PHỐ",
+      "external_ordinal": 12290,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2240,
+          "line": 0,
+          "english": "A flag is lost: the hold on the city is broken.",
+          "vi": "Đã mất một lá cờ: không còn kiểm soát toàn bộ thành phố."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THEIR HOLD ON THE CITY IS BROKEN",
+      "vi": "ĐỐI PHƯƠNG KHÔNG CÒN KIỂM SOÁT TOÀN BỘ THÀNH PHỐ",
+      "external_ordinal": 12292,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2239,
+          "line": 0,
+          "english": "A flag is back: their hold on the city is broken.",
+          "vi": "Đã giành lại một lá cờ: đối phương không còn kiểm soát toàn bộ thành phố."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "YOUR GENERALS STAND DOWN. NOTHING OF YOURS MOVES BUT ON YOUR ORDERS",
+      "vi": "CÁC TƯỚNG CỦA BẠN NGỪNG ĐIỀU QUÂN. MỌI ĐƠN VỊ CỦA BẠN CHỈ DI CHUYỂN THEO LỆNH CỦA BẠN",
+      "external_ordinal": 12295,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4466,
+          "line": 0,
+          "english": "Full control: your generals stand down. Nothing of yours moves but on your orders.",
+          "vi": "Toàn quyền điều khiển: các tướng của bạn ngừng điều quân. Mọi đơn vị của bạn chỉ di chuyển theo lệnh của bạn."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE ATTACK WAS BEATEN OFF",
+      "vi": "ĐỢT TIẾN CÔNG BỊ ĐẨY LÙI",
+      "external_ordinal": 12298,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1557,
+          "line": 0,
+          "english": "%s: the attack was beaten off.",
+          "vi": "%s: đợt tiến công bị đẩy lùi."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "LIFTING %s UP TO THE LINE AT %s",
+      "vi": "ĐANG ĐƯA %s LÊN TUYẾN TẠI %s",
+      "external_ordinal": 12302,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10134,
+          "line": 0,
+          "english": "UH-60: lifting %s up to the line at %s.",
+          "vi": "UH-60: đang đưa %s lên tuyến tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS AT THE SUPPLY ROAD",
+      "vi": "%s Ở ĐƯỜNG TIẾP TẾ",
+      "external_ordinal": 12303,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1197,
+          "line": 0,
+          "english": "%s is at the supply road: %s.",
+          "vi": "%s ở đường tiếp tế: %s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s IS CONTESTED",
+      "vi": "%s ĐANG TRANH CHẤP",
+      "external_ordinal": 12310,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1202,
+          "line": 0,
+          "english": "%s is contested: both sides have a FOB in it. It pays nobody.",
+          "vi": "%s đang tranh chấp: cả hai bên đều có căn cứ tiền phương trong khu vực này. Không bên nào nhận được điểm tiếp tế."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "BOTH SIDES HAVE A FOB IN IT. IT PAYS NOBODY",
+      "vi": "CẢ HAI BÊN ĐỀU CÓ CĂN CỨ TIỀN PHƯƠNG TRONG KHU VỰC NÀY. KHÔNG BÊN NÀO NHẬN ĐƯỢC ĐIỂM TIẾP TẾ",
+      "external_ordinal": 12311,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1202,
+          "line": 0,
+          "english": "%s is contested: both sides have a FOB in it. It pays nobody.",
+          "vi": "%s đang tranh chấp: cả hai bên đều có căn cứ tiền phương trong khu vực này. Không bên nào nhận được điểm tiếp tế."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE ENEMY HOLDS %s",
+      "vi": "ĐỊCH ĐANG GIỮ %s",
+      "external_ordinal": 12312,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8801,
+          "line": 0,
+          "english": "The enemy holds %s: his FOB stands in it.",
+          "vi": "Địch đang giữ %s: căn cứ tiền phương của chúng nằm trong đó."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "HIS FOB STANDS IN IT",
+      "vi": "CĂN CỨ TIỀN PHƯƠNG CỦA ĐỊCH NẰM TRONG ĐÓ",
+      "external_ordinal": 12313,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8801,
+          "line": 0,
+          "english": "The enemy holds %s: his FOB stands in it.",
+          "vi": "Địch đang giữ %s: căn cứ tiền phương của chúng nằm trong đó."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS OURS NO LONGER",
+      "vi": "%s KHÔNG CÒN THUỘC VỀ TA",
+      "external_ordinal": 12315,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1227,
+          "line": 0,
+          "english": "%s is ours no longer: no FOB of ours stands in it.",
+          "vi": "%s không còn thuộc về ta: không còn căn cứ tiền phương nào của ta ở đó."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "NO FOB OF OURS STANDS IN IT",
+      "vi": "KHÔNG CÒN CĂN CỨ TIỀN PHƯƠNG NÀO CỦA TA Ở ĐÓ",
+      "external_ordinal": 12316,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1227,
+          "line": 0,
+          "english": "%s is ours no longer: no FOB of ours stands in it.",
+          "vi": "%s không còn thuộc về ta: không còn căn cứ tiền phương nào của ta ở đó."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE WAR GOES ON",
+      "vi": "CUỘC CHIẾN TIẾP DIỄN",
+      "external_ordinal": 12319,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2348,
+          "line": 0,
+          "english": "overview\n- FRONTLINES is a war over a whole front in real time. every battle on the front plays at full speed, and the war goes on around it\n\nsetup\n- pick a map from PRE-MADE MAPS or make one with MAP GENERATOR, then choose YOUR SIDE\n- THE MODE is DEFAULT or INFANTRY. DEFAULT is the whole war with armour, artillery, rockets, aircraft and air defence. INFANTRY is lower down this page\n- AI COMMANDER is ECHELON or CLASSIC. CLASSIC is the general from before ECHELON\n- CARRY ON continues your war from where you left it and shows its day and hour. A NEW WAR starts a fresh one\n- every player starts with two diggers and his supply. the general starts the same way and buys its army as you do\n\nzones\n- the front is divided into zones. a zone is held by the forward base standing in it\n- ground is held by what is built on it, an HQ, a forward base, an outpost, or a trench or building with soldiers in it. soldiers on their own hold nothing\n\nthe line\n- THE LINE is the morale of each side, from 100 down to 0\n- nothing drains in the first 15 minutes. after that the side holding fewer zones loses morale\n\nsupply and reinforcements\n- supply comes in by lorry, and every base has one\n- infantry you buy waits at your HQ. right click a spot and a lorry brings 12 soldiers there\n- vehicles drive in from the edge of the map\n\nyour generals\n- your own generals each take a stretch of the front on the STAFF tab\n- hold ALT and drag to draw a line for them to hold. hold CTRL and drag to draw an attack\n\nwinning and losing\n- a side loses when THE LINE reaches 0\n- taking the enemy railhead also wins. it takes 3 soldiers on foot within 70 m of it, with none of the enemy there, for 180 seconds. it cannot be done in the first 5 minutes\n- the war also ends if the enemy general surrenders\n\nthe infantry mode\n- it is played on the city maps, and on MAP GENERATOR at SMALL\n- there are no tanks, no BMP or BRADLEY and no ATGM team. the AT team with its RPGs stays\n- there are no heavy guns or rocket launchers. the mortar sections stay\n- nothing flies except the BLACK HAWK of the West, so there is a helipad for it and no air defence\n- two MAXXPROs with the riflemen in them cost 500 supply\n\nmultiplayer\n- FRONTLINES is first on the GAME row in a MULTIPLAYER lobby\n- players on the same side share nothing. every player has his own SUPPLY and MEN",
+          "vi": "tổng quan\n- CHIẾN TUYẾN là cuộc chiến trên cả một mặt trận diễn ra theo thời gian thực. mọi trận đánh trên mặt trận chạy ở tốc độ thường và cuộc chiến tiếp tục quanh chúng\n\nthiết lập\n- chọn trong BẢN ĐỒ CÓ SẴN hoặc tạo bản đồ bằng TẠO BẢN ĐỒ, sau đó chọn PHE CỦA BẠN\n- CHẾ ĐỘ là MẶC ĐỊNH hoặc BỘ BINH. MẶC ĐỊNH có toàn bộ nội dung cuộc chiến, gồm thiết giáp, pháo binh, rốc-két, máy bay và phòng không. BỘ BINH được giải thích phía dưới trang\n- CHỈ HUY AI là ECHELON hoặc CỔ ĐIỂN. CỔ ĐIỂN là chỉ huy AI trước ECHELON\n- TIẾP TỤC nối lại cuộc chiến từ lúc bạn dừng, hiển thị ngày và giờ. CUỘC CHIẾN MỚI sẽ bắt đầu một cuộc chiến khác\n- mỗi người chơi khởi đầu với hai máy xúc và điểm tiếp tế của riêng mình. vị tướng cũng khởi đầu tương tự và mua lực lượng như bạn\n\nkhu vực\n- mặt trận chia thành nhiều khu vực. một khu vực do căn cứ tiền phương trong đó kiểm soát\n- phần đất do công trình bên trên kiểm soát: sở chỉ huy, căn cứ tiền phương, tiền đồn hoặc chiến hào hay công trình có binh sĩ ở trong. nếu chỉ có binh sĩ thì không kiểm soát đất\n\nsĩ khí chiến tuyến\n- SĨ KHÍ CHIẾN TUYẾN là sĩ khí của mỗi phe, từ 100 xuống 0\n- không giảm trong 15 phút đầu. sau đó phe giữ ít khu vực hơn sẽ mất sĩ khí\n\ntiếp tế và viện binh\n- tiếp tế được vận chuyển bằng xe tải, mỗi căn cứ có một chiếc\n- bộ binh bạn mua đợi ở sở chỉ huy. nhấp chuột phải tại một điểm, xe tải sẽ đưa 12 binh sĩ đến đó\n- phương tiện di chuyển vào từ rìa bản đồ\n\ncác tướng của bạn\n- mỗi vị tướng của bạn nhận một đoạn mặt trận trong thẻ BAN THAM MƯU\n- giữ ALT rồi kéo để vẽ tuyến cần giữ. giữ CTRL rồi kéo để vẽ lệnh tiến công\n\nthắng và thua\n- phe có SĨ KHÍ CHIẾN TUYẾN về 0 sẽ thua\n- chiếm ga tiếp vận địch cũng được tính thắng. cần 3 binh sĩ đi bộ trong vòng 70 m quanh ga, không có địch ở đó, trong 180 giây. không thể thực hiện trong 5 phút đầu\n- cuộc chiến cũng kết thúc nếu vị tướng địch đầu hàng\n\nchế độ bộ binh\n- chơi trên bản đồ thành phố, và trên bản đồ tạo mới ở mức NHỎ\n- không có xe tăng, BMP hoặc BRADLEY hay tổ ATGM. tổ chống tăng với RPG vẫn còn\n- không có pháo hạng nặng hay bệ phóng rốc-két. các khẩu đội súng cối vẫn còn\n- không có phương tiện trên không ngoại trừ BLACK HAWK của Phe Phương Tây, nên vẫn có bãi đáp dành cho nó và không có phòng không\n- hai xe MAXXPRO cùng lính súng trường trong xe có giá 500 điểm tiếp tế\n\nnhiều người chơi\n- CHIẾN TUYẾN đứng đầu dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI\n- những người chơi cùng phe không dùng chung tài nguyên. mỗi người có ĐIỂM TIẾP TẾ và QUÂN SỐ riêng"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "NOTHING MOVES UNTIL THE WAR BEGINS",
+      "vi": "MỌI LỰC LƯỢNG ĐỨNG YÊN CHO ĐẾN KHI CUỘC CHIẾN BẮT ĐẦU",
+      "external_ordinal": 12323,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4740,
+          "line": 0,
+          "english": "Staff: nothing moves until the war begins.",
+          "vi": "Ban tham mưu: mọi lực lượng đứng yên cho đến khi cuộc chiến bắt đầu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "WAVE %d IS BEATEN",
+      "vi": "ĐÃ ĐẨY LÙI ĐỢT %d",
+      "external_ordinal": 12329,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5996,
+          "line": 0,
+          "english": "Wave %d is beaten: %d supply and %d men come up.",
+          "vi": "Đã đẩy lùi đợt %d: nhận thêm %d điểm tiếp tế và %d binh sĩ."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%d SUPPLY AND %d MEN COME UP",
+      "vi": "NHẬN THÊM %d ĐIỂM TIẾP TẾ VÀ %d BINH SĨ",
+      "external_ordinal": 12330,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5996,
+          "line": 0,
+          "english": "Wave %d is beaten: %d supply and %d men come up.",
+          "vi": "Đã đẩy lùi đợt %d: nhận thêm %d điểm tiếp tế và %d binh sĩ."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OUR UNITS TURN BACK AT ITS LINE",
+      "vi": "ĐƠN VỊ CỦA TA SẼ QUAY LẠI Ở RANH GIỚI",
+      "external_ordinal": 12333,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5014,
+          "line": 0,
+          "english": "That is their ground: our units turn back at its line.",
+          "vi": "Đó là khu vực của đối phương: đơn vị của ta sẽ quay lại ở ranh giới."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "FIRE TRENCH DUG",
+      "vi": "ĐÃ ĐÀO CHIẾN HÀO CHIẾN ĐẤU",
+      "external_ordinal": 12346,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 2047,
+          "line": 0,
+          "english": "[nettest] host: a fire trench dug %.0f m ahead of the team, for the joiner's drag (stroke %d, its middle (%.1f, %.1f), the team at (%.1f, %.1f), the way in (%.2f, %.2f))",
+          "vi": "[nettest] máy chủ: đào chiến hào chiến đấu cách tổ %.0f m phía trước, để kiểm thao tác kéo của máy khách (nét %d, tâm (%.1f, %.1f), tổ tại (%.1f, %.1f), hướng vào (%.2f, %.2f))"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s WAS HIT BY A DRONE ON THE ROAD",
+      "vi": "%s BỊ UAV ĐÁNH TRÚNG TRÊN ĐƯỜNG",
+      "external_ordinal": 12365,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2491,
+          "line": 0,
+          "english": "A supply lorry bound for %s was hit by a drone on the road.",
+          "vi": "Xe tải tiếp tế đến %s bị UAV đánh trúng trên đường."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s WAS AMBUSHED ON THE ROAD",
+      "vi": "%s BỊ PHỤC KÍCH TRÊN ĐƯỜNG",
+      "external_ordinal": 12366,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2489,
+          "line": 0,
+          "english": "A supply lorry bound for %s was ambushed on the road.",
+          "vi": "Xe tải tiếp tế đến %s bị phục kích trên đường."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s WAS HIT ON THE ROAD",
+      "vi": "%s BỊ ĐÁNH TRÚNG TRÊN ĐƯỜNG",
+      "external_ordinal": 12367,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2322,
+          "line": 0,
+          "english": "A lorry carrying %s was hit on the road: %d lost.",
+          "vi": "Một xe tải chở %s bị đánh trúng trên đường: mất %d."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s TOOK %d PRISONERS",
+      "vi": "%s BẮT ĐƯỢC %d TÙ BINH",
+      "external_ordinal": 12388,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 326,
+          "line": 0,
+          "english": "%s took %d prisoners, the first%s.",
+          "vi": "%s bắt %d tù binh, người đầu tiên%s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%d OF OUR MEN WERE TAKEN",
+      "vi": "%d NGƯỜI CỦA TA ĐÃ BỊ BẮT",
+      "external_ordinal": 12392,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 877,
+          "line": 0,
+          "english": "%d of our men were taken from %s.",
+          "vi": "%d người của ta đã bị bắt tại %s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "RADAR HAS FIXED A BATTERY OF THEIRS AT %s",
+      "vi": "RA-ĐA ĐÃ XÁC ĐỊNH KHẨU ĐỘI ĐỊCH TẠI %s",
+      "external_ordinal": 12393,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7407,
+          "line": 0,
+          "english": "Radar has fixed a battery of theirs at %s%s.",
+          "vi": "Radar xác định một khẩu đội địch tại %s%s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "THE SEASON TURNS",
+      "vi": "MÙA ĐÃ CHUYỂN",
+      "external_ordinal": 12403,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9476,
+          "line": 0,
+          "english": "The season turns: %s.",
+          "vi": "Mùa chuyển sang %s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "OUR ARMY IS BROKEN",
+      "vi": "QUÂN TA ĐÃ TAN RÃ",
+      "external_ordinal": 12413,
+      "method": "exact_cross_reference_parallel_user_status",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10562,
+          "line": 0,
+          "english": "YOUR ARMY IS BROKEN",
+          "vi": "QUÂN CỦA BẠN ĐÃ TAN RÃ"
+        }
+      ],
+      "manual_review": "Exact .277 plus older .261 key; user parallel status YOUR ARMY IS BROKEN. Preserve change from second person to first person plural."
+    },
+    {
+      "english": "WE HAVE THE %s AT %s",
+      "vi": "TA ĐÃ KIỂM SOÁT %s TẠI %s",
+      "external_ordinal": 12428,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10387,
+          "line": 0,
+          "english": "We have the %s at %s: %s brought in.",
+          "vi": "Ta giữ %s tại %s: đã đưa %s vào."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "OPERATION %s GOES IN WITH %d UNITS",
+      "vi": "CHIẾN DỊCH %s TIẾN VÀO VỚI %d ĐƠN VỊ",
+      "external_ordinal": 12433,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4628,
+          "line": 0,
+          "english": "H-hour: Operation %s goes in with %d units.",
+          "vi": "Giờ G: Chiến dịch %s tiến vào với %d đơn vị."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s, %s, IS PROMOTED %s",
+      "vi": "%s, %s, ĐƯỢC THĂNG CẤP LÊN %s",
+      "external_ordinal": 12434,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1438,
+          "line": 0,
+          "english": "%s, %s, is promoted %s%s.",
+          "vi": "%s, %s, được thăng cấp lên %s%s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "%s GOES OVER TO THE ATTACK AT %s",
+      "vi": "%s CHUYỂN SANG TIẾN CÔNG TẠI %s",
+      "external_ordinal": 12438,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1149,
+          "line": 0,
+          "english": "%s goes over to the attack at %s%s.",
+          "vi": "%s chuyển sang tiến công tại %s%s."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "GENERAL %s HAS THE FRONT. YOUR GENERALS TAKE THEIR ORDERS FROM HIM",
+      "vi": "TƯỚNG %s NẮM QUYỀN TRÊN CHIẾN TUYẾN. CÁC TƯỚNG CỦA BẠN NHẬN LỆNH TỪ ÔNG ẤY",
+      "external_ordinal": 12443,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8434,
+          "line": 0,
+          "english": "Supreme command: General %s has the front. Your generals take their orders from him.",
+          "vi": "Bộ chỉ huy tối cao: Tướng %s nắm quyền trên chiến tuyến. Các tướng của bạn nhận lệnh từ ông ấy."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE MAIN EFFORT IS ON %s'S FRONT",
+      "vi": "HƯỚNG CHỦ YẾU Ở MẶT TRẬN CỦA %s",
+      "external_ordinal": 12444,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8435,
+          "line": 0,
+          "english": "Supreme command: the main effort is on %s's front.",
+          "vi": "Bộ chỉ huy tối cao: hướng chủ yếu ở mặt trận của %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "TAKING LOSSES, FALLING BACK",
+      "vi": "ĐANG CHỊU TỔN THẤT, RÚT LUI",
+      "external_ordinal": 12445,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1554,
+          "line": 0,
+          "english": "%s: taking losses, falling back.",
+          "vi": "%s: đang chịu tổn thất, rút lui."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE ATTACK HAS STALLED, PULLING BACK",
+      "vi": "ĐỢT TIẾN CÔNG BỊ ĐÌNH TRỆ, ĐANG RÚT LUI",
+      "external_ordinal": 12446,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1556,
+          "line": 0,
+          "english": "%s: the attack has stalled, pulling back.",
+          "vi": "%s: đợt tiến công bị đình trệ, đang rút lui."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "LOW ON AMMUNITION, GOING BACK TO REARM",
+      "vi": "SẮP HẾT ĐẠN, QUAY VỀ TIẾP ĐẠN",
+      "external_ordinal": 12447,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1522,
+          "line": 0,
+          "english": "%s: low on ammunition, going back to rearm.",
+          "vi": "%s: sắp hết đạn, quay về tiếp đạn."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OUT OF AMMUNITION, AND NOTHING IS COMING UP",
+      "vi": "ĐÃ HẾT ĐẠN VÀ KHÔNG CÓ TIẾP TẾ NÀO ĐANG TỚI",
+      "external_ordinal": 12448,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1544,
+          "line": 0,
+          "english": "%s: out of ammunition, and nothing is coming up.",
+          "vi": "%s: đã hết đạn và không có tiếp tế nào đang tới."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "LOST THE TARGET",
+      "vi": "ĐÃ MẤT MỤC TIÊU",
+      "external_ordinal": 12451,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1521,
+          "line": 0,
+          "english": "%s: lost the target.",
+          "vi": "%s: đã mất mục tiêu."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "A SALVO COMING IN ON %s, %d SECONDS",
+      "vi": "MỘT LOẠT ĐẠN ĐANG BAY ĐẾN %s, %d GIÂY",
+      "external_ordinal": 12452,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7411,
+          "line": 0,
+          "english": "Radar: a salvo coming in on %s, %d seconds.",
+          "vi": "Radar: một loạt đạn đang bay đến %s, %d giây."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "PULLING %s OUT OF THE FIGHT TO REST AND REARM",
+      "vi": "RÚT %s KHỎI GIAO TRANH ĐỂ NGHỈ VÀ TIẾP ĐẠN",
+      "external_ordinal": 12464,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4449,
+          "line": 0,
+          "english": "Front command: pulling %s out of the fight to rest and rearm.",
+          "vi": "Bộ tư lệnh mặt trận: rút %s khỏi giao tranh để nghỉ và tiếp đạn."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s RELIEVED IN THE LINE",
+      "vi": "%s ĐÃ ĐƯỢC THAY PHIÊN TRÊN TUYẾN",
+      "external_ordinal": 12465,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4440,
+          "line": 0,
+          "english": "Front command: %s relieved in the line.",
+          "vi": "Bộ tư lệnh mặt trận: %s đã được thay phiên trên tuyến."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "%s IS PULLING OUT OF %s WHILE IT STILL CAN",
+      "vi": "%s ĐANG RÚT KHỎI %s KHI VẪN CÒN CÓ THỂ",
+      "external_ordinal": 12466,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4439,
+          "line": 0,
+          "english": "Front command: %s is pulling out of %s while it still can.",
+          "vi": "Bộ tư lệnh mặt trận: %s đang rút khỏi %s khi vẫn còn có thể."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THEY ARE PRESSING US AT %s -- %d UNITS ON THE WAY, THE FIRST THERE IN %d MINUTES",
+      "vi": "ĐỊCH ĐANG GÂY SỨC ÉP TẠI %s -- %d ĐƠN VỊ ĐANG ĐẾN, ĐƠN VỊ ĐẦU TIÊN TỚI SAU %d PHÚT",
+      "external_ordinal": 12468,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4454,
+          "line": 0,
+          "english": "Front command: they are pressing us at %s -- %d units on the way, the first there in %d minutes.",
+          "vi": "Bộ tư lệnh mặt trận: địch đang gây sức ép tại %s -- %d đơn vị đang đến, đơn vị đầu tiên tới sau %d phút."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE RESERVE IS GOING IN AT %s",
+      "vi": "LỰC LƯỢNG DỰ BỊ ĐANG TIẾN VÀO TẠI %s",
+      "external_ordinal": 12469,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4453,
+          "line": 0,
+          "english": "Front command: the reserve is going in at %s.",
+          "vi": "Bộ tư lệnh mặt trận: lực lượng dự bị đang tiến vào tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "THE RESERVE FOLLOWS THE BREAKTHROUGH AT %s",
+      "vi": "LỰC LƯỢNG DỰ BỊ THEO MŨI ĐỘT PHÁ TẠI %s",
+      "external_ordinal": 12470,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4452,
+          "line": 0,
+          "english": "Front command: the reserve follows the breakthrough at %s.",
+          "vi": "Bộ tư lệnh mặt trận: lực lượng dự bị theo mũi đột phá tại %s."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "COUNTERATTACK AT %s -- THROW THEM OUT BEFORE THEY DIG IN",
+      "vi": "PHẢN CÔNG TẠI %s -- ĐẨY ĐỊCH RA TRƯỚC KHI ĐÀO CÔNG SỰ",
+      "external_ordinal": 12471,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4442,
+          "line": 0,
+          "english": "Front command: counterattack at %s -- throw them out before they dig in.",
+          "vi": "Bộ tư lệnh mặt trận: phản công tại %s -- đẩy địch ra trước khi đào công sự."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "OPERATION %s IS CALLED OFF",
+      "vi": "CHIẾN DỊCH %s ĐÃ HỦY",
+      "external_ordinal": 12472,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7039,
+          "line": 0,
+          "english": "Operation %s is called off: the front is yours.",
+          "vi": "Chiến dịch %s đã hủy: quyền chỉ huy chiến tuyến thuộc về bạn."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "THE FRONT IS YOURS",
+      "vi": "QUYỀN CHỈ HUY CHIẾN TUYẾN THUỘC VỀ BẠN",
+      "external_ordinal": 12473,
+      "method": "exact_source_delimiter_suffix",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7039,
+          "line": 0,
+          "english": "Operation %s is called off: the front is yours.",
+          "vi": "Chiến dịch %s đã hủy: quyền chỉ huy chiến tuyến thuộc về bạn."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "Assault called off",
+      "vi": "Đã hủy đợt tiến công",
+      "external_ordinal": 12616,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 780,
+          "line": 0,
+          "english": "[frontgen] %.0f side %d: the assault called off (%d units, %d men, %.0f strong, %.0f of his seen)",
+          "vi": "[frontgen] %.0f phe %d: đã hủy đợt tiến công (%d đơn vị, %d binh sĩ, binh lực %.0f, thấy %.0f quân địch)"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "an assault on %s",
+      "vi": "một đợt tiến công vào %s",
+      "external_ordinal": 12676,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 756,
+          "line": 0,
+          "english": "[frontgen] %.0f side %d: an assault on %s at (%.0f,%.0f), held by %.0f as it reads it, odds %.2f: %d units, %d men, %.0f strong -- %s",
+          "vi": "[frontgen] %.0f phe %d: tiến công %s tại (%.0f,%.0f), ước tính được giữ bởi %.0f, tương quan %.2f: %d đơn vị, %d binh sĩ, binh lực %.0f -- %s"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "I rate it %.2f.",
+      "vi": "Tôi đánh giá tương quan %.2f.",
+      "external_ordinal": 12689,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 255,
+          "line": 0,
+          "english": "%s %s. I rate it %.2f. %s %s",
+          "vi": "%s %s. Tôi đánh giá tương quan %.2f. %s %s"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "One group at %s, from %s.",
+      "vi": "Một nhóm tại %s, từ %s.",
+      "external_ordinal": 12753,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2304,
+          "line": 0,
+          "english": "One group at %s, from %s. It goes in from its line.",
+          "vi": "Một nhóm tại %s, từ %s. Tiến từ tuyến của mình."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Nobody goes in until all are on their lines.",
+      "vi": "Không ai tiến trước khi mọi nhóm vào tuyến.",
+      "external_ordinal": 12756,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 278,
+          "line": 0,
+          "english": "%d groups, %s. The main effort from %s%s. Nobody goes in until all are on their lines.",
+          "vi": "%d nhóm, %s. Hướng chủ yếu từ %s%s. Không ai tiến trước khi mọi nhóm vào tuyến."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "Nobody goes until all are on their lines.",
+      "vi": "Không ai tiến trước khi mọi nhóm vào tuyến.",
+      "external_ordinal": 12757,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 277,
+          "line": 0,
+          "english": "%d groups at %s: the main effort from %s%s. Nobody goes until all are on their lines.",
+          "vi": "%d nhóm tại %s: hướng chủ yếu từ %s%s. Không ai tiến trước khi mọi nhóm vào tuyến."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "It goes in from its line.",
+      "vi": "Tiến từ tuyến của mình.",
+      "external_ordinal": 12758,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2304,
+          "line": 0,
+          "english": "One group at %s, from %s. It goes in from its line.",
+          "vi": "Một nhóm tại %s, từ %s. Tiến từ tuyến của mình."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "Not all of them are there.",
+      "vi": "Chưa đủ các nhóm vào tuyến.",
+      "external_ordinal": 12761,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2219,
+          "line": 0,
+          "english": "Not all of them are there. Go anyway.",
+          "vi": "Chưa đủ các nhóm vào tuyến. Vẫn tiến."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Everyone is on his line.",
+      "vi": "Tất cả các nhóm đã vào tuyến.",
+      "external_ordinal": 12763,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1444,
+          "line": 0,
+          "english": "Everyone is on his line. Go.",
+          "vi": "Tất cả các nhóm đã vào tuyến. Tiến."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Not strong enough to win.",
+      "vi": "Không đủ mạnh để thắng.",
+      "external_ordinal": 12798,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1822,
+          "line": 0,
+          "english": "it was not strong enough to win.",
+          "vi": "không đủ mạnh để thắng."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "A section down to %d of %d.",
+      "vi": "Một phân đội chỉ còn %d trên %d binh sĩ.",
+      "external_ordinal": 12863,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 842,
+          "line": 0,
+          "english": "A section down to %d of %d. Break contact.",
+          "vi": "Một phân đội chỉ còn %d trên %d binh sĩ. Thoát ly địch."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "What he planned and why, minute by minute, as he wrote it.",
+      "vi": "Kế hoạch của vị tướng và lý do, theo từng phút như ông ấy đã ghi.",
+      "external_ordinal": 12879,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 478,
+          "line": 0,
+          "english": "%s. What he planned and why, minute by minute, as he wrote it.",
+          "vi": "%s. Kế hoạch của vị tướng và lý do, theo từng phút như ông ấy đã ghi."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "What each planned and why, minute by minute, as he wrote it.",
+      "vi": "Kế hoạch của từng vị tướng và lý do, theo từng phút như ông ấy đã ghi.",
+      "external_ordinal": 12880,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 477,
+          "line": 0,
+          "english": "%s. What each planned and why, minute by minute, as he wrote it.",
+          "vi": "%s. Kế hoạch của từng vị tướng và lý do, theo từng phút như ông ấy đã ghi."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "The first man down.",
+      "vi": "Đây là người đầu tiên gục.",
+      "external_ordinal": 12965,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 318,
+          "line": 0,
+          "english": "%s put down %s from %d m%s. The first man down.",
+          "vi": "%s hạ gục %s từ %d m%s. Đây là người đầu tiên gục."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "The longest shot of the day.",
+      "vi": "Phát bắn xa nhất trong ngày.",
+      "external_ordinal": 12966,
+      "method": "manual_exact_source_suffix",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 319,
+          "line": 0,
+          "english": "%s put down %s from %d m%s. The longest shot of the day.",
+          "vi": "%s làm %s gục từ %d m%s. Phát bắn xa nhất trong ngày."
+        }
+      ],
+      "manual_review": "Exact current .277 source key matches end of user source clause; derive Vietnamese from confirmed clause only. No new gameplay information or primary placeholder changes."
+    },
+    {
+      "english": "a machine gunner",
+      "vi": "một xạ thủ súng máy",
+      "external_ordinal": 13119,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2517,
+          "line": 0,
+          "english": "recon team\n- the team has four soldiers. they are a marksman, a drone operator and two riflemen\n- the operator carries 4 FPV drones. select him and right click the ground to send his drones to that area. they go for vehicles first, and a battery lasts 82 seconds\n- select the operator and press FLY IT YOURSELF to fly a drone by hand. one drone flies at a time, and he does not fight while it is up. the keys are on the FLYING A DRONE page of CONTROLS\n- in FRONTLINES it costs 350 supply and 4 MEN\n\nsniper pair\n- the pair is a sniper with a bolt action magnum rifle and a spotter with a suppressed rifle. both wear ghillie suits\n- STEALTH keeps them hidden and OPEN FIRE lets them shoot\n- SCOPE puts you behind the thermal sight. the mouse aims and a click fires. the range is set 25 m at a time, and the laser reads it for you. the keys are on the THROUGH THE SCOPE page of CONTROLS\n- DRONE and a click sends the scout drone there, 35 m up, seeing 100 m around it for 180 seconds. the sniper fires at what it finds out to 196 m. RECALL brings it back\n- the West and the East can train it only while they have a RESEARCH building standing\n- in FRONTLINES it is the RECON SQUAD and costs 300 supply and 2 MEN\n\nspecial forces\n- the team has five soldiers at the top rank. they are a leader, a machine gunner, a sniper, an RPG gunner and a drone operator\n- each carries 10 magazines, 4 grenades and 2 smoke grenades. they never surrender and never break\n- click the card, then click a spot within 400 m of one of your bases. they come down by parachute. right click or ESC cancels\n- the West and the East can have one team at a time\n- DEFEND does not sell them. in FRONTLINES they cost 900 and land on your own ground, up to 150 m behind your front line",
+          "vi": "tổ trinh sát\n- tổ có bốn binh sĩ: một xạ thủ thiện xạ, một người điều khiển UAV và hai lính súng trường\n- người điều khiển mang 4 UAV FPV. Chọn nhân vật và nhấp chuột phải mặt đất để gửi UAV tới khu vực. Trong game, phương tiện được ưu tiên và pin có thời lượng 82 giây\n- chọn người điều khiển và nhấn TỰ ĐIỀU KHIỂN để tự lái UAV trong game. Mỗi lần một chiếc bay, nhân vật không giao chiến khi UAV đang bay. Phím tắt nằm trên trang ĐIỀU KHIỂN UAV của ĐIỀU KHIỂN\n- trong CHIẾN TUYẾN giá 350 điểm tiếp tế và 4 QUÂN SỐ\n\ncặp bắn tỉa\n- gồm lính bắn tỉa với súng trường magnum lên đạn bằng tay và người quan sát với súng giảm thanh. Cả hai mặc đồ ngụy trang ghillie\n- TÀNG HÌNH giữ họ ẩn nấp, KHAI HỎA cho phép bắn\n- ỐNG NGẮM đưa người chơi vào chế độ nhìn qua ống ngắm ảnh nhiệt trong game. Chuột ngắm và nhấp để bắn. Cự ly trong game đổi từng 25 m, laser đọc cự ly. Phím tắt ở trang QUA ỐNG NGẮM của ĐIỀU KHIỂN\n- chọn UAV rồi nhấp để gửi UAV trinh sát tới đó. Trong game, UAV ở độ cao 35 m, quan sát phạm vi 100 m xung quanh trong 180 giây. Lính bắn tỉa bắn mục tiêu phát hiện tới 196 m. THU HỒI gọi UAV về\n- phe Phương Tây và Phương Đông chỉ huấn luyện được khi công trình NGHIÊN CỨU hoạt động\n- trong CHIẾN TUYẾN là TIỂU ĐỘI TRINH SÁT, giá 300 điểm tiếp tế và 2 QUÂN SỐ\n\nlực lượng đặc nhiệm\n- tổ có năm binh sĩ quân hàm cao nhất: tổ trưởng, xạ thủ súng máy, lính bắn tỉa, xạ thủ RPG và người điều khiển UAV\n- mỗi binh sĩ mang 10 băng đạn, 4 lựu đạn và 2 lựu đạn khói. Họ không đầu hàng và không suy sụp sĩ khí trong game\n- nhấp thẻ rồi nhấp vị trí trong phạm vi 400 m của căn cứ. Họ nhảy dù xuống. Nhấp chuột phải hoặc ESC để hủy\n- phe Phương Tây và Phương Đông mỗi lần có một tổ\n- PHÒNG THỦ không bán tổ này. Trong CHIẾN TUYẾN giá 900 và đổ quân trên địa bàn của bạn, tới 150 m phía sau chiến tuyến"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "a drone operator",
+      "vi": "một người điều khiển UAV",
+      "external_ordinal": 13123,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2517,
+          "line": 0,
+          "english": "recon team\n- the team has four soldiers. they are a marksman, a drone operator and two riflemen\n- the operator carries 4 FPV drones. select him and right click the ground to send his drones to that area. they go for vehicles first, and a battery lasts 82 seconds\n- select the operator and press FLY IT YOURSELF to fly a drone by hand. one drone flies at a time, and he does not fight while it is up. the keys are on the FLYING A DRONE page of CONTROLS\n- in FRONTLINES it costs 350 supply and 4 MEN\n\nsniper pair\n- the pair is a sniper with a bolt action magnum rifle and a spotter with a suppressed rifle. both wear ghillie suits\n- STEALTH keeps them hidden and OPEN FIRE lets them shoot\n- SCOPE puts you behind the thermal sight. the mouse aims and a click fires. the range is set 25 m at a time, and the laser reads it for you. the keys are on the THROUGH THE SCOPE page of CONTROLS\n- DRONE and a click sends the scout drone there, 35 m up, seeing 100 m around it for 180 seconds. the sniper fires at what it finds out to 196 m. RECALL brings it back\n- the West and the East can train it only while they have a RESEARCH building standing\n- in FRONTLINES it is the RECON SQUAD and costs 300 supply and 2 MEN\n\nspecial forces\n- the team has five soldiers at the top rank. they are a leader, a machine gunner, a sniper, an RPG gunner and a drone operator\n- each carries 10 magazines, 4 grenades and 2 smoke grenades. they never surrender and never break\n- click the card, then click a spot within 400 m of one of your bases. they come down by parachute. right click or ESC cancels\n- the West and the East can have one team at a time\n- DEFEND does not sell them. in FRONTLINES they cost 900 and land on your own ground, up to 150 m behind your front line",
+          "vi": "tổ trinh sát\n- tổ có bốn binh sĩ: một xạ thủ thiện xạ, một người điều khiển UAV và hai lính súng trường\n- người điều khiển mang 4 UAV FPV. Chọn nhân vật và nhấp chuột phải mặt đất để gửi UAV tới khu vực. Trong game, phương tiện được ưu tiên và pin có thời lượng 82 giây\n- chọn người điều khiển và nhấn TỰ ĐIỀU KHIỂN để tự lái UAV trong game. Mỗi lần một chiếc bay, nhân vật không giao chiến khi UAV đang bay. Phím tắt nằm trên trang ĐIỀU KHIỂN UAV của ĐIỀU KHIỂN\n- trong CHIẾN TUYẾN giá 350 điểm tiếp tế và 4 QUÂN SỐ\n\ncặp bắn tỉa\n- gồm lính bắn tỉa với súng trường magnum lên đạn bằng tay và người quan sát với súng giảm thanh. Cả hai mặc đồ ngụy trang ghillie\n- TÀNG HÌNH giữ họ ẩn nấp, KHAI HỎA cho phép bắn\n- ỐNG NGẮM đưa người chơi vào chế độ nhìn qua ống ngắm ảnh nhiệt trong game. Chuột ngắm và nhấp để bắn. Cự ly trong game đổi từng 25 m, laser đọc cự ly. Phím tắt ở trang QUA ỐNG NGẮM của ĐIỀU KHIỂN\n- chọn UAV rồi nhấp để gửi UAV trinh sát tới đó. Trong game, UAV ở độ cao 35 m, quan sát phạm vi 100 m xung quanh trong 180 giây. Lính bắn tỉa bắn mục tiêu phát hiện tới 196 m. THU HỒI gọi UAV về\n- phe Phương Tây và Phương Đông chỉ huấn luyện được khi công trình NGHIÊN CỨU hoạt động\n- trong CHIẾN TUYẾN là TIỂU ĐỘI TRINH SÁT, giá 300 điểm tiếp tế và 2 QUÂN SỐ\n\nlực lượng đặc nhiệm\n- tổ có năm binh sĩ quân hàm cao nhất: tổ trưởng, xạ thủ súng máy, lính bắn tỉa, xạ thủ RPG và người điều khiển UAV\n- mỗi binh sĩ mang 10 băng đạn, 4 lựu đạn và 2 lựu đạn khói. Họ không đầu hàng và không suy sụp sĩ khí trong game\n- nhấp thẻ rồi nhấp vị trí trong phạm vi 400 m của căn cứ. Họ nhảy dù xuống. Nhấp chuột phải hoặc ESC để hủy\n- phe Phương Tây và Phương Đông mỗi lần có một tổ\n- PHÒNG THỦ không bán tổ này. Trong CHIẾN TUYẾN giá 900 và đổ quân trên địa bàn của bạn, tới 150 m phía sau chiến tuyến"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "a utility vehicle",
+      "vi": "một xe đa dụng",
+      "external_ordinal": 13138,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2545,
+          "line": 0,
+          "english": "a utility vehicle for the wounded, the prisoners and the rounds: %d of %d",
+          "vi": "xe đa dụng chở thương binh, tù binh và đạn dược: %d trong %d"
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Every cut at once: %d → %d fps (%.1f → %.1f ms a frame).",
+      "vi": "Áp dụng đồng thời mọi mức cắt giảm: %d → %d fps (%.1f → %.1f ms/khung hình).",
+      "external_ordinal": 13301,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1843,
+          "line": 0,
+          "english": "Every cut at once: %d → %d fps (%.1f → %.1f ms a frame). %s Each reading is in the match report.",
+          "vi": "Áp dụng đồng thời mọi mức cắt giảm: %d → %d fps (%.1f → %.1f ms/khung hình). %s Mỗi kết quả đo đều có trong báo cáo trận đấu."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    },
+    {
+      "english": "Each reading is in the match report.",
+      "vi": "Mỗi kết quả đo đều có trong báo cáo trận đấu.",
+      "external_ordinal": 13302,
+      "method": "manual_source_substring_translation",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1843,
+          "line": 0,
+          "english": "Every cut at once: %d → %d fps (%.1f → %.1f ms a frame). %s Each reading is in the match report.",
+          "vi": "Áp dụng đồng thời mọi mức cắt giảm: %d → %d fps (%.1f → %.1f ms/khung hình). %s Mỗi kết quả đo đều có trong báo cáo trận đấu."
+        }
+      ],
+      "manual_review": "Exact current key occurs within user source. Translate only the selected fragment, retaining its own subject and placeholders; no added mechanics."
+    }
+  ],
+  "export": "context/render_supplement/V0277_MACO_SOURCE_CLAUSE_RENDER.json"
+}

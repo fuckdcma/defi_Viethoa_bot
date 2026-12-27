@@ -511,3 +511,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 246: QA độc lập tổng 24.786/30.022 primary (82,56%), 5.236 trống = 3.054 quyết định dạng nguồn +2.182 chưa quyết định. 1.505 ứng viên render mới (12 .275, 1.493 .277), tổng 1.700 hiện hành, 45 trùng alias cũ .256 được tính một lần. 26.740 core+POT, 28.440 optional distinct dictionary keys nếu ghép current render, không phải runtime coverage. 46 blob và 14+6 pin, 22/22 test, 0 lỗi primary/POT/render, 19 số dạng tháng/quân hàm/locale đã giải thích. 449 PENDING, chưa chạy game.
 
 - 247: lập ưu tiên 1.466 key novel .277 chưa khớp. 144 exact substring qua biên từ, gồm 95 suffix/cụm cuối câu có thể đối chiếu ngay; 4 exact .261 (3 trùng substring, 1 riêng), 846 formatted, 475 context. Đây là tín hiệu rà, không phải quyết định không hiển thị. Không đổi số dịch.
+
+- 248: xử lý 145 exact .277 render fragments: 95 source suffix, 49 source substring, 1 older .261 cross-reference + parallel user status. 0 lỗi định dạng/số, tất cả có anchor user-source. Tổng 1.638 .277 candidates, 1.321 novel chưa đối chiếu +7 aligned pending +8 preserve. Không cộng primary, chưa runtime.
