@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 641,
+  "proposed_count": 654,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13395,6 +13395,244 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d",
+      "base_vi": "%d bị hạ    %d đổi phe    %d:%02d",
+      "proposed_vi": "Hạ gục %d    Thu nạp %d    %d:%02d",
+      "reason": "Match-result tally; supplied Chinese 击杀 / 收编 confirms active accomplishments, not own losses. Preserve four arguments and separators.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 319519
+        }
+      ],
+      "chinese_reference": "击杀 %d    收编 %d    %d:%02d",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "  ·  OUT",
+      "base_vi": "  ·  ĐÃ LOẠI",
+      "proposed_vi": "  ·  BỊ LOẠI",
+      "reason": "Match-end team status, passive elimination. Preserve leading spaces.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 319563
+        }
+      ],
+      "chinese_reference": "  ·  出局",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RESUPPLY IN REACH",
+      "base_vi": "Có tiếp tế trong tầm",
+      "proposed_vi": "Trong tầm tiếp đạn",
+      "reason": "Squad deck ammo status; supplied Chinese 附近可补弹 confirms nearby ammunition replenishment, concise.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/squad_deck.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 337063
+        }
+      ],
+      "chinese_reference": "附近可补弹",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "match time  %d:%02d",
+      "base_vi": "Thời gian trận  %d:%02d",
+      "proposed_vi": "Thời lượng trận  %d:%02d",
+      "reason": "Match result timer label, natural and concise.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/defend.gdc",
+          "constant": "151",
+          "type": "String",
+          "line": 254944
+        },
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 319447
+        }
+      ],
+      "chinese_reference": "对局时长  %d:%02d",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%s    match time  %d:%02d",
+      "base_vi": "%s    Thời gian trận  %d:%02d",
+      "proposed_vi": "%s    Thời lượng trận  %d:%02d",
+      "reason": "Same result timer, preserve token ordering and spaces.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 319495
+        }
+      ],
+      "chinese_reference": "%s    对局时长  %d:%02d",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AI ENEMY",
+      "base_vi": "AI địch",
+      "proposed_vi": "AI phe địch",
+      "reason": "Team roster affiliation label, clear entity/stated faction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 339367
+        }
+      ],
+      "chinese_reference": "AI 敌军",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR ARMY HAS NOTHING LEFT IN THE FIGHT",
+      "base_vi": "Quân bạn đã hết lực lượng chiến đấu",
+      "proposed_vi": "Bạn đã hết lực lượng chiến đấu",
+      "reason": "Match-end status, army means force; consistent existing project terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 319627
+        }
+      ],
+      "chinese_reference": "你的军队已无力再战",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SAVE AS",
+      "base_vi": "Lưu thành",
+      "proposed_vi": "Lưu với tên",
+      "reason": "Army menu preset title, natural save-as action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 278279
+        }
+      ],
+      "chinese_reference": "另存为",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "none saved yet",
+      "base_vi": "Chưa có mẫu",
+      "proposed_vi": "Chưa lưu cấu hình nào",
+      "reason": "Same preset screen, consistent with PRESET = cấu hình.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 278375
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REQUISITION",
+      "base_vi": "Trưng dụng",
+      "proposed_vi": "Trang bị lực lượng",
+      "reason": "Purchase screen title; menu row Requisition separately refers to budget, consistent source purpose.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 316713
+        }
+      ],
+      "chinese_reference": "兵力征调",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "[color=#9fd27a][b]unlimited[/b] credits[/color]",
+      "base_vi": "[color=#9fd27a][b]Không giới hạn[/b] điểm[/color]",
+      "proposed_vi": "[color=#9fd27a][b]Không giới hạn[/b] điểm trang bị[/color]",
+      "reason": "Exact purchase currency label, consistent credits left and credits short; tags unchanged.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 316765
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "[color=#c05a4a]no squads. N starts one.[/color]\n",
+      "base_vi": "[color=#c05a4a]Chưa có tiểu đội. Nhấn N để lập đội.[/color]\n",
+      "proposed_vi": "[color=#c05a4a]Chưa có tiểu đội. Nhấn N để tạo một tiểu đội.[/color]\n",
+      "reason": "Same squad noun across instruction; preserve tag and newline.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "216",
+          "type": "String",
+          "line": 316869
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MOUNTED",
+      "base_vi": "Đã lên xe",
+      "proposed_vi": "Trên xe",
+      "reason": "Force setup option paired ON FOOT and campaign unit-card status; neutral across both exact contexts, supplied Chinese 乘车.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_drill.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 26749
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 104034
+        },
+        {
+          "script": "res://scripts/logistics/rts_mounted.gdc",
+          "constant": "329",
+          "type": "String",
+          "line": 230815
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 289004
+        },
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 305437
+        }
+      ],
+      "chinese_reference": "乘车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15169,6 +15407,26 @@
         }
       ],
       "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "%d MEN LOW / 1 MAN LOW",
+      "current_vi": "THIẾU %d QUÂN / Thiếu 1 quân",
+      "reason": "squad_card #90/#91 exact; adjacent #86 full, #87 frac, #89 low and earlier ammo #33 suggest low supply/ammunition count instead of missing personnel, but constant-only extraction cannot prove field binding. No Chinese/official source. Need actual squad card screenshot, preserve both keys pending.",
+      "references": [
+        {
+          "script": "res://scripts/ui/squad_card.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 336893
+        },
+        {
+          "script": "res://scripts/ui/squad_card.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 336897
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
     }
   ],
   "superseded_proposals": [
@@ -15220,8 +15478,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 525,
-    "new": 5,
+    "seq": 532,
+    "new": 6,
     "V02_frozen": true
   }
 }

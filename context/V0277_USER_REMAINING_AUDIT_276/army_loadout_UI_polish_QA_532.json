@@ -1,0 +1,194 @@
+{
+  "scope": "Review selected short force/army/loadout setup labels and preset/currency context; exact source joins and a matching option reference. Nine wording changes only; no game mechanics, weapon behavior or release changes.",
+  "distinct_existing_keys_reviewed": 98,
+  "source_constant_refs_by_script": {
+    "loadout_menu.gdc": 56,
+    "force_menu.gdc": 27,
+    "army_menu.gdc": 20
+  },
+  "source_constant_refs_reviewed": 103,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 156,
+      "english": "%s back to the battle-size force",
+      "old_vi": "Đã khôi phục binh lực chuẩn của %s",
+      "new_vi": "Đã khôi phục lực lượng %s theo quy mô trận",
+      "reason": "Current army setup reset uses battle-size force, consistent with ARMY terminology and supplied Chinese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 278239
+        }
+      ],
+      "chinese_reference": "%s 已恢复为标准规模兵力"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 24,
+      "english": "     R battle-size force     X empty     DELETE remove preset     ESC back",
+      "old_vi": "     R khôi phục binh lực chuẩn     X làm trống     DELETE xóa cấu hình     ESC quay lại",
+      "new_vi": "     R về quy mô trận     X làm trống     DELETE xóa cấu hình     ESC quay lại",
+      "reason": "Compact keyhint for resetting force to configured battle size; preserve whitespace and keys.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 278295
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1506,
+      "english": "MOUNTED puts the wave on its own vehicles: the compartments first, then ",
+      "old_vi": "CƠ GIỚI đưa quân lên các phương tiện của đợt tiến công: vào khoang chở quân trước, rồi ",
+      "new_vi": "TRÊN XE đưa quân lên các phương tiện của đợt tiến công: vào khoang chở quân trước, rồi ",
+      "reason": "Align source option MOUNTED with neutral Trên xe label, preserve existing direct fictional source wording and trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 305805
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "SAVE AS",
+      "base_vi": "Lưu thành",
+      "proposed_vi": "Lưu với tên",
+      "reason": "Army menu preset title, natural save-as action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 278279
+        }
+      ],
+      "chinese_reference": "另存为",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "none saved yet",
+      "base_vi": "Chưa có mẫu",
+      "proposed_vi": "Chưa lưu cấu hình nào",
+      "reason": "Same preset screen, consistent with PRESET = cấu hình.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 278375
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REQUISITION",
+      "base_vi": "Trưng dụng",
+      "proposed_vi": "Trang bị lực lượng",
+      "reason": "Purchase screen title; menu row Requisition separately refers to budget, consistent source purpose.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 316713
+        }
+      ],
+      "chinese_reference": "兵力征调",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "[color=#9fd27a][b]unlimited[/b] credits[/color]",
+      "base_vi": "[color=#9fd27a][b]Không giới hạn[/b] điểm[/color]",
+      "proposed_vi": "[color=#9fd27a][b]Không giới hạn[/b] điểm trang bị[/color]",
+      "reason": "Exact purchase currency label, consistent credits left and credits short; tags unchanged.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 316765
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "[color=#c05a4a]no squads. N starts one.[/color]\n",
+      "base_vi": "[color=#c05a4a]Chưa có tiểu đội. Nhấn N để lập đội.[/color]\n",
+      "proposed_vi": "[color=#c05a4a]Chưa có tiểu đội. Nhấn N để tạo một tiểu đội.[/color]\n",
+      "reason": "Same squad noun across instruction; preserve tag and newline.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "216",
+          "type": "String",
+          "line": 316869
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MOUNTED",
+      "base_vi": "Đã lên xe",
+      "proposed_vi": "Trên xe",
+      "reason": "Force setup option paired ON FOOT and campaign unit-card status; neutral across both exact contexts, supplied Chinese 乘车.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_drill.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 26749
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 104034
+        },
+        {
+          "script": "res://scripts/logistics/rts_mounted.gdc",
+          "constant": "329",
+          "type": "String",
+          "line": 230815
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 289004
+        },
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 305437
+        }
+      ],
+      "chinese_reference": "乘车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 654,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
