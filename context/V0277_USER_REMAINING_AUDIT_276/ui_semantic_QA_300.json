@@ -1,0 +1,218 @@
+{
+  "build": "27690032",
+  "canonical_edits": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 37,
+      "english": "DRAMATIC",
+      "old_vi": "KỊCH TÍNH",
+      "new_vi": "TƯƠNG PHẢN MẠNH",
+      "reason": "enhanced_lighting.gdc #9 is visual preset; official Chinese 反差色 supports contrast, not narrative drama.",
+      "official_zh": "反差色",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/enhanced_lighting.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 146034
+        }
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 53,
+      "english": "GOLD STANDARD",
+      "old_vi": "VÀNG CHUẨN",
+      "new_vi": "TIÊU CHUẨN VÀNG",
+      "reason": "Exact preset name in enhanced_lighting.gdc #3, lighting_switch and hotkeys. Natural Vietnamese equivalent of the source name.",
+      "official_zh": "黄金标准",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 48767
+        },
+        {
+          "script": "res://scripts/fx/enhanced_lighting.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 145938
+        },
+        {
+          "script": "res://scripts/ui/lighting_switch.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 314799
+        }
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 54,
+      "english": "GOLD STANDARD LIGHTING",
+      "old_vi": "ÁNH SÁNG VÀNG CHUẨN",
+      "new_vi": "ÁNH SÁNG TIÊU CHUẨN VÀNG",
+      "reason": "Exact hotkey option #103; preserve relation to GOLD STANDARD preset.",
+      "official_zh": "黄金标准光照",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 48763
+        }
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 143,
+      "english": "SOLDIERS DIG TUNNELS",
+      "old_vi": "BINH SĨ ĐANG ĐÀO ĐƯỜNG HẦM",
+      "new_vi": "CẦN BINH SĨ ĐỂ ĐÀO ĐƯỜNG HẦM",
+      "reason": "digger_word.gdc #1; official Chinese describes required actor, not an activity in progress.",
+      "official_zh": "地道须由士兵挖掘",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/digger_word.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 301194
+        }
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 144,
+      "english": "SOLDIERS LAY MINES",
+      "old_vi": "BINH SĨ ĐANG RẢI MÌN",
+      "new_vi": "CẦN BINH SĨ ĐỂ RẢI MÌN",
+      "reason": "digger_word.gdc #0; official Chinese describes required actor, not an activity in progress.",
+      "official_zh": "地雷须由士兵布设",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/digger_word.gdc",
+          "constant": "0",
+          "type": "String",
+          "line": 301190
+        }
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 146,
+      "english": "SOLDIERS REPAIR THIS",
+      "old_vi": "BINH SĨ ĐANG SỬA CHỮA",
+      "new_vi": "CẦN BINH SĨ ĐỂ SỬA CHỮA",
+      "reason": "digger_word.gdc #2; official Chinese describes required actor, not an activity in progress.",
+      "official_zh": "须由士兵修理",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/digger_word.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 301210
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 421,
+      "english": "ARTILLERY!",
+      "old_vi": "PHÁO BINH!",
+      "new_vi": "PHÁO KÍCH!",
+      "reason": "squad_talk.gdc #910; an alarm call for incoming shelling, Chinese 炮击！, not the branch of service.",
+      "official_zh": "炮击！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "910",
+          "type": "String",
+          "line": 31203
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 492,
+      "english": "BREAK",
+      "old_vi": "PHÁ VỠ",
+      "new_vi": "NGHỈ GIỮA ĐỢT",
+      "reason": "Defend mode inter-wave pause. defend.gdc #12 followed by LULL #13; wave timer text at #115–118. Not the verb break through.",
+      "official_zh": "间歇",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/defend.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 254844
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 498,
+      "english": "BREATH",
+      "old_vi": "HƠI THỞ",
+      "new_vi": "NÍN THỞ",
+      "reason": "hotkey_book.gdc #358 scope_breath, #359 HOLD HIS BREATH, #360 shorthand label. Chinese 屏息.",
+      "official_zh": "屏息",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "360",
+          "type": "String",
+          "line": 49903
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 548,
+      "english": "CASUALTY",
+      "old_vi": "THƯƠNG VONG",
+      "new_vi": "THƯƠNG BINH",
+      "reason": "utility_vehicle.gdc #28 adjacent to IDLE, PRISONERS, DELIVER; mode for transporting a wounded individual, not total casualties.",
+      "official_zh": "伤员",
+      "script_refs": [
+        {
+          "script": "res://scripts/vehicles/utility_vehicle.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 390345
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2413,
+      "english": "YOU HAVE ONE",
+      "old_vi": "BẠN CÓ MỘT",
+      "new_vi": "ĐÃ CÓ",
+      "reason": "royale_shop.gdc #98 follows purchase restrictions (TWO AT MOST, ONE A SQUAD). Existing ownership, not vague numerical fragment.",
+      "official_zh": "已拥有",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/royale_shop.gdc",
+          "constant": "98",
+          "type": "String",
+          "line": 268182
+        }
+      ]
+    }
+  ],
+  "base_additional_proposals": 23,
+  "base_superseded": 1,
+  "deferred": [
+    {
+      "key": "LIGHT",
+      "reason": "Different meanings observed in front_start, benchmark and airburst contexts; source Chinese 时段 applies to a different intended UI meaning. Preserve until localized lookup context verified."
+    },
+    {
+      "key": "WHOLE",
+      "reason": "Sandbox squad status and medic tent status use same key; existing NGUYÊN VẸN works in both, no automatic replacement with ĐÃ BÌNH PHỤC."
+    }
+  ],
+  "qa": "Exact canonical keys/ordinals, all replacements NFC and placeholder/number/tag/whitespace checks pass; base review remains proposal only, V02 package frozen and original release unchanged.",
+  "runtime": "NOT_TESTED"
+}

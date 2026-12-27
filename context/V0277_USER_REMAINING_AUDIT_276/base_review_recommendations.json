@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 45,
+  "proposed_count": 67,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -475,52 +475,6 @@
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     },
     {
-      "english": "GARRISON",
-      "base_vi": "Trấn giữ",
-      "proposed_vi": "ĐÓNG QUÂN",
-      "reason": "Fortify menu action; align command names across target dictionary.",
-      "script_refs": [
-        {
-          "script": "res://scripts/logistics/rts_commander.gdc",
-          "constant": "2",
-          "type": "String",
-          "line": 224497
-        },
-        {
-          "script": "res://scripts/mission/editor/mission_editor.gdc",
-          "constant": "349",
-          "type": "String",
-          "line": 241139
-        },
-        {
-          "script": "res://scripts/mission/mission_problems.gdc",
-          "constant": "103",
-          "type": "String",
-          "line": 243373
-        },
-        {
-          "script": "res://scripts/mission/tasks/mission_library.gdc",
-          "constant": "88",
-          "type": "String",
-          "line": 246327
-        },
-        {
-          "script": "res://scripts/mission/tasks/mission_orders.gdc",
-          "constant": "16",
-          "type": "String",
-          "line": 246413
-        },
-        {
-          "script": "res://scripts/ui/fortify_menu.gdc",
-          "constant": "21",
-          "type": "String",
-          "line": 305855
-        }
-      ],
-      "official_zh": "驻守",
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
-    },
-    {
       "english": "MID",
       "base_vi": "Trung bình",
       "proposed_vi": "GIỮA",
@@ -936,6 +890,511 @@
         }
       ],
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY BACK",
+      "base_vi": "Đã nối lại tiếp tế",
+      "proposed_vi": "HOÀN LẠI ĐIỂM TIẾP TẾ",
+      "reason": "supply_net.gdc #307 next to +%d and stranded. Chinese 补给退还 confirms resource refund, not reconnection of a supply line.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 238303
+        }
+      ],
+      "official_zh": "补给退还",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY A DELIVERY",
+      "base_vi": "Vật tư mỗi chuyến",
+      "proposed_vi": "ĐIỂM TIẾP TẾ MỖI CHUYẾN",
+      "reason": "fob_menu.gdc #84 immediately after %d SUPPLY. Distinguish resource points from ammunition load.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/skirmish_sheet.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 271786
+        },
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 279267
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 304430
+        }
+      ],
+      "official_zh": "每次送达补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY A MINUTE",
+      "base_vi": "Vật tư mỗi phút",
+      "proposed_vi": "ĐIỂM TIẾP TẾ MỖI PHÚT",
+      "reason": "fob_menu.gdc #23 resource rate; separate ammunition and lorry counters.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 279055
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 304238
+        }
+      ],
+      "official_zh": "每分钟补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY BONUS ON EVERY DELIVERY",
+      "base_vi": "Vật tư thêm mỗi chuyến",
+      "proposed_vi": "ĐIỂM TIẾP TẾ THƯỞNG MỖI CHUYẾN",
+      "reason": "town_banner.gdc #67 immediately after town/flag capture count and percentage bonus. Resource income, not physical goods.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/town_banner.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 341247
+        }
+      ],
+      "official_zh": "每次运送都有补给加成",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RE-ARM WAITS FOR %d SUPPLY",
+      "base_vi": "Cần %d vật tư để bổ sung đạn",
+      "proposed_vi": "CHỜ ĐỦ %d ĐIỂM TIẾP TẾ ĐỂ BỔ SUNG ĐẠN",
+      "reason": "hover_plate.gdc #108 before RE-ARMING; game resource check.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 310443
+        }
+      ],
+      "official_zh": "补充弹药需等待 %d 补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Calls the building off. The supply it cost comes back.",
+      "base_vi": "Hủy xây công trình và hoàn lại số vật tư đã chi.",
+      "proposed_vi": "Hủy xây công trình và hoàn lại số điểm tiếp tế đã chi.",
+      "reason": "ui_guide_words.gdc #392 after site_cancel, CANCEL; clearly a refunded resource price.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "392",
+          "type": "String",
+          "line": 348441
+        }
+      ],
+      "official_zh": "取消这座建筑。花掉的补给会退还。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO SUPPLY",
+      "base_vi": "Thiếu vật tư",
+      "proposed_vi": "KHÔNG CÓ ĐIỂM TIẾP TẾ",
+      "reason": "Game purchase/order resource restriction, exact official Chinese and NOT ENOUGH SUPPLY companion.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/jdam_strike.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 213995
+        },
+        {
+          "script": "res://scripts/logistics/jet_strike.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 214081
+        },
+        {
+          "script": "res://scripts/logistics/napalm_strike.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 215499
+        },
+        {
+          "script": "res://scripts/logistics/shahed_strike.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 235797
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "587",
+          "type": "String",
+          "line": 293410
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 323509
+        },
+        {
+          "script": "res://scripts/vehicles/radar_truck.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 388063
+        },
+        {
+          "script": "res://scripts/weapons/mine_field.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 395233
+        }
+      ],
+      "official_zh": "无补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NOT ENOUGH SUPPLY",
+      "base_vi": "Thiếu vật tư",
+      "proposed_vi": "KHÔNG ĐỦ ĐIỂM TIẾP TẾ",
+      "reason": "Exact outpost/place/build and supply_net resource restrictions; not absence of physical ammunition.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_garrison.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 74613
+        },
+        {
+          "script": "res://scripts/core/net_post_runners.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 84426
+        },
+        {
+          "script": "res://scripts/logistics/digger_book.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 174889
+        },
+        {
+          "script": "res://scripts/logistics/outpost_garrison.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 216757
+        },
+        {
+          "script": "res://scripts/logistics/outpost_medics.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 217129
+        },
+        {
+          "script": "res://scripts/logistics/para_drop.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 217706
+        },
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "330",
+          "type": "String",
+          "line": 224885
+        },
+        {
+          "script": "res://scripts/logistics/shahed_strike.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 235801
+        },
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "321",
+          "type": "String",
+          "line": 238359
+        },
+        {
+          "script": "res://scripts/modes/royale_pact.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 267704
+        },
+        {
+          "script": "res://scripts/ui/build_mask.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 279879
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "598",
+          "type": "String",
+          "line": 293458
+        },
+        {
+          "script": "res://scripts/ui/ied_marks.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 313615
+        },
+        {
+          "script": "res://scripts/ui/ied_place.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 313733
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 323513
+        }
+      ],
+      "official_zh": "补给不足",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%s has run out of tickets",
+      "base_vi": "%s đã hết điểm trận",
+      "proposed_vi": "%s đã hết điểm lực lượng",
+      "reason": "Use established TICKETS proposal; official Chinese 兵力点.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/rts_conquest.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 268296
+        }
+      ],
+      "official_zh": "%s的兵力点已耗尽",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Hold more flags than the enemy. His tickets run down.",
+      "base_vi": "Giữ nhiều cờ hơn để làm giảm điểm trận của địch.",
+      "proposed_vi": "Giữ nhiều cờ hơn địch. Điểm lực lượng của địch sẽ giảm dần.",
+      "reason": "Use established TICKETS label with its in-game countdown.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "388",
+          "type": "String",
+          "line": 340623
+        }
+      ],
+      "official_zh": "占领的据点比敌人多，他的兵力点就会不断减少。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A whole rifle squad, trained as one: riflemen, two machine gunners, an RPG gunner, a medic, a marksman and an ammunition carrier.",
+      "base_vi": "Tiểu đội súng trường được huấn luyện cùng nhau, gồm lính súng trường, hai xạ thủ súng máy, một xạ thủ RPG, một quân y, một lính thiện xạ và một lính tải đạn.",
+      "proposed_vi": "Cả một tiểu đội bộ binh được huấn luyện cùng lúc, gồm lính súng trường, hai xạ thủ súng máy, một xạ thủ RPG, một quân y, một xạ thủ thiện xạ và một lính tải đạn.",
+      "reason": "Align RIFLE SQUAD proposal with official Chinese 步兵班; preserving source roster, no extra mechanics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "722",
+          "type": "String",
+          "line": 349909
+        }
+      ],
+      "official_zh": "一整个步兵班，一次训练完成：若干步枪兵、两名机枪手、一名 RPG 射手、一名医疗兵、一名精确射手和一名弹药手。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "INFANTRY tab, RIFLE SQUAD",
+      "base_vi": "Mở mục Bộ binh rồi chọn Tiểu đội súng trường",
+      "proposed_vi": "Mở mục BỘ BINH rồi chọn TIỂU ĐỘI BỘ BINH",
+      "reason": "Match actual proposed UI names, not literal rifle squad.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "252",
+          "type": "String",
+          "line": 260850
+        }
+      ],
+      "official_zh": "【步兵】选项，【步兵班】",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The barracks is built. Open the INFANTRY tab and train a RIFLE SQUAD.",
+      "base_vi": "Doanh trại đã xây xong. Mở thẻ Bộ binh và huấn luyện một Tiểu đội súng trường.",
+      "proposed_vi": "Doanh trại đã xây xong. Mở mục BỘ BINH và huấn luyện một TIỂU ĐỘI BỘ BINH.",
+      "reason": "Tutorial button names aligned with RIFLE SQUAD and INFANTRY proposals.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 260006
+        }
+      ],
+      "official_zh": "兵营已建成。打开【步兵】选项，训练一个【步兵班】。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The rifle squad is training",
+      "base_vi": "Đang huấn luyện tiểu đội súng trường",
+      "proposed_vi": "Đang huấn luyện tiểu đội bộ binh",
+      "reason": "Same unit as uppercase label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "261",
+          "type": "String",
+          "line": 260886
+        }
+      ],
+      "official_zh": "步兵班正在训练",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Train a rifle squad",
+      "base_vi": "Huấn luyện tiểu đội súng trường",
+      "proposed_vi": "Huấn luyện một tiểu đội bộ binh",
+      "reason": "Same unit as uppercase label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "247",
+          "type": "String",
+          "line": 260826
+        }
+      ],
+      "official_zh": "训练一个步兵班",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One of the ready-made squads from FRONTLINES and SKIRMISH.",
+      "base_vi": "Một tiểu đội có sẵn từ chế độ Tiền tuyến và Giao tranh.",
+      "proposed_vi": "Một tiểu đội có sẵn từ chế độ CHIẾN TUYẾN và GIAO TRANH.",
+      "reason": "Mode names; retain distinct physical front line terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "406",
+          "type": "String",
+          "line": 344347
+        }
+      ],
+      "official_zh": "来自【前线】和【遭遇战】的预设小队之一。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The ready-made squads from FRONTLINES and SKIRMISH. Pick one, then click the map: the whole squad goes down there.",
+      "base_vi": "Các tiểu đội có sẵn từ chế độ Tiền tuyến và Giao tranh. Chọn một đội rồi nhấp vào bản đồ để đặt cả đội.",
+      "proposed_vi": "Các tiểu đội có sẵn từ chế độ CHIẾN TUYẾN và GIAO TRANH. Chọn một tiểu đội rồi nhấp vào bản đồ để đặt cả tiểu đội tại đó.",
+      "reason": "Mode names and consistent unit-level terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "398",
+          "type": "String",
+          "line": 344307
+        }
+      ],
+      "official_zh": "来自【前线】和【遭遇战】的预设小队。选一个，然后点击地图：整个小队就会放在那里。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FRONTLINES is the whole front in real time, town by town, and the MAP GENERATOR makes you a new map every time with its own cities, rivers, hills and woods.",
+      "base_vi": "Tiền tuyến mô phỏng toàn tuyến theo thời gian thực qua từng thị trấn. Trình tạo bản đồ tạo bản đồ mới mỗi lần, với thành phố, sông, đồi và rừng riêng.",
+      "proposed_vi": "CHIẾN TUYẾN mô phỏng toàn chiến tuyến theo thời gian thực qua từng thị trấn. TRÌNH TẠO BẢN ĐỒ tạo một bản đồ mới mỗi lần, với thành phố, sông, đồi và rừng riêng.",
+      "reason": "Mode title versus physical front; matches existing glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 316435
+        }
+      ],
+      "official_zh": "在【前线】模式下，战斗沿整条战线实时展开，你需要逐个争夺沿线的城镇。【地图生成器】每次都会生成一张全新的地图，城市、河流、山丘和树林的分布也各不相同。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Which storey of the building you are looking into. Your colour is your men on that floor, the enemy's is theirs, and the brighter the more of them. The numbers come up when your men are inside or you click the building.",
+      "base_vi": "Các tầng của tòa nhà. Mỗi màu ứng với một phe, màu càng sáng thì tầng đó càng đông quân của phe ấy. Quân số xuất hiện khi lính của bạn ở trong nhà hoặc khi bạn nhấp vào nhà.",
+      "proposed_vi": "Tầng của tòa nhà mà bạn đang quan sát. Màu của mỗi phe biểu thị binh sĩ thuộc phe đó trên tầng này; màu càng sáng thì càng đông. Số tầng hiện lên khi binh sĩ của bạn ở trong nhà hoặc khi bạn nhấp vào nhà.",
+      "reason": "Official Chinese 楼层号 confirms displayed numbers are floor numbers, not troop counts.",
+      "script_refs": [],
+      "official_zh": "你正在查看建筑的哪一层。你方颜色代表该层的你方士兵，敌方颜色代表敌人，越亮人越多。你的士兵在里面或你点击建筑时，楼层号会出现。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your men are inside, so the roof is off and you can see in. This small button puts a roof back on, or takes it off, on any house.",
+      "base_vi": "Quân của anh đã vào nhà nên mái được ẩn đi để anh nhìn thấy bên trong. Nút nhỏ này dùng để hiện hoặc ẩn mái của bất kỳ ngôi nhà nào.",
+      "proposed_vi": "Binh sĩ của bạn đã vào nhà nên mái được ẩn, giúp bạn quan sát bên trong. Nút nhỏ này dùng để hiện hoặc ẩn mái của bất kỳ ngôi nhà nào.",
+      "reason": "Tutorial address consistent with surrounding bạn, not sudden anh; preserve UI function.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 259566
+        }
+      ],
+      "official_zh": "你的士兵在屋里，所以屋顶会自动隐藏，让你观察内部。点击这个小按钮，就可以手动显示或隐藏建筑的屋顶。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your men are digging it in",
+      "base_vi": "Quân ta đang đào",
+      "proposed_vi": "Binh sĩ của bạn đang xây dựng căn cứ",
+      "reason": "Official Chinese 你的士兵正在修筑基地; source context is base construction, not an unspecified digging action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 261074
+        }
+      ],
+      "official_zh": "你的士兵正在修筑基地",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Top left is its price in supply and in men.",
+      "base_vi": "Góc trên bên trái cho biết lượng tiếp tế và quân số cần dùng.",
+      "proposed_vi": "Góc trên bên trái hiển thị số điểm tiếp tế và quân số cần dùng.",
+      "reason": "Separate two gameplay currencies; no change to game logic.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 350605
+        }
+      ],
+      "official_zh": "左上角是它的价格：补给和兵员。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "What you have to spend: supply, men and the capture points.",
+      "base_vi": "Vật tư, quân số hiện có và các cứ điểm đang kiểm soát.",
+      "proposed_vi": "Điểm tiếp tế, quân số hiện có và các cứ điểm đang kiểm soát.",
+      "reason": "Match resource label; keep capture points as territorial objectives, not a spendable currency.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 348829
+        }
+      ],
+      "official_zh": "你可以花的资源：补给、兵员和据点。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -1238,5 +1697,59 @@
       "reason": "Current uppercase SAVES is performance zoom-page savings, titlecase Saves is patch-note saves heading. Existing differing translations correct by context.",
       "status": "KEEP_CONTEXTUAL_VARIANTS"
     }
-  ]
+  ],
+  "superseded_proposals": [
+    {
+      "english": "GARRISON",
+      "base_vi": "Trấn giữ",
+      "proposed_vi": "ĐÓNG QUÂN",
+      "reason": "Prior proposal was superseded by screenshot-led wiki QA 295 and tutorial QA 296, which deliberately match the current actual command label Trấn giữ. Do not change that label to ĐÓNG QUÂN in isolation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 224497
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "349",
+          "type": "String",
+          "line": 241139
+        },
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 243373
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 246327
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_orders.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 246413
+        },
+        {
+          "script": "res://scripts/ui/fortify_menu.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 305855
+        }
+      ],
+      "official_zh": "驻守",
+      "status": "SUPERSEDED_KEEP_V02"
+    }
+  ],
+  "latest_batch": {
+    "seq": 300,
+    "new": 23,
+    "superseded": 1,
+    "V02_frozen": true
+  }
 }
