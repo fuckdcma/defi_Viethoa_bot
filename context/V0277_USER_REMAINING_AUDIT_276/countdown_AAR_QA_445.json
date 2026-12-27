@@ -1,0 +1,56 @@
+{
+  "build": "27690032",
+  "scope": "Generic game timing headings and narrative event title localization.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 175,
+      "english": "TO PREPARE",
+      "old_vi": "CHUẨN BỊ",
+      "new_vi": "THỜI GIAN CHUẨN BỊ",
+      "reason": "Countdown UI heading adjacent TIME LEFT; official 准备时间.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/conquest_hud.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 295448
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 165,
+      "english": "%s GOES",
+      "old_vi": "%s ĐI",
+      "new_vi": "%s BẮT ĐẦU",
+      "reason": "Timeline heading for an operation beginning, official 行动开始, not a bare movement verb.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "193",
+          "type": "String",
+          "line": 274343
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 241,
+      "english": "%d of %d groups on their lines: they go in.",
+      "old_vi": "%d trong %d nhóm đã vào tuyến: bắt đầu tiến.",
+      "new_vi": "%d trong %d nhóm đã vào vị trí: bắt đầu tiến.",
+      "reason": "Post-match narrative status describes groups reaching their assigned start positions, not literal drawn lines.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 274051
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

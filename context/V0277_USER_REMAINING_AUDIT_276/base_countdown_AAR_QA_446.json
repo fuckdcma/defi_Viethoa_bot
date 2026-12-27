@@ -1,0 +1,154 @@
+{
+  "build": "27690032",
+  "scope": "Generic fictional game timing/status and AAR wording, review-only.",
+  "new_base_proposals": [
+    {
+      "english": "H-HOUR",
+      "base_vi": "Giờ nổ súng",
+      "proposed_vi": "Giờ G",
+      "reason": "Exact post-match event label for operation start; official 攻击发起时刻, established Vietnamese military clock designation, not necessarily the moment of firing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "116",
+          "type": "String",
+          "line": 274043
+        }
+      ],
+      "official_zh": "攻击发起时刻",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "terminology_reference": {
+        "source": "Báo Quân đội nhân dân",
+        "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/mot-mua-xuan-hao-hung-anh-dung-kien-cuong-426244",
+        "scope": "Vietnamese term giờ G only; no historical tactics or operational details incorporated."
+      }
+    },
+    {
+      "english": "Nobody believed there.",
+      "base_vi": "Chưa phát hiện quân ở đó.",
+      "proposed_vi": "Đánh giá không có quân địch ở đó.",
+      "reason": "AAR describes an AI belief, official 判断那里没有敌人, not simply no confirmed detection; preserve uncertainty as assessment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 274119
+        }
+      ],
+      "official_zh": "判断那里没有敌人。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Not all came: going with what did.",
+      "base_vi": "Chưa đủ quân. Tiến lên với lực lượng đã đến.",
+      "proposed_vi": "Chưa tập hợp đủ: tiến lên với lực lượng đã đến.",
+      "reason": "Source records incomplete assembly, distinguish units not arriving from generally insufficient strength.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 274339
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN THE RING",
+      "base_vi": "Trong vòng",
+      "proposed_vi": "Quân trong vòng",
+      "reason": "HUD counter, official 圈内人数 indicates number of personnel within circle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 298580
+        }
+      ],
+      "official_zh": "圈内人数",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN ON THE MAP",
+      "base_vi": "Lính trên bản đồ",
+      "proposed_vi": "Quân số trên bản đồ",
+      "reason": "HUD counter label, official 场上人数.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "97",
+          "type": "String",
+          "line": 298584
+        }
+      ],
+      "official_zh": "场上人数",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEIR RESERVES",
+      "base_vi": "Dự bị của địch",
+      "proposed_vi": "Quân dự bị địch",
+      "reason": "Align RESERVES = Quân dự bị and preserve opposing faction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 298548
+        }
+      ],
+      "official_zh": "敌方预备队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "LAND DRONE",
+      "base_vi": "Xe không người lái",
+      "proposed_vi": "Xe mặt đất không người lái",
+      "reason": "Exact fictional vehicle category, align lower-case land drone and official 地面无人车.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 33351
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 276251
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 291262
+        },
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 317033
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "484",
+          "type": "String",
+          "line": 355577
+        },
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 390563
+        }
+      ],
+      "official_zh": "地面无人车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
