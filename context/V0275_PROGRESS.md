@@ -461,3 +461,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 221: sửa 2 khóa AAR/Co-op; kiểm độc lập nguồn Nhật v1.1.3 (27/12, tác giả nêu .277) và nguồn user để xác định biến thể render còn thiếu.
 
 - Lô 222: nguồn tham chiếu Nhật v1.1.3 báo hỗ trợ .277; 76 key exact không có primary/POT, 61 ứng viên Việt dựa vào nguồn anh cung cấp và nhãn đã dịch, 15 cần thêm nguồn/ngữ cảnh. Không nhập vào JSON chính hoặc catalog POT. 26 mục ưu tiên runtime, cộng PvP context UI. Không tính vào 30.022 khóa.
+
+- Lô 223: thêm 2 nhãn CONVERGE, Trap theo đối chiếu fingerprint exact, không tuyên bố ngữ cảnh game đã thử.
