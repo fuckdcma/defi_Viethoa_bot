@@ -1,0 +1,838 @@
+{
+  "scope": "Review current mode setup, character appearance, mission chooser, keep-map and army selection labels. Seven wording fixes; original release preserved.",
+  "distinct_existing_keys_reviewed": 177,
+  "source_constant_refs_by_script": {
+    "auto_battler_page.gdc": 30,
+    "royale_page.gdc": 41,
+    "defend_page.gdc": 26,
+    "front_defend_page.gdc": 22,
+    "survival_page.gdc": 29,
+    "hunt_page.gdc": 20,
+    "royale_roster.gdc": 15,
+    "mission_keep.gdc": 8,
+    "hunt_army_view.gdc": 14,
+    "mission_menu.gdc": 12
+  },
+  "source_constant_refs_reviewed": 217,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1135,
+      "english": "KEEP FOR A MISSION",
+      "old_vi": "GIỮ LẠI CHO MỘT NHIỆM VỤ",
+      "new_vi": "LƯU LÀM NHIỆM VỤ",
+      "reason": "Exact mission-keep button; save the generated map for a mission.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_keep.gdc",
+          "constant": "6",
+          "type": "String",
+          "line": 243261
+        }
+      ],
+      "chinese_reference": "留作任务地图"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1334,
+      "english": "No missions yet. NEW MISSION: make a map, then KEEP FOR A MISSION.",
+      "old_vi": "Chưa có nhiệm vụ nào. NHIỆM VỤ MỚI: tạo bản đồ, rồi chọn GIỮ LẠI CHO MỘT NHIỆM VỤ.",
+      "new_vi": "Chưa có nhiệm vụ nào. Chọn NHIỆM VỤ MỚI để tạo bản đồ, rồi chọn LƯU LÀM NHIỆM VỤ.",
+      "reason": "Use exact revised button label, preserve source sequence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_menu.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 243303
+        }
+      ],
+      "chinese_reference": "还没有任务。【新任务】：先制作一张地图，然后选【保留用于任务】。"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1232,
+      "english": "HIS LOOK  %d",
+      "old_vi": "GÓC NHÌN CỦA ÔNG ẤY  %d",
+      "new_vi": "NGOẠI HÌNH  %d",
+      "reason": "Exact character customization selector following equipment and texture, not the character camera view.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 328687
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 1132,
+      "english": "[mission] KEEP FOR A MISSION: %s on %s, its map kept as it is built",
+      "old_vi": "[mission] GIỮ LÀM NHIỆM VỤ: %s trên %s, bản đồ được lưu như lúc dựng",
+      "new_vi": "[mission] LƯU LÀM NHIỆM VỤ: %s trên %s, lưu nguyên bản đồ vừa tạo",
+      "reason": "Exact same mission-keep label in diagnostic.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_keep.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 243241
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "YOUR ARMY",
+      "base_vi": "Quân của bạn",
+      "proposed_vi": "Lực lượng của bạn",
+      "reason": "Exact survival, hunt and auto-battler selection headers; match YOUR ARMY dynamic header and established force terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 278743
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 313203
+        },
+        {
+          "script": "res://scripts/ui/survival_page.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 338909
+        }
+      ],
+      "chinese_reference": "你的军队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Pick your army first: YOUR ARMY above.",
+      "base_vi": "Chọn quân trước ở mục Quân của bạn phía trên.",
+      "proposed_vi": "Hãy chọn lực lượng trước ở mục Lực lượng của bạn phía trên.",
+      "reason": "Match exact revised selection heading, with natural first-action prompt.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_page.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 313511
+        }
+      ],
+      "chinese_reference": "先选好你的军队：在上方的【你的军队】里。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN, CREWS COUNTED",
+      "base_vi": "Lính, tính cả kíp xe",
+      "proposed_vi": "Quân số, tính cả kíp xe",
+      "reason": "Budget counter refers to personnel including vehicle crews.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 313231
+        }
+      ],
+      "chinese_reference": "士兵（含乘员）",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 676,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "best",
+      "current_vi": "tốt nhất",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_intent.gdc",
+          "constant": "169",
+          "type": "String",
+          "line": 5230
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 6620
+        },
+        {
+          "script": "res://scripts/ai/defend_general.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 13196
+        },
+        {
+          "script": "res://scripts/ai/dig_in.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 14070
+        },
+        {
+          "script": "res://scripts/ai/field_general.gdc",
+          "constant": "148",
+          "type": "String",
+          "line": 15116
+        },
+        {
+          "script": "res://scripts/ai/hull_walk.gdc",
+          "constant": "78",
+          "type": "String",
+          "line": 18424
+        },
+        {
+          "script": "res://scripts/logistics/campaign_ambush.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 164323
+        },
+        {
+          "script": "res://scripts/logistics/front_reserve.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 180599
+        },
+        {
+          "script": "res://scripts/logistics/gambit_assault.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 185025
+        },
+        {
+          "script": "res://scripts/logistics/gambit_go.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 192179
+        },
+        {
+          "script": "res://scripts/logistics/gambit_plan.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 200805
+        },
+        {
+          "script": "res://scripts/logistics/gambit_raid.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 202905
+        },
+        {
+          "script": "res://scripts/logistics/gambit_watch.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 208703
+        },
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 210419
+        },
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "287",
+          "type": "String",
+          "line": 224745
+        },
+        {
+          "script": "res://scripts/logistics/rts_hq_home.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 228909
+        },
+        {
+          "script": "res://scripts/logistics/rts_press.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 232883
+        },
+        {
+          "script": "res://scripts/logistics/rts_war.gdc",
+          "constant": "169",
+          "type": "String",
+          "line": 235137
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 247293
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab.gdc",
+          "constant": "353",
+          "type": "String",
+          "line": 253268
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab_learn.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 254324
+        },
+        {
+          "script": "res://scripts/modes/defend_arrive.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 255298
+        },
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 256772
+        },
+        {
+          "script": "res://scripts/modes/skirmish_lab.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 271344
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": "94",
+          "type": "String",
+          "line": 273136
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 274151
+        },
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 279167
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 286221
+        },
+        {
+          "script": "res://scripts/ui/cqb_lab_panel.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 295984
+        },
+        {
+          "script": "res://scripts/ui/dig_tag.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 301172
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 334167
+        },
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 334803
+        },
+        {
+          "script": "res://scripts/ui/survival_page.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 338825
+        },
+        {
+          "script": "res://scripts/units/crew_stand.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 360873
+        }
+      ],
+      "reason": "Mode setup meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "MAN",
+      "current_vi": "LÍNH",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": "329",
+          "type": "String",
+          "line": 19558
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 246319
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_orders.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 246661
+        },
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 269198
+        },
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 278715
+        },
+        {
+          "script": "res://scripts/ui/command_wheel.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 295346
+        },
+        {
+          "script": "res://scripts/ui/front_reserve_chip.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 306535
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 313255
+        },
+        {
+          "script": "res://scripts/ui/outpost_panel.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 323419
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "247",
+          "type": "String",
+          "line": 337609
+        },
+        {
+          "script": "res://scripts/ui/survival_page.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 338925
+        }
+      ],
+      "reason": "Mode setup meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "HOST",
+      "current_vi": "CHỦ PHÒNG",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "399",
+          "type": "String",
+          "line": 101710
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "227",
+          "type": "String",
+          "line": 317955
+        },
+        {
+          "script": "res://scripts/ui/royale_roster.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 328737
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 339175
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 339931
+        }
+      ],
+      "reason": "Mode setup meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "roll",
+      "current_vi": "lăn",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1773",
+          "type": "String",
+          "line": 41297
+        },
+        {
+          "script": "res://scripts/fx/cookoff_fx.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 145291
+        },
+        {
+          "script": "res://scripts/fx/explosion_fx.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 146224
+        },
+        {
+          "script": "res://scripts/fx/impact_fx.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 151266
+        },
+        {
+          "script": "res://scripts/fx/muzzle_fx.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 152347
+        },
+        {
+          "script": "res://scripts/fx/napalm_fire.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 152585
+        },
+        {
+          "script": "res://scripts/fx/turret_plume_fx.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 161941
+        },
+        {
+          "script": "res://scripts/fx/zu_fire.gdc",
+          "constant": "82",
+          "type": "StringName",
+          "line": 162283
+        },
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 165479
+        },
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 170041
+        },
+        {
+          "script": "res://scripts/logistics/gambit_memory.gdc",
+          "constant": "145",
+          "type": "String",
+          "line": 197329
+        },
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "127",
+          "type": "String",
+          "line": 279925
+        },
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 281529
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 286605
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 288682
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 289108
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "495",
+          "type": "String",
+          "line": 293118
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 329563
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_spots.gdc",
+          "constant": "163",
+          "type": "String",
+          "line": 345477
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "160",
+          "type": "String",
+          "line": 347413
+        },
+        {
+          "script": "res://scripts/units/tumble_land.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 378290
+        },
+        {
+          "script": "res://scripts/vehicles/bomber_wreck.gdc",
+          "constant": "163",
+          "type": "String",
+          "line": 382222
+        },
+        {
+          "script": "res://scripts/vehicles/vehicle_mesh.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 392099
+        },
+        {
+          "script": "res://scripts/weapons/fpv_pilot.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 393939
+        },
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "constant": "980",
+          "type": "String",
+          "line": 434268
+        }
+      ],
+      "reason": "Mode setup meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "crew",
+      "current_vi": "kíp vận hành",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "2072",
+          "type": "StringName",
+          "line": 42497
+        },
+        {
+          "script": "res://scripts/core/net_direct_test.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 65329
+        },
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": "218",
+          "type": "String",
+          "line": 94148
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "241",
+          "type": "StringName",
+          "line": 96464
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "261",
+          "type": "String",
+          "line": 96532
+        },
+        {
+          "script": "res://scripts/fx/radio_cast.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 154543
+        },
+        {
+          "script": "res://scripts/logistics/facility.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 176331
+        },
+        {
+          "script": "res://scripts/logistics/fob.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 177579
+        },
+        {
+          "script": "res://scripts/logistics/gambit_cordon.gdc",
+          "constant": "97",
+          "type": "String",
+          "line": 187947
+        },
+        {
+          "script": "res://scripts/logistics/gambit_dry.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 189581
+        },
+        {
+          "script": "res://scripts/logistics/gambit_shut.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 205235
+        },
+        {
+          "script": "res://scripts/logistics/gambit_step_out.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 206917
+        },
+        {
+          "script": "res://scripts/logistics/gambit_storm.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 207299
+        },
+        {
+          "script": "res://scripts/logistics/gambit_tubes.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 208385
+        },
+        {
+          "script": "res://scripts/logistics/repair_jobs.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 221106
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 226863
+        },
+        {
+          "script": "res://scripts/logistics/salvage.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 235655
+        },
+        {
+          "script": "res://scripts/modes/bench_battles.gdc",
+          "constant": "205",
+          "type": "String",
+          "line": 247909
+        },
+        {
+          "script": "res://scripts/modes/campaign_works.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 252018
+        },
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "constant": "298",
+          "type": "String",
+          "line": 257340
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "304",
+          "type": "String",
+          "line": 261062
+        },
+        {
+          "script": "res://scripts/ui/hull_card.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 312237
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "212",
+          "type": "String",
+          "line": 312885
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 328611
+        },
+        {
+          "script": "res://scripts/ui/take_down.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 339003
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "470",
+          "type": "String",
+          "line": 380082
+        },
+        {
+          "script": "res://scripts/vehicles/deck_mount.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 383096
+        },
+        {
+          "script": "res://scripts/weapons/ied_field.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 394569
+        },
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": "169",
+          "type": "String",
+          "line": 406168
+        },
+        {
+          "script": "res://scripts/world/tower.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 434610
+        },
+        {
+          "script": "res://scripts/world/trench.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 435248
+        },
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 438006
+        }
+      ],
+      "reason": "Mode setup meaning may differ from other contexts; no global override without actual display/source binding."
+    }
+  ],
+  "new_context_collisions": []
+}

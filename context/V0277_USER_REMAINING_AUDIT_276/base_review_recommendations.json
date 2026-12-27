@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 673,
+  "proposed_count": 676,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13938,6 +13938,66 @@
       ],
       "chinese_reference": "距你的下一波",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR ARMY",
+      "base_vi": "Quân của bạn",
+      "proposed_vi": "Lực lượng của bạn",
+      "reason": "Exact survival, hunt and auto-battler selection headers; match YOUR ARMY dynamic header and established force terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 278743
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 313203
+        },
+        {
+          "script": "res://scripts/ui/survival_page.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 338909
+        }
+      ],
+      "chinese_reference": "你的军队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Pick your army first: YOUR ARMY above.",
+      "base_vi": "Chọn quân trước ở mục Quân của bạn phía trên.",
+      "proposed_vi": "Hãy chọn lực lượng trước ở mục Lực lượng của bạn phía trên.",
+      "reason": "Match exact revised selection heading, with natural first-action prompt.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_page.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 313511
+        }
+      ],
+      "chinese_reference": "先选好你的军队：在上方的【你的军队】里。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN, CREWS COUNTED",
+      "base_vi": "Lính, tính cả kíp xe",
+      "proposed_vi": "Quân số, tính cả kíp xe",
+      "reason": "Budget counter refers to personnel including vehicle crews.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 313231
+        }
+      ],
+      "chinese_reference": "士兵（含乘员）",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -16081,8 +16141,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 556,
-    "new": 0,
+    "seq": 564,
+    "new": 3,
     "V02_frozen": true
   }
 }
