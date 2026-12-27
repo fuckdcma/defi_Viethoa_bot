@@ -1,0 +1,227 @@
+{
+  "build": "27690032",
+  "scope": "Game glossary and exact guide interaction labels. Review-only, frozen V02 unchanged.",
+  "new_base_proposals": [
+    {
+      "english": "YOU GAVE UP THE TOWN",
+      "base_vi": "Bạn đã nhường thị trấn",
+      "proposed_vi": "Bạn đã bỏ thị trấn",
+      "reason": "match_end #108–114 survival outcome HELD WAVE/ YOU GAVE UP THE TOWN. The player abandoned the town, not graciously yielded it to someone.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 319491
+        }
+      ],
+      "official_zh": "你放弃了城镇",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOU GO IN",
+      "base_vi": "Quân ta tiến vào",
+      "proposed_vi": "Quân ta tiến vào sau",
+      "reason": "defend_hud #93 beside THEY COME IN and NEXT WAVE; official 距你方出发 countdown; mirror paired enemy label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 298568
+        }
+      ],
+      "official_zh": "距你方出发",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR OWN KEYS",
+      "base_vi": "Phím của bạn",
+      "proposed_vi": "PHÍM TỰ GÁN",
+      "reason": "hotkeys_page #153 custom-binding category, official 自定义按键. Not physical keys belonging to user.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 309899
+        }
+      ],
+      "official_zh": "自定义按键",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "filling the rivers",
+      "base_vi": "Lấp đầy sông",
+      "proposed_vi": "Đang tạo mặt nước sông",
+      "reason": "load_progress #36–39 water_/filling the rivers/banks_/a_water. Procedural water generation, not filling in or burying a river.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 315239
+        }
+      ],
+      "official_zh": "注满河流",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "land drone",
+      "base_vi": "Xe không người lái",
+      "proposed_vi": "Xe mặt đất không người lái",
+      "reason": "aar_story #28 and rts_economy #137 unit name, official 地面无人车. Distinguish land vehicle from airborne drone; nomenclature only.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/rts_economy.gdc",
+          "constant": "137",
+          "type": "String",
+          "line": 225823
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 276295
+        }
+      ],
+      "official_zh": "地面无人车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "makes him the leader",
+      "base_vi": "chọn lính này làm đội trưởng",
+      "proposed_vi": "Chọn lính này làm tiểu đội trưởng",
+      "reason": "ui_guide_words #173–176 ITS MEN, squad’s men the leader first, LEAD. Explicit unit role rather than generic leader.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 347481
+        }
+      ],
+      "official_zh": "任命他为队长",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "medevac crewman",
+      "base_vi": "lính chuyển thương",
+      "proposed_vi": "thành viên kíp tải thương",
+      "reason": "aar_story #47 casualty/role title between mortarman and engineer, with tank crewman separately. Existing glossary tải thương, crew member not an entire team.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 277091
+        }
+      ],
+      "official_zh": "医疗后送乘员",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "picks it up",
+      "base_vi": "chọn đơn vị",
+      "proposed_vi": "Chọn để đặt",
+      "reason": "ui_guide_sandbox #404–410 ready-made squad card, next click puts whole squad down. Distinguish placement cursor from selecting deployed unit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "407",
+          "type": "String",
+          "line": 344351
+        }
+      ],
+      "official_zh": "拿起",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "picks them up",
+      "base_vi": "chọn các đơn vị này",
+      "proposed_vi": "Chọn tất cả để đặt",
+      "reason": "ui_guide_sandbox #376–381 EVERYTHING LEFT, picks every unit still to place, CLICK THE MAP drops them all there. Exact placement action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "379",
+          "type": "String",
+          "line": 344223
+        }
+      ],
+      "official_zh": "全部拿起",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "selects everyone in the box",
+      "base_vi": "chọn toàn bộ lính trong khung",
+      "proposed_vi": "chọn tất cả đơn vị trong khung",
+      "reason": "ui_guide_words #800–801 a man or a vehicle selects it, then box selection; hotkey_book #441. Not limited to infantry.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "441",
+          "type": "String",
+          "line": 50263
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "801",
+          "type": "String",
+          "line": 350241
+        }
+      ],
+      "official_zh": "选中框内的所有单位",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "starts the first one ready",
+      "base_vi": "Kích hoạt nhóm lệnh đầu tiên đã sẵn sàng",
+      "proposed_vi": "Thực hiện nhóm lệnh đầu tiên đã sẵn sàng",
+      "reason": "ui_guide_words #256–259 records orders, then starts them all together; G starts first one ready. Remove invented Kích hoạt terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "259",
+          "type": "String",
+          "line": 347849
+        }
+      ],
+      "official_zh": "执行第一个就绪的行动代码",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the other one",
+      "base_vi": "Cái kia.",
+      "proposed_vi": "chuyển sang lệnh còn lại",
+      "reason": "ui_guide_words #315–318 exactly toggles MOVE and ATTACK MOVE setting, not a vague Cái kia.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "317",
+          "type": "String",
+          "line": 348109
+        }
+      ],
+      "official_zh": "切换到另一种",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the host removed you",
+      "base_vi": "Chủ phòng đã mời bạn ra",
+      "proposed_vi": "Chủ phòng đã đưa bạn ra khỏi phòng",
+      "reason": "lobby_page #102 removal notification, official 房主已将你移出. Reflect forced removal, not invitation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "102",
+          "type": "String",
+          "line": 317483
+        }
+      ],
+      "official_zh": "房主已将你移出",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
