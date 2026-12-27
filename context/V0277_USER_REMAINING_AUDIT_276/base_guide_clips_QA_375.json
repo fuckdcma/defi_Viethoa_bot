@@ -1,0 +1,103 @@
+{
+  "build": "27690032",
+  "scope": "Handbook interaction and brand wording, especially distinction between upload and local storage. No actual external communication or upload. Review-only.",
+  "new_base_proposals": [
+    {
+      "english": "DEFILADE CLIPS",
+      "base_vi": "Đoạn phim Defilade",
+      "proposed_vi": "DEFILADE CLIPS",
+      "reason": "tester_menu #179 exact brand/service menu button, adjacent MULTIPLAYER/REPLAYS/WORKSHOP. Preserve Defilade Clips service name rather than generic translated clip category.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 339831
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE DEFILADE LENS",
+      "base_vi": "Tầm nhìn của địch",
+      "proposed_vi": "LỚP TẦM NHÌN ĐỊCH",
+      "reason": "hotkey_book #196 exact feature label, match previously proposed DEFILADE LENS translation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "196",
+          "type": "String",
+          "line": 49171
+        }
+      ],
+      "official_zh": "DEFILADE 视图",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "hold for the defilade lens: the ground the enemy you have seen can see",
+      "base_vi": "giữ phím để xem phần địa hình nằm trong tầm nhìn của những đơn vị địch bạn đã phát hiện",
+      "proposed_vi": "giữ phím để bật lớp tầm nhìn địch: vùng địa hình mà những đơn vị địch đã được phát hiện có thể nhìn thấy",
+      "reason": "ui_guide_words #836 feature name and precise seen-enemy scope, align DEFILADE LENS.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "836",
+          "type": "String",
+          "line": 350393
+        }
+      ],
+      "official_zh": "按住显示 DEFILADE 透镜：你已发现的敌人能看到的地面",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "records a clip: R again stops it, and it goes to Defilade Clips",
+      "base_vi": "ghi một đoạn phim. Nhấn R lần nữa để dừng và lưu vào thư mục Defilade Clips",
+      "proposed_vi": "ghi một đoạn phim: nhấn R lần nữa để dừng, đoạn phim sẽ được gửi lên Defilade Clips",
+      "reason": "ui_guide_words #859, clip_rec_hud explicit Steam recorder stops and sends to Defilade Clips service, not local folder. Preserve privacy-relevant upload meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "859",
+          "type": "String",
+          "line": 350493
+        }
+      ],
+      "official_zh": "录制片段：再按 R 停止，片段会存到 Defilade Clips",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "in a wave, takes the camera to where it came in",
+      "base_vi": "Chọn một đợt quân để chuyển góc nhìn đến nơi chúng xuất hiện",
+      "proposed_vi": "trong một đợt tiến công, đưa góc nhìn đến nơi địch đã xuất hiện",
+      "reason": "ui_guide_words #369–371 SEND NOW and active wave camera shortcut. Source does not say select a wave.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "371",
+          "type": "String",
+          "line": 348349
+        }
+      ],
+      "official_zh": "波次进行中：镜头移到敌人进入的地方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "everything over the units on or off, as F4, with no tenth squad",
+      "base_vi": "bật hoặc tắt mọi thông tin phía trên đơn vị như phím F4 khi chưa có tiểu đội thứ mười",
+      "proposed_vi": "bật hoặc tắt mọi thông tin phía trên đơn vị như F4, khi phím này không dùng để chọn tiểu đội thứ mười",
+      "reason": "ui_guide_words #868–869 exact 0 key note; source fragment has no numeric 0, because separate header shows it, retain actual condition and F4.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "869",
+          "type": "String",
+          "line": 350537
+        }
+      ],
+      "official_zh": "开关单位上方的所有显示，同 F4；0 键不用作第十小队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
