@@ -313,3 +313,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 151 (27/12 VN): thống nhất BUNKER = HẦM CHIẾN ĐẤU, DUGOUT = HẦM TRÚ ẨN và TUNNEL BARRACKS theo nhãn, các trạng thái sĩ khí cá nhân và quyền sở hữu của đồng đội. 46 dòng trong 39 khóa, 10 render variant, 0 joined. Không thay cơ chế, số liệu hoặc code.
 
 - Batch 152 (27/12 VN): thêm 19 giá trị nguồn cũ, gồm nhãn thông dụng/đồ họa, ATT/DEF theo nguồn, từ viết tắt SMG/DMR theo QĐND, và mảnh tên phương tiện có mạo từ. Có ghi bằng chứng và giới hạn hiển thị, không thêm key catalog.
+
+- Batch 153 (27/12 VN): thêm 15 nhãn Review có căn cứ từ thuật ngữ cùng nguồn, sửa 10 khóa với nghĩa cache trong Royale/Squads là kho vật tư, không phải bộ đệm; xe đa dụng theo nhãn. Cache riêng còn chờ context override.

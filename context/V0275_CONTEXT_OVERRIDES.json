@@ -1904,6 +1904,47 @@
         }
       ],
       "notes": "POT exact key ở trang thống kê phương tiện và trang chọn người chơi; không đổi flat CHỖ vì cả hai đều dùng được. Cần bộ nạp có ngữ cảnh."
+    },
+    {
+      "english": "cache",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 3785,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "candidate:royale loot and SQUADS logs",
+          "refs": [
+            "Translated/05_Review.json:3038–3039,3043",
+            "Translated/04_Extra.json:8240,8244,8246"
+          ]
+        },
+        {
+          "ctx": "candidate:graphics or process cache",
+          "refs": [
+            "Translated/04_Extra.json:806–807,9838",
+            "Translated/05_Review.json:1085–1086"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:royale loot and SQUADS logs",
+          "vi": "kho vật tư",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:graphics or process cache",
+          "vi": "bộ đệm",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Chưa xác nhận nơi dùng key lowercase đơn độc; không chọn flat vì hai nghĩa khác nhau thực sự trong nguồn."
     }
   ],
   "rendered_example_candidates": [
@@ -1940,5 +1981,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "5de9161398d1e23108c6440429f9137c1152b62e"
+  "checked_main": "70281ca0adb270153266f6ad35093904603c1820"
 }
