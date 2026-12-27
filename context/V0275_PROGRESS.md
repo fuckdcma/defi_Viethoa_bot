@@ -499,3 +499,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 240: đọc lại main + QA độc lập 24.785/30.022 (82,56%), +14 key và 9 chỉnh sửa thuần trong đợt. Giảm 6 lượt lệch dòng tiêu đề ngắn (34→28), 20 khác biệt distinct còn cần context. 328 runtime PENDING; chưa thử trực tiếp.
 
 - 241: đối chiếu 3.019 key từ bản Nga .261, 12 chuỗi ngoài primary/POT/195 khớp fingerprint .275 chính xác, tự dịch và xuất riêng (không tăng số primary). Chưa runtime.
+
+- 242: phát hiện tham chiếu v0.1.277 mới công bố 12:00 VN (13.981 khóa). Đối chiếu được 9.694 row chính, 169 blank (120 dạng nguồn, 49 chưa quyết định); ngoài primary/POT/195 có 2.974 khóa, 695 ứng viên đã dịch/đối chiếu chính xác, 5 dạng nguồn, 7 aligned còn chờ và 2.267 chưa khớp. 122/125 khóa novel thêm trong diff .277 của tác giả đã xử lý; 45 alias .256 đã có bằng chứng thành viên .277 độc lập. Không cộng vào số row chính, không dùng bản dịch ngoại, không thử runtime.
