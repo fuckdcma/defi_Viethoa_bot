@@ -122,3 +122,5 @@ Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước 
 - FROM ZOOM = THU PHÓNG BẮT ĐẦU (bảng hiệu năng và hướng dẫn ghép); THE LIVING FRONT = CHIẾN TUYẾN BIẾN ĐỘNG. IN THE FIELD mặc định TRÊN CHIẾN TRƯỜNG; riêng trạng thái đặc nhiệm = ĐANG LÀM NHIỆM VỤ theo POT context, chưa thử bộ nạp.
 - ATGM NO.2 = SỐ 2 TỔ TÊN LỬA CHỐNG TĂNG; THE GUNNER AND HIS NO. 2 = XẠ THỦ VÀ PHỤ XẠ THỦ SỐ 2; SPOTTER = QUAN SÁT VIÊN (thẻ nhân sự). Không suy cấp tổ chức/cơ chế ngoài game.
 - ANOTHER BUILD = KHÁC PHIÊN BẢN (replay/build_order); no FOBs left = đã dùng hết suất căn cứ tiền phương (front_zones), không phải đã mất mọi căn cứ.
+
+- QA 27/12 07:03 VN: YOUR REINFORCEMENTS ARE DOWN ở Hunt = VIỆN BINH CỦA BẠN ĐÃ TIẾP ĐẤT (nguồn hunt shop mô tả viện binh nhảy dù), không phải đã gục. YOUR STOCK trong hướng dẫn = TÀI NGUYÊN CỦA BẠN (điểm tiếp tế, quân số, điểm kiểm soát). SEATS ở bảng thông số phương tiện = SỐ CHỖ NGỒI, ở trang chọn người = VỊ TRÍ NGƯỜI CHƠI; flat CHỖ giữ chung. WHOLE = NGUYÊN VẸN, riêng kíp xe = ĐỦ NGƯỜI. WAYPOINTS = MỐC LỘ TRÌNH, thống nhất cả đoạn hướng dẫn.

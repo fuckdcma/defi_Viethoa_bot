@@ -2,28 +2,28 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
-  "updated_at": "2026-12-27T06:34:00+07:00",
+  "base_commit": "c5e8a9e28747828099afacb204c3da9821045e41",
+  "updated_at": "2026-12-27T07:03:00+07:00",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24276,
-    "changed_from_english": 24254,
+    "filled_keys": 24343,
+    "changed_from_english": 24321,
     "verbatim_nonblank": 22,
-    "blank_keys": 5746,
-    "filled_percent": 80.86,
+    "blank_keys": 5679,
+    "filled_percent": 81.08,
     "original": {
       "total": 27634,
-      "filled": 22244,
-      "blank": 5390
+      "filled": 22270,
+      "blank": 5364
     },
     "delta": {
       "total": 2388,
-      "filled": 2032,
-      "blank": 356
+      "filled": 2073,
+      "blank": 315
     }
   },
   "files": [
@@ -34,61 +34,7 @@
       "blank": 63,
       "verbatim_nonblank": 3,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "595d8babf16a629d1e5f0362b3812f26d7ab54f8"
-    },
-    {
-      "file": "Translated/02_UI.json",
-      "total": 3701,
-      "filled": 2810,
-      "blank": 891,
-      "verbatim_nonblank": 1,
-      "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "014e1cf43c75f6e557922bc1c2ee3d22f9fe72fc"
-    },
-    {
-      "file": "Translated/03_Missions.json",
-      "total": 332,
-      "filled": 307,
-      "blank": 25,
-      "verbatim_nonblank": 0,
-      "source_blob": "1907f41512c57f4ae702c2b4e4433cc902b05986",
-      "output_blob": "983cb02c5808eab566e35ff9164f97e44f351268"
-    },
-    {
-      "file": "Translated/04_Extra.json",
-      "total": 10616,
-      "filled": 8500,
-      "blank": 2116,
-      "verbatim_nonblank": 4,
-      "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "8ab5bbf5f7c2cd95e317f867da4e125e3e6187fc"
-    },
-    {
-      "file": "Translated/05_Review.json",
-      "total": 5819,
-      "filled": 3528,
-      "blank": 2291,
-      "verbatim_nonblank": 5,
-      "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "146d211c4e1427abec9c36879b4200bff9d5557e"
-    },
-    {
-      "file": "Translated/06_PatchNotes.json",
-      "total": 510,
-      "filled": 506,
-      "blank": 4,
-      "verbatim_nonblank": 0,
-      "source_blob": "975ef3a22099d564e484ab9254918783fd1cbdef",
-      "output_blob": "641526f06306446298266b63ad16a97fa076f70c"
-    },
-    {
-      "file": "Translated/07_Custom.json",
-      "total": 0,
-      "filled": 0,
-      "blank": 0,
-      "verbatim_nonblank": 0,
-      "source_blob": "0967ef424bce6791893e9a57bb952f80fd536e93",
-      "output_blob": "0967ef424bce6791893e9a57bb952f80fd536e93"
+      "output_blob": "b0f839c658844861223b582b845fd740978ba3a6"
     },
     {
       "file": "v0.1.275/01_Game.json",
@@ -100,13 +46,31 @@
       "output_blob": "6809b4e12b0e5958eab5a635fd7012cc090a359e"
     },
     {
+      "file": "Translated/02_UI.json",
+      "total": 3701,
+      "filled": 2810,
+      "blank": 891,
+      "verbatim_nonblank": 1,
+      "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
+      "output_blob": "e1bdf21e0364b85fa56bcc5d7b69c37256b499e9"
+    },
+    {
       "file": "v0.1.275/02_UI.json",
       "total": 50,
       "filled": 50,
       "blank": 0,
       "verbatim_nonblank": 1,
       "source_blob": "81ed168d72b0ed3f4916f917806070234004c955",
-      "output_blob": "e01ff643b16ec571f3e8569023895b33d4194d95"
+      "output_blob": "3be566256e1657120c16009dc64190f97aa67dab"
+    },
+    {
+      "file": "Translated/03_Missions.json",
+      "total": 332,
+      "filled": 307,
+      "blank": 25,
+      "verbatim_nonblank": 0,
+      "source_blob": "1907f41512c57f4ae702c2b4e4433cc902b05986",
+      "output_blob": "e173c74db940334b9008ec97e840ca822fd62678"
     },
     {
       "file": "v0.1.275/03_Missions.json",
@@ -118,13 +82,31 @@
       "output_blob": "0967ef424bce6791893e9a57bb952f80fd536e93"
     },
     {
+      "file": "Translated/04_Extra.json",
+      "total": 10616,
+      "filled": 8525,
+      "blank": 2091,
+      "verbatim_nonblank": 4,
+      "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
+      "output_blob": "1f995627e1e562f9aac7409ccd152f0fda38aab7"
+    },
+    {
       "file": "v0.1.275/04_Extra.json",
       "total": 1533,
-      "filled": 1314,
-      "blank": 219,
+      "filled": 1355,
+      "blank": 178,
       "verbatim_nonblank": 4,
       "source_blob": "25fff04a68ee0926615d1cec7a682ab5848fd643",
-      "output_blob": "8785f49005ea6633172c3c6276526dae4a17b7dc"
+      "output_blob": "faddabe6fb65345cf27bb292bd67576d4d42fe0c"
+    },
+    {
+      "file": "Translated/05_Review.json",
+      "total": 5819,
+      "filled": 3529,
+      "blank": 2290,
+      "verbatim_nonblank": 5,
+      "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
+      "output_blob": "8c43acf924bf05733a92d7783878a5e9e881d067"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -136,13 +118,31 @@
       "output_blob": "98f69c69e3fde8f5be8c9a2fda0f06d072a16006"
     },
     {
+      "file": "Translated/06_PatchNotes.json",
+      "total": 510,
+      "filled": 506,
+      "blank": 4,
+      "verbatim_nonblank": 0,
+      "source_blob": "975ef3a22099d564e484ab9254918783fd1cbdef",
+      "output_blob": "af39f2cbbbf125f90f7660daafa6db259d3a072f"
+    },
+    {
       "file": "v0.1.275/06_PatchNotes.json",
       "total": 251,
       "filled": 251,
       "blank": 0,
       "verbatim_nonblank": 0,
       "source_blob": "317dfa7f5b5d7276677443d6f87532f9cbe939b7",
-      "output_blob": "f7ecc07c9450baaa5a30877246383dbf9be48e29"
+      "output_blob": "3a1815b635b4784d7b0ad8405635917843bcf40d"
+    },
+    {
+      "file": "Translated/07_Custom.json",
+      "total": 0,
+      "filled": 0,
+      "blank": 0,
+      "verbatim_nonblank": 0,
+      "source_blob": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "output_blob": "0967ef424bce6791893e9a57bb952f80fd536e93"
     },
     {
       "file": "v0.1.275/07_Custom.json",
@@ -155,15 +155,14 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "126–138",
-    "new": 21,
-    "modified": 556,
-    "distinct_modified_keys": 555,
-    "supplement_modified": 138,
-    "verified_translation_commit": "9ae8a52e66a253f30f20cbddfe527fa3f16893c6",
-    "run_ended_vn": "2026-12-27T06:34:00+07:00",
-    "review_scope": "Rà 1.583 direct Game/UI/Missions dài 28–59; 1.928 direct Extra/Review (1.206 <28; 534 28–59; 188 >=60); 1.226 line variants đối chiếu vị trí dòng (1 khác từ đồng nghĩa trước lô, không sai nghĩa); 115 joined với 113 khớp mảnh và 2 chờ; 479 radio, 146 UI supplement. 21 khóa source-only mới gồm 20 nhãn và 1 tài liệu SKIRMISH LAB 6.251 ký tự/63 dòng.",
-    "notes": "Không coi số khóa điền là số câu hay tỷ lệ runtime. 103 radio +34 UI +1 joined chỉnh riêng; chưa nghe audio."
+    "batches": "140–148",
+    "new": 67,
+    "modified": 89,
+    "distinct_modified_keys": 84,
+    "verified_translation_commit": "c5e8a9e28747828099afacb204c3da9821045e41",
+    "run_ended_vn": "2026-12-27T07:03:00+07:00",
+    "review_scope": "67 khóa source-only (26 cũ, 41 delta), 89 lượt hiệu đính (84 khóa khác nhau) theo ngữ cảnh HUD/hunt, giới hạn lực lượng, tài nguyên/stock, ghế người chơi, patch notes và tiêu đề hướng dẫn. 21 nhóm dòng giống hệt dài đã đồng bộ; rà thêm 40 nhóm ngắn, giữ biến thể có ngữ cảnh. 653 quyết định giữ đúng dạng nguồn thêm; danh mục POT không tăng số mục, có cập nhật giá trị tương ứng.",
+    "notes": "Không coi số khóa điền là số câu hay tỷ lệ runtime. Không xác minh được model bắt buộc. Không thử .275/.277 trên máy chơi game."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -172,27 +171,36 @@
     "preserved_original": 368,
     "pending": 27,
     "additional_screenshot_candidates": 2,
-    "not_runtime_coverage": true
+    "not_runtime_coverage": true,
+    "context_overrides": 51,
+    "primary_exact_overlap": 10078,
+    "primary_catalog_conflicts": 0,
+    "combined_unique_nonblank_dictionary_candidates": 26297
   },
   "remaining": {
-    "blank_keys": 5746,
-    "with_source_form_evidence": 2163,
-    "not_decided": 3583,
+    "blank_keys": 5679,
+    "with_source_form_evidence": 2816,
+    "not_decided": 2863,
     "explicit_test_markers_in_pending": 351,
-    "note": "Không coi khóa còn trống đã hoàn thành; 265 quyết định giữ dạng nguồn mới (263 cấu trúc bản ghi/định danh phân đoạn, 2 tên có bằng chứng). Không khẳng định không hiển thị."
+    "field_format_candidates": 59,
+    "field_context_candidates": 49,
+    "note": "Các quyết định nguồn dạng nguyên văn có căn cứ từng key/ordinal, không coi khóa còn trống là đã dịch hoặc không hiển thị. 653 quyết định mới; nhãn người dùng vẫn cần đối chiếu runtime."
   },
   "qa": {
     "files": 14,
     "source_pins": 14,
     "structure_errors": 0,
-    "numeric_flags_preexisting": 114,
-    "numeric_flags_resolved": 1,
+    "numeric_flags_current": 116,
+    "numeric_flags_new_reviewed": 2,
     "display_catalog_structure_errors": 0,
     "display_catalog_numeric_flags": 95,
     "keys_order_preserved": true,
     "duplicates": 0,
     "cross_file_exact_duplicate_keys": 9,
-    "cross_file_conflicts": 0
+    "cross_file_conflicts": 0,
+    "primary_catalog_conflicts": 0,
+    "exact_long_line_conflicts": 0,
+    "short_context_variants_remaining": 23
   },
   "references": {
     "progress_log": "context/V0275_PROGRESS.md",
@@ -203,9 +211,10 @@
     "runtime_checklist": "context/V0275_RUNTIME_CHECKLIST.tsv",
     "previous_progress": "context/PROGRESS_SOURCE_ONLY_20261224.json",
     "dynamic_examples": "context/V0275_DYNAMIC_DISPLAY_EXAMPLES.json",
-    "residual_context": "context/V0275_RESIDUAL_CONTEXT_REVIEW.json"
+    "residual_context": "context/V0275_RESIDUAL_CONTEXT_REVIEW.json",
+    "field_format_review": "context/V0275_FIELD_FORMAT_REVIEW.json"
   },
-  "note": "Số liệu là khóa JSON, không phải số câu thoại hoặc tỷ lệ hiển thị trong game. Bản ghi cũ ngày 24/12 được lưu riêng để bảo toàn lịch sử, không dùng làm số liệu hiện tại.",
+  "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Nguồn được giữ nguyên. Các quyết định giữ dạng nguồn không tương đương dịch xong.",
   "dynamic_display_examples": {
     "pattern_ids": 173,
     "samples": 229,

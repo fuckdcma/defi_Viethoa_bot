@@ -15,3 +15,5 @@
 
 
 - 06:34 VN 27/12: Đã hiệu đính 103/479 radio supplement, 34/146 UI supplement, đồng bộ 1/113 joined; thực hiện 556 lượt hiệu đính chính và thêm 21 khóa ngoài danh mục POT. Không có máy chơi game kết nối (chỉ máy cloud), không chạy thử .275/.277. Những kết quả này là QA tĩnh; cần kiểm tra runtime đúng bộ nạp của anh. Mốc hiện tại: `context/PROGRESS.json`.
+
+- 07:03 VN 27/12: Rà 21 nhóm dòng lặp dài và 40 nhóm tiêu đề ngắn. Exact long line đã không còn mâu thuẫn, 23 tiêu đề ngắn giữ khác biệt ngữ cảnh/kiểu chữ. 10.078 key catalog trùng khóa chính có giá trị, không mâu thuẫn; nếu ghép exact 14 JSON và 5 phần catalog sẽ có 26.297 key điền khác nhau, không phải bản import. Audit field-form 59 ứng viên cần kiểm loader. Không chạy game.

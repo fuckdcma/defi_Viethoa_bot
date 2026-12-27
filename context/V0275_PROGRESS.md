@@ -305,3 +305,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 147 (27/12 VN): 36 quyết định giữ dạng nguồn thêm theo cụm shader, số La Mã, danh xưng, tên kỹ thuật/bone và field exact. Ghi 59 ứng viên rủi ro tên trường log trong bản dịch và 49 đối chiếu trường của hàng trống; chưa kiểm parser của bộ nạp, không khẳng định không hiển thị.
 
 - Batch 148 (27/12 VN): rà 40 nhóm tiêu đề ngắn có các bản Việt khác nhau; sửa 33 dòng trong 29 khóa ở các tiêu đề cùng vai trò và WAYPOINTS theo glossary, giữ khác biệt ngữ cảnh thực. 3 ứng viên render đồng bộ.
+
+- 07:03 VN 27/12, audit 149: 24.343 / 30.022 khóa đã điền (81,08%); 24.321 khác nguồn, 22 giữ nguyên có giá trị; 5.679 trống, 2.816 quyết định giữ literal/danh xưng theo bằng chứng và 2.863 chưa quyết định. +67 khóa, 89 lượt hiệu đính (84 khóa riêng), 653 quyết định nguồn mới trong lô 140–148. 14 file + 5 catalog readback, 0 lỗi cấu trúc; 116 cờ số (2 mới là Dec -> tháng 12), catalog 95 cờ đã ghi chú, 0 mâu thuẫn exact. 12.041 mục POT khác nguồn, 368 giữ, 27 chờ; chưa chạy game.
