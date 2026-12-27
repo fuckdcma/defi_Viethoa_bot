@@ -1,0 +1,293 @@
+{
+  "build": "27690032",
+  "scope": "Match menu and report narrative labels; review-only, release preserved.",
+  "new_base_proposals": [
+    {
+      "english": "NEW WAR",
+      "base_vi": "Trận mới",
+      "proposed_vi": "CUỘC CHIẾN MỚI",
+      "reason": "Campaign end menu, distinct from restart match, official 新的战争.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 319839
+        }
+      ],
+      "official_zh": "新的战争",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CHANGE ARMIES",
+      "base_vi": "ĐỔI QUÂN",
+      "proposed_vi": "ĐỔI LỰC LƯỢNG",
+      "reason": "End-of-match choice, edit participating armies rather than change side or soldiers.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 319763
+        }
+      ],
+      "official_zh": "更换军队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "KEEP 300",
+      "base_vi": "Giữ 300",
+      "proposed_vi": "Giữ giới hạn 300",
+      "reason": "Seat configuration label, Chinese 保持 300 上限, retain exact limit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/seats_page.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 333195
+        }
+      ],
+      "official_zh": "保持 300 上限",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "How each side moved",
+      "base_vi": "Di chuyển của hai bên",
+      "proposed_vi": "Diễn biến di chuyển của từng phe",
+      "reason": "After-action report supports multiple factions; each side is not necessarily two.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 277305
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "after action: the story",
+      "base_vi": "Diễn biến sau trận",
+      "proposed_vi": "Bản tường thuật trận đánh",
+      "reason": "After-action retrospective narrative, not events occurring after battle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 277781
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Their base",
+      "base_vi": "Căn cứ địch",
+      "proposed_vi": "Căn cứ địch thất thủ",
+      "reason": "Timeline adjacent Their base%s fell and official 敌方基地陷落; heading names lost base event.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "355",
+          "type": "String",
+          "line": 276623
+        }
+      ],
+      "official_zh": "敌方基地陷落",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "context_collisions": [
+    {
+      "key": "LEFT",
+      "current_vi": "Còn lại",
+      "reason": "hotkey_board #21 and official 向左 require direction; royale_hud #161 likely remaining count. Exact literal also used by other contexts. Do not global replace.",
+      "references": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "338",
+          "type": "String",
+          "line": 993
+        },
+        {
+          "script": "res://scripts/ai/front_plan.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 17660
+        },
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "991",
+          "type": "String",
+          "line": 31483
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "323",
+          "type": "String",
+          "line": 49739
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 50661
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 100742
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "423",
+          "type": "String",
+          "line": 140849
+        },
+        {
+          "script": "res://scripts/fx/radio_chatter.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 155077
+        },
+        {
+          "script": "res://scripts/modes/defend_plays.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 255930
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 309053
+        },
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "161",
+          "type": "String",
+          "line": 328151
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "constant": "141",
+          "type": "String",
+          "line": 396559
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "HOME",
+      "current_vi": "Nhà",
+      "reason": "hotkey_board #15 and core/hotkeys #19 key name, elsewhere literal home/location and HUD. Keep exact shared key pending sink evidence.",
+      "references": [
+        {
+          "script": "res://scripts/core/clip_share.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 36360
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 50641
+        },
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 136710
+        },
+        {
+          "script": "res://scripts/logistics/rts_ops.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 232087
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "462",
+          "type": "String",
+          "line": 302440
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 309029
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "480",
+          "type": "String",
+          "line": 380122
+        },
+        {
+          "script": "res://scripts/weapons/scout_drone.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 396903
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "END",
+      "current_vi": "Kết thúc",
+      "reason": "hotkey_board #16 and core/hotkeys #20 key name; royale_pact_panel #45 action END. Key name and action need different contexts.",
+      "references": [
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 50649
+        },
+        {
+          "script": "res://scripts/logistics/gambit_battle.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 185697
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 309033
+        },
+        {
+          "script": "res://scripts/ui/royale_pact_panel.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 328461
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "Brought back",
+      "current_vi": "Đã đưa trở về",
+      "reason": "aar_story #307 means medic recovered, official 恢复; perf_map_page #77 same exact literal in performance context, insufficient to globally revise.",
+      "references": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 276415
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 325741
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
