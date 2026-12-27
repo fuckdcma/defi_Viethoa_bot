@@ -13893,8 +13893,8 @@
     {
       "english": "turns it off",
       "base_vi": "Tắt nó đi",
-      "proposed_vi": "Tắt hướng dẫn",
-      "reason": "Exact ESC action in tutorial overlay, replace unclear pronoun.",
+      "proposed_vi": "Tắt",
+      "reason": "Exact ESC action in tutorial overlay; concise Tắt retains meaning and avoids width expansion, with tutorial heading immediately above.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide.gdc",
@@ -13904,7 +13904,8 @@
         }
       ],
       "chinese_reference": null,
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "Tắt hướng dẫn"
     }
   ],
   "context_collisions": [
@@ -15699,6 +15700,144 @@
         }
       ],
       "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "DRAW",
+      "current_vi": "Hòa",
+      "reason": "Exact editor DRAW tool between PLACE and BUILD means Vẽ; after_action/match_end DRAW means Hòa. Single flat key cannot represent both without contextual lookup.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 239169
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 241403
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "167",
+          "type": "String",
+          "line": 277405
+        },
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "138",
+          "type": "String",
+          "line": 319603
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "DELETE",
+      "current_vi": "XÓA",
+      "reason": "Guide key list places DELETE between ENTER and SHIFT, but mission editor and saved-games page use the Delete action. Keyboard name Delete differs from action Xóa.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 50637
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 240121
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 240959
+        },
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "169",
+          "type": "String",
+          "line": 269162
+        },
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 309607
+        },
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 332739
+        },
+        {
+          "script": "res://scripts/ui/ui_guide.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 342403
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "331",
+          "type": "String",
+          "line": 348173
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "LOST",
+      "current_vi": "ĐÃ MẤT",
+      "reason": "League board lists WON, LEVEL, LOST and POINTS; LOST there means Thua. Other scripts record loss states; avoid changing global ĐÃ MẤT without display binding.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/tactical_retreat.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 32596
+        },
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": "239",
+          "type": "String",
+          "line": 94232
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "340",
+          "type": "String",
+          "line": 101462
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 104018
+        },
+        {
+          "script": "res://scripts/core/steam_clips.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 136368
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "131",
+          "type": "String",
+          "line": 287108
+        },
+        {
+          "script": "res://scripts/ui/general_league_board.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 306625
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
     }
   ],
   "superseded_proposals": [
@@ -15750,8 +15889,10 @@
     }
   ],
   "latest_batch": {
-    "seq": 546,
-    "new": 1,
+    "seq": 549,
+    "new": 0,
+    "revised_existing": 1,
+    "new_context_collisions": 3,
     "V02_frozen": true
   }
 }
