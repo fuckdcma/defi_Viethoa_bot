@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "668c46f2c61de3ddabdff451c80fe80e617550c5",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị.",
+  "base": "39868b857ca5a9e64521b2daec93aab6cd18dc58",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -11,7 +11,7 @@
     "keep_source_form_flag_or_code": 15,
     "regex_pattern": 72,
     "keep_source_form_structured_literal": 6,
-    "keep_source_form_literal_code": 18,
+    "keep_source_form_literal_code": 23,
     "literal_identifier_format": 254,
     "keep_source_form_printf_only": 15,
     "proper_name_or_credit_title": 134,
@@ -25,8 +25,9 @@
     "standalone_runtime_variable": 10,
     "keep_source_form_exact_code": 35,
     "verified_place_name": 3,
+    "keep_source_form_compact_format": 35,
     "keep_source_form_structured_record": 171,
-    "keep_source_form_log_or_template": 104,
+    "keep_source_form_log_or_template": 112,
     "keep_source_form_alphabet": 5,
     "file_or_resource_reference": 62,
     "keep_source_form_model_node": 4,
@@ -44,8 +45,8 @@
     "keep_source_form_stylized_name": 2,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 2859,
-  "remaining_pending": 2786,
+  "total": 2907,
+  "remaining_pending": 2720,
   "row_fields": [
     "path",
     "ordinal",
@@ -601,6 +602,12 @@
     ],
     [
       "Translated/02_UI.json",
+      200,
+      "keep_source_form_literal_code",
+      "Mảnh chú thích/đường dẫn/cú pháp mã có tên tệp, biểu thức hoặc từ khóa code nguyên văn; giữ dạng nguồn, không thực hiện chỉ dẫn."
+    ],
+    [
+      "Translated/02_UI.json",
       203,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -622,6 +629,12 @@
       213,
       "keep_source_form_literal_code",
       "Cú pháp code/comment/đường dẫn chính xác từ nguồn (GLSL/GDScript hoặc tài liệu machine block), không đổi literal để tránh làm sai dữ liệu nguyên bản."
+    ],
+    [
+      "Translated/02_UI.json",
+      214,
+      "keep_source_form_literal_code",
+      "Mảnh chú thích/đường dẫn/cú pháp mã có tên tệp, biểu thức hoặc từ khóa code nguyên văn; giữ dạng nguồn, không thực hiện chỉ dẫn."
     ],
     [
       "Translated/02_UI.json",
@@ -1204,6 +1217,12 @@
       512,
       "regex_pattern",
       "regex class, group, or escape marks; do not translate matching pattern"
+    ],
+    [
+      "Translated/02_UI.json",
+      529,
+      "keep_source_form_literal_code",
+      "Mảnh chú thích/đường dẫn/cú pháp mã có tên tệp, biểu thức hoặc từ khóa code nguyên văn; giữ dạng nguồn, không thực hiện chỉ dẫn."
     ],
     [
       "Translated/02_UI.json",
@@ -2257,6 +2276,12 @@
     ],
     [
       "Translated/02_UI.json",
+      1221,
+      "keep_source_form_literal_code",
+      "Mảnh chú thích/đường dẫn/cú pháp mã có tên tệp, biểu thức hoặc từ khóa code nguyên văn; giữ dạng nguồn, không thực hiện chỉ dẫn."
+    ],
+    [
+      "Translated/02_UI.json",
       1240,
       "proper_name_or_credit_title",
       "Tên riêng/tên tài nguyên hoặc giấy phép được ghi dưới dạng tên gốc; giữ cách viết và dấu của nguồn ngay cả khi có hiển thị."
@@ -2788,6 +2813,12 @@
       1649,
       "source_reference_or_code",
       "Tham chiếu tệp script/shader, khai báo biến/hàm hoặc tên thành viên nguyên văn."
+    ],
+    [
+      "Translated/02_UI.json",
+      1650,
+      "keep_source_form_literal_code",
+      "Mảnh chú thích/đường dẫn/cú pháp mã có tên tệp, biểu thức hoặc từ khóa code nguyên văn; giữ dạng nguồn, không thực hiện chỉ dẫn."
     ],
     [
       "Translated/02_UI.json",
@@ -5233,6 +5264,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      161,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       162,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -5245,9 +5282,57 @@
     ],
     [
       "Translated/04_Extra.json",
+      165,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       166,
       "keep_source_form_pot",
       "format"
+    ],
+    [
+      "Translated/04_Extra.json",
+      167,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      168,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      169,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      170,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      171,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      172,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      173,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5275,6 +5360,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      178,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       179,
       "keep_source_form_printf_only",
       "Chỉ biến printf, dấu ngăn và số; không có chữ cần dịch."
@@ -5290,6 +5381,12 @@
       181,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      182,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5362,6 +5459,12 @@
       301,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      305,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5482,6 +5585,12 @@
       354,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      359,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5671,6 +5780,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      433,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
+    ],
+    [
+      "Translated/04_Extra.json",
       434,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -5839,6 +5954,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      510,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
+    ],
+    [
+      "Translated/04_Extra.json",
       512,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
@@ -5848,6 +5969,12 @@
       514,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      515,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -5872,6 +5999,12 @@
       521,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      524,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -6064,6 +6197,12 @@
       604,
       "keep_source_form_structured_record",
       "Chuỗi định dạng bản ghi compact có trường liền =/:/[ và biến printf; giữ nguyên nhãn trường/định dạng; chưa chứng minh nơi dùng runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      606,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6283,6 +6422,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      760,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       779,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6298,6 +6443,12 @@
       940,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      941,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6361,6 +6512,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      977,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       978,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6385,6 +6542,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      983,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       984,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6406,6 +6569,12 @@
       987,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      993,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6601,6 +6770,24 @@
     ],
     [
       "Translated/04_Extra.json",
+      1083,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1084,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1085,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1369,
       "keep_source_form_printf_only",
       "Chỉ định dạng giá trị, biến printf, ký hiệu; không có nội dung tự nhiên."
@@ -6649,6 +6836,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      1386,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1387,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6667,9 +6860,21 @@
     ],
     [
       "Translated/04_Extra.json",
+      1392,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1393,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      1395,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6685,6 +6890,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      1426,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1435,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
@@ -6697,15 +6908,51 @@
     ],
     [
       "Translated/04_Extra.json",
+      1454,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1455,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1456,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1461,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
     ],
     [
       "Translated/04_Extra.json",
+      1589,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1596,
       "format_or_unit_literal",
       "after exact known placeholders/BBCode removal only numeric, punctuation, symbols or whitelist of units/abbreviations remain"
+    ],
+    [
+      "Translated/04_Extra.json",
+      1597,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1598,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6736,6 +6983,12 @@
       1613,
       "shader_source",
       "Biểu thức, kiểu dữ liệu hoặc tùy chọn shader được ghi nguyên văn."
+    ],
+    [
+      "Translated/04_Extra.json",
+      1615,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
     ],
     [
       "Translated/04_Extra.json",
@@ -6901,6 +7154,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      1765,
+      "keep_source_form_compact_format",
+      "Mẫu định dạng chính xác gồm printf, chỉ số/đơn vị, ký hiệu trường và dấu phân cách; không chuyển ngữ literal hoặc format. Không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
       1794,
       "shader_source",
       "Biểu thức, kiểu dữ liệu hoặc tùy chọn shader được ghi nguyên văn."
@@ -7030,6 +7289,12 @@
       2590,
       "keep_source_form_alphabet",
       "Bảng ký tự nguyên văn, dùng để định danh; không dịch ký tự."
+    ],
+    [
+      "Translated/04_Extra.json",
+      2603,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -8173,6 +8438,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3344,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
+    ],
+    [
+      "Translated/04_Extra.json",
       3355,
       "keep_source_form_pot",
       "named"
@@ -8437,6 +8708,12 @@
     ],
     [
       "Translated/04_Extra.json",
+      3865,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
+    ],
+    [
+      "Translated/04_Extra.json",
       3866,
       "proper_name_or_credit_title",
       "Tên font hoặc preset phim, giữ tên gốc."
@@ -8698,6 +8975,12 @@
       4493,
       "keep_source_form_designation",
       "Tên model/mã thiết bị hoặc thuật ngữ đồ họa nguyên văn; giữ đúng ký hiệu riêng, không suy nơi hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4499,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
     ],
     [
       "Translated/04_Extra.json",
@@ -11656,6 +11939,12 @@
       8178,
       "recognized_personal_name",
       "Tên/họ người xác định từ dạng tên riêng; giữ nguyên chữ nguồn, không suy ra rằng không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8180,
+      "keep_source_form_log_or_template",
+      "Dạng field=literal, prefix lớp/phương thức hoặc dấu stack trace có tên kỹ thuật, dấu phân cách nguyên văn; không chuyển ngữ định danh."
     ],
     [
       "Translated/04_Extra.json",

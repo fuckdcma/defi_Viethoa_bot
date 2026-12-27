@@ -317,3 +317,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 153 (27/12 VN): thêm 15 nhãn Review có căn cứ từ thuật ngữ cùng nguồn, sửa 10 khóa với nghĩa cache trong Royale/Squads là kho vật tư, không phải bộ đệm; xe đa dụng theo nhãn. Cache riêng còn chờ context override.
 
 - Batch 154 (27/12 VN): 43 quyết định giữ dạng nguồn theo nhóm model/định danh/trường kỹ thuật/viết tắt, và 30 template UI có hậu tố số nhiều với 60 ví dụ render ngôn ngữ giả lập. IES/ES exact cùng callsite; THE mạo từ còn cần kiểm loader. Không bỏ placeholder trong bản chính, không thay game, không tính vào khóa dịch mới.
+
+- Batch 155 (27/12 VN): 18 mảnh nhãn/trạng thái chung có nghĩa và giữ whitespace, 48 quyết định dạng format/prefix/đường dẫn exact. Không đổi code/flag, không thêm vào POT, chưa runtime.
