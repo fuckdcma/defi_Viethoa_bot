@@ -1,0 +1,343 @@
+{
+  "build": "27690032",
+  "new_base_proposals": [
+    {
+      "english": " One bot.",
+      "base_vi": " Một máy.",
+      "proposed_vi": " Một AI.",
+      "reason": "lobby_page #217–218 singular/plural bot count, exact neighbouring plural translation %d AI. Not a physical computer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "217",
+          "type": "String",
+          "line": 317915
+        }
+      ],
+      "official_zh": "共 1 个机器人。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AI commander",
+      "base_vi": "Chỉ huy máy",
+      "proposed_vi": "Chỉ huy AI",
+      "reason": "lobby_page #237 setting; exact AI COMMANDER label already Chỉ huy AI, official AI 指挥官.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "237",
+          "type": "String",
+          "line": 317999
+        }
+      ],
+      "official_zh": "AI 指挥官",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": " He had ",
+      "base_vi": " Anh ấy có ",
+      "proposed_vi": " Trước khi tử trận, anh ấy đã có ",
+      "reason": "aar_story #321–325 generated casualty biography after was killed; Chinese 他生前. Preserve spaces and past-tense narrative subject.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "323",
+          "type": "String",
+          "line": 276487
+        }
+      ],
+      "official_zh": "他生前",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": " Now: ",
+      "base_vi": " Hiện tại · ",
+      "proposed_vi": " Hiện tại: ",
+      "reason": "perf_zoom_page #65 current-state prefix before data, matches source punctuation and official 当前：.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 326033
+        }
+      ],
+      "official_zh": "当前：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AIR",
+      "base_vi": "Không quân",
+      "proposed_vi": "ĐƯỜNG KHÔNG",
+      "reason": "Shared in-game category in campaign_map_fires #13 and general_mind #37 next to they fly; not necessarily a service branch. Common category wording, distinguish aircraft labels.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_air.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 164053
+        },
+        {
+          "script": "res://scripts/logistics/campaign_radar.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 170091
+        },
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 210247
+        },
+        {
+          "script": "res://scripts/logistics/rts_book.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 223097
+        },
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 224317
+        },
+        {
+          "script": "res://scripts/logistics/rts_opponent.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 231277
+        },
+        {
+          "script": "res://scripts/modes/campaign_fires.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 250579
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_fires.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 283114
+        }
+      ],
+      "official_zh": "空中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AIRBORNE",
+      "base_vi": "Đổ bộ đường không",
+      "proposed_vi": "TRÊN KHÔNG",
+      "reason": "Shared key: drone_operator #28 game state and aar_general #130/general_mind #10 air category. Official 飞行中; neutral wording covers flying state and air movement, avoids calling flying unit an airborne assault. AIR ASSAULT ON remains distinct.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 209579
+        },
+        {
+          "script": "res://scripts/logistics/rts_force.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 228415
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "130",
+          "type": "String",
+          "line": 274103
+        },
+        {
+          "script": "res://scripts/units/drone_operator.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 362388
+        }
+      ],
+      "official_zh": "飞行中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "APART",
+      "base_vi": "Tách riêng",
+      "proposed_vi": "CÁCH NHAU",
+      "reason": "ui_guide_sandbox #455 and following How far apart the two sides start, in metres; spacing slider, not command to separate units.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "220",
+          "type": "String",
+          "line": 269234
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "455",
+          "type": "String",
+          "line": 344563
+        }
+      ],
+      "official_zh": "相距",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ARMED",
+      "base_vi": "Đã trang bị",
+      "proposed_vi": "ĐÃ SẴN SÀNG",
+      "reason": "command #690 adjacent to game command-state labels; official 已就绪. Readiness status, not newly issued equipment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "690",
+          "type": "String",
+          "line": 293838
+        }
+      ],
+      "official_zh": "已就绪",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A NATURAL CITY, SEVEN FLAGS",
+      "base_vi": "Đô thị tự nhiên, bảy cờ",
+      "proposed_vi": "Thành phố hình thành tự nhiên, bảy cờ",
+      "reason": "campaign_page #74 map variation, official 自然形成的城市, seven flags; not a literal natural object.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 285829
+        }
+      ],
+      "official_zh": "自然形成的城市，七面旗帜",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A WORKS TOWN, SEVEN FLAGS",
+      "base_vi": "Đô thị công nghiệp, bảy cờ",
+      "proposed_vi": "Thị trấn công nghiệp, bảy cờ",
+      "reason": "campaign_page #75 industrial town map variant; official 工厂小镇. Preserve town distinction and seven flags.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 285833
+        }
+      ],
+      "official_zh": "工厂小镇，七面旗帜",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "BEST WAVE HELD",
+      "base_vi": "Kỷ lục trụ vững",
+      "proposed_vi": "Kỷ lục đợt phòng thủ",
+      "reason": "survival_page #70 stat for best wave held, Chinese 最高坚守波次. Refers to number of wave reached, not unspecified best duration.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/survival_page.gdc",
+          "constant": "70",
+          "type": "String",
+          "line": 338901
+        }
+      ],
+      "official_zh": "最高坚守波次",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THINKING",
+      "base_vi": "Suy nghĩ",
+      "proposed_vi": "AI HOẠT ĐỘNG",
+      "reason": "sandbox_mind #315 and ui_guide_sandbox #136–140 performance count of soldiers whose AI runs at full speed; not character thinking dialogue.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "315",
+          "type": "String",
+          "line": 331237
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "137",
+          "type": "String",
+          "line": 343151
+        }
+      ],
+      "official_zh": "活跃",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ASLEEP",
+      "base_vi": "Đang nghỉ",
+      "proposed_vi": "AI CHẬM/TẮT",
+      "reason": "sandbox_mind #316 and ui_guide_sandbox #140 explanation: men thinking less often and those whose AI is switched off. Not a physical sleep or rest condition.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "316",
+          "type": "String",
+          "line": 331241
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "140",
+          "type": "String",
+          "line": 343167
+        }
+      ],
+      "official_zh": "休眠",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AIRCREW",
+      "base_vi": "Phi hành đoàn",
+      "proposed_vi": "Tổ bay",
+      "reason": "after_action #283 paired with CREW, military aviation crew term, compact.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "283",
+          "type": "String",
+          "line": 277649
+        }
+      ],
+      "official_zh": "机组",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "(team) ",
+      "base_vi": "(đội) ",
+      "proposed_vi": "(đồng đội) ",
+      "reason": "chat_box #146 and chat_log #7 team-channel chat tag, not a physical group label. Preserve trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/chat_log.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 35508
+        },
+        {
+          "script": "res://scripts/ui/chat_box.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 289408
+        }
+      ],
+      "official_zh": "（队伍）",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "retained_contexts": [
+    {
+      "english": "ARMOUR AT",
+      "vi": "Thiết giáp tại",
+      "reason": "AAR prefix adjacent to ARMOUR and AIR ASSAULT ON, location phrase. Do not replace with generic assault term purely from Chinese."
+    },
+    {
+      "english": "ARRIVE",
+      "vi": "Cách tiếp cận",
+      "reason": "force_menu #176 with MOUNTED/ON FOOT, current Cách tiếp cận acceptable to distinguish method of arrival."
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "scope": "Exact in-game UI and narrative text only, original base and delivered V02 unchanged."
+}
