@@ -1,0 +1,92 @@
+{
+  "build": "27690032",
+  "canonical_new_fills": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1585,
+      "english": "'S DOWN",
+      "old_vi": "",
+      "new_vi": " GỤC RỒI",
+      "reason": "Exact source clitic/predicate fragment battle_shouts #583–585 between THEY GOT / ME and , MAN DOWN. Vietnamese requires one space between preceding name/subject and predicate; leading space is intentional, not lost formatting. Retain ambiguity of GONE rather than asserting death.",
+      "script_refs": [
+        [
+          "res://scripts/fx/battle_shouts.gdc",
+          "585",
+          "String",
+          141561
+        ]
+      ],
+      "static_exception": {
+        "kind": "leading",
+        "source_leading_spaces": 0,
+        "target_leading_spaces": 1,
+        "scope": "only this exact source suffix",
+        "old_and_hotfix_MARK": "PASS",
+        "number_tags_newlines": "PASS",
+        "joined_example": "<NAME> GỤC RỒI"
+      },
+      "runtime": "SPEECH_BUBBLE_NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1587,
+      "english": "'S GONE",
+      "old_vi": "",
+      "new_vi": " MẤT RỒI",
+      "reason": "Exact source clitic/predicate fragment battle_shouts #583–585 between THEY GOT / ME and , MAN DOWN. Vietnamese requires one space between preceding name/subject and predicate; leading space is intentional, not lost formatting. Retain ambiguity of GONE rather than asserting death.",
+      "script_refs": [
+        [
+          "res://scripts/fx/battle_shouts.gdc",
+          "583",
+          "String",
+          141553
+        ]
+      ],
+      "static_exception": {
+        "kind": "leading",
+        "source_leading_spaces": 0,
+        "target_leading_spaces": 1,
+        "scope": "only this exact source suffix",
+        "old_and_hotfix_MARK": "PASS",
+        "number_tags_newlines": "PASS",
+        "joined_example": "<NAME> MẤT RỒI"
+      },
+      "runtime": "SPEECH_BUBBLE_NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1588,
+      "english": "'S HIT",
+      "old_vi": "",
+      "new_vi": " TRÚNG ĐẠN RỒI",
+      "reason": "Exact source clitic/predicate fragment battle_shouts #583–585 between THEY GOT / ME and , MAN DOWN. Vietnamese requires one space between preceding name/subject and predicate; leading space is intentional, not lost formatting. Retain ambiguity of GONE rather than asserting death.",
+      "script_refs": [
+        [
+          "res://scripts/fx/battle_shouts.gdc",
+          "584",
+          "String",
+          141557
+        ]
+      ],
+      "static_exception": {
+        "kind": "leading",
+        "source_leading_spaces": 0,
+        "target_leading_spaces": 1,
+        "scope": "only this exact source suffix",
+        "old_and_hotfix_MARK": "PASS",
+        "number_tags_newlines": "PASS",
+        "joined_example": "<NAME> TRÚNG ĐẠN RỒI"
+      },
+      "runtime": "SPEECH_BUBBLE_NOT_TESTED"
+    }
+  ],
+  "scope": "Three exact game speech suffixes only; one leading ASCII space explicitly required by Vietnamese grammar. Source keys unchanged, no general whitespace waiver. No game code, original package, loader or frozen V02 changes. Actual bubble renderer not tested by source constants alone.",
+  "standalone_loader_test": {
+    "entries": 25671,
+    "errors": 0,
+    "exact_leading_space_values_preserved": true,
+    "Godot": "4.8.stable.official.6b1d9928d",
+    "scratch_sha256": "a0e1550bd2a31befff3af00f1ea8b60ee759d8d1e9a39babd9e0a3354b80218e",
+    "native_game_runtime": "NOT_TESTED"
+  }
+}
