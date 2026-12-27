@@ -43,3 +43,5 @@ chạy trên bản dữ liệu thật 30.022 khóa và 5 catalog, 0 lỗi, 211 c
 rà đã có từ trước (116 chính và 95 catalog). Thời gian chạy kiểm độc lập
 ~0,6 giây trên máy thử, không tính tải dữ liệu. Kết quả ghi tại
 `context/V0275_INDEPENDENT_QA_190.json`. Chưa chạy trực tiếp Defilade.
+
+Bổ sung lô 193: kiểm riêng `context/V0277_SCREENSHOT_LABEL_CANDIDATES.json` (2 nhãn ngoài nguồn và 1 ứng viên context), không trộn vào 30.022 khóa hoặc catalog. Tổng 17 ca test tổng hợp đạt; không tự động cài vào game.

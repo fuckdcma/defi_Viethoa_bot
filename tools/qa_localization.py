@@ -103,6 +103,28 @@ def numeric_tokens(text):
 def norm_line(text):
     return " ".join(re.sub(r"^-\s+", "", text.strip()).split()).casefold()
 
+def validate_screenshot_supplement(data, index, catalog):
+    """Check data-only additional screenshot candidates without counting them."""
+    errors = []
+    flat = data["flat_candidates"]
+    require_string_map(flat, "flat_candidates")
+    existing = {key for key, _ in index.values()} | catalog.keys()
+    anchors = data["anchors"]
+    if set(flat) != {x["key"] for x in anchors}:
+        errors.append({"type":"screenshot_anchor_set_mismatch"})
+    for key, value in flat.items():
+        if key in existing:
+            errors.append({"type":"screenshot_overlap", "key":key})
+        if not value or differences(key, value):
+            errors.append({"type":"screenshot_format", "key":key})
+    for row in [*anchors, *data.get("context_only",[])]:
+        key = row.get("key",row.get("english"))
+        path, sep, ordinal = row["source"].rpartition(":")
+        pair = index.get((path,int(ordinal))) if sep and ordinal.isdecimal() else None
+        if pair is None or key.casefold() not in pair[0].casefold():
+            errors.append({"type":"screenshot_anchor_stale", "key":key})
+    return errors
+
 def audit(root, pinned=None, check_metadata=True):
     errors, warnings, files, index, primary, duplicates = [], [], [], {}, {}, set()
     catalog, catalog_parts = {}, []
@@ -303,6 +325,12 @@ def audit(root, pinned=None, check_metadata=True):
                 exact_blank += 1
         metadata["runtime_anchors"] = {"exact_filled":exact_filled,
                                        "exact_blank":exact_blank, "other_candidates":other}
+        supplement_path = context / "V0277_SCREENSHOT_LABEL_CANDIDATES.json"
+        if supplement_path.is_file():
+            supplement = read_json(supplement_path)
+            errors.extend(validate_screenshot_supplement(supplement,index,catalog))
+            metadata["screenshot_flat_candidates_separate"] = len(supplement["flat_candidates"])
+            metadata["screenshot_context_candidates_separate"] = len(supplement.get("context_only",[]))
     return {"scope": "STATIC_DATA_ONLY; actual game runtime NOT_TESTED",
             "summary":summary, "files":files, "catalog_parts":catalog_parts,
             "metadata":metadata, "errors":errors, "warnings":warnings}

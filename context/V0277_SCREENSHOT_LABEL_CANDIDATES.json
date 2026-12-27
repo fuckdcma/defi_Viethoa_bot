@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_observed": "v0.1.277 (user screenshot 26/12; Mods (2))",
+  "note": "Dữ liệu ứng viên nhãn hiển thị ngoài exact nguồn/POT hiện có. Không trộn vào 14 JSON hoặc catalog .275, không tính là khóa mới 30.022, chưa chạy game. Chỉ dùng nếu bộ nạp thực hỗ trợ khóa render chính xác.",
+  "flat_candidates": {
+    "INFANTRY CONQUEST": "CHINH PHỤC BỘ BINH",
+    "BACK TO THE SURFACE": "TRỞ LẠI MẶT ĐẤT"
+  },
+  "anchors": [
+    {
+      "key": "INFANTRY CONQUEST",
+      "source": "v0.1.275/01_Game.json:59",
+      "evidence": "Cụm tên chế độ Infantry Conquest trong mô tả cùng build delta và user screenshot."
+    },
+    {
+      "key": "BACK TO THE SURFACE",
+      "source": "v0.1.275/01_Game.json:18",
+      "evidence": "Biến thể có (ESC) trong nguồn delta; nhãn không ESC được ghi từ screenshot."
+    }
+  ],
+  "context_only": [
+    {
+      "english": "FACING",
+      "vi": "ĐỐI DIỆN",
+      "source": "Translated/01_Game.json:1932",
+      "evidence": "Map Generator Starts, https://allthings.how/defilade-map-generator/ (21/12); mặc định HƯỚNG tại trench_bar.gd:341. Không ghép flat."
+    }
+  ]
+}

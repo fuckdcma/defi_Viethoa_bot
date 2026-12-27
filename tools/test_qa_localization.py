@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from qa_localization import (NAMES, DuplicateKey, audit, differences,
-                             format_signature, numeric_tokens, parse)
+                             format_signature, numeric_tokens, parse, validate_screenshot_supplement)
 
 class FormatTests(unittest.TestCase):
     def test_duplicate_key(self):
@@ -38,6 +38,18 @@ class FormatTests(unittest.TestCase):
 
     def test_numbers_are_review_only(self):
         self.assertNotEqual(numeric_tokens("14.5 ms"), numeric_tokens("14,5 ms"))
+
+class ScreenshotSupplementTests(unittest.TestCase):
+    def setUp(self):
+        self.data={"flat_candidates":{"PLAY":"CHƠI"},
+                   "anchors":[{"key":"PLAY","source":"Translated/01_Game.json:1"}]}
+        self.index={("Translated/01_Game.json",1):("PLAY (ENTER)","CHƠI (ENTER)")}
+    def test_separate_candidate(self):
+        self.assertEqual(validate_screenshot_supplement(self.data,self.index,{}),[])
+    def test_overlap_detected(self):
+        self.assertEqual(validate_screenshot_supplement(self.data,self.index,{"PLAY":"CHƠI"})[0]["type"],"screenshot_overlap")
+    def test_stale_anchor_detected(self):
+        self.assertEqual(validate_screenshot_supplement(self.data,{},{} )[0]["type"],"screenshot_anchor_stale")
 
 class SnapshotTests(unittest.TestCase):
     def setUp(self):

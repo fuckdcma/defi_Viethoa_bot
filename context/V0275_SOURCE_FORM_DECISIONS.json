@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "ad493731477dccc48755c9f3ad6690d8331b4ad7",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị.",
+  "base": "4c93333fd8e2560b87e44159117615239c55c537",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -18,15 +18,15 @@
     "structured_record_keep_and_localize_labels": 75,
     "literal_technical_name": 43,
     "recognized_personal_name": 257,
-    "keep_source_form_designation": 59,
+    "keep_source_form_designation": 62,
     "keep_source_form_numbered_component": 51,
-    "keep_source_form_proper_name": 21,
+    "keep_source_form_proper_name": 23,
     "keep_source_form_engine_class": 19,
     "standalone_runtime_variable": 10,
     "keep_source_form_exact_code": 41,
     "verified_place_name": 3,
-    "keep_source_form_compact_format": 40,
-    "keep_source_form_structured_record": 177,
+    "keep_source_form_compact_format": 43,
+    "keep_source_form_structured_record": 179,
     "keep_source_form_log_or_template": 121,
     "keep_source_form_alphabet": 5,
     "file_or_resource_reference": 64,
@@ -41,12 +41,12 @@
     "keep_source_form_field_name": 19,
     "keep_source_form_compound_label": 109,
     "designation": 1,
-    "accepted_loanword": 1,
+    "accepted_loanword": 3,
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 3024,
-  "remaining_pending": 2401,
+  "total": 3036,
+  "remaining_pending": 2375,
   "row_fields": [
     "path",
     "ordinal",
@@ -18197,6 +18197,78 @@
       823,
       "keep_source_form_structured_record",
       "[gpu] tag and API label, five %s hardware/API placeholders; only technical abbreviations and separators; preserve source-form without inferring runtime."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5092,
+      "keep_source_form_proper_name",
+      "Hrab là phần đầu của hai tên bản đồ được tạo HRABYNE và HRABYNKA, được ghi ở hướng dẫn và ảnh Map Generator ngày 21/12: https://allthings.how/defilade-map-generator/. Căn cứ dạng tên/âm tiết; không khẳng định biết callsite hoặc phiên bản .277."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5739,
+      "keep_source_form_proper_name",
+      "Lys là phần đầu của tên địa danh bản đồ LYSAVKA trong hướng dẫn/ảnh Map Generator ngày 21/12: https://allthings.how/defilade-map-generator/. Giữ dạng tên nguyên văn; không suy vị trí file hoặc code thực."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4213,
+      "keep_source_form_compact_format",
+      "Chỉ mã cụm F%d và %s; exact tiền tố F%d %s trong 04_Extra:4074,4214,4218,4219; giữ tên/mã và đối số."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4227,
+      "keep_source_form_compact_format",
+      "Dạng F%d và các %s ngăn bằng /; F%d xuất hiện nguyên văn cùng file :4214. Không có từ tiếng Anh ngoài mã, không suy chức năng."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4250,
+      "keep_source_form_compact_format",
+      "Dạng F%d và các biến, đơn vị s/m quy chuẩn; không có chữ tự nhiên cần chuyển, giữ dấu phân cách."
+    ],
+    [
+      "Translated/05_Review.json",
+      3564,
+      "keep_source_form_structured_record",
+      "Dạng literal a + 4 số định dạng, dấu phẩy và chấm phẩy. Không có từ cần dịch; giữ đúng mẫu, chưa rõ callsite."
+    ],
+    [
+      "Translated/05_Review.json",
+      3967,
+      "keep_source_form_structured_record",
+      "Dạng c| + 5 số định dạng, giữ delimiter | và mã c nguyên văn. Không suy đây là invisible."
+    ],
+    [
+      "Translated/02_UI.json",
+      1847,
+      "keep_source_form_designation",
+      "JDAM là tên viết tắt thiết bị giữ nguyên trong 04_Extra:5446–5447 và Review:1968; mẫu chỉ có designation và %s, không dịch định danh."
+    ],
+    [
+      "Translated/02_UI.json",
+      2115,
+      "keep_source_form_designation",
+      "NAPALM là tên mục giữ nguyên ở 01_Game:3341–3344; mẫu chỉ có tên loại và %s; không đổi placeholder."
+    ],
+    [
+      "Translated/02_UI.json",
+      2727,
+      "keep_source_form_designation",
+      "SHAHED là tên riêng được giữ trong các nhãn game (Review:1663). Mẫu chỉ designation và %s, không đổi định danh."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3569,
+      "accepted_loanword",
+      "CLIP là từ vay mượn được sử dụng thống nhất trong UI ghi hình 01_Game:4149 và 02_UI:1185; giữ nguyên nếu dùng đoạn phim/hoạt ảnh, chưa có callsite."
+    ],
+    [
+      "Translated/05_Review.json",
+      3871,
+      "accepted_loanword",
+      "clip là từ vay mượn trong phần ghi hình/hoạt ảnh; 01_Game:4149 và 04_Extra:3853 giữ clip. Giữ chữ nguồn, không tính bản dịch mới."
     ]
   ]
 }
