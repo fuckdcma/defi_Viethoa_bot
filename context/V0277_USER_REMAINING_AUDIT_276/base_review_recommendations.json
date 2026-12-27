@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 506,
+  "proposed_count": 512,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -10088,6 +10088,108 @@
       ],
       "official_zh": "敌方基地陷落",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AI on this team",
+      "base_vi": "Máy trong đội này",
+      "proposed_vi": "AI trong đội này",
+      "reason": "Lobby teammate count heading, not a physical computer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "271",
+          "type": "String",
+          "line": 318127
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SNOW CITY",
+      "base_vi": "Thành phố tuyết",
+      "proposed_vi": "Thành phố phủ tuyết",
+      "reason": "Lobby map preset, snow-covered urban landscape, not a city of snow.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": "94",
+          "type": "String",
+          "line": 51941
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 318023
+        }
+      ],
+      "official_zh": "雪原城市",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REALISTIC EAST SNOW",
+      "base_vi": "Miền Đông phủ tuyết",
+      "proposed_vi": "Miền Đông phủ tuyết chân thực",
+      "reason": "Map preset explicitly REALISTIC; retain this distinction from ordinary snow map.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 339999
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Winter. A natural city, three points to hold in it.",
+      "base_vi": "Thành phố giữa mùa đông, có ba cứ điểm cần giữ.",
+      "proposed_vi": "Mùa đông. Thành phố có bố cục tự nhiên với ba cứ điểm cần giữ.",
+      "reason": "Map preset natural city distinction matches official Chinese and campaign natural city label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 340587
+        }
+      ],
+      "official_zh": "冬季。一座自然生长的城市，城中有三个据点要守。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE CITY ALONE, SEVEN FLAGS",
+      "base_vi": "Một thành phố, bảy cờ",
+      "proposed_vi": "Chỉ thành phố, bảy cờ",
+      "reason": "Contrast with city and four towns in campaign map list; alone explicitly limits map composition.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 285825
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "bringing in the troops",
+      "base_vi": "Đưa quân vào.",
+      "proposed_vi": "đang đưa quân vào bản đồ",
+      "reason": "Loading stage text, ongoing assembly rather than an imperative, no trailing punctuation in source.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "94",
+          "type": "String",
+          "line": 315467
+        }
+      ],
+      "official_zh": "集结部队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -11104,6 +11206,112 @@
         }
       ],
       "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "HOST",
+      "current_vi": "CHỦ PHÒNG",
+      "reason": "tester_menu #208 button means create room (official 创建房间) while lobby_page #227 and rosters indicate the host identity; shared exact literal needs contextual render.",
+      "references": [
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "399",
+          "type": "String",
+          "line": 101710
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "227",
+          "type": "String",
+          "line": 317955
+        },
+        {
+          "script": "res://scripts/ui/royale_roster.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 328737
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 339175
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 339931
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "Ground",
+      "current_vi": "Mặt đất",
+      "reason": "lobby_map_card #49 and lobby_page #240 map terrain selector, official 地形, but perf_map_parts #48 and rendering sources use physical ground layer. Global replacement not justified.",
+      "references": [
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 51933
+        },
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": "128",
+          "type": "String",
+          "line": 97514
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 99682
+        },
+        {
+          "script": "res://scripts/ui/aar_ground.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 275153
+        },
+        {
+          "script": "res://scripts/ui/campaign_map.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 282819
+        },
+        {
+          "script": "res://scripts/ui/lobby_map_card.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 317393
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "240",
+          "type": "String",
+          "line": 318011
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": "305",
+          "type": "String",
+          "line": 397799
+        },
+        {
+          "script": "res://scripts/world/far_ground.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 411913
+        },
+        {
+          "script": "res://scripts/world/map_gen.gdc",
+          "constant": "188",
+          "type": "String",
+          "line": 423056
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
     }
   ],
   "superseded_proposals": [
@@ -11155,7 +11363,7 @@
     }
   ],
   "latest_batch": {
-    "seq": 407,
+    "seq": 410,
     "new": 6,
     "V02_frozen": true
   }
