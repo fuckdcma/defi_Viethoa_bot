@@ -1,0 +1,321 @@
+{
+  "checked": "2026-12-27T03:15:41.439Z",
+  "project_main": "372cdea2ec0c0dd22dce0ab7b65457cd0eb22b5b",
+  "refs": [
+    {
+      "url": "https://github.com/Minidoracat/Defilade_zh/issues/44",
+      "source_type": "third-party automated issue",
+      "created_at": "2026-12-26T14:31:58Z",
+      "issue_state": "open"
+    },
+    {
+      "url": "https://github.com/Minidoracat/Defilade_zh/issues/43",
+      "source_type": "third-party build alert"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/27690032/",
+      "source_type": "patch notice mirror"
+    },
+    {
+      "url": "https://store.steampowered.com/news/posts/?appids=5246700",
+      "source_type": "official publisher notices"
+    }
+  ],
+  "version_check": {
+    "latest_public_build_found": "v0.1.277 Build 27690032",
+    "third_party_latest_pot_commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+    "third_party_pot_build": "27672840",
+    "user_delta_pin": "34a302106f23f2479962ac802586ffb6253555e1",
+    "no_new_user_commit_before_this_run": true
+  },
+  "issue_reported_counts": {
+    "added_strings": 154,
+    "patch_notes": 119,
+    "other_new_strings": 35,
+    "removed": 11,
+    "unclassified_new_strings": 0,
+    "new_files_outside_extraction_scope": 7,
+    "possibly_display_strings_in_new_files": 45,
+    "source": "Issue #44; numbers are third party's method, not independent actual game extraction."
+  },
+  "groups_reported": {
+    "scripts/core/patch_notes.gd": 119,
+    "scripts/ui/front_line_bar.gd": 5,
+    "scripts/core/hotkey_book.gd": 4,
+    "Assets/lang/zh_CN.json": 3,
+    "scripts/ui/digger_word.gd": 3,
+    "scripts/ui/whose_base.gd": 3,
+    "scripts/ai/order_why.gd": 2,
+    "scripts/logistics/front_morale.gd": 2,
+    "scripts/ui/hover_plate.gd": 2,
+    "scripts/ui/mark_words.gd": 2,
+    "scripts/ui/ui_guide_words.gd": 2,
+    "scripts/ui/wiki/wiki_words.gd": 2,
+    "scripts/core/solo_split.gd": 1,
+    "scripts/modes/campaign_end.gd": 1,
+    "scripts/ui/hull_readout.gd": 1,
+    "scripts/ui/outpost_place.gd": 1,
+    "scripts/ui/trench_markers.gd": 1
+  },
+  "new_files_reported": [
+    [
+      "scripts/ai/strike_on.gdc",
+      1
+    ],
+    [
+      "scripts/core/net_facts.gdc",
+      8
+    ],
+    [
+      "scripts/core/report_facts.gdc",
+      25
+    ],
+    [
+      "scripts/core/same_player.gdc",
+      4
+    ],
+    [
+      "scripts/core/save_watch.gdc",
+      3
+    ],
+    [
+      "scripts/modes/base_gone.gdc",
+      2
+    ],
+    [
+      "scripts/modes/war_keeps.gdc",
+      2
+    ]
+  ],
+  "prior_exact_crosswalk": {
+    "report": "context/V0277_OFFICIAL_PATCHNOTES_CROSSWALK.json",
+    "exact_119_all_filled": true
+  },
+  "source_candidates": [
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 28,
+      "key": "Brings the camera closer while it is held.",
+      "vi": "Đưa góc nhìn lại gần khi giữ phím.",
+      "possible_group": "hotkey_book",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 225,
+        "steam_line": 9
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 156,
+      "key": "Takes the camera farther away while it is held.",
+      "vi": "Đưa góc nhìn ra xa khi giữ phím.",
+      "possible_group": "hotkey_book",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 225,
+        "steam_line": 9
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 188,
+      "key": "ZOOM IN",
+      "vi": "PHÓNG TO",
+      "possible_group": "hotkey_book",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 225,
+        "steam_line": 9
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 190,
+      "key": "ZOOM OUT",
+      "vi": "THU NHỎ",
+      "possible_group": "hotkey_book",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 225,
+        "steam_line": 9
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 189,
+      "key": "zoom in and out while held",
+      "vi": "thu phóng khi giữ phím",
+      "possible_group": "hotkey_book (possible joined phrase)",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 225,
+        "steam_line": 9
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 184,
+      "key": "YOUR PARTNER'S BASE",
+      "vi": "CĂN CỨ CỦA ĐỒNG ĐỘI",
+      "possible_group": "whose_base",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 121,
+        "steam_line": 11
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 185,
+      "key": "YOUR PARTNER'S BUILDING",
+      "vi": "CÔNG TRÌNH CỦA ĐỒNG ĐỘI",
+      "possible_group": "whose_base",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 121,
+        "steam_line": 11
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 186,
+      "key": "YOUR PARTNER'S OUTPOST",
+      "vi": "TIỀN ĐỒN CỦA ĐỒNG ĐỘI",
+      "possible_group": "whose_base",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 121,
+        "steam_line": 11
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 83,
+      "key": "MORALE BROKEN, FALLING BACK",
+      "vi": "SĨ KHÍ SUY SỤP, ĐANG RÚT LUI",
+      "possible_group": "front_morale",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 31,
+        "steam_line": 47
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 168,
+      "key": "THE OUTPOST'S TRENCH  CANCEL THE OUTPOST INSTEAD",
+      "vi": "CHIẾN HÀO CỦA TIỀN ĐỒN  HÃY HỦY TIỀN ĐỒN THAY VÌ CHIẾN HÀO",
+      "possible_group": "trench_markers",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 194,
+        "steam_line": 84
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 180,
+      "key": "Where your forward base stands. NEAR and MID are close to the enemy's edge of the map. FAR is in front of your HQ.",
+      "vi": "Vị trí căn cứ tiền phương. GẦN và GIỮA ở gần mép bản đồ phía địch. XA nằm trước sở chỉ huy của bạn.",
+      "possible_group": "FOB setting",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 98,
+        "steam_line": 99
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/02_UI.json",
+      "ordinal": 18,
+      "key": "DRIVE EVERYONE OUT OF THEIR RAILHEAD",
+      "vi": "ĐẨY TOÀN BỘ ĐỊCH KHỎI GA TIẾP VẬN",
+      "possible_group": "front_line_bar",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 217,
+        "steam_line": 100
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/02_UI.json",
+      "ordinal": 22,
+      "key": "HOLD THEIR RAILHEAD WITH %d SOLDIERS ON FOOT",
+      "vi": "GIỮ GA TIẾP VẬN ĐỊCH VỚI %d BINH SĨ ĐI BỘ",
+      "possible_group": "front_line_bar",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 217,
+        "steam_line": 100
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/02_UI.json",
+      "ordinal": 43,
+      "key": "THEIR RAILHEAD CANNOT FALL IN THE FIRST %d MINUTES",
+      "vi": "GA TIẾP VẬN ĐỊCH KHÔNG THỂ THẤT THỦ TRONG %d PHÚT ĐẦU",
+      "possible_group": "front_line_bar",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 217,
+        "steam_line": 100
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/02_UI.json",
+      "ordinal": 44,
+      "key": "THEIR RAILHEAD FALLS ONCE EVERYONE IS OUT OF IT",
+      "vi": "GA TIẾP VẬN ĐỊCH THẤT THỦ KHI KHÔNG CÒN AI BÊN TRONG",
+      "possible_group": "front_line_bar",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 217,
+        "steam_line": 100
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    },
+    {
+      "path": "v0.1.275/02_UI.json",
+      "ordinal": 45,
+      "key": "THEIR RAILHEAD FALLS WITH %d SOLDIERS IN IT",
+      "vi": "GA TIẾP VẬN ĐỊCH THẤT THỦ KHI CÓ %d BINH SĨ BÊN TRONG",
+      "possible_group": "front_line_bar",
+      "patchnote_anchor": {
+        "path": "v0.1.275/06_PatchNotes.json",
+        "ordinal": 217,
+        "steam_line": 100
+      },
+      "pot_275_exact": false,
+      "confidence": "INFERRED_THEME_ONLY; exact key in user's delta, not exact v.277 callsite"
+    }
+  ],
+  "note": "16 ứng viên bằng exact khóa nguồn người dùng, có chủ đề trùng thông báo .277 và không thuộc POT .275. Không coi là 16/35 chuỗi exact vì issue chỉ báo số nhóm, không công bố nguyên văn. Không suy 45 ứng viên từ tệp mới là thiếu dịch hoặc hiển thị. Tất cả 16 đã có bản Việt. Cần extraction/loader build .277 để xác minh; không chép bản dịch hay chạy quy trình bên thứ ba."
+}

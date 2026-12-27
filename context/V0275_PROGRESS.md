@@ -410,3 +410,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 201 — rà nhãn nguồn và thuật ngữ dạng ngắn
 - 30 khóa mới có căn cứ đối chiếu cụm trong dữ liệu; tập trung nhãn chung, đồ họa/hoạt ảnh và đơn vị đo.
+
+### Lô 202 — đối chiếu thông tin độ phủ của build .277
+- Issue công khai #44 của bản trích xuất độc lập ghi 154 chuỗi mới: 119 patch notes đã có exact crosswalk, 35 thuộc các nhóm UI khác; 7 tệp ngoài phạm vi trích với 45 ứng viên. Issue không có nguyên văn 35/45, không coi đây là số thiếu từ repo anh. 16 khóa delta ứng viên theo chủ đề đã có bản Việt, không xác nhận callsite .277. Báo cáo `context/V0277_EXTRACTION_STATUS.json`, cần dữ liệu .277 đầy đủ/loader thực để kiểm tiếp.
