@@ -1,0 +1,949 @@
+{
+  "build": "27690032",
+  "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+  "asset_file": "Localization Defilade/CapNhat/DuLieu/27690032/Evidence/assets.json",
+  "lines_read": 40754,
+  "exact_remaining_matches": 245,
+  "additional_no_script_match": 15,
+  "newly_resolved": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4230,
+      "english": "Fire",
+      "vi": "Bắn!",
+      "status": "TRANSLATED_RADIO_TEXT",
+      "reason": "Canonical radio text exact /text/Fire, spoken moments crew_fire/suppress; game-only radio utterance. Other script refs are effect node names, do not modify them.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Audio/radio/lines/lines.json",
+          "pointer": "/moments/crew_fire/0",
+          "line": 18939
+        },
+        {
+          "asset": "res://Assets/Audio/radio/lines/lines.json",
+          "pointer": "/moments/suppress/2",
+          "line": 19439
+        },
+        {
+          "asset": "res://Assets/Audio/radio/lines/lines.json",
+          "pointer": "/text/Fire",
+          "line": 19618
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/block_smoke_fx.gdc",
+          "constant": "191",
+          "type": "String",
+          "line": 143131
+        },
+        {
+          "script": "res://scripts/vehicles/hull_damage_fx.gdc",
+          "constant": "162",
+          "type": "String",
+          "line": 385939
+        },
+        {
+          "script": "res://scripts/weapons/nuke_missile.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 395651
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4860,
+      "english": "HOOK",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/EVERYTHING/arms/3/role",
+          "line": 30866
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/EVERYTHING/arms/4/role",
+          "line": 30869
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/HAMMER AND ANVIL/arms/1/role",
+          "line": 30911
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/PINCER/arms/0/role",
+          "line": 30929
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/PINCER/arms/1/role",
+          "line": 30932
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/PINCER/small/0/role",
+          "line": 30938
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/PINCER/small/1/role",
+          "line": 30941
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/WIDE HOOK, A LITTLE IN THE MIDDLE/arms/0/role",
+          "line": 30999
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 12894
+        },
+        {
+          "script": "res://scripts/ai/defend_general.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 13472
+        },
+        {
+          "script": "res://scripts/logistics/gambit_book.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 186931
+        },
+        {
+          "script": "res://scripts/modes/defend_plays.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 256046
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7158,
+      "english": "PUNCH",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/plays/THE PUNCH/arms/0/lane",
+          "line": 30979
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/defend_plays.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 255982
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3690,
+      "english": "blackhawk",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Campaign/book/units.json",
+          "pointer": "/defs/29/id",
+          "line": 31334
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_front_lift_test.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 67929
+        },
+        {
+          "script": "res://scripts/modes/city_assault.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 252112
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "306",
+          "type": "String",
+          "line": 277721
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "253",
+          "type": "String",
+          "line": 330087
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4685,
+      "english": "motor",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/kinds/mech/1",
+          "line": 30791
+        },
+        {
+          "asset": "res://Assets/Campaign/book/units.json",
+          "pointer": "/defs/11/id",
+          "line": 31153
+        },
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/units/4",
+          "line": 36605
+        },
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/units/5",
+          "line": 36606
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_economy.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 4750
+        },
+        {
+          "script": "res://scripts/logistics/front_worth.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 180809
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 239837
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 240883
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "106",
+          "type": "String",
+          "line": 280763
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "93",
+          "type": "StringName",
+          "line": 281099
+        },
+        {
+          "script": "res://scripts/ui/unit_figures.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 351395
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5079,
+      "english": "rpg",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/358/fam",
+          "line": 26548
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/359/fam",
+          "line": 26552
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/360/fam",
+          "line": 26560
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/361/fam",
+          "line": 26564
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/362/fam",
+          "line": 26568
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/363/fam",
+          "line": 26572
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/364/fam",
+          "line": 26576
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/365/fam",
+          "line": 26580
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/366/fam",
+          "line": 26584
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/367/fam",
+          "line": 26588
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/368/fam",
+          "line": 26592
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/369/fam",
+          "line": 26596
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/370/fam",
+          "line": 26604
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/371/fam",
+          "line": 26608
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/372/fam",
+          "line": 26612
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/373/fam",
+          "line": 26616
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/374/fam",
+          "line": 26620
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/375/fam",
+          "line": 26624
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/376/fam",
+          "line": 26628
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/377/fam",
+          "line": 26632
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/378/fam",
+          "line": 26636
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/379/fam",
+          "line": 26640
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/380/fam",
+          "line": 26648
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/381/fam",
+          "line": 26652
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/382/fam",
+          "line": 26656
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/383/fam",
+          "line": 26660
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/384/fam",
+          "line": 26664
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/385/fam",
+          "line": 26668
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/386/fam",
+          "line": 26672
+        },
+        {
+          "asset": "res://Assets/Audio/warfare/bank.json",
+          "pointer": "/samples/387/fam",
+          "line": 26676
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "2294",
+          "type": "String",
+          "line": 43401
+        },
+        {
+          "script": "res://scripts/fx/audio.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 139345
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "226",
+          "type": "StringName",
+          "line": 140113
+        },
+        {
+          "script": "res://scripts/fx/blast_sound.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 142313
+        },
+        {
+          "script": "res://scripts/fx/radio_banter.gdc",
+          "constant": "161",
+          "type": "StringName",
+          "line": 154043
+        },
+        {
+          "script": "res://scripts/logistics/rts_economy.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 226239
+        },
+        {
+          "script": "res://scripts/logistics/rts_war.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 235477
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 260554
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 274815
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 277509
+        },
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 279645
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 280963
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 302536
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 328543
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "227",
+          "type": "String",
+          "line": 329979
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "89",
+          "type": "StringName",
+          "line": 336577
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "831",
+          "type": "StringName",
+          "line": 375983
+        },
+        {
+          "script": "res://scripts/world/block_stage.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 401291
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5102,
+      "english": "sam",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Campaign/book/units.json",
+          "pointer": "/defs/8/id",
+          "line": 31411
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/front_buy.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 16168
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1565",
+          "type": "String",
+          "line": 40521
+        },
+        {
+          "script": "res://scripts/logistics/front_worth.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 180797
+        },
+        {
+          "script": "res://scripts/logistics/gambit_army.gdc",
+          "constant": "132",
+          "type": "String",
+          "line": 184349
+        },
+        {
+          "script": "res://scripts/modes/campaign_book.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 249813
+        },
+        {
+          "script": "res://scripts/modes/city_assault.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 252108
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "102",
+          "type": "String",
+          "line": 280747
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "89",
+          "type": "StringName",
+          "line": 281083
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5162,
+      "english": "sf",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/kinds/sf/0",
+          "line": 30796
+        },
+        {
+          "asset": "res://Assets/Campaign/book/defend.json",
+          "pointer": "/rules/defend/signatures/1",
+          "line": 31004
+        },
+        {
+          "asset": "res://Assets/Campaign/book/units.json",
+          "pointer": "/defs/27/id",
+          "line": 31309
+        },
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/1/units/0",
+          "line": 36558
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/front_buy.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 16212
+        },
+        {
+          "script": "res://scripts/ai/surrender.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 31872
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1591",
+          "type": "String",
+          "line": 40629
+        },
+        {
+          "script": "res://scripts/logistics/rts_special_forces.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 234147
+        },
+        {
+          "script": "res://scripts/logistics/squad_cards.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 236987
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 239633
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 240755
+        },
+        {
+          "script": "res://scripts/modes/campaign.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 249247
+        },
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "237",
+          "type": "String",
+          "line": 282085
+        },
+        {
+          "script": "res://scripts/units/service_record.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 373021
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "1164",
+          "type": "StringName",
+          "line": 374019
+        },
+        {
+          "script": "res://scripts/units/special_forces.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 377265
+        },
+        {
+          "script": "res://scripts/units/special_forces.gdc",
+          "constant": "45",
+          "type": "StringName",
+          "line": 377333
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5196,
+      "english": "sig",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact asset identifier/role/variant in machine-readable unit, campaign or audio data; script uses corroborate internal tags. Keep source spelling; display name is a different entry.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/331/gun",
+          "line": 4124
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/332/gun",
+          "line": 4132
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/333/gun",
+          "line": 4140
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/334/gun",
+          "line": 4148
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/335/gun",
+          "line": 4156
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/336/gun",
+          "line": 4164
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/337/gun",
+          "line": 4172
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/338/gun",
+          "line": 4180
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/339/gun",
+          "line": 4188
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/340/gun",
+          "line": 4204
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/341/gun",
+          "line": 4212
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/342/gun",
+          "line": 4220
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/343/gun",
+          "line": 4228
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/344/gun",
+          "line": 4236
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/345/gun",
+          "line": 4244
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/346/gun",
+          "line": 4252
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/347/gun",
+          "line": 4260
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/348/gun",
+          "line": 4268
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/349/gun",
+          "line": 4276
+        },
+        {
+          "asset": "res://Assets/Audio/cqb_gunfire/bank.json",
+          "pointer": "/samples/350/gun",
+          "line": 4292
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_vault_take_test.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 91908
+        },
+        {
+          "script": "res://scripts/core/report_budget.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 103792
+        },
+        {
+          "script": "res://scripts/fx/cqb_gunfire.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 145413
+        },
+        {
+          "script": "res://scripts/ui/coach_arrow.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 290718
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 329525
+        },
+        {
+          "script": "res://scripts/world/mall_gen.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 421632
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 129,
+      "english": "in 4",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact mission group ride-seat/position data value, not a dialogue line; preserve machine-readable spelling and number.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/10",
+          "line": 36592
+        },
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/11",
+          "line": 36593
+        }
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 130,
+      "english": "in 5",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact mission group ride-seat/position data value, not a dialogue line; preserve machine-readable spelling and number.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/1",
+          "line": 36591
+        },
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/2",
+          "line": 36594
+        }
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 131,
+      "english": "in 6",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact mission group ride-seat/position data value, not a dialogue line; preserve machine-readable spelling and number.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/7",
+          "line": 36596
+        },
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/8",
+          "line": 36597
+        }
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 154,
+      "english": "on 5",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact mission group ride-seat/position data value, not a dialogue line; preserve machine-readable spelling and number.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/3",
+          "line": 36595
+        }
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 155,
+      "english": "on 6",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact mission group ride-seat/position data value, not a dialogue line; preserve machine-readable spelling and number.",
+      "asset_refs": [
+        {
+          "asset": "res://Assets/Missions/m01_long_morning/mission.json",
+          "pointer": "/groups/14/ride/9",
+          "line": 36598
+        }
+      ],
+      "script_refs": []
+    }
+  ],
+  "timed_tutorial_word_count": 24,
+  "notes": [
+    "Timed word fragments and script/asset collisions are pending, not automatically non-translatable.",
+    "One radio utterance added in editable target. No source/loader/package edits."
+  ]
+}

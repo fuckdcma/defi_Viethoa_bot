@@ -3,19 +3,19 @@
   "source_key_count": 29890,
   "base_filled": 5491,
   "target_keys": 24418,
-  "target_filled": 19241,
-  "merged_filled": 24732,
+  "target_filled": 19242,
+  "merged_filled": 24733,
   "total_keys": 29909,
   "official_total": 6853,
   "official_filled": 6815,
   "official_remaining": 38,
-  "blank": 5177,
+  "blank": 5176,
   "counts": {
     "KEEP_FORMAT_UNIT_HOTKEY": 524,
     "BLOCKED_LOADER_PERCENT": 23,
-    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1285,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1298,
+    "PENDING_CONTEXT_REVIEW": 1893,
     "KEEP_STRUCTURED_TEMPLATE_REVIEW": 508,
-    "PENDING_CONTEXT_REVIEW": 1907,
     "KEEP_NAME_DESIGNATION": 929,
     "KEEP_OTHER_SOURCE_FORM_REVIEW": 1
   },
@@ -34,37 +34,37 @@
     {
       "file": "remaining_02_UI.json",
       "count": 862,
-      "sha256": "943ae01b9602f2f10db9364f183bf20ded21cf0f1f23df0a977936e23cbfdb2c"
+      "sha256": "3961e09d1a898bdbad91c19d7973336b9f4368ab08d6f53832cd4ce04c73e011"
     },
     {
       "file": "remaining_04_Extra_part01.json",
-      "count": 1542,
-      "sha256": "468564abbb6aba9accf2326cda4fef6f9f404c50da1c21889e6043e7792c71ae"
+      "count": 1541,
+      "sha256": "67691f06c2e1eaae045812dc4744877b73b6cf414a452a6605145ac33cc90700"
     },
     {
       "file": "remaining_04_Extra_part02.json",
       "count": 585,
-      "sha256": "09ff5e9abca447161f90f181a0604a023e5fd342c79b980de805392bd77e7861"
+      "sha256": "be8c422431eb4dce184e35985e67c154a26645d23e18abab1a84ef9a3db5de88"
     },
     {
       "file": "remaining_05_Review_part01.json",
       "count": 1281,
-      "sha256": "5db2b7dc3439afb82af8d961a5fb83bd9a286f5c9e11d5d017aa4080cc62769c"
+      "sha256": "2ff8945167ae09e54700ec1a36293e5c16546284390da4a140f5a3dcf7c7631e"
     },
     {
       "file": "remaining_05_Review_part02.json",
       "count": 835,
-      "sha256": "e9c974ce273cf122fb66eac068a8557b1a8f5e375ca87b934771fc2ca8fd6fa4"
+      "sha256": "fa0ff1f825e89313c94ecf4790e8925b67a532ae7828abbaa7641828fedd3806"
     },
     {
       "file": "remaining_01_Game.json",
       "count": 38,
-      "sha256": "f46d454f9482e2e6c609993a145515d46b3b5836d926f857be081fe4f5d8dc20"
+      "sha256": "0874c8257e9bb5930518a2d6348e8299f61c778d6f3cdf0ccd5fa2f9184ef194"
     },
     {
       "file": "remaining_03_Missions.json",
       "count": 25,
-      "sha256": "742909d0990da59a21cea8042a38582df6529c3548e695f8d43b5992907b83fb"
+      "sha256": "3b0b1d4beaf3ef605a4b8137003a0d11783756f2c5f2814db7408e968a246395"
     },
     {
       "file": "remaining_06_PatchNotes.json",
@@ -215,13 +215,14 @@
     }
   ],
   "pending_subgroups": {
-    "OTHER_SOURCE_CONTEXT": 829,
-    "MULTI_CONTEXT_FRAGMENT": 222,
+    "OTHER_SOURCE_CONTEXT": 817,
+    "MULTI_CONTEXT_FRAGMENT": 196,
     "other": 4,
     "TEST_OR_LAB_CONTEXT": 228,
+    "TIMED_TUTORIAL_WORD_CONTEXT": 24,
     "TAGGED_LOG_CONTEXT": 516,
     "IDENTIFIER_OR_NODE_CONTEXT": 103,
-    "NO_SCRIPT_EXACT_REFERENCE": 5
+    "ASSET_AND_SCRIPT_CONTEXT": 5
   },
   "old_hotfix_MARK_mismatches_merged": 0,
   "runtime": "NOT_TESTED_NEW_MERGE",
@@ -233,5 +234,11 @@
     "KEEP_NAME_DESIGNATION": 9,
     "BLOCKED_LOADER_PERCENT": 5,
     "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 4
-  }
+  },
+  "official_required_translation_current_QA": 6820,
+  "asset_lines_scanned": 40754,
+  "asset_exact_remaining_matches": 245,
+  "asset_additional_no_script_matches": 15,
+  "script_or_asset_remaining_refs": 5154,
+  "new_asset_followup": "asset_review_277.json"
 }
