@@ -1,0 +1,203 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "source_inventory": "source_extraction_gap_QA_308.json",
+  "scope": "Ten noncanonical CLI natural-language candidates absent from all canonical source and target keys. No game commands executed, no source or release changes, no candidate imported or counted as canonical translation.",
+  "decisions": [
+    {
+      "key": "--film=%s is not one of %s -- ignored.",
+      "proposed_vi": "--film=%s không thuộc các giá trị %s -- đã bỏ qua.",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2284,
+          "line": 43361
+        }
+      ],
+      "protected_literals": [
+        "--film="
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--xgplates=%s: expected old, mixed, blend or solo",
+      "proposed_vi": "--xgplates=%s: cần một trong các giá trị old, mixed, blend hoặc solo",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2362,
+          "line": 43697
+        }
+      ],
+      "protected_literals": [
+        "--xgplates=",
+        "old",
+        "mixed",
+        "blend",
+        "solo"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--xgcompress=%s: expected bptc or astc",
+      "proposed_vi": "--xgcompress=%s: cần giá trị bptc hoặc astc",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2424,
+          "line": 43937
+        }
+      ],
+      "protected_literals": [
+        "--xgcompress=",
+        "bptc",
+        "astc"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--faction=: unknown side '%s' (blue, red, rebels)",
+      "proposed_vi": "--faction=: phe không xác định '%s' (blue, red, rebels)",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2571,
+          "line": 44525
+        }
+      ],
+      "protected_literals": [
+        "--faction=",
+        "blue",
+        "red",
+        "rebels"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--enemy=: unknown side '%s' (blue, red, rebels)",
+      "proposed_vi": "--enemy=: phe không xác định '%s' (blue, red, rebels)",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2573,
+          "line": 44533
+        }
+      ],
+      "protected_literals": [
+        "--enemy=",
+        "blue",
+        "red",
+        "rebels"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--third=: unknown side '%s' (blue, red, rebels)",
+      "proposed_vi": "--third=: phe không xác định '%s' (blue, red, rebels)",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2576,
+          "line": 44545
+        }
+      ],
+      "protected_literals": [
+        "--third=",
+        "blue",
+        "red",
+        "rebels"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--seats=: '%s' is no layout (sides x seats, six commanders at most: 2x3, 3x2, 6x1)",
+      "proposed_vi": "--seats=: '%s' không phải bố cục hợp lệ (số phe x số chỗ, tối đa sáu chỉ huy: 2x3, 3x2, 6x1)",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2578,
+          "line": 44553
+        }
+      ],
+      "protected_literals": [
+        "--seats=",
+        "2x3",
+        "3x2",
+        "6x1"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--mode=%s is not a mode; falling back to SKIRMISH",
+      "proposed_vi": "--mode=%s không phải chế độ hợp lệ; chuyển về SKIRMISH",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2587,
+          "line": 44589
+        }
+      ],
+      "protected_literals": [
+        "--mode=",
+        "SKIRMISH"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--deploy= wants x,z pairs separated by ';'",
+      "proposed_vi": "--deploy= yêu cầu các cặp x,z phân cách bằng ';'",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2593,
+          "line": 44617
+        }
+      ],
+      "protected_literals": [
+        "--deploy=",
+        "x,z",
+        "';'"
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "--battle=%s is not a size. One of: %s",
+      "proposed_vi": "--battle=%s không phải kích thước hợp lệ. Chọn một trong: %s",
+      "status": "PROPOSED_CLI_DIAGNOSTIC_TRANSLATION_NOT_IMPORTED",
+      "reason": "Exact user-provided compiled game argument validation message. Flag spelling, accepted enum literals, placeholders and delimiters preserved. No evidence translation lookup applies to CLI errors.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2656,
+          "line": 44893
+        }
+      ],
+      "protected_literals": [
+        "--battle="
+      ],
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "reviewed_cli_diagnostics": 10,
+  "prior_cli_pending": 14,
+  "remaining_cli_pending": 4,
+  "V02_frozen": true
+}
