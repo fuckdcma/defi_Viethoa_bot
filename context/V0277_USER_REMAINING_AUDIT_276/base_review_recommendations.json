@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 96,
+  "proposed_count": 104,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -1908,6 +1908,140 @@
       ],
       "official_zh": "上士",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ANOTHER ONE AHEAD!",
+      "base_vi": "Phía trước còn một tên!",
+      "proposed_vi": "Thả thêm khói phía trước!",
+      "reason": "squad_talk #309 next to NEXT SMOKE/KEEP THE SMOKE GOING. Another one is smoke grenade, not another enemy.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "309",
+          "type": "String",
+          "line": 28607
+        }
+      ],
+      "official_zh": "前面再扔一颗！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "COMING AGAIN!",
+      "base_vi": "Lại đến nữa!",
+      "proposed_vi": "Ném lại nhé!",
+      "reason": "squad_talk #875 following SHORT, MISSED and TOO SHORT, before HE’S GOT IT! PULL!; exact rescue-rope retry cluster.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "875",
+          "type": "String",
+          "line": 31051
+        }
+      ],
+      "official_zh": "再扔一次！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "EVERYONE IN!",
+      "base_vi": "Mọi người vào đi!",
+      "proposed_vi": "Tất cả lên xe!",
+      "reason": "squad_talk #827 between MOUNT UP and GET ON THE VEHICLE. Chinese 全部上车！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "827",
+          "type": "String",
+          "line": 30839
+        }
+      ],
+      "official_zh": "全部上车！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "COME ON THEN!",
+      "base_vi": "Đi thôi!",
+      "proposed_vi": "Nhào vào đây!",
+      "reason": "speech_bubbles #43 within melee cluster next to GET OFF ME and HE’S ON ME; challenge, not encouragement to depart.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 336425
+        }
+      ],
+      "official_zh": "来啊！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "EYES ON! {PLACE}!",
+      "base_vi": "Nhìn kìa! {PLACE}!",
+      "proposed_vi": "Thấy địch rồi! {PLACE}!",
+      "reason": "squad_talk #401 contact reporting cluster next to location/direction and I SEE HIM; retain token.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "401",
+          "type": "String",
+          "line": 28995
+        }
+      ],
+      "official_zh": "发现目标！{PLACE}！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ALL GOOD!",
+      "base_vi": "Tất cả đều tốt!",
+      "proposed_vi": "Ổn cả!",
+      "reason": "squad_talk #619 under regroup_ok, natural status reply.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "619",
+          "type": "String",
+          "line": 29927
+        }
+      ],
+      "official_zh": "一切正常！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "BACK! BACK!",
+      "base_vi": "Lùi lại!",
+      "proposed_vi": "Lùi! Lùi!",
+      "reason": "Preserve repetition and urgency in source, not a single unhurried order.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "276",
+          "type": "String",
+          "line": 140321
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "158",
+          "type": "String",
+          "line": 335769
+        }
+      ],
+      "official_zh": "后退！后退！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FINE. MORE FIRE FIRST!",
+      "base_vi": "Được rồi, bắn trước đi!",
+      "proposed_vi": "Được. Bắn thêm đã!",
+      "reason": "Source more fire first, not merely fire first; restore additional firing before next action, no new game instruction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "517",
+          "type": "String",
+          "line": 29483
+        }
+      ],
+      "official_zh": "行。先多压一阵！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -2260,8 +2394,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 313,
-    "new": 12,
+    "seq": 314,
+    "new": 8,
     "V02_frozen": true
   }
 }

@@ -1,0 +1,472 @@
+{
+  "build": "27690032",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 364,
+      "english": "AIR RAID!",
+      "old_vi": "MÁY BAY ĐỊCH TẬP KÍCH!",
+      "new_vi": "KHÔNG KÍCH!",
+      "official_zh": "空袭！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "911",
+          "type": "String",
+          "line": 31207
+        }
+      ],
+      "reason": "Generic air raid warning, Chinese 空袭; current aircraft-specific expanded phrase not needed."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 415,
+      "english": "ARMOUR!",
+      "old_vi": "THIẾT GIÁP!",
+      "new_vi": "XE THIẾT GIÁP!",
+      "official_zh": "装甲车！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "905",
+          "type": "String",
+          "line": 31183
+        }
+      ],
+      "reason": "Warning call naming an observed armoured vehicle, Chinese 装甲车！."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 488,
+      "english": "BOUNDING!",
+      "old_vi": "ĐANG TIẾN LÊN!",
+      "new_vi": "ĐANG TIẾN LUÂN PHIÊN!",
+      "official_zh": "跃进！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "328",
+          "type": "String",
+          "line": 28687
+        }
+      ],
+      "reason": "Preserve difference between BOUND and generic MOVING; exact game term and Chinese 跃进."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 538,
+      "english": "CAN'T SEE ANY MORE.",
+      "old_vi": "TÔI KHÔNG CÒN NHÌN THẤY GÌ.",
+      "new_vi": "KHÔNG THẤY ĐỊCH NỮA.",
+      "official_zh": "看不到敌人了。",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "747",
+          "type": "String",
+          "line": 30487
+        }
+      ],
+      "reason": "Target lost, official Chinese 看不到敌人了, not inability to see anything."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 561,
+      "english": "CLEAR! NEXT!",
+      "old_vi": "ĐÃ QUÉT SẠCH! TIẾP!",
+      "new_vi": "AN TOÀN RỒI! TIẾP!",
+      "official_zh": "安全！下一个！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "919",
+          "type": "String",
+          "line": 31239
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "286",
+          "type": "String",
+          "line": 140365
+        }
+      ],
+      "reason": "Preserve cleared-area status, not unsupported claim that all enemies were killed."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 720,
+      "english": "EASY!",
+      "old_vi": "BÌNH TĨNH!",
+      "new_vi": "CHUYỆN NHỎ!",
+      "official_zh": "小意思！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "843",
+          "type": "String",
+          "line": 30911
+        }
+      ],
+      "reason": "squad_talk #843 in success banter after TEAMWORK and TOLD YOU; Chinese 小意思, not an order to calm down."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 734,
+      "english": "EMPTY. THEY'VE MOVED THEM.",
+      "old_vi": "TRỐNG KHÔNG. CHÚNG CHUYỂN ĐI RỒI.",
+      "new_vi": "TRỐNG RỒI. CHÚNG ĐÃ CHUYỂN NGƯỜI ĐI.",
+      "official_zh": "空的。人被转移走了。",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "395",
+          "type": "String",
+          "line": 28971
+        }
+      ],
+      "reason": "squad_talk #395 followed by NOBODY HERE / TOO LATE; explicit pronoun object lost in current Vietnamese."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 804,
+      "english": "FINE!",
+      "old_vi": "ĐƯỢC!",
+      "new_vi": "ỔN!",
+      "official_zh": "没事！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "620",
+          "type": "String",
+          "line": 29935
+        }
+      ],
+      "reason": "squad_talk #620 under regroup_ok; #615–619 replies are status checks. Chinese 没事！"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 829,
+      "english": "FOOTHOLD!",
+      "old_vi": "ĐÃ CÓ CHỖ ĐỨNG!",
+      "new_vi": "BÁM ĐƯỢC VỊ TRÍ RỒI!",
+      "official_zh": "站稳脚跟了！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "349",
+          "type": "String",
+          "line": 28775
+        }
+      ],
+      "reason": "squad_talk #349 after WE’RE IN THE TRENCH, an achieved foothold, not simply space to stand."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 867,
+      "english": "GATHER ON ME. WE MOVE WHEN WE'RE ALL HERE.",
+      "old_vi": "TẬP HỢP QUANH TÔI. ĐỦ NGƯỜI THÌ XUẤT PHÁT.",
+      "new_vi": "TẬP HỢP CHỖ TÔI. ĐỦ NGƯỜI THÌ XUẤT PHÁT.",
+      "official_zh": "向我集合。人到齐了再走。",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "767",
+          "type": "String",
+          "line": 30575
+        }
+      ],
+      "reason": "Natural Vietnamese spoken command; preserve both actions and timing."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 892,
+      "english": "GO! WE'VE GOT YOU!",
+      "old_vi": "ĐI ĐI! CÓ BỌN TÔI ĐÂY!",
+      "new_vi": "ĐI ĐI! CÓ CHÚNG TÔI YỂM TRỢ!",
+      "official_zh": "上！我们掩护你！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "557",
+          "type": "String",
+          "line": 29659
+        }
+      ],
+      "reason": "squad_talk #557 base_cover cluster; “got you” means covering movement."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 894,
+      "english": "GO, I'VE GOT YOU!",
+      "old_vi": "ĐI ĐI, CÓ TÔI ĐÂY!",
+      "new_vi": "ĐI ĐI, TÔI YỂM TRỢ CHO!",
+      "official_zh": "走吧，我掩护你！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "961",
+          "type": "String",
+          "line": 31383
+        }
+      ],
+      "reason": "Official Chinese 我掩护你, promise of covering, not merely presence."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1068,
+      "english": "I'M UP!",
+      "old_vi": "TÔI ĐỨNG DẬY RỒI!",
+      "new_vi": "TÔI TIẾN ĐÂY!",
+      "official_zh": "我上了！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "644",
+          "type": "String",
+          "line": 30039
+        }
+      ],
+      "reason": "squad_talk #644 after COVERING YOU and before changing position; moving_reply context and Chinese 我上了！."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1090,
+      "english": "IN!",
+      "old_vi": "VÀO ĐI!",
+      "new_vi": "VÀO ĐƯỢC RỒI!",
+      "official_zh": "进来了！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "347",
+          "type": "String",
+          "line": 28767
+        }
+      ],
+      "reason": "squad_talk #347 between AT THE LIP and WE’RE IN THE TRENCH; achieved movement, not an imperative."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1136,
+      "english": "KEEP HIM BUSY! I'M GOING {SIDE}!",
+      "old_vi": "GIỮ HẮN BẬN ĐỐI PHÓ! TÔI ĐI {SIDE}!",
+      "new_vi": "KIỀM CHÂN HẮN! TÔI ĐI {SIDE}!",
+      "official_zh": "牵制住他！我往{SIDE}边去！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "471",
+          "type": "String",
+          "line": 29291
+        }
+      ],
+      "reason": "Natural speech equivalent of keep him occupied, exact variable preserved."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1140,
+      "english": "KEEP PULLING! I'VE GOT THEM!",
+      "old_vi": "KÉO TIẾP! TÔI GIỮ ĐƯỢC HỌ RỒI!",
+      "new_vi": "KÉO TIẾP! TÔI CANH CHÚNG!",
+      "official_zh": "继续拉！我盯着他们！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "884",
+          "type": "String",
+          "line": 31091
+        }
+      ],
+      "reason": "squad_talk #884 rescue cover sequence after COVERING and PULL; Chinese 我盯着他们, not physically holding rescued people."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1216,
+      "english": "MAG!",
+      "old_vi": "HỘP TIẾP ĐẠN!",
+      "new_vi": "THAY BĂNG ĐẠN!",
+      "official_zh": "换匣！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "635",
+          "type": "String",
+          "line": 29999
+        }
+      ],
+      "reason": "squad_talk #635 reload cluster next to CHANGING MAG and I’M CHANGING. Speech function is reloading call, not naming an object."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1357,
+      "english": "NOBODY HERE. THEY'VE MOVED THEM.",
+      "old_vi": "KHÔNG CÓ AI. CHÚNG CHUYỂN ĐI RỒI.",
+      "new_vi": "KHÔNG CÓ AI. CHÚNG ĐÃ CHUYỂN NGƯỜI ĐI RỒI.",
+      "official_zh": "没人。他们被转移走了。",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "396",
+          "type": "String",
+          "line": 28975
+        }
+      ],
+      "reason": "squad_talk #396 rescue cluster, explicit object them must be conveyed."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1700,
+      "english": "SET!",
+      "old_vi": "SẴN SÀNG!",
+      "new_vi": "ĐÃ VÀO VỊ TRÍ!",
+      "official_zh": "到位！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "583",
+          "type": "String",
+          "line": 29771
+        }
+      ],
+      "reason": "squad_talk #583 immediately before SET! YOUR GO!, IN POSITION; Chinese 到位."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1701,
+      "english": "SET! GO!",
+      "old_vi": "SẴN SÀNG! ĐI!",
+      "new_vi": "VÀO VỊ TRÍ RỒI! ĐI!",
+      "official_zh": "到位！你走！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "653",
+          "type": "String",
+          "line": 30079
+        }
+      ],
+      "reason": "Position-confirmation response, official Chinese 到位！你走！"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1702,
+      "english": "SET! READY!",
+      "old_vi": "SẴN SÀNG! CHUẨN BỊ!",
+      "new_vi": "VÀO VỊ TRÍ RỒI! SẴN SÀNG!",
+      "official_zh": "到位！准备好了！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "591",
+          "type": "String",
+          "line": 29807
+        }
+      ],
+      "reason": "Two separate confirmed status calls, Chinese 到位！准备好了！"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1895,
+      "english": "TEAMWORK!",
+      "old_vi": "PHỐI HỢP NÀO!",
+      "new_vi": "PHỐI HỢP TỐT LẮM!",
+      "official_zh": "这就叫配合！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "842",
+          "type": "String",
+          "line": 30907
+        }
+      ],
+      "reason": "squad_talk #842 celebratory reply after TOLD YOU, before EASY!, not a new command."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2096,
+      "english": "THEY'RE PINNED! MOVE OUT!",
+      "old_vi": "CHÚNG BỊ GHÌM CHÂN! DI CHUYỂN RA!",
+      "new_vi": "CHÚNG BỊ GHÌM CHÂN RỒI! XUẤT PHÁT!",
+      "official_zh": "他们被压住了！出发！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "282",
+          "type": "String",
+          "line": 28495
+        }
+      ],
+      "reason": "Move out is depart/start moving, not literal moving outward; preserve source update and instruction."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2203,
+      "english": "UP!",
+      "old_vi": "DẬY!",
+      "new_vi": "CÓ MẶT!",
+      "official_zh": "在！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "618",
+          "type": "String",
+          "line": 29923
+        }
+      ],
+      "reason": "squad_talk #618 under regroup_ok beside STILL HERE, ALL GOOD, FINE; official Chinese 在！, answer to status check, not command to stand."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2283,
+      "english": "WE'RE OFF!",
+      "old_vi": "ĐI NÀO!",
+      "new_vi": "TA XUẤT PHÁT!",
+      "official_zh": "出发了！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "286",
+          "type": "String",
+          "line": 28511
+        }
+      ],
+      "reason": "Source status of departure, Chinese 出发了, natural short call."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2287,
+      "english": "WE'RE SET!",
+      "old_vi": "TA SẴN SÀNG RỒI!",
+      "new_vi": "TA VÀO VỊ TRÍ RỒI!",
+      "official_zh": "我们就位了！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "586",
+          "type": "String",
+          "line": 29783
+        }
+      ],
+      "reason": "squad_talk #586 among IN POSITION confirmations, Chinese 我们就位了."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2365,
+      "english": "WHERE'S THAT COMING FROM?!",
+      "old_vi": "CÁI ĐÓ TỪ ĐÂU RA?!",
+      "new_vi": "ĐẠN TỪ ĐÂU TỚI VẬY?!",
+      "official_zh": "哪儿打来的？！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "688",
+          "type": "String",
+          "line": 30227
+        }
+      ],
+      "reason": "squad_talk #688 adjacent WHO’S SHOOTING and SNIPER, not generic object appearing."
+    }
+  ],
+  "base_additional_proposals": 8,
+  "note": "Source dialogue and Chinese reference only. All exact original game strings; no extra real-world instruction, no change to gameplay code or audio; no original release or V02 change. Spoken language QA from text, not voice-timing or runtime test."
+}
