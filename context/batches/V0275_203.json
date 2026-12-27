@@ -1,0 +1,109 @@
+{
+  "batch": 203,
+  "base": "091cdd1796502ff6ab595fbee5fbc7186f2c9369",
+  "mode": "translation_review",
+  "new": 1,
+  "revised": 11,
+  "notes": [
+    "Rà 21 khóa nguyên văn và English leakage có chuỗi từ liên tiếp; chỉ sửa nhãn file, bộ nhớ GPU, seed dạng hiển thị, tệp thực thi. Giữ nguyên mã seed=, menu, tên bản đồ/từ vay mượn chuẩn. 34 dòng exact ngắn khác bản VI có ngữ cảnh/case khác nhau; không thay đồng loạt."
+  ],
+  "catalog": [],
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1063,
+      "key": "%s (%s, seed %d)",
+      "before": "%s (%s, seed %d)",
+      "after": "%s (%s, mã khởi tạo %d)",
+      "reason": "Verbatim UI-like fragment; exact seed %d at Extra:7976 = mã khởi tạo, preserve format."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4314,
+      "key": "file      %s",
+      "before": "file      %s",
+      "after": "tệp      %s",
+      "reason": "Verbatim file label; next File corrupt = Tệp bị hỏng. Preserve six spaces."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4316,
+      "key": "filenames in Assets/Explosions/baked/.",
+      "before": "tên file trong Assets/Explosions/baked/.",
+      "after": "tên tệp trong Assets/Explosions/baked/.",
+      "reason": "Consistent tệp; path unchanged, visual asset note."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 57,
+      "key": " | card %d MB",
+      "before": " | card %d MB",
+      "after": " | bộ nhớ GPU %d MB",
+      "reason": "Adjacent card %d of %d MB, copy queue, FPS; resource readout context. Generic computer label."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 58,
+      "key": " | card %d of %d MB",
+      "before": " | card %d trên %d MB",
+      "after": " | bộ nhớ GPU %d trên %d MB",
+      "reason": "Same resource readout, retain both placeholders."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 60,
+      "key": " | exe %s",
+      "before": "",
+      "after": " | tệp thực thi %s",
+      "reason": "Adjacent resource/debug fragments; conventional exe abbreviation for executable, provisional display label."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7977,
+      "key": "seed %d (%s%s): host %d big pieces, joiner %d%s",
+      "before": "seed %d (%s%s): chủ phòng %d mảnh lớn, người tham gia %d%s",
+      "after": "mã khởi tạo %d (%s%s): chủ phòng %d mảnh lớn, người tham gia %d%s",
+      "reason": "Consistent seed %d non-assignment label at Extra:7976."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7978,
+      "key": "seed %d: host %s, joiner %s",
+      "before": "seed %d: chủ phòng %s, người tham gia %s",
+      "after": "mã khởi tạo %d: chủ phòng %s, người tham gia %s",
+      "reason": "Consistent non-assignment label seed %d."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7979,
+      "key": "seed %d: not on the joiner (the host found %s)",
+      "before": "seed %d: không trên người tham gia (chủ phòng tìm thấy %s)",
+      "after": "mã khởi tạo %d: không có ở phía người tham gia (chủ phòng tìm thấy %s)",
+      "reason": "Consistent non-assignment label; natural Vietnamese."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1212,
+      "key": "[net] building the host's match: mode %d, seed %d%s",
+      "before": "[net] đang dựng trận của máy chủ: chế độ %d, seed %d%s",
+      "after": "[net] đang dựng trận của máy chủ: chế độ %d, mã khởi tạo %d%s",
+      "reason": "Seed in match creation line, same Map seed. Preserve log tag."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3211,
+      "key": "[solosplit] the battle's process %d builds its window's match: mode %d, seed %d",
+      "before": "[solosplit] tiến trình trận %d dựng trận của cửa sổ: chế độ %d, seed %d",
+      "after": "[solosplit] tiến trình trận %d dựng trận cho cửa sổ của nó: chế độ %d, mã khởi tạo %d",
+      "reason": "Existing source match creation label; not machine field seed=."
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 207,
+      "key": "[solosplit] the battle's process %d builds its window's match %.1f s after its start: mode %d, seed %d",
+      "before": "[solosplit] tiến trình trận %d dựng trận của cửa sổ %.1f giây sau khi khởi chạy: chế độ %d, seed %d",
+      "after": "[solosplit] tiến trình trận %d dựng trận cho cửa sổ của nó sau %.1f giây kể từ lúc khởi chạy: chế độ %d, mã khởi tạo %d",
+      "reason": "Align old/new exact human-readable label; preserve printf and order."
+    }
+  ]
+}
