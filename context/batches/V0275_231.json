@@ -1,0 +1,107 @@
+{
+  "batch": 231,
+  "base": "6483def2460b0e8e4ea8f751b631b896a3a7df37",
+  "mode": "translation_review",
+  "new": 12,
+  "revised": 0,
+  "notes": "12 nhãn có đối chiếu exact key nguồn độc lập Nga .256 và những vai trò tương ứng ở source user. 11 mã vai trò rút gọn, 1 trạng thái xây dựng. Chưa xác minh callsite/hiển thị .277.",
+  "catalog": [],
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2699,
+      "key": "AMM",
+      "before": "",
+      "after": "NẠP ĐẠN",
+      "reason": "Independent Russian .256 exact label grouped with other compact role codes; Russian abbreviation indicates loader, user source 01_Game:3393 loader. Source-only role label provisional."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2873,
+      "key": "ATG",
+      "before": "",
+      "after": "CHỐNG TĂNG",
+      "reason": "Independent Russian exact grouped role code, user source AT team and anti-tank unit labels; generic role, not weapon operation."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3785,
+      "key": "CRW",
+      "before": "",
+      "after": "KÍP VẬN HÀNH",
+      "reason": "Independent Russian exact role code, user exact CREW=KÍP VẬN HÀNH (01_Game:1498), crewman source. May include vehicle or other crew."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4117,
+      "key": "ENG",
+      "before": "",
+      "after": "CÔNG BINH",
+      "reason": "Russian .256 exact ENG and %d ENG role count, user 01_Game:1820 ENGINEER. Lowercase eng performance field remains separate."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4148,
+      "key": "EVC",
+      "before": "",
+      "after": "TẢI THƯƠNG",
+      "reason": "Russian .256 exact compact code alongside MED, user 01_Game:3162–3164 MEDEVAC crew/man; provisional evacuation role label not a verified callsite."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5836,
+      "key": "MED",
+      "before": "",
+      "after": "QUÂN Y",
+      "reason": "Russian source exact compact role label, user 01_Game:3167 MEDIC. Lowercase med statistics median unaffected."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5947,
+      "key": "MTR",
+      "before": "",
+      "after": "SÚNG CỐI",
+      "reason": "Exact compact role label and source 01_Game:3251 MORTAR; generic noun, no technical advice."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7563,
+      "key": "RFL",
+      "before": "",
+      "after": "SÚNG TRƯỜNG",
+      "reason": "Independent exact RFL and %d RFL grouped role count, user 01_Game:4258 RIFLEMAN; shortened role label for card."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8159,
+      "key": "SNP",
+      "before": "",
+      "after": "BẮN TỈA",
+      "reason": "Independent exact SNP and %d SNP grouped count; user 04_Extra:8152 SNIPER. Short role label."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8224,
+      "key": "SPT",
+      "before": "",
+      "after": "QUAN SÁT",
+      "reason": "Independent exact SPT and %d SPT grouped count; user 04_Extra:8201 SPOTTER=QUAN SÁT VIÊN. Short role label."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8408,
+      "key": "SUP",
+      "before": "",
+      "after": "CHI VIỆN",
+      "reason": "Independent exact SUP and %d SUP grouped role count, user 01_Game:4873/4875 SUPPORT role. Distinguish SUPPLY/ lowercase sup in logs."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3763,
+      "key": "building",
+      "before": "",
+      "after": "đang xây",
+      "reason": "Russian .256 exact lower-case word interpreted as construction, user source BUILDING status 01_Game:1173; Building title-case noun separate. Source-only provisional."
+    }
+  ]
+}

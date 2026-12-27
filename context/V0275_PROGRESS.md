@@ -477,3 +477,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 229: QA 727 nhãn exact cross-reference; sửa 11 trường hợp có căn cứ, đặc biệt hai tooltip phím tắt bị hiểu sai, cơ cấu lực lượng, trạng thái ngừng chỉ huy và nhãn UAV.
 
 - QA lô 230: 24.771/30.022 khóa (82,51%), 24.753 khác tiếng Anh, 18 nguyên văn; bản gốc 22.684/27.634, delta 2.087/2.388. 5.251 blank = 3.052 dạng nguồn có căn cứ + 2.199 chưa quyết định. Lô 221–229 thêm 2 primary, sửa 21 primary, 7 catalog; 195 ứng viên render exact riêng (195/195 QA tĩnh, 0 numeric flags), 300 kiểm hiển thị PENDING; 75 key context /119 ứng viên. 34 blob bản chính/metadata kiểm SHA, 14 pin, 22 tests, 0 lỗi cấu trúc, 211 numeric flags cũ, 271 cờ width. Chưa kiểm thử game, không tự trộn/nạp loader.
+
+- Lô 231: thêm 12 nhãn role/status (AMM, ATG, CRW, ENG, EVC, MED, MTR, RFL, SNP, SPT, SUP, building). Nguồn Nga public .256 làm bằng chứng bổ trợ, không chép bản dịch; đối chiếu tên vai trò trong source user.
