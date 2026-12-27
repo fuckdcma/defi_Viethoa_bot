@@ -1,0 +1,171 @@
+{
+  "build": "27690032",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 783,
+      "english": "F4  unit UI on or off: everything over your units, the marks, badges, status words and speech bubbles.\n0  the same, with no tenth squad.   \\  speech bubbles alone.",
+      "old_vi": "F4  bật hoặc tắt giao diện đơn vị: mọi ký hiệu, huy hiệu, dòng trạng thái và ô lời thoại phía trên đơn vị.\n0  tương tự khi không có tiểu đội thứ mười.   \\  chỉ hiện ô lời thoại.",
+      "new_vi": "F4  bật hoặc tắt giao diện đơn vị: mọi ký hiệu, huy hiệu, dòng trạng thái và ô lời thoại phía trên đơn vị.\n0  tương tự khi không có tiểu đội thứ mười.   \\  chỉ bật/tắt ô lời thoại.",
+      "reason": "command hotkeys text and command #639 SPEECH BUBBLES: %s toggle; single backslash shortcut changes only speech bubbles, not hides all except speech. Preserve original formatting.",
+      "script_refs": [],
+      "official_zh": "F4  开关单位界面：单位上方的所有内容，包括标记、徽章、状态文字和对话气泡。\n0  效果相同（没有第十小队时）。   \\  只开关对话气泡。"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 956,
+      "english": "hard shadows, low resolution, fewer effects",
+      "old_vi": "bóng cạnh sắc, độ phân giải thấp, ít hiệu ứng hơn",
+      "new_vi": "bóng đổ sắc cạnh, độ phân giải thấp, ít hiệu ứng hơn",
+      "reason": "tester_menu #1 graphics preset, Chinese 硬阴影 hard shadow; natural rendering terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 339603
+        }
+      ],
+      "official_zh": "硬阴影，低分辨率，较少特效"
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "Effects",
+      "base_vi": "Hiệu ứng",
+      "proposed_vi": "Hiệu ứng âm thanh",
+      "reason": "menu #40 and sound_rows #6 audio volume slider, Chinese 音效. Distinguishes sound effects from separate uppercase EFFECTS graphics label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/sound_levels.gdc",
+          "constant": "0",
+          "type": "StringName",
+          "line": 158173
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 321611
+        },
+        {
+          "script": "res://scripts/ui/sound_rows.gdc",
+          "constant": "6",
+          "type": "String",
+          "line": 335515
+        }
+      ],
+      "official_zh": "音效",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Speech bubbles",
+      "base_vi": "Lời thoại trên đầu lính",
+      "proposed_vi": "Ô lời thoại",
+      "reason": "menu #37 / pause_menu #90 setting, exact same concept as canonical SPEECH BUBBLES: %s and speech bubbles. Shorter and consistent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 321483
+        },
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 324261
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "257",
+          "type": "String",
+          "line": 340111
+        }
+      ],
+      "official_zh": "对话气泡",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "status words and speech bubbles.\n",
+      "base_vi": "trạng thái và bong bóng thoại.\n",
+      "proposed_vi": "dòng trạng thái và ô lời thoại.\n",
+      "reason": "command #429 joined hotkey fragment; preserve newline and match interface label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "429",
+          "type": "String",
+          "line": 292830
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "0  the same, with no tenth squad.   \\  speech bubbles alone.",
+      "base_vi": "0  Tương tự nếu không có tiểu đội thứ 10.   \\  Chỉ bật/tắt bong bóng thoại.",
+      "proposed_vi": "0  tương tự nếu không có tiểu đội thứ 10.   \\  chỉ bật/tắt ô lời thoại.",
+      "reason": "command #430 hotkey fragment, \\ toggles only speech bubbles. Existing base numeral 10 expresses source tenth; preserve existing display numeric form.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "430",
+          "type": "String",
+          "line": 292838
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Welcome to Defilade, that platoon down there is yours and this tutorial shows you how to command it.",
+      "base_vi": "Chào mừng bạn đến với Defilade. Trung đội bên dưới thuộc quyền bạn. Tôi sẽ hướng dẫn bạn cách chỉ huy họ.",
+      "proposed_vi": "Chào mừng bạn đến với Defilade. Trung đội dưới kia thuộc quyền chỉ huy của bạn. Phần hướng dẫn này sẽ giúp bạn làm quen với việc chỉ huy trung đội.",
+      "reason": "Official Chinese says tutorial teaches you, not first-person speaker. Preserve platoon and coaching intent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 259370
+        }
+      ],
+      "official_zh": "欢迎来到 Defilade，下面那个排归你指挥，接下来教程会教你怎么指挥他们。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The gunfire and the explosions are real recordings too, and from far away they sound far away.",
+      "base_vi": "Tiếng súng và tiếng nổ đều được thu từ âm thanh thật. Âm thanh thay đổi theo khoảng cách.",
+      "proposed_vi": "Tiếng súng và tiếng nổ cũng là âm thanh thu thực tế. Khi ở xa, bạn cũng nghe chúng như vọng từ xa.",
+      "reason": "loading_tips #80 recording provenance and distance-dependent attenuation; prior generalized sound changes by distance.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 316419
+        }
+      ],
+      "official_zh": "枪声和爆炸声也是真实的录音；离得越远，声音听起来也越远。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE TUTORIAL SHOWS THIS AGAIN",
+      "base_vi": "Phần hướng dẫn sẽ nhắc lại",
+      "proposed_vi": "HƯỚNG DẪN SẼ HIỆN LẠI MỤC NÀY",
+      "reason": "report_guide #23 specific item is shown again, not unspecified reminder.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 327547
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "note": "Exact UI settings and accessibility/hotkey descriptions, no gameplay code or package edits."
+}
