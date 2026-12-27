@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
-  "updated_at": "2026-12-27T03:34:48.898Z",
+  "base_commit": "5c8be1018e7f54be25338b5a7653598875acea03",
+  "updated_at": "2026-12-27T03:55:38.922Z",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24734,
-    "changed_from_english": 24716,
+    "filled_keys": 24769,
+    "changed_from_english": 24751,
     "verbatim_nonblank": 18,
-    "blank_keys": 5288,
-    "filled_percent": 82.39,
+    "blank_keys": 5253,
+    "filled_percent": 82.5,
     "original": {
       "total": 27634,
-      "filled": 22647,
-      "blank": 4987
+      "filled": 22682,
+      "blank": 4952
     },
     "delta": {
       "total": 2388,
@@ -34,7 +34,7 @@
       "blank": 63,
       "verbatim_nonblank": 2,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "682b69d4f78f08b3c1e4fd3b09595138d82ecda4"
+      "output_blob": "f8be6c3534dd6525b32394ed1f105af08c418a52"
     },
     {
       "file": "v0.1.275/01_Game.json",
@@ -52,7 +52,7 @@
       "blank": 886,
       "verbatim_nonblank": 1,
       "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "6bb2099b38c5339b008c5769216715328ce1683a"
+      "output_blob": "a4ea18f13e8cb280a9622cd02ec38dda5d19ff7b"
     },
     {
       "file": "v0.1.275/02_UI.json",
@@ -84,11 +84,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8629,
-      "blank": 1987,
+      "filled": 8635,
+      "blank": 1981,
       "verbatim_nonblank": 2,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "b96bcb944aa5b7dc38da6f9056ea1da68db86174"
+      "output_blob": "5c696c2ab0f27bc19dfd7af6bee3e7b405623e14"
     },
     {
       "file": "v0.1.275/04_Extra.json",
@@ -102,11 +102,11 @@
     {
       "file": "Translated/05_Review.json",
       "total": 5819,
-      "filled": 3797,
-      "blank": 2022,
+      "filled": 3826,
+      "blank": 1993,
       "verbatim_nonblank": 5,
       "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "94b32cf4ac71f29a18efd0b44e5c955f390cf0a6"
+      "output_blob": "54e42d5fbb5f7282d005c8035d72d60bbfa8013c"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -155,16 +155,16 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "200–210",
-    "new": 47,
-    "modified": 59,
-    "distinct_modified_keys": 59,
-    "source_form_decisions_added": 12,
-    "source_form_decisions_removed": 1,
-    "verified_translation_commit": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
-    "run_ended_vn": "2026-12-27T10:34:48.939+07:00",
-    "review_scope": "Sửa vị trí FOB, outpost roles, tên màu, thông báo giao diện, thuật ngữ AI general và nhãn quân sự, thêm 32 mục source-only; 2 context overrides mới, IN ref sửa exact; đối chiếu nguồn POT đầy đủ và issue .277. Rà 21 nguyên văn, 3 đã thay, 34 dòng ngắn theo ngữ cảnh. Bổ sung 15 danh từ nguồn-only có nghĩa cơ bản rõ, provisional. Kiểm exact dòng dài phát hiện và sửa 2 hồi quy trong bản ghép PatchNotes.; 1 variant catalog đã đồng bộ sau kiểm độc lập, 271 cờ width (giảm 7), 0 lỗi tĩnh. 1.963 catalog-only được xác định nguồn, 1.352 ui context.",
-    "notes": "Không coi key điền là độ phủ runtime; model yêu cầu chưa xác minh. Chưa nhận bộ nạp."
+    "batches": "212–219",
+    "new": 35,
+    "modified": 38,
+    "distinct_modified_keys": 38,
+    "source_form_decisions_added": 5,
+    "source_form_decisions_removed": 0,
+    "verified_translation_commit": "5c8be1018e7f54be25338b5a7653598875acea03",
+    "run_ended_vn": "2026-12-27T10:55:38.922+07:00",
+    "review_scope": "Lô 212–219: 35 mục mới (28 nhãn nghĩa từ vựng/nhãn đơn và 7 dạng danh xưng/viết tắt chuẩn hóa); 38 hiệu đính primary, 2 chỉnh riêng catalog do QA độc lập phát hiện. Rà exact POT lobby/map generator/loadout/Workshop/cài đặt/thử tải/render API Metal. 5 bằng chứng dạng nguồn theo key, 3 context candidates SET, LOOK, Nov; 32 nhãn catalog-only ưu tiên kiểm tra nạp. Chưa có game/loader để kiểm thử.",
+    "notes": "Chưa xác minh model yêu cầu, chưa kiểm thử game hoặc bộ nạp. Giá trị nhãn nguồn-only còn dự kiến."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -174,10 +174,10 @@
     "pending": 27,
     "additional_screenshot_candidates": 2,
     "not_runtime_coverage": true,
-    "context_overrides": 67,
+    "context_overrides": 70,
     "primary_exact_overlap": 10079,
     "primary_catalog_conflicts": 0,
-    "combined_unique_nonblank_dictionary_candidates": 26688,
+    "combined_unique_nonblank_dictionary_candidates": 26723,
     "catalog_only_populated": 1963,
     "catalog_only_ui_context": 1352,
     "catalog_only_provenance": {
@@ -193,22 +193,22 @@
     "catalog_only_warning": "Exact keys ngoài primary gồm line variants/fragment/joined đã có nghĩa trong nguồn, radio/UI supplements. Không phải số câu chưa dịch."
   },
   "remaining": {
-    "blank_keys": 5288,
-    "with_source_form_evidence": 3047,
-    "not_decided": 2241,
+    "blank_keys": 5253,
+    "with_source_form_evidence": 3052,
+    "not_decided": 2201,
     "explicit_test_markers_in_pending": 351,
     "field_format_candidates": 59,
     "field_context_candidates": 49,
-    "note": "3.047 quyết định dạng nguồn theo khóa, 2.241 chưa quyết định. Không khẳng định không hiển thị; cần game .277/loader.",
+    "note": "3052 quyết định dạng nguồn theo khóa, 2201 chưa quyết định; không chứng minh mục nào không hiển thị. Chưa kiểm thử .277.",
     "source_only_queue_signals": {
       "POT_EXACT_UNRESOLVED": 17,
       "NORMALIZED_VARIANT_REVIEW": 60,
-      "LEXICAL_CONTEXT_CANDIDATE": 279,
-      "NO_NEW_CONTEXT": 1885
+      "LEXICAL_CONTEXT_CANDIDATE": 252,
+      "NO_NEW_CONTEXT": 1872
     },
     "groups_not_decided": {
       "natural_or_other_review": 275,
-      "single_word_review": 810,
+      "single_word_review": 770,
       "format_or_units_only": 7,
       "single_identifier_candidate": 182,
       "format_text_review": 316,
@@ -230,7 +230,7 @@
     "cross_file_conflicts": 0,
     "primary_catalog_conflicts": 0,
     "exact_long_line_conflicts": 0,
-    "short_context_variants_remaining": 34,
+    "short_context_variants_remaining": 33,
     "godot_47_format": {
       "primary_formatted": 7741,
       "catalog_formatted": 1661,
@@ -268,17 +268,17 @@
       "misaligned": 0
     },
     "context_override_readback": {
-      "rows": 67,
-      "overrides": 111,
+      "rows": 70,
+      "overrides": 114,
       "matched_pot_errors": 0,
-      "matched_exact_contexts": 65,
-      "context_only_candidates": 46,
+      "matched_exact_contexts": 66,
+      "context_only_candidates": 48,
       "reference_not_exact": 0,
-      "source_only_reference_groups": 2
+      "source_only_reference_groups": 3
     },
     "independent_delta_check": {
-      "report": "context/V0275_INDEPENDENT_QA_211.json",
-      "verified_primary_catalog_and_anchor_blobs": 26,
+      "report": "context/V0275_INDEPENDENT_QA_220.json",
+      "verified_primary_catalog_and_anchor_blobs": 24,
       "verified_source_pins": 14,
       "unit_tests": 22,
       "errors": 0,
@@ -290,11 +290,11 @@
       "staged_catalog_and_variant_repaired": 2
     },
     "independent_data_qa": {
-      "report": "context/V0275_INDEPENDENT_QA_211.json",
+      "report": "context/V0275_INDEPENDENT_QA_220.json",
       "structure_errors": 0,
       "numeric_review": 211,
       "unit_tests_passed": 22,
-      "remaining_audit_exact_rows": 5288,
+      "remaining_audit_exact_rows": 5253,
       "progress_file_counts": 14,
       "catalog_only_index_exact": 1963,
       "actual_game_runtime": false
@@ -329,13 +329,14 @@
     "plural_engine_qa": "context/V0275_PLURAL_ENGINE_QA.json",
     "context_divergence_qa": "context/V0275_CONTEXT_DIVERGENCE_QA_175.json",
     "mission_polish_qa": "context/V0275_MISSION_POLISH_179.json",
-    "independent_qa": "context/V0275_INDEPENDENT_QA_211.json",
+    "independent_qa": "context/V0275_INDEPENDENT_QA_220.json",
     "independent_tool": "tools/qa_localization.py",
     "screenshot_label_candidates": "context/V0277_SCREENSHOT_LABEL_CANDIDATES.json",
-    "pot_exact_reconciliation": "context/V0275_POT_EXACT_RECONCILIATION_211.json",
+    "pot_exact_reconciliation": "context/V0275_POT_EXACT_RECONCILIATION_220.json",
     "extraction_status_277": "context/V0277_EXTRACTION_STATUS.json",
     "catalog_only_index": "context/V0275_CATALOG_ONLY_INDEX_211.json",
-    "source_form_change_205": "context/V0275_SOURCE_FORM_CHANGE_205.json"
+    "source_form_change_205": "context/V0275_SOURCE_FORM_CHANGE_205.json",
+    "runtime_priority_short_ui": "context/V0275_RUNTIME_PRIORITY_SHORT_UI.json"
   },
   "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Thông báo .277 khớp PatchNotes delta, không chứng minh toàn bộ extraction .277. Nguồn pin giữ nguyên.",
   "dynamic_display_examples": {
@@ -348,9 +349,11 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 193,
+    "pending": 228,
     "passed": 0,
     "exact_candidate_matches": 184,
-    "context_or_screenshot_font_targets": 9
+    "context_specific_unfilled": 1,
+    "context_or_screenshot_font_targets": 43,
+    "catalog_only_priority": 32
   }
 }

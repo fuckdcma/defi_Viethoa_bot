@@ -1,5 +1,5 @@
 {
-  "base": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
+  "base": "5c8be1018e7f54be25338b5a7653598875acea03",
   "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
   "references": [
     {
@@ -27,13 +27,13 @@
   ],
   "coverage": {
     "source_keys": 30022,
-    "primary_nonblank_rows": 24734,
-    "primary_unique_nonblank": 24725,
+    "primary_nonblank_rows": 24769,
+    "primary_unique_nonblank": 24760,
     "catalog_physical_entries": 12042,
     "exact_overlap": 10079,
     "catalog_only_populated": 1963,
-    "primary_only_populated": 14646,
-    "union": 26688,
+    "primary_only_populated": 14681,
+    "union": 26723,
     "blank_primary_keys_with_catalog_value": 0,
     "blank_primary_keys_shadowed_by_other_primary_values": 0,
     "contextual_and_plural_candidates_separate": true,
@@ -3928,7 +3928,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 193,
+  "runtime_checklist_count": 228,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3943,10 +3943,10 @@
     "report": "context/V0275_UI_WIDTH_REFERENCE.json",
     "font": "Inter Regular reference @ 18 px",
     "labels": 2688,
-    "flags_before": 278,
+    "flags_before": 271,
     "flags_after": 271,
     "not_game_pixel_budget": true,
-    "examples": "KICK 165.05→45.22 px; MEDEVACS 222.50→111.47; FPV DRONES 230.39→76.27. NAVY tăng 145.19→170.73 để rõ màu, NO ALLY tăng do sửa nghĩa."
+    "examples": "WORKSHOP 166,08→66,34 px; SEARCH WORLDWIDE 223,41→185,61 px; METAL 78,31→134,36 px vì tên API cần rõ. 271 cờ còn lại, không phải lỗi fit game."
   },
   "godot_text_qa": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -3962,8 +3962,9 @@
   "runtime_checklist_reconciled": {
     "exact_candidates": 184,
     "context_specific_unfilled": 1,
-    "screenshot_or_font_targets": 8,
-    "game_pass": 0
+    "screenshot_or_font_targets": 43,
+    "game_pass": 0,
+    "catalog_only_priority": 32
   },
   "plural_engine_qa": {
     "report": "context/V0275_PLURAL_ENGINE_QA.json",
@@ -3975,7 +3976,7 @@
     "not_real_loader": true
   },
   "pending_dependency": "Đã đề nghị người dùng cung cấp repo hoặc file bộ nạp đang dùng (không cần game) để xác minh lookup trước/sau format; QA nguồn vẫn tiếp tục.",
-  "latest_checked": "Chưa nhận bộ nạp hoặc ảnh runtime mới. Đối chiếu exact toàn bộ POT .275 và issue .277 chỉ báo nhóm mới, không có literal đầy đủ.",
+  "latest_checked": "2026-12-27T03:55:38.922Z",
   "catalog_only_exact_index": {
     "report": "context/V0275_CATALOG_ONLY_INDEX_211.json",
     "total": 1963,
@@ -4028,6 +4029,8 @@
         "render_variant:reviewed_fragment": 1
       }
     },
-    "note": "1.352 POT ui, 1.084 là dòng đã dịch tách từ source dài; 110 ghép; 96 reviewed conflict; 5 fragment; 57 UI supplements. Nếu loader chỉ tra primary exact, cần handle catalog form. Chưa có loader."
+    "note": "1.352 POT ui, 1.084 là dòng đã dịch tách từ source dài; 110 ghép; 96 reviewed conflict; 5 fragment; 57 UI supplements. Nếu loader chỉ tra primary exact, cần handle catalog form. Chưa có loader.",
+    "priority_short_ui_report": "context/V0275_RUNTIME_PRIORITY_SHORT_UI.json",
+    "priority_short_ui_count": 32
   }
 }

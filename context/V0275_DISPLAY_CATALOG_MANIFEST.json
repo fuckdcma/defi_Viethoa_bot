@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time độc lập, không phải bản import đã kiểm thử. Không thay 14 JSON chính, không tải vào game khi chưa xác minh bộ nạp. 10.079 trùng khóa với bản chính, 0 khác giá trị; 26.688 key điền duy nhất nếu ghép hai tập; không phải độ phủ runtime.",
+  "warning": "Danh mục ứng viên render-time độc lập, không phải bản import đã kiểm thử. Không thay 14 JSON chính, không tự nạp vào game. 10079 trùng khóa bản chính, 0 khác giá trị; 26723 key điền duy nhất nếu ghép hai tập; không phải độ phủ runtime.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -7,8 +7,8 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
-    "note": "Đồng bộ lô 200–210; 12.042 bản Việt khác nguồn, 367 giữ, 27 chờ; exact POT 12.436 khóa, 0 thiếu/thừa."
+    "project_main": "5c8be1018e7f54be25338b5a7653598875acea03",
+    "note": "Đồng bộ lô 212–219; 12.042 bản Việt khác nguồn, 367 giữ, 27 chờ. Exact POT 12.436 khóa."
   },
   "coverage": {
     "radio_supplement": 479,
@@ -33,22 +33,22 @@
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 283525
+      "characters": 283520
     },
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3288,
-      "characters": 283927
+      "characters": 283935
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 283621
+      "characters": 283685
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 282588
+      "characters": 282584
     },
     {
       "path": "context/display_catalog/part_05.json",
@@ -71,7 +71,7 @@
     "numeric_note": "59 cờ nguồn chính, 19 dòng variant, 5 joined và 12 ngày tháng (cờ cũ); đã xử lý 1 SECOND SQUAD dùng HAI thay số 2. Chưa runtime.",
     "primary_overlap": 10079,
     "primary_catalog_value_conflicts": 0,
-    "combined_unique_nonblank_candidates": 26688
+    "combined_unique_nonblank_candidates": 26723
   },
   "unresolved": [
     {

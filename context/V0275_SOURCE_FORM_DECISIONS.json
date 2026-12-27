@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị. Lô 205: 12 cặp dạng định danh giao diện có bằng chứng exact cặp trong nguồn (không phải bằng chứng không hiển thị), rút 1 quyết định exe cũ vì lô 203 đã điền bản Việt cho nhãn đọc được; kiểm partition ở audit.",
+  "base": "5c8be1018e7f54be25338b5a7653598875acea03",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị. Lô 205: 12 cặp dạng định danh giao diện có bằng chứng exact cặp trong nguồn (không phải bằng chứng không hiển thị), rút 1 quyết định exe cũ vì lô 203 đã điền bản Việt cho nhãn đọc được; kiểm partition ở audit. Lô 214: thêm Ber theo tên bản đồ Beranka trong hướng dẫn, không phải xác nhận ngữ cảnh riêng của khóa. Lô 219: 4 quyết định nguồn theo từng key từ placeholder DIR, thuật ngữ đồ họa shader/atlas, acronym FPV; không chứng minh không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -18,9 +18,9 @@
     "structured_record_keep_and_localize_labels": 75,
     "literal_technical_name": 43,
     "recognized_personal_name": 257,
-    "keep_source_form_designation": 62,
+    "keep_source_form_designation": 63,
     "keep_source_form_numbered_component": 51,
-    "keep_source_form_proper_name": 23,
+    "keep_source_form_proper_name": 24,
     "keep_source_form_engine_class": 19,
     "standalone_runtime_variable": 10,
     "keep_source_form_exact_code": 41,
@@ -38,16 +38,16 @@
     "keep_source_form_format_unit": 10,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
-    "keep_source_form_field_name": 19,
+    "keep_source_form_field_name": 20,
     "keep_source_form_compound_label": 109,
     "designation": 1,
-    "accepted_loanword": 3,
+    "accepted_loanword": 5,
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9,
     "keep_source_form_paired_identifier": 12
   },
-  "total": 3047,
-  "remaining_pending": 2241,
+  "total": 3052,
+  "remaining_pending": 2201,
   "row_fields": [
     "path",
     "ordinal",
@@ -18336,6 +18336,36 @@
       5315,
       "keep_source_form_paired_identifier",
       "Exact SkirmishLabLastMatches và SkirmishLabLastMatch tại Translated/05_Review.json:5314; cặp CamelCase không khoảng trắng có hậu tố định danh giao diện/biến, INFERRED giữ dạng nguồn. Không khẳng định không hiển thị; khi thấy raw label thì rà lại."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3015,
+      "keep_source_form_proper_name",
+      "Ber là phần đầu tên bản đồ được tạo Beranka trong hướng dẫn Skirmish ngày 22/12: https://allthings.how/defilade-win-skirmish/. Căn cứ tên xuất hiện, tương tự Hrab/Lys; không khẳng định callsite của khóa hoặc build .277."
+    ],
+    [
+      "Translated/02_UI.json",
+      1330,
+      "keep_source_form_field_name",
+      "01_Game radio source CONTACT {DIR}!, LAST SEEN {DIR}! and further templates use literal {DIR}; source form may be variable/field, preserve uppercase identifier. If separate visible label found, check again."
+    ],
+    [
+      "Translated/04_Extra.json",
+      8023,
+      "accepted_loanword",
+      "04_Extra:a shader reading %s and a see-through shader use established graphics term shader; uppercase exact source preserved rather than treating it as non-visible or translating as vật liệu. Source-only."
+    ],
+    [
+      "Translated/05_Review.json",
+      3653,
+      "accepted_loanword",
+      "04_Extra:9664 exact texture atlas phrase (atlas %d x %d), existing Vietnamese retains atlas; accepted graphics technical term. No independent runtime callsite."
+    ],
+    [
+      "Translated/05_Review.json",
+      4243,
+      "keep_source_form_designation",
+      "Exact root FPV in 01_Game 2097/2098 and UI 1566; source form lowercase fpv may be designation or identifier; uppercase FPV already documented, keep source case until callsite proves otherwise."
     ]
   ]
 }

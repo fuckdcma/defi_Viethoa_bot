@@ -455,3 +455,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 217: sửa 13 mục UI/mô tả theo POT, gồm Metal (API, không phải kim loại), kích thước bản đồ cố định, dải nhận diện màu, bàn chiến dịch.
 
 - Lô 219: thêm 4 nhãn có đối chiếu source LOCO, REC, arrivals và PID. Không tính là 4 câu thoại.
+
+- QA lô 220: 24.769/30.022 khóa điền (82,50%), 24.751 khác tiếng Anh, 18 nguyên văn; bản gốc 22.682/27.634, delta 2.087/2.388. Còn 5.253 trống = 3.052 quyết định dạng nguồn + 2.201 chưa quyết định. Lô 212–219 thêm 35, sửa 38 primary, đồng bộ 2 catalog. 70 key context/114 ứng viên; 228 mục kiểm hiển thị PENDING (32 exact catalog-only ưu tiên). Kiểm độc lập 14 tệp, 5 catalog, 22 tests; 0 lỗi tĩnh, 211 numeric flags cũ, 271 cờ width tham chiếu. Không kiểm thử game/bộ nạp, không gọi hoàn thành.

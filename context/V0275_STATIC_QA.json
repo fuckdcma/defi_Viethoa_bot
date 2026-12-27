@@ -1,7 +1,7 @@
 {
-  "parent": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
-  "batch": 211,
-  "checked": "2026-12-27T03:32:23.966Z",
+  "parent": "5c8be1018e7f54be25338b5a7653598875acea03",
+  "batch": 220,
+  "checked": "2026-12-27T03:55:38.922Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "682b69d4f78f08b3c1e4fd3b09595138d82ecda4",
+      "baseSha": "f8be6c3534dd6525b32394ed1f105af08c418a52",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -42,7 +42,7 @@
       "filled": 2815,
       "unfilled": 886,
       "unchangedValues": 1,
-      "baseSha": "6bb2099b38c5339b008c5769216715328ce1683a",
+      "baseSha": "a4ea18f13e8cb280a9622cd02ec38dda5d19ff7b",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -95,10 +95,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8629,
-      "unfilled": 1987,
+      "filled": 8635,
+      "unfilled": 1981,
       "unchangedValues": 2,
-      "baseSha": "b96bcb944aa5b7dc38da6f9056ea1da68db86174",
+      "baseSha": "5c696c2ab0f27bc19dfd7af6bee3e7b405623e14",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -123,10 +123,10 @@
       "sourceRawkeys": 5819,
       "order": true,
       "matchingStore": true,
-      "filled": 3797,
-      "unfilled": 2022,
+      "filled": 3826,
+      "unfilled": 1993,
       "unchangedValues": 5,
-      "baseSha": "94b32cf4ac71f29a18efd0b44e5c955f390cf0a6",
+      "baseSha": "54e42d5fbb5f7282d005c8035d72d60bbfa8013c",
       "sourceSha": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88"
     },
     {
@@ -202,8 +202,8 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24734,
-    "unfilled": 5288,
+    "filled": 24769,
+    "unfilled": 5253,
     "unchangedValues": 18
   },
   "structuralErrors": [],
@@ -219,25 +219,25 @@
         "path": "context/display_catalog/part_01.json",
         "keys": 3105,
         "rawkeys": 3105,
-        "sha": "83aadc86215403130114f26352b62ef6aa466e5a"
+        "sha": "6d8dfe4bf93a87ea24fdaa3934df3942cea9804a"
       },
       {
         "path": "context/display_catalog/part_02.json",
         "keys": 3288,
         "rawkeys": 3288,
-        "sha": "913cbeae8effd1dc1fa18d4950b654e37e5dab03"
+        "sha": "97a490b86d75097a42bdcb774f976d2192001305"
       },
       {
         "path": "context/display_catalog/part_03.json",
         "keys": 3233,
         "rawkeys": 3233,
-        "sha": "b8ab12188f4f97aacd5c058a28330914ffc5704b"
+        "sha": "e9df330a2694bf6831def04bcc5648f455dfcb01"
       },
       {
         "path": "context/display_catalog/part_04.json",
         "keys": 2288,
         "rawkeys": 2288,
-        "sha": "2ab9c2c8113904e27f9b74b850a7abbc28ccbefa"
+        "sha": "32220584c06bdaf7078c75b834a4492cd4661c3b"
       },
       {
         "path": "context/display_catalog/part_05.json",
@@ -255,7 +255,7 @@
     "numericFlags": 95,
     "primaryOverlap": 10079,
     "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26688,
+    "combinedUniqueNonblank": 26723,
     "pot_exact_union": true
   },
   "crossFileExactDuplicates": {
@@ -281,8 +281,8 @@
   },
   "exactLineQA": {
     "long_20_or_more": 0,
-    "short_3_to_19": 34,
-    "note": "Exact normalized trimmed lines, equal source/target line count; 2 regressions from patch note terms fixed in 210 plus 1 render variant in 211. 34 short differences require context, not automatically wrong."
+    "short_3_to_19": 33,
+    "note": "Exact trim, equal line counts; short differences reviewed by context, not automatically wrong."
   },
   "numericRows": [
     [
@@ -2285,11 +2285,12 @@
     "conflicts": 0
   },
   "runtime_checklist": {
-    "pending": 193,
+    "pending": 228,
     "passed": 0,
     "exact_candidates": 184,
     "context_specific_unfilled": 1,
-    "screenshot_or_font_targets": 8
+    "screenshot_or_font_targets": 43,
+    "catalog_only_priority": 32
   },
   "godot_independent": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -2319,19 +2320,19 @@
     "stale": 0
   },
   "context_override_readback": {
-    "rows": 67,
-    "overrides": 111,
+    "rows": 70,
+    "overrides": 114,
     "matched_pot_errors": 0,
-    "matched_exact_contexts": 65,
-    "context_only_candidates": 46,
+    "matched_exact_contexts": 66,
+    "context_only_candidates": 48,
     "reference_not_exact": 0,
-    "source_only_reference_groups": 2
+    "source_only_reference_groups": 3
   },
   "queue": {
-    "count": 2241,
+    "count": 2201,
     "groups": {
       "natural_or_other_review": 275,
-      "single_word_review": 810,
+      "single_word_review": 770,
       "format_or_units_only": 7,
       "single_identifier_candidate": 182,
       "format_text_review": 316,
@@ -2341,18 +2342,18 @@
     "signals": {
       "POT_EXACT_UNRESOLVED": 17,
       "NORMALIZED_VARIANT_REVIEW": 60,
-      "LEXICAL_CONTEXT_CANDIDATE": 279,
-      "NO_NEW_CONTEXT": 1885
+      "LEXICAL_CONTEXT_CANDIDATE": 252,
+      "NO_NEW_CONTEXT": 1872
     }
   },
   "remaining": {
-    "blank_keys": 5288,
-    "source_form_decisions": 3047,
-    "undecided": 2241
+    "blank_keys": 5253,
+    "source_form_decisions": 3052,
+    "undecided": 2201
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_211.json",
-    "verified_primary_catalog_and_anchor_blobs": 26,
+    "report": "context/V0275_INDEPENDENT_QA_220.json",
+    "verified_primary_catalog_and_anchor_blobs": 24,
     "verified_source_pins": 14,
     "unit_tests": 22,
     "errors": 0,

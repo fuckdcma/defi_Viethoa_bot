@@ -2537,6 +2537,97 @@
         }
       ],
       "notes": "POT ui wiki_words.gd:53 cùng câu bot có chỉ huy riêng, chọn ECHELON; script campaign_staff.gd:605 là danh sách tướng chiến dịch. Giữ CÁC TƯỚNG ở flat."
+    },
+    {
+      "english": "SET",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4484,
+          "vi": "THIẾT LẬP"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:628",
+            "scripts/ui/hover_plate.gd:785",
+            "scripts/ui/perf_loads_page.gd:52"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/cqb_lab_panel.gd:110",
+            "scripts/ui/tent_menu.gd:224"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/hover_plate.gd",
+          "vi": "ĐÃ ĐẶT",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT script hover_plate.gd:628 và :785 cùng RALLY POINT và NONE, đây là nhãn trạng thái. Giữ flat THIẾT LẬP vì perf_loads_page.gd:52 cùng ADD/CLEAR và UI cqb_lab_panel/tent_menu cũng dùng SET. Chưa có context tách riêng hover_plate trong POT."
+    },
+    {
+      "english": "LOOK",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3042,
+          "vi": "NHÌN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/coach.gd:1066",
+            "scripts/ui/coach.gd:1069",
+            "scripts/ui/coach.gd:928"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/chat_box.gd:734"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "NHÌN ĐÂY",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT ui chat_box.gd:734 ngay sau marked a spot ở :730, là lời mời xem điểm đánh dấu, khác script coach.gd. Flat NHÌN giữ nguyên."
+    },
+    {
+      "english": "Nov",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 6834,
+          "vi": "Tháng 11"
+        }
+      ],
+      "reference": [],
+      "overrides": [
+        {
+          "context": "candidate:generated map name stem",
+          "vi": "Nov",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Hướng dẫn Map Generator ngày 21/12 ghi tên bản đồ NOVYCHI: https://allthings.how/defilade-map-generator/. Nov có thể là phần đầu tên, không chứng minh khóa này tham gia ghép tên; POT chỉ có NOV chỉ tháng, không có exact Nov. Giữ flat Tháng 11 cho đến khi xác nhận callsite."
     }
   ],
   "rendered_example_candidates": [
@@ -2573,5 +2664,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "f2e5475e15145fca85ab3c20afe57eb4d9924d08"
+  "checked_main": "5c8be1018e7f54be25338b5a7653598875acea03"
 }
