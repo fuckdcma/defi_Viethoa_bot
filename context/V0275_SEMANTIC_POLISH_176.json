@@ -1,0 +1,308 @@
+{
+  "batch": 176,
+  "base": "20a308b34bf559df2f0a1b7775dc956b73602fe7",
+  "scope": "Rà lặp từ và thống nhất nhãn kết thúc trận/lưu bản lưu; 41 cờ lặp primary và 18 catalog là ưu tiên đọc, không phải toàn bộ lỗi.",
+  "revision_count": 29,
+  "variant_revisions": 3,
+  "catalog_revisions": 16,
+  "rows": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1427,
+      "key": "CONFIRM FORFEIT",
+      "before": "XÁC NHẬN NHẬN THUA",
+      "after": "XÁC NHẬN BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "scripts/ui/pause_menu.gd:687",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2067,
+      "key": "FORFEIT",
+      "before": "NHẬN THUA",
+      "after": "BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "scripts/ui/pause_menu.gd:317 scripts/ui/pause_menu.gd:707",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3885,
+      "key": "Pauses the match. Resume, forfeit, quit to the main menu, and every setting.",
+      "before": "Tạm dừng trận đấu. Bạn có thể tiếp tục, nhận thua, trở về menu chính hoặc thay đổi cài đặt.",
+      "after": "Tạm dừng trận đấu. Bạn có thể tiếp tục, bỏ cuộc, trở về menu chính hoặc thay đổi cài đặt.",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5137,
+      "key": "THE ENEMY FORFEITED THE MATCH",
+      "before": "ĐỐI PHƯƠNG ĐÃ NHẬN THUA",
+      "after": "ĐỐI PHƯƠNG ĐÃ BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "scripts/ui/match_end.gd:408 scripts/ui/match_end.gd:534",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5186,
+      "key": "The game menu, where you can resume, forfeit, quit to the main menu or change the settings.",
+      "before": "Trong menu trò chơi, bạn có thể tiếp tục trận đấu, nhận thua, trở về menu chính hoặc thay đổi cài đặt.",
+      "after": "Trong menu trò chơi, bạn có thể tiếp tục trận đấu, bỏ cuộc, trở về menu chính hoặc thay đổi cài đặt.",
+      "refs": [
+        {
+          "ref": "scripts/ui/ui_guide_words.gd:26",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6330,
+      "key": "YOU FORFEITED THE MATCH",
+      "before": "BẠN ĐÃ NHẬN THUA",
+      "after": "BẠN ĐÃ BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "scripts/ui/match_end.gd:419",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6427,
+      "key": "YOUR SIDE FORFEITED THE MATCH",
+      "before": "PHE BẠN ĐÃ NHẬN THUA",
+      "after": "PHE BẠN ĐÃ BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "scripts/ui/match_end.gd:421",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6439,
+      "key": "YOUR TEAM FORFEITED THE MATCH",
+      "before": "ĐỘI BẠN ĐÃ NHẬN THUA",
+      "after": "ĐỘI BẠN ĐÃ BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "scripts/ui/match_end.gd:540",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9063,
+      "key": "the joiner sent FORFEIT through its pause menu's path",
+      "before": "người tham gia gửi ĐẦU HÀNG qua menu tạm dừng",
+      "after": "người tham gia gửi lệnh BỎ CUỘC qua menu tạm dừng",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 943,
+      "key": "[hunt] the %s forfeit at %.0f s",
+      "before": "[hunt] %s đầu hàng ở giây %.0f",
+      "after": "[hunt] %s bỏ cuộc ở giây %.0f",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1793,
+      "key": "[nettest] child: FORFEIT sent through the pause menu's path, team %d",
+      "before": "[nettest] child: ĐẦU HÀNG gửi qua đường menu tạm dừng, phe %d",
+      "after": "[nettest] child: gửi lệnh BỎ CUỘC qua menu tạm dừng, phe %d",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1812,
+      "key": "[nettest] child: may not forfeit here (versus %s)",
+      "before": "[nettest] child: không được nhận thua tại đây (đối kháng %s)",
+      "after": "[nettest] child: không được bỏ cuộc tại đây (đối kháng %s)",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4233,
+      "key": "forfeited",
+      "before": "đã nhận thua",
+      "after": "đã bỏ cuộc",
+      "refs": []
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 174,
+      "key": "- The host of a 1v1, 2v2 or 3v3 on Windows can forfeit again.",
+      "before": "- Chủ phòng trận 1v1, 2v2 hoặc 3v3 trên Windows lại có thể bỏ trận.",
+      "after": "- Chủ phòng trận 1v1, 2v2 hoặc 3v3 trên Windows lại có thể bỏ cuộc.",
+      "refs": []
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3707,
+      "key": "could not publish",
+      "before": "không thể đăng tải",
+      "after": "không thể hoàn tất bản lưu",
+      "refs": [
+        {
+          "ref": "scripts/core/save_store.gd:294",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4505,
+      "key": "generation taken",
+      "before": "số phiên bản bản lưu đã có",
+      "after": "mã phiên bản lưu đã được dùng",
+      "refs": [
+        {
+          "ref": "scripts/core/save_store.gd:291",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6377,
+      "key": "no readable generation",
+      "before": "không có phiên bản bản lưu có thể đọc",
+      "after": "không có phiên bản lưu đọc được",
+      "refs": [
+        {
+          "ref": "scripts/core/save_store.gd:344",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3115,
+      "key": "the house: %d of theirs in it in his sight, %.0f s after it was set (%d of theirs by it)",
+      "before": "tòa nhà: %d quân địch bên trong trong tầm nhìn, %.0f s sau khi được đặt (%d quân địch cạnh đó)",
+      "after": "tòa nhà: %d quân địch ở bên trong được nhìn thấy, %.0f s sau khi được đặt (%d quân địch cạnh đó)",
+      "refs": []
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7036,
+      "key": "Operation %s has lost %d%% of its men, odds %.2f as seen",
+      "before": "Chiến dịch %s mất %d%% quân số, tương quan quan sát được %.2f",
+      "after": "Chiến dịch %s mất %d%% quân số, tương quan lực lượng ước tính %.2f",
+      "refs": []
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7020,
+      "key": "open on %d of %d ways",
+      "before": "mở trên %d trên %d lối",
+      "after": "mở %d/%d lối",
+      "refs": []
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8684,
+      "key": "the campaign's paper war reached the joiner: %d snaps (host: %s)",
+      "before": "bản ghi cuộc chiến chiến dịch tới người tham gia: %d bản chụp (chủ phòng: %s)",
+      "after": "bản ghi chiến dịch đã tới người tham gia: %d bản chụp (chủ phòng: %s)",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 393,
+      "key": "[campaign] could not write a field note to %s",
+      "before": "[campaign] không thể ghi ghi chú hiện trường vào %s",
+      "after": "[campaign] không thể lưu ghi chú hiện trường vào %s",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2443,
+      "key": "[nettest] SKIP  ...the words over it on the joiner: the post is under its fog",
+      "before": "[nettest] SKIP  ...chữ phía trên trên máy khách: chốt bị sương che",
+      "after": "[nettest] SKIP  ...chữ phía trên ở máy khách: chốt bị sương che",
+      "refs": []
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 204,
+      "key": "- Very long FRONTLINES wars can be saved again.",
+      "before": "- Các cuộc chiến CHIẾN TUYẾN rất dài lại có thể lưu được.",
+      "after": "- Có thể lưu lại các cuộc chiến rất dài ở chế độ CHIẾN TUYẾN.",
+      "refs": []
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2821,
+      "key": "it is a FRONTLINES war on a new map every time, with the same supply, units, bases and reserve. the other side is the waves",
+      "before": "đây là cuộc chiến CHIẾN TUYẾN trên bản đồ mới mỗi lần, với cùng cơ chế điểm tiếp tế, đơn vị, căn cứ và quân dự bị. Đối phương tiến tới theo từng đợt",
+      "after": "đây là cuộc chiến ở chế độ CHIẾN TUYẾN trên bản đồ mới mỗi lần, với cùng cơ chế điểm tiếp tế, đơn vị, căn cứ và quân dự bị. Đối phương tiến tới theo từng đợt",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6118,
+      "key": "what it is",
+      "before": "dòng nhúng exact",
+      "after": "dòng nhúng exact",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2355,
+      "key": "overview",
+      "before": "dòng nhúng exact",
+      "after": "dòng nhúng exact",
+      "refs": []
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6643,
+      "key": "not a FRONTLINES war under the zones",
+      "before": "không phải cuộc chiến CHIẾN TUYẾN theo khu vực",
+      "after": "không phải cuộc chiến ở chế độ CHIẾN TUYẾN theo khu vực",
+      "refs": []
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 248,
+      "key": "v0.1.274",
+      "before": "dòng nhúng exact",
+      "after": "dòng nhúng exact",
+      "refs": []
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}

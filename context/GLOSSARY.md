@@ -137,3 +137,5 @@ Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước 
 ## QA 27/12 — nhãn phụ thuộc context
 - DELETE là tên phím vật lý trong Cẩm nang/hotkey, giữ DELETE; nút xóa bản lưu = XÓA. TRAINING (trạng thái) = ĐANG HUẤN LUYỆN, tiêu đề Cẩm nang = HUẤN LUYỆN. BUILDING (trạng thái) = ĐANG XÂY, tiêu đề cùng PRODUCTION = XÂY DỰNG. DIGGING IN (trạng thái) = ĐANG ĐÀO CÔNG SỰ, tiêu đề = ĐÀO CÔNG SỰ.
 - WATCH mặc định THEO DÕI; Cẩm nang ui_guide_words:84 giải thích camera bám theo đơn vị, ứng viên BÁM THEO tại thẻ đơn vị; WATCHING ở màn hình xem trận = ĐANG XEM, còn thẻ theo dõi cần phân biệt ĐANG BÁM THEO. HIDDEN/SHOWN trong bộ lọc sảnh = ẨN/HIỆN; trạng thái ẩn nấp dùng riêng. LEAVE ở phòng chờ = RỜI PHÒNG. Các ứng viên theo callsite chưa test loader, lưu riêng ở context overrides.
+
+- FORFEIT trong menu tạm dừng/kết quả trận = BỎ CUỘC, CONFIRM FORFEIT = XÁC NHẬN BỎ CUỘC; khác đầu hàng của đơn vị trong trận. Bản vá .274 và dòng nhúng cùng bản đã đồng bộ. Trong lỗi save_store: generation taken = mã phiên bản lưu đã được dùng; could not publish = không thể hoàn tất bản lưu (không phải đăng lên Internet); no readable generation = không có phiên bản lưu đọc được.
