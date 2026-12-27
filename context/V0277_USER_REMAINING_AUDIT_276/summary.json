@@ -2300,5 +2300,184 @@
     "definition_variant": 1,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "overlay_regression_QA_466": {
+    "build": "27690032",
+    "scope": "Independent exact overlay readback with source-path POT-aligned radio and campaign asset supplements. Scratch only, not delivered V02 or canonical.",
+    "entries": 26169,
+    "source_sha256": "279144fadfe42b9b6a3b1627827e60ed4dac086b300a5e94179b76cd15cd6135",
+    "base_proposals": 598,
+    "new_base_proposals_since_QA460": 7,
+    "canonical_revisions": 6,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 915,
+    "radio_pot_exact_keys": 474,
+    "campaign_pot_exact_keys": 8,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "scratch_overlay_QA_467": {
+    "report": "scratch_overlay_QA_467.json",
+    "entries": 26169,
+    "actual_messages_accepted": 26169,
+    "loader_errors": 0,
+    "base_overlay_candidates": 598,
+    "short_labels_measured": 565,
+    "relative_width_warnings": 125,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "campaign_pot_supplement": 8,
+    "new_campaign_source_labels_measured": 8,
+    "new_campaign_source_150pct_expansion_warnings": 3,
+    "radio_pot_supplement": 474,
+    "new_radio_source_labels_measured": 474,
+    "new_radio_source_150pct_expansion_warnings": 29
+  },
+  "scratch_overlay_retest_468": {
+    "entries": 26169,
+    "actual_Godot_messages_accepted": 26169,
+    "loader_errors": 0,
+    "source_sha256": "279144fadfe42b9b6a3b1627827e60ed4dac086b300a5e94179b76cd15cd6135",
+    "short_labels_measured": 565,
+    "relative_width_warnings": 125,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_468": {
+    "file": "static_QA_468.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
+  },
+  "pending_priority_QA_469": {
+    "report": "pending_priority_QA_469.json",
+    "queue_priority_counts": {
+      "P1_OTHER_KEYS_WITH_UI_REFERENCE": 107,
+      "P1_REMAINING_UI_TARGET_KEYS": 12,
+      "P2_POSSIBLE_RENDERED_FRAGMENT_OR_REPORT": 2,
+      "P2_TIMED_TUTORIAL_RENDER": 22,
+      "P3_OTHER_EXACT_SOURCE_CONTEXT": 296,
+      "P3_SHARED_KEY_CONTEXT": 21,
+      "P3_TAGGED_LOG_VERIFY_SINK": 218
+    },
+    "official_coverage": {
+      "total": 6853,
+      "populated": 6815,
+      "source_different": 6800,
+      "source_form_populated": 15,
+      "source_form_blank": 33,
+      "old_loader_blocked": 5
+    },
+    "canonical_counts_unchanged": true,
+    "V02_frozen": true
+  },
+  "numeric_ledger_QA_470": {
+    "checked_keys": 24772,
+    "base_proposals": 598,
+    "mismatch_candidates": 156,
+    "status_counts": {
+      "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE": 57,
+      "NUMERIC_PUNCTUATION_EQUIVALENCE": 45,
+      "VERIFIED_RANK_DESIGNATION": 6,
+      "VERIFIED_MONTH_LABEL": 24,
+      "VERIFIED_EXACT_ORDINAL_ALIAS": 23,
+      "PENDING_NUMERIC_SEMANTIC_REVIEW": 1
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "report": "numeric_ledger_QA_470.json"
+  },
+  "scope_ledger_QA_471": {
+    "scope": "Build 27690032 QA scope ledger. Canonical key coverage, frozen V02 artifact, and experimental scratch entries are different measures. Source-path POT extraction corroborates candidate keys but actual game display remains untested.",
+    "canonical": {
+      "total": 29909,
+      "populated": 24772,
+      "source_different": 24732,
+      "same_as_source": 40,
+      "blank": 5137,
+      "pending_context": 678,
+      "blank_statuses": {
+        "KEEP_FORMAT_UNIT_HOTKEY": 529,
+        "BLOCKED_LOADER_PERCENT": 23,
+        "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1885,
+        "KEEP_STRUCTURED_TEMPLATE_REVIEW": 561,
+        "PENDING_CONTEXT_REVIEW": 678,
+        "KEEP_NAME_DESIGNATION": 935,
+        "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
+        "KEEP_TEST_DIAGNOSTIC": 525
+      }
+    },
+    "official": {
+      "total": 6853,
+      "populated": 6815,
+      "source_different": 6800,
+      "source_form_populated": 15,
+      "source_form_blank": 33,
+      "old_loader_blocked": 5
+    },
+    "frozen_V02": {
+      "entries": 25602,
+      "file_sha256": "234d7e7e9cb3d685d66678856404ac48f71a4fd08bce5e209ab3f43fad56f840"
+    },
+    "scratch": {
+      "entries": 26169,
+      "actual_loader_accepted": 26169,
+      "loader_errors": 0,
+      "new_since_QA449": 482,
+      "new_since_V02": 567,
+      "canonical_populated_entries": 24772,
+      "other_preexisting_scratch_entries": 915,
+      "radio_supplement": 474,
+      "campaign_supplement": 8,
+      "fixture_sha256": "279144fadfe42b9b6a3b1627827e60ed4dac086b300a5e94179b76cd15cd6135"
+    },
+    "radio_POT": {
+      "exact_source_path_keys": 566,
+      "frozen_V02_present": 78,
+      "scratch_present": 552,
+      "pending": 14,
+      "descriptors_in_supplement": 24,
+      "spoken_in_supplement": 450,
+      "relative_width_warnings_150pct": 29
+    },
+    "campaign_POT_gap": {
+      "new_supplement": 8,
+      "proper_names_retained": 3,
+      "relative_width_warnings_150pct": 3
+    },
+    "shout_asset": {
+      "exact_asset_captions": 180,
+      "scratch_uppercase_keys_present": 122,
+      "uppercase_missing_reference_only": 58,
+      "new_reference_translations": 27,
+      "heard_metadata_count": 1291,
+      "heard_empty": 177,
+      "possible_credit_ASR_artifacts": 22,
+      "audio_listened": false
+    },
+    "tutorial": {
+      "clips": 10,
+      "reference_transcripts": 10,
+      "words": 484,
+      "numeric_timings_available": false,
+      "pending_word_collisions": 22
+    },
+    "existing_text_QA_this_run": {
+      "canonical_revisions": 6,
+      "base_proposals_new": 11,
+      "active_base_proposals": 598,
+      "radio_width_polishes": 22,
+      "shared_key_collision_catalog": 39
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "release_changes": false
   }
 }
