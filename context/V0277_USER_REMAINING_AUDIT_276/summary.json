@@ -1,0 +1,237 @@
+{
+  "build": "27690032",
+  "source_key_count": 29890,
+  "base_filled": 5491,
+  "target_keys": 24418,
+  "target_filled": 19241,
+  "merged_filled": 24732,
+  "total_keys": 29909,
+  "official_total": 6853,
+  "official_filled": 6815,
+  "official_remaining": 38,
+  "blank": 5177,
+  "counts": {
+    "KEEP_FORMAT_UNIT_HOTKEY": 524,
+    "BLOCKED_LOADER_PERCENT": 23,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1285,
+    "KEEP_STRUCTURED_TEMPLATE_REVIEW": 508,
+    "PENDING_CONTEXT_REVIEW": 1907,
+    "KEEP_NAME_DESIGNATION": 929,
+    "KEEP_OTHER_SOURCE_FORM_REVIEW": 1
+  },
+  "newly_resolved": {
+    "KEEP_FORMAT_UNIT_HOTKEY": 1,
+    "KEEP_NAME_DESIGNATION": 233,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 14,
+    "KEEP_STRUCTURED_TEMPLATE_REVIEW": 2,
+    "removed_erroneous_name_translation": 4
+  },
+  "new_fills": 4,
+  "erroneous_names_removed": 4,
+  "exact_script_reference_coverage": 5140,
+  "extraction_script_file_lines_scanned": 442241,
+  "remaining_files": [
+    {
+      "file": "remaining_02_UI.json",
+      "count": 862,
+      "sha256": "943ae01b9602f2f10db9364f183bf20ded21cf0f1f23df0a977936e23cbfdb2c"
+    },
+    {
+      "file": "remaining_04_Extra_part01.json",
+      "count": 1542,
+      "sha256": "468564abbb6aba9accf2326cda4fef6f9f404c50da1c21889e6043e7792c71ae"
+    },
+    {
+      "file": "remaining_04_Extra_part02.json",
+      "count": 585,
+      "sha256": "09ff5e9abca447161f90f181a0604a023e5fd342c79b980de805392bd77e7861"
+    },
+    {
+      "file": "remaining_05_Review_part01.json",
+      "count": 1281,
+      "sha256": "5db2b7dc3439afb82af8d961a5fb83bd9a286f5c9e11d5d017aa4080cc62769c"
+    },
+    {
+      "file": "remaining_05_Review_part02.json",
+      "count": 835,
+      "sha256": "e9c974ce273cf122fb66eac068a8557b1a8f5e375ca87b934771fc2ca8fd6fa4"
+    },
+    {
+      "file": "remaining_01_Game.json",
+      "count": 38,
+      "sha256": "f46d454f9482e2e6c609993a145515d46b3b5836d926f857be081fe4f5d8dc20"
+    },
+    {
+      "file": "remaining_03_Missions.json",
+      "count": 25,
+      "sha256": "742909d0990da59a21cea8042a38582df6529c3548e695f8d43b5992907b83fb"
+    },
+    {
+      "file": "remaining_06_PatchNotes.json",
+      "count": 9,
+      "sha256": "f02069c3c90f789e628201849948da2c73686d091a5d55049784eac721130890"
+    }
+  ],
+  "changes": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 278,
+      "key": "...for",
+      "prior": "",
+      "new": "...kéo dài bao lâu",
+      "reason": "rts_settings.gdc 615–618: ai_counter_window / ...for / How long that chance stays open; Chinese ……持续时间. A duration label, not a general preposition.",
+      "references": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "616",
+          "type": "String",
+          "line": 106370
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 408,
+      "key": "ARE",
+      "prior": "",
+      "new": "ĐÃ",
+      "reason": "three_sides.gdc 27–34: %s %s OUT · %s, ARE/THE /IS, English copula in elimination status. Only one extracted occurrence. Intended combined phrase ĐÃ BỊ LOẠI; actual composition still needs runtime checks.",
+      "references": [
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 273464
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1105,
+      "key": "IS",
+      "prior": "",
+      "new": "ĐÃ",
+      "reason": "three_sides.gdc 27–34: %s %s OUT · %s, ARE/THE /IS, English copula in elimination status. Only one extracted occurrence. Intended combined phrase ĐÃ BỊ LOẠI; actual composition still needs runtime checks.",
+      "references": [
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 273476
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1979,
+      "key": "The map's",
+      "prior": "",
+      "new": "Theo bản đồ",
+      "reason": "kit_book.gdc 161–167: colour/camouflage option follows grass, desert or winter map; Chinese 随地图.",
+      "references": [
+        {
+          "script": "res://scripts/vehicles/kit_book.gdc",
+          "constant": "162",
+          "type": "String",
+          "line": 387021
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1154,
+      "key": "General Zhang",
+      "prior": "Tướng Zhang",
+      "new": "",
+      "reason": "Exact creator/supporter handle in credits; only extracted script occurrence, no current POT entry. Preserve original spelling by omitting translation.",
+      "references": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 297818
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1667,
+      "key": "Papers",
+      "prior": "Giấy tờ",
+      "new": "",
+      "reason": "Exact creator/supporter handle in credits; only extracted script occurrence, no current POT entry. Preserve original spelling by omitting translation.",
+      "references": [
+        {
+          "script": "res://scripts/ui/credits_patrons.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 296692
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1791,
+      "key": "Reluctant",
+      "prior": "Miễn cưỡng",
+      "new": "",
+      "reason": "Exact creator/supporter handle in credits; only extracted script occurrence, no current POT entry. Preserve original spelling by omitting translation.",
+      "references": [
+        {
+          "script": "res://scripts/ui/credits_patrons.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 296712
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2185,
+      "key": "The fish",
+      "prior": "Cá",
+      "new": "",
+      "reason": "Exact creator/supporter handle in credits; only extracted script occurrence, no current POT entry. Preserve original spelling by omitting translation.",
+      "references": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 297830
+        }
+      ]
+    }
+  ],
+  "edited_files": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "changes": 4,
+      "filled": 2590
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "changes": 4,
+      "filled": 1776
+    }
+  ],
+  "pending_subgroups": {
+    "OTHER_SOURCE_CONTEXT": 829,
+    "MULTI_CONTEXT_FRAGMENT": 222,
+    "other": 4,
+    "TEST_OR_LAB_CONTEXT": 228,
+    "TAGGED_LOG_CONTEXT": 516,
+    "IDENTIFIER_OR_NODE_CONTEXT": 103,
+    "NO_SCRIPT_EXACT_REFERENCE": 5
+  },
+  "old_hotfix_MARK_mismatches_merged": 0,
+  "runtime": "NOT_TESTED_NEW_MERGE",
+  "scope": "Source references establish constant occurrences, not runtime display sinks. Pending entries are not treated as unnecessary. Release and packaged vi.json preserved.",
+  "base_review_proposals": 26,
+  "context_collision_reviews": 4,
+  "official_remaining_status_counts": {
+    "KEEP_FORMAT_UNIT_HOTKEY": 20,
+    "KEEP_NAME_DESIGNATION": 9,
+    "BLOCKED_LOADER_PERCENT": 5,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 4
+  }
+}

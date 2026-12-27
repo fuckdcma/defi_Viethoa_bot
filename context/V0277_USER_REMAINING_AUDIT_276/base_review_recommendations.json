@@ -1,0 +1,814 @@
+{
+  "build": "27690032",
+  "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
+  "proposed_count": 26,
+  "proposals": [
+    {
+      "english": "FRONTLINES",
+      "base_vi": "TIỀN TUYẾN",
+      "proposed_vi": "CHIẾN TUYẾN",
+      "reason": "Existing project mode terminology; actual lobby/quick match/campaign/wiki mode title.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/clip_share.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 36540
+        },
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 51597
+        },
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "106",
+          "type": "String",
+          "line": 102410
+        },
+        {
+          "script": "res://scripts/core/split_ahead.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 135842
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "202",
+          "type": "String",
+          "line": 285465
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "254",
+          "type": "String",
+          "line": 318067
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "193",
+          "type": "String",
+          "line": 339883
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 356105
+        }
+      ],
+      "official_zh": "前线",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FRONTLINES INFANTRY",
+      "base_vi": "Bộ binh trong Tiền tuyến",
+      "proposed_vi": "CHIẾN TUYẾN - BỘ BINH",
+      "reason": "Mode title consistency, not physical front line.",
+      "script_refs": [],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NOT IN FRONTLINES",
+      "base_vi": "Không dùng trong chế độ Tiền tuyến",
+      "proposed_vi": "KHÔNG DÙNG TRONG CHẾ ĐỘ CHIẾN TUYẾN",
+      "reason": "Mode restriction, not physical front line.",
+      "script_refs": [],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE FRONTLINES MAP",
+      "base_vi": "Bản đồ tiền tuyến",
+      "proposed_vi": "BẢN ĐỒ CHIẾN TUYẾN",
+      "reason": "Mode title consistency; official Chinese confirms.",
+      "script_refs": [],
+      "official_zh": "前线地图",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Army cap",
+      "base_vi": "Giới hạn quân số",
+      "proposed_vi": "Giới hạn lực lượng",
+      "reason": "Game weights soldier and vehicle differently; not simply troop headcount.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/army_cap.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 162979
+        }
+      ],
+      "official_zh": "兵力上限",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ARMY %d OF %d",
+      "base_vi": "Quy mô quân đội %d / %d",
+      "proposed_vi": "LỰC LƯỢNG %d TRÊN %d",
+      "reason": "Weighted force cap display.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 295502
+        }
+      ],
+      "official_zh": "部队 %d / %d",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN AND THE ARMY CAP",
+      "base_vi": "Quân số và giới hạn quân",
+      "proposed_vi": "QUÂN SỐ VÀ GIỚI HẠN LỰC LƯỢNG",
+      "reason": "Wiki explicitly distinguishes MEN and weighted army cap.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 356157
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Starting supply",
+      "base_vi": "Tiếp tế ban đầu",
+      "proposed_vi": "Điểm tiếp tế ban đầu",
+      "reason": "Game resource points; not physical supplies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 320951
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AI supply",
+      "base_vi": "Vật tư của máy",
+      "proposed_vi": "Điểm tiếp tế của AI",
+      "reason": "Resource points option, not goods of the computer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/ai_supply.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 162443
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR SUPPLY",
+      "base_vi": "Vật tư của bạn",
+      "proposed_vi": "ĐIỂM TIẾP TẾ CỦA BẠN",
+      "reason": "Tutorial resource heading.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 261330
+        }
+      ],
+      "official_zh": "你的补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%d SUPPLY",
+      "base_vi": "%d vật tư",
+      "proposed_vi": "%d ĐIỂM TIẾP TẾ",
+      "reason": "Numerical cost/resource heading; base build/fob_menu and wiki references.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "125",
+          "type": "String",
+          "line": 279917
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 304426
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 354007
+        }
+      ],
+      "official_zh": "%d 补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%d supply",
+      "base_vi": "%d vật tư",
+      "proposed_vi": "%d điểm tiếp tế",
+      "reason": "Numerical resource in campaign depot.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_depots.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 165157
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "+%d SUPPLY",
+      "base_vi": "+%d vật tư",
+      "proposed_vi": "+%d ĐIỂM TIẾP TẾ",
+      "reason": "Numerical income from FOB menu.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 304450
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "+%d SUPPLY  +%.1f MEN",
+      "base_vi": "+%d vật tư  +%.1f quân",
+      "proposed_vi": "+%d ĐIỂM TIẾP TẾ  +%.1f QUÂN SỐ",
+      "reason": "Two separate game currencies; preserve both placeholders and spacing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 304326
+        }
+      ],
+      "official_zh": "+%d 补给  +%.1f 兵员",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "+%d SUPPLY A MINUTE",
+      "base_vi": "+%d vật tư mỗi phút",
+      "proposed_vi": "+%d ĐIỂM TIẾP TẾ MỖI PHÚT",
+      "reason": "FOB menu resource rate.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "110",
+          "type": "String",
+          "line": 304198
+        }
+      ],
+      "official_zh": "每分钟 +%d 补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "+25 SUPPLY",
+      "base_vi": "+25 tiếp tế",
+      "proposed_vi": "+25 ĐIỂM TIẾP TẾ",
+      "reason": "Numerical resource display.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 286369
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WOUNDED",
+      "base_vi": "Bị thương",
+      "proposed_vi": "THƯƠNG BINH",
+      "reason": "Game-state heading for wounded needing rescue; distinguish HURT for general injury.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1076",
+          "type": "String",
+          "line": 38889
+        },
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 281537
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 286429
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 289092
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "356",
+          "type": "String",
+          "line": 302036
+        }
+      ],
+      "official_zh": "负伤",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR MEN",
+      "base_vi": "Quân của bạn",
+      "proposed_vi": "BINH SĨ CỦA BẠN",
+      "reason": "Game tutorial/dossier heading for players soldiers; official Chinese confirms not numerical count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 260262
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "303",
+          "type": "String",
+          "line": 301920
+        }
+      ],
+      "official_zh": "你的士兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR MEN ARE FULL UP",
+      "base_vi": "Lính đã mang đầy",
+      "proposed_vi": "BINH SĨ ĐÃ ĐỦ ĐẠN",
+      "reason": "Royale cache/loot context: extracted royale_hud.gdc String#64 salvage_mags, #73 loot, #76 phrase; official Chinese explicitly says ammunition full. Prior QA cap proposal is rejected.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 328359
+        }
+      ],
+      "official_zh": "你的士兵弹药已满",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A section",
+      "base_vi": "Một tổ",
+      "proposed_vi": "Một phân đội",
+      "reason": "After-action source distinguishes section from squad; glossary SECTION=phân đội.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "278",
+          "type": "String",
+          "line": 274699
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "406",
+          "type": "String",
+          "line": 276835
+        }
+      ],
+      "official_zh": "一个班",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A section wiped out",
+      "base_vi": "Một tổ bị tiêu diệt",
+      "proposed_vi": "Một phân đội bị tiêu diệt hoàn toàn",
+      "reason": "After-action reporting; distinguish section from squad and wiped out from ordinary defeat.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "300",
+          "type": "String",
+          "line": 276387
+        }
+      ],
+      "official_zh": "敌方一个班覆没",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "An enemy section",
+      "base_vi": "Một tổ địch",
+      "proposed_vi": "Một phân đội địch",
+      "reason": "After-action source and project terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "407",
+          "type": "String",
+          "line": 276839
+        }
+      ],
+      "official_zh": "敌方一个班",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TICKETS",
+      "base_vi": "Điểm trận",
+      "proposed_vi": "ĐIỂM LỰC LƯỢNG",
+      "reason": "Conquest HUD score/currency; official Chinese 兵力点. Do not treat as tickets or generic match points.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/conquest_hud.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 295392
+        }
+      ],
+      "official_zh": "兵力点",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MORALE",
+      "base_vi": "Tinh thần",
+      "proposed_vi": "SĨ KHÍ",
+      "reason": "Campaign/HUD military state, official Chinese 士气.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 286099
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "137",
+          "type": "String",
+          "line": 288354
+        },
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 306101
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "479",
+          "type": "String",
+          "line": 348825
+        }
+      ],
+      "official_zh": "士气",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GARRISON",
+      "base_vi": "Trấn giữ",
+      "proposed_vi": "ĐÓNG QUÂN",
+      "reason": "Fortify menu action; align command names across target dictionary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 224497
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "349",
+          "type": "String",
+          "line": 241139
+        },
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 243373
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 246327
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_orders.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 246413
+        },
+        {
+          "script": "res://scripts/ui/fortify_menu.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 305855
+        }
+      ],
+      "official_zh": "驻守",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MID",
+      "base_vi": "Trung bình",
+      "proposed_vi": "GIỮA",
+      "reason": "front_defend_setup.gdc String#104 NEAR, #105 MID, #106 FAR (distinct from LOW/NORMAL/HIGH immediately above); middle position/range option.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/front_defend_setup.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 262572
+        }
+      ],
+      "official_zh": "中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "context_collisions": [
+    {
+      "key": "no",
+      "current_vi": "không",
+      "reason": "Exact source occurs both as a contributor handle credits_patrons String#78 and in 18 other scripts, including UI. Global exact dictionary cannot preserve both. Do not delete or rewrite global key without sink-specific handling.",
+      "references": [
+        {
+          "script": "res://scripts/ai/front_dig.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 16330
+        },
+        {
+          "script": "res://scripts/ai/surrender.gdc",
+          "constant": "184",
+          "type": "String",
+          "line": 31900
+        },
+        {
+          "script": "res://scripts/core/net_barracks_test.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 57509
+        },
+        {
+          "script": "res://scripts/core/net_dig_test.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 64897
+        },
+        {
+          "script": "res://scripts/core/net_recon.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 85028
+        },
+        {
+          "script": "res://scripts/core/net_royale.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 86388
+        },
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": "181",
+          "type": "String",
+          "line": 133388
+        },
+        {
+          "script": "res://scripts/logistics/campaign_exchange.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 166253
+        },
+        {
+          "script": "res://scripts/logistics/gambit_drop.gdc",
+          "constant": "70",
+          "type": "String",
+          "line": 189403
+        },
+        {
+          "script": "res://scripts/logistics/gambit_grab.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 192357
+        },
+        {
+          "script": "res://scripts/logistics/gambit_tent.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 207813
+        },
+        {
+          "script": "res://scripts/logistics/gambit_wings.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 208903
+        },
+        {
+          "script": "res://scripts/logistics/rts_mounted.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 230111
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_aid_post.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 239135
+        },
+        {
+          "script": "res://scripts/ui/credits_patrons.gdc",
+          "constant": "78",
+          "type": "String",
+          "line": 296664
+        },
+        {
+          "script": "res://scripts/ui/general_league_pane.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 307191
+        },
+        {
+          "script": "res://scripts/ui/royale_pact_panel.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 328401
+        },
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 331929
+        },
+        {
+          "script": "res://scripts/world/point_sites.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 427403
+        }
+      ]
+    },
+    {
+      "key": "CLEAR",
+      "current_vi": "Xóa",
+      "reason": "Exact key in menu clearing actions and other distinct contexts including campaign weather and game states in independent POT; avoid one global replacement.",
+      "references": [
+        {
+          "script": "res://scripts/ai/cqb_home.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 12254
+        },
+        {
+          "script": "res://scripts/ai/field_order.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 15398
+        },
+        {
+          "script": "res://scripts/ai/fire_team.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 15552
+        },
+        {
+          "script": "res://scripts/ai/garrison_hunt.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 17892
+        },
+        {
+          "script": "res://scripts/ai/squad.gdc",
+          "constant": "200",
+          "type": "String",
+          "line": 25499
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 104010
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "538",
+          "type": "String",
+          "line": 141353
+        },
+        {
+          "script": "res://scripts/logistics/rts_ops.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 232223
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_auto_play.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 244947
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_checks.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 245037
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 245431
+        },
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 278763
+        },
+        {
+          "script": "res://scripts/ui/direct_strip.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 301394
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 313187
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 325299
+        },
+        {
+          "script": "res://scripts/ui/sandbox_tray.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 332227
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 337525
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "417",
+          "type": "String",
+          "line": 344395
+        }
+      ]
+    },
+    {
+      "key": "%d MATCH%s SINCE THE GAME OPENED",
+      "current_vi": "%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "reason": "Extracted skirmish_lab_page.gdc #155 and #156 ES: English plural suffix captured by %s may render TRẬNES when dynamic template substitutes literally. Keep placeholder contract; verify actual rendered string; do not claim runtime failure.",
+      "references": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 334667
+        }
+      ],
+      "fixture": {
+        "input": "2 MATCHES SINCE THE GAME OPENED",
+        "expected_vi": "2 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI",
+        "test_status": "PENDING_RUNTIME"
+      }
+    },
+    {
+      "key": "A MINUTE, %d LORR%s",
+      "current_vi": "mỗi phút, %d xe tiếp tế%s",
+      "reason": "Extracted fob_menu.gdc #90–92 LORR%s/Y/IES: English plural suffix may survive dynamic substitution. Preserve loader contract and verify actual render.",
+      "references": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 304454
+        }
+      ],
+      "fixture": {
+        "input": "A MINUTE, 2 LORRIES",
+        "expected_vi": "mỗi phút, 2 xe tiếp tế",
+        "test_status": "PENDING_RUNTIME"
+      }
+    }
+  ]
+}
