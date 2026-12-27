@@ -1,29 +1,29 @@
 {
-  "base": "391dba42294853782304e518e055110527d6db91",
+  "base": "0ab884391435fc5c92e6c15c12d55918767c5ce3",
   "scope": "Danh sách riêng mọi mục còn trống chưa có quyết định theo từng khóa; nội dung tiếng Anh giữ trong tệp nguồn, đối chiếu path/ordinal. Không kết luận nhóm nào không hiển thị từ heuristic.",
   "source_pin_old": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "source_pin_delta": "34a302106f23f2479962ac802586ffb6253555e1",
   "pot_pin": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
-  "count": 2417,
+  "count": 2401,
   "group_counts": {
-    "natural_or_other_review": 293,
-    "single_word_review": 940,
+    "natural_or_other_review": 291,
+    "single_word_review": 932,
     "format_or_units_only": 7,
-    "format_text_review": 327,
-    "single_identifier_candidate": 198,
-    "tagged_human_review": 301,
+    "single_identifier_candidate": 194,
+    "format_text_review": 326,
+    "tagged_human_review": 300,
     "explicit_test_marker_review": 351
   },
   "signals": {
     "POT_EXACT_UNRESOLVED": 17,
-    "NO_NEW_CONTEXT": 1934,
-    "LEXICAL_CONTEXT_CANDIDATE": 393,
-    "NORMALIZED_VARIANT_REVIEW": 73
+    "NORMALIZED_VARIANT_REVIEW": 69,
+    "LEXICAL_CONTEXT_CANDIDATE": 388,
+    "NO_NEW_CONTEXT": 1927
   },
   "methods": {
     "POT_EXACT_UNRESOLVED": "Khớp khóa tiếng Anh exact trong POT, có refs (không chứng minh thực tế v0.1.277). Một số là mảnh số nhiều/tên gọi, hoặc mô tả kỹ thuật chi tiết chưa chuyển ngữ.",
-    "NORMALIZED_VARIANT_REVIEW": "Chỉ khớp sau trim/case/khoảng trắng; khác biệt ngữ cảnh có thể làm không dùng chung bản Việt.",
-    "LEXICAL_CONTEXT_CANDIDATE": "Từ đơn hoặc prefix kết thúc dấu câu xuất hiện như token độc lập trong chuỗi nhiều từ đã dịch, giữ tối đa 4 refs ưu tiên POT. Đây là bằng chứng nghĩa khả dĩ, không đủ xác nhận callsite hoặc ngữ nghĩa key riêng.",
+    "NORMALIZED_VARIANT_REVIEW": "Chỉ khớp sau trim/case/khoảng trắng; khác biệt ngữ cảnh có thể làm không dùng chung bản Việt. Lô 181–188 rà 73 biến thể gốc, dịch 4 biến thể mới; 69 còn mơ hồ.",
+    "LEXICAL_CONTEXT_CANDIDATE": "Từ đơn hoặc prefix kết thúc dấu câu xuất hiện như token độc lập trong chuỗi nhiều từ đã dịch, giữ tối đa 4 refs ưu tiên POT. Đây là bằng chứng nghĩa khả dĩ, không đủ xác nhận callsite hoặc ngữ nghĩa key riêng. Rà danh sách cũ, 5 ứng viên dịch được bằng ngữ nghĩa/nguồn chéo; giữ 388 còn lại. Không dùng ngữ cảnh từ vựng như bằng chứng runtime.",
     "NO_NEW_CONTEXT": "Chưa tìm được ba loại tín hiệu trên. Không đồng nghĩa là không cần dịch, không hiển thị, hoặc đã rà xong. Ưu tiên nguồn runtime/ảnh và context mới."
   },
   "rows": [
@@ -585,51 +585,6 @@
           2253
         ]
       ]
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 5608,
-      "group": "single_word_review",
-      "signal": "NORMALIZED_VARIANT_REVIEW",
-      "exact_pot": [],
-      "normalized_filled_refs": [
-        [
-          "Translated/05_Review.json",
-          4559
-        ]
-      ],
-      "lexical_filled_refs": [
-        [
-          "Translated/02_UI.json",
-          2774
-        ],
-        [
-          "Translated/01_Game.json",
-          2329
-        ],
-        [
-          "Translated/01_Game.json",
-          6305
-        ],
-        [
-          "Translated/04_Extra.json",
-          1305
-        ]
-      ]
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 6897,
-      "group": "natural_or_other_review",
-      "signal": "NORMALIZED_VARIANT_REVIEW",
-      "exact_pot": [],
-      "normalized_filled_refs": [
-        [
-          "Translated/02_UI.json",
-          2274
-        ]
-      ],
-      "lexical_filled_refs": []
     },
     {
       "path": "Translated/04_Extra.json",
@@ -1714,20 +1669,6 @@
     },
     {
       "path": "Translated/05_Review.json",
-      "ordinal": 4830,
-      "group": "single_word_review",
-      "signal": "NORMALIZED_VARIANT_REVIEW",
-      "exact_pot": [],
-      "normalized_filled_refs": [
-        [
-          "Translated/02_UI.json",
-          2274
-        ]
-      ],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/05_Review.json",
       "ordinal": 4861,
       "group": "single_word_review",
       "signal": "NORMALIZED_VARIANT_REVIEW",
@@ -2206,41 +2147,6 @@
     },
     {
       "path": "Translated/05_Review.json",
-      "ordinal": 5519,
-      "group": "single_word_review",
-      "signal": "NORMALIZED_VARIANT_REVIEW",
-      "exact_pot": [],
-      "normalized_filled_refs": [
-        [
-          "Translated/01_Game.json",
-          5533
-        ],
-        [
-          "v0.1.275/02_UI.json",
-          46
-        ]
-      ],
-      "lexical_filled_refs": [
-        [
-          "Translated/01_Game.json",
-          4045
-        ],
-        [
-          "Translated/01_Game.json",
-          5534
-        ],
-        [
-          "Translated/01_Game.json",
-          404
-        ],
-        [
-          "Translated/04_Extra.json",
-          888
-        ]
-      ]
-    },
-    {
-      "path": "Translated/05_Review.json",
       "ordinal": 5633,
       "group": "single_word_review",
       "signal": "NORMALIZED_VARIANT_REVIEW",
@@ -2594,32 +2500,6 @@
         [
           "Translated/04_Extra.json",
           6553
-        ]
-      ]
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 2784,
-      "group": "single_word_review",
-      "signal": "LEXICAL_CONTEXT_CANDIDATE",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": [
-        [
-          "Translated/01_Game.json",
-          685
-        ],
-        [
-          "Translated/01_Game.json",
-          6305
-        ],
-        [
-          "Translated/04_Extra.json",
-          5600
-        ],
-        [
-          "Translated/04_Extra.json",
-          7600
         ]
       ]
     },
@@ -4551,24 +4431,6 @@
     },
     {
       "path": "Translated/04_Extra.json",
-      "ordinal": 8288,
-      "group": "single_word_review",
-      "signal": "LEXICAL_CONTEXT_CANDIDATE",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": [
-        [
-          "Translated/02_UI.json",
-          3234
-        ],
-        [
-          "Translated/02_UI.json",
-          2653
-        ]
-      ]
-    },
-    {
-      "path": "Translated/04_Extra.json",
       "ordinal": 8377,
       "group": "single_word_review",
       "signal": "LEXICAL_CONTEXT_CANDIDATE",
@@ -4812,34 +4674,6 @@
         [
           "Translated/01_Game.json",
           5607
-        ]
-      ]
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 9925,
-      "group": "single_word_review",
-      "signal": "LEXICAL_CONTEXT_CANDIDATE",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": [
-        [
-          "Translated/05_Review.json",
-          261
-        ]
-      ]
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 9926,
-      "group": "single_word_review",
-      "signal": "LEXICAL_CONTEXT_CANDIDATE",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": [
-        [
-          "Translated/04_Extra.json",
-          10063
         ]
       ]
     },
@@ -11239,32 +11073,6 @@
     },
     {
       "path": "v0.1.275/04_Extra.json",
-      "ordinal": 441,
-      "group": "single_word_review",
-      "signal": "LEXICAL_CONTEXT_CANDIDATE",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": [
-        [
-          "Translated/01_Game.json",
-          4173
-        ],
-        [
-          "Translated/02_UI.json",
-          3597
-        ],
-        [
-          "Translated/02_UI.json",
-          2191
-        ],
-        [
-          "Translated/04_Extra.json",
-          3082
-        ]
-      ]
-    },
-    {
-      "path": "v0.1.275/04_Extra.json",
       "ordinal": 554,
       "group": "single_word_review",
       "signal": "LEXICAL_CONTEXT_CANDIDATE",
@@ -12691,15 +12499,6 @@
       "path": "Translated/04_Extra.json",
       "ordinal": 620,
       "group": "format_text_review",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 634,
-      "group": "natural_or_other_review",
       "signal": "NO_NEW_CONTEXT",
       "exact_pot": [],
       "normalized_filled_refs": [],
@@ -15166,15 +14965,6 @@
       "path": "Translated/04_Extra.json",
       "ordinal": 4553,
       "group": "single_word_review",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/04_Extra.json",
-      "ordinal": 4561,
-      "group": "format_text_review",
       "signal": "NO_NEW_CONTEXT",
       "exact_pot": [],
       "normalized_filled_refs": [],
@@ -19161,15 +18951,6 @@
     {
       "path": "Translated/05_Review.json",
       "ordinal": 822,
-      "group": "tagged_human_review",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/05_Review.json",
-      "ordinal": 823,
       "group": "tagged_human_review",
       "signal": "NO_NEW_CONTEXT",
       "exact_pot": [],
@@ -25595,24 +25376,6 @@
     },
     {
       "path": "Translated/05_Review.json",
-      "ordinal": 4738,
-      "group": "single_identifier_candidate",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/05_Review.json",
-      "ordinal": 4741,
-      "group": "single_identifier_candidate",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/05_Review.json",
       "ordinal": 4743,
       "group": "single_word_review",
       "signal": "NO_NEW_CONTEXT",
@@ -25667,15 +25430,6 @@
     },
     {
       "path": "Translated/05_Review.json",
-      "ordinal": 4778,
-      "group": "single_identifier_candidate",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/05_Review.json",
       "ordinal": 4781,
       "group": "single_identifier_candidate",
       "signal": "NO_NEW_CONTEXT",
@@ -25695,15 +25449,6 @@
     {
       "path": "Translated/05_Review.json",
       "ordinal": 4785,
-      "group": "single_identifier_candidate",
-      "signal": "NO_NEW_CONTEXT",
-      "exact_pot": [],
-      "normalized_filled_refs": [],
-      "lexical_filled_refs": []
-    },
-    {
-      "path": "Translated/05_Review.json",
-      "ordinal": 4791,
       "group": "single_identifier_candidate",
       "signal": "NO_NEW_CONTEXT",
       "exact_pot": [],

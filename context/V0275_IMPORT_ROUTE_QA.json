@@ -1,5 +1,5 @@
 {
-  "base": "391dba42294853782304e518e055110527d6db91",
+  "base": "0ab884391435fc5c92e6c15c12d55918767c5ce3",
   "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
   "references": [
     {
@@ -27,13 +27,15 @@
   ],
   "coverage": {
     "source_keys": 30022,
-    "primary_nonblank_rows": 24508,
-    "primary_unique_nonblank": 24499,
+    "primary_nonblank_rows": 24597,
+    "primary_unique_nonblank": 24588,
     "catalog_physical_entries": 12042,
     "exact_overlap": 10079,
     "catalog_only_populated": 1963,
-    "primary_only_populated": 14420,
-    "union": 26462,
+    "primary_only_populated": 14509,
+    "union": 26551,
+    "blank_primary_keys_with_catalog_value": 0,
+    "blank_primary_keys_shadowed_by_other_primary_values": 0,
     "contextual_and_plural_candidates_separate": true,
     "not_runtime_coverage": true
   },
@@ -3926,7 +3928,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 161,
+  "runtime_checklist_count": 168,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3943,7 +3945,8 @@
     "labels": 2688,
     "flags_before": 278,
     "flags_after": 278,
-    "not_game_pixel_budget": true
+    "not_game_pixel_budget": true,
+    "additional_BLOOM_probe": "215.14 -> 122.27 px"
   },
   "godot_text_qa": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -3957,9 +3960,9 @@
     "actual_game_runtime_tested": 0
   },
   "runtime_checklist_reconciled": {
-    "exact_candidates": 155,
+    "exact_candidates": 161,
     "context_specific_unfilled": 1,
-    "screenshot_font_targets": 5,
+    "screenshot_or_font_targets": 6,
     "game_pass": 0
   },
   "plural_engine_qa": {
@@ -3971,5 +3974,6 @@
     "raw_suffix_visible": 14,
     "not_real_loader": true
   },
-  "pending_dependency": "Đã đề nghị người dùng cung cấp repo hoặc file bộ nạp đang dùng (không cần game) để xác minh lookup trước/sau format; QA nguồn vẫn tiếp tục."
+  "pending_dependency": "Đã đề nghị người dùng cung cấp repo hoặc file bộ nạp đang dùng (không cần game) để xác minh lookup trước/sau format; QA nguồn vẫn tiếp tục.",
+  "latest_checked": "Chưa nhận file/repo bộ nạp từ người dùng ở lần rà này; không hỏi lại. Cần source runtime .277 đầy đủ và query/log thực, không coi catalog là bản mod đã được test."
 }

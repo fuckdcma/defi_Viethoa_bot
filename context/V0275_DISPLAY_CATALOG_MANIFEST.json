@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10.079 trùng chính, 0 khác giá trị; 26.551 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
+  "warning": "Danh mục ứng viên render-time độc lập, không phải bản import đã kiểm thử. Không thay 14 JSON chính, không tải vào game khi chưa xác minh bộ nạp. 10.079 trùng khóa với bản chính, 0 khác giá trị; 26.551 key điền duy nhất nếu ghép hai tập, không phải phần trăm hiển thị runtime.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -7,8 +7,8 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "645310e790a75050af41b07de4c6405a2840cce3",
-    "note": "Đồng bộ lô 181–182 và QA ghép 184, không đổi số lượng khóa catalog: 12.042 khác nguồn, 367 giữ, 27 chờ."
+    "project_main": "0ab884391435fc5c92e6c15c12d55918767c5ce3",
+    "note": "Đã đồng bộ lô 181–188; 12.042 bản Việt khác nguồn, 367 giữ, 27 chờ; số key catalog không thay đổi."
   },
   "coverage": {
     "radio_supplement": 479,
@@ -38,17 +38,17 @@
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3288,
-      "characters": 283983
+      "characters": 283982
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 283646
+      "characters": 283638
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 282617
+      "characters": 282610
     },
     {
       "path": "context/display_catalog/part_05.json",
