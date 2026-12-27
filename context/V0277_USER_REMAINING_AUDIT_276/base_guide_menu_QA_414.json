@@ -1,0 +1,87 @@
+{
+  "build": "27690032",
+  "scope": "Guide navigation labels and generic UI descriptions; review-only, release preserved.",
+  "new_base_proposals": [
+    {
+      "english": "Four pages: MINDS, CHEATS, VIEW and SQUADS. Every change happens at once, in the middle of the fight.",
+      "base_vi": "Bốn thẻ gồm Hành vi AI, Trợ giúp đặc biệt, Góc nhìn và Tiểu đội. Mọi điều chỉnh có hiệu lực ngay trong trận.",
+      "proposed_vi": "Bốn thẻ: HÀNH VI AI, GIAN LẬN, HIỂN THỊ và TIỂU ĐỘI. Mọi thay đổi có hiệu lực ngay trong trận.",
+      "reason": "Exact corresponding sandbox guide captions #32/36/39/42 and verified base proposals CHEATS/VIEW; navigation text must match buttons.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 343651
+        }
+      ],
+      "official_zh": "共四页：【思维】、【作弊】、【显示】和【小队】。所有改动都会在战斗中立即生效。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One of your squads or vehicles. The number is how many are in it and the line is its strength.",
+      "base_vi": "Một tiểu đội hoặc xe của bạn. Con số cho biết quân số, thanh bên dưới cho biết sức chiến đấu.",
+      "proposed_vi": "Một tiểu đội hoặc xe của bạn. Con số cho biết quân số bên trong, thanh bên dưới cho biết tình trạng còn lại.",
+      "reason": "Unit card number is personnel/occupant count; strength bar indicates remaining condition as official Chinese 完好程度.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 347221
+        }
+      ],
+      "official_zh": "你的一个小队或一辆载具。数字是其中的人数，横线表示它的完好程度。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The radar, as big as the screen.",
+      "base_vi": "Mở radar toàn màn hình.",
+      "proposed_vi": "Ra-đa hiển thị toàn màn hình.",
+      "reason": "Tactical map description, not imperative action; same spelling as verified RADAR label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 350025
+        }
+      ],
+      "official_zh": "雷达，放大到整个屏幕。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The line under it is how full it is.",
+      "base_vi": "Thanh bên dưới cho biết mức đầy.",
+      "proposed_vi": "Thanh bên dưới cho biết mức quân số dự trữ hiện tại.",
+      "reason": "Source follows manpower replenishment guide #57; not an unspecified fullness.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 349273
+        }
+      ],
+      "official_zh": "下方那条线表示它还有多满。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "x1 is the game's own pace. Raised on a lot of men it costs frame rate: LIVE below shows how much.",
+      "base_vi": "×1 là tốc độ gốc. Tăng tốc cho nhiều lính cùng lúc sẽ giảm FPS. Xem mức giảm ở mục Theo dõi bên dưới.",
+      "proposed_vi": "×1 là tốc độ gốc. Tăng tốc cho nhiều lính cùng lúc sẽ làm giảm FPS. Mục TỨC THỜI bên dưới cho biết mức giảm.",
+      "reason": "Preserve exact existing LIVE caption and frame rate meaning; no change to parameter or mechanics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 345103
+        }
+      ],
+      "official_zh": "x1 是游戏本来的速度。对大量士兵调高会降低帧率，下方的【运行中】会显示降了多少。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
