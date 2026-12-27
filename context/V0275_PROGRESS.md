@@ -338,3 +338,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 163 (27/12 VN): 25 từ rõ nghĩa nguồn-only và 10 quyết định giữ nguồn dựa trên lệnh/tên file/tag/panel. Thống kê 632 token Review chữ thường còn chờ: 381 xuất hiện trong ít nhất một khóa nhiều từ có bản Việt, 227 không tìm thấy trong chuỗi đa từ; 0 exact POT .275. Không coi là đã dịch/không hiển thị.
 
 - Batch 164 (27/12 VN): 31 từ đơn có đối chiếu đa từ, 46 quyết định dạng nguồn: 17 token viết liền có nhãn phân tách đã dịch (POT exact) và 29 chuỗi đậm dạng tên/handle. Không coi các token/tên đó đã dịch hoặc chứng minh không hiển thị.
+
+- Batch 165 (27/12 VN): delta .275 thêm 7 mảnh từ rõ nghĩa, 5 sửa nhãn/tháo dỡ theo PatchNotes:224, 14 quyết định tên biển hiệu/mã/format. Danh mục riêng 51 tên/nhãn nhóm biển thương mại/kiến trúc Ý, 32 cần context; chưa có ảnh từng tên. Không sửa nhãn hiệu mơ hồ chỉ dựa trên từ điển.

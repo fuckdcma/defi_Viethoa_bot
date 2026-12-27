@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "base": "6f7b187c5cd7a908fe7e80a7215ba93a61748122",
+  "base": "8bbd3551861d80e8945bd97f13013d118d843979",
   "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
@@ -14,7 +14,7 @@
     "keep_source_form_literal_code": 23,
     "literal_identifier_format": 254,
     "keep_source_form_printf_only": 15,
-    "proper_name_or_credit_title": 135,
+    "proper_name_or_credit_title": 143,
     "structured_record_keep_and_localize_labels": 75,
     "literal_technical_name": 43,
     "recognized_personal_name": 257,
@@ -23,9 +23,9 @@
     "keep_source_form_proper_name": 21,
     "keep_source_form_engine_class": 17,
     "standalone_runtime_variable": 10,
-    "keep_source_form_exact_code": 38,
+    "keep_source_form_exact_code": 39,
     "verified_place_name": 3,
-    "keep_source_form_compact_format": 35,
+    "keep_source_form_compact_format": 40,
     "keep_source_form_structured_record": 171,
     "keep_source_form_log_or_template": 113,
     "keep_source_form_alphabet": 5,
@@ -45,8 +45,8 @@
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 2964,
-  "remaining_pending": 2557,
+  "total": 2978,
+  "remaining_pending": 2536,
   "row_fields": [
     "path",
     "ordinal",
@@ -17837,6 +17837,90 @@
       5641,
       "keep_source_form_stylized_name",
       "Chuỗi tên viết liền có chữ số/ký tự cách điệu (ultra3dmodels); nguồn có mục Patreon/Ko-fi và ghi công, nhưng chưa xác định đây là tên trong mục nào. Bản dịch từ rời sẽ đổi định danh; giữ dạng gốc nếu hiển thị, không suy danh tính hoặc vị trí."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      397,
+      "proper_name_or_credit_title",
+      "ALBA cùng họ tên cách điệu ALBA + ở delta:398, trong nhóm biển tên thương mại (BAR SOLE, CAFFÈ LUNA, FARMACIA). Giữ tên; chưa xác định vị trí hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      398,
+      "proper_name_or_credit_title",
+      "Dạng tên ALBA + cùng ALBA:397; giữ chính xác cách điệu dấu cộng, không dịch thành bình minh +."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      473,
+      "proper_name_or_credit_title",
+      "CARE + có dạng tên thương mại cách điệu như ALBA + và VITA  + cùng file, giữ nguyên khi thiếu vị trí thực tế; không coi là non-display."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      499,
+      "proper_name_or_credit_title",
+      "DA LINA là dạng tên cửa hàng tiếng Ý theo họ biển tên BAR SOLE/CAFFÈ LUNA ở cùng file. Giữ danh xưng; chưa xác nhận ảnh."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      730,
+      "proper_name_or_credit_title",
+      "INK & CO là tên cách điệu kiểu thương hiệu, cùng nhóm biển tên thương mại; giữ dấu & và CO."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      804,
+      "proper_name_or_credit_title",
+      "LA ROSA là dạng danh xưng tiếng Ý trong nhóm tên biển cửa hàng ở dữ liệu map Ý, giữ tên chưa rõ vị trí."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      833,
+      "proper_name_or_credit_title",
+      "CAFFÈ LUNA ở delta Extra:461 có LUNA là thành phần tên riêng, giữ nguyên LUNA."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1483,
+      "proper_name_or_credit_title",
+      "VITA  + có cách điệu + như ALBA + và CARE +; giữ nguyên hai khoảng trắng. VITA riêng đã dịch, cần xác minh nếu cùng biển hiệu."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      507,
+      "keep_source_form_exact_code",
+      "DSN xuất hiện trong mẫu regex mã map ở delta Extra:305 [DSN], giữ chuỗi mã."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      34,
+      "keep_source_form_compact_format",
+      "Cụm format ngắn F%d%s kèm khoảng trắng đầu, ký hiệu F và đối số; không có từ tự nhiên."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      60,
+      "keep_source_form_compact_format",
+      "Cụm trạng thái exe %s với dấu |; exe là viết tắt thực thi, giữ nguyên mảnh định dạng."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      71,
+      "keep_source_form_compact_format",
+      "Tuple số tọa độ với trục y và specifier; giữ nguyên format."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      229,
+      "keep_source_form_compact_format",
+      "Mẫu độ phân giải/tỷ lệ với dpi, không có từ tự nhiên."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      586,
+      "keep_source_form_compact_format",
+      "GAMBIT là tên chỉ huy AI (delta 06_PatchNotes), F%d %s là mẫu mã; giữ danh xưng và format."
     ]
   ]
 }

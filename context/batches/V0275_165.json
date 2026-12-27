@@ -1,0 +1,190 @@
+{
+  "base": "8bbd3551861d80e8945bd97f13013d118d843979",
+  "changes": [
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1059,
+      "key": "PULLDOWN",
+      "before": "KÉO XUỐNG",
+      "after": "THÁO DỠ",
+      "reason": "delta 01_Game:106 PULL DOWN và 06_PatchNotes:224 xác nhận tính năng tháo dỡ công trình, không phải kéo xuống. Dạng viết liền nguồn-only."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1148,
+      "key": "takedown: %.0f of %d paid as it went, %.0f before (the lorries' %.0f apart)",
+      "before": "dỡ bỏ: %.0f trên %d được hoàn khi tiến hành, %.0f trước đó (xe tải chênh %.0f)",
+      "after": "tháo dỡ: %.0f trên %d được hoàn khi tiến hành, %.0f trước đó (xe tải chênh %.0f)",
+      "reason": "Thống nhất tiền tố takedown = tháo dỡ với delta Extra:1152–1156."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1149,
+      "key": "takedown: %d of them at work on the host",
+      "before": "dỡ bỏ: %d người đang làm việc trên chủ phòng",
+      "after": "tháo dỡ: %d người đang làm việc trên chủ phòng",
+      "reason": "Thống nhất tiền tố takedown = tháo dỡ với delta Extra:1152–1156."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1150,
+      "key": "takedown: a joiner's PULL DOWN marks the barracks, it stands on",
+      "before": "dỡ bỏ: lệnh DỠ BỎ của người tham gia đánh dấu doanh trại, nó vẫn đứng trên",
+      "after": "tháo dỡ: lệnh THÁO DỠ của người tham gia đánh dấu doanh trại, nó vẫn đứng trên",
+      "reason": "Khớp nhãn PULL DOWN = THÁO DỠ tại delta 01_Game:106 và PatchNotes:224."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1151,
+      "key": "takedown: and gone on the joiner's screen",
+      "before": "dỡ bỏ: và biến mất trên màn hình người tham gia",
+      "after": "tháo dỡ: và biến mất trên màn hình người tham gia",
+      "reason": "Thống nhất tiền tố takedown = tháo dỡ với delta Extra:1152–1156."
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 346,
+      "key": "takedown",
+      "before": "",
+      "after": "tháo dỡ",
+      "reason": "delta 04_Extra:1148–1156 và 05_Review:146,151–159 dùng takedown cho tháo dỡ công trình, từ rời có căn cứ."
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 320,
+      "key": "pulldown",
+      "before": "",
+      "after": "tháo dỡ",
+      "reason": "delta 01_Game:106 PULL DOWN; 06_PatchNotes:224 mô tả tháo dỡ công trình. Nguồn-only, không thay ID viết liền."
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 288,
+      "key": "halt",
+      "before": "",
+      "after": "dừng",
+      "reason": "01_Game:2334 HALT! = DỪNG; delta Review:230 halt là điểm dừng."
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 314,
+      "key": "owed",
+      "before": "",
+      "after": "còn thiếu",
+      "reason": "04_Extra:860,7163,8846 dùng owed với số đếm phần còn thiếu."
+    },
+    {
+      "path": "v0.1.275/05_Review.json",
+      "ordinal": 259,
+      "key": "arcade",
+      "before": "",
+      "after": "hành lang mái vòm",
+      "reason": "delta Extra:1237 THE GRAND ARCADE; cùng nhóm kiến trúc làng Ý. Không dịch arcade thành trò điện tử khi chỉ nghĩa kiến trúc."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 37,
+      "key": " fist",
+      "before": "",
+      "after": " mũi tiến công",
+      "reason": "delta Extra:606,607 GAMBIT the fist = mũi tiến công trong báo cáo; giữ khoảng trắng đầu."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 54,
+      "key": " veh",
+      "before": "",
+      "after": " xe",
+      "reason": "02_UI:292 %d MEN  %d VEH = %d LÍNH  %d XE; giữ khoảng trắng đầu."
+    }
+  ],
+  "new_count": 7,
+  "revision_count": 5,
+  "source_form_decisions": [
+    [
+      "v0.1.275/04_Extra.json",
+      397,
+      "proper_name_or_credit_title",
+      "ALBA cùng họ tên cách điệu ALBA + ở delta:398, trong nhóm biển tên thương mại (BAR SOLE, CAFFÈ LUNA, FARMACIA). Giữ tên; chưa xác định vị trí hiển thị."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      398,
+      "proper_name_or_credit_title",
+      "Dạng tên ALBA + cùng ALBA:397; giữ chính xác cách điệu dấu cộng, không dịch thành bình minh +."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      473,
+      "proper_name_or_credit_title",
+      "CARE + có dạng tên thương mại cách điệu như ALBA + và VITA  + cùng file, giữ nguyên khi thiếu vị trí thực tế; không coi là non-display."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      499,
+      "proper_name_or_credit_title",
+      "DA LINA là dạng tên cửa hàng tiếng Ý theo họ biển tên BAR SOLE/CAFFÈ LUNA ở cùng file. Giữ danh xưng; chưa xác nhận ảnh."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      730,
+      "proper_name_or_credit_title",
+      "INK & CO là tên cách điệu kiểu thương hiệu, cùng nhóm biển tên thương mại; giữ dấu & và CO."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      804,
+      "proper_name_or_credit_title",
+      "LA ROSA là dạng danh xưng tiếng Ý trong nhóm tên biển cửa hàng ở dữ liệu map Ý, giữ tên chưa rõ vị trí."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      833,
+      "proper_name_or_credit_title",
+      "CAFFÈ LUNA ở delta Extra:461 có LUNA là thành phần tên riêng, giữ nguyên LUNA."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      1483,
+      "proper_name_or_credit_title",
+      "VITA  + có cách điệu + như ALBA + và CARE +; giữ nguyên hai khoảng trắng. VITA riêng đã dịch, cần xác minh nếu cùng biển hiệu."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      507,
+      "keep_source_form_exact_code",
+      "DSN xuất hiện trong mẫu regex mã map ở delta Extra:305 [DSN], giữ chuỗi mã."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      34,
+      "keep_source_form_compact_format",
+      "Cụm format ngắn F%d%s kèm khoảng trắng đầu, ký hiệu F và đối số; không có từ tự nhiên."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      60,
+      "keep_source_form_compact_format",
+      "Cụm trạng thái exe %s với dấu |; exe là viết tắt thực thi, giữ nguyên mảnh định dạng."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      71,
+      "keep_source_form_compact_format",
+      "Tuple số tọa độ với trục y và specifier; giữ nguyên format."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      229,
+      "keep_source_form_compact_format",
+      "Mẫu độ phân giải/tỷ lệ với dpi, không có từ tự nhiên."
+    ],
+    [
+      "v0.1.275/04_Extra.json",
+      586,
+      "keep_source_form_compact_format",
+      "GAMBIT là tên chỉ huy AI (delta 06_PatchNotes), F%d %s là mẫu mã; giữ danh xưng và format."
+    ]
+  ],
+  "notes": "Delta: thống nhất THÁO DỠ cho PULLDOWN/takedown theo PatchNotes, mảnh trạng thái rõ. Họ tên biển hiệu có bằng chứng nguồn, không xác nhận vị trí thực tế. Giữ tên, format và mã."
+}
