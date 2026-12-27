@@ -1,0 +1,1221 @@
+{
+  "scope": "Review exact fictional simulation/sandbox UI labels, generic pause/resume and selection headings. Seven source-supported wording refinements; original release preserved.",
+  "distinct_existing_keys_reviewed": 384,
+  "source_constant_refs_by_script": {
+    "skirmish_lab_page.gdc": 90,
+    "skirmish_sheet_pane.gdc": 25,
+    "sandbox_squads.gdc": 63,
+    "sim_lab_page.gdc": 103,
+    "sandbox_mind.gdc": 152
+  },
+  "source_constant_refs_reviewed": 433,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 235,
+      "english": "%d MOVED",
+      "old_vi": "%d ĐÃ DI CHUYỂN",
+      "new_vi": "%d ĐÃ THAY ĐỔI",
+      "reason": "Sim lab variable count, adjacent variable controls and analogous skirmish page label; avoid physical movement meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "216",
+          "type": "String",
+          "line": 334079
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1943,
+      "english": "SIMULATION LAB  ·  CQB",
+      "old_vi": "PHÒNG THỬ MÔ PHỎNG  ·  CẬN CHIẾN",
+      "new_vi": "MÔ PHỎNG  ·  CẬN CHIẾN",
+      "reason": "Parallel mode title SIMULATION LAB · SKIRMISH uses Mô phỏng.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 334243
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2013,
+      "english": "Stop the battle and start it again.",
+      "old_vi": "Dừng và bắt đầu lại trận đánh.",
+      "new_vi": "Tạm dừng hoặc tiếp tục trận đấu.",
+      "reason": "Adjacent PAUSE button and parallel skirmish lab tooltip establish pause/resume control.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "97",
+          "type": "String",
+          "line": 334267
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2154,
+      "english": "THE BUILDINGS THAT COME ROUND",
+      "old_vi": "CÁC CÔNG TRÌNH XUẤT HIỆN",
+      "new_vi": "CÁC CÔNG TRÌNH LUÂN PHIÊN",
+      "reason": "Exact selector for rotating demonstration maps, not appearance of new objects.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "165",
+          "type": "String",
+          "line": 333903
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "THE ARMIES  ·  WEST AGAINST EAST",
+      "base_vi": "Lực lượng  ·  Tây đấu Đông",
+      "proposed_vi": "Lực lượng  ·  Phương Tây đấu Phương Đông",
+      "reason": "Exact faction names consistent with project glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 334503
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON ITS OWN",
+      "base_vi": "Tự hành",
+      "proposed_vi": "Tự hoạt động",
+      "reason": "Sandbox AI status; not a self-propelled vehicle designation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 331865
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "478",
+          "type": "String",
+          "line": 344663
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 679,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "LAST ",
+      "current_vi": "CUỐI CÙNG ",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 333723
+        }
+      ],
+      "reason": "Simulation UI meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "moved",
+      "current_vi": "đã di chuyển",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "308",
+          "type": "String",
+          "line": 893
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "242",
+          "type": "String",
+          "line": 6276
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_scout.gdc",
+          "constant": "162",
+          "type": "String",
+          "line": 8576
+        },
+        {
+          "script": "res://scripts/core/net_atgm_flight_test.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 57127
+        },
+        {
+          "script": "res://scripts/core/net_crouch.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 63999
+        },
+        {
+          "script": "res://scripts/core/net_hull_walk.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 77113
+        },
+        {
+          "script": "res://scripts/core/net_ride_test.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 85694
+        },
+        {
+          "script": "res://scripts/core/net_ugv_test.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 91084
+        },
+        {
+          "script": "res://scripts/logistics/frontal_policy.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 182587
+        },
+        {
+          "script": "res://scripts/logistics/gambit_book.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 187059
+        },
+        {
+          "script": "res://scripts/logistics/gambit_purse.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 202117
+        },
+        {
+          "script": "res://scripts/logistics/gambit_rich.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 204099
+        },
+        {
+          "script": "res://scripts/logistics/gambit_stake.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 206261
+        },
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "286",
+          "type": "String",
+          "line": 224741
+        },
+        {
+          "script": "res://scripts/logistics/rts_hq_home.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 228905
+        },
+        {
+          "script": "res://scripts/logistics/rts_recon.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 233071
+        },
+        {
+          "script": "res://scripts/mission/kept_map.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 241817
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": "98",
+          "type": "String",
+          "line": 247305
+        },
+        {
+          "script": "res://scripts/modes/general_learn.gdc",
+          "constant": "144",
+          "type": "String",
+          "line": 264032
+        },
+        {
+          "script": "res://scripts/ui/general_league_pane.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 307067
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "200",
+          "type": "String",
+          "line": 334019
+        },
+        {
+          "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 335371
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "990",
+          "type": "String",
+          "line": 376487
+        }
+      ],
+      "reason": "Simulation UI meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "scope",
+      "current_vi": "ống ngắm",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 49099
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "279",
+          "type": "String",
+          "line": 301844
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 330909
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "526",
+          "type": "String",
+          "line": 344855
+        },
+        {
+          "script": "res://scripts/ui/unit_stats.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 352477
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "constant": "151",
+          "type": "StringName",
+          "line": 396575
+        },
+        {
+          "script": "res://scripts/weapons/sniper_ballistics.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 397183
+        }
+      ],
+      "reason": "Simulation UI meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "live",
+      "current_vi": "tức thời",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_commander.gdc",
+          "constant": "180",
+          "type": "String",
+          "line": 2304
+        },
+        {
+          "script": "res://scripts/ai/campaign_conductor.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 2818
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_sight.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 9020
+        },
+        {
+          "script": "res://scripts/core/campaign_mind_journal.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 34048
+        },
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 35038
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 50079
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 50881
+        },
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "constant": "633",
+          "type": "String",
+          "line": 62241
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "190",
+          "type": "StringName",
+          "line": 96284
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "286",
+          "type": "String",
+          "line": 96612
+        },
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": "110",
+          "type": "StringName",
+          "line": 97438
+        },
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 106802
+        },
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 107476
+        },
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": "874",
+          "type": "String",
+          "line": 112872
+        },
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 125870
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 132144
+        },
+        {
+          "script": "res://scripts/fx/blast_sound.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 142517
+        },
+        {
+          "script": "res://scripts/fx/explosion_fx.gdc",
+          "constant": "445",
+          "type": "String",
+          "line": 147092
+        },
+        {
+          "script": "res://scripts/fx/radio_front.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 156175
+        },
+        {
+          "script": "res://scripts/logistics/campaign_air.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 164037
+        },
+        {
+          "script": "res://scripts/logistics/campaign_ambush.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 164243
+        },
+        {
+          "script": "res://scripts/logistics/campaign_logistics.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 168217
+        },
+        {
+          "script": "res://scripts/logistics/campaign_mind.gdc",
+          "constant": "209",
+          "type": "String",
+          "line": 168735
+        },
+        {
+          "script": "res://scripts/logistics/campaign_night.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 169423
+        },
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 169781
+        },
+        {
+          "script": "res://scripts/logistics/campaign_radar.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 170095
+        },
+        {
+          "script": "res://scripts/logistics/campaign_raids.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 170329
+        },
+        {
+          "script": "res://scripts/logistics/campaign_war.gdc",
+          "constant": "214",
+          "type": "String",
+          "line": 173059
+        },
+        {
+          "script": "res://scripts/logistics/dump_edge_source.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 175429
+        },
+        {
+          "script": "res://scripts/logistics/gambit_foot_flank.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 191007
+        },
+        {
+          "script": "res://scripts/logistics/gambit_prowl.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 201907
+        },
+        {
+          "script": "res://scripts/logistics/gambit_red_smoke.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 203843
+        },
+        {
+          "script": "res://scripts/logistics/gambit_shut.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 205395
+        },
+        {
+          "script": "res://scripts/logistics/jdam_strike.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 214035
+        },
+        {
+          "script": "res://scripts/modes/campaign.gdc",
+          "constant": "199",
+          "type": "String",
+          "line": 248811
+        },
+        {
+          "script": "res://scripts/modes/campaign_pow_live.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 251726
+        },
+        {
+          "script": "res://scripts/modes/skirmish_sheet.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 271958
+        },
+        {
+          "script": "res://scripts/ui/aar_ground.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 275261
+        },
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 280601
+        },
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 284683
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "150",
+          "type": "String",
+          "line": 288948
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "201",
+          "type": "String",
+          "line": 295694
+        },
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "608",
+          "type": "String",
+          "line": 300802
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "196",
+          "type": "String",
+          "line": 324661
+        },
+        {
+          "script": "res://scripts/ui/rts_panel.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 328807
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "125",
+          "type": "String",
+          "line": 329057
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "296",
+          "type": "String",
+          "line": 331177
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 343023
+        },
+        {
+          "script": "res://scripts/ui/war_map_front.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 352761
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "1050",
+          "type": "String",
+          "line": 373611
+        },
+        {
+          "script": "res://scripts/units/special_forces.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 377277
+        },
+        {
+          "script": "res://scripts/weapons/cram_prey.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 393343
+        },
+        {
+          "script": "res://scripts/weapons/high_ground.gdc",
+          "constant": "6",
+          "type": "String",
+          "line": 394351
+        },
+        {
+          "script": "res://scripts/world/felled_pictures.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 412545
+        }
+      ],
+      "reason": "Simulation UI meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "held",
+      "current_vi": "đang giữ",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 497
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_care.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 4506
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "296",
+          "type": "String",
+          "line": 6480
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_picture.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 6778
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_reinforce.gdc",
+          "constant": "144",
+          "type": "String",
+          "line": 7500
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_reserve.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 8238
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_thrust.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 9828
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_works.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 10188
+        },
+        {
+          "script": "res://scripts/ai/campaign_trench_adapt.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 10938
+        },
+        {
+          "script": "res://scripts/ai/front_botfor.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 15930
+        },
+        {
+          "script": "res://scripts/ai/front_offensive.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 17056
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "240",
+          "type": "StringName",
+          "line": 23761
+        },
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 35010
+        },
+        {
+          "script": "res://scripts/core/net_army_cap.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 56001
+        },
+        {
+          "script": "res://scripts/core/net_assault_test.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 56739
+        },
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "constant": "286",
+          "type": "String",
+          "line": 61113
+        },
+        {
+          "script": "res://scripts/core/net_drag_test.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 65647
+        },
+        {
+          "script": "res://scripts/core/net_heard_test.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 75553
+        },
+        {
+          "script": "res://scripts/core/net_jeep_out_test.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 77747
+        },
+        {
+          "script": "res://scripts/core/net_ordered_test.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 82815
+        },
+        {
+          "script": "res://scripts/core/net_shed_tab_test.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 87360
+        },
+        {
+          "script": "res://scripts/core/net_take_down_test.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 90002
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 104098
+        },
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "2946",
+          "type": "String",
+          "line": 122078
+        },
+        {
+          "script": "res://scripts/core/split_war.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 136218
+        },
+        {
+          "script": "res://scripts/fx/strike_arrival.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 158255
+        },
+        {
+          "script": "res://scripts/logistics/botfor_general.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 163403
+        },
+        {
+          "script": "res://scripts/logistics/campaign_economy.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 165717
+        },
+        {
+          "script": "res://scripts/logistics/campaign_fuel.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 166539
+        },
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "242",
+          "type": "String",
+          "line": 167097
+        },
+        {
+          "script": "res://scripts/logistics/campaign_ground.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 167419
+        },
+        {
+          "script": "res://scripts/logistics/campaign_mind.gdc",
+          "constant": "247",
+          "type": "String",
+          "line": 168903
+        },
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 170029
+        },
+        {
+          "script": "res://scripts/logistics/campaign_towns.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 171933
+        },
+        {
+          "script": "res://scripts/logistics/exp_general.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 175721
+        },
+        {
+          "script": "res://scripts/logistics/exp_v2.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 176185
+        },
+        {
+          "script": "res://scripts/logistics/front_cap.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 179543
+        },
+        {
+          "script": "res://scripts/logistics/front_morale.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 180339
+        },
+        {
+          "script": "res://scripts/logistics/front_reserve.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 180643
+        },
+        {
+          "script": "res://scripts/logistics/frontal_general.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 181481
+        },
+        {
+          "script": "res://scripts/logistics/gambit_foot_flank.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 190783
+        },
+        {
+          "script": "res://scripts/logistics/gambit_gather.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 191997
+        },
+        {
+          "script": "res://scripts/logistics/gambit_growth.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 192489
+        },
+        {
+          "script": "res://scripts/logistics/gambit_look.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 196759
+        },
+        {
+          "script": "res://scripts/logistics/gambit_one_flag.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 199011
+        },
+        {
+          "script": "res://scripts/logistics/gambit_shut.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 205339
+        },
+        {
+          "script": "res://scripts/logistics/gambit_visit.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 208489
+        },
+        {
+          "script": "res://scripts/logistics/gambit_wings.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 209015
+        },
+        {
+          "script": "res://scripts/logistics/host_room.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 213695
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 217234
+        },
+        {
+          "script": "res://scripts/logistics/rts_air_task.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 221631
+        },
+        {
+          "script": "res://scripts/logistics/rts_army_goes.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 222165
+        },
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "260",
+          "type": "String",
+          "line": 224673
+        },
+        {
+          "script": "res://scripts/logistics/rts_press.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 232887
+        },
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "410",
+          "type": "String",
+          "line": 238687
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 244163
+        },
+        {
+          "script": "res://scripts/modes/campaign_fires.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 250691
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab.gdc",
+          "constant": "252",
+          "type": "String",
+          "line": 252872
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab_learn.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 254312
+        },
+        {
+          "script": "res://scripts/modes/front_sf.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 263172
+        },
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 272814
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "258",
+          "type": "String",
+          "line": 274623
+        },
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 280445
+        },
+        {
+          "script": "res://scripts/ui/campaign_map.gdc",
+          "constant": "241",
+          "type": "String",
+          "line": 282335
+        },
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 286027
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 287444
+        },
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 287686
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 288522
+        },
+        {
+          "script": "res://scripts/ui/front_reserve_chip.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 306427
+        },
+        {
+          "script": "res://scripts/ui/mark_crowd.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 319359
+        },
+        {
+          "script": "res://scripts/ui/post_units.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 326398
+        },
+        {
+          "script": "res://scripts/ui/quarters_tag.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 326910
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 329161
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 330825
+        },
+        {
+          "script": "res://scripts/ui/sandbox_note.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 331647
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 334095
+        },
+        {
+          "script": "res://scripts/ui/skirmish_note.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 335181
+        },
+        {
+          "script": "res://scripts/ui/squad_bar.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 336619
+        },
+        {
+          "script": "res://scripts/ui/take_down.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 338979
+        },
+        {
+          "script": "res://scripts/ui/take_down_sign.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 339097
+        },
+        {
+          "script": "res://scripts/ui/unit_marks.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 351817
+        },
+        {
+          "script": "res://scripts/ui/unit_roster.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 351935
+        },
+        {
+          "script": "res://scripts/units/body_fall.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 359003
+        },
+        {
+          "script": "res://scripts/units/idle_life.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 365247
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "852",
+          "type": "StringName",
+          "line": 376067
+        }
+      ],
+      "reason": "Simulation UI meaning may differ from other contexts; no global override without actual display/source binding."
+    }
+  ],
+  "new_context_collisions": [
+    {
+      "key": "%d number%s moved.",
+      "current_vi": "đã điều chỉnh %d thông số%s.",
+      "reason": "English plural suffix may render s after Vietnamese thông số if passed literally. Preserve numeric and %s contract until actual runtime evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 335391
+        }
+      ],
+      "status": "DYNAMIC_SUFFIX_CONTEXT_PENDING"
+    }
+  ],
+  "existing_base_proposal_revisions": [
+    {
+      "english": "Off: the West against the East alone, each sitting first in turn. On: the rebels take their turn as well.",
+      "old_vi": "Tắt: chỉ Phe Phương Tây đấu với Phe Phương Đông, mỗi phe lần lượt ngồi vị trí đầu tiên. Bật: Phe Nổi dậy cũng luân phiên tham gia.",
+      "new_vi": "Tắt: chỉ Phe Phương Tây đấu với Phe Phương Đông, mỗi phe lần lượt chơi ở vị trí thứ nhất. Bật: Phe Nổi dậy cũng luân phiên tham gia.",
+      "base_vi": "Khi tắt, phe Tây và phe Đông lần lượt đổi vị trí xuất phát. Khi bật, quân nổi dậy cũng luân phiên tham chiến.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 334515
+        }
+      ],
+      "reason": "Matchmaking seat/order, not physical sitting. Use established faction and rotation wording."
+    }
+  ]
+}

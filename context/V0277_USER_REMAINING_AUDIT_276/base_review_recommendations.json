@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 677,
+  "proposed_count": 679,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -3944,8 +3944,8 @@
     {
       "english": "Off: the West against the East alone, each sitting first in turn. On: the rebels take their turn as well.",
       "base_vi": "Khi tắt, phe Tây và phe Đông lần lượt đổi vị trí xuất phát. Khi bật, quân nổi dậy cũng luân phiên tham chiến.",
-      "proposed_vi": "Tắt: chỉ Phe Phương Tây đấu với Phe Phương Đông, mỗi phe lần lượt ngồi vị trí đầu tiên. Bật: Phe Nổi dậy cũng luân phiên tham gia.",
-      "reason": "Exact option description names three factions; preserve on/off and alternating first seat.",
+      "proposed_vi": "Tắt: chỉ Phe Phương Tây đấu với Phe Phương Đông, mỗi phe lần lượt chơi ở vị trí thứ nhất. Bật: Phe Nổi dậy cũng luân phiên tham gia.",
+      "reason": "Matchmaking seat/order, not physical sitting. Use established faction and rotation wording.",
       "script_refs": [
         {
           "script": "res://scripts/ui/skirmish_lab_page.gdc",
@@ -3955,7 +3955,8 @@
         }
       ],
       "official_zh": null,
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "Tắt: chỉ Phe Phương Tây đấu với Phe Phương Đông, mỗi phe lần lượt ngồi vị trí đầu tiên. Bật: Phe Nổi dậy cũng luân phiên tham gia."
     },
     {
       "english": "SKIRMISH RTS, build bases, bring up supply and take the map, as the West, the East or the rebels against the general you pick.",
@@ -14014,6 +14015,44 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE ARMIES  ·  WEST AGAINST EAST",
+      "base_vi": "Lực lượng  ·  Tây đấu Đông",
+      "proposed_vi": "Lực lượng  ·  Phương Tây đấu Phương Đông",
+      "reason": "Exact faction names consistent with project glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 334503
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON ITS OWN",
+      "base_vi": "Tự hành",
+      "proposed_vi": "Tự hoạt động",
+      "reason": "Sandbox AI status; not a self-propelled vehicle designation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 331865
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "478",
+          "type": "String",
+          "line": 344663
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -16126,6 +16165,20 @@
         }
       ],
       "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "%d number%s moved.",
+      "current_vi": "đã điều chỉnh %d thông số%s.",
+      "reason": "English plural suffix may render s after Vietnamese thông số if passed literally. Preserve numeric and %s contract until actual runtime evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 335391
+        }
+      ],
+      "status": "DYNAMIC_SUFFIX_CONTEXT_PENDING"
     }
   ],
   "superseded_proposals": [
@@ -16177,8 +16230,9 @@
     }
   ],
   "latest_batch": {
-    "seq": 565,
-    "new": 1,
-    "V02_frozen": true
+    "seq": 566,
+    "new": 2,
+    "V02_frozen": true,
+    "existing_revised": 1
   }
 }
