@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "base": "ea24948bec43d7097501ef7ff6589d6974f0c492",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị.",
+  "base": "62b893f79e61784132df953a2e710cf0abe20791",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
     "format_or_unit_literal": 298,
     "shader_source": 141,
     "source_reference_or_code": 222,
-    "keep_source_form_flag_or_code": 15,
+    "keep_source_form_flag_or_code": 20,
     "regex_pattern": 72,
     "keep_source_form_structured_literal": 6,
-    "keep_source_form_literal_code": 23,
+    "keep_source_form_literal_code": 31,
     "literal_identifier_format": 254,
     "keep_source_form_printf_only": 15,
     "proper_name_or_credit_title": 143,
@@ -21,12 +21,12 @@
     "keep_source_form_designation": 59,
     "keep_source_form_numbered_component": 51,
     "keep_source_form_proper_name": 21,
-    "keep_source_form_engine_class": 17,
+    "keep_source_form_engine_class": 19,
     "standalone_runtime_variable": 10,
-    "keep_source_form_exact_code": 39,
+    "keep_source_form_exact_code": 41,
     "verified_place_name": 3,
     "keep_source_form_compact_format": 40,
-    "keep_source_form_structured_record": 171,
+    "keep_source_form_structured_record": 175,
     "keep_source_form_log_or_template": 121,
     "keep_source_form_alphabet": 5,
     "file_or_resource_reference": 64,
@@ -35,7 +35,7 @@
     "keep_source_form_env_identifier": 5,
     "keep_source_form_rig_label": 14,
     "keep_source_form_filename": 1,
-    "keep_source_form_format_unit": 9,
+    "keep_source_form_format_unit": 10,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
     "keep_source_form_field_name": 19,
@@ -45,8 +45,8 @@
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 2996,
-  "remaining_pending": 2464,
+  "total": 3018,
+  "remaining_pending": 2417,
   "row_fields": [
     "path",
     "ordinal",
@@ -18029,6 +18029,138 @@
       160,
       "keep_source_form_format_unit",
       "Dạng hậu tố m có khoảng trắng đầu; 01_Game:110 đồng dạng đơn vị thời gian ms, 02_UI:468 và nhiều nhãn khoảng cách dùng m hoặc metres. Giữ ký hiệu đơn vị, không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      38,
+      "keep_source_form_literal_code",
+      "Mảnh comment # was của bản xuất dev visual (02_UI:207–208,220–221); was là từ khóa/cột của bảng so sánh giá trị do mã tạo, giữ định dạng. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      86,
+      "keep_source_form_literal_code",
+      "Lời gọi hàm literal `_shadow_distance()` trong chuỗi graphics; không dịch tên hàm. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      104,
+      "keep_source_form_literal_code",
+      "Mẫu cấu hình `seat_follow` có cột printf, comment kèm tên `ExplosionPreset.plate_seat_follow`; giữ nguyên tên trường và cú pháp. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      204,
+      "keep_source_form_literal_code",
+      "Comment header `# %s style=%s mode=%s seed=%s` chỉ chứa tên trường và placeholders trong dev visual export (02_UI:205–208). Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      220,
+      "keep_source_form_literal_code",
+      "Mẫu bảng machine block (02_UI:207–208) gồm cột printf, dấu = và comment `# was`; giữ literal. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      221,
+      "keep_source_form_literal_code",
+      "Mẫu cùng bảng machine block với 02_UI:220, chỉ khác độ rộng cột; giữ literal. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      502,
+      "keep_source_form_literal_code",
+      "Chuỗi danh sách ký tự cho bộ lọc/nhập: chỉ dấu và chữ x; giữ chính xác từng ký tự. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      2259,
+      "keep_source_form_literal_code",
+      "Regex với hai nhóm [0-9.]+; giữ literal pattern. Chưa xác định nơi hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4352,
+      "keep_source_form_structured_record",
+      "Mẫu record `hand|%d|%d` dùng | giữa trường và hai tham số số. Không coi là chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4613,
+      "keep_source_form_structured_record",
+      "Mẫu record `look|%d|...` cùng cấu trúc record; 05_Review:4612 `look|` là prefix. Không coi là chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4653,
+      "keep_source_form_structured_record",
+      "Mẫu record `marker|%d`, literal tag trước dấu phân cách. Không coi là chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5806,
+      "keep_source_form_structured_record",
+      "Đối tượng JSON literal `{\"k\":\"S\"}`, giữ ký tự và giá trị phím. Không coi là chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4685,
+      "keep_source_form_engine_class",
+      "MenuButton là tên lớp/node Godot 4.7, https://docs.godotengine.org/en/4.7/classes/class_menubutton.html; giữ định danh, chưa xác minh callsite."
+    ],
+    [
+      "v0.1.275/05_Review.json",
+      265,
+      "keep_source_form_engine_class",
+      "BaseButton là tên lớp Godot 4.7, https://docs.godotengine.org/en/4.7/classes/class_basebutton.html; giữ định danh, chưa xác minh callsite."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3391,
+      "keep_source_form_flag_or_code",
+      "Nhãn nhóm chỉ gồm chữ cái và dấu hai chấm, giống nhãn mục A:/B:/C: trong cùng nguồn; không có từ cần dịch, giữ thứ tự nhóm; không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3803,
+      "keep_source_form_flag_or_code",
+      "Nhãn nhóm chỉ gồm chữ cái và dấu hai chấm, giống nhãn mục A:/B:/C: trong cùng nguồn; không có từ cần dịch, giữ thứ tự nhóm; không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4060,
+      "keep_source_form_flag_or_code",
+      "Nhãn nhóm chỉ gồm chữ cái và dấu hai chấm, giống nhãn mục A:/B:/C: trong cùng nguồn; không có từ cần dịch, giữ thứ tự nhóm; không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4252,
+      "keep_source_form_flag_or_code",
+      "Nhãn nhóm chỉ gồm chữ cái và dấu hai chấm, giống nhãn mục A:/B:/C: trong cùng nguồn; không có từ cần dịch, giữ thứ tự nhóm; không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4474,
+      "keep_source_form_flag_or_code",
+      "Nhãn nhóm chỉ gồm chữ cái và dấu hai chấm, giống nhãn mục A:/B:/C: trong cùng nguồn; không có từ cần dịch, giữ thứ tự nhóm; không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3900,
+      "keep_source_form_exact_code",
+      "Dạng literal viết hoa DFL + chữ/số phiên bản, không phải câu tiếng Anh; giữ định danh nguyên dạng (không suy đoán chức năng file/callsite)."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3902,
+      "keep_source_form_exact_code",
+      "Dạng literal viết hoa DFL + chữ/số phiên bản, không phải câu tiếng Anh; giữ định danh nguyên dạng (không suy đoán chức năng file/callsite)."
+    ],
+    [
+      "Translated/04_Extra.json",
+      5554,
+      "keep_source_form_format_unit",
+      "LAN là ký hiệu mạng cục bộ tiêu chuẩn; giữ nguyên acronym và khoảng trắng cuối, chưa rõ vị trí hiển thị."
     ]
   ]
 }
