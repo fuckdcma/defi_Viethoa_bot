@@ -1,0 +1,314 @@
+{
+  "build": "27690032",
+  "scope": "Verified rail supply, unit injury, lobby UI and overlay labels. Release unchanged. Shared source-key collision separately tracked.",
+  "new_base_proposals": [
+    {
+      "english": "THEIRS GOT AWAY",
+      "base_vi": "Địch đã trốn thoát",
+      "proposed_vi": "Tù binh địch trốn thoát",
+      "reason": "campaign_prisoners_panel #75–81 prisoner exchange/captivity stats; official 敌俘逃脱. Clarify who escaped.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 286661
+        }
+      ],
+      "official_zh": "敌俘逃脱",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEY GOT ME!",
+      "base_vi": "Chúng tóm được tôi rồi!",
+      "proposed_vi": "Tôi trúng đạn rồi!",
+      "reason": "speech_bubbles #12–21 injury voice cluster I’M HIT, I’M BLEEDING, AAH! MY ARM, AGH! THEY HIT ME. Prior tóm được implies capture which is false here.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 335777
+        }
+      ],
+      "official_zh": "我中招了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEY COME IN",
+      "base_vi": "Địch tiến vào",
+      "proposed_vi": "Địch đến sau",
+      "reason": "defend_hud #92 adjacent WAVE/NEXT WAVE/ YOU GO IN; official 距敌人来袭, paired countdown label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 298564
+        }
+      ],
+      "official_zh": "距敌人来袭",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TRAIN",
+      "base_vi": "Huấn luyện",
+      "proposed_vi": "TÀU HỎA",
+      "reason": "All three exact refs campaign_base_panel #136, campaign_top_bar #135 and ui_guide_words #474–475 explicitly the next train into your railhead, with timer/ring and LINE CUT. Not infantry training.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 280313
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "135",
+          "type": "String",
+          "line": 288346
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "474",
+          "type": "String",
+          "line": 348805
+        }
+      ],
+      "official_zh": "训练",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TRAINING",
+      "base_vi": "Huấn luyện",
+      "proposed_vi": "Đang huấn luyện",
+      "reason": "campaign_base_panel #111–114 WAITING/TRAINING, quarters_tag #50–52 TUNNEL BARRACKS/count. Ongoing production status, not the TRAIN railway label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 280277
+        },
+        {
+          "script": "res://scripts/ui/quarters_tag.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 326898
+        }
+      ],
+      "official_zh": "训练中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The ground they can see",
+      "base_vi": "Vùng đất trong tầm nhìn của địch",
+      "proposed_vi": "Khu vực họ nhìn thấy",
+      "reason": "stance_menu #77 linked to selected-unit context, source does not assert enemy. Keep subject neutral rather than add địch.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 337829
+        }
+      ],
+      "official_zh": "显示敌人能看到的地面",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The AI plays all six sides.",
+      "base_vi": "Máy điều khiển cả sáu phe.",
+      "proposed_vi": "AI điều khiển cả sáu phe.",
+      "reason": "tester_menu #274–277 watch AI play, six/three/both sides. Use established AI term instead of máy.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "275",
+          "type": "String",
+          "line": 340183
+        }
+      ],
+      "official_zh": "六方都由 AI 操控。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The AI takes the empty side.",
+      "base_vi": "Máy điều khiển phe còn trống.",
+      "proposed_vi": "AI điều khiển phe còn trống.",
+      "reason": "lobby_page #201 open side entry. Align AI wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "201",
+          "type": "String",
+          "line": 317851
+        }
+      ],
+      "official_zh": "空着的一方由 AI 接管。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The host's map is up.",
+      "base_vi": "Bản đồ đã sẵn sàng.",
+      "proposed_vi": "Bản đồ của chủ phòng đã sẵn sàng.",
+      "reason": "lobby_page #172 host map readiness, preserves source host reference.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "172",
+          "type": "String",
+          "line": 317755
+        }
+      ],
+      "official_zh": "房主的地图已就绪。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The host's map is up. ",
+      "base_vi": "Bản đồ đã sẵn sàng. ",
+      "proposed_vi": "Bản đồ của chủ phòng đã sẵn sàng. ",
+      "reason": "lobby_page #169 same exact variant with trailing space, preserve that edge space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "169",
+          "type": "String",
+          "line": 317739
+        }
+      ],
+      "official_zh": "房主的地图已就绪。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Unlimited armies",
+      "base_vi": "Không giới hạn quân",
+      "proposed_vi": "Không giới hạn lực lượng",
+      "reason": "lobby_page #175 army acceptance cap; army includes men and vehicles, not simply infantry/manpower.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "175",
+          "type": "String",
+          "line": 317767
+        }
+      ],
+      "official_zh": "军队规模不限",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "VIEW",
+      "base_vi": "Góc nhìn",
+      "proposed_vi": "HIỂN THỊ",
+      "reason": "ui_guide_sandbox #38–40 tab_view/VIEW/Draws over the battle what you normally cannot see. Overlay switches, not camera angle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 330953
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 344271
+        }
+      ],
+      "official_zh": "显示",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WATCH THE AI PLAY",
+      "base_vi": "Xem máy đấu",
+      "proposed_vi": "XEM AI THI ĐẤU",
+      "reason": "tester_menu #274–277 watch AI on all sides; use AI term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "274",
+          "type": "String",
+          "line": 340179
+        }
+      ],
+      "official_zh": "观看 AI 对战",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WE'RE LEAVING!",
+      "base_vi": "Chúng ta đi thôi!",
+      "proposed_vi": "Rút thôi!",
+      "reason": "speech_bubbles #155–159 retreat calls PULLING BACK, FALL BACK, BACK! BACK!; not ordinary departure.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "157",
+          "type": "String",
+          "line": 335765
+        }
+      ],
+      "official_zh": "我们撤！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WE'RE PINNED!",
+      "base_vi": "Tụi tôi bị ghìm!",
+      "proposed_vi": "Chúng tôi bị áp chế!",
+      "reason": "speech_bubbles #82–87 under-fire voice; match SUPPRESSION and PINNED DOWN. Natural direct status.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 336557
+        }
+      ],
+      "official_zh": "我们被压制了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WHERE'S IT COMING FROM?!",
+      "base_vi": "Nó từ đâu ra vậy?!",
+      "proposed_vi": "Đạn từ đâu tới vậy?!",
+      "reason": "speech_bubbles #102–105 INCOMING!, THEY’RE SHOOTING AT US!, GET DOWN! immediate incoming-fire referent, not unspecified object nó.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 335557
+        }
+      ],
+      "official_zh": "从哪儿打来的？！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "shared_key_conflicts": [
+    {
+      "english": "TOW",
+      "current_base_vi": "Kéo xe",
+      "reason": "Exact flat key collision: campaign_map_roads #48 towing/recovery label, ui_guide_stats #163 and unit_stats #167 fictional weapon designation TOW. Existing Kéo xe valid only for recovery. Preserve current release, no global replacement; need distinct display key or runtime evidence, no mechanics change.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_roads.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 284203
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "163",
+          "type": "String",
+          "line": 346619
+        },
+        {
+          "script": "res://scripts/ui/unit_stats.gdc",
+          "constant": "167",
+          "type": "String",
+          "line": 352281
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
