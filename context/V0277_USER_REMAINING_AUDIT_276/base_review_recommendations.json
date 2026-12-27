@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 676,
+  "proposed_count": 677,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13998,6 +13998,22 @@
       ],
       "chinese_reference": "士兵（含乘员）",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Their licences, and those of the parts of the engine, are under THIRD-PARTY LICENCES.",
+      "base_vi": "Xem giấy phép của các tác giả và thành phần của động cơ trò chơi ở mục Giấy phép bên thứ ba.",
+      "proposed_vi": "Giấy phép của các tài nguyên này và các thành phần engine trò chơi nằm trong mục Giấy phép bên thứ ba.",
+      "reason": "Exact credits link heading; preserve licence referent and do not change legal text.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "292",
+          "type": "String",
+          "line": 297622
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -16090,6 +16106,26 @@
         }
       ],
       "status": "DYNAMIC_SUFFIX_CONTEXT_PENDING"
+    },
+    {
+      "key": "Type",
+      "current_vi": "Loại",
+      "reason": "Credits heading Type precedes Inter, Caveat and Noto fonts (Phông chữ); defend_setup Type is a different category label (Loại). Flat source key cannot serve both without context-specific evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/defend_setup.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 256156
+        },
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "272",
+          "type": "String",
+          "line": 297534
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
     }
   ],
   "superseded_proposals": [
@@ -16141,8 +16177,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 564,
-    "new": 3,
+    "seq": 565,
+    "new": 1,
     "V02_frozen": true
   }
 }
