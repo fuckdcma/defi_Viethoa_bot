@@ -1,0 +1,241 @@
+{
+  "scope": "Review exact currently populated workshop tab, screen layout diagnostics, tutorial UI, loading progress and credits/licence labels. Refine 13 wording issues, including non-weapon UI geometry and source licence punctuation, no original release changes.",
+  "distinct_existing_keys_reviewed": 212,
+  "source_constant_refs_by_script": {
+    "workshop_page.gdc": 53,
+    "load_progress.gdc": 63,
+    "tutorial.gdc": 52,
+    "credits_page.gdc": 26,
+    "screen_fit.gdc": 27
+  },
+  "source_constant_refs_reviewed": 221,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 289,
+      "english": "%s  %s  %s: they share %.0f x %.0f px at (%.0f, %.0f)%s%s",
+      "old_vi": "%s  %s  %s: dùng chung %.0f x %.0f px tại (%.0f, %.0f)%s%s",
+      "new_vi": "%s  %s  %s: vùng chồng lấn %.0f x %.0f px tại (%.0f, %.0f)%s%s",
+      "reason": "Exact UI rectangle overlap diagnostic, preserve all format arguments and spacing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/screen_fit.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 333049
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 375,
+      "english": "%s%s at (%.0f, %.0f) %.0f x %.0f: past the %s",
+      "old_vi": "%s%s tại (%.0f, %.0f) %.0f x %.0f: qua %s",
+      "new_vi": "%s%s tại (%.0f, %.0f) %.0f x %.0f: vượt quá cạnh %s",
+      "reason": "Exact screen boundary diagnostic with nearby left/top/right/bottom labels.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/screen_fit.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 332953
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 424,
+      "english": ", %d of their parts",
+      "old_vi": ", %d bộ phận của địch",
+      "new_vi": ", %d thành phần của chúng",
+      "reason": "Exact screen-fit UI overlap diagnostic; their refers to UI controls, not enemy.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/screen_fit.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 333065
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 908,
+      "english": "CROSSES",
+      "old_vi": "BĂNG QUA",
+      "new_vi": "GIAO NHAU",
+      "reason": "Exact UI layout rectangle diagnostic, not physical movement.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/screen_fit.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 333053
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1223,
+      "english": "HIDES",
+      "old_vi": "ẨN",
+      "new_vi": "CHE KHUẤT",
+      "reason": "Exact layout visibility relation, distinguishes one control covering another.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/screen_fit.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 333061
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1671,
+      "english": "Parts",
+      "old_vi": "Các phần",
+      "new_vi": "Bộ phận",
+      "reason": "Exact workshop tab, context vehicle component selection; no modification of function.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/workshop_page.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 356463
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1994,
+      "english": "STANDS ON",
+      "old_vi": "ĐANG ĐỨNG TRÊN",
+      "new_vi": "CHỒNG LÊN",
+      "reason": "Exact layout overlay relation; avoid literal standing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/screen_fit.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 333057
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2180,
+      "english": "The engine's parts",
+      "old_vi": "Các thành phần của bộ máy trò chơi",
+      "new_vi": "Các thành phần của Godot Engine",
+      "reason": "Exact credits licence heading, source neighboring Godot Engine identifies referent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/credits_page.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 296242
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "getting the graphics ready",
+      "base_vi": "chuẩn bị đồ họa",
+      "proposed_vi": "đang chuẩn bị đồ họa",
+      "reason": "Progress status, consistent ongoing-action style.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 315211
+        }
+      ],
+      "chinese_reference": "准备画面",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "building the bridges",
+      "base_vi": "xây những cây cầu",
+      "proposed_vi": "đang dựng cầu",
+      "reason": "Concise map-load status, same ongoing-action style.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 315259
+        }
+      ],
+      "chinese_reference": "架设桥梁",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "digging the trenches",
+      "base_vi": "Đào hào",
+      "proposed_vi": "đang đào chiến hào",
+      "reason": "Direct map-generation status, consistent ongoing-action style and project terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 315287
+        }
+      ],
+      "chinese_reference": "挖掘战壕",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "building the village",
+      "base_vi": "Xây dựng làng",
+      "proposed_vi": "đang dựng làng",
+      "reason": "Concise map-load status, ongoing-action wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 315363
+        }
+      ],
+      "chinese_reference": "建造村庄",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "This game uses Godot Engine, available under the following license:",
+      "base_vi": "Game sử dụng Godot Engine theo giấy phép sau.",
+      "proposed_vi": "Trò chơi sử dụng Godot Engine theo giấy phép sau:",
+      "reason": "Preserve colon introducing the license text; no change to licence content.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/credits_page.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 296238
+        }
+      ],
+      "chinese_reference": "本游戏使用 Godot 引擎，其许可证如下：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 659,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

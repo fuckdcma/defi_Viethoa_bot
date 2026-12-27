@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 654,
+  "proposed_count": 659,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13633,6 +13633,86 @@
       ],
       "chinese_reference": "乘车",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "getting the graphics ready",
+      "base_vi": "chuẩn bị đồ họa",
+      "proposed_vi": "đang chuẩn bị đồ họa",
+      "reason": "Progress status, consistent ongoing-action style.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 315211
+        }
+      ],
+      "chinese_reference": "准备画面",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "building the bridges",
+      "base_vi": "xây những cây cầu",
+      "proposed_vi": "đang dựng cầu",
+      "reason": "Concise map-load status, same ongoing-action style.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 315259
+        }
+      ],
+      "chinese_reference": "架设桥梁",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "digging the trenches",
+      "base_vi": "Đào hào",
+      "proposed_vi": "đang đào chiến hào",
+      "reason": "Direct map-generation status, consistent ongoing-action style and project terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 315287
+        }
+      ],
+      "chinese_reference": "挖掘战壕",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "building the village",
+      "base_vi": "Xây dựng làng",
+      "proposed_vi": "đang dựng làng",
+      "reason": "Concise map-load status, ongoing-action wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 315363
+        }
+      ],
+      "chinese_reference": "建造村庄",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "This game uses Godot Engine, available under the following license:",
+      "base_vi": "Game sử dụng Godot Engine theo giấy phép sau.",
+      "proposed_vi": "Trò chơi sử dụng Godot Engine theo giấy phép sau:",
+      "reason": "Preserve colon introducing the license text; no change to licence content.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/credits_page.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 296238
+        }
+      ],
+      "chinese_reference": "本游戏使用 Godot 引擎，其许可证如下：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15478,8 +15558,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 532,
-    "new": 6,
+    "seq": 535,
+    "new": 5,
     "V02_frozen": true
   }
 }
