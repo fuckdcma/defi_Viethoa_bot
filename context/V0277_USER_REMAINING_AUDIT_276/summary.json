@@ -3805,5 +3805,37 @@
     "voice_metadata_translated_reference": 1037,
     "voice_pending_transcript": 1,
     "actual_game_runtime": "NOT_TESTED"
+  },
+  "asset_residual_fields_QA_508": {
+    "scope": "All non-Audio/non-Campaign/non-Missions asset fields ending in conventional text/name/title/description/label/what-like keys in 312-file user-provided asset extraction, exact and uppercase dictionary presence only. Checked 41 containing paths. Asset schema labels and strings are not blanket exclusions or runtime visibility proof. No dictionary import, no source file change. Source values recorded by hash and pointer, including development schema notes.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "all_extraction_paths": 312,
+    "qualifying_paths": 41,
+    "field_records": 252,
+    "presence_counts": {
+      "EXACT_SCRATCH": 46,
+      "NO_EXACT_OR_UPPER_LOOKUP": 197,
+      "UPPERCASE_SCRATCH_ONLY": 9
+    },
+    "purpose_counts": {
+      "BUILDING_GEOMETRY_OR_MATERIAL_ASSET_METADATA": 178,
+      "VISUAL_VARIANT_ASSET_METADATA": 16,
+      "FX_ASSET_SCHEMA_DESCRIPTION": 21,
+      "TERRAIN_ASSET_OR_SCHEMA_METADATA": 7,
+      "AI_SOURCE_DATA_ANNOTATION": 30
+    },
+    "native_display_proven": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "radio_asset_variants_QA_508": {
+    "scope": "Exact 12 asset-only generic radio labels absent from independent current POT. All have current scratch equivalent without suffix or misspelling. Preserve distinct source IDs, variant label digits and generic spoken reference separately; do not import automatically.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "count": 12,
+    "numbered_variant_labels": 10,
+    "rank_spelling_variants": 2,
+    "native_display_proof": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
