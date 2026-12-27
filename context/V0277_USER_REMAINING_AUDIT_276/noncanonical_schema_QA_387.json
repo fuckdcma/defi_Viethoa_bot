@@ -1,0 +1,1969 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "scope": "Separate noncanonical one-word inventory. Verified exact scene geometry/rendering and UI layer identifiers with adjacent source constants, not an exclusion based on lexical appearance. Not canonical translations, original source and V02 unchanged.",
+  "decisions": [
+    {
+      "key": "PerfLabPlane",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact performance scene/node names in the game performance-panel scripts, separate from descriptive UI headings. Preserve component identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 170,
+          "line": 96212
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 170,
+          "neighbor_coordinates": [
+            170,
+            171,
+            173
+          ],
+          "neighbor_values": [
+            [
+              173,
+              "_env"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PerfLoadsTrees",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact performance scene/node names in the game performance-panel scripts, separate from descriptive UI headings. Preserve component identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": 149,
+          "line": 98196
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": 149,
+          "neighbor_coordinates": [
+            146,
+            147,
+            148,
+            149,
+            151,
+            152
+          ],
+          "neighbor_values": [
+            [
+              146,
+              "line"
+            ],
+            [
+              147,
+              "src"
+            ],
+            [
+              148,
+              "box"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionOutline",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_outline.gdc",
+          "constant": 5,
+          "line": 241593
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/editor/mission_outline.gdc",
+          "constant": 5,
+          "neighbor_coordinates": [
+            5,
+            7
+          ],
+          "neighbor_values": [
+            [
+              7,
+              "separation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionBriefingLayer",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_briefing.gdc",
+          "constant": 13,
+          "line": 242413
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/mission_briefing.gdc",
+          "constant": 13,
+          "neighbor_coordinates": [
+            13,
+            15
+          ],
+          "neighbor_values": [
+            [
+              15,
+              "MissionBriefing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionBriefing",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_briefing.gdc",
+          "constant": 15,
+          "line": 242417
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/mission_briefing.gdc",
+          "constant": 15,
+          "neighbor_coordinates": [
+            13,
+            15,
+            17,
+            18
+          ],
+          "neighbor_values": [
+            [
+              13,
+              "MissionBriefingLayer"
+            ],
+            [
+              17,
+              "note"
+            ],
+            [
+              18,
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionInk",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_ink.gdc",
+          "constant": 15,
+          "line": 243111
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/mission_ink.gdc",
+          "constant": 15,
+          "neighbor_coordinates": [
+            15,
+            18
+          ],
+          "neighbor_values": [
+            [
+              18,
+              "notes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionMenuLayer",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_menu.gdc",
+          "constant": 3,
+          "line": 243307
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/mission_menu.gdc",
+          "constant": 3,
+          "neighbor_coordinates": [
+            2,
+            3,
+            5
+          ],
+          "neighbor_values": [
+            [
+              2,
+              "Game"
+            ],
+            [
+              5,
+              "MissionMenu"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionMenu",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_menu.gdc",
+          "constant": 5,
+          "line": 243347
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/mission_menu.gdc",
+          "constant": 5,
+          "neighbor_coordinates": [
+            2,
+            3,
+            5
+          ],
+          "neighbor_values": [
+            [
+              2,
+              "Game"
+            ],
+            [
+              3,
+              "MissionMenuLayer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionLayer",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-screen scene/layer/component names in mission_outline, mission_briefing, mission_ink, mission_menu and missions scripts. These are internal node/layer labels, not mission descriptions.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/missions.gdc",
+          "constant": 42,
+          "line": 244821
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/mission/missions.gdc",
+          "constant": 42,
+          "neighbor_coordinates": [
+            39,
+            40,
+            41,
+            42,
+            44,
+            45
+          ],
+          "neighbor_values": [
+            [
+              40,
+              "campaign_continue"
+            ],
+            [
+              44,
+              "start_set"
+            ],
+            [
+              45,
+              "reinforcements"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "StripMarkers",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/airfield.gdc",
+          "constant": 73,
+          "line": 397385
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/airfield.gdc",
+          "constant": 73,
+          "neighbor_coordinates": [
+            70,
+            71,
+            73
+          ],
+          "neighbor_values": [
+            [
+              70,
+              "walk"
+            ],
+            [
+              71,
+              "sight"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AutumnCover",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/autumn_cover.gdc",
+          "constant": 24,
+          "line": 399279
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/autumn_cover.gdc",
+          "constant": 24,
+          "neighbor_coordinates": [
+            22,
+            23,
+            24,
+            25,
+            27
+          ],
+          "neighbor_values": [
+            [
+              22,
+              "arena"
+            ],
+            [
+              23,
+              "headless"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BoulderShade",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/autumn_v2_look.gdc",
+          "constant": 224,
+          "line": 399683
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/autumn_v2_look.gdc",
+          "constant": 224,
+          "neighbor_coordinates": [
+            221,
+            223,
+            224,
+            227
+          ],
+          "neighbor_values": [
+            [
+              227,
+              "autumn_relief"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CanalBed",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_canals.gdc",
+          "constant": 138,
+          "line": 401689
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/borgo_canals.gdc",
+          "constant": 138,
+          "neighbor_coordinates": [
+            138,
+            140
+          ],
+          "neighbor_values": [
+            [
+              140,
+              "canalvault"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BorgoCliffs",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_cliffs.gdc",
+          "constant": 127,
+          "line": 401797
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/borgo_cliffs.gdc",
+          "constant": 127,
+          "neighbor_coordinates": [
+            125,
+            126,
+            127,
+            130
+          ],
+          "neighbor_values": [
+            [
+              125,
+              "headless"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ItalianMountains",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_mountains.gdc",
+          "constant": 57,
+          "line": 402528
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/borgo_mountains.gdc",
+          "constant": 57,
+          "neighbor_coordinates": [
+            54,
+            55,
+            57,
+            59,
+            60
+          ],
+          "neighbor_values": [
+            [
+              54,
+              "fracture"
+            ],
+            [
+              59,
+              "crest"
+            ],
+            [
+              60,
+              "copses"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FlatShade",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_rooms.gdc",
+          "constant": 18,
+          "line": 403396
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/borgo_rooms.gdc",
+          "constant": 18,
+          "neighbor_coordinates": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "neighbor_values": [
+            [
+              19,
+              "parquet"
+            ],
+            [
+              20,
+              "terracotta"
+            ],
+            [
+              21,
+              "laminate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BorgoBridges",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene geometry/render component names associated with airfield/autumn/Borgo scene construction. Preserve names used by scene builders, including Italian proper-name component labels.",
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_terrace.gdc",
+          "constant": 36,
+          "line": 404044
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/borgo_terrace.gdc",
+          "constant": 36,
+          "neighbor_coordinates": [
+            33,
+            36
+          ],
+          "neighbor_values": [
+            [
+              33,
+              "municipio"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ApproachBody",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/bridge.gdc",
+          "constant": 177,
+          "line": 404370
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/bridge.gdc",
+          "constant": 177,
+          "neighbor_coordinates": [
+            176,
+            177,
+            178,
+            179,
+            180
+          ],
+          "neighbor_values": [
+            [
+              176,
+              "Approaches"
+            ],
+            [
+              178,
+              "rut_at"
+            ],
+            [
+              180,
+              "Lip"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BunkerWalls",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": 204,
+          "line": 406296
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": 204,
+          "neighbor_coordinates": [
+            201,
+            203,
+            204,
+            205
+          ],
+          "neighbor_values": [
+            [
+              201,
+              "Bunker_fallback"
+            ],
+            [
+              203,
+              "spawn_dust"
+            ],
+            [
+              205,
+              "BunkerRoof"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BunkerRoof",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": 205,
+          "line": 406300
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": 205,
+          "neighbor_coordinates": [
+            203,
+            204,
+            205
+          ],
+          "neighbor_values": [
+            [
+              203,
+              "spawn_dust"
+            ],
+            [
+              204,
+              "BunkerWalls"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "BunkerRubble",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": 260,
+          "line": 406432
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": 260,
+          "neighbor_coordinates": [
+            260,
+            262
+          ],
+          "neighbor_values": [
+            [
+              262,
+              "wall_rubble"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CutCaps",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/cut_clean.gdc",
+          "constant": 26,
+          "line": 409331
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/cut_clean.gdc",
+          "constant": 26,
+          "neighbor_coordinates": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "neighbor_values": [
+            [
+              25,
+              "frame_node"
+            ],
+            [
+              28,
+              "dead"
+            ],
+            [
+              29,
+              "mesh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DesertTowns",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/desert_town_dress.gdc",
+          "constant": 3,
+          "line": 410709
+        },
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "constant": 465,
+          "line": 432764
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/desert_town_dress.gdc",
+          "constant": 3,
+          "neighbor_coordinates": [
+            0,
+            3,
+            4
+          ],
+          "neighbor_values": [
+            [
+              4,
+              "stamps"
+            ]
+          ]
+        },
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "constant": 465,
+          "neighbor_coordinates": [
+            463,
+            464,
+            465,
+            466,
+            467
+          ],
+          "neighbor_values": [
+            [
+              464,
+              "desert"
+            ],
+            [
+              466,
+              "desert_tops"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DitchLines",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/ditch_line.gdc",
+          "constant": 53,
+          "line": 411139
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/ditch_line.gdc",
+          "constant": 53,
+          "neighbor_coordinates": [
+            53,
+            55,
+            56
+          ],
+          "neighbor_values": [
+            [
+              55,
+              "Ditches"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FelledSheet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/felled_pictures.gdc",
+          "constant": 156,
+          "line": 412469
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/felled_pictures.gdc",
+          "constant": 156,
+          "neighbor_coordinates": [
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159
+          ],
+          "neighbor_values": [
+            [
+              154,
+              "plate_mode"
+            ],
+            [
+              157,
+              "FelledSunSheet"
+            ],
+            [
+              158,
+              "Lens"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FelledSunSheet",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/felled_pictures.gdc",
+          "constant": 157,
+          "line": 412473
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/felled_pictures.gdc",
+          "constant": 157,
+          "neighbor_coordinates": [
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160
+          ],
+          "neighbor_values": [
+            [
+              154,
+              "plate_mode"
+            ],
+            [
+              156,
+              "FelledSheet"
+            ],
+            [
+              158,
+              "Lens"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HallRoof",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/ind_hall.gdc",
+          "constant": 71,
+          "line": 418938
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/ind_hall.gdc",
+          "constant": 71,
+          "neighbor_coordinates": [
+            68,
+            71,
+            73,
+            74
+          ],
+          "neighbor_values": [
+            [
+              68,
+              "fixed"
+            ],
+            [
+              73,
+              "sheet_red"
+            ],
+            [
+              74,
+              "sheet_pale"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "StackRubble",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/ind_yard.gdc",
+          "constant": 123,
+          "line": 419156
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/ind_yard.gdc",
+          "constant": 123,
+          "neighbor_coordinates": [
+            123,
+            124
+          ],
+          "neighbor_values": [
+            [
+              124,
+              "spawn_dust"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MallCourtKit",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/mall_court_kit.gdc",
+          "constant": 22,
+          "line": 420506
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/mall_court_kit.gdc",
+          "constant": 22,
+          "neighbor_coordinates": [
+            19,
+            20,
+            21,
+            22,
+            24,
+            25
+          ],
+          "neighbor_values": [
+            [
+              20,
+              "islands"
+            ],
+            [
+              24,
+              "fountain"
+            ],
+            [
+              25,
+              "ms_fountain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MallKit",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/mall_kit.gdc",
+          "constant": 12,
+          "line": 421706
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/mall_kit.gdc",
+          "constant": 12,
+          "neighbor_coordinates": [
+            9,
+            10,
+            11,
+            12,
+            14
+          ],
+          "neighbor_values": [
+            [
+              10,
+              "raise_hall"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MallSnowRoof",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/mall_snow_roof.gdc",
+          "constant": 5,
+          "line": 422546
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/mall_snow_roof.gdc",
+          "constant": 5,
+          "neighbor_coordinates": [
+            5,
+            6,
+            8
+          ],
+          "neighbor_values": [
+            [
+              6,
+              "mall_"
+            ],
+            [
+              8,
+              "snowfall"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ParlRubble",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/parl_build.gdc",
+          "constant": 361,
+          "line": 425648
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/parl_build.gdc",
+          "constant": 361,
+          "neighbor_coordinates": [
+            360,
+            361,
+            362,
+            363
+          ],
+          "neighbor_values": [
+            [
+              360,
+              "band"
+            ],
+            [
+              362,
+              "cut"
+            ],
+            [
+              363,
+              "part"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ParlCourt",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/parl_court.gdc",
+          "constant": 223,
+          "line": 425878
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/parl_court.gdc",
+          "constant": 223,
+          "neighbor_coordinates": [
+            221,
+            222,
+            223,
+            224,
+            225
+          ],
+          "neighbor_values": [
+            [
+              224,
+              "parl_row"
+            ],
+            [
+              225,
+              "parl_tint"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ParlCourtRubble",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/parl_court.gdc",
+          "constant": 228,
+          "line": 425890
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/parl_court.gdc",
+          "constant": 228,
+          "neighbor_coordinates": [
+            225,
+            228,
+            229
+          ],
+          "neighbor_values": [
+            [
+              225,
+              "parl_tint"
+            ],
+            [
+              229,
+              "part"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ParlBody",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/parliament.gdc",
+          "constant": 27,
+          "line": 426578
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/parliament.gdc",
+          "constant": 27,
+          "neighbor_coordinates": [
+            25,
+            27,
+            28,
+            29,
+            30
+          ],
+          "neighbor_values": [
+            [
+              25,
+              "Parliament"
+            ],
+            [
+              28,
+              "ParlRoof"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ParlRoof",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/parliament.gdc",
+          "constant": 28,
+          "line": 426582
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/parliament.gdc",
+          "constant": 28,
+          "neighbor_coordinates": [
+            25,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "neighbor_values": [
+            [
+              25,
+              "Parliament"
+            ],
+            [
+              27,
+              "ParlBody"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RoofThing",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/roof_terrace.gdc",
+          "constant": 79,
+          "line": 428209
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/roof_terrace.gdc",
+          "constant": 79,
+          "neighbor_coordinates": [
+            78,
+            79,
+            82
+          ],
+          "neighbor_values": [
+            [
+              82,
+              "roof_things_cut"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RoofThings",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/roof_terrace.gdc",
+          "constant": 84,
+          "line": 428221
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/roof_terrace.gdc",
+          "constant": 84,
+          "neighbor_coordinates": [
+            82,
+            83,
+            84,
+            85,
+            86,
+            87
+          ],
+          "neighbor_values": [
+            [
+              82,
+              "roof_things_cut"
+            ],
+            [
+              87,
+              "roof_things_"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HouseKit",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/room_house.gdc",
+          "constant": 12,
+          "line": 428897
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/room_house.gdc",
+          "constant": 12,
+          "neighbor_coordinates": [
+            11,
+            12
+          ],
+          "neighbor_values": [
+            [
+              11,
+              "is_vhouse"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "RoomWarm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact world-scene geometry and rendering names, each in its corresponding structure or scene builder, with neighboring component constants. Preserve node and category identifiers, no new translated display text.",
+      "refs": [
+        {
+          "script": "res://scripts/world/room_real.gdc",
+          "constant": 133,
+          "line": 429439
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/room_real.gdc",
+          "constant": 133,
+          "neighbor_coordinates": [
+            130,
+            131,
+            132,
+            133,
+            134,
+            135
+          ],
+          "neighbor_values": [
+            [
+              130,
+              "blocks"
+            ],
+            [
+              134,
+              "_cam_pivot"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CapShut",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "constant": 142,
+          "line": 437572
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "constant": 142,
+          "neighbor_coordinates": [
+            141,
+            142,
+            144,
+            145
+          ],
+          "neighbor_values": [
+            [
+              141,
+              "Below"
+            ],
+            [
+              144,
+              "CapOpen"
+            ],
+            [
+              145,
+              "LidHinge"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CapOpen",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "constant": 144,
+          "line": 437576
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "constant": 144,
+          "neighbor_coordinates": [
+            141,
+            142,
+            144,
+            145
+          ],
+          "neighbor_values": [
+            [
+              141,
+              "Below"
+            ],
+            [
+              142,
+              "CapShut"
+            ],
+            [
+              145,
+              "LidHinge"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "LidHinge",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "constant": 145,
+          "line": 437580
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "constant": 145,
+          "neighbor_coordinates": [
+            142,
+            144,
+            145
+          ],
+          "neighbor_values": [
+            [
+              142,
+              "CapShut"
+            ],
+            [
+              144,
+              "CapOpen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TunnelMap",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": 38,
+          "line": 437974
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": 38,
+          "neighbor_coordinates": [
+            38,
+            39,
+            40,
+            41
+          ],
+          "neighbor_values": [
+            [
+              39,
+              "TunnelCover"
+            ],
+            [
+              40,
+              "Cells"
+            ],
+            [
+              41,
+              "Lamps"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TunnelCover",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": 39,
+          "line": 437978
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": 39,
+          "neighbor_coordinates": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "neighbor_values": [
+            [
+              38,
+              "TunnelMap"
+            ],
+            [
+              40,
+              "Cells"
+            ],
+            [
+              41,
+              "Lamps"
+            ],
+            [
+              42,
+              "TunnelBody"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TunnelBody",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": 42,
+          "line": 437990
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/tunnel_net.gdc",
+          "constant": 42,
+          "neighbor_coordinates": [
+            39,
+            40,
+            41,
+            42
+          ],
+          "neighbor_values": [
+            [
+              39,
+              "TunnelCover"
+            ],
+            [
+              40,
+              "Cells"
+            ],
+            [
+              41,
+              "Lamps"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ItalianValleys",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/valley_ridges.gdc",
+          "constant": 5,
+          "line": 438286
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/valley_ridges.gdc",
+          "constant": 5,
+          "neighbor_coordinates": [
+            5,
+            6,
+            8
+          ],
+          "neighbor_values": [
+            [
+              6,
+              "pianura_seed"
+            ],
+            [
+              8,
+              "bedding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ShutLeaves",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/village_doors.gdc",
+          "constant": 40,
+          "line": 438566
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/village_doors.gdc",
+          "constant": 40,
+          "neighbor_coordinates": [
+            38,
+            40
+          ],
+          "neighbor_values": [
+            [
+              38,
+              "VillageDoors"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ChimneySmoke",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/village_dress.gdc",
+          "constant": 126,
+          "line": 438700
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/village_dress.gdc",
+          "constant": 126,
+          "neighbor_coordinates": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129
+          ],
+          "neighbor_values": [
+            [
+              123,
+              "StoneWalls"
+            ],
+            [
+              124,
+              "stone"
+            ],
+            [
+              127,
+              "smoke"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WaterBed",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 288,
+          "line": 441430
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 288,
+          "neighbor_coordinates": [
+            286,
+            287,
+            288,
+            289,
+            290,
+            291
+          ],
+          "neighbor_values": [
+            [
+              286,
+              "veh_only"
+            ],
+            [
+              289,
+              "WaterBank"
+            ],
+            [
+              290,
+              "WaterBody"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WaterBank",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 289,
+          "line": 441434
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 289,
+          "neighbor_coordinates": [
+            286,
+            287,
+            288,
+            289,
+            290,
+            291
+          ],
+          "neighbor_values": [
+            [
+              286,
+              "veh_only"
+            ],
+            [
+              288,
+              "WaterBed"
+            ],
+            [
+              290,
+              "WaterBody"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WaterBody",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 290,
+          "line": 441438
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 290,
+          "neighbor_coordinates": [
+            287,
+            288,
+            289,
+            290,
+            291,
+            293
+          ],
+          "neighbor_values": [
+            [
+              288,
+              "WaterBed"
+            ],
+            [
+              289,
+              "WaterBank"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WaterSurface",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 350,
+          "line": 441582
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 350,
+          "neighbor_coordinates": [
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353
+          ],
+          "neighbor_values": [
+            [
+              347,
+              "rough_base"
+            ],
+            [
+              348,
+              "water_half"
+            ],
+            [
+              349,
+              "water_range"
+            ],
+            [
+              351,
+              "FarSea"
+            ],
+            [
+              352,
+              "SeaFloor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FarSea",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 351,
+          "line": 441586
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 351,
+          "neighbor_coordinates": [
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354
+          ],
+          "neighbor_values": [
+            [
+              348,
+              "water_half"
+            ],
+            [
+              349,
+              "water_range"
+            ],
+            [
+              350,
+              "WaterSurface"
+            ],
+            [
+              352,
+              "SeaFloor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SeaFloor",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact scene components in tunnel entrance, map/valley, village and water rendering resources. Preserve names in source; no assertion that diagnostic view cannot display them.",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 352,
+          "line": 441590
+        }
+      ],
+      "neighbor_coordinates": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 352,
+          "neighbor_coordinates": [
+            349,
+            350,
+            351,
+            352,
+            353,
+            354
+          ],
+          "neighbor_values": [
+            [
+              349,
+              "water_range"
+            ],
+            [
+              350,
+              "WaterSurface"
+            ],
+            [
+              351,
+              "FarSea"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed_this_batch": 55,
+  "total_exact_source_form_reviewed": 366,
+  "remaining_inventory_pending_including_proposals": 3459,
+  "unresolved_excluding_four_separate_proposals": 3455,
+  "V02_frozen": true
+}
