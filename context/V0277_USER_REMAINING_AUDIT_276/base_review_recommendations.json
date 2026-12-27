@@ -6154,8 +6154,8 @@
     {
       "english": "MAGS... NEED MAGS",
       "base_vi": "Đạn... cần băng đạn.",
-      "proposed_vi": "Băng đạn... cần thêm băng đạn",
-      "reason": "speech_bubbles #173 next to ammo replenishment phrases; both occurrences specifically mean magazines.",
+      "proposed_vi": "Băng đạn... cần thêm!",
+      "reason": "speech_bubbles #173 next to ammo replenishment phrases; both occurrences specifically mean magazines. Width refinement: Object repeated in source but recoverable in immediate clause, preserve urgency and resource.",
       "script_refs": [
         {
           "script": "res://scripts/ui/speech_bubbles.gdc",
@@ -6298,8 +6298,8 @@
     {
       "english": "ONLINE",
       "base_vi": "Trực tuyến",
-      "proposed_vi": "Đang hoạt động",
-      "reason": "hover_plate #171–177 status OFFLINE, NO BASE and OFFLINE, ROAD CUT, then IN PRODUCTION. Operational status, not network connectivity.",
+      "proposed_vi": "Hoạt động",
+      "reason": "hover_plate #171–177 status OFFLINE, NO BASE and OFFLINE, ROAD CUT, then IN PRODUCTION. Operational status, not network connectivity. Width refinement: Short operational status (not network).",
       "script_refs": [
         {
           "script": "res://scripts/ui/hover_plate.gdc",
@@ -6540,8 +6540,8 @@
     {
       "english": "Reports",
       "base_vi": "Báo cáo",
-      "proposed_vi": "Gửi báo cáo lỗi",
-      "reason": "tester_menu #234 toggle; chat_box #109–110 saved locally vs sent. This setting controls sending reports rather than all report creation.",
+      "proposed_vi": "Gửi báo lỗi",
+      "reason": "tester_menu #234 toggle; chat_box #109–110 saved locally vs sent. This setting controls sending reports rather than all report creation. Width refinement: Keep explicit send toggle, shorter.",
       "script_refs": [
         {
           "script": "res://scripts/ui/tester_menu.gdc",
@@ -6578,8 +6578,8 @@
     {
       "english": "SIMULATION LAB",
       "base_vi": "Mô phỏng",
-      "proposed_vi": "PHÒNG MÔ PHỎNG",
-      "reason": "auto_battler_page #47 and sim_lab_chooser #27 title of dedicated AI simulation mode, not generic action Mô phỏng.",
+      "proposed_vi": "Phòng mô phỏng",
+      "reason": "auto_battler_page #47 and sim_lab_chooser #27 title of dedicated AI simulation mode, not generic action Mô phỏng. Width refinement: Use base-style title case to reduce glyph advance.",
       "script_refs": [
         {
           "script": "res://scripts/ui/auto_battler_page.gdc",
@@ -6676,8 +6676,8 @@
     {
       "english": "STAY WITH ME!",
       "base_vi": "Ở lại với tôi!",
-      "proposed_vi": "Cố lên, tỉnh táo nào!",
-      "reason": "speech_bubbles #139–144 casualty-reassurance cluster DON’T YOU DIE ON ME, STAY WITH ME, LOOK AT ME! STAY AWAKE! idiomatic urgent reassurance not literal stay with me.",
+      "proposed_vi": "Cố tỉnh táo!",
+      "reason": "speech_bubbles #139–144 casualty-reassurance cluster DON’T YOU DIE ON ME, STAY WITH ME, LOOK AT ME! STAY AWAKE! idiomatic urgent reassurance not literal stay with me. Width refinement: Short casualty-reassurance call without literal staying.",
       "script_refs": [
         {
           "script": "res://scripts/ui/speech_bubbles.gdc",
@@ -6818,8 +6818,8 @@
     {
       "english": "THE QUIET",
       "base_vi": "Khoảng lặng",
-      "proposed_vi": "Quãng nghỉ giữa đợt",
-      "reason": "defend_front_plate #39–40 quiet vs WAVE %d COMES, also front_defend #25, game phase. No actual ceasefire agreement implied.",
+      "proposed_vi": "Nghỉ giữa đợt",
+      "reason": "defend_front_plate #39–40 quiet vs WAVE %d COMES, also front_defend #25, game phase. No actual ceasefire agreement implied. Width refinement: Short phase label.",
       "script_refs": [
         {
           "script": "res://scripts/modes/front_defend.gdc",
@@ -6904,8 +6904,8 @@
     {
       "english": "TRAIN",
       "base_vi": "Huấn luyện",
-      "proposed_vi": "TÀU HỎA",
-      "reason": "All three exact refs campaign_base_panel #136, campaign_top_bar #135 and ui_guide_words #474–475 explicitly the next train into your railhead, with timer/ring and LINE CUT. Not infantry training.",
+      "proposed_vi": "ĐOÀN TÀU",
+      "reason": "All three exact refs campaign_base_panel #136, campaign_top_bar #135 and ui_guide_words #474–475 explicitly the next train into your railhead, with timer/ring and LINE CUT. Not infantry training. Refine to match existing marked alias {cmp_train}=TRAIN (ĐOÀN TÀU).",
       "script_refs": [
         {
           "script": "res://scripts/ui/campaign_base_panel.gdc",
@@ -7002,8 +7002,8 @@
     {
       "english": "The host's map is up.",
       "base_vi": "Bản đồ đã sẵn sàng.",
-      "proposed_vi": "Bản đồ của chủ phòng đã sẵn sàng.",
-      "reason": "lobby_page #172 host map readiness, preserves source host reference.",
+      "proposed_vi": "Bản đồ chủ phòng đã sẵn sàng.",
+      "reason": "lobby_page #172 host map readiness, preserves source host reference. Width refinement: Preserve host, shorter natural genitive.",
       "script_refs": [
         {
           "script": "res://scripts/ui/lobby_page.gdc",
@@ -7018,8 +7018,8 @@
     {
       "english": "The host's map is up. ",
       "base_vi": "Bản đồ đã sẵn sàng. ",
-      "proposed_vi": "Bản đồ của chủ phòng đã sẵn sàng. ",
-      "reason": "lobby_page #169 same exact variant with trailing space, preserve that edge space.",
+      "proposed_vi": "Bản đồ chủ phòng đã sẵn sàng. ",
+      "reason": "lobby_page #169 same exact variant with trailing space, preserve that edge space. Width refinement: Preserve host and trailing ASCII space.",
       "script_refs": [
         {
           "script": "res://scripts/ui/lobby_page.gdc",
@@ -7184,8 +7184,8 @@
     {
       "english": "filling the rivers",
       "base_vi": "Lấp đầy sông",
-      "proposed_vi": "Đang tạo mặt nước sông",
-      "reason": "load_progress #36–39 water_/filling the rivers/banks_/a_water. Procedural water generation, not filling in or burying a river.",
+      "proposed_vi": "Tạo mặt nước sông",
+      "reason": "load_progress #36–39 water_/filling the rivers/banks_/a_water. Procedural water generation, not filling in or burying a river. Width refinement: Loading context indicates ongoing progress, omit redundant Đang.",
       "script_refs": [
         {
           "script": "res://scripts/ui/load_progress.gdc",
@@ -7324,8 +7324,8 @@
     {
       "english": "the other one",
       "base_vi": "Cái kia.",
-      "proposed_vi": "chuyển sang lệnh còn lại",
-      "reason": "ui_guide_words #315–318 exactly toggles MOVE and ATTACK MOVE setting, not a vague Cái kia.",
+      "proposed_vi": "đổi lệnh",
+      "reason": "ui_guide_words #315–318 exactly toggles MOVE and ATTACK MOVE setting, not a vague Cái kia. Width refinement: Context already presents the two choices; retain switch action without unnecessary phrase.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide_words.gdc",
@@ -7729,8 +7729,9 @@
     }
   ],
   "latest_batch": {
-    "seq": 357,
-    "new": 13,
+    "seq": 360,
+    "new": 0,
+    "revised_existing": 10,
     "V02_frozen": true
   }
 }
