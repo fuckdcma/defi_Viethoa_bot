@@ -1,0 +1,378 @@
+{
+  "build": "27690032",
+  "scope": "Verified player-facing sandbox panel labels and long descriptions. No game code or gameplay mechanism changes.",
+  "new_base_proposals": [
+    {
+      "english": "A side: what it has on the ground, what is still to place, and its goal.",
+      "base_vi": "Quân đã triển khai, quân còn lại và mục tiêu của một phe.",
+      "proposed_vi": "Các đơn vị đã bố trí, các đơn vị còn chờ triển khai và mục tiêu của một phe.",
+      "reason": "ui_guide_sandbox deployment summary, separates unplaced units from survivors.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "452",
+          "type": "String",
+          "line": 344551
+        }
+      ],
+      "official_zh": "一方：已在场上的单位、尚待放置的单位，以及它的目标。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Each side, what it has on the ground, what it still has to place and its goal. Put both sides down, then START.",
+      "base_vi": "Xem quân đã triển khai, quân còn lại và mục tiêu từng phe. Bố trí cả hai bên rồi nhấn Bắt đầu.",
+      "proposed_vi": "Xem các đơn vị đã bố trí, các đơn vị còn chờ triển khai và mục tiêu của từng phe. Bố trí cả hai bên rồi nhấn BẮT ĐẦU.",
+      "reason": "ui_guide_sandbox #448–449 deployment tab; remaining means not yet placed, not combat survivors.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "449",
+          "type": "String",
+          "line": 344535
+        }
+      ],
+      "official_zh": "每一方已在场上的单位、还要放置的单位和它的目标。放置好双方后，点击【开战】。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Draws over the battle what you normally cannot see: what each man can see, where everyone is heading, who is shooting at whom, and the AI's plans.",
+      "base_vi": "Hiện tầm nhìn của từng lính, hướng di chuyển của các đơn vị, mục tiêu đang bị bắn và kế hoạch của AI trên chiến trường.",
+      "proposed_vi": "Hiển thị trên chiến trường những gì thường không thấy: từng lính nhìn được gì, mỗi đơn vị đang đi đâu, ai đang bắn vào ai và kế hoạch của AI.",
+      "reason": "ui_guide_sandbox #39–40 view overlay description. Preserve both actor and target, not only targets.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 344319
+        }
+      ],
+      "official_zh": "在战场上显示平时看不到的东西：每名士兵能看到什么、每个人要去哪里、谁在向谁射击，以及 AI 的计划。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Enemies he can see right now, and the ones he cannot see but remembers or has heard.",
+      "base_vi": "Địch đang trong tầm mắt và những kẻ đã khuất nhưng lính còn nhớ hoặc nghe thấy.",
+      "proposed_vi": "Những quân địch đang trong tầm mắt của người lính, cùng những kẻ địch khuất tầm mắt mà anh ta còn nhớ hoặc đã nghe thấy.",
+      "reason": "ui_guide_sandbox known contacts readout. Vietnamese đã khuất can imply death; source simply not currently visible.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "283",
+          "type": "String",
+          "line": 343799
+        }
+      ],
+      "official_zh": "他现在能看到的敌人，以及看不到但还记得或听到过的敌人。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Gives the men picked their full health back, takes away the limp and the wounds, and gets anyone who is down back on his feet.",
+      "base_vi": "Hồi đầy máu, chữa mọi thương tích, giúp lính đi lại bình thường và đứng dậy nếu đang gục.",
+      "proposed_vi": "Hồi đầy máu cho lính đã chọn, chữa hết thương tích, khắc phục tình trạng đi khập khiễng và giúp những ai đang gục đứng dậy.",
+      "reason": "ui_guide_sandbox healing UI, prior omits selected men; preserve scope and state.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "158",
+          "type": "String",
+          "line": 343243
+        }
+      ],
+      "official_zh": "让选定的士兵生命值回满，消除跛行和伤口，并让倒地的人重新站起来。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "How far his men are from the place he means to take. NONE KNOWN: he has not found anything to go for yet.",
+      "base_vi": "Khoảng cách từ quân ta đến mục tiêu định chiếm. Chưa rõ nghĩa là chỉ huy chưa xác định được mục tiêu.",
+      "proposed_vi": "Khoảng cách từ quân của chỉ huy ấy đến nơi đang định chiếm. CHƯA RÕ: chỉ huy chưa phát hiện mục tiêu nào.",
+      "reason": "ui_guide_sandbox general panel can inspect either side; his men is not necessarily quân ta. NONE KNOWN label matched.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "232",
+          "type": "String",
+          "line": 343575
+        }
+      ],
+      "official_zh": "他的部队离他打算夺取的地点还有多远。【尚未发现】：他还没找到可以进攻的目标。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "How long the general has been at what he is doing now, in seconds.",
+      "base_vi": "Thời gian chỉ huy đã thực hiện hành động hiện tại, tính bằng giây.",
+      "proposed_vi": "Thời gian chỉ huy đã ở giai đoạn hiện tại, tính bằng giây.",
+      "reason": "ui_guide_sandbox phase duration field IN THIS PHASE.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 343543
+        }
+      ],
+      "official_zh": "将领处于当前阶段已经多久，单位为秒。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN HAND: you took it over. A squad with no general shows its own order.",
+      "base_vi": "Đang điều khiển nghĩa là bạn đã tiếp quản. Tiểu đội không có chỉ huy AI sẽ hiện lệnh riêng.",
+      "proposed_vi": "ĐANG ĐIỀU KHIỂN: bạn đã tiếp quản. Tiểu đội không có chỉ huy sẽ hiển thị lệnh riêng của mình.",
+      "reason": "ui_guide_sandbox squad state, match IN HAND label and preserve no general (not necessarily AI).",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "250",
+          "type": "String",
+          "line": 343655
+        }
+      ],
+      "official_zh": "【由你接管】：你接管了这个小队。没有将领的小队会显示它自己的命令。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "In a multiplayer sandbox only the host has it.",
+      "base_vi": "Khi chơi Tự do nhiều người, chỉ chủ phòng có quyền này.",
+      "proposed_vi": "Trong chế độ Tự do nhiều người chơi, chỉ chủ phòng có bảng này.",
+      "reason": "ui_guide_sandbox panel access, official 面板, not abstract privilege.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 343695
+        }
+      ],
+      "official_zh": "多人沙盒中只有房主才有这个面板。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Nothing can hurt the units picked. No round, blast or fire takes anything off them.",
+      "base_vi": "Các đơn vị đã chọn miễn nhiễm với đạn, vụ nổ và lửa.",
+      "proposed_vi": "Các đơn vị đã chọn không chịu bất kỳ sát thương nào, kể cả từ đạn, vụ nổ hay lửa.",
+      "reason": "ui_guide_sandbox invincibility toggle description. Restore general immunity claim; examples not exhaustive.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 343231
+        }
+      ],
+      "official_zh": "选定的单位不会受到任何伤害。子弹、爆炸和火焰都伤不了它们。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Nothing can hurt them. No round, blast or fire takes anything off them.",
+      "base_vi": "Đơn vị miễn nhiễm với đạn, vụ nổ và lửa.",
+      "proposed_vi": "Các đơn vị này không chịu bất kỳ sát thương nào, kể cả từ đạn, vụ nổ hay lửa.",
+      "reason": "ui_guide_sandbox same exact full immunity description variant.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "362",
+          "type": "String",
+          "line": 344151
+        }
+      ],
+      "official_zh": "它们不会受到任何伤害。子弹、爆炸和火焰都伤不了它们。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "OFF: you switched his AI off on the CHEATS page. HELD: his mind is resting for now.",
+      "base_vi": "Tắt nghĩa là bạn đã tắt AI trong thẻ Trợ giúp đặc biệt. Đang giữ nghĩa là AI tạm nghỉ.",
+      "proposed_vi": "TẮT: bạn đã tắt AI của lính trong thẻ GIAN LẬN. ĐANG GIỮ: AI đang tạm nghỉ.",
+      "reason": "ui_guide_sandbox two status labels, align proposed CHEATS=GIAN LẬN while retaining current HELD shared-key label; state explanation clarifies its meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "274",
+          "type": "String",
+          "line": 343759
+        }
+      ],
+      "official_zh": "【关闭】：你在【作弊】页关掉了他的 AI。【暂停】：他的思维暂时在休息。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "OFF: you switched its AI off on the CHEATS page.",
+      "base_vi": "Tắt nghĩa là bạn đã tắt AI của xe trong thẻ Trợ giúp đặc biệt.",
+      "proposed_vi": "TẮT: bạn đã tắt AI của xe trong thẻ GIAN LẬN.",
+      "reason": "ui_guide_sandbox vehicle AI status, align CHEATS label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "314",
+          "type": "String",
+          "line": 343939
+        }
+      ],
+      "official_zh": "【关闭】：你在【作弊】页关掉了它的 AI。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Picks up every unit this side still has to place.",
+      "base_vi": "Chọn toàn bộ đơn vị phe này chưa triển khai.",
+      "proposed_vi": "Chọn để triển khai tất cả các đơn vị phe này còn chưa bố trí.",
+      "reason": "ui_guide_sandbox #376–381 placement cursor, not merely selects existing units.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "378",
+          "type": "String",
+          "line": 344219
+        }
+      ],
+      "official_zh": "拿起这一方所有尚未放置的单位。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Puts the vehicles picked right: full health, tracks and tyres mended, every crew seat filled again, any fire put out.",
+      "base_vi": "Sửa toàn bộ xe đã chọn, phục hồi xích và lốp, bổ sung đủ kíp xe và dập lửa.",
+      "proposed_vi": "Sửa hoàn toàn các xe đã chọn: khôi phục đầy độ bền, sửa xích và lốp, bổ sung đủ kíp xe và dập lửa.",
+      "reason": "ui_guide_sandbox repair game UI, restore full health clause omitted prior.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "163",
+          "type": "String",
+          "line": 343267
+        }
+      ],
+      "official_zh": "把选定的载具恢复如初：生命值回满，履带和轮胎修好，所有乘员座位重新坐满，火也被扑灭。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The figure on the card is how many are left to place. There is no limit: an empty card still puts one more down.",
+      "base_vi": "Số trên thẻ cho biết còn bao nhiêu đơn vị để đặt. Không có giới hạn, thẻ trống vẫn đặt được thêm một đơn vị.",
+      "proposed_vi": "Số trên thẻ cho biết còn bao nhiêu đơn vị chưa triển khai. Không có giới hạn: thẻ đã hết số lượng vẫn đặt được thêm một đơn vị.",
+      "reason": "ui_guide_sandbox #392 placement stock card; empty means no remaining stock rather than blank card.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "392",
+          "type": "String",
+          "line": 344283
+        }
+      ],
+      "official_zh": "卡片上的数字是还剩多少个可放置。没有上限：数字为 0 的卡片仍然可以再放下一个。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The sandbox's control room. Change how the men think and fight, switch on cheats, draw what they see, and read what the AI is planning.",
+      "base_vi": "Bảng điều khiển chế độ Tự do. Chỉnh cách lính suy nghĩ và chiến đấu, bật trợ giúp, hiện tầm nhìn và xem kế hoạch của AI.",
+      "proposed_vi": "Bảng điều khiển chế độ Tự do: chỉnh hành vi AI của lính, bật tính năng gian lận, hiện những gì lính nhìn thấy và xem kế hoạch AI.",
+      "reason": "ui_guide_sandbox description should match CHEATS=GIAN LẬN, not generic help.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 343427
+        }
+      ],
+      "official_zh": "沙盒的控制室。你可以改变士兵的思考和战斗方式、开启作弊、显示他们看到的东西，并查看 AI 的计划。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Their rank stays where you put it.",
+      "base_vi": "Lính giữ nguyên cấp bậc bạn đã đặt.",
+      "proposed_vi": "Lính giữ nguyên quân hàm bạn đã đặt.",
+      "reason": "ui_guide_sandbox military rank setter, align established rank terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "107",
+          "type": "String",
+          "line": 343019
+        }
+      ],
+      "official_zh": "他们的军衔会保持你设定的样子。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Vehicles the general moves himself as one troop, rather than handing each to a squad.",
+      "base_vi": "Những xe chỉ huy điều động chung thành một đơn vị thay vì giao riêng cho từng tiểu đội.",
+      "proposed_vi": "Xe do chỉ huy trực tiếp điều động chung thành một đơn vị, thay vì giao từng xe cho các tiểu đội.",
+      "reason": "ui_guide_sandbox description of HULLS IN ITS OWN HAND. Previous xe chỉ huy can read command vehicle; clarify actor.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "238",
+          "type": "String",
+          "line": 343599
+        }
+      ],
+      "official_zh": "将领亲自作为一支分队指挥的载具，而不是把它们分给各个小队。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Who is left in its seats. WHOLE: nobody missing.",
+      "base_vi": "Những người còn trong xe. Đủ nghĩa là không thiếu ai.",
+      "proposed_vi": "Những thành viên kíp xe còn lại. NGUYÊN VẸN: không thiếu người nào.",
+      "reason": "ui_guide_sandbox crew roster label WHOLE, preserve actual shared label and clarify crew.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "308",
+          "type": "String",
+          "line": 343911
+        }
+      ],
+      "official_zh": "座位上还剩谁。【完好】：一个都不少。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "shared_key_conflicts": [
+    {
+      "english": "HELD",
+      "current_base_vi": "Đang giữ",
+      "reason": "Shared exact key in sandbox_mind/sandbox_squads AI rest/hold state and campaign_supply_card, interrogation and trench mode different held meanings. No global overwrite; longer contextual explanation OFF/HELD now explicit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": "6",
+          "type": "String",
+          "line": 20358
+        },
+        {
+          "script": "res://scripts/modes/trench_mode.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 273660
+        },
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 287870
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 330757
+        },
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 331989
+        },
+        {
+          "script": "res://scripts/ui/sandbox_view.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 332297
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 344539
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
