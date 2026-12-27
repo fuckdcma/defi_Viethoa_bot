@@ -393,3 +393,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 196 — phân biệt preset đồ họa và nhãn đối chiếu
 - 5 khóa mới, 3 chỉnh sửa. POTATO = TỐI THIỂU; ULTRA LOW = SIÊU THẤP; EXTREME = CỰC HẠN. BATTLES ở Performance Lab = TRẬN THỬ.
+
+### Lô 197 — đối chiếu thêm nhãn nguồn
+- 31 khóa mới, gồm các từ kỹ thuật/giao diện có đối chiếu rõ và biến thể chữ thường; chưa kiểm thử ở runtime.

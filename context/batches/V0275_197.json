@@ -1,0 +1,262 @@
+{
+  "batch": 197,
+  "base": "bba3386e731688abed87c9f975f1314b2153bb2c",
+  "mode": "translation_review",
+  "new": 31,
+  "revised": 0,
+  "notes": [
+    "31 khóa nguồn-only có căn cứ lexical hoặc biến thể exact. Không coi là xác nhận callsite thực; ưu tiên từ tương đối ổn định, bảo toàn dấu và chữ hoa/thường.",
+    "Tránh gán từ đa nghĩa theo một nguồn không đủ căn cứ; các khóa còn lại giữ hàng đợi."
+  ],
+  "catalog": [],
+  "edits": [
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1197,
+      "key": "Coach",
+      "before": "",
+      "after": "Huấn luyện viên",
+      "reason": "Source: the coach has an errand for its hull (AI coach)."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2590,
+      "key": "Root",
+      "before": "",
+      "after": "Gốc",
+      "reason": "Source: 3D root, root of a scene/node."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2941,
+      "key": "Barrels",
+      "before": "",
+      "after": "Thùng phuy",
+      "reason": "Source patch note explicitly uses barrels and crates in a yard."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3456,
+      "key": "Cap",
+      "before": "",
+      "after": "Giới hạn",
+      "reason": "Source Army cap, UNIT CAP."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5093,
+      "key": "Hub",
+      "before": "",
+      "after": "Trung tâm",
+      "reason": "Source hub %s log in existing localized data."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8059,
+      "key": "SHOULDER",
+      "before": "",
+      "after": "VAI",
+      "reason": "Source SHOULDER HOLD, camera over shoulder; common body label."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8060,
+      "key": "Shoulder",
+      "before": "",
+      "after": "Vai",
+      "reason": "Same source lexical evidence as SHOULDER."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8465,
+      "key": "Tail",
+      "before": "",
+      "after": "Đuôi",
+      "reason": "Source tail first/log's tail; shared meaning."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10076,
+      "key": "Tripod",
+      "before": "",
+      "after": "Giá ba chân",
+      "reason": "Exact existing phrase 'on a tripod'; equipment label only."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3675,
+      "key": "band",
+      "before": "",
+      "after": "dải",
+      "reason": "Source no band on this map; cross with translated BAND."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3676,
+      "key": "band:",
+      "before": "",
+      "after": "dải:",
+      "reason": "Source no band on this map; preserve colon."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3787,
+      "key": "cam",
+      "before": "",
+      "after": "camera",
+      "reason": "Source follow cam; abbreviation in UI."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3841,
+      "key": "chain",
+      "before": "",
+      "after": "chuỗi",
+      "reason": "Source no chain could be staged, no second chain could be staged."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3883,
+      "key": "coach",
+      "before": "",
+      "after": "huấn luyện viên",
+      "reason": "Source coach AI; lowercase of Coach."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3885,
+      "key": "coat",
+      "before": "",
+      "after": "lớp sơn",
+      "reason": "Source design kit, coat %s; visual skin context."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3931,
+      "key": "core",
+      "before": "",
+      "after": "lõi",
+      "reason": "Source single core/every core CPU."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3965,
+      "key": "cut",
+      "before": "",
+      "after": "cắt",
+      "reason": "Case match CUT, source lexical sense."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4093,
+      "key": "effect",
+      "before": "",
+      "after": "tác dụng",
+      "reason": "Source no effect in this mode; provisional generic sense."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4509,
+      "key": "kit:",
+      "before": "",
+      "after": "trang bị:",
+      "reason": "Source HIS KIT / MEN'S KIT."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4589,
+      "key": "lip",
+      "before": "",
+      "after": "mép",
+      "reason": "Source lip of trench/wall and equivalent Lip."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4649,
+      "key": "mark:",
+      "before": "",
+      "after": "đánh dấu:",
+      "reason": "Source MARK A MOMENT, /here mark."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4940,
+      "key": "pits",
+      "before": "",
+      "after": "hố",
+      "reason": "Source wire and pits, bullet pits."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4949,
+      "key": "plate:",
+      "before": "",
+      "after": "tấm:",
+      "reason": "Source generic plate / plate layers; avoid imposing effect subtype."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4971,
+      "key": "pos",
+      "before": "",
+      "after": "vị trí",
+      "reason": "Existing source pos=%v explicitly localized vị trí=%v."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5046,
+      "key": "rate",
+      "before": "",
+      "after": "tốc độ",
+      "reason": "Source FRAME RATE, FIRE RATE; generic label."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5279,
+      "key": "side:",
+      "before": "",
+      "after": "phe:",
+      "reason": "Source HIS SIDE/YOUR SIDE, game side label."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5410,
+      "key": "still",
+      "before": "",
+      "after": "vẫn",
+      "reason": "Exact normalized 'still ' existing 'vẫn '; keep original absence of spaces."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5430,
+      "key": "stroke",
+      "before": "",
+      "after": "vạch",
+      "reason": "Source each stroke is a man and gold strokes, matches strokes."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5485,
+      "key": "tail",
+      "before": "",
+      "after": "đuôi",
+      "reason": "Consistent with Tail; source log tail and tail first."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5540,
+      "key": "ticks",
+      "before": "",
+      "after": "nhịp",
+      "reason": "Source point ticks, ticks in animation, stall between ticks."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5796,
+      "key": "zero",
+      "before": "",
+      "after": "không",
+      "reason": "Source reach zero -> về không; standalone label."
+    }
+  ]
+}
