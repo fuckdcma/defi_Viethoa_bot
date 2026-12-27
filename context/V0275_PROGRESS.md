@@ -481,3 +481,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 231: thêm 12 nhãn role/status (AMM, ATG, CRW, ENG, EVC, MED, MTR, RFL, SNP, SPT, SUP, building). Nguồn Nga public .256 làm bằng chứng bổ trợ, không chép bản dịch; đối chiếu tên vai trò trong source user.
 
 - Lô 232: thêm nades, sửa mẫu HUD đạn và trạng thái vượt giới hạn lực lượng; đủ token và ngữ cảnh nguồn game.
+
+- Lô 233: đối chiếu thêm tài nguyên Nga .256 (8.643 khóa unique). 533 key ngoài primary/POT/195 render; 174 ứng viên tương thích riêng (86 native, 88 alias), 10 dạng nguồn giữ, 349 chưa đủ căn cứ hoặc chỉ thuộc bản cũ. Không nhập chung file .275/.277, không chép bản dịch hiện có, không tính 174 câu chính mới.
