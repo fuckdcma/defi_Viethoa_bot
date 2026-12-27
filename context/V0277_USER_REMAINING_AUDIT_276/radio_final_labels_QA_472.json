@@ -1,0 +1,450 @@
+{
+  "scope": "Review remaining source-path POT radio labels as direct fictional dialogue/status or descriptor only, no added technical weapon procedure. One rank term remains ambiguous. No canonical or delivered artifact changes.",
+  "added": 13,
+  "radio_supplement_total": 487,
+  "POT_keys": 566,
+  "scratch_radio_present": 565,
+  "pending_exact": "LIEUTENANT",
+  "pending_reason": "Generic Lieutenant rank lacks precise grade (1LT vs 2LT); official LT and English rank variants conflict.",
+  "records": [
+    {
+      "lookup_key": "AVOID ENEMY MISSILES",
+      "pot_records": [
+        {
+          "line": 150,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19527,
+      "source_id": "Avoid_Enemy_Missiles",
+      "source_asset_text": "Avoid Enemy Missiles",
+      "source_moments": [
+        {
+          "asset_line": 19024,
+          "pointer": "/moments/heli_evade/3"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Direct fictional evasion label remains separate for context; not adding tactical advice.",
+      "candidate_vi": "Tránh tên lửa địch!",
+      "QA472_reason": "Exact fictional radio caution; no explanation of evasion or weapon function."
+    },
+    {
+      "lookup_key": "AVOID ENEMY ROCKETS",
+      "pot_records": [
+        {
+          "line": 155,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19528,
+      "source_id": "Avoid_Enemy_Rockets",
+      "source_asset_text": "Avoid Enemy Rockets",
+      "source_moments": [
+        {
+          "asset_line": 19025,
+          "pointer": "/moments/heli_evade/4"
+        },
+        {
+          "asset_line": 19119,
+          "pointer": "/moments/incoming/6"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Direct fictional evasion label remains separate for context; not adding tactical advice.",
+      "candidate_vi": "Tránh rốc-két địch!",
+      "QA472_reason": "Exact fictional radio caution; no explanation of evasion or weapon function."
+    },
+    {
+      "lookup_key": "EFFORT",
+      "pot_records": [
+        {
+          "line": 415,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19593,
+      "source_id": "Effort",
+      "source_asset_text": "Effort",
+      "source_moments": [
+        {
+          "asset_line": 18966,
+          "pointer": "/moments/effort/0"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "DESCRIPTOR",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Effort is a context-dependent voiced label/event, not necessarily literal effort; exact moment only.",
+      "candidate_vi": "(Gắng sức)",
+      "QA472_reason": "effort moment is a nonverbal event label, not a full spoken sentence. Treat as descriptor only."
+    },
+    {
+      "lookup_key": "EVASIVE MANEUVERS",
+      "pot_records": [
+        {
+          "line": 495,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19611,
+      "source_id": "Evasive_Maneuvers",
+      "source_asset_text": "Evasive Maneuvers",
+      "source_moments": [
+        {
+          "asset_line": 19010,
+          "pointer": "/moments/hang_on/2"
+        },
+        {
+          "asset_line": 19021,
+          "pointer": "/moments/heli_evade/0"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Ambiguous event description or spoken wording; do not add technical procedure.",
+      "candidate_vi": "Cơ động tránh né!",
+      "QA472_reason": "Exact radio label for fictional movement, no method or real-world advice."
+    },
+    {
+      "lookup_key": "GUN IS LOADED",
+      "pot_records": [
+        {
+          "line": 715,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19662,
+      "source_id": "Gun_Is_Loaded",
+      "source_asset_text": "Gun Is Loaded",
+      "source_moments": [
+        {
+          "asset_line": 18951,
+          "pointer": "/moments/crew_ready/3"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Weapon readiness status semantically clear but not needed for this caption-only pass; leave for separate review.",
+      "candidate_vi": "Đã nạp đạn!",
+      "QA472_reason": "Fictional status announcement, no technical loading instruction."
+    },
+    {
+      "lookup_key": "GUN IS LOADING",
+      "pot_records": [
+        {
+          "line": 720,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19663,
+      "source_id": "Gun_Is_Loading",
+      "source_asset_text": "Gun Is Loading",
+      "source_moments": [
+        {
+          "asset_line": 19344,
+          "pointer": "/moments/reload/3"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Weapon readiness status semantically clear but not needed for this caption-only pass; leave for separate review.",
+      "candidate_vi": "Đang nạp đạn!",
+      "QA472_reason": "Fictional ongoing status announcement."
+    },
+    {
+      "lookup_key": "LOCK AND LOAD",
+      "pot_records": [
+        {
+          "line": 1415,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19807,
+      "source_id": "Lock_And_Load",
+      "source_asset_text": "Lock And Load",
+      "source_moments": [
+        {
+          "asset_line": 18733,
+          "pointer": "/moments/ack_attack/19"
+        },
+        {
+          "asset_line": 19077,
+          "pointer": "/moments/hq_ready/2"
+        },
+        {
+          "asset_line": 19364,
+          "pointer": "/moments/ride_tell/3"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Weapon handling jargon; no technical advice or reconstructed procedure.",
+      "candidate_vi": "Chuẩn bị chiến đấu!",
+      "QA472_reason": "Idiomatic readiness call; no procedural weapon handling details."
+    },
+    {
+      "lookup_key": "LOCKED ON TARGET",
+      "pot_records": [
+        {
+          "line": 1420,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19808,
+      "source_id": "Locked_On_Target",
+      "source_asset_text": "Locked On Target",
+      "source_moments": [
+        {
+          "asset_line": 18941,
+          "pointer": "/moments/crew_fire/2"
+        },
+        {
+          "asset_line": 19192,
+          "pointer": "/moments/marksman/5"
+        },
+        {
+          "asset_line": 19370,
+          "pointer": "/moments/rocket_out/4"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Ambiguous in-game targeting status; leave separate, no guidance.",
+      "candidate_vi": "Đã khóa mục tiêu!",
+      "QA472_reason": "Exact fictional status label; no targeting procedure, guidance, or debugging."
+    },
+    {
+      "lookup_key": "MISSILES READY",
+      "pot_records": [
+        {
+          "line": 1460,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19818,
+      "source_id": "Missiles_Ready",
+      "source_asset_text": "Missiles Ready",
+      "source_moments": [
+        {
+          "asset_line": 18949,
+          "pointer": "/moments/crew_ready/1"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Weapon readiness status; leave for context review.",
+      "candidate_vi": "Tên lửa sẵn sàng!",
+      "QA472_reason": "Exact fictional readiness status, no added technical functionality."
+    },
+    {
+      "lookup_key": "ONE SHOT",
+      "pot_records": [
+        {
+          "line": 1650,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19862,
+      "source_id": "One_Shot",
+      "source_asset_text": "One Shot",
+      "source_moments": [
+        {
+          "asset_line": 19194,
+          "pointer": "/moments/marksman/7"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Context may be one shot remaining or post-shot evaluation.",
+      "candidate_vi": "Một phát!",
+      "QA472_reason": "Preserve literal short marksman utterance, do not infer ammunition remaining or result."
+    },
+    {
+      "lookup_key": "ONE SHOT ONE KILL",
+      "pot_records": [
+        {
+          "line": 1655,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19863,
+      "source_id": "One_Shot_One_Kill",
+      "source_asset_text": "One Shot One Kill",
+      "source_moments": [
+        {
+          "asset_line": 19187,
+          "pointer": "/moments/marksman/1"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Ambiguous voice slogan; leave for review.",
+      "candidate_vi": "Một phát, hạ một tên!",
+      "QA472_reason": "Direct fictional boast, no added detail."
+    },
+    {
+      "lookup_key": "ROCKETS READY",
+      "pot_records": [
+        {
+          "line": 1865,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19917,
+      "source_id": "Rockets_Ready",
+      "source_asset_text": "Rockets Ready",
+      "source_moments": [
+        {
+          "asset_line": 18948,
+          "pointer": "/moments/crew_ready/0"
+        },
+        {
+          "asset_line": 19367,
+          "pointer": "/moments/rocket_out/1"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Weapon readiness status; leave for context review.",
+      "candidate_vi": "Rốc-két sẵn sàng!",
+      "QA472_reason": "Exact fictional readiness status, no added technical functionality."
+    },
+    {
+      "lookup_key": "TARGET LOCKED",
+      "pot_records": [
+        {
+          "line": 2115,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_line": 19980,
+      "source_id": "Target_Locked",
+      "source_asset_text": "Target Locked",
+      "source_moments": [
+        {
+          "asset_line": 18727,
+          "pointer": "/moments/ack_attack/13"
+        },
+        {
+          "asset_line": 18940,
+          "pointer": "/moments/crew_fire/1"
+        }
+      ],
+      "canonical_exact": false,
+      "canonical_vi": null,
+      "scratch_vi": null,
+      "V02_vi": null,
+      "kind": "SPOKEN_CAPTION",
+      "evidence": "Exact uppercase asset text and matching POT source path.",
+      "runtime": "NOT_TESTED",
+      "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+      "reason": "Ambiguous targeting status; leave separate, no guidance.",
+      "candidate_vi": "Đã khóa mục tiêu!",
+      "QA472_reason": "Exact fictional status label; no targeting procedure, guidance, or debugging."
+    }
+  ],
+  "scratch_entries": 26182,
+  "scratch_sha256": "6320b4b8aeb7f3ed69712f54e5f747c58f7b0172cfcb08bbd8cbc1acf332d28b",
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
