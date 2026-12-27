@@ -1,0 +1,307 @@
+{
+  "build": "27690032",
+  "scope": "Verified campaign panel, settings, mode and speech meaning. Review-only, original release unchanged.",
+  "new_base_proposals": [
+    {
+      "english": "SEND NOW",
+      "base_vi": "Gửi ngay đi",
+      "proposed_vi": "Gọi đợt tiếp theo",
+      "reason": "survival_hud #52–57 wave countdown and ui_guide_words #369–370 explicitly calls next wave in early. Not sending a chat message.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/survival_hud.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 338771
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "369",
+          "type": "String",
+          "line": 348337
+        }
+      ],
+      "official_zh": "立即派出",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SIMULATION LAB",
+      "base_vi": "Mô phỏng",
+      "proposed_vi": "PHÒNG MÔ PHỎNG",
+      "reason": "auto_battler_page #47 and sim_lab_chooser #27 title of dedicated AI simulation mode, not generic action Mô phỏng.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 278783
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_chooser.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 333593
+        }
+      ],
+      "official_zh": "模拟实验室",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SKIN",
+      "base_vi": "Ngoại hình",
+      "proposed_vi": "Màu sơn xe",
+      "reason": "workshop_page #67–68 vehicle customization UI skin selector, official 涂装. Not general appearance/character skin.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/workshop_page.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 356483
+        }
+      ],
+      "official_zh": "涂装",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SOMEBODY'S DOWN!",
+      "base_vi": "Có người bị thương!",
+      "proposed_vi": "Có người gục rồi!",
+      "reason": "speech_bubbles #129–132 casualty/rescue voice. Game DOWN vs HURT distinction: prior bị thương loses downed status.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "130",
+          "type": "String",
+          "line": 335657
+        }
+      ],
+      "official_zh": "有人中弹倒下了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SPECIALIST",
+      "base_vi": "Binh sĩ chuyên môn",
+      "proposed_vi": "Chuyên biệt",
+      "reason": "campaign_staff #13–20 options BALANCED/ATTACK/HOLD/SPECIALIST followed by force MIX preferences; campaign_generals #3 exact profile option. Not a soldier class or rank.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 167149
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 287164
+        }
+      ],
+      "official_zh": "专精",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SQ",
+      "base_vi": "Tiểu đội",
+      "proposed_vi": "Số TĐ",
+      "reason": "sandbox_mind #271 table column and ui_guide_sandbox #243–244 The squad’s number. Compact abbreviation/number label rather than only Tiểu đội.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "271",
+          "type": "String",
+          "line": 331089
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 343623
+        }
+      ],
+      "official_zh": "队号",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "STAY WITH ME!",
+      "base_vi": "Ở lại với tôi!",
+      "proposed_vi": "Cố lên, tỉnh táo nào!",
+      "reason": "speech_bubbles #139–144 casualty-reassurance cluster DON’T YOU DIE ON ME, STAY WITH ME, LOOK AT ME! STAY AWAKE! idiomatic urgent reassurance not literal stay with me.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "140",
+          "type": "String",
+          "line": 335697
+        }
+      ],
+      "official_zh": "挺住！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Save every match",
+      "base_vi": "Lưu mọi trận đấu",
+      "proposed_vi": "Lưu báo cáo từng trận",
+      "reason": "tester_menu #234–236 Reports, Save every match, your name on the reports. Official 保存每局报告; distinguishes report saving from full save game.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "235",
+          "type": "String",
+          "line": 340023
+        }
+      ],
+      "official_zh": "保存每局报告",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TAKEN",
+      "base_vi": "Đã chiếm",
+      "proposed_vi": "Bị bắt",
+      "reason": "All three references refer to captured personnel: campaign_diary_panel #24–29 DEAD/WOUNDED/TAKEN/HULLS/PRISONERS, campaign_staff #129–131 TAKEN/LOST, campaign_unit_card #59 prisoners and #68 TAKEN. Prior Đã chiếm misidentifies personnel as captured ground.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 281541
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 287096
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 289116
+        }
+      ],
+      "official_zh": "夺取",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TAKING HIS AMMO",
+      "base_vi": "Đang lấy đạn của đồng đội",
+      "proposed_vi": "Đang lấy đạn của người này",
+      "reason": "speech_bubbles #185–187 TAKING HIS AMMO, HE WON’T NEED THESE, CHECKING HIS POUCHES. Source does not specify the person’s faction; omit invented đồng đội.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 335881
+        }
+      ],
+      "official_zh": "拿他的弹药",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE GENERAL",
+      "base_vi": "Chỉ huy AI",
+      "proposed_vi": "Chỉ huy",
+      "reason": "after_action #187–189 OUR GENERAL/THEIR GENERAL/THE GENERAL, ui_guide_sandbox #545–546 says the side’s commander. Not necessarily an AI label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/skirmish_sheet.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 271742
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "189",
+          "type": "String",
+          "line": 277453
+        },
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 331869
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "546",
+          "type": "String",
+          "line": 344911
+        }
+      ],
+      "official_zh": "将领",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE FRONT",
+      "base_vi": "Mặt trận",
+      "proposed_vi": "Quy mô mặt trận",
+      "reason": "campaign_page #217–218 pair with size:%d, next MEN A SIDE IN ONE BATTLE; official 战线规模. Setting title for size rather than generic map.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "217",
+          "type": "String",
+          "line": 285513
+        }
+      ],
+      "official_zh": "战线规模",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE NEXT RANK",
+      "base_vi": "Cấp bậc tiếp theo.",
+      "proposed_vi": "Quân hàm kế tiếp",
+      "reason": "ui_guide_stats #145–147 XP and promotion ladder, explicit rank. Match HIS RANK/ITS GUNNER’S RANK.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "145",
+          "type": "String",
+          "line": 346539
+        }
+      ],
+      "official_zh": "下一级军衔",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE QUIET",
+      "base_vi": "Khoảng lặng",
+      "proposed_vi": "Quãng nghỉ giữa đợt",
+      "reason": "defend_front_plate #39–40 quiet vs WAVE %d COMES, also front_defend #25, game phase. No actual ceasefire agreement implied.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/front_defend.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 262294
+        },
+        {
+          "script": "res://scripts/ui/defend_front_plate.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 298220
+        }
+      ],
+      "official_zh": "停火期",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE SAME BATTLE",
+      "base_vi": "Trận chuẩn",
+      "proposed_vi": "Cùng một trận",
+      "reason": "perf_lab_panel #127–128 THE SAME BATTLE vs THIS MATCH. Same scenario comparison, no proof of an official standardized benchmark.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "127",
+          "type": "String",
+          "line": 324457
+        }
+      ],
+      "official_zh": "同一场战斗",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
