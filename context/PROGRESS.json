@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "c5e8a9e28747828099afacb204c3da9821045e41",
-  "updated_at": "2026-12-27T07:03:00+07:00",
+  "base_commit": "8ca5496391c59329919026d03b36dd8a32d2f353",
+  "updated_at": "2026-12-27T07:33:00+07:00",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24343,
-    "changed_from_english": 24321,
+    "filled_keys": 24395,
+    "changed_from_english": 24373,
     "verbatim_nonblank": 22,
-    "blank_keys": 5679,
-    "filled_percent": 81.08,
+    "blank_keys": 5627,
+    "filled_percent": 81.26,
     "original": {
       "total": 27634,
-      "filled": 22270,
-      "blank": 5364
+      "filled": 22322,
+      "blank": 5312
     },
     "delta": {
       "total": 2388,
@@ -34,7 +34,7 @@
       "blank": 63,
       "verbatim_nonblank": 3,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "b0f839c658844861223b582b845fd740978ba3a6"
+      "output_blob": "32316c940f0f9550713999d1e233ff5cafc3b52c"
     },
     {
       "file": "v0.1.275/01_Game.json",
@@ -43,7 +43,7 @@
       "blank": 0,
       "verbatim_nonblank": 4,
       "source_blob": "bfd1bd3ab3cd7549a7772e8e4071f168fd689dd2",
-      "output_blob": "6809b4e12b0e5958eab5a635fd7012cc090a359e"
+      "output_blob": "b9db9e96793df84753e3ab236018a9fa58231e31"
     },
     {
       "file": "Translated/02_UI.json",
@@ -52,7 +52,7 @@
       "blank": 891,
       "verbatim_nonblank": 1,
       "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "e1bdf21e0364b85fa56bcc5d7b69c37256b499e9"
+      "output_blob": "c6b4ddfd56b6a280f2fb4189d5c0ddf08b3d4cc0"
     },
     {
       "file": "v0.1.275/02_UI.json",
@@ -61,7 +61,7 @@
       "blank": 0,
       "verbatim_nonblank": 1,
       "source_blob": "81ed168d72b0ed3f4916f917806070234004c955",
-      "output_blob": "3be566256e1657120c16009dc64190f97aa67dab"
+      "output_blob": "d9212bc6ea94ffa9218989047564c120ee37b230"
     },
     {
       "file": "Translated/03_Missions.json",
@@ -84,11 +84,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8525,
-      "blank": 2091,
+      "filled": 8562,
+      "blank": 2054,
       "verbatim_nonblank": 4,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "1f995627e1e562f9aac7409ccd152f0fda38aab7"
+      "output_blob": "f3ee66f9325959aae9245526f74f8ec066fc4493"
     },
     {
       "file": "v0.1.275/04_Extra.json",
@@ -102,11 +102,11 @@
     {
       "file": "Translated/05_Review.json",
       "total": 5819,
-      "filled": 3529,
-      "blank": 2290,
+      "filled": 3544,
+      "blank": 2275,
       "verbatim_nonblank": 5,
       "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "8c43acf924bf05733a92d7783878a5e9e881d067"
+      "output_blob": "961bc740389473ffbb2c99160b17e2fd13ab34df"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -133,7 +133,7 @@
       "blank": 0,
       "verbatim_nonblank": 0,
       "source_blob": "317dfa7f5b5d7276677443d6f87532f9cbe939b7",
-      "output_blob": "3a1815b635b4784d7b0ad8405635917843bcf40d"
+      "output_blob": "154dfcf6fb0ce612dcbd1836c3d0a315d3416ee5"
     },
     {
       "file": "Translated/07_Custom.json",
@@ -155,14 +155,16 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "140–148",
-    "new": 67,
-    "modified": 89,
-    "distinct_modified_keys": 84,
-    "verified_translation_commit": "c5e8a9e28747828099afacb204c3da9821045e41",
-    "run_ended_vn": "2026-12-27T07:03:00+07:00",
-    "review_scope": "67 khóa source-only (26 cũ, 41 delta), 89 lượt hiệu đính (84 khóa khác nhau) theo ngữ cảnh HUD/hunt, giới hạn lực lượng, tài nguyên/stock, ghế người chơi, patch notes và tiêu đề hướng dẫn. 21 nhóm dòng giống hệt dài đã đồng bộ; rà thêm 40 nhóm ngắn, giữ biến thể có ngữ cảnh. 653 quyết định giữ đúng dạng nguồn thêm; danh mục POT không tăng số mục, có cập nhật giá trị tương ứng.",
-    "notes": "Không coi số khóa điền là số câu hay tỷ lệ runtime. Không xác minh được model bắt buộc. Không thử .275/.277 trên máy chơi game."
+    "batches": "150–156",
+    "new": 52,
+    "modified": 78,
+    "distinct_modified_keys": 77,
+    "line_edits": 105,
+    "supplement_modified": 10,
+    "verified_translation_commit": "8ca5496391c59329919026d03b36dd8a32d2f353",
+    "run_ended_vn": "2026-12-27T07:33:00+07:00",
+    "review_scope": "Đối chiếu 119 dòng thông báo Steam .277 (111 bullet, 8 tiêu đề) exact trong 06_PatchNotes delta; toàn bộ có bản Việt, dòng riêng/bản ghép giống nhau. So POT .261/.275: 98 key cũ khác, 95 có dòng nguồn anh cung cấp và đã có Việt. 52 khóa cũ mới gồm nhãn rõ nghĩa, Review và mảnh trạng thái. 78 lượt hiệu đính (77 khóa riêng, 105 dòng), đồng nhất BUNKER/DUGOUT, sĩ khí, unit markers, tên kho vật tư. 91 quyết định giữ dạng nguồn mới. 30 template có hậu tố/60 ví dụ giả lập; thêm 24 điểm runtime checklist (91 tổng).",
+    "notes": "Không coi số khóa điền là số câu/tỷ lệ runtime. Không xác minh được GPT-6.2 Astra Max, không có full extraction .277 riêng hoặc game đang chạy."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -172,26 +174,26 @@
     "pending": 27,
     "additional_screenshot_candidates": 2,
     "not_runtime_coverage": true,
-    "context_overrides": 51,
+    "context_overrides": 52,
     "primary_exact_overlap": 10078,
     "primary_catalog_conflicts": 0,
-    "combined_unique_nonblank_dictionary_candidates": 26297
+    "combined_unique_nonblank_dictionary_candidates": 26349
   },
   "remaining": {
-    "blank_keys": 5679,
-    "with_source_form_evidence": 2816,
-    "not_decided": 2863,
+    "blank_keys": 5627,
+    "with_source_form_evidence": 2907,
+    "not_decided": 2720,
     "explicit_test_markers_in_pending": 351,
     "field_format_candidates": 59,
     "field_context_candidates": 49,
-    "note": "Các quyết định nguồn dạng nguyên văn có căn cứ từng key/ordinal, không coi khóa còn trống là đã dịch hoặc không hiển thị. 653 quyết định mới; nhãn người dùng vẫn cần đối chiếu runtime."
+    "note": "2.907 dạng nguồn có căn cứ theo key/ordinal, không coi đã dịch hay chứng minh không hiển thị; 2.720 chưa quyết định."
   },
   "qa": {
     "files": 14,
     "source_pins": 14,
     "structure_errors": 0,
     "numeric_flags_current": 116,
-    "numeric_flags_new_reviewed": 2,
+    "numeric_flags_new_reviewed": 0,
     "display_catalog_structure_errors": 0,
     "display_catalog_numeric_flags": 95,
     "keys_order_preserved": true,
@@ -212,9 +214,12 @@
     "previous_progress": "context/PROGRESS_SOURCE_ONLY_20261224.json",
     "dynamic_examples": "context/V0275_DYNAMIC_DISPLAY_EXAMPLES.json",
     "residual_context": "context/V0275_RESIDUAL_CONTEXT_REVIEW.json",
-    "field_format_review": "context/V0275_FIELD_FORMAT_REVIEW.json"
+    "field_format_review": "context/V0275_FIELD_FORMAT_REVIEW.json",
+    "official_patchnotes_277": "context/V0277_OFFICIAL_PATCHNOTES_CROSSWALK.json",
+    "old_pot_difference": "context/V0261_TO_V0275_POT_DIFFERENCE.json",
+    "plural_render_review": "context/V0275_PLURAL_RENDER_REVIEW.json"
   },
-  "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Nguồn được giữ nguyên. Các quyết định giữ dạng nguồn không tương đương dịch xong.",
+  "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Thông báo .277 khớp PatchNotes delta, không chứng minh toàn bộ extraction .277. Nguồn pin giữ nguyên.",
   "dynamic_display_examples": {
     "pattern_ids": 173,
     "samples": 229,
@@ -225,7 +230,7 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 67,
+    "pending": 91,
     "passed": 0
   }
 }

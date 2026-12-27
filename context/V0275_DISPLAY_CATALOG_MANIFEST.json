@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp của anh. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10.078 trùng chính, không khác giá trị; tổng hợp 26.297 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
+  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp của anh. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10.078 trùng chính, không khác giá trị; tổng hợp 26.349 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -7,8 +7,8 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "c5e8a9e28747828099afacb204c3da9821045e41",
-    "note": "Audit 149 trên 5 phần. 12.041 key khác nguồn, 368 giữ nguyên, 27 chờ. Các giá trị đã được đồng bộ theo QA nguồn chính và variant, nhưng không tăng số key."
+    "project_main": "8ca5496391c59329919026d03b36dd8a32d2f353",
+    "note": "Audit 157: 12.041 key khác nguồn, 368 giữ nguyên, 27 chờ. Giá trị BUNKER/DUGOUT và sĩ khí đã nhất quán; không tăng số catalog."
   },
   "coverage": {
     "radio_supplement": 479,
@@ -33,22 +33,22 @@
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 271064
+      "characters": 271107
     },
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3287,
-      "characters": 270876
+      "characters": 270881
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 270793
+      "characters": 270837
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 273428
+      "characters": 273464
     },
     {
       "path": "context/display_catalog/part_05.json",
@@ -71,7 +71,7 @@
     "numeric_note": "59 cờ nguồn chính, 19 dòng variant, 5 joined và 12 ngày tháng (cờ cũ); đã xử lý 1 SECOND SQUAD dùng HAI thay số 2. Chưa runtime.",
     "primary_overlap": 10078,
     "primary_catalog_value_conflicts": 0,
-    "combined_unique_nonblank_candidates": 26297
+    "combined_unique_nonblank_candidates": 26349
   },
   "unresolved": [
     {

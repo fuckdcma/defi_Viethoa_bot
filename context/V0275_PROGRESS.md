@@ -321,3 +321,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 155 (27/12 VN): 18 mảnh nhãn/trạng thái chung có nghĩa và giữ whitespace, 48 quyết định dạng format/prefix/đường dẫn exact. Không đổi code/flag, không thêm vào POT, chưa runtime.
 
 - Batch 156 (27/12 VN): 7 sửa nhãn Unit markers trong Review và 24 điểm checklist runtime mới theo đối chiếu .277, phân biệt các nút lưu, quyền sở hữu, hầm chiến đấu/hầm trú ẩn, suffix IES/ES. Tổng 91 mục đều PENDING.
+
+- 07:33 VN 27/12, audit 157: 24.395/30.022 khóa đã điền (81,26%), 24.373 khác nguồn, 22 giữ nguyên có giá trị; 5.627 trống, 2.907 quyết định dạng nguồn, 2.720 chưa quyết định. +52 khóa, 78 lượt hiệu đính (77 khóa riêng), 91 quyết định nguồn mới trong lô 150–156. 0 lỗi cấu trúc, 116 cờ số đã phân loại không có cờ mới, catalog 95 không thay đổi; 0 mâu thuẫn dòng exact dài hoặc khóa trùng, 23 biến thể ngắn có ngữ cảnh/kiểu chữ. Changelog .277 119/119 đã có bản Việt trong delta, 91 mục runtime chưa test.
