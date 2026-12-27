@@ -431,3 +431,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 208 — đồng bộ thuật ngữ quân sự ở nhãn game
 - 7 sửa cũ, thuật ngữ CHỐNG TĂNG/UAV FPV/GIẾNG PHÓNG, không thêm hoặc thay cơ chế gameplay.
+
+### Lô 209 — điền nhãn danh từ nguồn rõ nghĩa
+- 15 khóa mới, từ chỉ địa hình, hình học, vật thể và thành phần trung tính; chưa xác nhận hiển thị.
