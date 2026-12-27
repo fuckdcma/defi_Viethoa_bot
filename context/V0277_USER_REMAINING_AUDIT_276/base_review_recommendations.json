@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 285,
+  "proposed_count": 284,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -4240,8 +4240,8 @@
     {
       "english": " He had ",
       "base_vi": " Anh ấy có ",
-      "proposed_vi": " Trước khi tử trận, anh ấy đã có ",
-      "reason": "aar_story #321–325 generated casualty biography after was killed; Chinese 他生前. Preserve spaces and past-tense narrative subject.",
+      "proposed_vi": " Anh ấy đã có ",
+      "reason": "aar_story #321–325 generated casualty biography after was killed; Chinese 他生前. Preserve spaces and past-tense narrative subject. Width refinement: AAR context already states casualty; retain past tense without repeating death.",
       "script_refs": [
         {
           "script": "res://scripts/ui/aar_story.gdc",
@@ -4450,8 +4450,8 @@
     {
       "english": "THINKING",
       "base_vi": "Suy nghĩ",
-      "proposed_vi": "AI HOẠT ĐỘNG",
-      "reason": "sandbox_mind #315 and ui_guide_sandbox #136–140 performance count of soldiers whose AI runs at full speed; not character thinking dialogue.",
+      "proposed_vi": "AI hoạt động",
+      "reason": "sandbox_mind #315 and ui_guide_sandbox #136–140 performance count of soldiers whose AI runs at full speed; not character thinking dialogue. Width refinement: Preserve performance state, base-style title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/sandbox_mind.gdc",
@@ -4548,8 +4548,8 @@
     {
       "english": "BRIDGE TANK",
       "base_vi": "Xe bắc cầu",
-      "proposed_vi": "XE TĂNG BẮC CẦU",
-      "reason": "aar_story #21, command #84 and vehicle #14 specific equipment label, official 架桥坦克. Distinguish generic BRIDGE LAYER vehicle class.",
+      "proposed_vi": "Xe tăng bắc cầu",
+      "reason": "aar_story #21, command #84 and vehicle #14 specific equipment label, official 架桥坦克. Distinguish generic BRIDGE LAYER vehicle class. Width refinement: Preserve exact equipment type, title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/aar_story.gdc",
@@ -4580,38 +4580,10 @@
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     },
     {
-      "english": "Blood",
-      "base_vi": "Máu",
-      "proposed_vi": "Hiệu ứng máu",
-      "reason": "menu #38 and pause_menu #79 graphics toggle, official 血液效果. Not a health count.",
-      "script_refs": [
-        {
-          "script": "res://scripts/ui/menu.gdc",
-          "constant": "38",
-          "type": "String",
-          "line": 321527
-        },
-        {
-          "script": "res://scripts/ui/pause_menu.gdc",
-          "constant": "79",
-          "type": "String",
-          "line": 324209
-        },
-        {
-          "script": "res://scripts/ui/tester_menu.gdc",
-          "constant": "242",
-          "type": "String",
-          "line": 340051
-        }
-      ],
-      "official_zh": "血液效果",
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
-    },
-    {
       "english": "CANNON",
       "base_vi": "Đại bác",
-      "proposed_vi": "PHÁO TỰ ĐỘNG",
-      "reason": "hull_readout #108 and unit_stats #162 named in-game equipment class; Chinese 机炮, distinguish generic main gun/HEAVY MG labels. Terminology only.",
+      "proposed_vi": "Pháo tự động",
+      "reason": "hull_readout #108 and unit_stats #162 named in-game equipment class; Chinese 机炮, distinguish generic main gun/HEAVY MG labels. Terminology only. Width refinement: Preserve exact equipment category with base-style title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/hull_readout.gdc",
@@ -4638,8 +4610,8 @@
     {
       "english": "CEASE",
       "base_vi": "Dừng",
-      "proposed_vi": "NGỪNG BẮN",
-      "reason": "stance_menu #108 adjacent to SUPPRESS and gun stance controls, Chinese 停火. Specific named game order, not generic stop.",
+      "proposed_vi": "Ngừng bắn",
+      "reason": "stance_menu #108 adjacent to SUPPRESS and gun stance controls, Chinese 停火. Specific named game order, not generic stop. Width refinement: Match exact CEASE FIRE base name and shorter title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/stance_menu.gdc",
@@ -4676,8 +4648,8 @@
     {
       "english": "COMMS",
       "base_vi": "Liên lạc",
-      "proposed_vi": "HÀO GIAO THÔNG",
-      "reason": "trench_bar #25 adjacent FIRE/SAP/PIT, official 交通壕. Named in-game trench type, not radio communications.",
+      "proposed_vi": "Hào giao thông",
+      "reason": "trench_bar #25 adjacent FIRE/SAP/PIT, official 交通壕. Named in-game trench type, not radio communications. Width refinement: Preserve precise military term; use base-style title case to reduce width.",
       "script_refs": [
         {
           "script": "res://scripts/ui/trench_bar.gdc",
@@ -4692,8 +4664,8 @@
     {
       "english": "COMMUNICATION",
       "base_vi": "Liên lạc",
-      "proposed_vi": "HÀO GIAO THÔNG",
-      "reason": "command #1099 adjacent FIRE TRENCH, SAP, PIT; official 交通壕. Same named trench type as COMMS.",
+      "proposed_vi": "Hào giao thông",
+      "reason": "command #1099 adjacent FIRE TRENCH, SAP, PIT; official 交通壕. Same named trench type as COMMS. Width refinement: Same trench type and compact title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/command.gdc",
@@ -4708,8 +4680,8 @@
     {
       "english": "CONCRETE BUNKER",
       "base_vi": "Boong-ke bê tông",
-      "proposed_vi": "HẦM CHIẾN ĐẤU BÊ TÔNG",
-      "reason": "command #115 and wiki_words #315 concrete variant; align BUNKER as Hầm chiến đấu.",
+      "proposed_vi": "Hầm chiến đấu bê tông",
+      "reason": "command #115 and wiki_words #315 concrete variant; align BUNKER as Hầm chiến đấu. Width refinement: Preserve concrete variant term in narrower title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/command.gdc",
@@ -4730,8 +4702,8 @@
     {
       "english": "CONSTRUCTION",
       "base_vi": "Xây dựng",
-      "proposed_vi": "XE CÔNG TRÌNH",
-      "reason": "hull_readout #21 vehicle classification, Chinese 工程车辆; refers to construction vehicle, not action of building.",
+      "proposed_vi": "Xe công trình",
+      "reason": "hull_readout #21 vehicle classification, Chinese 工程车辆; refers to construction vehicle, not action of building. Width refinement: Preserve vehicle classification, title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/hull_readout.gdc",
@@ -4862,8 +4834,8 @@
     {
       "english": "DEFENCE",
       "base_vi": "Phòng thủ",
-      "proposed_vi": "CÔNG SỰ PHÒNG THỦ",
-      "reason": "ui_guide_sandbox #442 with One of the defences your side can build here; official 防御工事. Building card type, not DEFEND order.",
+      "proposed_vi": "Công sự",
+      "reason": "ui_guide_sandbox #442 with One of the defences your side can build here; official 防御工事. Building card type, not DEFEND order. Width refinement: Exact build-card category, shorter than công sự phòng thủ; context supplies defence type.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide_sandbox.gdc",
@@ -4878,8 +4850,8 @@
     {
       "english": "DAMAGE",
       "base_vi": "Thiệt hại",
-      "proposed_vi": "SÁT THƯƠNG",
-      "reason": "stats_sheet #70, ui_guide_stats #0–1 exact game health-damage statistic, Chinese 伤害.",
+      "proposed_vi": "Sát thương",
+      "reason": "stats_sheet #70, ui_guide_stats #0–1 exact game health-damage statistic, Chinese 伤害. Width refinement: Preserve game statistic meaning, title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/stats_sheet.gdc",
@@ -5468,8 +5440,8 @@
     {
       "english": "ENEMY IN",
       "base_vi": "Địch tới sau",
-      "proposed_vi": "ĐỊCH TRONG KHU VỰC",
-      "reason": "hunt_hud #61 status near YOUR SHARE and TIME, official 敌方在场 (enemy present). Prior Địch tới sau incorrectly indicates coming later.",
+      "proposed_vi": "Địch trong vòng",
+      "reason": "hunt_hud #61 status near YOUR SHARE and TIME, official 敌方在场 (enemy present). Prior Địch tới sau incorrectly indicates coming later. Width refinement: Hunt HUD ring context, clear presence label rather than arriving later.",
       "script_refs": [
         {
           "script": "res://scripts/ui/hunt_hud.gdc",
@@ -5484,8 +5456,8 @@
     {
       "english": "ENEMY IT KNOWS OF",
       "base_vi": "Địch đã biết",
-      "proposed_vi": "SỐ ĐỊCH ĐÃ GHI NHẬN",
-      "reason": "sandbox_squads #35 and ui_guide_sandbox #234–235: number of opponents its side has seen or heard. Not enemy knowledge of the player.",
+      "proposed_vi": "Địch đã ghi nhận",
+      "reason": "sandbox_squads #35 and ui_guide_sandbox #234–235: number of opponents its side has seen or heard. Not enemy knowledge of the player. Width refinement: Numeric count is separately displayed; preserve known-opponent meaning with shorter heading.",
       "script_refs": [
         {
           "script": "res://scripts/ui/sandbox_squads.gdc",
@@ -5544,8 +5516,8 @@
     {
       "english": "FIGHTING VEHICLE",
       "base_vi": "Xe chiến đấu",
-      "proposed_vi": "XE CHIẾN ĐẤU BỘ BINH",
-      "reason": "hull_readout #11 named vehicle class, official 步兵战车. Align IFV terminology, not generic fighting vehicle.",
+      "proposed_vi": "Xe chiến đấu bộ binh",
+      "reason": "hull_readout #11 named vehicle class, official 步兵战车. Align IFV terminology, not generic fighting vehicle. Width refinement: Preserve full equipment name, title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/hull_readout.gdc",
@@ -5560,8 +5532,8 @@
     {
       "english": "FIRING",
       "base_vi": "Bắn",
-      "proposed_vi": "ĐANG BẮN",
-      "reason": "Exact ongoing game unit status next to other states in command/hull_readout; Chinese 射击中. Distinguish FIRE order from current status.",
+      "proposed_vi": "Đang bắn",
+      "reason": "Exact ongoing game unit status next to other states in command/hull_readout; Chinese 射击中. Distinguish FIRE order from current status. Width refinement: Preserve ongoing state, narrower title case.",
       "script_refs": [
         {
           "script": "res://scripts/ui/command.gdc",
@@ -5600,8 +5572,8 @@
     {
       "english": "FIRST",
       "base_vi": "Đầu",
-      "proposed_vi": "ĐẦU TIÊN",
-      "reason": "stats_sheet #219 following FIRST SHOT. Natural abbreviated label, not isolated Đầu which can imply physical head.",
+      "proposed_vi": "Đầu tiên",
+      "reason": "stats_sheet #219 following FIRST SHOT. Natural abbreviated label, not isolated Đầu which can imply physical head. Width refinement: Compact title case, matches prior base UI style.",
       "script_refs": [
         {
           "script": "res://scripts/core/save_scan_gen.gdc",
@@ -5622,8 +5594,8 @@
     {
       "english": "FRAME",
       "base_vi": "Khung hình",
-      "proposed_vi": "THỜI GIAN KHUNG HÌNH",
-      "reason": "sandbox_mind #306 and ui_guide_sandbox #115–116 explicitly frame duration in milliseconds. Not frame count.",
+      "proposed_vi": "Thời gian/khung",
+      "reason": "sandbox_mind #306 and ui_guide_sandbox #115–116 explicitly frame duration in milliseconds. Not frame count. Width refinement: Frame duration heading, compact while keeping time per-frame distinction.",
       "script_refs": [
         {
           "script": "res://scripts/ui/sandbox_mind.gdc",
@@ -5698,8 +5670,8 @@
     {
       "english": "HITS",
       "base_vi": "Trúng",
-      "proposed_vi": "TỶ LỆ BẮN TRÚNG",
-      "reason": "stats_sheet #207 and ui_guide_stats #138–139 explicitly share of hits at each rank, official 命中率. Distinguish hit count and rate.",
+      "proposed_vi": "Tỷ lệ trúng",
+      "reason": "stats_sheet #207 and ui_guide_stats #138–139 explicitly share of hits at each rank, official 命中率. Distinguish hit count and rate. Width refinement: Short rate label matches exact stats-sheet context.",
       "script_refs": [
         {
           "script": "res://scripts/ui/stats_sheet.gdc",
@@ -5834,8 +5806,8 @@
     {
       "english": "IN PLACE",
       "base_vi": "Vào vị trí.",
-      "proposed_vi": "ĐÃ VÀO VỊ TRÍ",
-      "reason": "outpost_garrison #35, net_garrison #14, post_units_drop #27 status distinct from ON THE WAY. Official 已就位, not imperative.",
+      "proposed_vi": "Đã vào vị trí",
+      "reason": "outpost_garrison #35, net_garrison #14, post_units_drop #27 status distinct from ON THE WAY. Official 已就位, not imperative. Width refinement: Status rather than imperative, title case.",
       "script_refs": [
         {
           "script": "res://scripts/core/net_garrison.gdc",
@@ -5922,8 +5894,8 @@
     {
       "english": "JUMP",
       "base_vi": "Nhảy",
-      "proposed_vi": "NHẢY DÙ",
-      "reason": "hotkey_book #400 exact royale_jump cue, Out of the aircraft; royale_hud #165, official 跳伞. In-game parachute action label.",
+      "proposed_vi": "Nhảy dù",
+      "reason": "hotkey_book #400 exact royale_jump cue, Out of the aircraft; royale_hud #165, official 跳伞. In-game parachute action label. Width refinement: Context-specific parachute action remains; base-style case.",
       "script_refs": [
         {
           "script": "res://scripts/core/hotkey_book.gdc",
@@ -5976,8 +5948,8 @@
     {
       "english": "MAN IT",
       "base_vi": "Vào vị trí",
-      "proposed_vi": "CỬ LÍNH VẬN HÀNH",
-      "reason": "gun_panel #25 exact UI assignment, label indicates assigning nearest free man to operate; not generic move to place.",
+      "proposed_vi": "Cử lính vận hành",
+      "reason": "gun_panel #25 exact UI assignment, label indicates assigning nearest free man to operate; not generic move to place. Width refinement: Natural exact UI assignment, title case to reduce width.",
       "script_refs": [
         {
           "script": "res://scripts/ui/gun_panel.gdc",
@@ -6052,8 +6024,8 @@
     {
       "english": "ITS MEN",
       "base_vi": "Quân số",
-      "proposed_vi": "BINH SĨ TIỂU ĐỘI",
-      "reason": "ui_guide_words #173–174 displays the squad members with leader first; roster heading rather than generic manpower pool.",
+      "proposed_vi": "Binh sĩ",
+      "reason": "ui_guide_words #173–174 displays the squad members with leader first; roster heading rather than generic manpower pool. Width refinement: Squad roster card context supplies tiểu đội. Preserve member role, not manpower count.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide_words.gdc",
@@ -6416,8 +6388,10 @@
     }
   ],
   "latest_batch": {
-    "seq": 346,
-    "new": 15,
+    "seq": 349,
+    "new": 0,
+    "revised_existing": 22,
+    "retired_existing": 1,
     "V02_frozen": true
   }
 }
