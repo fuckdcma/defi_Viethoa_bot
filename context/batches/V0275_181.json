@@ -1,0 +1,364 @@
+{
+  "batch": 181,
+  "base": "0451fbdcd00a328c0537d873d28903f8cdc7d095",
+  "mode": "translation_review",
+  "new": 10,
+  "revised": 32,
+  "notes": "Rà 73 biến thể chuẩn hóa và 393 ứng viên từ vựng theo queue, xem refs khi đủ rõ, không tự điền những mảnh đa nghĩa; thêm 10 mục nguồn-only. Rà 20 cờ phủ định, 51 cờ lượng từ, 53 mục phòng chờ, 147 mục thiết lập, bản lưu, bản ghi và giao diện. Rà theo ngữ nghĩa, giữ nguyên mảnh đã ghép đúng. Đồng bộ catalog exact; chưa kiểm game.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 2
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 6
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 5
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 3
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6897,
+      "key": "OK  ",
+      "before": "",
+      "after": "ĐỒNG Ý  ",
+      "reason": "Biến thể khoảng trắng của OK, exact cùng chữ sau trim; giữ hai dấu cách."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4830,
+      "key": "ok",
+      "before": "",
+      "after": "đồng ý",
+      "reason": "Biến thể chữ thường của OK, nghĩa xác nhận; giữ kiểu chữ."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5519,
+      "key": "theirs",
+      "before": "",
+      "after": "của địch",
+      "reason": "Biến thể chữ thường THEIRS; đối chiếu OURS và THEIRS."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2784,
+      "key": "Arm",
+      "before": "",
+      "after": "Cánh tay",
+      "reason": "Đối chiếu left arm, right arm, lời thoại và mô tả bộ phận cơ thể."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5608,
+      "key": "Leg",
+      "before": "",
+      "after": "Chân",
+      "reason": "Biến thể Leg/leg; căn cứ đối chiếu bộ phận cơ thể."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9925,
+      "key": "Toe",
+      "before": "",
+      "after": "Ngón chân",
+      "reason": "Đối chiếu rig/hoạt ảnh toe/toes."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9926,
+      "key": "Toes",
+      "before": "",
+      "after": "Các ngón chân",
+      "reason": "Đối chiếu rig/hoạt ảnh toe/toes; dạng số nhiều."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8288,
+      "key": "Star",
+      "before": "",
+      "after": "Ngôi sao",
+      "reason": "Đối chiếu the star on the flags và sdStar5 (the flags' star)."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 634,
+      "key": " · at ",
+      "before": "",
+      "after": " · tại ",
+      "reason": "Cụm giới từ độc lập dạng hậu tố mốc, bảo toàn khoảng trắng và dấu phân cách."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1844,
+      "key": "Every cut waits while CHECK MY PC runs.",
+      "before": "Các hạng mục tạm chờ trong lúc chạy KIỂM TRA MÁY TÍNH.",
+      "after": "Mọi hạng mục cắt giảm tạm chờ trong lúc chạy KIỂM TRA MÁY TÍNH.",
+      "reason": "Giữ phạm vi every cut và thuật ngữ hiệu năng."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1883,
+      "key": "Every single-player match you play is kept here, the newest %d. Press one to watch it.",
+      "before": "Nơi lưu bản ghi các trận chơi đơn gần nhất, tối đa %d bản ghi. Nhấn vào một bản ghi để xem.",
+      "after": "Mọi trận chơi đơn đều được lưu tại đây, tối đa %d trận gần nhất. Nhấn vào một bản ghi để xem.",
+      "reason": "Khôi phục lượng từ every và giới hạn bản ghi."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3428,
+      "key": "No open games right now. Host one, or wait here: the list looks again every few seconds.",
+      "before": "Hiện không có phòng nào đang mở. Hãy tạo phòng hoặc chờ tại đây: danh sách sẽ kiểm tra lại sau vài giây.",
+      "after": "Hiện không có phòng nào đang mở. Hãy tạo phòng hoặc chờ tại đây: danh sách sẽ tự kiểm tra lại vài giây một lần.",
+      "reason": "every few seconds là định kỳ, không chỉ một lần."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3885,
+      "key": "Pauses the match. Resume, forfeit, quit to the main menu, and every setting.",
+      "before": "Tạm dừng trận đấu. Bạn có thể tiếp tục, bỏ cuộc, trở về menu chính hoặc thay đổi cài đặt.",
+      "after": "Tạm dừng trận đấu. Bạn có thể tiếp tục, bỏ cuộc, trở về menu chính hoặc thay đổi mọi cài đặt.",
+      "reason": "every setting, không bỏ lượng từ."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3958,
+      "key": "Plays the replay faster.",
+      "before": "Phát bản ghi trận đấu nhanh hơn.",
+      "after": "Tăng tốc độ phát lại.",
+      "reason": "Nút tốc độ bản phát lại, ngắn và thống nhất với PAUSE THE REPLAY."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3959,
+      "key": "Plays the replay slower.",
+      "before": "Phát bản ghi trận đấu chậm hơn.",
+      "after": "Giảm tốc độ phát lại.",
+      "reason": "Nút tốc độ bản phát lại, ngắn và thống nhất với PAUSE THE REPLAY."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5630,
+      "key": "THIS REPLAY CANNOT BE PLAYED: %s",
+      "before": "KHÔNG THỂ PHÁT LẠI BẢN GHI TRẬN ĐẤU: %s",
+      "after": "KHÔNG THỂ MỞ BẢN PHÁT LẠI NÀY: %s",
+      "reason": "Thống nhất noun REPLAY = BẢN PHÁT LẠI; tránh tên gọi bản ghi trận đấu ở lỗi UI."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 118,
+      "key": "  ·  the side that sits first has scored %.2f a match, which is why every pairing is played from both seats",
+      "before": "  ·  phe được xếp vào vị trí chơi thứ nhất đến nay đạt trung bình %.2f điểm mỗi trận, vì vậy mỗi cặp phải đấu từ cả hai phía",
+      "after": "  ·  phe được xếp vào vị trí chơi thứ nhất đến nay đạt trung bình %.2f điểm mỗi trận, vì vậy mỗi cặp phải đấu cả hai lượt đổi vị trí",
+      "reason": "Both seats = lượt đảo vị trí theo 02_UI:1425,3143."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 306,
+      "key": "%d of %d accepted. The match starts once everyone has.",
+      "before": "Đã có %d/%d người chấp nhận. Trận đấu sẽ bắt đầu khi tất cả đã chấp nhận.",
+      "after": "Đã có %d/%d người chấp nhận. Trận đấu bắt đầu khi mọi người đều chấp nhận.",
+      "reason": "Diễn đạt đủ điều kiện và tự nhiên hơn."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1409,
+      "key": "ENTER loads it over both columns, DELETE throws it away. Presets ",
+      "before": "nhấn ENTER để tải sang cả hai cột, DELETE để xóa. Các cấu hình sẵn ",
+      "after": "nhấn ENTER để tải vào cả hai cột, DELETE để xóa. Các cấu hình sẵn ",
+      "reason": "Loads it over both columns = tải phủ lên cả hai cột, không phải tải từ cột này sang cột khác."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1434,
+      "key": "every plate's profile to the clipboard",
+      "before": "hồ sơ của từng tấm vào bộ nhớ tạm",
+      "after": "sao chép hồ sơ của từng tấm vào bộ nhớ tạm",
+      "reason": "To the clipboard là thao tác sao chép, tránh câu thiếu động từ."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1535,
+      "key": "fold the plate cards away, so the settings get the whole panel",
+      "before": "thu gọn các thẻ bảng để dành toàn bộ khung cho phần cài đặt",
+      "after": "thu gọn các thẻ tấm hiệu ứng để dành toàn bộ khung cho phần cài đặt",
+      "reason": "Plate trong studio = tấm hiệu ứng, không phải bảng."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1616,
+      "key": "Give this match up and start the next.",
+      "before": "Bỏ trận này và bắt đầu trận tiếp theo.",
+      "after": "Bỏ cuộc ở trận này và bắt đầu trận tiếp theo.",
+      "reason": "Đồng bộ FORFEIT: bỏ cuộc, tránh hiểu xóa trận."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1618,
+      "key": "Give up the match on the screen and start one with this choice.",
+      "before": "Bỏ trận hiện tại và bắt đầu trận mới với lựa chọn này.",
+      "after": "Bỏ cuộc ở trận hiện tại và bắt đầu trận mới với lựa chọn này.",
+      "reason": "Give up là bỏ cuộc."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1628,
+      "key": "Goes through every graphics preset, three zooms and every switch on this PC, in two to ",
+      "before": "Chạy qua mọi cấu hình đồ họa có sẵn, ba mức thu phóng và mọi công tắc trên máy, trong hai đến ",
+      "after": "Chạy qua mọi cấu hình đồ họa có sẵn, ba mức thu phóng và mọi tùy chọn bật/tắt trên máy, trong hai đến ",
+      "reason": "Switch là lựa chọn bật/tắt chứ không phải công tắc vật lý."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2166,
+      "key": "No general to read yet: his thinking shows once a match is running.",
+      "before": "Chưa có nhận định của chỉ huy AI để xem: dữ liệu sẽ xuất hiện khi trận đấu bắt đầu.",
+      "after": "Chưa có chỉ huy AI để theo dõi: nhận định sẽ xuất hiện khi trận đấu bắt đầu.",
+      "reason": "No general to read = chưa có tướng để theo dõi, không phải chưa có nhận định."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2487,
+      "key": "R uses Steam's recorder. Switch it on once: Steam, Settings, Game Recording, Record in Background.",
+      "before": "Phím R dùng tính năng ghi hình của Steam. Bạn chỉ cần bật một lần: Steam > Settings > Game Recording > Record in Background.",
+      "after": "Phím R dùng tính năng ghi hình của Steam. Chỉ cần bật một lần: Steam > Cài đặt (Settings) > Ghi hình trò chơi (Game Recording) > Ghi nền (Record in Background).",
+      "reason": "Hướng dẫn tiếng Việt kèm tên gốc để tìm menu Steam, không khẳng định nhãn locale thực."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3339,
+      "key": "this plate's whole profile to the clipboard",
+      "before": "toàn bộ hồ sơ của tấm này vào bộ nhớ tạm",
+      "after": "sao chép toàn bộ hồ sơ của tấm này vào bộ nhớ tạm",
+      "reason": "To clipboard = sao chép."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3566,
+      "key": "what the mouse does: its name reaches its words: %s",
+      "before": "thao tác chuột: tên chạm đến phần mô tả: %s",
+      "after": "thao tác chuột: tên chồng lên phần mô tả: %s",
+      "reason": "QA giao diện: reaches its words là nhãn lấn vào phần mô tả."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5013,
+      "key": "how long he waits after losing an ambulance or a utility vehicle before he buys another",
+      "before": "Thời gian AI chờ mua xe cứu thương hoặc xe công vụ mới sau khi mất xe cũ",
+      "after": "Thời gian AI chờ mua xe cứu thương hoặc xe đa dụng mới sau khi mất xe cũ",
+      "reason": "Chuẩn hóa UTILITY VEHICLE = xe đa dụng."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6539,
+      "key": "no utility vehicle could be put down for side %d",
+      "before": "không thể triển khai xe công vụ cho phe %d",
+      "after": "không thể đặt xe đa dụng cho phe %d",
+      "reason": "Chuẩn hóa UTILITY VEHICLE; put down trong ngữ cảnh dữ liệu game là đặt xe."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9289,
+      "key": "the most ambulances, and the most utility vehicles, he buys in a match",
+      "before": "số xe cứu thương và xe công vụ tối đa AI mua trong một trận",
+      "after": "số xe cứu thương và xe đa dụng tối đa AI mua trong một trận",
+      "reason": "Chuẩn hóa UTILITY VEHICLE."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3520,
+      "key": "[utility] the utility vehicles' models made ready (%d) in %.0f ms",
+      "before": "[utility] mô hình xe công vụ đã sẵn sàng (%d) trong %.0f ms",
+      "after": "[utility] mô hình xe đa dụng đã sẵn sàng (%d) trong %.0f ms",
+      "reason": "Chuẩn hóa UTILITY VEHICLE."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3521,
+      "key": "[utility] the utility vehicles' models made ready (%d) in %.0f ms, side by side",
+      "before": "[utility] mô hình xe công vụ đã sẵn sàng (%d) trong %.0f ms, cạnh nhau",
+      "after": "[utility] mô hình xe đa dụng đã sẵn sàng (%d) trong %.0f ms, cạnh nhau",
+      "reason": "Chuẩn hóa UTILITY VEHICLE."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3871,
+      "key": "deliveries to team %d's bases typed on the joiner: %d, the host sent %d by then (%d in all)",
+      "before": "chuyến tiếp tế tới căn cứ đội %d ghi trên người tham gia: %d, chủ phòng gửi %d tới lúc đó (%d tổng)",
+      "after": "chuyến tiếp tế tới căn cứ phe %d được ghi trên máy khách: %d, máy chủ đã gửi %d tới lúc đó (tổng %d)",
+      "reason": "On the joiner là máy khách, on the host là máy chủ; typed = ghi."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1541,
+      "key": "%s: on the joiner where it stands on the host (the host's %s, the joiner's nearest %s %.2f m off)%s",
+      "before": "%s: trên người tham gia tại nơi nó đứng trên chủ phòng (chủ phòng %s, %s gần nhất của người tham gia cách %.2f m)%s",
+      "after": "%s: trên máy khách đúng vị trí trên máy chủ (%s của máy chủ, %s gần nhất của máy khách cách %.2f m)%s",
+      "reason": "Phân biệt máy khách/máy chủ, giữ tham số đúng thứ tự."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1861,
+      "key": "...and the joiner's screen reads the same verdict: over %s, winner %s, \"%s\"",
+      "before": "...và màn hình người tham gia đọc cùng kết quả: kết thúc %s, bên thắng %s, \"%s\"",
+      "after": "...và màn hình máy khách hiển thị cùng kết quả: kết thúc %s, bên thắng %s, \"%s\"",
+      "reason": "Screen reads = hiển thị, joiner là máy khách."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1862,
+      "key": "...and the joiner's screen reads the same: over %s, winner %s, \"%s\"",
+      "before": "...và màn hình người tham gia đọc giống nhau: kết thúc %s, bên thắng %s, \"%s\"",
+      "after": "...và màn hình máy khách hiển thị giống nhau: kết thúc %s, bên thắng %s, \"%s\"",
+      "reason": "Screen reads = hiển thị."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2954,
+      "key": "[replay] the host records what joiner %d gets",
+      "before": "[replay] máy chủ ghi những gì người tham gia %d nhận được",
+      "after": "[replay] máy chủ ghi những gì máy khách %d nhận được",
+      "reason": "joiner là máy khách trong nhật ký mạng."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 441,
+      "key": "BLOOM",
+      "before": "",
+      "after": "HIỆU ỨNG QUẦNG SÁNG",
+      "reason": "Đối chiếu cụm no bloom, bloom back và tùy chọn hậu kỳ đồ họa."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2191,
+      "key": "no SSAO, no bloom, no grade, a million pixels upscaled, ",
+      "before": "không SSAO, không hào quang, không chỉnh màu, một triệu điểm ảnh được nâng độ phân giải, ",
+      "after": "không SSAO, tắt quầng sáng, không chỉnh màu, một triệu điểm ảnh được nâng độ phân giải, ",
+      "reason": "Thống nhất bloom = quầng sáng."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3597,
+      "key": "window), bloom back, 4096 shadows. This is the one a ",
+      "before": "cửa sổ có kích thước nhỏ), bật lại hiệu ứng chói sáng, bóng đổ 4096. Đây là mức được thiết kế cho ",
+      "after": "cửa sổ có kích thước nhỏ), bật lại hiệu ứng quầng sáng, bóng đổ 4096. Đây là mức được thiết kế cho ",
+      "reason": "Thống nhất bloom = quầng sáng."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3082,
+      "key": "bloom/SSAO/adjustments off -- no post-copy (see Quality.direct_gl)",
+      "before": "tắt bloom/SSAO/hiệu chỉnh -- không sao chép hậu kỳ (xem Quality.direct_gl)",
+      "after": "tắt quầng sáng/SSAO/hiệu chỉnh -- không sao chép hậu kỳ (xem Quality.direct_gl)",
+      "reason": "Thống nhất bloom; tên định danh Quality.direct_gl giữ nguyên."
+    }
+  ]
+}
