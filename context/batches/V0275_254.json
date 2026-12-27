@@ -1,0 +1,24 @@
+{
+  "batch": 254,
+  "base": "cde896bb17cbb13262f95317fb3f116c486630f2",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 1,
+  "notes": "Exact air campaign context, weather variants. Generic flight status only.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4599,
+      "key": "grounded by the %s",
+      "before": "bị giữ lại bởi %s",
+      "after": "không thể cất cánh do %s",
+      "reason": "Exact POT campaign_air.gd:262; current .277 five grounded-by-weather variants clarify aircraft grounded, not generic holding."
+    }
+  ]
+}
