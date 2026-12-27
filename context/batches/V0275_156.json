@@ -1,0 +1,57 @@
+{
+  "base": "a9b3ed4d3022d6ae9c149641846839070556a0c7",
+  "changes": [
+    {
+      "ordinal": 1691,
+      "english": "[nettest] %s  UNIT MARKS: every squad's figure on the joiner's screen is the host's (%d the same%s%s)",
+      "before": "[nettest] %s  DẤU ĐƠN VỊ: hình mỗi tiểu đội trên màn hình máy khách giống máy chủ (%d giống%s%s)",
+      "after": "[nettest] %s  KÝ HIỆU ĐƠN VỊ: hình mỗi tiểu đội trên màn hình máy khách giống máy chủ (%d giống%s%s)",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    },
+    {
+      "ordinal": 1692,
+      "english": "[nettest] %s  UNIT MARKS: on the joiner's screen a mark stands on its drawn unit (%.3f px out at most over %d readings, %d of them over a pixel, a unit going up to %.2f m a tick; the worst: %s)",
+      "before": "[nettest] %s  DẤU ĐƠN VỊ: dấu trên màn hình máy khách nằm trên đơn vị được vẽ (lệch tối đa %.3f px qua %d lần đọc, %d quá một pixel, đơn vị dịch tới %.2f m mỗi nhịp; tệ nhất: %s)",
+      "after": "[nettest] %s  KÝ HIỆU ĐƠN VỊ: ký hiệu trên màn hình máy khách nằm trên đơn vị được vẽ (lệch tối đa %.3f px qua %d lần đọc, %d quá một pixel, đơn vị dịch tới %.2f m mỗi nhịp; tệ nhất: %s)",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    },
+    {
+      "ordinal": 1693,
+      "english": "[nettest] %s  UNIT MARKS: the joiner's marks and list are up (%d marks of its side, %d in its list)",
+      "before": "[nettest] %s  DẤU ĐƠN VỊ: dấu và danh sách máy khách đang hiện (%d dấu phe mình, %d trong danh sách)",
+      "after": "[nettest] %s  KÝ HIỆU ĐƠN VỊ: ký hiệu và danh sách máy khách đang hiện (%d ký hiệu phe mình, %d trong danh sách)",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    },
+    {
+      "ordinal": 2324,
+      "english": "[nettest] host: unit marks: bought for side %d on their cards: %s",
+      "before": "[nettest] host: dấu đơn vị: đã mua cho phe %d trên thẻ của chúng: %s",
+      "after": "[nettest] host: ký hiệu đơn vị: đã mua cho phe %d trên thẻ của chúng: %s",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    },
+    {
+      "ordinal": 2678,
+      "english": "[nettest] SKIP  UNIT MARKS: a mark on its drawn unit on the joiner's screen: %d readings, the units went %.3f m a tick at most: nothing to read",
+      "before": "[nettest] SKIP  DẤU ĐƠN VỊ: dấu trên đơn vị được vẽ ở màn hình máy khách: %d lần đọc, đơn vị di chuyển tối đa %.3f m mỗi nhịp: không có gì để đọc",
+      "after": "[nettest] SKIP  KÝ HIỆU ĐƠN VỊ: ký hiệu trên đơn vị được vẽ ở màn hình máy khách: %d lần đọc, đơn vị di chuyển tối đa %.3f m mỗi nhịp: không có gì để đọc",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    },
+    {
+      "ordinal": 2679,
+      "english": "[nettest] SKIP  UNIT MARKS: off (--oldunitmarks)",
+      "before": "[nettest] SKIP  DẤU ĐƠN VỊ: tắt (--oldunitmarks)",
+      "after": "[nettest] SKIP  KÝ HIỆU ĐƠN VỊ: tắt (--oldunitmarks)",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    },
+    {
+      "ordinal": 2681,
+      "english": "[nettest] SKIP  UNIT UI: the joiner started with its UNIT UI or UNIT MARKERS off (its display.cfg): nothing to hide",
+      "before": "[nettest] SKIP  GIAO DIỆN ĐƠN VỊ: máy khách khởi đầu với GIAO DIỆN ĐƠN VỊ hoặc DẤU ĐƠN VỊ tắt (display.cfg): không có gì để ẩn",
+      "after": "[nettest] SKIP  GIAO DIỆN ĐƠN VỊ: máy khách khởi đầu với GIAO DIỆN ĐƠN VỊ hoặc KÝ HIỆU ĐƠN VỊ tắt (display.cfg): không có gì để ẩn",
+      "reason": "Nhất quán Unit markers = KÝ HIỆU ĐƠN VỊ (01_Game 5874/5875) và mô tả .277 chính thức về phím F4; không đổi cơ chế."
+    }
+  ],
+  "revision_count": 7,
+  "runtime_checklist_new": 24,
+  "note": "Nhóm nhãn có nguồn exact, kiểm thực tế khi có game/loader; không thực hiện gửi báo cáo hoặc thay đổi game."
+}

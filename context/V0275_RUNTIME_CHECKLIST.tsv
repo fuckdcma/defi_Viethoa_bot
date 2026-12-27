@@ -66,3 +66,27 @@ THE BASE COMES THROUGH	TỔ HỎA LỰC TIẾN THEO	Translated/04_Extra.json:862
 ANOTHER BUILD	KHÁC PHIÊN BẢN	Translated/04_Extra.json:2745	scripts/core/build_order.gd:124 | scripts/core/replay_play.gd:179	Kiểm lỗi không tương thích phiên bản, không hiểu là công trình khác.	PENDING
 %s WAS PUT DOWN BY %s	%s BỊ %s HẠ GỤC	Translated/04_Extra.json:1359	scripts/modes/royale.gd:1375	Kiểm thông báo hạ gục và giữ đúng thứ tự tên nạn nhân/đối phương.	PENDING
 THE GUNNER AND HIS NO. 2	XẠ THỦ VÀ PHỤ XẠ THỦ SỐ 2	Translated/04_Extra.json:8942	scripts/modes/hunt_shop.gd:32	Kiểm thẻ tổ hỏa lực, số 2 là phụ xạ thủ.	PENDING
+TUNNEL BARRACKS	DOANH TRẠI TRONG HẦM	Translated/01_Game.json:5792	scripts/ui/command.gd:216	Steam .277 dòng 10, cùng nhãn doanh trại trong hầm; kiểm thẻ chọn nơi huấn luyện.	PENDING
+YOUR PARTNER'S BASE	CĂN CỨ CỦA ĐỒNG ĐỘI	v0.1.275/01_Game.json:184	Nguồn delta/cũ do anh cung cấp; đối chiếu thông báo Steam .277 khi liên quan; không có POT exact.	Steam .277 dòng 11: kiểm nhãn chủ sở hữu căn cứ khi rê chuột; chưa có exact POT .275.	PENDING
+YOUR PARTNER'S BUILDING	CÔNG TRÌNH CỦA ĐỒNG ĐỘI	v0.1.275/01_Game.json:185	Nguồn delta/cũ do anh cung cấp; đối chiếu thông báo Steam .277 khi liên quan; không có POT exact.	Steam .277 dòng 11: kiểm nhãn chủ sở hữu công trình khi rê chuột.	PENDING
+YOUR PARTNER'S OUTPOST	TIỀN ĐỒN CỦA ĐỒNG ĐỘI	v0.1.275/01_Game.json:186	Nguồn delta/cũ do anh cung cấp; đối chiếu thông báo Steam .277 khi liên quan; không có POT exact.	Steam .277 dòng 11 và nguồn delta: nhãn tiền đồn của đồng đội.	PENDING
+ZOOM IN	PHÓNG TO	v0.1.275/01_Game.json:188	Nguồn delta/cũ do anh cung cấp; đối chiếu thông báo Steam .277 khi liên quan; không có POT exact.	Steam .277 dòng 9: kiểm nhãn PHÓNG TO ở phím tắt, không suy định dạng importer.	PENDING
+ZOOM OUT	THU NHỎ	v0.1.275/01_Game.json:190	Nguồn delta/cũ do anh cung cấp; đối chiếu thông báo Steam .277 khi liên quan; không có POT exact.	Steam .277 dòng 9: kiểm nhãn THU NHỎ ở phím tắt.	PENDING
+SAVE GAME	LƯU TRẬN	Translated/02_UI.json:2624	scripts/ui/pause_menu.gd:298 scripts/ui/saved_games_page.gd:144	Steam .277 mục Saves: kiểm nút lưu trận trong menu tạm dừng.	PENDING
+LOAD GAME	TẢI BẢN LƯU	Translated/02_UI.json:1961	scripts/ui/pause_menu.gd:300	Steam .277 mục Saves: kiểm nút tải bản lưu.	PENDING
+SAVED GAMES	BẢN LƯU	Translated/02_UI.json:2	scripts/ui/tester_menu.gd:1133	Steam .277 mục Saves: kiểm trang danh sách bản lưu.	PENDING
+SAVING ... %d S · %s	ĐANG LƯU ... %d GIÂY · %s	v0.1.275/02_UI.json:39	scripts/ui/saved_games_page.gd:498	Kiểm nhãn tiến trình lưu sau khi định dạng thời gian và tham số trạng thái, không ép giả lập game.	PENDING
+SAVED	ĐÃ LƯU	v0.1.275/04_Extra.json:1095	scripts/core/solo_split.gd:2045	Kiểm trạng thái lưu xong nếu game hiển thị; không đánh dấu PASS khi chưa thấy.	PENDING
+SAVING	ĐANG LƯU	v0.1.275/04_Extra.json:1096	Nguồn delta/cũ do anh cung cấp; đối chiếu thông báo Steam .277 khi liên quan; không có POT exact.	Kiểm trạng thái đang lưu; source-only, chưa có POT exact.	PENDING
+REPORT A PROBLEM	BÁO CÁO VẤN ĐỀ	Translated/01_Game.json:4217	scripts/ui/match_end.gd:211 scripts/ui/match_end.gd:297 | scripts/ui/match_end.gd:814 scripts/ui/pause_menu.gd:347 | scripts/ui/pause_menu.gd:503	Steam .277 dòng 12–13: kiểm cửa sổ báo cáo lỗi; không gửi báo cáo thật.	PENDING
+REPORT SAVED	ĐÃ LƯU BÁO CÁO	Translated/01_Game.json:4218	scripts/ui/match_end.gd:334 scripts/ui/pause_menu.gd:618	Kiểm nhãn đã lưu báo cáo nội bộ; không suy đã gửi RBGames.	PENDING
+Unit markers	Ký hiệu đơn vị	Translated/01_Game.json:5874	scripts/ui/menu.gd:52 scripts/ui/pause_menu.gd:443 | scripts/ui/tester_menu.gd:1340	Steam .277 dòng 121: kiểm nhãn tùy chọn ký hiệu đơn vị, khi được người dùng cho phép xem game.	PENDING
+UNIT MARKERS:  	KÝ HIỆU ĐƠN VỊ:  	Translated/01_Game.json:5875	scripts/ui/command.gd:19678 scripts/ui/command.gd:5764	Steam .277 dòng 121: kiểm nhãn trạng thái F4, giữ cả khoảng trắng.	PENDING
+CARRY ON	TIẾP TỤC	Translated/01_Game.json:1257	scripts/ui/campaign_page.gd:1330	Steam .277 dòng 18: kiểm nút tiếp tục trong Chiến tuyến.	PENDING
+FLOORS	TẦNG	Translated/01_Game.json:2043	scripts/ui/ui_guide_words.gd:221 scripts/ui/ui_guide_words.gd:225 | scripts/ui/ui_guide_words.gd:229 scripts/ui/ui_guide_words.gd:235	Steam .277 dòng 118–119: kiểm nhãn tầng của công trình, khác sàn vật liệu.	PENDING
+BUNKER	HẦM CHIẾN ĐẤU	Translated/01_Game.json:1196	scripts/ui/command.gd:243 scripts/ui/ui_guide_words.gd:401 | scripts/ui/wiki/wiki_words.gd:174 scripts/ui/wiki/wiki_words.gd:76	Kiểm thẻ HẦM CHIẾN ĐẤU và chương Cẩm nang, không kiểm cơ chế vũ khí.	PENDING
+DUGOUT	HẦM TRÚ ẨN	Translated/01_Game.json:1717	scripts/ui/command.gd:19918 scripts/ui/trench_bar.gd:42	Kiểm loại HẦM TRÚ ẨN và phân biệt HẦM CHIẾN ĐẤU.	PENDING
+CONCRETE BUNKER	HẦM CHIẾN ĐẤU BÊ TÔNG	Translated/01_Game.json:1424	scripts/ui/command.gd:301 | scripts/ui/wiki/wiki_words.gd:175 scripts/ui/wiki/wiki_words.gd:76	Kiểm HẦM CHIẾN ĐẤU BÊ TÔNG, đồng nhất trang Cẩm nang.	PENDING
+A MINUTE, %d LORR%s	MỖI PHÚT, %d XE TẢI%s	Translated/01_Game.json:556	scripts/ui/fob_menu.gd:443	Kiểm nhãn xe tải sau khi ghép LORR%s; IES cùng callsite. Xem V0275_PLURAL_RENDER_REVIEW.json.	PENDING
+%d MATCH%s SINCE THE GAME OPENED	%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI	Translated/02_UI.json:289	scripts/ui/skirmish_lab_page.gd:423	Kiểm sau ghép MATCH%s; ES cùng callsite. Không xóa placeholder ở file chính.	PENDING
+SAVES	TIẾT KIỆM	Translated/01_Game.json:4376	scripts/ui/perf_zoom_page.gd:94	SAVES ở perf_zoom_page là TIẾT KIỆM hiệu năng, khác bản lưu trận.	PENDING
