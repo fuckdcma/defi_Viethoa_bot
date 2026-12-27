@@ -1,0 +1,140 @@
+{
+  "scope": "Build 27690032 QA scope ledger. Canonical key coverage, frozen V02 artifact, and experimental scratch entries are different measures. Source-path POT extraction corroborates candidate keys but actual game display remains untested.",
+  "canonical": {
+    "total": 29909,
+    "populated": 24772,
+    "source_different": 24732,
+    "same_as_source": 40,
+    "blank": 5137,
+    "pending_context": 678,
+    "blank_statuses": {
+      "KEEP_FORMAT_UNIT_HOTKEY": 529,
+      "BLOCKED_LOADER_PERCENT": 23,
+      "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1885,
+      "KEEP_STRUCTURED_TEMPLATE_REVIEW": 561,
+      "PENDING_CONTEXT_REVIEW": 678,
+      "KEEP_NAME_DESIGNATION": 935,
+      "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
+      "KEEP_TEST_DIAGNOSTIC": 525
+    }
+  },
+  "official": {
+    "total": 6853,
+    "populated": 6815,
+    "source_different": 6800,
+    "source_form_populated": 15,
+    "source_form_blank": 33,
+    "old_loader_blocked": 5
+  },
+  "frozen_V02": {
+    "entries": 25602,
+    "file_sha256": "234d7e7e9cb3d685d66678856404ac48f71a4fd08bce5e209ab3f43fad56f840"
+  },
+  "scratch": {
+    "entries": 27004,
+    "actual_loader_accepted": 27004,
+    "loader_errors": 0,
+    "new_since_QA449": 1317,
+    "new_since_V02": 1402,
+    "canonical_populated_entries": 24772,
+    "other_preexisting_scratch_entries": 915,
+    "radio_supplement": 488,
+    "campaign_supplement": 8,
+    "fixture_sha256": "7effdd7c2df001bfc9ad11016bfd491b206c92e41a3c9320aa2eca685a518a8d",
+    "prior_fixture_values_unchanged": 26186,
+    "UI_case_supplement": 29,
+    "new_this_run": 792,
+    "canonical_revisions_this_run": 26,
+    "new_alias_groups": {
+      "UI_join": 92,
+      "UI_forms": 20,
+      "patch_note": 617,
+      "tutorial": 10,
+      "residual": 19,
+      "dynamic": 34
+    }
+  },
+  "radio_POT": {
+    "exact_source_path_keys": 566,
+    "frozen_V02_present": 78,
+    "scratch_present": 566,
+    "pending": 0,
+    "resolved_last_rank": "LIEUTENANT → Trung úy.",
+    "descriptors_in_supplement": 25,
+    "spoken_in_supplement": 463,
+    "relative_width_warnings_150pct": 29
+  },
+  "campaign_POT_gap": {
+    "new_supplement": 8,
+    "proper_names_retained": 3,
+    "relative_width_warnings_150pct": 3
+  },
+  "shout_asset": {
+    "exact_asset_captions": 180,
+    "scratch_uppercase_keys_present": 122,
+    "uppercase_missing_reference_only": 58,
+    "new_reference_translations": 27,
+    "heard_metadata_count": 1291,
+    "heard_empty": 177,
+    "possible_credit_ASR_artifacts": 22,
+    "audio_listened": false
+  },
+  "tutorial": {
+    "clips": 10,
+    "reference_transcripts": 10,
+    "words": 484,
+    "numeric_timings_available": false,
+    "pending_word_collisions": 22,
+    "whole_clip_POT_aliases_in_scratch": 10
+  },
+  "existing_text_QA_this_run": {
+    "canonical_revisions": 26,
+    "base_proposals_new": 0,
+    "active_base_proposals": 598,
+    "menu_join_polished": 9,
+    "shared_key_collision_catalog": 39
+  },
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "release_changes": false,
+  "UI_case_POT": {
+    "checked": 163,
+    "same_script_case_aliases": 29,
+    "relative_width_warnings_150pct": 5,
+    "remaining_P1": 22,
+    "exact_current_context_review": 13,
+    "normalized_nonmatching_or_unfilled": 4,
+    "no_exact_or_normalized_current_UI": 117,
+    "remaining_P1_dispositions": {
+      "version_HQ_vs_railhead": 7,
+      "proper_name": 1,
+      "exact_source_form_or_context": 12,
+      "no_current_source_proof": 2
+    }
+  },
+  "POT_exact_coverage": {
+    "total": 12581,
+    "frozen_V02": 10888,
+    "previous_scratch": 11438,
+    "scratch": 12230,
+    "remaining": 351,
+    "remaining_status": {
+      "CANONICAL_REMAINING_KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 25,
+      "CANONICAL_REMAINING_KEEP_NAME_DESIGNATION": 110,
+      "NONCANONICAL_EXACT_CONTEXT_DEFERRED": 29,
+      "VERSION_VARIANT_HQ_VS_RAILHEAD": 23,
+      "LEGACY_MARK_BLOCKED_ALIAS": 4,
+      "CANONICAL_REMAINING_KEEP_FORMAT_UNIT_HOTKEY": 148,
+      "DEFINITION_MARKER_VARIANT": 1,
+      "SOURCE_PROPER_NAME": 3,
+      "CANONICAL_REMAINING_PENDING_CONTEXT_REVIEW": 1,
+      "NO_CURRENT_SOURCE_DISPLAY_PROOF": 2,
+      "CANONICAL_REMAINING_KEEP_STRUCTURED_TEMPLATE_REVIEW": 2,
+      "CANONICAL_REMAINING_KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
+      "VERSION_VARIANT_CURRENT_TESTER_WORDING": 1,
+      "DYNAMIC_DIRECTION_CONTEXT_PENDING": 1
+    },
+    "source_presence_not_runtime_proof": true
+  },
+  "new_alias_numeric_equivalences": 17
+}
