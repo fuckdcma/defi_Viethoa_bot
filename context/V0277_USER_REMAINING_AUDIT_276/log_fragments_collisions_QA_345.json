@@ -1,0 +1,201 @@
+{
+  "build": "27690032",
+  "new_fills": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1709,
+      "english": ", on ",
+      "old_vi": "",
+      "new_vi": ", trên ",
+      "reason": "Exact benchmark status suffix #42 adjacent to THE BENCHMARK %s … and the battle in own process #41–43; same context as already translated on #29. Preserve comma and spaces.",
+      "script_refs": [
+        [
+          "res://scripts/modes/benchmark.gdc",
+          "42",
+          "String",
+          248263
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6717,
+      "english": "on ",
+      "old_vi": "",
+      "new_vi": "trên ",
+      "reason": "Exact action/location prefix adjacent to command, map and ground %.1f,%.1f at #177–181; preposition for game input trace, preserve trailing space.",
+      "script_refs": [
+        [
+          "res://scripts/core/play_log.gdc",
+          "180",
+          "String",
+          100842
+        ]
+      ]
+    }
+  ],
+  "unresolved_ui_composition_collisions": [
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4243,
+      "english": "get",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "hotkeys_page #210–212 assembles %s %s %s. with get/gets for shortcut reassignment, UI-context candidate nhận. Other observed get occurrences are engine/property access in dev_panel, explosion_panel and ui_panel; timed tutorial clip 3 has get two things. Flat global substitution cannot be proven safe; keep pending.",
+      "source_refs": [
+        [
+          "res://scripts/ui/dev_panel.gdc",
+          "147",
+          "String",
+          299030
+        ],
+        [
+          "res://scripts/ui/explosion_panel.gdc",
+          "97",
+          "String",
+          303700
+        ],
+        [
+          "res://scripts/ui/hotkeys_page.gdc",
+          "211",
+          "String",
+          310031
+        ],
+        [
+          "res://scripts/ui/ui_panel.gdc",
+          "126",
+          "String",
+          350715
+        ]
+      ],
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/3/words/5/w",
+          24762
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4244,
+      "english": "gets",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "hotkeys_page #212 exact UI grammar counterpart get. Tutorial clip index 6 has gets you, and clip index 9 has gets captured (different Vietnamese grammar). Candidate nhận in hotkey context only; timed caption chunks require actual render scope.",
+      "source_refs": [
+        [
+          "res://scripts/ui/hotkeys_page.gdc",
+          "212",
+          "String",
+          310035
+        ]
+      ],
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/6/words/20/w",
+          24909
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/9/words/12/w",
+          25067
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2115,
+      "english": "THE ",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "Exact article prefix in three_sides #30, general_league_board/general_match_pick, AI general selection and mall_arcade. Vietnamese typically omits article; empty translations are loader-rejected, and a forced noun/article would corrupt names. Need exact complete composition or context key.",
+      "source_refs": [
+        [
+          "res://scripts/logistics/ai_general_pick.gdc",
+          "15",
+          "String",
+          162345
+        ],
+        [
+          "res://scripts/logistics/rts_seat.gdc",
+          "19",
+          "String",
+          233537
+        ],
+        [
+          "res://scripts/modes/three_sides.gdc",
+          "30",
+          "String",
+          273472
+        ],
+        [
+          "res://scripts/ui/general_league_board.gdc",
+          "166",
+          "String",
+          306785
+        ],
+        [
+          "res://scripts/ui/general_match_pick.gdc",
+          "5",
+          "String",
+          307577
+        ],
+        [
+          "res://scripts/world/mall_arcade.gdc",
+          "101",
+          "String",
+          419908
+        ]
+      ],
+      "asset_refs": []
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5170,
+      "english": "ITS",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "three_sides #34 possessive fragment grouped YOUR/THEIR/ITS and other dynamic grammar. Vietnamese often moves possessor after noun. Need actual complete rendered phrase; not enough compiled constants to infer order.",
+      "source_refs": [
+        [
+          "res://scripts/modes/three_sides.gdc",
+          "34",
+          "String",
+          273488
+        ]
+      ],
+      "asset_refs": []
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4557,
+      "english": "has ",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "three_sides #38 with have #39 and MILITIA. Could be possessive có or auxiliary before event state, not safely resolved without rendered composition.",
+      "source_refs": [
+        [
+          "res://scripts/modes/three_sides.gdc",
+          "38",
+          "String",
+          273504
+        ]
+      ],
+      "asset_refs": []
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4572,
+      "english": "have ",
+      "status": "PENDING_CONTEXT_REVIEW",
+      "reason": "three_sides #39 paired has #38. Vietnamese does not distinguish singular/plural auxiliary, but meaning and suffix order not established; do not fill guessed có/đã.",
+      "source_refs": [
+        [
+          "res://scripts/modes/three_sides.gdc",
+          "39",
+          "String",
+          273508
+        ]
+      ],
+      "asset_refs": []
+    }
+  ],
+  "note": "Preserve actual source keys; no invented render behavior. Conditional context-specific candidates only, not countable translations. Original game code, assets, loader and V02 untouched."
+}
