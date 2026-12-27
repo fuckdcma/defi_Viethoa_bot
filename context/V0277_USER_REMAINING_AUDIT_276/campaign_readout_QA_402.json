@@ -1,0 +1,106 @@
+{
+  "build": "27690032",
+  "scope": "Campaign UI exact source-context corrections, not game logic.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2262,
+      "english": "WE HOLD %s",
+      "old_vi": "TA KIỂM SOÁT %s",
+      "new_vi": "TA ĐANG GIAM GIỮ %s",
+      "reason": "Prisoners section and official Chinese specify prisoners held, not territory controlled.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 288430
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 257,
+      "english": "%d TAKEN",
+      "old_vi": "%d ĐÃ CHIẾM",
+      "new_vi": "%d BỊ BẮT",
+      "reason": "Casualty and prisoner unit card; taken is a person captured, not territory. Exact second reference campaign_map_morale.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_morale.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 283793
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 289144
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 898,
+      "english": "Counters",
+      "old_vi": "Đối sách",
+      "new_vi": "Ký hiệu đơn vị",
+      "reason": "Map counter layer; unit labels, colored marks, counters represent units rather than countermeasures.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 280779
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2572,
+      "english": "Words",
+      "old_vi": "Lời thoại",
+      "new_vi": "Nội dung",
+      "reason": "Free-form feedback text; match_end also beside report result, not dialogue.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 284927
+        },
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "157",
+          "type": "String",
+          "line": 319683
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5304,
+      "english": "stances",
+      "old_vi": "tư thế",
+      "new_vi": "phương châm",
+      "reason": "Staff stance record, labels BALANCED, ATTACK, HOLD; not physical posture.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 166593
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 286980
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
