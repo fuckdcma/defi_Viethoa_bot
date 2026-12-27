@@ -1,0 +1,143 @@
+{
+  "status": "PROPOSED_FIX_STANDALONE_GODOT_TEST_PASS_NOT_IN_GAME",
+  "build": "27690032",
+  "frozen_V01": "26de49002a978d3cface0d0e6b00fb4f79cbc106",
+  "canonical_source_main": "1daef1c80198164238333879ca2d27f13357a7af",
+  "native_definition_evidence": {
+    "script": "res://scripts/ui/language.gdc",
+    "constants": {
+      "47": "{%s}=%s",
+      "63": "}="
+    },
+    "extract_range": [
+      314185,
+      314477
+    ],
+    "reference_zh_rhs_only_count": 100,
+    "leak_observed": "{net}=CÁC TIỂU ĐỘI"
+  },
+  "proposal": "Separate copy based on user-provided hotfix, add exact definition-pattern validation of RHS markers only; reject old prefix-bearing values; retain ordinary exact MARK equality. Original loader unchanged.",
+  "actual_engine_check_only_pass": true,
+  "regex_fixture": {
+    "counts": {
+      "canonical_hot_invalid": 0,
+      "canonical_old_invalid": 0,
+      "canonical_proposed_hot_invalid": 96,
+      "definition_RHS_hot_invalid": 100,
+      "definition_RHS_old_invalid": 100,
+      "definition_RHS_proposed_hot_invalid": 0,
+      "engine": "4.8-stable (official)",
+      "hotfix_only_alias_hot_invalid": 0,
+      "hotfix_only_alias_old_invalid": 7,
+      "hotfix_only_canonical_hot_invalid": 0,
+      "hotfix_only_canonical_old_invalid": 23,
+      "ordinary_alias_old_invalid": 0,
+      "regression_failures": 0,
+      "trial_union_proposed_hot_invalid": 0,
+      "trial_union_proposed_old_invalid": 30,
+      "union_invalid_keys": []
+    },
+    "regression_fixture_count": 11,
+    "report": {
+      "build": "27690032",
+      "canonical_populated": 24723.0,
+      "collisions_preserved": [
+        {
+          "candidate": "Thả mìn",
+          "existing": "Rải mìn",
+          "key": "mine drop",
+          "reason": "already in canonical dictionary, preserved"
+        },
+        {
+          "candidate": "ĐIỂM TIẾP TẾ và QUÂN SỐ là tài nguyên khởi đầu và nhận được, từ 50% đến 300% so với CHIẾN TUYẾN. Mặc định 100%",
+          "existing": "ĐIỂM TIẾP TẾ và QUÂN SỐ là tài nguyên ban đầu và tài nguyên bạn kiếm được, từ 50% đến 300% mức của CHIẾN TUYẾN. Mặc định là 100%",
+          "key": "SUPPLY and MANPOWER are what you start with and what you earn, from 50% to 300% of what FRONTLINES gives. they start at 100%",
+          "reason": "existing key; preserve"
+        }
+      ],
+      "definition_count": 100.0,
+      "derived_alias_count": 765.0,
+      "existing_incorrect_prefixes": 96.0,
+      "fixture_count": 25522.0,
+      "frozen_V01_commit": "26de49002a978d3cface0d0e6b00fb4f79cbc106",
+      "new_rhs_identity_callsigns": 4.0,
+      "note": "Independent temporary test of data/marker validation only. No game or native language._compile is available/running. Original loader, source and package untouched.",
+      "old_loader_blocked_canonical_count": 23.0,
+      "old_loader_blocked_derived_alias_count": 7.0,
+      "source_qa_commit": "1daef1c80198164238333879ca2d27f13357a7af"
+    }
+  },
+  "actual_loader_messages": {
+    "checks": [
+      {
+        "accepted": 24721,
+        "errors": 0,
+        "failed": false,
+        "fixture": "frozen_V01",
+        "loader": "res://pjzno_ORIGINAL_COPY.gd"
+      },
+      {
+        "accepted": 24625,
+        "errors": 96,
+        "failed": true,
+        "fixture": "frozen_V01",
+        "loader": "res://pjzno_PROPOSED_ONLY.gd"
+      },
+      {
+        "accepted": 25392,
+        "errors": 130,
+        "failed": true,
+        "fixture": "localization_fixture_candidate",
+        "loader": "res://pjzno_ORIGINAL_COPY.gd"
+      },
+      {
+        "accepted": 25522,
+        "direct_Godot_translation_lookup": {
+          "1  ·  YOUR MEN": {
+            "expected": "1  ·  BINH SĨ",
+            "observed": "1  ·  BINH SĨ",
+            "pass": true
+          },
+          "RANKS": {
+            "expected": "Cấp bậc",
+            "observed": "Cấp bậc",
+            "pass": true
+          },
+          "THE AMBULANCE": {
+            "expected": "Xe cứu thương",
+            "observed": "Xe cứu thương",
+            "pass": true
+          },
+          "or hold down the middle mouse button and drag to move it a lot faster.": {
+            "expected": "hoặc giữ nút chuột giữa rồi kéo để di chuyển góc nhìn nhanh hơn.",
+            "observed": "hoặc giữ nút chuột giữa rồi kéo để di chuyển góc nhìn nhanh hơn.",
+            "pass": true
+          },
+          "soldiers gain experience as they fight, and there are five ranks": {
+            "expected": "binh sĩ tích lũy kinh nghiệm trong trận đánh và có năm cấp bậc",
+            "observed": "binh sĩ tích lũy kinh nghiệm trong trận đánh và có năm cấp bậc",
+            "pass": true
+          },
+          "{net}=SQUADS": {
+            "expected": "CÁC TIỂU ĐỘI",
+            "observed": "CÁC TIỂU ĐỘI",
+            "pass": true
+          }
+        },
+        "errors": 0,
+        "failed": false,
+        "fixture": "localization_fixture_candidate",
+        "loader": "res://pjzno_PROPOSED_ONLY.gd"
+      }
+    ],
+    "engine": "4.8-stable (official)",
+    "scope": "Actual standalone _messages() calls; not game runtime, no _mod_init/_reload, no native game language._compile."
+  },
+  "patch_sha256": "a9e1c3cf5abcd0053371a58c325bc472f957fb49d959ece34079d975c5d7300f",
+  "candidate_dictionary_sha256": "ef93ae4adc6ffd2a61d62bc7b504380a2ccacedd11f4890947bd73b35886f90c",
+  "limitations": [
+    "No actual game project/PCK, no DefiladeSE host _mod_init or native language._compile invoked.",
+    "Direct Godot Translation exact lookup tests show data keys are valid but do not prove wiki renderer or in-game behavior.",
+    "This is a proposed, unshipped QA fixture. Original Release, V01 ZIP, actual loader, and canonical target strings remain unchanged except prior authorized translation QA."
+  ]
+}

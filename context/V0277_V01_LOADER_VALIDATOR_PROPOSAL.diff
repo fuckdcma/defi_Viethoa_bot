@@ -1,0 +1,55 @@
+--- user-provided-loader-hotfix.gd
++++ proposed-validation-only.gd
+@@ -1,6 +1,8 @@
+ extends Node
+ # DefiladeSE owns this node. No patch to the executable, PCK or game preferences.
+ const TABLES = ["Text/vi.json"]
++# Native variable definition keys, e.g. {net}=SQUADS; translations contain RHS only.
++const DEFINITION_MARK = r"^\{[A-Za-z_][A-Za-z0-9_]*\}="
+ const FACES = ["Inter.woff2","Caveat.ttf","PermanentMarker.ttf","NotoSansSC-Defilade.woff2","OpenSans-SemiBold.woff2"]
+ const MARK = r"(?!(?<=[0-9])% +[a-zA-Z][a-zA-ZÀ-ỹ])%(?:%|[-+0 #]*\d*(?:\.\d+)?[sdifxXeEgGc])|\{\w+\}|\$[A-Z][A-Z_0-9]*|\[/?(?:b|i|u|s|url|img|font|color|bgcolor|font_size|center|right|left|outline_color|outline_size|table|cell|indent|wave|pulse|shake|rainbow|hint|code|br)(?:=[^\]]*)?\]"
+ var api
+@@ -13,6 +15,7 @@
+ var prior_language := ""
+ var font_state := {}
+ var matcher := RegEx.new()
++var definition_matcher := RegEx.new()
+ var enabled := true
+ var next_check := 0
+ var failed := false
+@@ -32,7 +35,7 @@
+     if not lang or not dossier or not adapter or not lang.has_method("_compile") or not lang.has_method("_off") or not (dossier.get("lang") is Dictionary):
+         api.log_error("Bản game chưa tương thích. Giữ nguyên ngôn ngữ.")
+         return
+-    if matcher.compile(MARK) != OK:
++    if matcher.compile(MARK) != OK or definition_matcher.compile(DEFINITION_MARK) != OK:
+         return
+     set_process_input(true)
+     _reload()
+@@ -68,6 +71,17 @@
+         out.append(token.get_string())
+     return out
+ 
++# The source's definition prefix is a lookup key, not an interpolated token.
++# Use ordinary exact marker matching for all non-definition messages.
++func _translation_marks_match(en: String, vi: String) -> bool:
++    var definition: RegExMatch = definition_matcher.search(en)
++    if definition != null:
++        var prefix: String = definition.get_string()
++        if vi.begins_with(prefix):
++            return false
++        return _marks(en.substr(definition.get_end())) == _marks(vi)
++    return _marks(en) == _marks(vi)
++
+ func _messages() -> Dictionary:
+     var data = {}
+     for name_in in TABLES:
+@@ -75,7 +89,7 @@
+         for en in entries:
+             var vi = entries[en]
+             if vi is String and vi.is_empty(): continue
+-            if not vi is String or en.is_empty() or vi.strip_edges().is_empty() or data.has(en) or _marks(en)!=_marks(vi):
++            if not vi is String or en.is_empty() or vi.strip_edges().is_empty() or data.has(en) or not _translation_marks_match(en,vi):
+                 _reject("%s: kiểm tra khóa, biến và thẻ ở %s" % [name_in,en.left(64)])
+                 continue
+             data[en] = vi
