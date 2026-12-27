@@ -1,0 +1,877 @@
+{
+  "build": "27690032",
+  "fills": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 487,
+      "english": " on ",
+      "prior": "",
+      "new": " trên ",
+      "reason": "benchmark #29 adjacent setting up the battle: %s%s ... and benchmark name/in-own-process status; suffix supplies platform/location context, preserve spaces.",
+      "script_refs": [
+        [
+          "res://scripts/modes/benchmark.gdc",
+          "29",
+          "String",
+          248227
+        ]
+      ],
+      "status": "TRANSLATED_STATIC_PASS"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 572,
+      "english": " to ",
+      "prior": "",
+      "new": " tới ",
+      "reason": "campaign_reinforcements #30 between map coordinate formatter and existing Enemy reinforcements on their way%s… template; fragment contributes target destination, preserve spaces.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/campaign_reinforcements.gdc",
+          "30",
+          "String",
+          170819
+        ]
+      ],
+      "status": "TRANSLATED_STATIC_PASS"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3064,
+      "english": "bot %d",
+      "prior": "",
+      "new": "AI %d",
+      "reason": "front_bots #23 paired with person %d and shared name/counter format. Preserve placeholder and identify computer player rather than an English bot label.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/front_bots.gdc",
+          "23",
+          "String",
+          179473
+        ]
+      ],
+      "status": "TRANSLATED_STATIC_PASS"
+    }
+  ],
+  "source_form_decisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 405,
+      "source_sha256": "697c3bd3192ecda509522c7ad6a5ff15ca66dc5961ad1364bb09712dc4d24518",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [tunneltest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/game.gdc",
+          "1219",
+          "String",
+          39401
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 477,
+      "source_sha256": "9a158d6d1736397f973fd36e41023caec3665839ba5a86a65b923d0ce42289e9",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [nettest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/net_hull_walk.gdc",
+          "26",
+          "String",
+          76997
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 493,
+      "source_sha256": "7db295ed84aca1600a1584bb830eedcda673f757fa380f5076a368a80e3fe39c",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [nettest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/net_hull_walk.gdc",
+          "27",
+          "String",
+          77001
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 554,
+      "source_sha256": "639373a37762fc96549612b49e7092eafdda4d8e8e89d700a34051fec9d2e760",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [blocktest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/world/block_stage.gdc",
+          "130",
+          "String",
+          401075
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1699,
+      "source_sha256": "5a157c1426cde70d78958d107f8540467ab9a53f7295b13f5bde0954d4248c1e",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [nettest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/net_assault_plan.gdc",
+          "21",
+          "String",
+          56201
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3092,
+      "source_sha256": "ff41bf59f992e97b0956d76225e97448f1179058cdf204413c70453ff8615aa2",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [nettest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/net_crates.gdc",
+          "29",
+          "String",
+          63913
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3304,
+      "source_sha256": "e3922c72049e18f05a56aa1425edc76f48d8e7bbe31c3dc433ebd28f4e19abe4",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [nettest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/net_game.gdc",
+          "1626",
+          "String",
+          70895
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3750,
+      "source_sha256": "889eacd6e13fa54ad688494093074c0e24e922a5dde1a112bcb851f9c6664a6f",
+      "english": "Deck",
+      "reason": "All four exact source occurrences appear alongside Arena/Plinth/Floor/Ground/FarGround scene names, including ground_style. Preserve scene/component identifier; do not translate scene lookup names.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/perf_lab_switches.gdc",
+          "125",
+          "String",
+          97502
+        ],
+        [
+          "res://scripts/core/perf_map_parts.gdc",
+          "45",
+          "String",
+          99670
+        ],
+        [
+          "res://scripts/world/arena.gdc",
+          "301",
+          "String",
+          397783
+        ],
+        [
+          "res://scripts/world/ground_style.gdc",
+          "705",
+          "String",
+          416234
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5518,
+      "source_sha256": "6ff8e847179556c92c90fb3a8c1c304828b1036a29e297f65246038148bb6ce7",
+      "english": null,
+      "reason": "Exact fragment in same game test record neighborhood with explicit [nettest] marker. Preserve original diagnostic record and fields; ordinary player UI sink not established.",
+      "status": "KEEP_TEST_DIAGNOSTIC",
+      "script_refs": [
+        [
+          "res://scripts/core/watch_seat.gdc",
+          "25",
+          "String",
+          138325
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3760,
+      "source_sha256": "5e1ecee06a7fc06f305ae5c12acfe7a7f67b8ece7af76932ed3afab00c3c6921",
+      "english": "cache",
+      "reason": "All three exact references are data/state identifiers next to tactical map graph and game UI state fields; separately translated full gameplay labels are distinct. Keep source lookup key.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ai/tactical_map.gdc",
+          "128",
+          "StringName",
+          32322
+        ],
+        [
+          "res://scripts/core/net_royale.gdc",
+          "38",
+          "String",
+          86364
+        ],
+        [
+          "res://scripts/ui/royale_hud.gdc",
+          "68",
+          "String",
+          328335
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3949,
+      "source_sha256": "0e87632cd46bd4907c516317eb6d81fe0f921a23c7643018f21292894b470681",
+      "english": "date",
+      "reason": "All three exact occurrences are serialized date field in patch-notes and after-action records, adjacent to version/text, formatted dates and mode.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/patch_notes.gdc",
+          "28",
+          "String",
+          95810
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "82",
+          "String",
+          277235
+        ],
+        [
+          "res://scripts/ui/after_action.gdc",
+          "191",
+          "String",
+          277465
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3951,
+      "source_sha256": "9b7ecc6eeb83abf9ade10fe38865df4499be3568dcc507ae2ec3b44989cb0093",
+      "english": "dd",
+      "reason": "All four exact occurrences are compact record field beside prisoner counts, campaign men, unit readout state and service-record IDs. Preserve abbreviation.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/logistics/campaign_pow.gdc",
+          "26",
+          "String",
+          169643
+        ],
+        [
+          "res://scripts/modes/campaign_men.gdc",
+          "63",
+          "String",
+          251475
+        ],
+        [
+          "res://scripts/ui/hull_readout.gdc",
+          "219",
+          "String",
+          312909
+        ],
+        [
+          "res://scripts/units/service_record.gdc",
+          "48",
+          "String",
+          373013
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3961,
+      "source_sha256": "da91d4da9b8f5089ce06dd3d1cf17905487ecdb45aece6b0594fe3fa8ad143d2",
+      "english": "deeds",
+      "reason": "All five exact occurrences are service-record/statistics field in generals, story, staff, unit-card and dossier data, not independently established displayed heading.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/logistics/campaign_generals.gdc",
+          "109",
+          "String",
+          166613
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "135",
+          "String",
+          275827
+        ],
+        [
+          "res://scripts/ui/campaign_staff.gdc",
+          "98",
+          "String",
+          287548
+        ],
+        [
+          "res://scripts/ui/campaign_unit_card.gdc",
+          "117",
+          "String",
+          288824
+        ],
+        [
+          "res://scripts/ui/dossier.gdc",
+          "235",
+          "String",
+          301744
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4544,
+      "source_sha256": "b5fd4da6901078530ad0b1f776a46799caa446aa1d7b69de54bed210035821ba",
+      "english": "loa",
+      "reason": "All three occurrences are compact plan structure field next to obj/els/phase and UI planmine keys. Preserve serialized plan identifier.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ai/assault_play.gdc",
+          "136",
+          "String",
+          381
+        ],
+        [
+          "res://scripts/core/net_assault_plan.gdc",
+          "35",
+          "String",
+          56221
+        ],
+        [
+          "res://scripts/ui/assault_plan_ink.gdc",
+          "91",
+          "String",
+          278485
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4604,
+      "source_sha256": "fc613b4dfd6736a7bd268c8a0e74ed0d1c04a959f59dd74ef2874983fd443fc9",
+      "english": "master",
+      "reason": "All three exact occurrences refer to lowercase audio/settings key; separately observed display label Master already translates as Âm lượng tổng. Preserve bus/key.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/game.gdc",
+          "509",
+          "String",
+          46841
+        ],
+        [
+          "res://scripts/fx/sound_levels.gdc",
+          "15",
+          "String",
+          158193
+        ],
+        [
+          "res://scripts/ui/sound_rows.gdc",
+          "0",
+          "StringName",
+          335459
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4835,
+      "source_sha256": "210d94f9000ef8a421aab42c957f19d0d5337f96717d05e4cc4a4912dd2a4e1f",
+      "english": "patch-notes-demo",
+      "reason": "Exact patch-note filename stem adjacent to --patchnotes= and patch-notes filename/path, not body text.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/patch_notes.gdc",
+          "54",
+          "String",
+          95902
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4845,
+      "source_sha256": "9350872d712a127c494d7dc35e46b0bc9e62e288239708e581dfc3a1400154a4",
+      "english": "pay",
+      "reason": "All three occurrences are game-resource calculation and campaign record fields next to held/height/sector/pays/supply. Not a standalone price label.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/logistics/front_zones.gdc",
+          "125",
+          "String",
+          180967
+        ],
+        [
+          "res://scripts/modes/front_defend_setup.gdc",
+          "55",
+          "String",
+          262804
+        ],
+        [
+          "res://scripts/ui/campaign_plate.gdc",
+          "48",
+          "String",
+          286043
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4847,
+      "source_sha256": "125058724ada049e53bdf2e09c98e06bb247c1ae9c958de18b01aeda74fd02c0",
+      "english": "pays",
+      "reason": "All three occurrences appear as resource/scoring/campaign data field next to pay/townpay/links/centres. Preserve data key.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/logistics/gambit_coup.gdc",
+          "226",
+          "String",
+          188249
+        ],
+        [
+          "res://scripts/logistics/rts_commander.gdc",
+          "348",
+          "String",
+          224941
+        ],
+        [
+          "res://scripts/ui/campaign_plate.gdc",
+          "49",
+          "String",
+          286047
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4871,
+      "source_sha256": "4877b689092a17970ef81f03313d26e5d9144b821aa117e34c04af88f9283917",
+      "english": "pips",
+      "reason": "All three exact occurrences are control/selection data field beside pick/shown/team in dossier, squad_deck and squad_pips.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ui/dossier.gdc",
+          "427",
+          "String",
+          302300
+        ],
+        [
+          "res://scripts/ui/squad_deck.gdc",
+          "29",
+          "String",
+          337035
+        ],
+        [
+          "res://scripts/ui/squad_pips.gdc",
+          "56",
+          "String",
+          337333
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4886,
+      "source_sha256": "e7bf93b428bead01dad66ac3e48f9b652f8fa9e6a741946ae58b5cacf0e7c31f",
+      "english": "plates",
+      "reason": "All three occurrences are UI/visual component identifiers beside _banner/_nuke_clock and shader asset paths, two StringName and one String. Preserve scene lookup.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ui/coach.gdc",
+          "238",
+          "StringName",
+          290248
+        ],
+        [
+          "res://scripts/ui/high_command_alerts.gdc",
+          "123",
+          "StringName",
+          308697
+        ],
+        [
+          "res://scripts/vehicles/hull_damage_fx.gdc",
+          "7",
+          "String",
+          386091
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5103,
+      "source_sha256": "85b058138082e3c5df7f723df513951d4faa2017772256d84d7c689267186642",
+      "english": "sams",
+      "reason": "All three occurrences are roster/loadout data keys beside other vehicle category identifiers; actual player-facing AIR DEFENCE is a distinct nearby text. Keep data key.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/army.gdc",
+          "10",
+          "String",
+          33227
+        ],
+        [
+          "res://scripts/core/net_vehicles.gdc",
+          "299",
+          "String",
+          92702
+        ],
+        [
+          "res://scripts/ui/loadout_menu.gdc",
+          "25",
+          "String",
+          316977
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5111,
+      "source_sha256": "339efeab70b4cc6e2755ec57d2290484ef2363f955c16df3900ad44382227429",
+      "english": "sat",
+      "reason": "All four exact occurrences are a compact StringName/network field and rendering colour/saturation parameter beside tone/shine/ambient fields. Keep structured identifier.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/net_vehicles.gdc",
+          "205",
+          "StringName",
+          92458
+        ],
+        [
+          "res://scripts/ui/war_table_photo.gdc",
+          "46",
+          "String",
+          353545
+        ],
+        [
+          "res://scripts/world/mall_look.gdc",
+          "25",
+          "String",
+          421868
+        ],
+        [
+          "res://scripts/world/night_light.gdc",
+          "55",
+          "String",
+          424307
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5309,
+      "source_sha256": "2053dbbf6ec7135c4e994d3464c478db6f48d3ca21052c8f44915edc96e02c39",
+      "english": "static",
+      "reason": "All three references use lower-case stored state/graph or UI-layer key beside save rule/route/scene IDs, not user-facing adjective.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/save_rules.gdc",
+          "183",
+          "String",
+          109816
+        ],
+        [
+          "res://scripts/core/save_world.gdc",
+          "44",
+          "String",
+          132724
+        ],
+        [
+          "res://scripts/ui/rts_radar.gdc",
+          "183",
+          "String",
+          329249
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5341,
+      "source_sha256": "db933d9d91d779de325cd89c9df48285b678570ae01d0bfc4dd561d435ca1f57",
+      "english": "structure.",
+      "reason": "Exact developer menu prefix adjacent to structure_mat class/method labels and structures › section; preserve dot-terminated identifier prefix.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ui/dev_panel.gdc",
+          "397",
+          "String",
+          300014
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5347,
+      "source_sha256": "ceaeee3c0f91c6c853bda5200efb5a1b94c85fd8bb21171047cbd19059c15722",
+      "english": "subj",
+      "reason": "All three exact references are a compact alert subject field next to kind/team/at/seq and alert identifiers. No standalone heading.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/net_alerts.gdc",
+          "10",
+          "String",
+          55709
+        ],
+        [
+          "res://scripts/logistics/high_command.gdc",
+          "25",
+          "String",
+          213333
+        ],
+        [
+          "res://scripts/ui/high_command_alerts.gdc",
+          "77",
+          "String",
+          308885
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5462,
+      "source_sha256": "1cfd7cda1d684971359c4c45609ece5fcc2190d52483bfe222bee56766e8188d",
+      "english": "tname",
+      "reason": "All three exact references are a compact match-record/after-action target-name field beside other structured keys. Keep schema key.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/match_record.gdc",
+          "80",
+          "String",
+          53051
+        ],
+        [
+          "res://scripts/logistics/rts_army_goes.gdc",
+          "213",
+          "String",
+          222285
+        ],
+        [
+          "res://scripts/ui/aar_general.gdc",
+          "84",
+          "String",
+          275015
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5513,
+      "source_sha256": "44ad63f60af0f6db6fdde6d5186ef78176367df261fa06be3079b6c80c8adba4",
+      "english": "ts",
+      "reason": "All three exact references are compact format/record fields in network records, video export and after-action map data. Preserve field identifier.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/net_vehicles.gdc",
+          "148",
+          "String",
+          92286
+        ],
+        [
+          "res://scripts/core/steam_footage.gdc",
+          "95",
+          "String",
+          136918
+        ],
+        [
+          "res://scripts/ui/aar_map.gdc",
+          "91",
+          "String",
+          275555
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5514,
+      "source_sha256": "cf92efd25691b65fcb134f59360356629b6bd2185feec4281a6847467ac63efa",
+      "english": "tuck",
+      "reason": "All four occurrences are state, UI guide target/panel ID and guide anchor. Actual adjacent display phrase HIDE PANEL is already translated as Ẩn bảng.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ai/hull_walk.gdc",
+          "87",
+          "String",
+          18456
+        ],
+        [
+          "res://scripts/modes/first_battle.gdc",
+          "264",
+          "String",
+          257208
+        ],
+        [
+          "res://scripts/ui/ui_guide_spots.gdc",
+          "34",
+          "String",
+          346073
+        ],
+        [
+          "res://scripts/ui/ui_guide_words.gdc",
+          "40",
+          "String",
+          348477
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5522,
+      "source_sha256": "486b9a6fc855abf48847e9639f3c090855c6aafdc22a13b10e3244c37f03d3e0",
+      "english": "txt",
+      "reason": "All three exact occurrences are story/report record text field next to say/from and short report schema keys. Keep record contract.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/core/net_after_action.gdc",
+          "55",
+          "String",
+          55617
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "257",
+          "String",
+          276195
+        ],
+        [
+          "res://scripts/ui/after_action.gdc",
+          "108",
+          "String",
+          277333
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5573,
+      "source_sha256": "01979b66ee1794c473f53cafff0889e714aac28b2515e3572072424b919634f3",
+      "english": "veil",
+      "reason": "All four references pair with effects/render parameters and visual data fields. Exact machine-readable field, not a confirmed display label.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/fx/film_look.gdc",
+          "55",
+          "String",
+          148432
+        ],
+        [
+          "res://scripts/ui/campaign_descent.gdc",
+          "120",
+          "String",
+          281359
+        ],
+        [
+          "res://scripts/ui/console_look.gdc",
+          "209",
+          "String",
+          295726
+        ],
+        [
+          "res://scripts/ui/screen_fit.gdc",
+          "49",
+          "String",
+          333033
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5588,
+      "source_sha256": "5bce98f73f3ed0c837f2729ed9509b38ea66a156db7f653356cb6fe37b366e85",
+      "english": "vm",
+      "reason": "All three occurrences are map/view or guide data keys, adjacent to layout, squad tile, parts and hull fields. Keep lookup identifier.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ui/campaign_map.gdc",
+          "125",
+          "String",
+          282159
+        ],
+        [
+          "res://scripts/ui/ui_guide_spots.gdc",
+          "75",
+          "String",
+          346237
+        ],
+        [
+          "res://scripts/ui/ui_guide_stats.gdc",
+          "174",
+          "String",
+          346667
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5592,
+      "source_sha256": "87cfd62083178f54058cfc41af5730a52eeb0d1c1f0c6081e782bb56ccbb9e48",
+      "english": "vp",
+      "reason": "All three exact occurrences are compact viewport/control/data field adjacent to texture/timer/caption structure names. Preserve machine identifier.",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "script_refs": [
+        [
+          "res://scripts/ui/campaign_counters.gdc",
+          "136",
+          "String",
+          280823
+        ],
+        [
+          "res://scripts/ui/tutorial.gdc",
+          "185",
+          "String",
+          341811
+        ],
+        [
+          "res://scripts/world/felled_pictures.gdc",
+          "170",
+          "String",
+          412509
+        ]
+      ]
+    }
+  ],
+  "notes": "All exact script occurrences matched to extracted source neighborhoods; classification is for localization only, not a claim of game visibility or a change to game mechanics. No original source, release, loader or V02 change."
+}
