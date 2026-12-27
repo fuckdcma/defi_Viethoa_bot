@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 184,
+  "proposed_count": 187,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -3412,6 +3412,54 @@
       ],
       "official_zh": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No replays yet. RECORD REPLAYS is off in OPTIONS, so no match is kept.",
+      "base_vi": "Bạn đã tắt Ghi bản xem lại trong Tùy chọn, nên chưa có trận nào được lưu.",
+      "proposed_vi": "Bạn đã tắt Lưu bản xem lại trong Tùy chọn, nên chưa có trận nào được lưu.",
+      "reason": "Exact replays_page status and option label, align with canonical RECORD REPLAYS as LƯU BẢN XEM LẠI, not video recording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 327345
+        }
+      ],
+      "official_zh": "还没有回放。【选项】中的【录制回放】已关闭，所以不会保存任何对局。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RECORD REPLAYS is off in OPTIONS: these are kept, no new match is. Press one to watch it.",
+      "base_vi": "Bạn đã tắt Ghi bản xem lại trong Tùy chọn. Các trận cũ vẫn còn, trận mới sẽ không được lưu. Chọn một trận để xem lại.",
+      "proposed_vi": "Bạn đã tắt Lưu bản xem lại trong Tùy chọn. Các trận cũ vẫn còn, trận mới sẽ không được lưu. Chọn một trận để xem lại.",
+      "reason": "Exact replays_page status and option label, align with canonical RECORD REPLAYS as LƯU BẢN XEM LẠI, not video recording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 327353
+        }
+      ],
+      "official_zh": "【选项】中的【录制回放】已关闭：已有的回放会保留，但不会再保存新对局。点击任意一场即可观看。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THIS REPLAY CANNOT BE PLAYED: %s",
+      "base_vi": "Không thể phát lại trận: %s",
+      "proposed_vi": "KHÔNG THỂ PHÁT BẢN XEM LẠI: %s",
+      "reason": "Exact replays_page status and option label, align with canonical RECORD REPLAYS as LƯU BẢN XEM LẠI, not video recording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 327489
+        }
+      ],
+      "official_zh": "无法播放此回放：%s",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -3764,8 +3812,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 322,
-    "new": 34,
+    "seq": 323,
+    "new": 3,
     "V02_frozen": true
   }
 }

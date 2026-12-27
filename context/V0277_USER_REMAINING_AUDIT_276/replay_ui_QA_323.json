@@ -1,0 +1,256 @@
+{
+  "build": "27690032",
+  "canonical_revisions": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 92,
+      "english": "No replays yet. Every single-player match you start is kept here. Online matches and loaded saves are not.",
+      "old_vi": "Chưa có bản phát lại. Mỗi trận chơi đơn bạn bắt đầu đều được lưu ở đây. Không bao gồm trận trực tuyến và trận được mở từ bản lưu.",
+      "new_vi": "Chưa có bản xem lại. Mỗi trận chơi đơn bạn bắt đầu đều được lưu ở đây, trừ trận trực tuyến và trận mở từ bản lưu.",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 327341
+        }
+      ],
+      "official_zh": "还没有回放。你开始的每一场单人对局都会保存在这里。联机对局和读取的存档不会保存。"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1032,
+      "english": "every single-player match kept as a replay you can watch again, from the next match on. ",
+      "old_vi": "Lưu mọi trận chơi đơn thành bản phát lại để bạn có thể xem lại, áp dụng từ trận sau. ",
+      "new_vi": "Lưu mọi trận chơi đơn thành bản xem lại, áp dụng từ trận tiếp theo. ",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "394",
+          "type": "String",
+          "line": 321591
+        }
+      ],
+      "official_zh": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1781,
+      "english": "Recording a replay costs frames while you play. In big battles it can take up to about %d%% of them, around one in five.",
+      "old_vi": "Ghi bản phát lại làm giảm tốc độ khung hình khi chơi. Trong trận lớn, mức giảm có thể lên đến khoảng %d%%, tức gần một phần năm.",
+      "new_vi": "Lưu bản xem lại làm giảm tốc độ khung hình khi chơi. Trong trận lớn, mức giảm có thể lên đến khoảng %d%%, tức gần một phần năm.",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replay_warn_card.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 327287
+        }
+      ],
+      "official_zh": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1798,
+      "english": "REPLAYS, CLIPS AND MATCH REPORTS",
+      "old_vi": "BẢN PHÁT LẠI, CLIP VÀ BÁO CÁO TRẬN ĐẤU",
+      "new_vi": "XEM LẠI, CLIP VÀ BÁO CÁO TRẬN ĐẤU",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 355665
+        }
+      ],
+      "official_zh": null
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5013,
+      "english": "replays",
+      "old_vi": "bản phát lại",
+      "new_vi": "xem lại",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "505",
+          "type": "String",
+          "line": 46829
+        },
+        {
+          "script": "res://scripts/core/replay_play.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 103364
+        },
+        {
+          "script": "res://scripts/core/split_ahead.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 135754
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "295",
+          "type": "String",
+          "line": 340267
+        }
+      ],
+      "official_zh": null
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 318,
+      "english": "A REPLAY",
+      "old_vi": "MỘT BẢN PHÁT LẠI",
+      "new_vi": "MỘT BẢN XEM LẠI",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 49635
+        }
+      ],
+      "official_zh": "回放"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1593,
+      "english": "RECORD REPLAYS",
+      "old_vi": "LƯU BẢN PHÁT LẠI",
+      "new_vi": "LƯU BẢN XEM LẠI",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replay_warn_card.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 327275
+        }
+      ],
+      "official_zh": "录制回放"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1594,
+      "english": "Record replays",
+      "old_vi": "Lưu bản phát lại",
+      "new_vi": "Lưu bản xem lại",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 321779
+        },
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 324217
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 340055
+        }
+      ],
+      "official_zh": "录制回放"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1621,
+      "english": "Replays",
+      "old_vi": "Bản phát lại",
+      "new_vi": "Xem lại",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 327501
+        }
+      ],
+      "official_zh": "回放"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1832,
+      "english": "Stops the replay where it is, and starts it again.",
+      "old_vi": "Tạm dừng bản phát lại tại vị trí hiện tại hoặc phát tiếp.",
+      "new_vi": "Tạm dừng bản xem lại tại vị trí hiện tại và phát tiếp.",
+      "reason": "Use Xem lại as replay feature/menu title, bản xem lại as saved replay artifact, phát lại as playback operation, while Ghi hình means video recording. Exact existing REPLAYS base title XEM LẠI, replay_warn_card, menu, pause_menu and replays_page evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "364",
+          "type": "String",
+          "line": 49919
+        }
+      ],
+      "official_zh": "在当前位置暂停回放，再按一次继续播放。"
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "No replays yet. RECORD REPLAYS is off in OPTIONS, so no match is kept.",
+      "base_vi": "Bạn đã tắt Ghi bản xem lại trong Tùy chọn, nên chưa có trận nào được lưu.",
+      "proposed_vi": "Bạn đã tắt Lưu bản xem lại trong Tùy chọn, nên chưa có trận nào được lưu.",
+      "reason": "Exact replays_page status and option label, align with canonical RECORD REPLAYS as LƯU BẢN XEM LẠI, not video recording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 327345
+        }
+      ],
+      "official_zh": "还没有回放。【选项】中的【录制回放】已关闭，所以不会保存任何对局。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RECORD REPLAYS is off in OPTIONS: these are kept, no new match is. Press one to watch it.",
+      "base_vi": "Bạn đã tắt Ghi bản xem lại trong Tùy chọn. Các trận cũ vẫn còn, trận mới sẽ không được lưu. Chọn một trận để xem lại.",
+      "proposed_vi": "Bạn đã tắt Lưu bản xem lại trong Tùy chọn. Các trận cũ vẫn còn, trận mới sẽ không được lưu. Chọn một trận để xem lại.",
+      "reason": "Exact replays_page status and option label, align with canonical RECORD REPLAYS as LƯU BẢN XEM LẠI, not video recording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 327353
+        }
+      ],
+      "official_zh": "【选项】中的【录制回放】已关闭：已有的回放会保留，但不会再保存新对局。点击任意一场即可观看。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THIS REPLAY CANNOT BE PLAYED: %s",
+      "base_vi": "Không thể phát lại trận: %s",
+      "proposed_vi": "KHÔNG THỂ PHÁT BẢN XEM LẠI: %s",
+      "reason": "Exact replays_page status and option label, align with canonical RECORD REPLAYS as LƯU BẢN XEM LẠI, not video recording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/replays_page.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 327489
+        }
+      ],
+      "official_zh": "无法播放此回放：%s",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "note": "No replay code changes, no package or original release edits. Static exact key and placeholder checks; actual game display not tested."
+}
