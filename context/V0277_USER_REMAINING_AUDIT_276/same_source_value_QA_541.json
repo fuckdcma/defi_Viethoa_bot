@@ -1,0 +1,882 @@
+{
+  "summary": {
+    "scope": "All 40 populated canonical entries identical to source rechecked against latest scratch and active proposals. Distinguish review-only Vietnamese entries from compact source badges, standard notation and visual identifiers.",
+    "canonical_same_as_source": 40,
+    "scratch_effective_source_different": 19,
+    "scratch_effective_source_same": 21,
+    "status_counts": {
+      "FORMAT_STANDARD_ACRONYM_OR_HOTKEY": 12,
+      "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH": 19,
+      "ROLE_BADGE_SOURCE_ABBREVIATION": 7,
+      "VISUAL_SOURCE_FORM_CONTEXT": 2
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "records": [
+    {
+      "source_key": " M",
+      "canonical_value": " M",
+      "scratch_value": " M",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": 57,
+          "line": 279207
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "+%d%% %s",
+      "canonical_value": "+%d%% %s",
+      "scratch_value": "+%d%% %s",
+      "source_refs": [
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": 407,
+          "line": 238671
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "0 ms",
+      "canonical_value": "0 ms",
+      "scratch_value": "0 ms",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": 60,
+          "line": 325157
+        }
+      ],
+      "Chinese_reference": "0 毫秒",
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "1LT",
+      "canonical_value": "1LT",
+      "scratch_value": "TRUNG ÚY",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 39,
+          "line": 379774
+        }
+      ],
+      "Chinese_reference": "中尉",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "2LT",
+      "canonical_value": "2LT",
+      "scratch_value": "THIẾU ÚY",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 38,
+          "line": 379730
+        }
+      ],
+      "Chinese_reference": "少尉",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "AI",
+      "canonical_value": "AI",
+      "scratch_value": "AI",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "constant": 12,
+          "line": 35938
+        },
+        {
+          "script": "res://scripts/modes/hunt.gdc",
+          "constant": 20,
+          "line": 264418
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 59,
+          "line": 268738
+        },
+        {
+          "script": "res://scripts/ui/defend_page.gdc",
+          "constant": 47,
+          "line": 298698
+        },
+        {
+          "script": "res://scripts/ui/hunt_page.gdc",
+          "constant": 35,
+          "line": 313471
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": 245,
+          "line": 318031
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": 25,
+          "line": 331013
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": 273,
+          "line": 340175
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": 149,
+          "line": 343203
+        }
+      ],
+      "Chinese_reference": "AI",
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "AMM",
+      "canonical_value": "AMM",
+      "scratch_value": "AMM",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 26,
+          "line": 376633
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "MORTAR NO.2",
+        "role_constant": 8,
+        "badge_constant": 26,
+        "paired_source_role_translation": "Số 2 tổ súng cối"
+      }
+    },
+    {
+      "source_key": "AT2",
+      "canonical_value": "AT2",
+      "scratch_value": "AT2",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 33,
+          "line": 376665
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "ATGM NO.2",
+        "role_constant": 15,
+        "badge_constant": 33,
+        "paired_source_role_translation": "Xạ thủ ATGM số 2"
+      }
+    },
+    {
+      "source_key": "ATG",
+      "canonical_value": "ATG",
+      "scratch_value": "ATG",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 32,
+          "line": 376661
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "ATGM GUNNER",
+        "role_constant": 14,
+        "badge_constant": 32,
+        "paired_source_role_translation": "Xạ thủ tên lửa chống tăng"
+      }
+    },
+    {
+      "source_key": "CPL",
+      "canonical_value": "CPL",
+      "scratch_value": "HẠ SĨ",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 17,
+          "line": 378802
+        }
+      ],
+      "Chinese_reference": "下士",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "CPT",
+      "canonical_value": "CPT",
+      "scratch_value": "ĐẠI ÚY",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 40,
+          "line": 379818
+        }
+      ],
+      "Chinese_reference": "上尉",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "CRW",
+      "canonical_value": "CRW",
+      "scratch_value": "KÍP XE",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 29,
+          "line": 376645
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "DMR",
+      "canonical_value": "DMR",
+      "scratch_value": "DMR",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 20,
+          "line": 376601
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "MARKSMAN",
+        "role_constant": 2,
+        "badge_constant": 20,
+        "paired_source_role_translation": "Lính thiện xạ"
+      }
+    },
+    {
+      "source_key": "ENG",
+      "canonical_value": "ENG",
+      "scratch_value": "CÔNG BINH",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 28,
+          "line": 376641
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "EVC",
+      "canonical_value": "EVC",
+      "scratch_value": "TẢI THƯƠNG",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 27,
+          "line": 376637
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "F3",
+      "canonical_value": "F3",
+      "scratch_value": "F3",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": 84,
+          "line": 309651
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": 124,
+          "line": 339675
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": 37,
+          "line": 348341
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "F6",
+      "canonical_value": "F6",
+      "scratch_value": "F6",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": 78,
+          "line": 325217
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "FPS",
+      "canonical_value": "FPS",
+      "scratch_value": "FPS",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": 142,
+          "line": 324485
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": 24,
+          "line": 325311
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": 22,
+          "line": 325593
+        },
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": 18,
+          "line": 325961
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": 305,
+          "line": 331193
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": 112,
+          "line": 343043
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "FPV",
+      "canonical_value": "FPV",
+      "scratch_value": "FPV",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "constant": 13,
+          "line": 35942
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 24,
+          "line": 376625
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "DRONE OP",
+        "role_constant": 6,
+        "badge_constant": 24,
+        "paired_source_role_translation": "Lính điều khiển UAV"
+      }
+    },
+    {
+      "source_key": "FPV  %s",
+      "canonical_value": "FPV  %s",
+      "scratch_value": "FPV  %s",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/drone_panel.gdc",
+          "constant": 86,
+          "line": 302670
+        },
+        {
+          "script": "res://scripts/weapons/fpv_pilot.gdc",
+          "constant": 126,
+          "line": 393823
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "GPU",
+      "canonical_value": "GPU",
+      "scratch_value": "GPU",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": 118,
+          "line": 98120
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": 313,
+          "line": 331229
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": 127,
+          "line": 343107
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "HP",
+      "canonical_value": "HP",
+      "scratch_value": "HP",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": 238,
+          "line": 94228
+        },
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": 95,
+          "line": 338511
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": 10,
+          "line": 346339
+        }
+      ],
+      "Chinese_reference": "生命值",
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "IFV",
+      "canonical_value": "IFV",
+      "scratch_value": "IFV",
+      "source_refs": [
+        {
+          "script": "res://scripts/logistics/gambit_arms.gdc",
+          "constant": 31,
+          "line": 184123
+        },
+        {
+          "script": "res://scripts/ui/campaign_arrivals.gdc",
+          "constant": 45,
+          "line": 280103
+        },
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": 192,
+          "line": 281901
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "LMG",
+      "canonical_value": "LMG",
+      "scratch_value": "LMG",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": 9,
+          "line": 35014
+        },
+        {
+          "script": "res://scripts/ui/squad_pips.gdc",
+          "constant": 46,
+          "line": 337313
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 19,
+          "line": 376593
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "GUNNER",
+        "role_constant": 1,
+        "badge_constant": 19,
+        "paired_source_role_translation": "Xạ thủ"
+      }
+    },
+    {
+      "source_key": "LTC",
+      "canonical_value": "LTC",
+      "scratch_value": "TRUNG TÁ",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 42,
+          "line": 379906
+        }
+      ],
+      "Chinese_reference": "中校",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "MAJ",
+      "canonical_value": "MAJ",
+      "scratch_value": "THIẾU TÁ",
+      "source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": 4,
+          "line": 167161
+        },
+        {
+          "script": "res://scripts/ui/officer_insignia.gdc",
+          "constant": 27,
+          "line": 322859
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 41,
+          "line": 379862
+        }
+      ],
+      "Chinese_reference": "少校",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "MENU",
+      "canonical_value": "MENU",
+      "scratch_value": "TRÌNH ĐƠN",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 474,
+          "line": 46701
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": 282,
+          "line": 49555
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": 225,
+          "line": 101018
+        },
+        {
+          "script": "res://scripts/core/vsync_guard.gdc",
+          "constant": 19,
+          "line": 138181
+        },
+        {
+          "script": "res://scripts/ui/menu_page.gdc",
+          "constant": 8,
+          "line": 322009
+        },
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": 23,
+          "line": 324041
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": 16,
+          "line": 347409
+        }
+      ],
+      "Chinese_reference": "菜单",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "MTR",
+      "canonical_value": "MTR",
+      "scratch_value": "MTR",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 25,
+          "line": 376629
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "ROLE_BADGE_SOURCE_ABBREVIATION",
+      "reason": "Exact paired source role and compact badge positions, no demonstrated native width or safe abbreviation replacement.",
+      "runtime": "NOT_TESTED",
+      "source_role_crosswalk": {
+        "script": "res://scripts/units/soldier_class.gdc",
+        "role_name": "MORTAR NO.1",
+        "role_constant": 7,
+        "badge_constant": 25,
+        "paired_source_role_translation": "Số 1 tổ súng cối"
+      }
+    },
+    {
+      "source_key": "PFC",
+      "canonical_value": "PFC",
+      "scratch_value": "BINH NHẤT",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 16,
+          "line": 378758
+        }
+      ],
+      "Chinese_reference": "一等兵",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "PTR",
+      "canonical_value": "PTR",
+      "scratch_value": "VẬN CHUYỂN",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 30,
+          "line": 376653
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "PVT",
+      "canonical_value": "PVT",
+      "scratch_value": "BINH NHÌ",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 15,
+          "line": 378714
+        }
+      ],
+      "Chinese_reference": "列兵",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "RPM",
+      "canonical_value": "RPM",
+      "scratch_value": "PHÁT/PHÚT",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": 74,
+          "line": 338447
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": 4,
+          "line": 346871
+        }
+      ],
+      "Chinese_reference": "射速",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "SGT",
+      "canonical_value": "SGT",
+      "scratch_value": "TRUNG SĨ",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 18,
+          "line": 378846
+        }
+      ],
+      "Chinese_reference": "中士",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "SNP",
+      "canonical_value": "SNP",
+      "scratch_value": "BẮN TỈA",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 34,
+          "line": 376669
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "SPT",
+      "canonical_value": "SPT",
+      "scratch_value": "QUAN SÁT",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 35,
+          "line": 376673
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "SSG",
+      "canonical_value": "SSG",
+      "scratch_value": "THƯỢNG SĨ",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 19,
+          "line": 378890
+        }
+      ],
+      "Chinese_reference": "上士",
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "SUP",
+      "canonical_value": "SUP",
+      "scratch_value": "CHI VIỆN",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 22,
+          "line": 376617
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "BASE_REVIEW_ALREADY_TRANSLATED_IN_SCRATCH",
+      "reason": "Original base preserved; active review proposal applied in scratch.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "x%.1f",
+      "canonical_value": "x%.1f",
+      "scratch_value": "x%.1f",
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/base_worth.gdc",
+          "constant": 54,
+          "line": 279199
+        },
+        {
+          "script": "res://scripts/ui/defend_front_plate.gdc",
+          "constant": 55,
+          "line": 298248
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "FORMAT_STANDARD_ACRONYM_OR_HOTKEY",
+      "reason": "Exact source format, established acronym, or key name; retain source form.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "Cheek",
+      "canonical_value": "Cheek",
+      "scratch_value": "Cheek",
+      "source_refs": [
+        {
+          "script": "res://scripts/logistics/red_hq_visual.gdc",
+          "constant": 91,
+          "line": 221080
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "VISUAL_SOURCE_FORM_CONTEXT",
+      "reason": "Exact visual/outpost asset-context string, no display proof.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "source_key": "Stays",
+      "canonical_value": "Stays",
+      "scratch_value": "Stays",
+      "source_refs": [
+        {
+          "script": "res://scripts/logistics/outpost.gdc",
+          "constant": 284,
+          "line": 216025
+        }
+      ],
+      "Chinese_reference": null,
+      "status": "VISUAL_SOURCE_FORM_CONTEXT",
+      "reason": "Exact visual/outpost asset-context string, no display proof.",
+      "runtime": "NOT_TESTED"
+    }
+  ]
+}
