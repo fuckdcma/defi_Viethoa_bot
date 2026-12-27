@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 150,
+  "proposed_count": 184,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -2785,6 +2785,633 @@
       ],
       "official_zh": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "\n[b][color=#e8c65a]SUPPLY %d[/color][/b]",
+      "base_vi": "\n[b][color=#e8c65a]Vật tư %d[/color][/b]",
+      "proposed_vi": "\n[b][color=#e8c65a]Điểm tiếp tế %d[/color][/b]",
+      "reason": "hud #79 next to base count and cut-off status. Same currency as help_panel #31.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 311747
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "[b]SUPPLY[/b] %d\n",
+      "base_vi": "[b]Vật tư[/b] %d\n",
+      "proposed_vi": "[b]Điểm tiếp tế[/b] %d\n",
+      "reason": "hud #88 before build-cost interface; game currency, not physical supplies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 311787
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Go in and hold the house. Free.",
+      "base_vi": "Cho lính vào trấn giữ ngôi nhà. Không tốn vật tư.",
+      "proposed_vi": "Cho lính vào giữ nhà. Không tốn điểm tiếp tế.",
+      "reason": "fortify_menu #21–25, game cost distinction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fortify_menu.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 305859
+        }
+      ],
+      "official_zh": "进入并守住房子。免费。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Go into the house and hold it, or fortify it with sandbags in every window for a small fee.",
+      "base_vi": "Đưa lính vào giữ nhà, hoặc chi một ít vật tư để gia cố các cửa sổ bằng bao cát.",
+      "proposed_vi": "Cho lính vào giữ nhà, hoặc chi một ít điểm tiếp tế để gia cố tất cả cửa sổ bằng bao cát.",
+      "reason": "ui_guide_words #458, price is game currency; all windows preserved.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "458",
+          "type": "String",
+          "line": 348733
+        }
+      ],
+      "official_zh": "进入房子并驻守，或者花一点费用，在每扇窗户堆上沙袋加固。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One more lorry on a base's road, so more supply.",
+      "base_vi": "Thêm một xe tải trên tuyến tiếp tế của căn cứ để chở được nhiều vật tư hơn.",
+      "proposed_vi": "Thêm một xe tải trên tuyến tiếp tế của căn cứ để nhận thêm điểm tiếp tế.",
+      "reason": "ui_guide_words #609 read together with help_panel supply currency explanation; avoid literal material quantity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "609",
+          "type": "String",
+          "line": 349405
+        }
+      ],
+      "official_zh": "给一座基地的道路再加一辆卡车，补给就会更多。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "What you have to spend. Point at it for what comes in each hour.",
+      "base_vi": "Lượng vật tư hiện có. Rê chuột vào đây để xem lượng vật tư nhận được mỗi giờ.",
+      "proposed_vi": "Số điểm tiếp tế có thể chi. Rê chuột lên để xem số điểm nhận mỗi giờ.",
+      "reason": "ui_guide_words #471 explicitly spendable stock and hourly income.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "471",
+          "type": "String",
+          "line": 348793
+        }
+      ],
+      "official_zh": "你可以花的资源。把指针移上去，可以看到每小时的进账。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Who holds the town, and what holding it is worth: {town}% more on every load your lorries bring. A clock shows while it is changing hands.",
+      "base_vi": "Cho biết phe nào đang giữ thị trấn. Mỗi chuyến xe tiếp tế chở thêm {town}% vật tư. Biểu tượng đồng hồ hiện ra khi thị trấn đang đổi chủ.",
+      "proposed_vi": "Cho biết phe nào đang kiểm soát thị trấn và lợi ích khi giữ nó: mỗi chuyến xe tải mang thêm {town}% điểm tiếp tế. Đồng hồ hiện trong lúc thị trấn đổi chủ.",
+      "reason": "ui_guide_words #361. Preserve currency bonus, ownership, and timer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "361",
+          "type": "String",
+          "line": 348305
+        }
+      ],
+      "official_zh": "这座城镇由谁占领，以及占领它的收益：你的卡车运来的每车补给都会增加 {town}%。城镇易手过程中会显示一个计时。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR STOCK",
+      "base_vi": "Vật tư dự trữ",
+      "proposed_vi": "NGUỒN LỰC HIỆN CÓ",
+      "reason": "ui_guide_words #47–48 defines stock as supply, men, capture points, not solely material stores.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 348785
+        }
+      ],
+      "official_zh": "你的储备",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your one currency. It pays for bases, buildings, men and vehicles; ",
+      "base_vi": "Vật tư là đơn vị tiền tệ duy nhất. Bạn dùng vật tư để xây căn cứ, công trình, tuyển lính và mua xe. ",
+      "proposed_vi": "Điểm tiếp tế là đơn vị tiền tệ duy nhất. Bạn dùng điểm để xây căn cứ, công trình, tuyển binh sĩ và mua xe; ",
+      "reason": "help_panel #31–32 is joined help text; retain semicolon and trailing space, explicitly currency.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 308349
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "build it over about half a minute while they hold it. %d supply.",
+      "base_vi": "gia cố nhà trong khoảng nửa phút khi đang giữ nhà. Tốn %d vật tư.",
+      "proposed_vi": "gia cố trong khoảng nửa phút khi đang giữ nhà. Tốn %d điểm tiếp tế.",
+      "reason": "fortify_menu #30, fee with exact placeholder.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fortify_menu.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 305883
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "do the same. Your first town adds %d%% to every delivery your lorries make, the ",
+      "base_vi": "làm điều tương tự. Thị trấn đầu tiên tăng vật tư mỗi chuyến %d%%, thị trấn ",
+      "proposed_vi": "làm điều tương tự. Thị trấn đầu tiên tăng %d%% điểm tiếp tế cho mỗi chuyến xe, thị trấn ",
+      "reason": "help_panel #41–42 joined fragment; retain trailing space and placeholder.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 308389
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "drives from your map edge down the base's road, drops %d supply and goes back ",
+      "base_vi": "chạy từ rìa bản đồ phía bạn theo đường tới căn cứ, giao %d vật tư rồi quay về ",
+      "proposed_vi": "chạy từ rìa bản đồ phía bạn theo đường tới căn cứ, giao %d điểm tiếp tế rồi quay lại ",
+      "reason": "help_panel #35–36 joined fragment, exact currency transfer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 308365
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "for more. A base near an objective flag earns up to %.1fx a load; far from the ",
+      "base_vi": "lấy thêm. Căn cứ gần cờ mục tiêu nhận tối đa %.1fx vật tư mỗi chuyến. Ở xa ",
+      "proposed_vi": "lấy thêm. Căn cứ gần cờ mục tiêu nhận tối đa %.1fx điểm tiếp tế mỗi chuyến; xa ",
+      "reason": "help_panel #36–37 joins flags, multiplier. Exact printf and trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 308369
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "where it all comes from",
+      "base_vi": "xem nguồn vật tư",
+      "proposed_vi": "xem nguồn điểm tiếp tế",
+      "reason": "ui_guide_words #471–472 hourly income tooltip, not physical supplies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "472",
+          "type": "String",
+          "line": 348797
+        }
+      ],
+      "official_zh": "查看补给从哪里来",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY DROP  +%s",
+      "base_vi": "Vật tư thả dù  +%s",
+      "proposed_vi": "KIỆN TIẾP TẾ  +%s",
+      "reason": "supply_drop_mark #28 floating map label; physical drop with resource bonus amount.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/supply_drop_mark.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 338665
+        }
+      ],
+      "official_zh": "空投补给  +%s",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "COMING IN",
+      "base_vi": "Sắp có trong",
+      "proposed_vi": "ĐANG TỚI",
+      "reason": "campaign_arrivals #87–90 status after WAITING FOR ROOM, OUT OF FUEL, before IN; not countdown duration. Official 正在赶来.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_arrivals.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 280231
+        }
+      ],
+      "official_zh": "正在赶来",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CRATES",
+      "base_vi": "Số hòm",
+      "proposed_vi": "HÒM ĐẠN",
+      "reason": "hover_plate #122 and hull_readout #121 near ammunition and launchers; Chinese 弹药箱. No numeral in label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 310491
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 312489
+        }
+      ],
+      "official_zh": "弹药箱",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CROUCH",
+      "base_vi": "Đi khom",
+      "proposed_vi": "KHOM NGƯỜI",
+      "reason": "command_rows #26, direct_strip #10, stance_menu #30 between STAND and PRONE; posture not movement.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command_rows.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 295098
+        },
+        {
+          "script": "res://scripts/ui/direct_strip.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 301302
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 337641
+        },
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "222",
+          "type": "String",
+          "line": 338295
+        }
+      ],
+      "official_zh": "蹲下",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "EXCAVATOR",
+      "base_vi": "Máy đào",
+      "proposed_vi": "MÁY XÚC",
+      "reason": "ui_guide_words #557–559, wiki_words #514 and campaign_glass #224 exact equipment name; established glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 282033
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "559",
+          "type": "String",
+          "line": 349181
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "514",
+          "type": "String",
+          "line": 355681
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR MEN AND DIGGERS BUILD IT",
+      "base_vi": "Lính và máy đào sẽ thi công",
+      "proposed_vi": "BINH SĨ VÀ MÁY XÚC CỦA BẠN THI CÔNG",
+      "reason": "sandbox_build_panel #57, Chinese 由你的士兵和挖掘机建造, equipment term and ownership.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_build_panel.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 330529
+        }
+      ],
+      "official_zh": "由你的士兵和挖掘机建造",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HELIPAD",
+      "base_vi": "Bãi đáp",
+      "proposed_vi": "BÃI ĐÁP TRỰC THĂNG",
+      "reason": "ui_guide_words #614 and wiki_words #251 named production/landing site; distinguish generic landing site.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 293326
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "614",
+          "type": "String",
+          "line": 349429
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 354167
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "251",
+          "type": "String",
+          "line": 354793
+        }
+      ],
+      "official_zh": "直升机停机坪",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO GROUND",
+      "base_vi": "Không có mặt đất",
+      "proposed_vi": "KHÔNG CÓ CHỖ ĐẶT",
+      "reason": "command #1221 adjacent placed site and NO TUNNELS. Chinese 无可用地面 (no usable ground), not absence of land itself.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "1221",
+          "type": "String",
+          "line": 291798
+        }
+      ],
+      "official_zh": "无可用地面",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RANK",
+      "base_vi": "Cấp bậc",
+      "proposed_vi": "QUÂN HÀM",
+      "reason": "sandbox_mind #245, ui_guide_sandbox #98 and explanatory text about military rank, official 军衔.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "245",
+          "type": "String",
+          "line": 331005
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "98",
+          "type": "String",
+          "line": 345251
+        }
+      ],
+      "official_zh": "军衔",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SQUARE",
+      "base_vi": "Quảng trường",
+      "proposed_vi": "RĂNG VUÔNG",
+      "reason": "command #1108 option between SAWTOOTH and STRAIGHT; official 方齿形, not town square.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "1108",
+          "type": "String",
+          "line": 291338
+        }
+      ],
+      "official_zh": "方齿形",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "BUNKER",
+      "base_vi": "Boong-ke",
+      "proposed_vi": "HẦM CHIẾN ĐẤU",
+      "reason": "ui_guide_words #697 and wiki_words #307 exact roofed firing position, standard project vocabulary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 294466
+        },
+        {
+          "script": "res://scripts/ui/site_menu.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 334339
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "697",
+          "type": "String",
+          "line": 349793
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 355009
+        }
+      ],
+      "official_zh": "地堡",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TEMPER",
+      "base_vi": "Tinh thần",
+      "proposed_vi": "TÍNH KHÍ",
+      "reason": "dossier #255–257 field temper; Chinese 性格 personality, not morale.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "257",
+          "type": "String",
+          "line": 301784
+        }
+      ],
+      "official_zh": "性格",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SOLDIERS",
+      "base_vi": "Binh lính",
+      "proposed_vi": "BINH SĨ",
+      "reason": "wiki_before #4 / wiki_words #25 and take_down_sign #18 plurals; consistent player-facing glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/take_down_sign.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 339113
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 353781
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 354785
+        }
+      ],
+      "official_zh": "名士兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN AN HOUR",
+      "base_vi": "Lính mỗi giờ",
+      "proposed_vi": "QUÂN SỐ MỖI GIỜ",
+      "reason": "campaign_supply_card #226, rate of replenishment, not physical workers.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "226",
+          "type": "String",
+          "line": 287926
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN LOST",
+      "base_vi": "Quân tổn thất",
+      "proposed_vi": "QUÂN SỐ TỔN THẤT",
+      "reason": "campaign_staff #136 aggregate loss count, natural military label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 287128
+        }
+      ],
+      "official_zh": "兵员损失",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A man costs one manpower and a vehicle costs its crew. It refills by itself, faster for each capture point you hold.",
+      "base_vi": "Mỗi lính tốn một điểm quân số. Mỗi xe tốn số điểm bằng số người trong kíp xe. Quân số tự hồi phục và hồi càng nhanh khi bạn giữ càng nhiều cứ điểm.",
+      "proposed_vi": "Mỗi binh sĩ tốn một điểm quân số. Mỗi xe tốn số điểm tương ứng với số người trong kíp xe. Nguồn quân số tự bổ sung, càng nhanh khi bạn kiểm soát càng nhiều cứ điểm.",
+      "reason": "ui_guide_words #57, refill is resource replenishment rather than recovery of injured soldiers.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 349229
+        }
+      ],
+      "official_zh": "每名士兵消耗 1 点人力，每辆载具按乘员人数消耗。人力会自动回补，你占领的据点越多，回补得越快。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GARRISON",
+      "base_vi": "Trấn giữ",
+      "proposed_vi": "ĐÓNG QUÂN",
+      "reason": "fortify_menu #21–22 named option distinguished from FORTIFY; existing project HUD term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fortify_menu.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 305855
+        }
+      ],
+      "official_zh": "驻守",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PEEK",
+      "base_vi": "Nhìn qua",
+      "proposed_vi": "NHÔ RA QUAN SÁT",
+      "reason": "Source label and Chinese 探头, physically peek out, not look through a window by default.",
+      "script_refs": [],
+      "official_zh": "探头",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HOLD MEN TO REACH THEM",
+      "base_vi": "Chọn lính để áp dụng",
+      "proposed_vi": "CHỌN BINH SĨ ĐỂ ÁP DỤNG",
+      "reason": "sandbox_mind #238, official 选中士兵即可作用于他们, selection action, no interpretation as hold-position order.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "238",
+          "type": "String",
+          "line": 330985
+        }
+      ],
+      "official_zh": "选中士兵即可作用于他们",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the keyboard's pages reach the WITH keys",
+      "base_vi": "Trang bàn phím chồng lên các phím kết hợp",
+      "proposed_vi": "các trang phím tắt áp dụng cả các phím kết hợp",
+      "reason": "hotkeys_page #176–182 ALT/CTRL/SHIFT and WITH label; source says pages extend to combination keys, not that a page overlaps keys.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 309951
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -3137,9 +3764,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 317,
-    "revised_existing_proposals": 8,
-    "new": 0,
+    "seq": 322,
+    "new": 34,
     "V02_frozen": true
   }
 }
