@@ -1,0 +1,78 @@
+{
+  "build": "27690032",
+  "scope": "Army preset menu status and exact joined keyboard help, no gameplay logic.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 156,
+      "english": "%s back to the battle-size force",
+      "old_vi": "%s trở về lực lượng quy mô trận đấu",
+      "new_vi": "Đã khôi phục binh lực chuẩn của %s",
+      "reason": "Preset action status, official 已恢复为标准规模兵力.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 278239
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 173,
+      "english": "%s is empty",
+      "old_vi": "%s trống",
+      "new_vi": "%s chưa có quân",
+      "reason": "Empty side after X command, explicit official 没有兵力.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 278243
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2627,
+      "english": "↑↓ choose     ←→ one     SHIFT+←→ ten     TAB side     R battle-size force     X empty     DELETE remove preset     ESC back",
+      "old_vi": "↑↓ chọn     ←→ một     SHIFT+←→ mười     TAB phe     R lực lượng theo quy mô trận     X làm trống     DELETE xóa mẫu có sẵn     ESC quay lại",
+      "new_vi": "↑↓ chọn     ←→ một     SHIFT+←→ mười     TAB chọn phe     R khôi phục binh lực chuẩn     X làm trống     DELETE xóa cấu hình     ESC quay lại",
+      "reason": "Exact joined alias #72 + #73, align both variants without adding any source keys.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 278291
+        },
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 278295
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 24,
+      "english": "     R battle-size force     X empty     DELETE remove preset     ESC back",
+      "old_vi": "     R lực lượng theo quy mô trận     X làm trống     DELETE xóa mẫu có sẵn     ESC quay lại",
+      "new_vi": "     R khôi phục binh lực chuẩn     X làm trống     DELETE xóa cấu hình     ESC quay lại",
+      "reason": "Exact keyboard help commands R resets to standard force, X empties, DELETE removes preset; preserve spacing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 278295
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

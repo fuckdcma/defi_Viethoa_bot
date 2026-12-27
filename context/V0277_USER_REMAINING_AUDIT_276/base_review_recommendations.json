@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 524,
+  "proposed_count": 530,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -10412,6 +10412,102 @@
       ],
       "official_zh": "你给 AI 一方的单位下达命令后，它就归你指挥，直到你交还：按 BACKSPACE，或在【小队】页点击【全部交还】。",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "name this matchup",
+      "base_vi": "Đặt tên cho cặp đấu",
+      "proposed_vi": "Đặt tên cho trận đối đầu",
+      "reason": "Army preset stores both sides under one name, not a pair of players.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 278231
+        }
+      ],
+      "official_zh": "为这场对阵命名",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ENTER to name this matchup",
+      "base_vi": "Nhấn Enter để đặt tên cặp đấu",
+      "proposed_vi": "Nhấn Enter để đặt tên trận đối đầu",
+      "reason": "Same source-context naming prompt; align name this matchup.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 278383
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Sell somebody, TAB to another squad, or N to start one.[/color]\n",
+      "base_vi": "Bớt lính, nhấn Tab để đổi đội hoặc N để lập tiểu đội mới.[/color]\n",
+      "proposed_vi": "Bớt quân, nhấn Tab để đổi tiểu đội hoặc N để lập tiểu đội mới.[/color]\n",
+      "reason": "Loadout squad capacity message; squad specifically tiểu đội. Preserve BBCode closing and newline.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 316833
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "what you are taking in. Nothing replaces the specialists you lose.",
+      "base_vi": "Chọn lực lượng vào trận. Chuyên gia bị mất sẽ không được bổ sung.",
+      "proposed_vi": "Chọn lực lượng tham chiến. Lính chuyên trách đã mất sẽ không được bổ sung.",
+      "reason": "Loadout specialized military personnel, not civilian experts. Preserve non-replacement semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "168",
+          "type": "String",
+          "line": 316729
+        }
+      ],
+      "official_zh": "你要带进战场的兵力。损失的专业兵种无法补充。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TRAIN MEDEVAC",
+      "base_vi": "Huấn luyện tổ tải thương",
+      "proposed_vi": "Huấn luyện lính tải thương",
+      "reason": "Exact tooltip tent_menu #36 refers to one stretcher bearer rather than whole team; established medical terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 339479
+        }
+      ],
+      "official_zh": "训练医疗后送",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A LOAD OF AMMUNITION",
+      "base_vi": "Một chuyến chở đạn",
+      "proposed_vi": "Lượng đạn mỗi chuyến xe",
+      "reason": "Outpost supply heading above quantity; official 每车弹药.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 304422
+        }
+      ],
+      "official_zh": "每车弹药",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -11585,8 +11681,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 420,
-    "new": 2,
+    "seq": 423,
+    "new": 6,
     "V02_frozen": true
   }
 }
