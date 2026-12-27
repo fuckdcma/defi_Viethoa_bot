@@ -15960,6 +15960,76 @@
         }
       ],
       "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "ping",
+      "current_vi": "đánh dấu",
+      "reason": "Quick-match network latency property and map marker/hotkey contexts share exact key. Numeric network ping means độ trễ while marker means đánh dấu; no global override without actual displayed lookup.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "201",
+          "type": "String",
+          "line": 49199
+        },
+        {
+          "script": "res://scripts/core/net_facts.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 66543
+        },
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 102494
+        },
+        {
+          "script": "res://scripts/ui/high_command_alerts.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 308801
+        },
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "103",
+          "type": "StringName",
+          "line": 309163
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "276",
+          "type": "StringName",
+          "line": 329393
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_spots.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 345901
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 347853
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "In a room: waiting for %d more player%s ...",
+      "current_vi": "Trong phòng: đang chờ thêm %d người chơi%s ...",
+      "reason": "Exact English plural suffix may render s after Vietnamese người chơi if substituted literally. No runtime proof of argument value; preserve the %s contract.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "145",
+          "type": "String",
+          "line": 102578
+        }
+      ],
+      "status": "DYNAMIC_SUFFIX_CONTEXT_PENDING"
     }
   ],
   "superseded_proposals": [
@@ -16011,8 +16081,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 555,
-    "new": 2,
+    "seq": 556,
+    "new": 0,
     "V02_frozen": true
   }
 }
