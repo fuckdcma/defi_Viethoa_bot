@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "3c5847e795cb393660611a41c144a08bedacc1d6",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị.",
+  "base": "ea24948bec43d7097501ef7ff6589d6974f0c492",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -27,7 +27,7 @@
     "verified_place_name": 3,
     "keep_source_form_compact_format": 40,
     "keep_source_form_structured_record": 171,
-    "keep_source_form_log_or_template": 113,
+    "keep_source_form_log_or_template": 121,
     "keep_source_form_alphabet": 5,
     "file_or_resource_reference": 64,
     "keep_source_form_model_node": 4,
@@ -35,7 +35,7 @@
     "keep_source_form_env_identifier": 5,
     "keep_source_form_rig_label": 14,
     "keep_source_form_filename": 1,
-    "keep_source_form_format_unit": 7,
+    "keep_source_form_format_unit": 9,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
     "keep_source_form_field_name": 19,
@@ -45,8 +45,8 @@
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 2986,
-  "remaining_pending": 2502,
+  "total": 2996,
+  "remaining_pending": 2464,
   "row_fields": [
     "path",
     "ordinal",
@@ -17969,6 +17969,66 @@
       5473,
       "keep_source_form_field_name",
       "02_UI:2931 TAA là viết tắt Temporal Anti-Aliasing; giữ dạng token chữ thường, không tự đổi mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      844,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      992,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1097,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1127,
+      "keep_source_form_log_or_template",
+      "Mẫu log [mission] chỉ có cờ dòng lệnh --mission/--missionedit/--missionmenu và đối số printf; giữ đúng cờ và tag, không có vế tự nhiên. Không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1128,
+      "keep_source_form_log_or_template",
+      "Mẫu log [mission] chỉ có cờ dòng lệnh --mission/--missionedit/--missionmenu và đối số printf; giữ đúng cờ và tag, không có vế tự nhiên. Không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1130,
+      "keep_source_form_log_or_template",
+      "Mẫu log [mission] chỉ có cờ dòng lệnh --mission/--missionedit/--missionmenu và đối số printf; giữ đúng cờ và tag, không có vế tự nhiên. Không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      2760,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3050,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      159,
+      "keep_source_form_format_unit",
+      "Dạng hậu tố M có khoảng trắng đầu, đối chiếu nhiều mẫu M trong 01_Game/02_UI về mét hoặc triệu theo bảng; không đủ căn cứ đổi hoa thường, giữ ký hiệu nguồn."
+    ],
+    [
+      "Translated/02_UI.json",
+      160,
+      "keep_source_form_format_unit",
+      "Dạng hậu tố m có khoảng trắng đầu; 01_Game:110 đồng dạng đơn vị thời gian ms, 02_UI:468 và nhiều nhãn khoảng cách dùng m hoặc metres. Giữ ký hiệu đơn vị, không chứng minh không hiển thị."
     ]
   ]
 }

@@ -1,0 +1,583 @@
+{
+  "batch": 174,
+  "base": "ea24948bec43d7097501ef7ff6589d6974f0c492",
+  "new_values": 28,
+  "source_form_decisions": 10,
+  "scope": "Các từ/cụm đơn còn trống được đối chiếu đúng khóa liên quan trong nguồn; không khẳng định các từ riêng đều render hay đã kiểm game.",
+  "rows": [
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3577,
+      "key": "acts",
+      "after": "hoạt động",
+      "evidence": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 1418,
+          "key": "[nettest] %s  aid takes: the joiner's men played the host's acts -- host %d joiner %d%s",
+          "vi": "[nettest] %s  hoạt ảnh cứu thương: binh sĩ máy khách phát hoạt động của máy chủ -- máy chủ %d máy khách %d%s"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3964,
+      "key": "current",
+      "after": "hiện tại",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1114,
+          "key": "Bonus for the current plan",
+          "vi": "Thưởng cho kế hoạch hiện tại"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 6673,
+          "key": "not current",
+          "vi": "không phải bản hiện tại"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4066,
+      "key": "drew",
+      "after": "đã vẽ",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4910,
+          "key": "Take back the last line you drew, if nobody has started on it.",
+          "vi": "Hoàn tác đường bạn vừa vẽ nếu chưa có ai bắt đầu thực hiện."
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2401,
+          "key": "PICK: nothing on the panel drew that (%s)",
+          "vi": "CHỌN: không có gì trên bảng vẽ mục đó (%s)"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4248,
+      "key": "frames",
+      "after": "khung hình",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1850,
+          "key": "Every frame of the last 15 seconds, oldest at the left. The faint line is 60 frames a second: a spike above it is a frame that took longer.",
+          "vi": "Từng khung hình trong 15 giây vừa qua, cũ nhất ở bên trái. Đường mờ biểu thị 60 khung hình mỗi giây; đỉnh vượt lên trên đường là khung hình mất nhiều thời gian hơn."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2110,
+          "key": "Frames a second. 60 is smooth; under 30 you feel it. White is fine, amber is slow, red is too slow.",
+          "vi": "Số khung hình mỗi giây. 60 thì mượt, dưới 30 sẽ thấy giật. Màu trắng là ổn, màu vàng cam là chậm, màu đỏ là quá chậm."
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4251,
+      "key": "fresh",
+      "after": "mới",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 796,
+          "key": "a fresh layout every match from the seed below.",
+          "vi": "mỗi trận dùng bố cục mới, tạo từ mã khởi tạo bên dưới."
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 797,
+          "key": "a fresh layout is generated for every match from the seed below.",
+          "vi": "Mỗi trận sẽ tạo một bố cục bản đồ mới từ mã khởi tạo bên dưới."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1258,
+          "key": "CARRY ON picks up your war where you left it and shows its day and hour. A NEW WAR starts a fresh one",
+          "vi": "TIẾP TỤC sẽ mở lại cuộc chiến từ vị trí lần trước và hiện ngày giờ tương ứng. CUỘC CHIẾN MỚI sẽ bắt đầu lại từ đầu"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4319,
+      "key": "grace",
+      "after": "thời gian gia hạn",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 6069,
+          "key": "no answer inside the grace",
+          "vi": "không có phản hồi trong thời gian gia hạn"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4364,
+      "key": "headless",
+      "after": "không giao diện",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1958,
+          "key": "live on this machine only -- nothing headless can read one, so a ",
+          "vi": "chỉ lưu trên máy này -- chế độ không giao diện không đọc được chúng, vì vậy "
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5221,
+      "key": "seed",
+      "after": "mã khởi tạo",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 796,
+          "key": "a fresh layout every match from the seed below.",
+          "vi": "mỗi trận dùng bố cục mới, tạo từ mã khởi tạo bên dưới."
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1571,
+          "key": "fresh layout every match from the seed below.",
+          "vi": "mỗi trận tạo bố cục mới từ mã khởi tạo bên dưới."
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5229,
+      "key": "sent",
+      "after": "đã gửi",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 106,
+          "key": " · sent",
+          "vi": " · đã gửi"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5329,
+      "key": "slot",
+      "after": "ô",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 846,
+          "key": "A slot pinned to what is on screen · ` flips against it",
+          "vi": "Đã ghim ô A vào nội dung đang hiện trên màn hình · phím ` đổi sang đối chiếu"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 989,
+          "key": "back to the A slot  ·  or double-click the row",
+          "vi": "trở về ô A  ·  hoặc nhấp đúp vào dòng"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5360,
+      "key": "spawns",
+      "after": "các vị trí xuất hiện",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2807,
+          "key": "spawns are spread evenly around the ring, so nobody starts closer in.",
+          "vi": "các vị trí xuất hiện được chia đều quanh vòng tròn, nên không ai khởi đầu ở gần hơn."
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5424,
+      "key": "stretches",
+      "after": "các đoạn",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 813,
+          "key": "A long wave along the ground. Easy to walk, and no two stretches line up.",
+          "vi": "Một dải lượn dài trên mặt đất, dễ đi qua và không có hai đoạn nào thẳng hàng."
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9560,
+          "key": "the stretches must cover the front",
+          "vi": "các đoạn tuyến phải phủ toàn mặt trận"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5433,
+      "key": "structure",
+      "after": "công trình",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9723,
+          "key": "their structure",
+          "vi": "công trình của địch"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 3272,
+          "key": "[structure] unknown material '%s' -- using concrete",
+          "vi": "[structure] vật liệu không xác định '%s' -- dùng bê tông"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5542,
+      "key": "tile",
+      "after": "ô",
+      "evidence": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3145,
+          "key": "the league's board, opened over the lab's page by its own tile; the page is dimmed behind it",
+          "vi": "bảng giải đấu, mở trên trang phòng mô phỏng bằng ô riêng; trang bên dưới được làm mờ"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10502,
+          "key": "with tile %d drawn",
+          "vi": "với ô %d được vẽ"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5575,
+      "key": "tour",
+      "after": "xem toàn cảnh",
+      "evidence": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 2960,
+          "key": "[replay] tour: part %d at film %.1f s",
+          "vi": "[replay] xem toàn cảnh: phần %d ở giây %.1f của phim"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5766,
+      "key": "woken",
+      "after": "đã kích hoạt",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2969,
+          "key": "BATTLE ROYALE: each man one body on the joiner, %d made at the opening, %d woken on the ground",
+          "vi": "SINH TỒN: mỗi binh sĩ một cơ thể trên người tham gia, %d tạo khi mở đầu, %d kích hoạt trên mặt đất"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4799,
+      "key": "nodes",
+      "after": "nút",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 628,
+          "key": " || men=%d(+%d dead,%d ret) nodes=%d draw=%d prim=%dk vram=%dM phys=%.1f proc=%.1fms %s",
+          "vi": " || binh sĩ=%d(+%d chết,%d trở lại) nút=%d lượt vẽ=%d primitive=%dk vram=%dM vật lý=%.1f xử lý=%.1fms %s"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 832,
+          "key": "%d nodes reach nothing he is drawn with: %s%s",
+          "vi": "%d node không trỏ tới thứ dùng để vẽ người đó: %s%s"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3921,
+      "key": "contains",
+      "after": "chứa",
+      "evidence": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 2866,
+          "key": "[probe] %s ray from %.2f found nothing at %v owns=%s contains=%s sdf=%.2f",
+          "vi": "[probe] %s tia từ %.2f không tìm thấy gì tại %v thuộc=%s chứa=%s sdf=%.2f"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4872,
+      "key": "owns",
+      "after": "thuộc",
+      "evidence": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 2865,
+          "key": "[probe] %s falling on a 'floor' at %v vy=%.1f owns=%s sdf=%.2f slides=%d normal=%s",
+          "vi": "[probe] %s rơi trên 'sàn' tại %v vy=%.1f thuộc=%s sdf=%.2f trượt=%d pháp tuyến=%s"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 2866,
+          "key": "[probe] %s ray from %.2f found nothing at %v owns=%s contains=%s sdf=%.2f",
+          "vi": "[probe] %s tia từ %.2f không tìm thấy gì tại %v thuộc=%s chứa=%s sdf=%.2f"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4947,
+      "key": "planting",
+      "after": "trồng cây",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3946,
+          "key": "planting trees and fields",
+          "vi": "đang tạo cây và cánh đồng"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7252,
+          "key": "planting -- %d scrub, %d cactus, %d trees",
+          "vi": "cây trồng -- %d bụi, %d xương rồng, %d cây"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5284,
+      "key": "sighting",
+      "after": "thông tin phát hiện",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4638,
+          "key": "Half-life of a sighting of your infantry. It only knows what its men have seen.",
+          "vi": "Thời gian bán rã của thông tin phát hiện bộ binh. AI chỉ biết những gì quân của nó đã thấy."
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4639,
+          "key": "Half-life of a sighting of your men who stay put: a village, a trench, a point.",
+          "vi": "Thời gian bán rã của thông tin về quân trấn giữ cố định: làng, chiến hào hoặc điểm."
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4640,
+          "key": "Half-life of a sighting of your vehicles.",
+          "vi": "Thời gian bán rã của thông tin phát hiện phương tiện của bạn."
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5507,
+      "key": "terraces",
+      "after": "thềm đất",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8534,
+          "key": "Terraces",
+          "vi": "Thềm đất"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7630,
+          "key": "Rocks, outcrops, stones, cliffs and terraces.",
+          "vi": "Đá, mỏm đá, sỏi, vách đá và thềm đất."
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3848,
+      "key": "changing",
+      "after": "đang thay đổi",
+      "evidence": [
+        {
+          "path": "v0.1.275/04_Extra.json",
+          "ordinal": 237,
+          "key": "%s, a pass of %d ms: %d looking, %d changing, %d telling",
+          "vi": "%s, một lượt %d ms: %d quan sát, %d thay đổi, %d báo"
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5151,
+      "key": "royale",
+      "after": "sinh tồn",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7671,
+          "key": "Royale",
+          "vi": "Sinh tồn"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2967,
+          "key": "BATTLE ROYALE",
+          "vi": "SINH TỒN"
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5952,
+      "key": "MUSHROOM",
+      "after": "ĐÁM MÂY HÌNH NẤM",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3324,
+          "key": "MUSHROOM!",
+          "vi": "ĐÁM MÂY HÌNH NẤM!"
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7516,
+      "key": "RELIEVED",
+      "after": "ĐÃ ĐƯỢC THAY PHIÊN",
+      "evidence": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 4440,
+          "key": "Front command: %s relieved in the line.",
+          "vi": "Bộ tư lệnh mặt trận: %s đã được thay phiên trên tuyến."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2525,
+          "key": "HOLD UNTIL RELIEVED",
+          "vi": "GIỮ VỮNG ĐẾN KHI CÓ QUÂN THAY"
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5995,
+      "key": "NEED",
+      "after": "CẦN",
+      "evidence": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2077,
+          "key": "FORTIFY  NEED %d",
+          "vi": "GIA CỐ  CẦN %d"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4776,
+          "key": "need",
+          "vi": "cần"
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10202,
+      "key": "Upper",
+      "after": "Phía trên",
+      "evidence": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5659,
+          "key": "upper",
+          "vi": "phía trên"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8438,
+          "key": "surrender: '%s' animates none of the upper body",
+          "vi": "đầu hàng: '%s' không tạo hoạt ảnh phần thân trên"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    [
+      "Translated/05_Review.json",
+      844,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      992,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1097,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1127,
+      "keep_source_form_log_or_template",
+      "Mẫu log [mission] chỉ có cờ dòng lệnh --mission/--missionedit/--missionmenu và đối số printf; giữ đúng cờ và tag, không có vế tự nhiên. Không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1128,
+      "keep_source_form_log_or_template",
+      "Mẫu log [mission] chỉ có cờ dòng lệnh --mission/--missionedit/--missionmenu và đối số printf; giữ đúng cờ và tag, không có vế tự nhiên. Không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      1130,
+      "keep_source_form_log_or_template",
+      "Mẫu log [mission] chỉ có cờ dòng lệnh --mission/--missionedit/--missionmenu và đối số printf; giữ đúng cờ và tag, không có vế tự nhiên. Không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      2760,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      3050,
+      "keep_source_form_log_or_template",
+      "Chỉ tag log nguyên văn và đối số printf (hoặc khoảng trắng), không có từ tự nhiên ngoài tag; giữ nguyên tag để khớp log. Chưa xác định vị trí hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      159,
+      "keep_source_form_format_unit",
+      "Dạng hậu tố M có khoảng trắng đầu, đối chiếu nhiều mẫu M trong 01_Game/02_UI về mét hoặc triệu theo bảng; không đủ căn cứ đổi hoa thường, giữ ký hiệu nguồn."
+    ],
+    [
+      "Translated/02_UI.json",
+      160,
+      "keep_source_form_format_unit",
+      "Dạng hậu tố m có khoảng trắng đầu; 01_Game:110 đồng dạng đơn vị thời gian ms, 02_UI:468 và nhiều nhãn khoảng cách dùng m hoặc metres. Giữ ký hiệu đơn vị, không chứng minh không hiển thị."
+    ]
+  ]
+}
