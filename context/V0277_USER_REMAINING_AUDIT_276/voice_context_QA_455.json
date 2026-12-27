@@ -1,0 +1,701 @@
+{
+  "scope": "Direct user-supplied radio moment and heard metadata evidence for distinct localized meanings within fictional display text. No real audio listening, no runtime lookup proof, no canonical substitutions.",
+  "reviewed_conflicts": 12,
+  "radio": 6,
+  "shout": 6,
+  "records": [
+    {
+      "group": "radio",
+      "id": "Hello",
+      "source_line": 19672,
+      "english": "Hello",
+      "proposed_vi": "Xin chào.",
+      "alias_candidates": [
+        {
+          "key": "HELLO?!",
+          "canonical_vi": "CÓ AI KHÔNG?!",
+          "scratch_vi": "CÓ AI KHÔNG?!",
+          "frozen_V02_vi": "CÓ AI KHÔNG?!",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Greeting and joined radio contexts differ from an unanswered call.",
+      "source_refs": [
+        {
+          "pointer": "/moments/a_hey/2",
+          "line": 18697
+        },
+        {
+          "pointer": "/moments/joined/1",
+          "line": 19122
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "radio",
+      "id": "Hold_On",
+      "source_line": 19682,
+      "english": "Hold On",
+      "proposed_vi": "Cố lên!",
+      "alias_candidates": [
+        {
+          "key": "HOLD ON!",
+          "canonical_vi": "Bám chắc vào!",
+          "scratch_vi": "Bám chắc vào!",
+          "frozen_V02_vi": "Bám chắc vào!",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Hang-on radio moment; do not equate with physical gripping.",
+      "source_refs": [
+        {
+          "pointer": "/moments/hang_on/0",
+          "line": 19008
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "radio",
+      "id": "Orders_(Q)",
+      "source_line": 19870,
+      "english": "Orders?",
+      "proposed_vi": "Có lệnh gì không?",
+      "alias_candidates": [
+        {
+          "key": "ORDERS",
+          "canonical_vi": "Mệnh lệnh",
+          "scratch_vi": "Mệnh lệnh",
+          "frozen_V02_vi": "Mệnh lệnh",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        },
+        {
+          "key": "orders",
+          "canonical_vi": "mệnh lệnh",
+          "scratch_vi": "mệnh lệnh",
+          "frozen_V02_vi": "mệnh lệnh",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Selection inquiry; not a UI plural noun.",
+      "source_refs": [
+        {
+          "pointer": "/moments/select/0",
+          "line": 19373
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "radio",
+      "id": "Status",
+      "source_line": 19948,
+      "english": "Status",
+      "proposed_vi": "Tình hình thế nào?",
+      "alias_candidates": [
+        {
+          "key": "STATUS",
+          "canonical_vi": "Trạng thái",
+          "scratch_vi": "Trạng thái",
+          "frozen_V02_vi": "Trạng thái",
+          "matching": "CASE_ONLY"
+        },
+        {
+          "key": "status",
+          "canonical_vi": "trạng thái",
+          "scratch_vi": "trạng thái",
+          "frozen_V02_vi": "trạng thái",
+          "matching": "CASE_ONLY"
+        }
+      ],
+      "reason": "Radio status question, not UI state label.",
+      "source_refs": [
+        {
+          "pointer": "/moments/status_ask/2",
+          "line": 19423
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "radio",
+      "id": "Talk_To_Me",
+      "source_line": 19967,
+      "english": "Talk To Me",
+      "proposed_vi": "Nói đi.",
+      "alias_candidates": [
+        {
+          "key": "TALK TO ME!",
+          "canonical_vi": "Nói đi!",
+          "scratch_vi": "Nói chuyện với tôi đi!",
+          "frozen_V02_vi": "Nói đi!",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Greetings, selection and status inquiry; separate from casualty speech.",
+      "source_refs": [
+        {
+          "pointer": "/moments/a_hey/3",
+          "line": 18698
+        },
+        {
+          "pointer": "/moments/select/14",
+          "line": 19379
+        },
+        {
+          "pointer": "/moments/status_ask/3",
+          "line": 19424
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "radio",
+      "id": "Yes_(Q)",
+      "source_line": 20063,
+      "english": "Yes?",
+      "proposed_vi": "Sao?",
+      "alias_candidates": [
+        {
+          "key": "YES",
+          "canonical_vi": "CÓ",
+          "scratch_vi": "CÓ",
+          "frozen_V02_vi": "CÓ",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        },
+        {
+          "key": "yes",
+          "canonical_vi": "có",
+          "scratch_vi": "có",
+          "frozen_V02_vi": "có",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Selection and repeated selection response; not an affirmative UI option.",
+      "source_refs": [
+        {
+          "pointer": "/moments/select/17",
+          "line": 19382
+        },
+        {
+          "pointer": "/moments/select_spam/5",
+          "line": 19403
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "shout",
+      "id": "BS021",
+      "source_line": 20105,
+      "english": "Set!",
+      "proposed_vi": "Sẵn sàng!",
+      "alias_candidates": [
+        {
+          "key": "SET",
+          "canonical_vi": "THIẾT LẬP",
+          "scratch_vi": "THIẾT LẬP",
+          "frozen_V02_vi": "THIẾT LẬP",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        },
+        {
+          "key": "SET!",
+          "canonical_vi": "ĐÃ VÀO VỊ TRÍ!",
+          "scratch_vi": "ĐÃ VÀO VỊ TRÍ!",
+          "frozen_V02_vi": "SẴN SÀNG!",
+          "matching": "CASE_ONLY"
+        },
+        {
+          "key": " SET",
+          "canonical_vi": " ĐÃ VÀO VỊ TRÍ",
+          "scratch_vi": " ĐÃ VÀO VỊ TRÍ",
+          "frozen_V02_vi": null,
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "The Russian and English takes are readiness/position confirmation, not a settings command.",
+      "source_refs": [
+        {
+          "voice": "east_man1",
+          "take": 21,
+          "file": "EAST_MAN1_BS021_1.wav",
+          "heard": "На позиции!",
+          "heard_line": 20650
+        },
+        {
+          "voice": "east_man2",
+          "take": 20,
+          "file": "EAST_MAN2_BS021_1.wav",
+          "heard": "На позиции!",
+          "heard_line": 21522
+        },
+        {
+          "voice": "east_man3",
+          "take": 23,
+          "file": "EAST_MAN3_BS021_1.wav",
+          "heard": "На позиции!",
+          "heard_line": 22331
+        },
+        {
+          "voice": "west_man1",
+          "take": 68,
+          "file": "WEST_MAN1_BS021_1.wav",
+          "heard": "set",
+          "heard_line": 24070
+        },
+        {
+          "voice": "west_man1",
+          "take": 69,
+          "file": "WEST_MAN1_BS021_2.wav",
+          "heard": "set",
+          "heard_line": 24073
+        },
+        {
+          "voice": "west_man1",
+          "take": 70,
+          "file": "WEST_MAN1_BS021_3.wav",
+          "heard": "i'm set",
+          "heard_line": 24079
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "shout",
+      "id": "BS097",
+      "source_line": 20185,
+      "english": "He's gone!",
+      "proposed_vi": "Đồng đội hy sinh rồi!",
+      "alias_candidates": [
+        {
+          "key": "HE'S GONE",
+          "canonical_vi": "ANH TA MẤT RỒI",
+          "scratch_vi": "ANH TA MẤT RỒI",
+          "frozen_V02_vi": "ANH TA MẤT RỒI",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Heard metadata explicitly identifies loss of friendly soldier.",
+      "source_refs": [
+        {
+          "voice": "east_man1",
+          "take": 125,
+          "file": "EAST_MAN1_BS097_1.wav",
+          "heard": "«Боец убит!",
+          "heard_line": 20368
+        },
+        {
+          "voice": "east_man1",
+          "take": 126,
+          "file": "EAST_MAN1_BS097_2.wav",
+          "heard": "Боец убит!",
+          "heard_line": 20371
+        },
+        {
+          "voice": "east_man2",
+          "take": 97,
+          "file": "EAST_MAN2_BS097_1.wav",
+          "heard": "Боец убит.",
+          "heard_line": 21876
+        },
+        {
+          "voice": "east_man3",
+          "take": 146,
+          "file": "EAST_MAN3_BS097_1.wav",
+          "heard": "Боец убит!",
+          "heard_line": 22052
+        },
+        {
+          "voice": "east_man3",
+          "take": 147,
+          "file": "EAST_MAN3_BS097_2.wav",
+          "heard": "Боец убит!",
+          "heard_line": 22055
+        },
+        {
+          "voice": "west_man1",
+          "take": 326,
+          "file": "WEST_MAN1_BS097_1.wav",
+          "heard": "He's gone.",
+          "heard_line": 23590
+        },
+        {
+          "voice": "west_man1",
+          "take": 327,
+          "file": "WEST_MAN1_BS097_2.wav",
+          "heard": "Friendly's gone.",
+          "heard_line": 23593
+        },
+        {
+          "voice": "west_man1",
+          "take": 328,
+          "file": "WEST_MAN1_BS097_3.wav",
+          "heard": "He's down and gone.",
+          "heard_line": 23596
+        },
+        {
+          "voice": "west_man1",
+          "take": 329,
+          "file": "WEST_MAN1_BS097_4.wav",
+          "heard": "Friendly KIA.",
+          "heard_line": 23599
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "shout",
+      "id": "BS104",
+      "source_line": 20192,
+      "english": "Room clear!",
+      "proposed_vi": "Phòng đã an toàn!",
+      "alias_candidates": [
+        {
+          "key": "ROOM CLEAR!",
+          "canonical_vi": "PHÒNG ĐÃ SẠCH ĐỊCH!",
+          "scratch_vi": "PHÒNG ĐÃ SẠCH ĐỊCH!",
+          "frozen_V02_vi": "PHÒNG ĐÃ SẠCH ĐỊCH!",
+          "matching": "CASE_ONLY"
+        },
+        {
+          "key": "ROOM CLEAR",
+          "canonical_vi": "PHÒNG AN TOÀN",
+          "scratch_vi": "PHÒNG AN TOÀN",
+          "frozen_V02_vi": "PHÒNG AN TOÀN",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "Heard metadata confirms a completed clearance in fictional game dialogue; do not conflate other room status.",
+      "source_refs": [
+        {
+          "voice": "east_man1",
+          "take": 133,
+          "file": "EAST_MAN1_BS104_1.wav",
+          "heard": "Комната зачищена!",
+          "heard_line": 20395
+        },
+        {
+          "voice": "east_man1",
+          "take": 134,
+          "file": "EAST_MAN1_BS104_2.wav",
+          "heard": "В комнате чисто!",
+          "heard_line": 20398
+        },
+        {
+          "voice": "east_man2",
+          "take": 104,
+          "file": "EAST_MAN2_BS104_1.wav",
+          "heard": "Комнату зачистили.",
+          "heard_line": 21204
+        },
+        {
+          "voice": "east_man2",
+          "take": 105,
+          "file": "EAST_MAN2_BS104_2.wav",
+          "heard": "Комната зачищена.",
+          "heard_line": 21207
+        },
+        {
+          "voice": "east_man3",
+          "take": 160,
+          "file": "EAST_MAN3_BS104_1.wav",
+          "heard": "Комнату зачистили!",
+          "heard_line": 22100
+        },
+        {
+          "voice": "east_man3",
+          "take": 161,
+          "file": "EAST_MAN3_BS104_2.wav",
+          "heard": "Комната зачищена!",
+          "heard_line": 22103
+        },
+        {
+          "voice": "west_man1",
+          "take": 350,
+          "file": "WEST_MAN1_BS104_1.wav",
+          "heard": "Room clear.",
+          "heard_line": 23671
+        },
+        {
+          "voice": "west_man1",
+          "take": 351,
+          "file": "WEST_MAN1_BS104_2.wav",
+          "heard": "This room's clear.",
+          "heard_line": 23674
+        },
+        {
+          "voice": "west_man1",
+          "take": 352,
+          "file": "WEST_MAN1_BS104_3.wav",
+          "heard": "My room's clear.",
+          "heard_line": 23677
+        },
+        {
+          "voice": "west_man1",
+          "take": 353,
+          "file": "WEST_MAN1_BS104_4.wav",
+          "heard": "Room secured.",
+          "heard_line": 23680
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "shout",
+      "id": "BS107",
+      "source_line": 20195,
+      "english": "Going down!",
+      "proposed_vi": "Đang đi xuống!",
+      "alias_candidates": [
+        {
+          "key": "GOING DOWN",
+          "canonical_vi": "Đang rơi",
+          "scratch_vi": "Đang rơi",
+          "frozen_V02_vi": "Đang rơi",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        },
+        {
+          "key": "GOING DOWN!",
+          "canonical_vi": "ĐANG XUỐNG!",
+          "scratch_vi": "ĐANG XUỐNG!",
+          "frozen_V02_vi": "ĐANG XUỐNG!",
+          "matching": "CASE_ONLY"
+        }
+      ],
+      "reason": "English metadata explicitly refers to going down a floor, not falling.",
+      "source_refs": [
+        {
+          "voice": "east_man1",
+          "take": 137,
+          "file": "EAST_MAN1_BS107_1.wav",
+          "heard": "Вниз!",
+          "heard_line": 20407
+        },
+        {
+          "voice": "east_man2",
+          "take": 108,
+          "file": "EAST_MAN2_BS107_1.wav",
+          "heard": "Вниз.",
+          "heard_line": 21216
+        },
+        {
+          "voice": "east_man3",
+          "take": 164,
+          "file": "EAST_MAN3_BS107_1.wav",
+          "heard": "Вниз!",
+          "heard_line": 22112
+        },
+        {
+          "voice": "west_man1",
+          "take": 361,
+          "file": "WEST_MAN1_BS107_1.wav",
+          "heard": "Going down.",
+          "heard_line": 23707
+        },
+        {
+          "voice": "west_man1",
+          "take": 362,
+          "file": "WEST_MAN1_BS107_2.wav",
+          "heard": "Going down a floor.",
+          "heard_line": 23710
+        },
+        {
+          "voice": "west_man1",
+          "take": 363,
+          "file": "WEST_MAN1_BS107_3.wav",
+          "heard": "Moving down a floor.",
+          "heard_line": 23713
+        },
+        {
+          "voice": "west_man1",
+          "take": 364,
+          "file": "WEST_MAN1_BS107_4.wav",
+          "heard": "Descending. Descending.",
+          "heard_line": 23716
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "shout",
+      "id": "BS126",
+      "source_line": 20214,
+      "english": "Got him!",
+      "proposed_vi": "Hạ được hắn rồi!",
+      "alias_candidates": [
+        {
+          "key": "GOT HIM!",
+          "canonical_vi": "Bắt được hắn rồi!",
+          "scratch_vi": "Bắt được hắn rồi!",
+          "frozen_V02_vi": "Bắt được hắn rồi!",
+          "matching": "CASE_ONLY"
+        },
+        {
+          "key": "GOT HIM",
+          "canonical_vi": "HẠ ĐƯỢC HẮN",
+          "scratch_vi": "HẠ ĐƯỢC HẮN",
+          "frozen_V02_vi": "HẠ ĐƯỢC HẮN",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "English and Russian metadata confirm enemy defeated, not a captive.",
+      "source_refs": [
+        {
+          "voice": "east_man1",
+          "take": 175,
+          "file": "EAST_MAN1_BS126_1.wav",
+          "heard": "Готов!",
+          "heard_line": 20533
+        },
+        {
+          "voice": "east_man1",
+          "take": 176,
+          "file": "EAST_MAN1_BS126_2.wav",
+          "heard": "Готов!",
+          "heard_line": 20536
+        },
+        {
+          "voice": "east_man2",
+          "take": 131,
+          "file": "EAST_MAN2_BS126_1.wav",
+          "heard": "Готов,",
+          "heard_line": 21294
+        },
+        {
+          "voice": "east_man3",
+          "take": 199,
+          "file": "EAST_MAN3_BS126_1.wav",
+          "heard": "Готов!",
+          "heard_line": 22226
+        },
+        {
+          "voice": "west_man1",
+          "take": 420,
+          "file": "WEST_MAN1_BS126_1.wav",
+          "heard": "Got him!",
+          "heard_line": 23905
+        },
+        {
+          "voice": "west_man1",
+          "take": 421,
+          "file": "WEST_MAN1_BS126_2.wav",
+          "heard": "Took him out!",
+          "heard_line": 23908
+        },
+        {
+          "voice": "west_man1",
+          "take": 422,
+          "file": "WEST_MAN1_BS126_3.wav",
+          "heard": "I got him!",
+          "heard_line": 23911
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    },
+    {
+      "group": "shout",
+      "id": "BS127",
+      "source_line": 20215,
+      "english": "He's down!",
+      "proposed_vi": "Hạ được một tên rồi!",
+      "alias_candidates": [
+        {
+          "key": "HE'S DOWN!",
+          "canonical_vi": "ANH TA GỤC RỒI!",
+          "scratch_vi": "ANH TA GỤC RỒI!",
+          "frozen_V02_vi": "ANH TA GỤC RỒI!",
+          "matching": "CASE_ONLY"
+        },
+        {
+          "key": "HE'S DOWN",
+          "canonical_vi": "ANH TA GỤC RỒI",
+          "scratch_vi": "ANH TA GỤC RỒI",
+          "frozen_V02_vi": "ANH TA GỤC RỒI",
+          "matching": "PUNCTUATION_OR_OTHER_NORMALIZATION"
+        }
+      ],
+      "reason": "English metadata explicitly identifies hostile; do not equate with injured friendly soldier.",
+      "source_refs": [
+        {
+          "voice": "east_man1",
+          "take": 177,
+          "file": "EAST_MAN1_BS127_1.wav",
+          "heard": "Минус один.",
+          "heard_line": 20539
+        },
+        {
+          "voice": "east_man1",
+          "take": 178,
+          "file": "EAST_MAN1_BS127_2.wav",
+          "heard": "Минус один.",
+          "heard_line": 20542
+        },
+        {
+          "voice": "east_man1",
+          "take": 179,
+          "file": "EAST_MAN1_BS127_3.wav",
+          "heard": "Минус один.",
+          "heard_line": 20545
+        },
+        {
+          "voice": "east_man2",
+          "take": 132,
+          "file": "EAST_MAN2_BS127_1.wav",
+          "heard": "минус один.",
+          "heard_line": 21297
+        },
+        {
+          "voice": "east_man3",
+          "take": 200,
+          "file": "EAST_MAN3_BS127_1.wav",
+          "heard": "Минус один!",
+          "heard_line": 22235
+        },
+        {
+          "voice": "west_man1",
+          "take": 423,
+          "file": "WEST_MAN1_BS127_1.wav",
+          "heard": "He's down!",
+          "heard_line": 23914
+        },
+        {
+          "voice": "west_man1",
+          "take": 424,
+          "file": "WEST_MAN1_BS127_2.wav",
+          "heard": "Hostile down!",
+          "heard_line": 23917
+        },
+        {
+          "voice": "west_man1",
+          "take": 425,
+          "file": "WEST_MAN1_BS127_3.wav",
+          "heard": "Enemy down!",
+          "heard_line": 23920
+        },
+        {
+          "voice": "west_man1",
+          "take": 426,
+          "file": "WEST_MAN1_BS127_4.wav",
+          "heard": "Neutralised!",
+          "heard_line": 23923
+        }
+      ],
+      "disposition": "KEEP_CONTEXT_SPECIFIC_PROPOSAL_SEPARATE",
+      "canonical_changes": false
+    }
+  ],
+  "V02_frozen": true,
+  "runtime": "NOT_TESTED"
+}
