@@ -1,0 +1,158 @@
+{
+  "batch": 204,
+  "base": "daafd125cda4ae183cd8d5df7990572659476c5e",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 16,
+  "notes": [
+    "POT exact callsites base_worth, hover_plate, outpost_panel, perf_map_page, after_action, lobby_parts, royale_pact_panel. Nguồn .277 exact patch note 211 (Steam line 40) xác nhận supply runners ở outpost. Không sửa runner ngoài ngữ cảnh rõ hoặc kỹ thuật gameplay."
+  ],
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 4
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 3
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 476,
+      "key": "A DELIVERY",
+      "before": "MỘT CHUYẾN GIAO HÀNG",
+      "after": "MỖI CHUYẾN TIẾP TẾ",
+      "reason": "POT base_worth.gd:226; SUPPLY A DELIVERY nearby, per-delivery value context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3165,
+      "key": "MEDEVACS",
+      "before": "LỰC LƯỢNG TẢI THƯƠNG",
+      "after": "TẢI THƯƠNG",
+      "reason": "POT hover_plate.gd:689/outpost_panel.gd:86,96; compact count label, same as MEDEVAC."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3369,
+      "key": "NEW DICE",
+      "before": "TẠO NGẪU NHIÊN LẠI",
+      "after": "BẢN ĐỒ MỚI",
+      "reason": "POT perf_map_page.gd:166,168, map generator button; NEW MAP same function and phrasing."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4349,
+      "key": "RUNNER",
+      "before": "NGƯỜI VẬN CHUYỂN",
+      "after": "LÍNH TIẾP TẾ",
+      "reason": "POT first_battle/outpost_panel; official patch note .277 confirms supply runners of outpost."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4350,
+      "key": "Runner ready.",
+      "before": "Chiến sĩ vận chuyển đã sẵn sàng.",
+      "after": "Chiến sĩ tiếp tế đã sẵn sàng.",
+      "reason": "Consistent outpost runner role; prose register."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4351,
+      "key": "RUNNERS",
+      "before": "NGƯỜI VẬN CHUYỂN",
+      "after": "LÍNH TIẾP TẾ",
+      "reason": "POT hover_plate/outpost_panel; official .277 supply runner evidence."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5331,
+      "key": "The outpost has no runners left.",
+      "before": "Tiền đồn không còn quân vận chuyển tiếp tế.",
+      "after": "Tiền đồn không còn chiến sĩ tiếp tế.",
+      "reason": "Explicit outpost context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6077,
+      "key": "We've lost a runner.",
+      "before": "Ta đã mất một chiến sĩ vận chuyển.",
+      "after": "Ta mất một chiến sĩ tiếp tế rồi.",
+      "reason": "Consistent established outpost role; natural radio register."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5507,
+      "key": "THEIR BEST",
+      "before": "BINH SĨ XUẤT SẮC CỦA ĐỊCH",
+      "after": "XUẤT SẮC NHẤT PHE ĐỊCH",
+      "reason": "POT after_action.gd:926; superlative best and concise heading."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1878,
+      "key": "KICK",
+      "before": "ĐUỔI KHỎI PHÒNG",
+      "after": "ĐUỔI",
+      "reason": "POT lobby_parts.gd:220 and CONFIRM KICK, button label."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2151,
+      "key": "NO ALLY",
+      "before": "KHÔNG ĐỒNG MINH",
+      "after": "CHƯA CÓ ĐỒNG MINH",
+      "reason": "POT royale_pact_panel.gd:140, alliance state."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 908,
+      "key": "%d RUNNERS AT MOST",
+      "before": "TỐI ĐA %d NGƯỜI VẬN CHUYỂN",
+      "after": "TỐI ĐA %d LÍNH TIẾP TẾ",
+      "reason": "Count label; align outpost RUNNERS, preserve %d."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 945,
+      "key": "%d/%d RUNNERS",
+      "before": "%d/%d NGƯỜI VẬN CHUYỂN",
+      "after": "%d/%d LÍNH TIẾP TẾ",
+      "reason": "Count label; align outpost RUNNERS."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2074,
+      "key": "3 RUNNERS AT MOST",
+      "before": "TỐI ĐA 3 NGƯỜI VẬN CHUYỂN",
+      "after": "TỐI ĐA 3 LÍNH TIẾP TẾ",
+      "reason": "Align count label, preserve 3."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6425,
+      "key": "NO RUNNERS",
+      "before": "KHÔNG CÓ NGƯỜI VẬN CHUYỂN",
+      "after": "KHÔNG CÓ LÍNH TIẾP TẾ",
+      "reason": "Align outpost role."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7850,
+      "key": "RUNNER COMING",
+      "before": "NGƯỜI VẬN CHUYỂN ĐANG TỚI",
+      "after": "LÍNH TIẾP TẾ ĐANG TỚI",
+      "reason": "Align outpost role, concise HUD label."
+    }
+  ]
+}

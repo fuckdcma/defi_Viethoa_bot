@@ -152,3 +152,5 @@ Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước 
 - Đồ họa: POTATO = TỐI THIỂU, ULTRA LOW = SIÊU THẤP, EXTREME = CỰC HẠN; không dùng cùng nhãn cho các preset riêng. BATTLES trong Performance Lab = TRẬN THỬ. Tham chiếu ảnh hướng dẫn cộng đồng: https://allthings.how/defilade-graphics-settings/ ; chưa kiểm thử trực tiếp.
 
 - Lô 200: NEAR/MID/FAR = GẦN/GIỮA/XA khi là ba lựa chọn vị trí căn cứ tiền phương (GIỮA là mức vị trí trung gian, không khẳng định giữa bản đồ). MORALE BROKEN = SĨ KHÍ SUY SỤP, nhất quán MORALE. Căn cứ: câu FOB ở nguồn cũ và delta 01_Game:180.
+
+- Lô 204: RUNNER/RUNNERS tại tiền đồn = LÍNH TIẾP TẾ, văn xuôi chiến sĩ tiếp tế, nguồn POT outpost_panel/hover_plate và patch note .277 exact (delta 06_PatchNotes:211). Khi runner là người được cử đi quan sát hoặc vai trò khác, xét riêng. MEDEVACS trong nhãn đếm = TẢI THƯƠNG. KICK phòng chờ = ĐUỔI; NEW DICE trong Performance map = BẢN ĐỒ MỚI; A DELIVERY trong base_worth = MỖI CHUYẾN TIẾP TẾ.

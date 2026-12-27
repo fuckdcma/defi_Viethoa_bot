@@ -416,3 +416,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 203 — rà phần tiếng Anh còn sót trong giá trị đã điền
 - 1 khóa mới (exe), 11 sửa cũ; chuẩn hóa tệp, bộ nhớ GPU và mã khởi tạo ở nhãn/log người đọc. Giữ nguyên ID, token seed= và danh xưng/mã chuẩn.
+
+### Lô 204 — rút gọn nhãn UI theo callsite chính xác
+- 16 sửa cũ: A DELIVERY, MEDEVACS, NEW DICE, KICK, NO ALLY, THEIR BEST và thống nhất runner ở tiền đồn = LÍNH TIẾP TẾ (văn xuôi: chiến sĩ tiếp tế).
