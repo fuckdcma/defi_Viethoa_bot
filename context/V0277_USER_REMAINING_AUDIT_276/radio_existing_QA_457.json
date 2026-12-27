@@ -1,0 +1,2369 @@
+{
+  "scope": "Review all 78 already present source-path radio POT keys against exact user asset moments. Separate status and UI collisions; no global rewrite.",
+  "checked_keys": 78,
+  "new_base_proposals": [
+    {
+      "english": "MAN DOWN",
+      "base_vi": "Có người bị thương.",
+      "proposed_vi": "Có người gục rồi!",
+      "reason": "Exact battle_shouts and radio buddy_dead/man_down indicate downed comrade, not merely injured; no identity or casualty condition guessed.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "494",
+          "type": "String",
+          "line": 141161
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 1440,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Man Down",
+      "radio_source_line": 19813,
+      "radio_moments": [
+        {
+          "asset_line": 18851,
+          "pointer": "/moments/buddy_dead/0"
+        },
+        {
+          "asset_line": 19179,
+          "pointer": "/moments/man_down/0"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NICE SHOT",
+      "base_vi": "Bắn đẹp lắm.",
+      "proposed_vi": "Bắn hay lắm!",
+      "reason": "Exact battle_shouts and kill_reply moment. Natural game speech, not literal đẹp.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "572",
+          "type": "String",
+          "line": 141505
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 1550,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Nice Shot",
+      "radio_source_line": 19840,
+      "radio_moments": [
+        {
+          "asset_line": 19140,
+          "pointer": "/moments/kill_reply/0"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HELP ME",
+      "base_vi": "Cứu tôi với.",
+      "proposed_vi": "Cứu tôi với!",
+      "reason": "Exact battle_shouts and drag moment: urgent cry.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "505",
+          "type": "String",
+          "line": 141209
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 765,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Help Me",
+      "radio_source_line": 19673,
+      "radio_moments": [
+        {
+          "asset_line": 18963,
+          "pointer": "/moments/drag/3"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "STAY LOW",
+      "base_vi": "Cúi xuống",
+      "proposed_vi": "Cúi thấp!",
+      "reason": "Exact squad_talk and hold/sniper/taking_fire radio moments. Natural short fictional spoken label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "1035",
+          "type": "String",
+          "line": 27439
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 14630,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_talk.gd:1188"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Stay Low",
+      "radio_source_line": 19952,
+      "radio_moments": [
+        {
+          "asset_line": 19046,
+          "pointer": "/moments/hold/6"
+        },
+        {
+          "asset_line": 19419,
+          "pointer": "/moments/sniper/2"
+        },
+        {
+          "asset_line": 19460,
+          "pointer": "/moments/taking_fire/7"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "new_collisions": [
+    {
+      "key": "STATUS",
+      "current_vi": "Trạng thái",
+      "reason": "hover_plate UI noun Trạng thái vs status_ask radio question Tình hình thế nào? Same exact uppercase key.",
+      "references": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 310691
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 38000,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hover_plate.gd:773"
+          ]
+        }
+      ],
+      "radio_source_line": 19948,
+      "radio_moments": [
+        {
+          "asset_line": 19423,
+          "pointer": "/moments/status_ask/2"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "INCOMING",
+      "current_vi": "Đang đến",
+      "reason": "Campaign and defend warning label, battle_shouts and air/incoming radio warning. Neutral existing translation can differ from radio exclamation; no blanket substitution.",
+      "references": [
+        {
+          "script": "res://scripts/ai/prone_tactics.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 22405
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "485",
+          "type": "String",
+          "line": 141121
+        },
+        {
+          "script": "res://scripts/modes/campaign_radar_ring.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 251764
+        },
+        {
+          "script": "res://scripts/ui/defend_front_warning.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 298398
+        },
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 298484
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 27833,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/campaign_radar_ring.gd:40",
+            "scripts/ui/defend_front_warning.gd:343 scripts/ui/defend_hud.gd:278",
+            "scripts/ui/defend_hud.gd:314"
+          ]
+        }
+      ],
+      "radio_source_line": 19769,
+      "radio_moments": [
+        {
+          "asset_line": 18793,
+          "pointer": "/moments/air/4"
+        },
+        {
+          "asset_line": 19113,
+          "pointer": "/moments/incoming/0"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "SPECIALIST",
+      "current_vi": "Chuyên biệt",
+      "reason": "Campaign generals/staff adjective, official 专精; radio rank_specialist refers to rank. Current specialization UI proposal must not be replaced by an unverified rank.",
+      "references": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 167149
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 287164
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 33909,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_staff.gd:42"
+          ]
+        }
+      ],
+      "radio_source_line": 19946,
+      "radio_moments": [
+        {
+          "asset_line": 19327,
+          "pointer": "/moments/rank_specialist/0"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "THINKING",
+      "current_vi": "AI hoạt động",
+      "reason": "Sandbox mind UI indicator (AI hoạt động) vs radio thinking nonverbal descriptor. Maintain prior UI proposal without claiming voice resolved.",
+      "references": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "315",
+          "type": "String",
+          "line": 331237
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "137",
+          "type": "String",
+          "line": 343151
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 40711,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/sandbox_mind.gd:1470",
+            "scripts/ui/ui_guide_sandbox.gd:100"
+          ]
+        }
+      ],
+      "radio_source_line": 19993,
+      "radio_moments": [
+        {
+          "asset_line": 19466,
+          "pointer": "/moments/thinking/1"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "ON IT",
+      "current_vi": "Được rồi.",
+      "reason": "gun_panel UI state, official 已就位, versus radio ack_move acknowledgement Tôi làm đây. Shared literal cannot identify current speaker or context.",
+      "references": [
+        {
+          "script": "res://scripts/ui/gun_panel.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 308025
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 1625,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "line": 58949,
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        }
+      ],
+      "radio_source_line": 19856,
+      "radio_moments": [
+        {
+          "asset_line": 18759,
+          "pointer": "/moments/ack_move/12"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "OVER",
+      "current_vi": "KẾT THÚC",
+      "reason": "Defend/survival/lab end state and scope view reference vs radio over termination. Radio voice Hết and UI Kết thúc distinct; retain current.",
+      "references": [
+        {
+          "script": "res://scripts/modes/defend.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 254896
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 272988
+        },
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 334491
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 396595
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 49643,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/weapons/scope_view.gd:1088"
+          ]
+        },
+        {
+          "line": 50514,
+          "refs": [
+            "scripts/weapons/scope_view.gd:1088"
+          ]
+        },
+        {
+          "line": 64779,
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:33"
+          ]
+        }
+      ],
+      "radio_source_line": 19876,
+      "radio_moments": [
+        {
+          "asset_line": 19261,
+          "pointer": "/moments/over/0"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "ATTACKING",
+      "current_vi": "Tấn công",
+      "reason": "Campaign unit card status label vs battle_cry voice; existing Tấn công is compatible as neutral label, but voice variant Đang tấn công! not global.",
+      "references": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 167021
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 289124
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 34379,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_unit_card.gd:42"
+          ]
+        }
+      ],
+      "radio_source_line": 19525,
+      "radio_moments": [
+        {
+          "asset_line": 18844,
+          "pointer": "/moments/battle_cry/1"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    }
+  ],
+  "existing_CLEAR_collision_extended": true,
+  "records": [
+    {
+      "key": "ADVANCING",
+      "scratch_vi": "Đang tiến lên",
+      "radio_candidate_vi": "Đang tiến lên.",
+      "pot_source": [
+        {
+          "line": 65,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19229,
+          "pointer": "/moments/moving/6"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "COVER ME",
+      "scratch_vi": "Yểm trợ cho tôi.",
+      "radio_candidate_vi": "Yểm trợ tôi!",
+      "pot_source": [
+        {
+          "line": 330,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18928,
+          "pointer": "/moments/cover_me/0"
+        },
+        {
+          "asset_line": 19343,
+          "pointer": "/moments/reload/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "FIRE IN THE HOLE",
+      "scratch_vi": "Sắp nổ!",
+      "radio_candidate_vi": "Sắp nổ!",
+      "pot_source": [
+        {
+          "line": 525,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18972,
+          "pointer": "/moments/engineer/3"
+        },
+        {
+          "asset_line": 19007,
+          "pointer": "/moments/grenade_out/2"
+        },
+        {
+          "asset_line": 19368,
+          "pointer": "/moments/rocket_out/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GET DOWN",
+      "scratch_vi": "Nằm xuống!",
+      "radio_candidate_vi": "Nằm xuống!",
+      "pot_source": [
+        {
+          "line": 560,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19002,
+          "pointer": "/moments/grenade_in/1"
+        },
+        {
+          "asset_line": 19115,
+          "pointer": "/moments/incoming/2"
+        },
+        {
+          "asset_line": 19418,
+          "pointer": "/moments/sniper/1"
+        },
+        {
+          "asset_line": 19459,
+          "pointer": "/moments/taking_fire/6"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GET OUT",
+      "scratch_vi": "Ra ngoài.",
+      "radio_candidate_vi": "Ra ngoài!",
+      "pot_source": [
+        {
+          "line": 580,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18937,
+          "pointer": "/moments/crew_burning/1"
+        },
+        {
+          "asset_line": 18980,
+          "pointer": "/moments/fall_back/5"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GO GO GO",
+      "scratch_vi": "Tiến! Tiến! Tiến!",
+      "radio_candidate_vi": "Đi! Đi! Đi!",
+      "pot_source": [
+        {
+          "line": 605,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18827,
+          "pointer": "/moments/assault/2"
+        },
+        {
+          "asset_line": 18935,
+          "pointer": "/moments/covering/4"
+        },
+        {
+          "asset_line": 19225,
+          "pointer": "/moments/moving/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GOING",
+      "scratch_vi": "Đi",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 620,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18770,
+          "pointer": "/moments/ack_move/22"
+        },
+        {
+          "asset_line": 19214,
+          "pointer": "/moments/move_spam/6"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GOOD",
+      "scratch_vi": "TỐT",
+      "radio_candidate_vi": "Tốt.",
+      "pot_source": [
+        {
+          "line": 630,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "line": 64554,
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:116"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18707,
+          "pointer": "/moments/a_how/7"
+        },
+        {
+          "asset_line": 19143,
+          "pointer": "/moments/kill_reply/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "HELP ME",
+      "scratch_vi": "Cứu tôi với.",
+      "radio_candidate_vi": "Cứu tôi với!",
+      "pot_source": [
+        {
+          "line": 765,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18963,
+          "pointer": "/moments/drag/3"
+        }
+      ],
+      "disposition": "BASE_PROPOSAL"
+    },
+    {
+      "key": "I NEED A MEDIC",
+      "scratch_vi": "Tôi cần quân y!",
+      "radio_candidate_vi": "Tôi cần quân y!",
+      "pot_source": [
+        {
+          "line": 970,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19184,
+          "pointer": "/moments/man_down/5"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "MAN DOWN",
+      "scratch_vi": "Có người bị thương.",
+      "radio_candidate_vi": "Có người gục rồi!",
+      "pot_source": [
+        {
+          "line": 1440,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18851,
+          "pointer": "/moments/buddy_dead/0"
+        },
+        {
+          "asset_line": 19179,
+          "pointer": "/moments/man_down/0"
+        }
+      ],
+      "disposition": "BASE_PROPOSAL"
+    },
+    {
+      "key": "NICE SHOT",
+      "scratch_vi": "Bắn đẹp lắm.",
+      "radio_candidate_vi": "Bắn hay lắm!",
+      "pot_source": [
+        {
+          "line": 1550,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19140,
+          "pointer": "/moments/kill_reply/0"
+        }
+      ],
+      "disposition": "BASE_PROPOSAL"
+    },
+    {
+      "key": "ON IT",
+      "scratch_vi": "Được rồi.",
+      "radio_candidate_vi": "Tôi làm đây.",
+      "pot_source": [
+        {
+          "line": 1625,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "line": 58949,
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18759,
+          "pointer": "/moments/ack_move/12"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "REPORT",
+      "scratch_vi": "Báo cáo",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 1795,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "line": 64586,
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:120"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19422,
+          "pointer": "/moments/status_ask/1"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "RETREAT",
+      "scratch_vi": "Rút lui",
+      "radio_candidate_vi": "Rút lui!",
+      "pot_source": [
+        {
+          "line": 1845,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18977,
+          "pointer": "/moments/fall_back/2"
+        },
+        {
+          "asset_line": 19065,
+          "pointer": "/moments/hq_fall_back/1"
+        },
+        {
+          "asset_line": 19254,
+          "pointer": "/moments/objective_lost/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SURPRISED",
+      "scratch_vi": "Ngạc nhiên",
+      "radio_candidate_vi": "(Ngạc nhiên)",
+      "pot_source": [
+        {
+          "line": 2010,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19445,
+          "pointer": "/moments/surprised/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "TAKE COVER",
+      "scratch_vi": "Tìm chỗ nấp",
+      "radio_candidate_vi": "Núp đi!",
+      "pot_source": [
+        {
+          "line": 2030,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "line": 64229,
+          "refs": [
+            "scripts/ui/ride_menu.gd:94"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19116,
+          "pointer": "/moments/incoming/3"
+        },
+        {
+          "asset_line": 19420,
+          "pointer": "/moments/sniper/3"
+        },
+        {
+          "asset_line": 19462,
+          "pointer": "/moments/taking_fire/9"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "TAKING FIRE",
+      "scratch_vi": "Đang bị bắn",
+      "radio_candidate_vi": "Đang bị bắn!",
+      "pot_source": [
+        {
+          "line": 2055,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19450,
+          "pointer": "/moments/taking_fire/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "WAIT",
+      "scratch_vi": "Khoan.",
+      "radio_candidate_vi": "Chờ đã.",
+      "pot_source": [
+        {
+          "line": 2285,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19047,
+          "pointer": "/moments/hold/7"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SMOKE OUT",
+      "scratch_vi": "Thả khói!",
+      "radio_candidate_vi": "Thả khói!",
+      "pot_source": [
+        {
+          "line": 11408,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/assault_play.gd:93"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19416,
+          "pointer": "/moments/smoke_out/1"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "MOVING",
+      "scratch_vi": "ĐANG DI CHUYỂN",
+      "radio_candidate_vi": "Đang di chuyển.",
+      "pot_source": [
+        {
+          "line": 12089,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/direct_control.gd:1169",
+            "scripts/ui/army_bar.gd:166 scripts/ui/campaign_unit_card.gd:42",
+            "scripts/ui/dossier.gd:3004 scripts/ui/hover_plate.gd:521",
+            "scripts/ui/hull_readout.gd:834"
+          ]
+        },
+        {
+          "line": 66644,
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:105"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18755,
+          "pointer": "/moments/ack_move/0"
+        },
+        {
+          "asset_line": 19218,
+          "pointer": "/moments/moving/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "TANK",
+      "scratch_vi": "Xe tăng",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 12331,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/interrogation.gd:1230",
+            "scripts/modes/first_battle_acts.gd:2279 scripts/modes/royale_shop.gd:57",
+            "scripts/ui/aar_story.gd:43 scripts/ui/campaign_glass.gd:588",
+            "scripts/ui/command.gd:198 scripts/ui/ui_guide_words.gd:341",
+            "scripts/units/veterancy.gd:656 scripts/vehicles/vehicle.gd:168"
+          ]
+        },
+        {
+          "line": 58148,
+          "refs": [
+            "scripts/ui/force_menu.gd:78 scripts/ui/loadout_menu.gd:35"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18815,
+          "pointer": "/moments/armour/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "TANKS",
+      "scratch_vi": "Xe tăng",
+      "radio_candidate_vi": "Xe tăng!",
+      "pot_source": [
+        {
+          "line": 12337,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/interrogation.gd:1230",
+            "scripts/ui/campaign_arrivals.gd:159 scripts/ui/campaign_glass.gd:578"
+          ]
+        },
+        {
+          "line": 70732,
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:93"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18816,
+          "pointer": "/moments/armour/1"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "NO",
+      "scratch_vi": "KHÔNG",
+      "radio_candidate_vi": "Không.",
+      "pot_source": [
+        {
+          "line": 13545,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/interrogation.gd:322",
+            "scripts/ui/survival_page.gd:135"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18690,
+          "pointer": "/moments/a_heard/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "OUT OF AMMO",
+      "scratch_vi": "Hết đạn",
+      "radio_candidate_vi": "Hết đạn rồi!",
+      "pot_source": [
+        {
+          "line": 14058,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/order_why.gd:34",
+            "scripts/vehicles/hull_aim.gd:36"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18809,
+          "pointer": "/moments/ammo_out/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "ADVANCE",
+      "scratch_vi": "Tiến lên",
+      "radio_candidate_vi": "Tiến lên!",
+      "pot_source": [
+        {
+          "line": 14321,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/soldier_brain.gd:20339",
+            "scripts/ui/ui_guide_sandbox.gd:271"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18830,
+          "pointer": "/moments/assault/5"
+        },
+        {
+          "asset_line": 19049,
+          "pointer": "/moments/hq_advance/1"
+        },
+        {
+          "asset_line": 19228,
+          "pointer": "/moments/moving/5"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "REPAIRING",
+      "scratch_vi": "Đang sửa",
+      "radio_candidate_vi": "Đang sửa chữa.",
+      "pot_source": [
+        {
+          "line": 14436,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/soldier_brain.gd:20343"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18955,
+          "pointer": "/moments/crew_repair/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "ON THE MOVE",
+      "scratch_vi": "Đang di chuyển.",
+      "radio_candidate_vi": "Đang di chuyển.",
+      "pot_source": [
+        {
+          "line": 14482,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_drill.gd:3841",
+            "scripts/ui/hover_plate.gd:635"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18756,
+          "pointer": "/moments/ack_move/1"
+        },
+        {
+          "asset_line": 19222,
+          "pointer": "/moments/moving/12"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "CORPORAL",
+      "scratch_vi": "Hạ sĩ",
+      "radio_candidate_vi": "Hạ sĩ.",
+      "pot_source": [
+        {
+          "line": 14493,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_talk.gd:1075",
+            "scripts/units/veterancy.gd:74"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19318,
+          "pointer": "/moments/rank_corporal/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "STAY LOW",
+      "scratch_vi": "Cúi xuống",
+      "radio_candidate_vi": "Cúi thấp!",
+      "pot_source": [
+        {
+          "line": 14630,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_talk.gd:1188"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19046,
+          "pointer": "/moments/hold/6"
+        },
+        {
+          "asset_line": 19419,
+          "pointer": "/moments/sniper/2"
+        },
+        {
+          "asset_line": 19460,
+          "pointer": "/moments/taking_fire/7"
+        }
+      ],
+      "disposition": "BASE_PROPOSAL"
+    },
+    {
+      "key": "COMMANDER",
+      "scratch_vi": "Chỉ huy trưởng",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 14657,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_talk.gd:152"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19317,
+          "pointer": "/moments/rank_commander/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SERGEANT",
+      "scratch_vi": "Trung sĩ",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 14668,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_talk.gd:152",
+            "scripts/units/veterancy.gd:74"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19324,
+          "pointer": "/moments/rank_sergeant/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "MOVE LEFT",
+      "scratch_vi": "Sang trái!",
+      "radio_candidate_vi": "Sang trái!",
+      "pot_source": [
+        {
+          "line": 18373,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/core/hotkey_book.gd:111"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18988,
+          "pointer": "/moments/flank/4"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "MOVE RIGHT",
+      "scratch_vi": "Sang phải!",
+      "radio_candidate_vi": "Sang phải!",
+      "pot_source": [
+        {
+          "line": 18383,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/core/hotkey_book.gd:112"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18989,
+          "pointer": "/moments/flank/5"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "STOP",
+      "scratch_vi": "Dừng",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 18801,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/core/hotkey_book.gd:144",
+            "scripts/ui/build_ring.gd:921 scripts/ui/perf_lab_panel.gd:998",
+            "scripts/ui/perf_loads_page.gd:163 scripts/ui/perf_loads_page.gd:52"
+          ]
+        },
+        {
+          "line": 65830,
+          "refs": [
+            "scripts/ui/tutorial.gd:355 scripts/ui/wiki/wiki_words.gd:105"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19063,
+          "pointer": "/moments/hq_cease/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "ENEMY",
+      "scratch_vi": "Địch",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 27545,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/mission/mission_system.gd:451",
+            "scripts/modes/first_battle.gd:1660 scripts/modes/first_battle_acts.gd:2258",
+            "scripts/modes/first_battle_acts.gd:2267 scripts/ui/base_worth.gd:490",
+            "scripts/ui/base_worth.gd:95 scripts/ui/command.gd:23038",
+            "scripts/ui/command.gd:23052 scripts/ui/command.gd:4082",
+            "scripts/ui/conquest_hud.gd:118 scripts/ui/front_line_bar.gd:421",
+            "scripts/ui/hover_plate.gd:412 scripts/ui/nuke_countdown.gd:327",
+            "scripts/ui/onemap_reinf_tags.gd:107 scripts/ui/team_roster.gd:424",
+            "scripts/ui/team_roster.gd:427 scripts/ui/team_roster.gd:432",
+            "scripts/ui/world_words.gd:115"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18900,
+          "pointer": "/moments/contact/18"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "VICTORY",
+      "scratch_vi": "CHIẾN THẮNG",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 27765,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/campaign_end.gd:89",
+            "scripts/ui/after_action.gd:656"
+          ]
+        },
+        {
+          "line": 62272,
+          "refs": [
+            "scripts/ui/match_end.gd:405 scripts/ui/match_end.gd:530",
+            "scripts/ui/match_end.gd:592 scripts/ui/match_end.gd:604"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19473,
+          "pointer": "/moments/victory/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "INCOMING",
+      "scratch_vi": "Đang đến",
+      "radio_candidate_vi": "Coi chừng!",
+      "pot_source": [
+        {
+          "line": 27833,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/campaign_radar_ring.gd:40",
+            "scripts/ui/defend_front_warning.gd:343 scripts/ui/defend_hud.gd:278",
+            "scripts/ui/defend_hud.gd:314"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18793,
+          "pointer": "/moments/air/4"
+        },
+        {
+          "asset_line": 19113,
+          "pointer": "/moments/incoming/0"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "FIRE",
+      "scratch_vi": "Bắn",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 28189,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/first_battle_acts.gd:2271",
+            "scripts/ui/campaign_map_guns.gd:458 scripts/ui/sandbox_mind.gd:1368",
+            "scripts/ui/tos_fire_plan.gd:162 scripts/ui/trench_bar.gd:42",
+            "scripts/ui/ui_guide_sandbox.gd:155 scripts/ui/ui_guide_words.gd:121",
+            "scripts/ui/ui_guide_words.gd:151"
+          ]
+        },
+        {
+          "line": 50509,
+          "refs": [
+            "scripts/ui/trench_bar.gd:42"
+          ]
+        },
+        {
+          "line": 66797,
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:106"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18939,
+          "pointer": "/moments/crew_fire/0"
+        },
+        {
+          "asset_line": 19439,
+          "pointer": "/moments/suppress/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "MOVE",
+      "scratch_vi": "Di chuyển",
+      "radio_candidate_vi": "Di chuyển!",
+      "pot_source": [
+        {
+          "line": 28197,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/first_battle_acts.gd:2275",
+            "scripts/modes/first_battle_steps.gd:58 scripts/ui/aar_general.gd:175",
+            "scripts/ui/coach.gd:538 scripts/ui/coach.gd:563",
+            "scripts/ui/ui_guide_words.gd:109"
+          ]
+        },
+        {
+          "line": 66639,
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:105"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19226,
+          "pointer": "/moments/moving/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "CONTACT",
+      "scratch_vi": "Chạm địch",
+      "radio_candidate_vi": "Chạm địch!",
+      "pot_source": [
+        {
+          "line": 28974,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/first_battle_steps.gd:50",
+            "scripts/ui/hold_fire_watch.gd:139"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18890,
+          "pointer": "/moments/contact/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "RPG",
+      "scratch_vi": "Súng hỏa tiễn",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 29919,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/sandbox.gd:2170",
+            "scripts/ui/command.gd:201 scripts/ui/royale_page.gd:26",
+            "scripts/ui/squad_pips.gd:100 scripts/vehicles/kit_armour.gd:31"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19371,
+          "pointer": "/moments/rpg/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "FALL BACK",
+      "scratch_vi": "Rút lui",
+      "radio_candidate_vi": "Rút lui!",
+      "pot_source": [
+        {
+          "line": 30724,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/aar_general.gd:483"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18975,
+          "pointer": "/moments/fall_back/0"
+        },
+        {
+          "asset_line": 19064,
+          "pointer": "/moments/hq_fall_back/0"
+        },
+        {
+          "asset_line": 19253,
+          "pointer": "/moments/objective_lost/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "TRUCK",
+      "scratch_vi": "Xe tải",
+      "radio_candidate_vi": "Xe tải.",
+      "pot_source": [
+        {
+          "line": 31549,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/aar_story.gd:43",
+            "scripts/ui/campaign_glass.gd:588 scripts/ui/ui_guide_words.gd:348",
+            "scripts/units/veterancy.gd:664 scripts/vehicles/vehicle.gd:168"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18819,
+          "pointer": "/moments/armour/4"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "ATTACK",
+      "scratch_vi": "Tấn công",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 31724,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/aar_story.gd:522",
+            "scripts/ui/campaign_staff.gd:42 scripts/ui/conquest_hud.gd:325",
+            "scripts/ui/stance_menu.gd:72 scripts/ui/ui_guide_sandbox.gd:237",
+            "scripts/ui/ui_guide_sandbox.gd:272"
+          ]
+        },
+        {
+          "line": 55884,
+          "refs": [
+            "scripts/modes/sandbox_goals.gd:40 scripts/ui/tester_menu.gd:3292"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18738,
+          "pointer": "/moments/ack_attack/5"
+        },
+        {
+          "asset_line": 18831,
+          "pointer": "/moments/assault/6"
+        },
+        {
+          "asset_line": 19053,
+          "pointer": "/moments/hq_attack/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "CAPTURED",
+      "scratch_vi": "Bị bắt",
+      "radio_candidate_vi": "Bị bắt.",
+      "pot_source": [
+        {
+          "line": 31849,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/after_action.gd:1169",
+            "scripts/ui/campaign_map_roads.gd:209 scripts/ui/dossier.gd:2176"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19446,
+          "pointer": "/moments/surrender/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GENERAL",
+      "scratch_vi": "Tướng",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 31964,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/after_action.gd:755",
+            "scripts/ui/campaign_staff.gd:839"
+          ]
+        },
+        {
+          "line": 58382,
+          "refs": [
+            "scripts/ui/general_league_board.gd:29"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19319,
+          "pointer": "/moments/rank_general/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "FIRE AT WILL",
+      "scratch_vi": "Bắn tự do",
+      "radio_candidate_vi": "Bắn tự do!",
+      "pot_source": [
+        {
+          "line": 32035,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/ammo_readout.gd:56",
+            "scripts/ui/campaign_staff.gd:599"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18731,
+          "pointer": "/moments/ack_attack/17"
+        },
+        {
+          "asset_line": 19059,
+          "pointer": "/moments/hq_attack/6"
+        },
+        {
+          "asset_line": 19442,
+          "pointer": "/moments/suppress/5"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "READY",
+      "scratch_vi": "Sẵn sàng",
+      "radio_candidate_vi": "Sẵn sàng.",
+      "pot_source": [
+        {
+          "line": 32209,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/build_ring.gd:900",
+            "scripts/ui/campaign_base_panel.gd:1142 scripts/ui/command.gd:3397",
+            "scripts/ui/command.gd:3409 scripts/ui/command.gd:3417",
+            "scripts/ui/command.gd:3428 scripts/ui/command.gd:3438",
+            "scripts/ui/command.gd:3459 scripts/ui/lobby_page.gd:1012",
+            "scripts/units/atgm_team.gd:484 scripts/units/drone_operator.gd:216",
+            "scripts/units/mortar_team.gd:561 scripts/units/mortar_team.gd:566"
+          ]
+        },
+        {
+          "line": 62100,
+          "refs": [
+            "scripts/ui/lobby_parts.gd:224"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18800,
+          "pointer": "/moments/almost_reply/3"
+        },
+        {
+          "asset_line": 19392,
+          "pointer": "/moments/select/5"
+        },
+        {
+          "asset_line": 19411,
+          "pointer": "/moments/set/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "HELICOPTER",
+      "scratch_vi": "Trực thăng",
+      "radio_candidate_vi": "Trực thăng!",
+      "pot_source": [
+        {
+          "line": 32275,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_arrivals.gd:161",
+            "scripts/ui/campaign_glass.gd:583"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18789,
+          "pointer": "/moments/air/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "COLONEL",
+      "scratch_vi": "Đại tá",
+      "radio_candidate_vi": "Đại tá.",
+      "pot_source": [
+        {
+          "line": 33880,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_staff.gd:40"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19316,
+          "pointer": "/moments/rank_colonel/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "MAJOR",
+      "scratch_vi": "Thiếu tá",
+      "radio_candidate_vi": "Thiếu tá.",
+      "pot_source": [
+        {
+          "line": 33891,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_staff.gd:40",
+            "scripts/units/veterancy.gd:85"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19321,
+          "pointer": "/moments/rank_major/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SPECIALIST",
+      "scratch_vi": "Chuyên biệt",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 33909,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_staff.gd:42"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19327,
+          "pointer": "/moments/rank_specialist/0"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "ATTACKING",
+      "scratch_vi": "Tấn công",
+      "radio_candidate_vi": "Đang tấn công!",
+      "pot_source": [
+        {
+          "line": 34379,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_unit_card.gd:42"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18844,
+          "pointer": "/moments/battle_cry/1"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "MEDIC",
+      "scratch_vi": "Quân y",
+      "radio_candidate_vi": "Quân y!",
+      "pot_source": [
+        {
+          "line": 34647,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/command.gd:198",
+            "scripts/ui/ui_guide_words.gd:334 scripts/units/soldier_class.gd:55"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19181,
+          "pointer": "/moments/man_down/2"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "REPAIR",
+      "scratch_vi": "Sửa chữa",
+      "radio_candidate_vi": "Sửa chữa.",
+      "pot_source": [
+        {
+          "line": 35230,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/command.gd:4153"
+          ]
+        },
+        {
+          "line": 64199,
+          "refs": [
+            "scripts/ui/ride_menu.gd:103"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18957,
+          "pointer": "/moments/crew_repair/4"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "OPEN FIRE",
+      "scratch_vi": "Khai hỏa",
+      "radio_candidate_vi": "Khai hỏa!",
+      "pot_source": [
+        {
+          "line": 36110,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/command_rows.gd:81",
+            "scripts/ui/dossier.gd:1197 scripts/ui/stance_menu.gd:50",
+            "scripts/ui/stance_menu.gd:72 scripts/units/recon_team.gd:302"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18742,
+          "pointer": "/moments/ack_attack/9"
+        },
+        {
+          "asset_line": 19440,
+          "pointer": "/moments/suppress/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "BREACH",
+      "scratch_vi": "ĐỘT PHÁ",
+      "radio_candidate_vi": "Phá mở lối.",
+      "pot_source": [
+        {
+          "line": 36200,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/command_rows.gd:84",
+            "scripts/ui/direct_strip.gd:205 scripts/ui/direct_strip.gd:325",
+            "scripts/ui/stance_menu.gd:53 scripts/ui/stance_menu.gd:75",
+            "scripts/ui/ui_guide_words.gd:123"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18969,
+          "pointer": "/moments/engineer/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GO",
+      "scratch_vi": "Đi đi",
+      "radio_candidate_vi": "Đi!",
+      "pot_source": [
+        {
+          "line": 36412,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/defend_hud.gd:278",
+            "scripts/ui/direct_strip.gd:353"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18934,
+          "pointer": "/moments/covering/3"
+        },
+        {
+          "asset_line": 19219,
+          "pointer": "/moments/moving/1"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "GOING IN",
+      "scratch_vi": "Tôi vào đây.",
+      "radio_candidate_vi": "Tôi vào đây!",
+      "pot_source": [
+        {
+          "line": 36472,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/defend_hud.gd:314"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18728,
+          "pointer": "/moments/ack_attack/14"
+        },
+        {
+          "asset_line": 18828,
+          "pointer": "/moments/assault/3"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "CLEAR",
+      "scratch_vi": "Xóa",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 36565,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/direct_strip.gd:206",
+            "scripts/ui/direct_strip.gd:326 scripts/ui/hunt_army_view.gd:60",
+            "scripts/ui/perf_loads_page.gd:52 scripts/ui/sandbox_tray.gd:369",
+            "scripts/ui/sandbox_tray.gd:371 scripts/ui/sandbox_tray.gd:406",
+            "scripts/ui/sandbox_tray.gd:408 scripts/ui/stance_menu.gd:75",
+            "scripts/ui/ui_guide_sandbox.gd:236 scripts/ui/ui_guide_sandbox.gd:243"
+          ]
+        },
+        {
+          "line": 50334,
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        },
+        {
+          "line": 50494,
+          "refs": [
+            "scripts/ui/perf_loads_page.gd:52"
+          ]
+        },
+        {
+          "line": 56187,
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:197"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18874,
+          "pointer": "/moments/clear/0"
+        },
+        {
+          "asset_line": 19435,
+          "pointer": "/moments/status_ok/4"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "SOLDIER",
+      "scratch_vi": "Binh sĩ",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 36659,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/dossier.gd:2157",
+            "scripts/ui/hover_plate.gd:466 scripts/ui/take_down_sign.gd:45",
+            "scripts/units/veterancy.gd:1061"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19325,
+          "pointer": "/moments/rank_soldier/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "STATUS",
+      "scratch_vi": "Trạng thái",
+      "radio_candidate_vi": "Tình hình thế nào?",
+      "pot_source": [
+        {
+          "line": 38000,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hover_plate.gd:773"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19423,
+          "pointer": "/moments/status_ask/2"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "RELOADING",
+      "scratch_vi": "Đang nạp đạn",
+      "radio_candidate_vi": "Đang nạp đạn.",
+      "pot_source": [
+        {
+          "line": 38057,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hull_card.gd:411",
+            "scripts/units/atgm_team.gd:487 scripts/weapons/scope_view.gd:1177"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19342,
+          "pointer": "/moments/reload/1"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "RETURNING",
+      "scratch_vi": "Đang trở lại",
+      "radio_candidate_vi": "Đang quay về.",
+      "pot_source": [
+        {
+          "line": 38341,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hull_readout.gd:791"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18982,
+          "pointer": "/moments/fall_back/7"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "ENGAGING",
+      "scratch_vi": "Đang giao chiến.",
+      "radio_candidate_vi": "Đang giao chiến.",
+      "pot_source": [
+        {
+          "line": 38361,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hull_readout.gd:819"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18722,
+          "pointer": "/moments/ack_attack/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SEARCH AND DESTROY",
+      "scratch_vi": "TÌM VÀ DIỆT",
+      "radio_candidate_vi": "Tìm và diệt!",
+      "pot_source": [
+        {
+          "line": 38392,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hunt_army_view.gd:189",
+            "scripts/ui/hunt_hud.gd:278"
+          ]
+        },
+        {
+          "line": 50965,
+          "refs": [
+            "scripts/core/match_config.gd:80 scripts/modes/hunt.gd:56",
+            "scripts/ui/hunt_page.gd:39"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18735,
+          "pointer": "/moments/ack_attack/20"
+        },
+        {
+          "asset_line": 19057,
+          "pointer": "/moments/hq_attack/4"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "THINKING",
+      "scratch_vi": "AI hoạt động",
+      "radio_candidate_vi": "(Đang suy nghĩ)",
+      "pot_source": [
+        {
+          "line": 40711,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/sandbox_mind.gd:1470",
+            "scripts/ui/ui_guide_sandbox.gd:100"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19466,
+          "pointer": "/moments/thinking/1"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    },
+    {
+      "key": "RELOAD",
+      "scratch_vi": "Nạp đạn",
+      "radio_candidate_vi": "Nạp đạn!",
+      "pot_source": [
+        {
+          "line": 42439,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/stats_sheet.gd:250",
+            "scripts/ui/stats_sheet.gd:393 scripts/ui/stats_sheet.gd:507",
+            "scripts/ui/ui_guide_stats.gd:104 scripts/ui/ui_guide_stats.gd:111",
+            "scripts/ui/ui_guide_stats.gd:121 scripts/ui/ui_guide_stats.gd:22",
+            "scripts/ui/unit_stats.gd:419"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19341,
+          "pointer": "/moments/reload/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SOLDIERS",
+      "scratch_vi": "BINH SĨ",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 42834,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/take_down_sign.gd:45"
+          ]
+        },
+        {
+          "line": 67804,
+          "refs": [
+            "scripts/core/patch_notes.gd:43 scripts/ui/wiki/wiki_words.gd:24",
+            "scripts/ui/wiki/wiki_words.gd:81 scripts/ui/wiki/wiki_words.gd:82"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19326,
+          "pointer": "/moments/rank_soldiers/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "REGROUP",
+      "scratch_vi": "Tập hợp lại",
+      "radio_candidate_vi": "Tập hợp lại!",
+      "pot_source": [
+        {
+          "line": 44271,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/ui_guide_sandbox.gd:273"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19080,
+          "pointer": "/moments/hq_regroup/0"
+        },
+        {
+          "asset_line": 19328,
+          "pointer": "/moments/regroup/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "CHARGE",
+      "scratch_vi": "Tấn công!",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 47049,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/ui_guide_words.gd:375"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 18825,
+          "pointer": "/moments/assault/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SNIPER",
+      "scratch_vi": "Lính bắn tỉa",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 48708,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/units/soldier_class.gd:57"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19417,
+          "pointer": "/moments/sniper/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "PRIVATE",
+      "scratch_vi": "Binh nhì",
+      "radio_candidate_vi": "Binh nhì.",
+      "pot_source": [
+        {
+          "line": 48963,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/units/veterancy.gd:74"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19323,
+          "pointer": "/moments/rank_private/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "CAPTAIN",
+      "scratch_vi": "Đại úy",
+      "radio_candidate_vi": "Đại úy.",
+      "pot_source": [
+        {
+          "line": 49053,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/units/veterancy.gd:85"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19315,
+          "pointer": "/moments/rank_captain/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "FIRST LIEUTENANT",
+      "scratch_vi": "Trung úy",
+      "radio_candidate_vi": "Trung úy.",
+      "pot_source": [
+        {
+          "line": 49058,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/units/veterancy.gd:85"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19313,
+          "pointer": "/moments/rank_1lt/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "SECOND LIEUTENANT",
+      "scratch_vi": "Thiếu úy",
+      "radio_candidate_vi": "Thiếu úy.",
+      "pot_source": [
+        {
+          "line": 49063,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/units/veterancy.gd:85"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19314,
+          "pointer": "/moments/rank_2lt/0"
+        }
+      ],
+      "disposition": "KEEP_CURRENT_AFTER_RADIO_COMPARISON"
+    },
+    {
+      "key": "OVER",
+      "scratch_vi": "KẾT THÚC",
+      "radio_candidate_vi": null,
+      "pot_source": [
+        {
+          "line": 49643,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/weapons/scope_view.gd:1088"
+          ]
+        },
+        {
+          "line": 50514,
+          "refs": [
+            "scripts/weapons/scope_view.gd:1088"
+          ]
+        },
+        {
+          "line": 64779,
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:33"
+          ]
+        }
+      ],
+      "source_moments": [
+        {
+          "asset_line": 19261,
+          "pointer": "/moments/over/0"
+        }
+      ],
+      "disposition": "SHARED_KEY_CONTEXT_COLLISION"
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 587,
+  "proposed_count": 591,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -11629,6 +11629,146 @@
       ],
       "official_zh": "得用扳手",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAN DOWN",
+      "base_vi": "Có người bị thương.",
+      "proposed_vi": "Có người gục rồi!",
+      "reason": "Exact battle_shouts and radio buddy_dead/man_down indicate downed comrade, not merely injured; no identity or casualty condition guessed.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "494",
+          "type": "String",
+          "line": 141161
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 1440,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Man Down",
+      "radio_source_line": 19813,
+      "radio_moments": [
+        {
+          "asset_line": 18851,
+          "pointer": "/moments/buddy_dead/0"
+        },
+        {
+          "asset_line": 19179,
+          "pointer": "/moments/man_down/0"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NICE SHOT",
+      "base_vi": "Bắn đẹp lắm.",
+      "proposed_vi": "Bắn hay lắm!",
+      "reason": "Exact battle_shouts and kill_reply moment. Natural game speech, not literal đẹp.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "572",
+          "type": "String",
+          "line": 141505
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 1550,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Nice Shot",
+      "radio_source_line": 19840,
+      "radio_moments": [
+        {
+          "asset_line": 19140,
+          "pointer": "/moments/kill_reply/0"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HELP ME",
+      "base_vi": "Cứu tôi với.",
+      "proposed_vi": "Cứu tôi với!",
+      "reason": "Exact battle_shouts and drag moment: urgent cry.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "505",
+          "type": "String",
+          "line": 141209
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 765,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Help Me",
+      "radio_source_line": 19673,
+      "radio_moments": [
+        {
+          "asset_line": 18963,
+          "pointer": "/moments/drag/3"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "STAY LOW",
+      "base_vi": "Cúi xuống",
+      "proposed_vi": "Cúi thấp!",
+      "reason": "Exact squad_talk and hold/sniper/taking_fire radio moments. Natural short fictional spoken label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "1035",
+          "type": "String",
+          "line": 27439
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 14630,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/squad_talk.gd:1188"
+          ]
+        }
+      ],
+      "radio_source_asset_text": "Stay Low",
+      "radio_source_line": 19952,
+      "radio_moments": [
+        {
+          "asset_line": 19046,
+          "pointer": "/moments/hold/6"
+        },
+        {
+          "asset_line": 19419,
+          "pointer": "/moments/sniper/2"
+        },
+        {
+          "asset_line": 19460,
+          "pointer": "/moments/taking_fire/7"
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -11866,7 +12006,165 @@
           "type": "String",
           "line": 344395
         }
-      ]
+      ],
+      "radio_QA457": {
+        "key": "CLEAR",
+        "current_vi": "Xóa",
+        "reason": "Existing UI action Xóa vs radio clear/status_ok indicates all clear; prior collision now has explicit radio evidence.",
+        "references": [
+          {
+            "script": "res://scripts/ai/cqb_home.gdc",
+            "constant": "83",
+            "type": "String",
+            "line": 12254
+          },
+          {
+            "script": "res://scripts/ai/field_order.gdc",
+            "constant": "4",
+            "type": "String",
+            "line": 15398
+          },
+          {
+            "script": "res://scripts/ai/fire_team.gdc",
+            "constant": "37",
+            "type": "String",
+            "line": 15552
+          },
+          {
+            "script": "res://scripts/ai/garrison_hunt.gdc",
+            "constant": "33",
+            "type": "String",
+            "line": 17892
+          },
+          {
+            "script": "res://scripts/ai/squad.gdc",
+            "constant": "200",
+            "type": "String",
+            "line": 25499
+          },
+          {
+            "script": "res://scripts/core/report_facts.gdc",
+            "constant": "14",
+            "type": "String",
+            "line": 104010
+          },
+          {
+            "script": "res://scripts/fx/battle_shouts.gdc",
+            "constant": "538",
+            "type": "String",
+            "line": 141353
+          },
+          {
+            "script": "res://scripts/logistics/rts_ops.gdc",
+            "constant": "37",
+            "type": "String",
+            "line": 232223
+          },
+          {
+            "script": "res://scripts/mission/tasks/mission_auto_play.gdc",
+            "constant": "3",
+            "type": "String",
+            "line": 244947
+          },
+          {
+            "script": "res://scripts/mission/tasks/mission_checks.gdc",
+            "constant": "15",
+            "type": "String",
+            "line": 245037
+          },
+          {
+            "script": "res://scripts/mission/tasks/mission_library.gdc",
+            "constant": "12",
+            "type": "String",
+            "line": 245431
+          },
+          {
+            "script": "res://scripts/ui/auto_battler_page.gdc",
+            "constant": "41",
+            "type": "String",
+            "line": 278763
+          },
+          {
+            "script": "res://scripts/ui/direct_strip.gdc",
+            "constant": "56",
+            "type": "String",
+            "line": 301394
+          },
+          {
+            "script": "res://scripts/ui/hunt_army_view.gdc",
+            "constant": "20",
+            "type": "String",
+            "line": 313187
+          },
+          {
+            "script": "res://scripts/ui/perf_loads_page.gdc",
+            "constant": "19",
+            "type": "String",
+            "line": 325299
+          },
+          {
+            "script": "res://scripts/ui/sandbox_tray.gdc",
+            "constant": "74",
+            "type": "String",
+            "line": 332227
+          },
+          {
+            "script": "res://scripts/ui/stance_menu.gdc",
+            "constant": "122",
+            "type": "String",
+            "line": 337525
+          },
+          {
+            "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+            "constant": "417",
+            "type": "String",
+            "line": 344395
+          }
+        ],
+        "radio_pot_records": [
+          {
+            "line": 36565,
+            "refs": [
+              "Assets/Audio/radio/lines/lines.json scripts/ui/direct_strip.gd:206",
+              "scripts/ui/direct_strip.gd:326 scripts/ui/hunt_army_view.gd:60",
+              "scripts/ui/perf_loads_page.gd:52 scripts/ui/sandbox_tray.gd:369",
+              "scripts/ui/sandbox_tray.gd:371 scripts/ui/sandbox_tray.gd:406",
+              "scripts/ui/sandbox_tray.gd:408 scripts/ui/stance_menu.gd:75",
+              "scripts/ui/ui_guide_sandbox.gd:236 scripts/ui/ui_guide_sandbox.gd:243"
+            ]
+          },
+          {
+            "line": 50334,
+            "refs": [
+              "scripts/ui/campaign_top_bar.gd:244"
+            ]
+          },
+          {
+            "line": 50494,
+            "refs": [
+              "scripts/ui/perf_loads_page.gd:52"
+            ]
+          },
+          {
+            "line": 56187,
+            "refs": [
+              "scripts/ui/auto_battler_page.gd:197"
+            ]
+          }
+        ],
+        "radio_source_line": 19557,
+        "radio_moments": [
+          {
+            "asset_line": 18874,
+            "pointer": "/moments/clear/0"
+          },
+          {
+            "asset_line": 19435,
+            "pointer": "/moments/status_ok/4"
+          }
+        ],
+        "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+      }
     },
     {
       "key": "%d MATCH%s SINCE THE GAME OPENED",
@@ -12821,6 +13119,294 @@
         }
       ],
       "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "STATUS",
+      "current_vi": "Trạng thái",
+      "reason": "hover_plate UI noun Trạng thái vs status_ask radio question Tình hình thế nào? Same exact uppercase key.",
+      "references": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 310691
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 38000,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hover_plate.gd:773"
+          ]
+        }
+      ],
+      "radio_source_line": 19948,
+      "radio_moments": [
+        {
+          "asset_line": 19423,
+          "pointer": "/moments/status_ask/2"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "INCOMING",
+      "current_vi": "Đang đến",
+      "reason": "Campaign and defend warning label, battle_shouts and air/incoming radio warning. Neutral existing translation can differ from radio exclamation; no blanket substitution.",
+      "references": [
+        {
+          "script": "res://scripts/ai/prone_tactics.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 22405
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "485",
+          "type": "String",
+          "line": 141121
+        },
+        {
+          "script": "res://scripts/modes/campaign_radar_ring.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 251764
+        },
+        {
+          "script": "res://scripts/ui/defend_front_warning.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 298398
+        },
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 298484
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 27833,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/modes/campaign_radar_ring.gd:40",
+            "scripts/ui/defend_front_warning.gd:343 scripts/ui/defend_hud.gd:278",
+            "scripts/ui/defend_hud.gd:314"
+          ]
+        }
+      ],
+      "radio_source_line": 19769,
+      "radio_moments": [
+        {
+          "asset_line": 18793,
+          "pointer": "/moments/air/4"
+        },
+        {
+          "asset_line": 19113,
+          "pointer": "/moments/incoming/0"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "SPECIALIST",
+      "current_vi": "Chuyên biệt",
+      "reason": "Campaign generals/staff adjective, official 专精; radio rank_specialist refers to rank. Current specialization UI proposal must not be replaced by an unverified rank.",
+      "references": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 167149
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 287164
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 33909,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_staff.gd:42"
+          ]
+        }
+      ],
+      "radio_source_line": 19946,
+      "radio_moments": [
+        {
+          "asset_line": 19327,
+          "pointer": "/moments/rank_specialist/0"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "THINKING",
+      "current_vi": "AI hoạt động",
+      "reason": "Sandbox mind UI indicator (AI hoạt động) vs radio thinking nonverbal descriptor. Maintain prior UI proposal without claiming voice resolved.",
+      "references": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "315",
+          "type": "String",
+          "line": 331237
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "137",
+          "type": "String",
+          "line": 343151
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 40711,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/sandbox_mind.gd:1470",
+            "scripts/ui/ui_guide_sandbox.gd:100"
+          ]
+        }
+      ],
+      "radio_source_line": 19993,
+      "radio_moments": [
+        {
+          "asset_line": 19466,
+          "pointer": "/moments/thinking/1"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "ON IT",
+      "current_vi": "Được rồi.",
+      "reason": "gun_panel UI state, official 已就位, versus radio ack_move acknowledgement Tôi làm đây. Shared literal cannot identify current speaker or context.",
+      "references": [
+        {
+          "script": "res://scripts/ui/gun_panel.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 308025
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 1625,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "line": 58949,
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        }
+      ],
+      "radio_source_line": 19856,
+      "radio_moments": [
+        {
+          "asset_line": 18759,
+          "pointer": "/moments/ack_move/12"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "OVER",
+      "current_vi": "KẾT THÚC",
+      "reason": "Defend/survival/lab end state and scope view reference vs radio over termination. Radio voice Hết and UI Kết thúc distinct; retain current.",
+      "references": [
+        {
+          "script": "res://scripts/modes/defend.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 254896
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 272988
+        },
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 334491
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 396595
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 49643,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/weapons/scope_view.gd:1088"
+          ]
+        },
+        {
+          "line": 50514,
+          "refs": [
+            "scripts/weapons/scope_view.gd:1088"
+          ]
+        },
+        {
+          "line": 64779,
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:33"
+          ]
+        }
+      ],
+      "radio_source_line": 19876,
+      "radio_moments": [
+        {
+          "asset_line": 19261,
+          "pointer": "/moments/over/0"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "ATTACKING",
+      "current_vi": "Tấn công",
+      "reason": "Campaign unit card status label vs battle_cry voice; existing Tấn công is compatible as neutral label, but voice variant Đang tấn công! not global.",
+      "references": [
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 167021
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 289124
+        }
+      ],
+      "radio_pot_records": [
+        {
+          "line": 34379,
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/campaign_unit_card.gd:42"
+          ]
+        }
+      ],
+      "radio_source_line": 19525,
+      "radio_moments": [
+        {
+          "asset_line": 18844,
+          "pointer": "/moments/battle_cry/1"
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
     }
   ],
   "superseded_proposals": [
@@ -12872,8 +13458,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 447,
-    "new": 26,
+    "seq": 457,
+    "new": 4,
     "V02_frozen": true
   }
 }
