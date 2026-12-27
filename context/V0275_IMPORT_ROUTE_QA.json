@@ -1,5 +1,5 @@
 {
-  "base": "5c8be1018e7f54be25338b5a7653598875acea03",
+  "base": "381dcc509060ceade06464ce65c627c23b7242aa",
   "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
   "references": [
     {
@@ -27,13 +27,13 @@
   ],
   "coverage": {
     "source_keys": 30022,
-    "primary_nonblank_rows": 24769,
-    "primary_unique_nonblank": 24760,
+    "primary_nonblank_rows": 24771,
+    "primary_unique_nonblank": 24762,
     "catalog_physical_entries": 12042,
     "exact_overlap": 10079,
     "catalog_only_populated": 1963,
-    "primary_only_populated": 14681,
-    "union": 26723,
+    "primary_only_populated": 14683,
+    "union": 26725,
     "blank_primary_keys_with_catalog_value": 0,
     "blank_primary_keys_shadowed_by_other_primary_values": 0,
     "contextual_and_plural_candidates_separate": true,
@@ -3928,7 +3928,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 228,
+  "runtime_checklist_count": 300,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3946,7 +3946,7 @@
     "flags_before": 271,
     "flags_after": 271,
     "not_game_pixel_budget": true,
-    "examples": "WORKSHOP 166,08→66,34 px; SEARCH WORLDWIDE 223,41→185,61 px; METAL 78,31→134,36 px vì tên API cần rõ. 271 cờ còn lại, không phải lỗi fit game."
+    "examples": "AS IT COMES 273,12→235,19 px; BROWSE FOR A FILE 137,81→92,86; STOP HOSTING 173,09→124,70. Cờ tham chiếu 271, không phải game fit."
   },
   "godot_text_qa": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -3962,9 +3962,10 @@
   "runtime_checklist_reconciled": {
     "exact_candidates": 184,
     "context_specific_unfilled": 1,
-    "screenshot_or_font_targets": 11,
+    "screenshot_or_font_targets": 16,
     "game_pass": 0,
-    "catalog_only_priority": 32
+    "catalog_only_priority": 32,
+    "external_render_priority": 67
   },
   "plural_engine_qa": {
     "report": "context/V0275_PLURAL_ENGINE_QA.json",
@@ -3976,7 +3977,7 @@
     "not_real_loader": true
   },
   "pending_dependency": "Đã đề nghị người dùng cung cấp repo hoặc file bộ nạp đang dùng (không cần game) để xác minh lookup trước/sau format; QA nguồn vẫn tiếp tục.",
-  "latest_checked": "2026-12-27T03:55:38.922Z",
+  "latest_checked": "2026-12-27T04:28:56.972Z",
   "catalog_only_exact_index": {
     "report": "context/V0275_CATALOG_ONLY_INDEX_211.json",
     "total": 1963,
@@ -4032,5 +4033,14 @@
     "note": "1.352 POT ui, 1.084 là dòng đã dịch tách từ source dài; 110 ghép; 96 reviewed conflict; 5 fragment; 57 UI supplements. Nếu loader chỉ tra primary exact, cần handle catalog form. Chưa có loader.",
     "priority_short_ui_report": "context/V0275_RUNTIME_PRIORITY_SHORT_UI.json",
     "priority_short_ui_count": 32
+  },
+  "independent_render_reference": {
+    "ja": "https://github.com/mesopie/defilade-ja/blob/852876b4a4ab672f3282979a69f5abdf6f047280/CHANGELOG.md",
+    "babel": "https://github.com/devjoi2018/defilade-babel/blob/80deac40dd2c5a65b4b59962624e0b2acb1d28e5/babel/sources.json",
+    "finding": "Japanese author reports native tutorial subtitles can bypass the normal translation route and wiki lines rendered separately; Babel official source fingerprint index contains composed strings. 5 tutorial chapter composites include 1 · YOUR MEN, so existing primary YOUR MEN translation need not cover whole rendered key. These are independent reference findings, not proof of user's loader error.",
+    "flat_export": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
+    "distinct_candidates": 195,
+    "not_imported": true,
+    "actual_runtime": "NOT_TESTED"
   }
 }

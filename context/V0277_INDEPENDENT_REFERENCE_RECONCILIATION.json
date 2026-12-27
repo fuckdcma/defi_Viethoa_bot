@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "checked_main": "381dcc509060ceade06464ce65c627c23b7242aa",
+  "scope": "Independent public translation reference crosswalk; never copied foreign translations, never installed any mod. Not full .277 official extraction or proof current loader renders each key.",
+  "user_source": {
+    "primary_keys": 30022,
+    "filled": 24771,
+    "pot_catalog": 12042,
+    "user_runtime": "v0.1.277 shown by user on 26/12; no game runtime access in this run"
+  },
+  "reference_ja": {
+    "repo": "https://github.com/mesopie/defilade-ja",
+    "commit": "852876b4a4ab672f3282979a69f5abdf6f047280",
+    "author_reports_build": "v0.1.277, v1.1.3",
+    "dictionary_unique": 7688,
+    "exact_primary_rows": 6950,
+    "blank_primary": 57,
+    "undecided_primary": 14,
+    "non_pot": 199,
+    "non_primary_non_pot": 76,
+    "candidates": 61,
+    "pending": 15,
+    "version_diff": {
+      "previous_commit": "e0684c626eed2825bc2ccbc72fc2710e722ed8f4",
+      "previous_keys": 7474,
+      "latest_keys": 7688,
+      "added_exact": 214,
+      "removed_exact": 0,
+      "added_exact_primary": 196,
+      "added_exact_primary_filled": 196,
+      "added_exact_delta": 183,
+      "added_exact_POT": 186,
+      "added_neither_primary_nor_POT": 4,
+      "limitations": "Commit history spans .274 and .277; author changelog says 26 .277 additions, this is not independently isolated full diff of v0.1.277. 196 exact matches all have primary Vietnamese."
+    }
+  },
+  "reference_babel": {
+    "repo": "https://github.com/devjoi2018/defilade-babel",
+    "commit": "80deac40dd2c5a65b4b59962624e0b2acb1d28e5",
+    "author_reports_build": "v0.1.275",
+    "hashes": 10725,
+    "primary_matches": 7947,
+    "unique": 7941,
+    "blank_before": 59,
+    "blank_after": 57,
+    "undecided_before": 23,
+    "undecided_after": 21,
+    "composed_hashes": 85,
+    "exact_reconstructed": 85,
+    "composed_candidates": 84,
+    "wiki_case_candidates": 49,
+    "standalone_case_candidates": 3,
+    "preserve": 7,
+    "exact_UI_cross_comparison": 727,
+    "lexical_divergences": 130,
+    "reviewed_primary_revisions_batch_229": 11
+  },
+  "output": {
+    "path": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
+    "manifest": "context/render_supplement/V0275_V0277_COMPOSED_UI_MANIFEST.json",
+    "unique_render_candidates": 195,
+    "ja_babel_same_overlap": 2,
+    "primary_overlap": 0,
+    "pot_overlap": 0,
+    "static_errors": 0,
+    "numeric_flags": 0,
+    "optional_union_primary_pot_supplement": 26920,
+    "priority_runtime_total": 300,
+    "runtime_passed": 0
+  },
+  "finding": "Exact composite tutorial keys such as 1  ·  YOUR MEN are absent from primary/POT even though YOUR MEN is translated. Source-based composed candidate 1  ·  BINH SĨ CỦA BẠN created. This supports one possible lookup mismatch; actual user loader unknown. Japanese changelog also reports tutorial subtitle route bypassing normal translation and wiki line-by-line display. No game injection or executable modified.",
+  "pending": "15 third-party-only JA candidates lack user source/context or contain operational weapon-specific material; 2199 primary blank keys remain undecided. Do not treat them as invisible."
+}

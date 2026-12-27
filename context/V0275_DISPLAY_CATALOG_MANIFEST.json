@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time độc lập, không phải bản import đã kiểm thử. Không thay 14 JSON chính, không tự nạp vào game. 10079 trùng khóa bản chính, 0 khác giá trị; 26723 key điền duy nhất nếu ghép hai tập; không phải độ phủ runtime.",
+  "warning": "Danh mục ứng viên render-time độc lập, không phải bản import đã thử. 10079 trùng khóa primary, 0 khác giá trị; 26725 key điền duy nhất nếu ghép hai tập. Nhóm 195 render ngoài POT được giữ riêng, không suy độ phủ runtime.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -7,8 +7,8 @@
     "build": "v0.1.275 Build 27672840",
     "entries": 12772,
     "unique": 12436,
-    "project_main": "5c8be1018e7f54be25338b5a7653598875acea03",
-    "note": "Đồng bộ lô 212–219; 12.042 bản Việt khác nguồn, 367 giữ, 27 chờ. Exact POT 12.436 khóa."
+    "project_main": "381dcc509060ceade06464ce65c627c23b7242aa",
+    "note": "Đồng bộ lô 221–229; 12.042 bản Việt khác nguồn, 367 giữ, 27 chờ. Exact POT 12.436 khóa; render supplement ngoài POT riêng."
   },
   "coverage": {
     "radio_supplement": 479,
@@ -33,22 +33,22 @@
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 283520
+      "characters": 283537
     },
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3288,
-      "characters": 283935
+      "characters": 283914
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 283685
+      "characters": 283675
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 282584
+      "characters": 282581
     },
     {
       "path": "context/display_catalog/part_05.json",
@@ -71,7 +71,7 @@
     "numeric_note": "59 cờ nguồn chính, 19 dòng variant, 5 joined và 12 ngày tháng (cờ cũ); đã xử lý 1 SECOND SQUAD dùng HAI thay số 2. Chưa runtime.",
     "primary_overlap": 10079,
     "primary_catalog_value_conflicts": 0,
-    "combined_unique_nonblank_candidates": 26723
+    "combined_unique_nonblank_candidates": 26725
   },
   "unresolved": [
     {

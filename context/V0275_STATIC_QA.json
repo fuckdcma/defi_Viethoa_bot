@@ -1,7 +1,7 @@
 {
-  "parent": "5c8be1018e7f54be25338b5a7653598875acea03",
-  "batch": 220,
-  "checked": "2026-12-27T03:55:38.922Z",
+  "parent": "381dcc509060ceade06464ce65c627c23b7242aa",
+  "batch": 230,
+  "checked": "2026-12-27T04:28:56.972Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "f8be6c3534dd6525b32394ed1f105af08c418a52",
+      "baseSha": "6066387c0e6813c2e026d25ca784986e8e9a174c",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -42,7 +42,7 @@
       "filled": 2815,
       "unfilled": 886,
       "unchangedValues": 1,
-      "baseSha": "a4ea18f13e8cb280a9622cd02ec38dda5d19ff7b",
+      "baseSha": "02ed110e5c1126e83a407e2fd5a342257a177f7d",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -56,7 +56,7 @@
       "filled": 50,
       "unfilled": 0,
       "unchangedValues": 1,
-      "baseSha": "d9212bc6ea94ffa9218989047564c120ee37b230",
+      "baseSha": "8debe1589b0081d355987ea14d2ae148e22dc890",
       "sourceSha": "81ed168d72b0ed3f4916f917806070234004c955"
     },
     {
@@ -95,10 +95,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8635,
-      "unfilled": 1981,
+      "filled": 8637,
+      "unfilled": 1979,
       "unchangedValues": 2,
-      "baseSha": "5c696c2ab0f27bc19dfd7af6bee3e7b405623e14",
+      "baseSha": "eb7e470a404de8512b08708846da9b35fd50addc",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -202,8 +202,8 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24769,
-    "unfilled": 5253,
+    "filled": 24771,
+    "unfilled": 5251,
     "unchangedValues": 18
   },
   "structuralErrors": [],
@@ -219,25 +219,25 @@
         "path": "context/display_catalog/part_01.json",
         "keys": 3105,
         "rawkeys": 3105,
-        "sha": "6d8dfe4bf93a87ea24fdaa3934df3942cea9804a"
+        "sha": "8917a0ab365f6ac78ea7938e34939bf80c960979"
       },
       {
         "path": "context/display_catalog/part_02.json",
         "keys": 3288,
         "rawkeys": 3288,
-        "sha": "97a490b86d75097a42bdcb774f976d2192001305"
+        "sha": "1c3e48be8080632da668422463129482e0bd18e7"
       },
       {
         "path": "context/display_catalog/part_03.json",
         "keys": 3233,
         "rawkeys": 3233,
-        "sha": "e9df330a2694bf6831def04bcc5648f455dfcb01"
+        "sha": "a2d86c679228198c65f708daecf100b40ab79b8f"
       },
       {
         "path": "context/display_catalog/part_04.json",
         "keys": 2288,
         "rawkeys": 2288,
-        "sha": "32220584c06bdaf7078c75b834a4492cd4661c3b"
+        "sha": "375e89f6bebf5d489c3f2c0c9c4c6539052ee683"
       },
       {
         "path": "context/display_catalog/part_05.json",
@@ -255,7 +255,7 @@
     "numericFlags": 95,
     "primaryOverlap": 10079,
     "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26723,
+    "combinedUniqueNonblank": 26725,
     "pot_exact_union": true
   },
   "crossFileExactDuplicates": {
@@ -282,7 +282,7 @@
   "exactLineQA": {
     "long_20_or_more": 0,
     "short_3_to_19": 33,
-    "note": "Exact trim, equal line counts; short differences reviewed by context, not automatically wrong."
+    "note": "Exact trimmed line conflicts; short differences require context; no automatic merges."
   },
   "numericRows": [
     [
@@ -2285,12 +2285,13 @@
     "conflicts": 0
   },
   "runtime_checklist": {
-    "pending": 228,
+    "pending": 300,
     "passed": 0,
     "exact_candidates": 184,
     "context_specific_unfilled": 1,
-    "screenshot_or_font_targets": 11,
-    "catalog_only_priority": 32
+    "screenshot_or_font_targets": 16,
+    "catalog_only_priority": 32,
+    "external_render_priority": 67
   },
   "godot_independent": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -2320,19 +2321,19 @@
     "stale": 0
   },
   "context_override_readback": {
-    "rows": 70,
-    "overrides": 114,
+    "rows": 75,
+    "overrides": 119,
     "matched_pot_errors": 0,
-    "matched_exact_contexts": 66,
-    "context_only_candidates": 48,
+    "matched_exact_contexts": 67,
+    "context_only_candidates": 52,
     "reference_not_exact": 0,
-    "source_only_reference_groups": 3
+    "source_only_reference_groups": 7
   },
   "queue": {
-    "count": 2201,
+    "count": 2199,
     "groups": {
       "natural_or_other_review": 275,
-      "single_word_review": 770,
+      "single_word_review": 768,
       "format_or_units_only": 7,
       "single_identifier_candidate": 182,
       "format_text_review": 316,
@@ -2342,18 +2343,18 @@
     "signals": {
       "POT_EXACT_UNRESOLVED": 17,
       "NORMALIZED_VARIANT_REVIEW": 60,
-      "LEXICAL_CONTEXT_CANDIDATE": 252,
-      "NO_NEW_CONTEXT": 1872
+      "LEXICAL_CONTEXT_CANDIDATE": 251,
+      "NO_NEW_CONTEXT": 1871
     }
   },
   "remaining": {
-    "blank_keys": 5253,
+    "blank_keys": 5251,
     "source_form_decisions": 3052,
-    "undecided": 2201
+    "undecided": 2199
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_220.json",
-    "verified_primary_catalog_and_anchor_blobs": 24,
+    "report": "context/V0275_INDEPENDENT_QA_230.json",
+    "verified_primary_catalog_and_anchor_blobs": 34,
     "verified_source_pins": 14,
     "unit_tests": 22,
     "errors": 0,
@@ -2362,6 +2363,16 @@
     "actual_runtime": "NOT_TESTED",
     "pot_exact_union_missing": 0,
     "pot_exact_union_extra": 0,
-    "staged_catalog_and_variant_repaired": 2
+    "render_supplement_entries": 195,
+    "render_supplement_errors": 0,
+    "render_supplement_numeric_flags": 0
+  },
+  "render_supplement": {
+    "distinct_candidates": 195,
+    "primary_overlap": 0,
+    "pot_overlap": 0,
+    "ja_pending": 15,
+    "source_form_preserve": 7,
+    "not_runtime": true
   }
 }
