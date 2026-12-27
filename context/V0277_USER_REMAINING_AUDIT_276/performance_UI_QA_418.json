@@ -1,0 +1,136 @@
+{
+  "build": "27690032",
+  "scope": "Generic graphics and performance display text and exact navigation labels; no game mechanics or weapon parameter changes.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 37,
+      "english": " Timed at %s: %.1f → %.1f ms a frame, the battle %.1f → %.1f, drawing %.1f → %.1f.",
+      "old_vi": " Đo tại %s: %.1f → %.1f ms/khung hình, trận đấu %.1f → %.1f, kết xuất %.1f → %.1f.",
+      "new_vi": " Đo tại %s: %.1f → %.1f ms/khung hình, mô phỏng trận đấu %.1f → %.1f, kết xuất %.1f → %.1f.",
+      "reason": "Simulation timing compared with drawing, official 战斗模拟.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 326041
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 42,
+      "english": " · the battle's process %.1f ms a frame, %d a second",
+      "old_vi": " · xử lý trận đấu %.1f ms/khung hình, %d mỗi giây",
+      "new_vi": " · tiến trình trận đấu %.1f ms/khung hình, %d khung hình/giây",
+      "reason": "Same performance readout variant, explicit per-second frame unit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "221",
+          "type": "String",
+          "line": 324761
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 251,
+      "english": "%s: a click steps it round. %s",
+      "old_vi": "%s: nhấp để xoay từng nấc. %s",
+      "new_vi": "%s: nhấp để chuyển sang mức tiếp theo. %s",
+      "reason": "Cycles a map option, not spatial rotation; adjacent size option and official 点击切换.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 325645
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1919,
+      "english": "The AI rows count their own time. With %s off the whole frame was %.1f ms %s, because the battle itself changed.",
+      "old_vi": "Các dòng AI tự tính thời gian xử lý. Khi tắt %s, toàn bộ khung hình mất %.1f ms %s vì bản thân trận đấu thay đổi.",
+      "new_vi": "Các dòng AI chỉ tính thời gian xử lý của từng tác vụ. Khi tắt %s, thời gian mỗi khung hình chênh %.1f ms (%s) vì bản thân trận đấu thay đổi.",
+      "reason": "Difference in whole-frame duration rather than absolute time; adjacent shorter/longer arguments and Chinese 相差.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "292",
+          "type": "String",
+          "line": 324993
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1926,
+      "english": "The battle's process: %.1f ms a frame · %d a second",
+      "old_vi": "Xử lý trận đấu: %.1f ms/khung hình · %d mỗi giây",
+      "new_vi": "Tiến trình trận đấu: %.1f ms/khung hình · %d khung hình/giây",
+      "reason": "Official Chinese 每秒 %d 帧 explicitly identifies frame rate unit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 324549
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1690,
+      "english": "Pick a map and LOAD it to run LOADS, SWITCHES and CHECK MY PC on it. TAKE AWAY takes a part out of the picture ",
+      "old_vi": "Chọn một bản đồ rồi TẢI để chạy các mục THỬ TẢI, CÔNG TẮC và KIỂM TRA MÁY TÍNH trên bản đồ ấy. Mục LOẠI BỎ sẽ bỏ một phần khỏi hình ảnh ",
+      "new_vi": "Chọn một bản đồ rồi TẢI để chạy các mục THỬ TẢI, BẬT/TẮT và KIỂM TRA MÁY trên đó. Nút ẨN sẽ ẩn một thành phần khỏi hình ảnh ",
+      "reason": "Use exact labels LOADS, SWITCHES, CHECK MY PC and TAKE AWAY already translated in this mod; preserve joined trailing space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 325789
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2385,
+      "english": "Times each row's cut (your stop, or its last where it is as now) against the game as it is, by turns, at ",
+      "old_vi": "Lần lượt đo thời gian dựng hình khi áp dụng mức cắt giảm mỗi dòng (mức bạn dừng, hoặc mức cuối hiện tại) so với trò chơi hiện tại, tại ",
+      "new_vi": "Lần lượt đo từng mức giảm chi tiết (mức bạn chọn, hoặc mức cuối nếu vẫn giữ nguyên) so với thiết lập hiện tại của game, ở ",
+      "reason": "Stop means selected slider step; benchmark timing compares current baseline, not stopping measurement.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 326065
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2616,
+      "english": "Zoom out past FROM ZOOM and drag a row to cut it there; each row reads what your move saved. TIME EACH CUT ",
+      "old_vi": "Thu nhỏ qua mức THU PHÓNG BẮT ĐẦU và kéo một dòng để áp dụng mức cắt giảm ở đó; mỗi dòng đo lượng thời gian đã tiết kiệm được. ĐO THỜI GIAN TỪNG HẠNG MỤC ",
+      "new_vi": "Thu nhỏ góc nhìn qua ngưỡng THU PHÓNG BẮT ĐẦU rồi kéo thanh ở một dòng để giảm chi tiết; mỗi dòng cho biết thời gian tiết kiệm được. ĐO TỪNG MỤC ",
+      "reason": "Match exact TIME EACH CUT button caption and threshold label; preserve trailing spaces for joined next fragment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 326105
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
