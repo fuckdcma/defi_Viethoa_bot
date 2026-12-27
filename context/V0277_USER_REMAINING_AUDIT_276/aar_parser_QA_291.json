@@ -1,0 +1,157 @@
+{
+  "build": "27690032",
+  "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+  "parser_source": "res://scripts/ui/aar_general.gdc, Evidence/scripts.json lines 273900-275100",
+  "method": "Conservative static matching of extracted regex constants against placeholder-substituted original and VI fixtures; no engine or actual call-order test. Only mark pending records when two anchored clauses match exact source. Preserve current translated records until runtime proves whether localized text reaches parser or only display layer.",
+  "pending_source_form_decisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4138,
+      "english": "F%d %s: a section of %d held %d s, %d m short of %s, by %d of theirs it sees %d m off -- it clears them and goes on",
+      "pattern_count": 2,
+      "patterns": [
+        "^F([0-9]+) ([A-Z]+): a section of ([0-9]+) held ([0-9]+) s, ([0-9]+) m short of (.+?) ",
+        ", by ([0-9]+) of theirs it sees ([0-9]+) m off -- (.+)$"
+      ],
+      "script_refs": [
+        [
+          "res://scripts/logistics/rts_press.gdc",
+          "31",
+          "String",
+          232915
+        ]
+      ]
+    }
+  ],
+  "populated_potential_parser_collisions": [
+    {
+      "english": "going for the supply drop at (%d,%d), +%d: %d men, %d s",
+      "vi": "đi lấy kiện hàng tiếp tế tại (%d,%d), +%d: %d binh sĩ, %d giây",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^going for the supply drop at "
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "a recon pair, its eyes and its long rifle: %d of %d",
+      "vi": "một tổ trinh sát hai người, người quan sát và súng trường tầm xa: %d trên %d",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^a recon pair, its eyes and its long rifle: ([0-9]+) of ([0-9]+)$"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "F%d %s ends: %s",
+      "vi": "F%d %s kết thúc: %s",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^F([0-9]+) ([A-Z]+) ends: (.+)$"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "F%d %s forming against %s (defence %.0f): wants %s, %d men; assembling at (%d,%d)",
+      "vi": "F%d %s tập hợp chống %s (phòng ngự %.0f): cần %s, %d binh sĩ; tập hợp tại (%d,%d)",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^F([0-9]+) ([A-Z]+) forming against (.+?) ",
+        " \\(defence ([0-9]+)\\): wants (.+?), ([0-9]+) men; assembling at "
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "F%d %s goes (%s): %s, %d men -> %s, defence %.0f%s",
+      "vi": "F%d %s xuất phát (%s): %s, %d binh sĩ -> %s, phòng thủ %.0f%s",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^F([0-9]+) ([A-Z]+) goes \\((.*)\\): (.+?), ([0-9]+) men -> (.+?) "
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "F%d %s lets a section of %d go: %s",
+      "vi": "F%d %s cho một phân đội %d người rời đi: %s",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^(F[0-9]+ [A-Z]+ musters at|the picket off|F[0-9]+ [A-Z]+ lets a section|point [A-Z]'s party|the lorry back)"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "F%d %s musters at (%d,%d) now, %d m %s %s",
+      "vi": "F%d %s hiện tập hợp tại (%d,%d), %d m %s %s",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^(F[0-9]+ [A-Z]+ musters at|the picket off|F[0-9]+ [A-Z]+ lets a section|point [A-Z]'s party|the lorry back)"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "going for the supply drop at (%d,%d), +%d",
+      "vi": "đang đi lấy kiện hàng tiếp tế tại (%d,%d), +%d",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^going for the supply drop at "
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "point %s's party stood %dm off for %ds%s -- walked on",
+      "vi": "nhóm của điểm %s đứng cách %dm trong %ds%s -- tiếp tục đi",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^(F[0-9]+ [A-Z]+ musters at|the picket off|F[0-9]+ [A-Z]+ lets a section|point [A-Z]'s party|the lorry back)"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "point %s's party stuck %dm off -- back to the army",
+      "vi": "nhóm của điểm %s bị kẹt cách %dm -- về lực lượng",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^(F[0-9]+ [A-Z]+ musters at|the picket off|F[0-9]+ [A-Z]+ lets a section|point [A-Z]'s party|the lorry back)"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "the lorry back on the road to (%d,%d)",
+      "vi": "xe tải trở lại đường tới (%d,%d)",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^(F[0-9]+ [A-Z]+ musters at|the picket off|F[0-9]+ [A-Z]+ lets a section|point [A-Z]'s party|the lorry back)"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "their base at (%d,%d) is held after all: %s let go",
+      "vi": "căn cứ địch tại (%d,%d) vẫn do địch giữ: hủy %s",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        " is held after all: (.+?) let go$"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "too few (%d of %d)",
+      "vi": "quá ít (%d trong %d)",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "too few \\(([0-9]+) of ([0-9]+)\\)"
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    },
+    {
+      "english": "two men of a section sent ahead to stake a base at (%d,%d)",
+      "vi": "hai binh sĩ của một phân đội được điều đi đánh dấu căn cứ tại (%d,%d)",
+      "parser_patterns_not_matched_by_vi_fixture": [
+        "^two men of a section sent ahead to stake a base at "
+      ],
+      "source_fixture_matched": true,
+      "runtime_status": "NOT_TESTED"
+    }
+  ],
+  "count_populated_potential_collisions": 14,
+  "runtime": "NOT_TESTED"
+}
