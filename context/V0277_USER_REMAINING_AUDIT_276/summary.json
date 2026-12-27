@@ -3,21 +3,22 @@
   "source_key_count": 29890,
   "base_filled": 5491,
   "target_keys": 24418,
-  "target_filled": 19242,
-  "merged_filled": 24733,
+  "target_filled": 19243,
+  "merged_filled": 24734,
   "total_keys": 29909,
   "official_total": 6853,
   "official_filled": 6815,
   "official_remaining": 38,
-  "blank": 5176,
+  "blank": 5175,
   "counts": {
-    "KEEP_FORMAT_UNIT_HOTKEY": 524,
+    "KEEP_FORMAT_UNIT_HOTKEY": 528,
     "BLOCKED_LOADER_PERCENT": 23,
-    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1298,
-    "PENDING_CONTEXT_REVIEW": 1893,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1409,
+    "PENDING_CONTEXT_REVIEW": 1355,
     "KEEP_STRUCTURED_TEMPLATE_REVIEW": 508,
     "KEEP_NAME_DESIGNATION": 929,
-    "KEEP_OTHER_SOURCE_FORM_REVIEW": 1
+    "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
+    "KEEP_TEST_DIAGNOSTIC": 422
   },
   "newly_resolved": {
     "KEEP_FORMAT_UNIT_HOTKEY": 1,
@@ -34,27 +35,27 @@
     {
       "file": "remaining_02_UI.json",
       "count": 862,
-      "sha256": "3961e09d1a898bdbad91c19d7973336b9f4368ab08d6f53832cd4ce04c73e011"
+      "sha256": "5e7c74ca10f66dd97acbd717467cfb8f867bed782c10dd2c9fc9c59dde531f4d"
     },
     {
       "file": "remaining_04_Extra_part01.json",
-      "count": 1541,
-      "sha256": "67691f06c2e1eaae045812dc4744877b73b6cf414a452a6605145ac33cc90700"
+      "count": 1540,
+      "sha256": "6077a95402ba9879898f5aabaa3a840b6166cc2c05cd011376a732c8d3bfe7d1"
     },
     {
       "file": "remaining_04_Extra_part02.json",
       "count": 585,
-      "sha256": "be8c422431eb4dce184e35985e67c154a26645d23e18abab1a84ef9a3db5de88"
+      "sha256": "630bda4fa2cd1f53489455f96a8bb118e250b27f1abb9c0a70ea5bc349bd13e0"
     },
     {
       "file": "remaining_05_Review_part01.json",
       "count": 1281,
-      "sha256": "2ff8945167ae09e54700ec1a36293e5c16546284390da4a140f5a3dcf7c7631e"
+      "sha256": "c5f26c9c1c60554041c68b1bea8a61036099fedeae017d7782d399ab9996a305"
     },
     {
       "file": "remaining_05_Review_part02.json",
       "count": 835,
-      "sha256": "fa0ff1f825e89313c94ecf4790e8925b67a532ae7828abbaa7641828fedd3806"
+      "sha256": "9645bf8eb797770e623d6e39fab71ca32d1f018527f7ff18c73b2c4d42be9e89"
     },
     {
       "file": "remaining_01_Game.json",
@@ -215,13 +216,12 @@
     }
   ],
   "pending_subgroups": {
-    "OTHER_SOURCE_CONTEXT": 817,
+    "OTHER_SOURCE_CONTEXT": 804,
     "MULTI_CONTEXT_FRAGMENT": 196,
     "other": 4,
-    "TEST_OR_LAB_CONTEXT": 228,
+    "TEST_OR_LAB_CONTEXT": 29,
     "TIMED_TUTORIAL_WORD_CONTEXT": 24,
-    "TAGGED_LOG_CONTEXT": 516,
-    "IDENTIFIER_OR_NODE_CONTEXT": 103,
+    "TAGGED_LOG_CONTEXT": 293,
     "ASSET_AND_SCRIPT_CONTEXT": 5
   },
   "old_hotfix_MARK_mismatches_merged": 0,
@@ -239,14 +239,24 @@
   "asset_lines_scanned": 40754,
   "asset_exact_remaining_matches": 245,
   "asset_additional_no_script_matches": 15,
-  "script_or_asset_remaining_refs": 5154,
+  "script_or_asset_remaining_refs": 5153,
   "new_asset_followup": "asset_review_277.json",
+  "source_unequal_value_count": 24696,
   "filled_exact_same_as_source": 38,
-  "source_unequal_value_count": 24695,
-  "official_filled_same_as_source": 15,
   "official_source_unequal_value_count": 6800,
+  "official_filled_same_as_source": 15,
   "official_source_form_retained": 48,
   "official_translatable_diff_or_blocked_current_policy": 6805,
-  "official_required_translation_current_QA_note": "Previous 6820 includes 15 unchanged source-form values already populated in the release base; 6805 is the current semantic-change count plus five blocked entries, assuming retained code/abbreviation policy.",
-  "final_static_report": "final_static_278.json"
+  "test_node_review_280": {
+    "file": "node_test_review_280.json",
+    "decisions": {
+      "KEEP_FORMAT_UNIT_HOTKEY": 4,
+      "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 111,
+      "TRANSLATED": 1,
+      "KEEP_TEST_DIAGNOSTIC": 422
+    },
+    "notes": "Test-only diagnostic source-form group kept distinct from normal log/context candidates; no runtime invisibility claim. One network latency label translated."
+  },
+  "final_static_report": "final_static_278.json (snapshot before 280; counts superseded by this summary)",
+  "official_required_translation_current_QA_note": "6820 includes 15 same-as-source populated abbreviations; 6805 is the current source-different demand including five blocked under the retained-code policy."
 }
