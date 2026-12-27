@@ -1,0 +1,406 @@
+{
+  "base": "851d4dbf64fe8f376ad7462c695a37b9a454f6d4",
+  "batch": 171,
+  "scope": "Polish label and case variants; one safe loadprogress log. No in-game test.",
+  "new_values": 1,
+  "revision_count": 31,
+  "catalog_changes": 27,
+  "rows": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 28,
+      "key": "REPLAYS",
+      "before": "XEM LẠI TRẬN ĐẤU",
+      "after": "BẢN PHÁT LẠI",
+      "refs": [
+        {
+          "ref": "scripts/ui/replay_warn_card.gd:89 scripts/ui/replays_page.gd:44 scripts/ui/tester_menu.gd:1000",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4214,
+      "key": "Replays",
+      "before": "Xem lại trận đấu",
+      "after": "Bản phát lại",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4215,
+      "key": "REPLAYS on the main menu keeps your last 20 single player matches, the camera is yours, SPACE stops it and comma and full stop slow it down or speed it up.",
+      "before": "XEM LẠI TRẬN ĐẤU trên menu chính lưu 20 trận chơi đơn gần nhất. Bạn tự điều khiển góc nhìn; SPACE để tạm dừng, phím dấu phẩy và dấu chấm để giảm hoặc tăng tốc.",
+      "after": "BẢN PHÁT LẠI ở menu chính lưu 20 trận chơi đơn gần nhất. Bạn tự điều khiển góc nhìn; SPACE để tạm dừng, phím dấu phẩy và dấu chấm để giảm hoặc tăng tốc.",
+      "refs": [
+        {
+          "ref": "scripts/ui/loading_tips.gd:133",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 587,
+      "key": "A PRESET",
+      "before": "MỘT CẤU HÌNH CÓ SẴN",
+      "after": "MỘT CẤU HÌNH SẴN",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3985,
+      "key": "PRESET",
+      "before": "CẤU HÌNH CÓ SẴN",
+      "after": "CẤU HÌNH SẴN",
+      "refs": [
+        {
+          "ref": "scripts/ui/army_menu.gd:35",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4373,
+      "key": "SAVE AS",
+      "before": "LƯU VỚI TÊN KHÁC",
+      "after": "LƯU THÀNH",
+      "refs": [
+        {
+          "ref": "scripts/ui/army_menu.gd:35",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4804,
+      "key": "STEPPE",
+      "before": "THẢO NGUYÊN KHÔ HẠN",
+      "after": "THẢO NGUYÊN",
+      "refs": [
+        {
+          "ref": "scripts/ai/campaign_hq.gd:37",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4206,
+      "key": "REPAIR KIT",
+      "before": "BỘ DỤNG CỤ SỬA CHỮA",
+      "after": "BỘ SỬA CHỮA",
+      "refs": [
+        {
+          "ref": "scripts/modes/royale_shop.gd:45",
+          "ctx": "\"script\""
+        },
+        {
+          "ref": "scripts/modes/royale_loot.gd:28",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4207,
+      "key": "REPAIR KIT  ·  %d CARRIED",
+      "before": "BỘ DỤNG CỤ SỬA CHỮA  ·  MANG %d BỘ",
+      "after": "BỘ SỬA CHỮA  ·  MANG %d BỘ",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 274,
+      "key": "%s has no base and nobody left",
+      "before": "%s không còn căn cứ hay binh lính",
+      "after": "%s không còn căn cứ hay binh sĩ",
+      "refs": [
+        {
+          "ref": "scripts/modes/rts_conquest.gd:713",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 277,
+      "key": "%s has run out of tickets",
+      "before": "%s đã cạn điểm lực lượng",
+      "after": "%s đã hết điểm lực lượng",
+      "refs": [
+        {
+          "ref": "scripts/modes/rts_conquest.gd:712",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5511,
+      "key": "their ground",
+      "before": "khu vực của địch",
+      "after": "địa bàn địch",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2541,
+      "key": "REPLAYS on the main menu keeps",
+      "before": "Mục XEM LẠI TRẬN ĐẤU ở menu chính lưu giữ",
+      "after": "Mục BẢN PHÁT LẠI ở menu chính lưu giữ",
+      "refs": [
+        {
+          "ref": "scripts/ui/hotkey_words.gd:113",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1175,
+      "key": "CLICK OR B, THEN DRAG",
+      "before": "NHẤP CHUỘT HOẶC NHẤN B, RỒI KÉO",
+      "after": "NHẤP HOẶC NHẤN B, RỒI KÉO",
+      "refs": [
+        {
+          "ref": "scripts/ui/command.gd:3394",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1176,
+      "key": "CLICK OR P",
+      "before": "NHẤP CHUỘT HOẶC NHẤN P",
+      "after": "NHẤP HOẶC NHẤN P",
+      "refs": [
+        {
+          "ref": "scripts/ui/command.gd:3394",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1217,
+      "key": "CONFIRM KICK",
+      "before": "XÁC NHẬN MỜI RA KHỎI PHÒNG",
+      "after": "XÁC NHẬN ĐUỔI",
+      "refs": [
+        {
+          "ref": "scripts/ui/lobby_parts.gd:220",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1878,
+      "key": "KICK",
+      "before": "MỜI RA KHỎI PHÒNG",
+      "after": "ĐUỔI KHỎI PHÒNG",
+      "refs": [
+        {
+          "ref": "scripts/ui/lobby_parts.gd:220",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2151,
+      "key": "NO ALLY",
+      "before": "KHÔNG CÓ ĐỒNG MINH",
+      "after": "KHÔNG ĐỒNG MINH",
+      "refs": [
+        {
+          "ref": "scripts/ui/royale_pact_panel.gd:140",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3473,
+      "key": "USE A REPAIR KIT (%d)",
+      "before": "DÙNG BỘ DỤNG CỤ SỬA CHỮA (%d)",
+      "after": "DÙNG BỘ SỬA CHỮA (%d)",
+      "refs": [
+        {
+          "ref": "scripts/ui/royale_pact_panel.gd:144",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 817,
+      "key": "A match still undecided after this long is stopped and recorded as NO WINNER.",
+      "before": "Nếu hết thời gian này mà vẫn chưa phân thắng bại, trận đấu sẽ kết thúc và được ghi là KHÔNG CÓ BÊN THẮNG.",
+      "after": "Nếu hết thời gian này mà vẫn chưa phân thắng bại, trận đấu sẽ kết thúc và được ghi là KHÔNG AI THẮNG.",
+      "refs": [
+        {
+          "ref": "scripts/ui/skirmish_lab_page.gd:274",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2197,
+      "key": "no winner",
+      "before": "không có bên thắng",
+      "after": "không ai thắng",
+      "refs": [
+        {
+          "ref": "scripts/ui/general_league_board.gd:306 scripts/ui/skirmish_lab_page.gd:497",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2198,
+      "key": "NO WINNER",
+      "before": "KHÔNG CÓ BÊN THẮNG",
+      "after": "KHÔNG AI THẮNG",
+      "refs": [
+        {
+          "ref": "scripts/ui/skirmish_lab_page.gd:497",
+          "ctx": "\"ui\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5086,
+      "key": "replays",
+      "before": "xem lại trận đấu",
+      "after": "bản phát lại",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4982,
+      "key": "preset",
+      "before": "cấu hình có sẵn",
+      "after": "cấu hình sẵn",
+      "refs": []
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1016,
+      "key": "[loadprogress] list %s|%s|%s",
+      "before": "",
+      "after": "[loadprogress] danh sách %s|%s|%s",
+      "refs": []
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 380,
+      "key": "- this works in single player, in replays and for everyone who joins a multiplayer game",
+      "before": "- Tính năng này hoạt động trong chế độ chơi đơn, bản ghi xem lại trận đấu và với mọi người tham gia trận chơi mạng.",
+      "after": "- Tính năng này hoạt động trong chế độ chơi đơn, bản phát lại và với mọi người tham gia trận chơi mạng.",
+      "refs": []
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 303,
+      "key": "- the host can kick players. click a players seat and it says KICK, click again to CONFIRM KICK. they are out of the lobby straight away and that lobby will not take them back",
+      "before": "- Chủ phòng có thể mời người chơi ra khỏi phòng. Nhấp vào vị trí của người đó để thấy nút MỜI RA KHỎI PHÒNG, rồi nhấp lần nữa để XÁC NHẬN MỜI RA KHỎI PHÒNG. Họ sẽ rời phòng ngay và không thể vào lại phòng đó.",
+      "after": "- Chủ phòng có thể đuổi người chơi. Nhấp vào vị trí của người đó để thấy nút ĐUỔI KHỎI PHÒNG, rồi nhấp lần nữa để XÁC NHẬN ĐUỔI. Họ sẽ rời phòng ngay và không thể vào lại phòng đó.",
+      "refs": []
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 482,
+      "key": "v0.1.228",
+      "before": "Exact embedded line revised",
+      "after": "Exact embedded line revised",
+      "refs": [
+        "exact embedded line 303"
+      ]
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 496,
+      "key": "v0.1.243",
+      "before": "Exact embedded line revised",
+      "after": "Exact embedded line revised",
+      "refs": [
+        "exact embedded line 380"
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 6385,
+      "key": "NO REPAIR KIT",
+      "before": "KHÔNG CÓ BỘ DỤNG CỤ SỬA CHỮA",
+      "after": "KHÔNG CÓ BỘ SỬA CHỮA",
+      "refs": [
+        {
+          "ref": "scripts/modes/royale_loot.gd:378",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8478,
+      "key": "TAKE THE REPAIR KIT",
+      "before": "LẤY BỘ DỤNG CỤ SỬA CHỮA",
+      "after": "LẤY BỘ SỬA CHỮA",
+      "refs": [
+        {
+          "ref": "scripts/modes/royale_loot.gd:33",
+          "ctx": "\"script\""
+        }
+      ]
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 3,
+      "key": "%s FORFEITED THE MATCH",
+      "before": "%s ĐÃ BỎ TRẬN",
+      "after": "%s ĐÃ BỎ CUỘC",
+      "refs": [
+        {
+          "ref": "Assets/lang/zh_CN.json",
+          "ctx": "\"script\""
+        }
+      ]
+    }
+  ],
+  "width_qa": {
+    "labels": 2688,
+    "baseline": 295,
+    "before": 285,
+    "after": 278
+  },
+  "runtime_checklist_count": 149
+}
