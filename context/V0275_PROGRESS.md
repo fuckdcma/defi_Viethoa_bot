@@ -327,3 +327,6 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 158 (27/12 VN): đối chiếu nhãn minh họa trang chính thức defiladerts.com; 1 key peek mới, 4 nhãn DRAGGING/ROPE/DEPOT/SCAVENGE hiệu đính theo vị trí, 8 mục checklist runtime thêm. WATCH và DOWN cập nhật bằng chứng ngữ cảnh; chưa kiểm trực tiếp game.
 
 - 07:36 VN 27/12, audit 159: 24.396 / 30.022 khóa (81,26%), 24.374 khác nguồn, 22 nguyên văn có giá trị, 5.626 trống; 2.907 có căn cứ giữ dạng nguồn, 2.719 còn rà. Tổng lượt này +53 khóa và 82 lượt hiệu đính (81 khóa riêng, 109 dòng), 91 quyết định giữ dạng nguồn; QA tĩnh 0 lỗi, 116/95 cờ số không đổi, catalog không mâu thuẫn; 99 điểm runtime chờ kiểm.
+
+
+- Batch 160 (27/12 VN): 10 nhãn nguồn-only, 44 sửa khóa, 5 dòng variant, 27 sửa catalog. Đối chiếu nhãn được nhắc rõ trong Cẩm nang/PatchNotes (AUTO RE-ARM, CHECK MY PC, TAKE SEAT, CONFIRM KICK, LOAD GAME, INTEL LEAKED, GET HIM), biệt hiệu GHOST/SHADOW theo callsite veterancy và thuật ngữ hiệp đồng binh chủng, quan sát viên, hướng chủ yếu. Không chạy game.

@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp của anh. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10.078 trùng chính, không khác giá trị; tổng hợp 26.350 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
+  "warning": "Danh mục ứng viên render-time độc lập; không phải bản import đã kiểm thử. Không thay 14 JSON gốc, không tải vào game khi chưa xác minh bộ nạp của anh. Không tính vào 30.022 khóa chính, không phải độ phủ hiển thị v0.1.277. Đối chiếu flat key: 10079 trùng chính, 0 khác giá trị; tổng hợp 26360 key điền duy nhất nếu ghép hai tập, không phải phiên bản mod hoặc độ phủ runtime.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -23,8 +23,8 @@
     "joined_pending": 2,
     "variant_pending": 8,
     "populated": 12050,
-    "changed_from_english": 12041,
-    "identical_value": 9,
+    "changed_from_english": 12042,
+    "identical_value": 8,
     "preserve_original_without_value": 359,
     "unresolved": 27,
     "duplicate_value_conflicts": 0
@@ -33,27 +33,27 @@
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 271115
+      "characters": 271126
     },
     {
       "path": "context/display_catalog/part_02.json",
-      "keys": 3287,
-      "characters": 270893
+      "keys": 3288,
+      "characters": 270932
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 270840
+      "characters": 270858
     },
     {
       "path": "context/display_catalog/part_04.json",
       "keys": 2288,
-      "characters": 273464
+      "characters": 273483
     },
     {
       "path": "context/display_catalog/part_05.json",
       "keys": 128,
-      "characters": 12655
+      "characters": 12656
     }
   ],
   "context": "context/V0275_CONTEXT_OVERRIDES.json",
@@ -69,9 +69,9 @@
     "tokens_tags_newlines_edges_NFC_errors": 0,
     "numeric_flags": 95,
     "numeric_note": "59 cờ nguồn chính, 19 dòng variant, 5 joined và 12 ngày tháng (cờ cũ); đã xử lý 1 SECOND SQUAD dùng HAI thay số 2. Chưa runtime.",
-    "primary_overlap": 10078,
+    "primary_overlap": 10079,
     "primary_catalog_value_conflicts": 0,
-    "combined_unique_nonblank_candidates": 26350
+    "combined_unique_nonblank_candidates": 26360
   },
   "unresolved": [
     {
@@ -7653,16 +7653,6 @@
         [
           "Translated/02_UI.json",
           2062
-        ]
-      ]
-    },
-    {
-      "key": "GHOST",
-      "type": "identical_value",
-      "source": [
-        [
-          "Translated/01_Game.json",
-          2199
         ]
       ]
     }
