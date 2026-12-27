@@ -1,0 +1,48 @@
+{
+  "batch": 238,
+  "base": "72b510c8af9525374bccffc3f1a7f20410eea395",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 4,
+  "notes": "Cross-check exact lowercase guide headings and exact POT contexts; retain uppercase GENERALS and TRAINING flat values because campaign context differs.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4285,
+      "key": "generals",
+      "before": "các tướng",
+      "after": "các chỉ huy AI",
+      "reason": "Exact lowercase heading in 02_UI:2353 line 20 and delta 02_UI:34; current guide is explicitly about AI generals."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5212,
+      "key": "seats",
+      "before": "chỗ",
+      "after": "vị trí người chơi",
+      "reason": "Exact lowercase heading 02_UI:2353 line 15 and delta 02_UI:34; this is game seat selection."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5590,
+      "key": "training",
+      "before": "đang huấn luyện",
+      "after": "huấn luyện",
+      "reason": "Exact lowercase heading 02_UI:3411 line 1 and delta 02_UI:48 line 1; noun heading distinct from campaign status."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4401,
+      "key": "SEATS",
+      "before": "CHỖ",
+      "after": "VỊ TRÍ",
+      "reason": "Exact POT stats_sheet, ui_guide_stats, seats_page and wiki; compact neutral game seat label, follows user source Seat / SEAT as Vị trí."
+    }
+  ]
+}
