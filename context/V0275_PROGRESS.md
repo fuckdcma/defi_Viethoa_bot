@@ -495,3 +495,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 238: 4 sửa thuật ngữ UI, không thêm key: seats, generals, training, SEATS. Đối chiếu tiêu đề guide và POT .275.
 
 - 239: rà chéo SEATS xác nhận dùng cả thống kê chỗ ngồi phương tiện và vị trí người chơi; giữ flat CHỖ, context đã tách chính xác.
+
+- 240: đọc lại main + QA độc lập 24.785/30.022 (82,56%), +14 key và 9 chỉnh sửa thuần trong đợt. Giảm 6 lượt lệch dòng tiêu đề ngắn (34→28), 20 khác biệt distinct còn cần context. 328 runtime PENDING; chưa thử trực tiếp.

@@ -1,7 +1,7 @@
 {
-  "parent": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
-  "batch": 237,
-  "checked": "2026-12-27T04:57:03.530Z",
+  "parent": "7151111fd583de94ad505c23c682e368ad899dc8",
+  "batch": 240,
+  "checked": "2026-12-27T05:01:12.876Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -126,7 +126,7 @@
       "filled": 3829,
       "unfilled": 1990,
       "unchangedValues": 5,
-      "baseSha": "6a399dae675a3b2724577c80cbe40820e9b24135",
+      "baseSha": "90e3ae8ed93edace479add61190467eca731ec70",
       "sourceSha": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88"
     },
     {
@@ -219,19 +219,19 @@
         "path": "context/display_catalog/part_01.json",
         "keys": 3105,
         "rawkeys": 3105,
-        "sha": "8917a0ab365f6ac78ea7938e34939bf80c960979"
+        "sha": "88495d3088612662760e3d2fe65ee87b6d8cabdd"
       },
       {
         "path": "context/display_catalog/part_02.json",
         "keys": 3288,
         "rawkeys": 3288,
-        "sha": "1c3e48be8080632da668422463129482e0bd18e7"
+        "sha": "b7bba1de0eaeb30e4078a179f9cebb73ccc03292"
       },
       {
         "path": "context/display_catalog/part_03.json",
         "keys": 3233,
         "rawkeys": 3233,
-        "sha": "a2d86c679228198c65f708daecf100b40ab79b8f"
+        "sha": "ebcc368532ede2ab1cf8de4c1064dd656f32cfe0"
       },
       {
         "path": "context/display_catalog/part_04.json",
@@ -281,11 +281,11 @@
   },
   "exactLineQA": {
     "long_20_or_more": 0,
-    "short_3_to_19": 34,
-    "distinct_short_semantic_triples": 23,
+    "short_3_to_19": 28,
+    "distinct_short_semantic_triples": 20,
     "previous_baseline_same_method": 34,
     "new": 0,
-    "removed": 0,
+    "removed": 6,
     "note": "Exact trimmed line conflicts in primary plus catalog; same method on prior checkpoint. Short differences require context; no automatic merges."
   },
   "numericRows": [
@@ -2282,16 +2282,16 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "Độc lập Python: 38 blob chính/catalog/anchor, 14 pin nguồn + 2 pin tham chiếu, 22/22 test; 0 lỗi cấu trúc/metadata; 211 cờ số cũ (116+95), không tăng/giảm. 5.237 audit rows, 14 thống kê file, 113 dòng ghép, 1.102 biến thể, 38 dynamic, 30 plural, 77/122 context. 325 runtime PENDING, 198 khớp exact có giá trị. 195 render hiện hành và 174 tương thích cũ .256 riêng; cả hai không lỗi định dạng hoặc số. Không thử game.",
+  "notes": "Độc lập Python: 38 blob chính/catalog/anchor, 14 pin nguồn + 2 pin tham chiếu, 22/22 test; 0 lỗi cấu trúc/metadata; 211 cờ số cũ (116+95), không tăng/giảm. 5.237 audit rows, 14 thống kê file, 113 dòng ghép, 1.102 biến thể, 38 dynamic, 30 plural, 77/122 context. 325 runtime PENDING, 198 khớp exact có giá trị. 195 render hiện hành và 174 tương thích cũ .256 riêng; cả hai không lỗi định dạng hoặc số. Không thử game. Lô 238–239 giải quyết 6 lượt lệch tiêu đề ngắn, giữ SEATS chữ hoa đa ngữ cảnh.",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
     "conflicts": 0
   },
   "runtime_checklist": {
-    "pending": 325,
+    "pending": 328,
     "passed": 0,
-    "exact_candidates": 198,
+    "exact_candidates": 201,
     "context_specific_unfilled": 1,
     "screenshot_or_font_targets": 19,
     "catalog_only_priority": 32,
@@ -2358,7 +2358,7 @@
     "undecided": 2183
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_237.json",
+    "report": "context/V0275_INDEPENDENT_QA_240.json",
     "verified_primary_catalog_and_anchor_blobs": 38,
     "verified_source_pins": 14,
     "unit_tests": 22,

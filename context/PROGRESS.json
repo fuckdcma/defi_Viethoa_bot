@@ -2,8 +2,8 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
-  "updated_at": "2026-12-27T04:57:03.530Z",
+  "base_commit": "7151111fd583de94ad505c23c682e368ad899dc8",
+  "updated_at": "2026-12-27T05:01:12.876Z",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
@@ -106,7 +106,7 @@
       "blank": 1990,
       "verbatim_nonblank": 5,
       "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "6a399dae675a3b2724577c80cbe40820e9b24135"
+      "output_blob": "90e3ae8ed93edace479add61190467eca731ec70"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -155,16 +155,16 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "231–236",
+    "batches": "231–239",
     "new": 14,
-    "modified": 6,
-    "distinct_modified_keys": 6,
+    "modified": 9,
+    "distinct_modified_keys": 9,
     "catalog_only_revisions": 0,
     "source_form_decisions_added": 2,
     "source_form_decisions_removed": 0,
-    "verified_translation_commit": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
-    "run_ended_vn": "2026-12-27T11:58:33.035+07:00",
-    "review_scope": "Lô 231–236: đối chiếu nhãn nguồn và mẫu giao diện bằng dữ liệu .256 độc lập, xác nhận 14 khóa chính mới, 6 lượt sửa, 2 quyết định dạng nguồn. Riêng 174 ứng viên tương thích .256 (86 native, 88 alias), không tính vào bản chính hoặc 195 ứng viên render .275/.277. Không cài mod hay kiểm thử game.",
+    "verified_translation_commit": "7151111fd583de94ad505c23c682e368ad899dc8",
+    "run_ended_vn": "2026-12-27T12:01:12.876+07:00",
+    "review_scope": "Lô 231–236: đối chiếu nhãn nguồn và mẫu giao diện bằng dữ liệu .256 độc lập, xác nhận 14 khóa chính mới, 6 lượt sửa, 2 quyết định dạng nguồn. Riêng 174 ứng viên tương thích .256 (86 native, 88 alias), không tính vào bản chính hoặc 195 ứng viên render .275/.277. Không cài mod hay kiểm thử game. Rà soát 3 tiêu đề chữ thường theo chính xác dòng nguồn: `generals`, `seats`, `training`. Giữ nhãn SEATS chữ hoa vì còn dùng cho số chỗ ngồi phương tiện; không thay mặc định khi chưa rõ loader.",
     "notes": "Model yêu cầu chưa xác minh. Chưa có loader thật, chưa thử runtime."
   },
   "display_catalog": {
@@ -231,7 +231,7 @@
     "cross_file_conflicts": 0,
     "primary_catalog_conflicts": 0,
     "exact_long_line_conflicts": 0,
-    "short_context_variants_remaining": 34,
+    "short_context_variants_remaining": 28,
     "godot_47_format": {
       "primary_formatted": 7741,
       "catalog_formatted": 1661,
@@ -278,7 +278,7 @@
       "source_only_reference_groups": 7
     },
     "independent_delta_check": {
-      "report": "context/V0275_INDEPENDENT_QA_237.json",
+      "report": "context/V0275_INDEPENDENT_QA_240.json",
       "verified_primary_catalog_and_anchor_blobs": 38,
       "verified_source_pins": 14,
       "unit_tests": 22,
@@ -307,8 +307,8 @@
       "actual_game_runtime": false
     },
     "short_context_variants_metric": "Exact trim, equal line counts; 34 short keys have differing translations, context case review; no long line conflicts.",
-    "short_context_variant_distinct": 23,
-    "short_context_variant_count_basis": "34 occurrences across primary + catalog, 23 distinct English/standalone/line variants; same recomputed baseline, zero new/removed."
+    "short_context_variant_distinct": 20,
+    "short_context_variant_count_basis": "28 occurrences, 20 distinct English/standalone/line variants; 6 resolved compared with same-method baseline 34, 0 new."
   },
   "references": {
     "progress_log": "context/V0275_PROGRESS.md",
@@ -364,9 +364,9 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 325,
+    "pending": 328,
     "passed": 0,
-    "exact_candidate_matches": 198,
+    "exact_candidate_matches": 201,
     "context_specific_unfilled": 1,
     "context_or_screenshot_font_targets": 19,
     "catalog_only_priority": 32,
