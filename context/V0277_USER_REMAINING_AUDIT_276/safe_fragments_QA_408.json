@@ -1,0 +1,77 @@
+{
+  "build": "27690032",
+  "new_canonical_fills": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1641,
+      "english": ", against ",
+      "old_vi": "",
+      "new_vi": ", vướng vào ",
+      "reason": "Generic character rescue animation collision description immediately before against nothing he slid on; preserve comma and trailing space.",
+      "script_refs": [
+        [
+          "res://scripts/units/medevac_body.gdc",
+          "145",
+          "String",
+          366397
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1725,
+      "english": ", rich",
+      "old_vi": "",
+      "new_vi": ", dư dả điểm tiếp tế",
+      "reason": "Game economy report after supply amount; rich means available currency, not wealth of individual soldier.",
+      "script_refs": [
+        [
+          "res://scripts/ai/front_buy.gdc",
+          "40",
+          "String",
+          16112
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2084,
+      "english": "; off: ",
+      "old_vi": "",
+      "new_vi": "; lệch vị trí: ",
+      "reason": "Map placement status suffix between places on floor counts and not there record, preserve semicolon and final space.",
+      "script_refs": [
+        [
+          "res://scripts/world/parl_front_stage.gdc",
+          "91",
+          "String",
+          426200
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6812,
+      "english": "op %s",
+      "old_vi": "",
+      "new_vi": "chiến dịch %s",
+      "reason": "Generic campaign operation name fragment immediately after ops/hull and before carrier; consistent with prior op prefix.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/sl_general.gdc",
+          "193",
+          "String",
+          236477
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "source_form_decisions": [],
+  "scope": "Generic map/save/campaign text fragments only. No game code, weapon function, loader or release changes.",
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
