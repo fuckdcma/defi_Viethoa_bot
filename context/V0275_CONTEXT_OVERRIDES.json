@@ -1246,9 +1246,15 @@
           "vi": "CAO",
           "matched_pot_context": true,
           "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:radio turn-taking",
+          "vi": "HẾT",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
-      "notes": "Scope HUD short position label distinguished from end-of-transmission or round over; no technical weapon operating advice."
+      "notes": "Scope HUD short position label distinguished from end-of-transmission or round over; no technical weapon operating advice. Exact radio source uses OVER as proword, Vietnamese HẾT marks end of transmission/await reply; flat KẾT THÚC remains UI default. POT does not register radio-specific context."
     },
     {
       "english": "BLIZZARD",
@@ -2772,6 +2778,62 @@
         }
       ],
       "notes": "Exact Babel source fragment; user source 01_Game:6560 {NAME}'S HIT! and 04_Extra:4797 HE'S HIT. Need space in Vietnamese if concatenated after name, not a flat source change."
+    },
+    {
+      "english": "STATUS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4778,
+          "vi": "TRẠNG THÁI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json",
+            "scripts/ui/hover_plate.gd:771"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:radio status report",
+          "vi": "TÌNH HÌNH",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT radio and hover_plate.gd:771 both STATUS; UI status stays TRẠNG THÁI, radio noun TÌNH HÌNH. No separate radio context registered."
+    },
+    {
+      "english": "SPECIALIST",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4673,
+          "vi": "CHUYÊN BIỆT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json",
+            "scripts/ui/campaign_staff.gd:42"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:radio specialist role",
+          "vi": "BINH SĨ CHUYÊN MÔN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT radio plus campaign_staff.gd:42. Campaign staff exact grouped 02_UI:975 uses CHUYÊN BIỆT; radio role could be binh sĩ chuyên môn, not civilian chuyên viên. Context unverified."
     }
   ],
   "rendered_example_candidates": [
@@ -2844,5 +2906,5 @@
       "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
     }
   ],
-  "checked_main": "1fb237934b7e5d95631cb3e48b205a7a6a0a0e7c"
+  "checked_main": "ab2dac011c65c30e58042d13713e782f56500042"
 }

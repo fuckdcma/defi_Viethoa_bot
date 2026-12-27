@@ -1,0 +1,44 @@
+{
+  "batch": 234,
+  "base": "ab2dac011c65c30e58042d13713e782f56500042",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 3,
+  "notes": "Hiệu đính 3 từ/câu radio và nhãn chỉ huy theo exact POT; bổ sung context riêng OVER/STATUS/SPECIALIST nếu bộ nạp phân biệt được nguồn.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4673,
+      "key": "SPECIALIST",
+      "before": "CHUYÊN VIÊN",
+      "after": "CHUYÊN BIỆT",
+      "reason": "POT campaign_staff.gd:42, exact 02_UI:975 ATTACK BALANCED HOLD SPECIALIST already CHUYÊN BIỆT. Flat preference label; radio actor separately contextual."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2836,
+      "key": "STAY LOW",
+      "before": "HẠ THẤP NGƯỜI",
+      "after": "CÚI THẤP",
+      "reason": "POT radio and squad_talk.gd:1188 voice command; use natural concise imperative rather than literal HẠ THẤP NGƯỜI."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4328,
+      "key": "FIRE IN THE HOLE",
+      "before": "CÓ LỰU ĐẠN",
+      "after": "CẨN THẬN, SẮP NỔ!",
+      "reason": "Exact radio idiom warning imminent explosion, not necessarily specifically grenade. Generic game voice line; no operational detail."
+    }
+  ]
+}
