@@ -1,0 +1,651 @@
+{
+  "scope": "Nine generic shout captions independently re-reviewed after Russian and English metadata comparison; exact current generic script keys, supplied Chinese reference and same-line source metadata. Direct fictional translation only. Per-take reference alternatives are not imported or globally substituted. Canonical target only; base proposals remain review-only.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 874,
+      "english": "GET MORTARS ON THAT POSITION!",
+      "old_vi": "GỌI SÚNG CỐI ĐÁNH VỊ TRÍ ĐÓ!",
+      "new_vi": "GỌI SÚNG CỐI BẮN VÀO VỊ TRÍ ĐÓ!",
+      "reason": "Direct generic English and Russian/Chinese same source event, natural verb in fictional dialogue; no added mechanics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "294",
+          "type": "String",
+          "line": 28547
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS139",
+        "asset_text": "Get mortars on that position!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "让迫击炮打那个阵地！",
+        "russian_matched_metadata": [],
+        "russian_unmatched_metadata": [
+          {
+            "pair_index": 15,
+            "heard_ru": "Миномётом по позиции!",
+            "generic_english_caption": "Get mortars on that position!",
+            "take_refs": [
+              {
+                "file": "EAST_MAN1_BS139_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/199",
+                "expected_take_id": "E1_BS139_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN3_BS139_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/219",
+                "expected_take_id": "E3_BS139_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          },
+          {
+            "pair_index": 52,
+            "heard_ru": "Миномётом по позиции.",
+            "generic_english_caption": "Get mortars on that position!",
+            "take_refs": [
+              {
+                "file": "EAST_MAN2_BS139_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/143",
+                "expected_take_id": "E2_BS139_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1041,
+      "english": "I HAVE CHILDREN!",
+      "old_vi": "TÔI CÒN CON CÁI!",
+      "new_vi": "TÔI CÒN CÓ CON!",
+      "reason": "Direct generic English and Russian У меня дети; colloquial distress line, no unsupported waiting detail.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 20314
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "242",
+          "type": "String",
+          "line": 336117
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS124",
+        "asset_text": "I have children!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "我家里还有孩子！",
+        "russian_matched_metadata": [
+          {
+            "pair_index": 45,
+            "heard_ru": "У меня дети.",
+            "english_take_caption": "My children wait for me!",
+            "take_refs": [
+              {
+                "id": "E1_BS124_1",
+                "file": "EAST_MAN1_BS124_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/173",
+                "shout_line": "BS124",
+                "take_index": 270,
+                "take_pointer": "/text/E1_BS124_1",
+                "source_line_match": true
+              },
+              {
+                "id": "E1_BS124_2",
+                "file": "EAST_MAN1_BS124_2.wav",
+                "shout_pointer": "/voices/east_man1/takes/174",
+                "shout_line": "BS124",
+                "take_index": 270,
+                "take_pointer": "/text/E1_BS124_2",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 161,
+            "heard_ru": "у меня дети.",
+            "english_take_caption": "My children wait for me!",
+            "take_refs": [
+              {
+                "id": "E2_BS124_1",
+                "file": "EAST_MAN2_BS124_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/130",
+                "shout_line": "BS124",
+                "take_index": 270,
+                "take_pointer": "/text/E2_BS124_1",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 231,
+            "heard_ru": "У меня дети!",
+            "english_take_caption": "My children wait for me!",
+            "take_refs": [
+              {
+                "id": "E3_BS124_1",
+                "file": "EAST_MAN3_BS124_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/197",
+                "shout_line": "BS124",
+                "take_index": 270,
+                "take_pointer": "/text/E3_BS124_1",
+                "source_line_match": true
+              },
+              {
+                "id": "E3_BS124_2",
+                "file": "EAST_MAN3_BS124_2.wav",
+                "shout_pointer": "/voices/east_man3/takes/198",
+                "shout_line": "BS124",
+                "take_index": 270,
+                "take_pointer": "/text/E3_BS124_2",
+                "source_line_match": true
+              }
+            ]
+          }
+        ],
+        "russian_unmatched_metadata": []
+      }
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1335,
+      "english": "NO MORE! I'M DONE!",
+      "old_vi": "THÔI ĐỦ RỒI! TÔI ĐẦU HÀNG!",
+      "new_vi": "THÔI ĐỦ RỒI! TÔI CHỊU THUA!",
+      "reason": "Chinese 我认输 and interrogation/speech-bubble context support conceding; Russian says finished fighting, Jimmy English done. Preserve surrender context without inserting the word đầu hàng.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 20166
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "292",
+          "type": "String",
+          "line": 140393
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "240",
+          "type": "String",
+          "line": 336109
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS122",
+        "asset_text": "No more! I'm done!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "够了！我认输！",
+        "russian_matched_metadata": [
+          {
+            "pair_index": 42,
+            "heard_ru": "Хватит. Отвоевался я.",
+            "english_take_caption": "Enough! I'm done!",
+            "take_refs": [
+              {
+                "id": "E1_BS122_1",
+                "file": "EAST_MAN1_BS122_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/168",
+                "shout_line": "BS122",
+                "take_index": 268,
+                "take_pointer": "/text/E1_BS122_1",
+                "source_line_match": true
+              },
+              {
+                "id": "E1_BS122_2",
+                "file": "EAST_MAN1_BS122_2.wav",
+                "shout_pointer": "/voices/east_man1/takes/169",
+                "shout_line": "BS122",
+                "take_index": 268,
+                "take_pointer": "/text/E1_BS122_2",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 159,
+            "heard_ru": "хватит, отвоевался я,",
+            "english_take_caption": "Enough! I'm done!",
+            "take_refs": [
+              {
+                "id": "E2_BS122_1",
+                "file": "EAST_MAN2_BS122_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/128",
+                "shout_line": "BS122",
+                "take_index": 268,
+                "take_pointer": "/text/E2_BS122_1",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 229,
+            "heard_ru": "Хватит! Отвоевался я!",
+            "english_take_caption": "Enough! I'm done!",
+            "take_refs": [
+              {
+                "id": "E3_BS122_1",
+                "file": "EAST_MAN3_BS122_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/194",
+                "shout_line": "BS122",
+                "take_index": 268,
+                "take_pointer": "/text/E3_BS122_1",
+                "source_line_match": true
+              }
+            ]
+          }
+        ],
+        "russian_unmatched_metadata": []
+      }
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1647,
+      "english": "ROCKET ON THE GUN!",
+      "old_vi": "RỐC-KÉT VÀO KHẨU SÚNG!",
+      "new_vi": "BẮN RỐC-KÉT VÀO KHẨU SÚNG MÁY!",
+      "reason": "Natural direct fictional dialogue. Chinese and exact Russian generic line references identify machine gun; no extra instruction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "385",
+          "type": "String",
+          "line": 28927
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS140",
+        "asset_text": "Rocket on the gun!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "火箭弹打那挺机枪！",
+        "russian_matched_metadata": [],
+        "russian_unmatched_metadata": [
+          {
+            "pair_index": 16,
+            "heard_ru": "Из РПГ по пулемёту дай!",
+            "generic_english_caption": "Rocket on the gun!",
+            "take_refs": [
+              {
+                "file": "EAST_MAN1_BS140_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/200",
+                "expected_take_id": "E1_BS140_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN2_BS140_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/144",
+                "expected_take_id": "E2_BS140_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN3_BS140_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/220",
+                "expected_take_id": "E3_BS140_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1800,
+      "english": "STACK UP!",
+      "old_vi": "TẬP TRUNG!",
+      "new_vi": "TẬP HỢP Ở CỬA!",
+      "reason": "Entry callout; exact Russian К двери and Chinese 门边列队 establish door-specific meaning, keeping concise game dialogue.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "916",
+          "type": "String",
+          "line": 31227
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS101",
+        "asset_text": "Stack up!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "门边列队！",
+        "russian_matched_metadata": [],
+        "russian_unmatched_metadata": [
+          {
+            "pair_index": 3,
+            "heard_ru": "К двери!",
+            "generic_english_caption": "Stack up!",
+            "take_refs": [
+              {
+                "file": "EAST_MAN1_BS101_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/130",
+                "expected_take_id": "E1_BS101_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN3_BS101_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/157",
+                "expected_take_id": "E3_BS101_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          },
+          {
+            "pair_index": 42,
+            "heard_ru": "К двери.",
+            "generic_english_caption": "Stack up!",
+            "take_refs": [
+              {
+                "file": "EAST_MAN2_BS101_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/101",
+                "expected_take_id": "E2_BS101_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "KEEP THEIR HEADS DOWN!",
+      "base_vi": "Ghìm chúng xuống!",
+      "proposed_vi": "Đừng cho chúng ngóc đầu lên!",
+      "reason": "Natural idiom and direct Russian/Chinese metaphor.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "885",
+          "type": "String",
+          "line": 31095
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS035",
+        "asset_text": "Keep their heads down!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "压得他们抬不起头！",
+        "russian_matched_metadata": [
+          {
+            "pair_index": 101,
+            "heard_ru": "не давай им головы поднять",
+            "english_take_caption": "Don't let them lift their heads!",
+            "take_refs": [
+              {
+                "id": "E1_BS035_1",
+                "file": "EAST_MAN1_BS035_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/35",
+                "shout_line": "BS035",
+                "take_index": 204,
+                "take_pointer": "/text/E1_BS035_1",
+                "source_line_match": true
+              },
+              {
+                "id": "E1_BS035_2",
+                "file": "EAST_MAN1_BS035_2.wav",
+                "shout_pointer": "/voices/east_man1/takes/36",
+                "shout_line": "BS035",
+                "take_index": 204,
+                "take_pointer": "/text/E1_BS035_2",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 187,
+            "heard_ru": "Не давай им головы поднять!",
+            "english_take_caption": "Don't let them lift their heads!",
+            "take_refs": [
+              {
+                "id": "E2_BS035_1",
+                "file": "EAST_MAN2_BS035_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/33",
+                "shout_line": "BS035",
+                "take_index": 204,
+                "take_pointer": "/text/E2_BS035_1",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 250,
+            "heard_ru": "Не давай в головы поднять!",
+            "english_take_caption": "Don't let them lift their heads!",
+            "take_refs": [
+              {
+                "id": "E3_BS035_1",
+                "file": "EAST_MAN3_BS035_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/43",
+                "shout_line": "BS035",
+                "take_index": 204,
+                "take_pointer": "/text/E3_BS035_1",
+                "source_line_match": true
+              }
+            ]
+          }
+        ],
+        "russian_unmatched_metadata": []
+      },
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THROWING IT BACK!",
+      "base_vi": "Ném nó lại!",
+      "proposed_vi": "Ném trả lại!",
+      "reason": "Natural verb for throwing something back; no extra action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "53",
+          "type": "String",
+          "line": 336461
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS050",
+        "asset_text": "Throwing it back!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "扔回去！",
+        "russian_matched_metadata": [],
+        "russian_unmatched_metadata": [
+          {
+            "pair_index": 33,
+            "heard_ru": "Нате вам обратно!",
+            "generic_english_caption": "Throwing it back!",
+            "take_refs": [
+              {
+                "file": "EAST_MAN1_BS050_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/59",
+                "expected_take_id": "E1_BS050_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN1_BS050_2.wav",
+                "shout_pointer": "/voices/east_man1/takes/60",
+                "expected_take_id": "E1_BS050_2",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN2_BS050_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/48",
+                "expected_take_id": "E2_BS050_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN3_BS050_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/72",
+                "expected_take_id": "E3_BS050_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          }
+        ]
+      },
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ASSAULT TEAM SET!",
+      "base_vi": "Đội tấn công đã sẵn sàng!",
+      "proposed_vi": "Tổ xung kích đã vào vị trí!",
+      "reason": "Exact Chinese 突击组就位 and Russian Штурмовики на месте align with position report; consistent Tổ xung kích vocabulary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "323",
+          "type": "String",
+          "line": 28667
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS142",
+        "asset_text": "Assault team set!",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "突击组就位！",
+        "russian_matched_metadata": [
+          {
+            "pair_index": 62,
+            "heard_ru": "Штурмовики на месте!",
+            "english_take_caption": "Assault group in place!",
+            "take_refs": [
+              {
+                "id": "E1_BS142_1",
+                "file": "EAST_MAN1_BS142_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/202",
+                "shout_line": "BS142",
+                "take_index": 282,
+                "take_pointer": "/text/E1_BS142_1",
+                "source_line_match": true
+              },
+              {
+                "id": "E3_BS142_1",
+                "file": "EAST_MAN3_BS142_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/223",
+                "shout_line": "BS142",
+                "take_index": 282,
+                "take_pointer": "/text/E3_BS142_1",
+                "source_line_match": true
+              }
+            ]
+          },
+          {
+            "pair_index": 168,
+            "heard_ru": "Турмовики на месте.",
+            "english_take_caption": "Assault group in place!",
+            "take_refs": [
+              {
+                "id": "E2_BS142_1",
+                "file": "EAST_MAN2_BS142_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/146",
+                "shout_line": "BS142",
+                "take_index": 282,
+                "take_pointer": "/text/E2_BS142_1",
+                "source_line_match": true
+              }
+            ]
+          }
+        ],
+        "russian_unmatched_metadata": []
+      },
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAMA...",
+      "base_vi": "Mẹ...",
+      "proposed_vi": "Mẹ ơi...",
+      "reason": "Natural distress call; preserve source ellipsis and Russian Мама.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "302",
+          "type": "String",
+          "line": 140437
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 336541
+        }
+      ],
+      "cross_source_evidence": {
+        "asset_line_id": "BS083",
+        "asset_text": "Mama...",
+        "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+        "chinese_reference": "妈妈……",
+        "russian_matched_metadata": [],
+        "russian_unmatched_metadata": [
+          {
+            "pair_index": 0,
+            "heard_ru": "Мама!",
+            "generic_english_caption": "Mama...",
+            "take_refs": [
+              {
+                "file": "EAST_MAN1_BS083_1.wav",
+                "shout_pointer": "/voices/east_man1/takes/104",
+                "expected_take_id": "E1_BS083_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN1_BS083_2.wav",
+                "shout_pointer": "/voices/east_man1/takes/105",
+                "expected_take_id": "E1_BS083_2",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN1_BS083_3.wav",
+                "shout_pointer": "/voices/east_man1/takes/106",
+                "expected_take_id": "E1_BS083_3",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN2_BS083_1.wav",
+                "shout_pointer": "/voices/east_man2/takes/82",
+                "expected_take_id": "E2_BS083_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              },
+              {
+                "file": "EAST_MAN3_BS083_1.wav",
+                "shout_pointer": "/voices/east_man3/takes/121",
+                "expected_take_id": "E3_BS083_1",
+                "take_source": "east.json",
+                "exact_take_caption": null
+              }
+            ]
+          }
+        ]
+      },
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "active_base_proposals": 607,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
