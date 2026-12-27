@@ -1,0 +1,110 @@
+{
+  "build": "27690032",
+  "new_canonical_fills": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1687,
+      "english": ", going",
+      "old_vi": "",
+      "new_vi": ", đang hoạt động",
+      "reason": "Generic save-world state suffix beside bound/not bound/no script and composed record format; preserve comma and source state.",
+      "script_refs": [
+        [
+          "res://scripts/core/save_world.gdc",
+          "205",
+          "String",
+          132468
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1742,
+      "english": ", spread",
+      "old_vi": "",
+      "new_vi": ", phân tán",
+      "reason": "Exact village-generation descriptive suffix next to village yards/gardens/streets, park and panel blocks. Generic map layout description.",
+      "script_refs": [
+        [
+          "res://scripts/world/village_plan.gdc",
+          "146",
+          "String",
+          440156
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5443,
+      "english": "launch ",
+      "old_vi": "",
+      "new_vi": "khởi động ",
+      "reason": "Generic campaign operation state prefix next to operation/local/stage, not a weapon-launch label; existing bare launch has different usage.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_mind_ops.gdc",
+          "164",
+          "String",
+          5972
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6811,
+      "english": "op ",
+      "old_vi": "",
+      "new_vi": "chiến dịch ",
+      "reason": "Generic campaign operation prefix beside town and operation-state fields; existing operation = chiến dịch. Preserve trailing space, no additional detail.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_mind_ops.gdc",
+          "110",
+          "String",
+          5760
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10212,
+      "english": "works ",
+      "old_vi": "",
+      "new_vi": "công sự ",
+      "reason": "Generic construction report prefix adjacent %s: the next strokes and pieces; works here refers to the game field works category.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_mind_works.gdc",
+          "141",
+          "String",
+          10072
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "source_form_decisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3695,
+      "english": "cries{looks=%d %s}",
+      "status": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Exact compound diagnostic record label with braces, field name looks, and printf placeholders. Preserve machine-readable structure; actual voice text is separate.",
+      "script_refs": [
+        [
+          "res://scripts/fx/battle_cries.gdc",
+          "63",
+          "String",
+          139567
+        ]
+      ]
+    }
+  ],
+  "scope": "Generic map/save/campaign text fragments only. No game code, weapon function, loader or release changes.",
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
