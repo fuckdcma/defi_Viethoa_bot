@@ -1,0 +1,389 @@
+{
+  "summary": {
+    "scope": "Join exact actor/take file-name scheme across user-supplied shouts bank and East/Jimmy radio take metadata, check generic line IDs; compare source-language ASR-like heard text and supplied English captions, not actual listened audio. Reference-only.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "shout_take_rows": 1291,
+    "exact_take_id_matches": 1104,
+    "line_id_match_counts": {
+      "MATCHED_LINE_ID": 1104
+    },
+    "status_by_source_language": [
+      {
+        "source": "east.json",
+        "status": "TRANSCRIPT_DIVERGENT",
+        "language_hint": "CYRILLIC",
+        "count": 514
+      },
+      {
+        "source": "east.json",
+        "status": "NO_EXACT_ID_MATCH",
+        "language_hint": "CYRILLIC",
+        "count": 152
+      },
+      {
+        "source": "east.json",
+        "status": "NO_HEARD_TEXT",
+        "language_hint": "EMPTY",
+        "count": 142
+      },
+      {
+        "source": "east.json",
+        "status": "NO_EXACT_ID_MATCH",
+        "language_hint": "EMPTY",
+        "count": 35
+      },
+      {
+        "source": "jimmy.json",
+        "status": "PUNCT_CASE_ONLY",
+        "language_hint": "OTHER_NONEMPTY",
+        "count": 87
+      },
+      {
+        "source": "jimmy.json",
+        "status": "EXACT_TEXT",
+        "language_hint": "OTHER_NONEMPTY",
+        "count": 361
+      }
+    ],
+    "russian_english_distinct_pairs": 261,
+    "russian_english_reviewed_pairs": 8,
+    "russian_english_pending_pairs": 253,
+    "russian_english_matched_metadata_takes": 514,
+    "resolved_mushroom_reference": true,
+    "unclear_gem_seed_preserved": true,
+    "actual_audio_listened": false,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "targeted_review": [
+    {
+      "pair_index": 3,
+      "heard_ru": "Кровью истекаю!",
+      "english_take_caption": "I'm bleeding!",
+      "refs": [
+        {
+          "id": "E1_BS081_1",
+          "file": "EAST_MAN1_BS081_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/100",
+          "shout_line": "BS081",
+          "take_index": 238,
+          "take_pointer": "/text/E1_BS081_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS081_2",
+          "file": "EAST_MAN1_BS081_2.wav",
+          "shout_pointer": "/voices/east_man1/takes/101",
+          "shout_line": "BS081",
+          "take_index": 238,
+          "take_pointer": "/text/E1_BS081_2",
+          "source_line_match": true
+        },
+        {
+          "id": "E2_BS081_1",
+          "file": "EAST_MAN2_BS081_1.wav",
+          "shout_pointer": "/voices/east_man2/takes/80",
+          "shout_line": "BS081",
+          "take_index": 238,
+          "take_pointer": "/text/E2_BS081_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E3_BS081_1",
+          "file": "EAST_MAN3_BS081_1.wav",
+          "shout_pointer": "/voices/east_man3/takes/117",
+          "shout_line": "BS081",
+          "take_index": 238,
+          "take_pointer": "/text/E3_BS081_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E3_BS081_2",
+          "file": "EAST_MAN3_BS081_2.wav",
+          "shout_pointer": "/voices/east_man3/takes/118",
+          "shout_line": "BS081",
+          "take_index": 238,
+          "take_pointer": "/text/E3_BS081_2",
+          "source_line_match": true
+        },
+        {
+          "id": "E3_BS081_3",
+          "file": "EAST_MAN3_BS081_3.wav",
+          "shout_pointer": "/voices/east_man3/takes/119",
+          "shout_line": "BS081",
+          "take_index": 238,
+          "take_pointer": "/text/E3_BS081_3",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Tôi sắp chết vì mất máu!",
+      "reason": "Russian source indicates bleeding out, not merely bleeding."
+    },
+    {
+      "pair_index": 7,
+      "heard_ru": "Не отключайся!",
+      "english_take_caption": "Don't go to sleep!",
+      "refs": [
+        {
+          "id": "E1_BS086_1",
+          "file": "EAST_MAN1_BS086_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/109",
+          "shout_line": "BS086",
+          "take_index": 242,
+          "take_pointer": "/text/E1_BS086_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS086_2",
+          "file": "EAST_MAN1_BS086_2.wav",
+          "shout_pointer": "/voices/east_man1/takes/110",
+          "shout_line": "BS086",
+          "take_index": 242,
+          "take_pointer": "/text/E1_BS086_2",
+          "source_line_match": true
+        },
+        {
+          "id": "E2_BS086_1",
+          "file": "EAST_MAN2_BS086_1.wav",
+          "shout_pointer": "/voices/east_man2/takes/85",
+          "shout_line": "BS086",
+          "take_index": 242,
+          "take_pointer": "/text/E2_BS086_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E3_BS086_1",
+          "file": "EAST_MAN3_BS086_1.wav",
+          "shout_pointer": "/voices/east_man3/takes/126",
+          "shout_line": "BS086",
+          "take_index": 242,
+          "take_pointer": "/text/E3_BS086_1",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Cố tỉnh táo!",
+      "reason": "Russian urges the wounded person not to lose consciousness."
+    },
+    {
+      "pair_index": 32,
+      "heard_ru": "Руки поднял.",
+      "english_take_caption": "Hands up!",
+      "refs": [
+        {
+          "id": "E1_BS114_1",
+          "file": "EAST_MAN1_BS114_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/147",
+          "shout_line": "BS114",
+          "take_index": 260,
+          "take_pointer": "/text/E1_BS114_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS114_2",
+          "file": "EAST_MAN1_BS114_2.wav",
+          "shout_pointer": "/voices/east_man1/takes/148",
+          "shout_line": "BS114",
+          "take_index": 260,
+          "take_pointer": "/text/E1_BS114_2",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS114_3",
+          "file": "EAST_MAN1_BS114_3.wav",
+          "shout_pointer": "/voices/east_man1/takes/149",
+          "shout_line": "BS114",
+          "take_index": 260,
+          "take_pointer": "/text/E1_BS114_3",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Giơ tay lên!",
+      "reason": "Russian imperative agrees with existing caption."
+    },
+    {
+      "pair_index": 45,
+      "heard_ru": "У меня дети.",
+      "english_take_caption": "My children wait for me!",
+      "refs": [
+        {
+          "id": "E1_BS124_1",
+          "file": "EAST_MAN1_BS124_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/173",
+          "shout_line": "BS124",
+          "take_index": 270,
+          "take_pointer": "/text/E1_BS124_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS124_2",
+          "file": "EAST_MAN1_BS124_2.wav",
+          "shout_pointer": "/voices/east_man1/takes/174",
+          "shout_line": "BS124",
+          "take_index": 270,
+          "take_pointer": "/text/E1_BS124_2",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Tôi còn có con!",
+      "reason": "Russian mentions having children, no waiting detail."
+    },
+    {
+      "pair_index": 49,
+      "heard_ru": "Красавчик.",
+      "english_take_caption": "Beautiful!",
+      "refs": [
+        {
+          "id": "E1_BS128_1",
+          "file": "EAST_MAN1_BS128_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/180",
+          "shout_line": "BS128",
+          "take_index": 273,
+          "take_pointer": "/text/E1_BS128_1",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Hay lắm.",
+      "reason": "Russian colloquial praise, not literal beauty."
+    },
+    {
+      "pair_index": 64,
+      "heard_ru": "Позиция наша! Ждем контратаку!",
+      "english_take_caption": "The position is ours! Wait for them!",
+      "refs": [
+        {
+          "id": "E1_BS145_1",
+          "file": "EAST_MAN1_BS145_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/205",
+          "shout_line": "BS145",
+          "take_index": 284,
+          "take_pointer": "/text/E1_BS145_1",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Vị trí thuộc về ta rồi! Chờ địch phản kích!",
+      "reason": "Russian direct source says counterattack; English caption omits that word."
+    },
+    {
+      "pair_index": 65,
+      "heard_ru": "Выходим из боя! Дыми и отходим!",
+      "english_take_caption": "We break away! Smoke!",
+      "refs": [
+        {
+          "id": "E1_BS146_1",
+          "file": "EAST_MAN1_BS146_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/206",
+          "shout_line": "BS146",
+          "take_index": 285,
+          "take_pointer": "/text/E1_BS146_1",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Ta thoát ly trận đánh! Thả khói rồi rút!",
+      "reason": "Direct Russian source includes withdrawal. No additional procedure."
+    },
+    {
+      "pair_index": 68,
+      "heard_ru": "Все здесь! Вперед!",
+      "english_take_caption": "All here? Forward!",
+      "refs": [
+        {
+          "id": "E1_BS149_1",
+          "file": "EAST_MAN1_BS149_1.wav",
+          "shout_pointer": "/voices/east_man1/takes/209",
+          "shout_line": "BS149",
+          "take_index": 288,
+          "take_pointer": "/text/E1_BS149_1",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS149_2",
+          "file": "EAST_MAN1_BS149_2.wav",
+          "shout_pointer": "/voices/east_man1/takes/210",
+          "shout_line": "BS149",
+          "take_index": 288,
+          "take_pointer": "/text/E1_BS149_2",
+          "source_line_match": true
+        },
+        {
+          "id": "E1_BS149_3",
+          "file": "EAST_MAN1_BS149_3.wav",
+          "shout_pointer": "/voices/east_man1/takes/211",
+          "shout_line": "BS149",
+          "take_index": 288,
+          "take_pointer": "/text/E1_BS149_3",
+          "source_line_match": true
+        }
+      ],
+      "status": "REVIEWED_REFERENCE_ONLY",
+      "reference_vi": "Đủ cả rồi! Tiến lên!",
+      "reason": "Russian confirms everyone is present, not a question."
+    }
+  ],
+  "specific_cases": [
+    {
+      "status": "RESOLVED_REFERENCE_ONLY",
+      "source": {
+        "file": "WEST_MAN1_BS069_3.wav",
+        "shout_pointer": "/voices/west_man1/takes/232",
+        "shout_line": "BS069B",
+        "shout_generic": "Mushroom!",
+        "heard": "Mushroom.",
+        "source_id": "J_BS069_3",
+        "take_source": "jimmy.json",
+        "take_caption": "Mushroom.",
+        "status": "EXACT_TEXT",
+        "take_index": 842,
+        "source_line_match": true,
+        "take_pointer": "/text/J_BS069_3",
+        "take_source_line": 18472,
+        "take_line_refs": [
+          {
+            "pointer": "/lines/BS069B/0",
+            "line": 17652
+          }
+        ],
+        "heard_language_hint": "OTHER_NONEMPTY",
+        "actual_audio_listened": false,
+        "runtime_lookup_proof": false
+      },
+      "reference_vi": "Mây hình nấm!",
+      "reason": "Exact same West filename/line ID BS069B; Jimmy neighboring BS069 take explicitly Nuke flash. No claim audio heard."
+    },
+    {
+      "status": "PENDING_SOURCE_TRANSCRIPT_REVIEW",
+      "source": {
+        "file": "WEST_MAN1_BS059_special.wav",
+        "shout_pointer": "/voices/west_man1/takes/199",
+        "shout_line": "BS059",
+        "shout_generic": "RPG!",
+        "heard": "enemy gem seed,",
+        "source_id": "J_BS059_special",
+        "take_source": "jimmy.json",
+        "take_caption": "Enemy gem seed!",
+        "status": "PUNCT_CASE_ONLY",
+        "take_index": 814,
+        "source_line_match": true,
+        "take_pointer": "/text/J_BS059_special",
+        "take_source_line": 18439,
+        "take_line_refs": [
+          {
+            "pointer": "/lines/BS059/3",
+            "line": 17619
+          }
+        ],
+        "heard_language_hint": "OTHER_NONEMPTY",
+        "actual_audio_listened": false,
+        "runtime_lookup_proof": false
+      },
+      "reference_vi": null,
+      "reason": "Shout generic RPG label corroborates event, but both take texts repeat ambiguous gem seed. Do not invent unique spoken phrase."
+    }
+  ]
+}

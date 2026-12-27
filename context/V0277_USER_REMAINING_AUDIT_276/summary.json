@@ -3849,5 +3849,61 @@
     "source_specific_revisions": 7,
     "native_runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "voice_cross_source_QA_510": {
+    "scope": "Join exact actor/take file-name scheme across user-supplied shouts bank and East/Jimmy radio take metadata, check generic line IDs; compare source-language ASR-like heard text and supplied English captions, not actual listened audio. Reference-only.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "shout_take_rows": 1291,
+    "exact_take_id_matches": 1104,
+    "line_id_match_counts": {
+      "MATCHED_LINE_ID": 1104
+    },
+    "status_by_source_language": [
+      {
+        "source": "east.json",
+        "status": "TRANSCRIPT_DIVERGENT",
+        "language_hint": "CYRILLIC",
+        "count": 514
+      },
+      {
+        "source": "east.json",
+        "status": "NO_EXACT_ID_MATCH",
+        "language_hint": "CYRILLIC",
+        "count": 152
+      },
+      {
+        "source": "east.json",
+        "status": "NO_HEARD_TEXT",
+        "language_hint": "EMPTY",
+        "count": 142
+      },
+      {
+        "source": "east.json",
+        "status": "NO_EXACT_ID_MATCH",
+        "language_hint": "EMPTY",
+        "count": 35
+      },
+      {
+        "source": "jimmy.json",
+        "status": "PUNCT_CASE_ONLY",
+        "language_hint": "OTHER_NONEMPTY",
+        "count": 87
+      },
+      {
+        "source": "jimmy.json",
+        "status": "EXACT_TEXT",
+        "language_hint": "OTHER_NONEMPTY",
+        "count": 361
+      }
+    ],
+    "russian_english_distinct_pairs": 261,
+    "russian_english_reviewed_pairs": 8,
+    "russian_english_pending_pairs": 253,
+    "russian_english_matched_metadata_takes": 514,
+    "resolved_mushroom_reference": true,
+    "unclear_gem_seed_preserved": true,
+    "actual_audio_listened": false,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
