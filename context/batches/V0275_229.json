@@ -1,0 +1,116 @@
+{
+  "batch": 229,
+  "base": "2323d46f267482656a993fc411c806fc87777770",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 11,
+  "notes": "Đối chiếu 727 nhãn giao diện theo fingerprint Babel; 130 khác biệt từ vựng là tín hiệu QA, không sao bản dịch hay coi khác là lỗi. Sửa 11 nguồn exact theo POT/hotkeys/clip/lobby/campaign.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 4
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 2
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 4
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 258,
+      "key": "%s are left with no key.",
+      "before": "%s chưa có phím.",
+      "after": "%s không còn phím được gán.",
+      "reason": "Hotkey conflict outcome: existing commands lose assignment, not never assigned."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 283,
+      "key": "%s is back on %s.",
+      "before": "Đã khôi phục %s cho %s.",
+      "after": "Đã gán lại %s cho phím %s.",
+      "reason": "POT hotkeys page, first placeholder command, second key; not restoring content to arbitrary object."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 937,
+      "key": "AS IT COMES",
+      "before": "KHÔNG GIỚI HẠN BINH CHỦNG",
+      "after": "THEO LỰC LƯỢNG SẴN CÓ",
+      "reason": "POT campaign_staff.gd:43 options ARMOUR, INFANTRY, BALANCED, ANTI-TANK; neutral wording indicates taking available composition, not unlimited cap."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1162,
+      "key": "BROWSE FOR A FILE",
+      "before": "DUYỆT TÌM TỆP",
+      "after": "CHỌN TỆP",
+      "reason": "POT clip_share_panel.gd:238 file picker button."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1700,
+      "key": "Drones",
+      "before": "Thiết bị bay không người lái",
+      "after": "UAV",
+      "reason": "POT tester_menu.gd:1530 setting label; consistent existing uppercase DRONES = UAV, glossary short UI."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3236,
+      "key": "MIX",
+      "before": "TRỘN",
+      "after": "CƠ CẤU",
+      "reason": "POT campaign_staff.gd:938 adjacent SHARE; user source MIXES/Their mixes describe force composition, not mixing action."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3548,
+      "key": "Nothing is on it here.",
+      "before": "Không có nội dung ở đây.",
+      "after": "Phím này chưa được gán lệnh ở đây.",
+      "reason": "POT hotkeys_page.gd:1139 with On it now / command to put on it. Key assignment, not empty content."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3549,
+      "key": "Nothing is on it on this screen.",
+      "before": "Mục này không hiển thị nội dung gì trên màn hình hiện tại.",
+      "after": "Phím này chưa được gán lệnh trên màn hình này.",
+      "reason": "POT hotkeys_page.gd:1160 and adjacent keyboard assignment instructions."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4813,
+      "key": "STOP HOSTING",
+      "before": "NGỪNG MỞ PHÒNG",
+      "after": "ĐÓNG PHÒNG",
+      "reason": "POT tester_menu.gd:1661, host lobby control next to let player in; not stop opening a room."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2854,
+      "key": "STOOD DOWN",
+      "before": "ĐÃ NGỪNG NHIỆM VỤ",
+      "after": "ĐÃ NGỪNG CHỈ HUY",
+      "reason": "POT campaign_staff.gd:887 near COMMANDING YOUR GENERALS and GENERAL %s COMMANDS; status of command, not leaving all duties."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3563,
+      "key": "what happens in it?",
+      "before": "trong đó xảy ra chuyện gì?",
+      "after": "clip có nội dung gì?",
+      "reason": "POT clip_share_panel.gd:273 next to TITLE and UPLOAD, description field."
+    }
+  ]
+}
