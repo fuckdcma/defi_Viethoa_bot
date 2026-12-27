@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "checked_main": "fa6cc357ab020557d61bfe76c4e481587a7e2003",
+  "scope": "Reviewed non-weapon-specific .275/.277 patch-note language, including source exact standalone and bundle-line alignment. Changes to wording only, no changes to game/loader.",
+  "edits": [
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 3,
+      "key": "- A base or a shed you only placed no longer lights up the fog around it.",
+      "before": "- Căn cứ hoặc nhà kho mới chỉ được đặt vị trí không còn soi sáng vùng sương mù chiến tranh xung quanh.",
+      "after": "- Căn cứ hoặc nhà kho mới chỉ được đánh dấu vị trí, chưa xây, không còn làm tan sương mù chiến tranh xung quanh.",
+      "reason": "Game fog of war revealed by unfinished placement; render semantics not illumination."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 11,
+      "key": "- A DEFEND war no longer shows up as the FRONTLINES war you carry on with.",
+      "before": "- Cuộc chiến PHÒNG THỦ không còn xuất hiện dưới dạng chiến tuyến đang tiếp tục trong CHIẾN TUYẾN.",
+      "after": "- Cuộc chiến PHÒNG THỦ không còn bị liệt kê nhầm là cuộc chiến CHIẾN TUYẾN đang chơi dở.",
+      "reason": "Separate saved campaign types; source 'shows up as ... you carry on with' means incorrectly listed resumable war."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 26,
+      "key": "- A slow moment no longer leaves the game at a lower update rate for the rest of the match.",
+      "before": "- Một khoảnh khắc chậm không còn khiến game duy trì tần suất cập nhật thấp suốt phần còn lại của trận.",
+      "after": "- Những lúc game chạy chậm trong chốc lát không còn khiến tần suất cập nhật bị giảm suốt phần còn lại của trận.",
+      "reason": "Preserve temporary slowdown versus persistent lower update rate; natural patch-note wording."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 103,
+      "key": "- In very large online matches, players who joined should see less delay.",
+      "before": "- Trong các trận trực tuyến có quy mô rất lớn, người tham gia nay sẽ ít gặp độ trễ hơn.",
+      "after": "- Trong các trận trực tuyến có quy mô rất lớn, người tham gia có thể thấy độ trễ giảm.",
+      "reason": "Source 'should' indicates expected rather than verified guarantee."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 104,
+      "key": "- INFANTRY mode is coming soon to single player. The playtesters are on it right now.",
+      "before": "- Chế độ BỘ BINH sắp có trong chơi đơn. Hiện đang được người thử nghiệm chơi thử.",
+      "after": "- Chế độ BỘ BINH sắp có trong chơi đơn. Đội ngũ chơi thử đang kiểm tra chế độ này.",
+      "reason": "Avoid tautology, preserve testers are on it now."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 153,
+      "key": "- Sound in big battles should no longer stutter on 7.1 headsets and speakers.",
+      "before": "- Âm thanh trận lớn không còn bị giật trên tai nghe và loa 7.1.",
+      "after": "- Âm thanh trong các trận lớn hẳn sẽ không còn bị giật trên tai nghe và loa 7.1.",
+      "reason": "Source should no longer, preserve tentative expectation."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 159,
+      "key": "- The army cap is now off by default in single player and multiplayer. You can still set one in a skirmish or a lobby, including small ones of 35 and 50 each.",
+      "before": "- GIỚI HẠN LỰC LƯỢNG nay mặc định tắt cả trong chơi đơn và nhiều người chơi. Bạn vẫn có thể đặt giới hạn trong Giao tranh hoặc phòng chờ, kể cả mức nhỏ 35 và 50 cho mỗi vị trí.",
+      "after": "- GIỚI HẠN LỰC LƯỢNG nay mặc định tắt cả trong chơi đơn và nhiều người chơi. Bạn vẫn có thể đặt giới hạn trong Giao tranh hoặc phòng chờ, kể cả mức thấp 35 và 50 cho mỗi người chơi.",
+      "reason": "Exact 01_Game:926 states cap is how big each player's army can get, not per side/seat as a vague term."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 227,
+      "key": "- Your army cap no longer counts soldiers you never got.",
+      "before": "- GIỚI HẠN LỰC LƯỢNG không còn tính binh sĩ bạn chưa từng nhận.",
+      "after": "- GIỚI HẠN LỰC LƯỢNG không còn tính những binh sĩ chưa thực sự được bổ sung vào lực lượng.",
+      "reason": "Clarify ghost-count issue without asserting cause."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 244,
+      "key": "Saves",
+      "before": "Lưu trò chơi",
+      "after": "Bản lưu",
+      "reason": "Noun patch-note category; exact uppercase SAVES context override BẢN LƯU already recorded in 265."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 248,
+      "key": "v0.1.274\n2026-12-25\n\nThe Christmas Update\n- Merry Christmas, ever [full source bundle, exact ordinal]",
+      "before": "[bundle; exact lines mirrored]",
+      "after": "[bundle; exact lines mirrored]",
+      "reason": "Mirror 7 exact standalone patch-note/heading lines within source bundle, preserve all other lines."
+    },
+    {
+      "path": "v0.1.275/06_PatchNotes.json",
+      "ordinal": 250,
+      "key": "v0.1.277\n2026-12-26\n\n- This update is all about fixes. Most of th [full source bundle, exact ordinal]",
+      "before": "[bundle; exact lines mirrored]",
+      "after": "[bundle; exact lines mirrored]",
+      "reason": "Mirror 2 exact standalone patch-note/heading lines within source bundle, preserve all other lines."
+    }
+  ],
+  "catalog_variants": [
+    {
+      "english": "A DEFEND war no longer shows up as the FRONTLINES war you carry on with.",
+      "before": "Cuộc chiến PHÒNG THỦ không còn xuất hiện dưới dạng chiến tuyến đang tiếp tục trong CHIẾN TUYẾN.",
+      "after": "Cuộc chiến PHÒNG THỦ không còn bị liệt kê nhầm là cuộc chiến CHIẾN TUYẾN đang chơi dở."
+    },
+    {
+      "english": "A base or a shed you only placed no longer lights up the fog around it.",
+      "before": "Căn cứ hoặc nhà kho mới chỉ được đặt vị trí không còn soi sáng vùng sương mù chiến tranh xung quanh.",
+      "after": "Căn cứ hoặc nhà kho mới chỉ được đánh dấu vị trí, chưa xây, không còn làm tan sương mù chiến tranh xung quanh."
+    },
+    {
+      "english": "A slow moment no longer leaves the game at a lower update rate for the rest of the match.",
+      "before": "Một khoảnh khắc chậm không còn khiến game duy trì tần suất cập nhật thấp suốt phần còn lại của trận.",
+      "after": "Những lúc game chạy chậm trong chốc lát không còn khiến tần suất cập nhật bị giảm suốt phần còn lại của trận."
+    },
+    {
+      "english": "INFANTRY mode is coming soon to single player. The playtesters are on it right now.",
+      "before": "Chế độ BỘ BINH sắp có trong chơi đơn. Hiện đang được người thử nghiệm chơi thử.",
+      "after": "Chế độ BỘ BINH sắp có trong chơi đơn. Đội ngũ chơi thử đang kiểm tra chế độ này."
+    },
+    {
+      "english": "Sound in big battles should no longer stutter on 7.1 headsets and speakers.",
+      "before": "Âm thanh trận lớn không còn bị giật trên tai nghe và loa 7.1.",
+      "after": "Âm thanh trong các trận lớn hẳn sẽ không còn bị giật trên tai nghe và loa 7.1."
+    },
+    {
+      "english": "The army cap is now off by default in single player and multiplayer. You can still set one in a skirmish or a lobby, including small ones of 35 and 50 each.",
+      "before": "GIỚI HẠN LỰC LƯỢNG nay mặc định tắt cả trong chơi đơn và nhiều người chơi. Bạn vẫn có thể đặt giới hạn trong Giao tranh hoặc phòng chờ, kể cả mức nhỏ 35 và 50 cho mỗi vị trí.",
+      "after": "GIỚI HẠN LỰC LƯỢNG nay mặc định tắt cả trong chơi đơn và nhiều người chơi. Bạn vẫn có thể đặt giới hạn trong Giao tranh hoặc phòng chờ, kể cả mức thấp 35 và 50 cho mỗi người chơi."
+    },
+    {
+      "english": "Your army cap no longer counts soldiers you never got.",
+      "before": "GIỚI HẠN LỰC LƯỢNG không còn tính binh sĩ bạn chưa từng nhận.",
+      "after": "GIỚI HẠN LỰC LƯỢNG không còn tính những binh sĩ chưa thực sự được bổ sung vào lực lượng."
+    }
+  ],
+  "current_render_revisions": [
+    {
+      "english": "your army cap no longer counts soldiers you never got",
+      "before": "GIỚI HẠN LỰC LƯỢNG không còn tính binh sĩ bạn chưa từng nhận",
+      "after": "GIỚI HẠN LỰC LƯỢNG không còn tính những binh sĩ chưa thực sự được bổ sung vào lực lượng"
+    },
+    {
+      "english": "sound in big battles should no longer stutter on 7.1 headsets and speakers",
+      "before": "Âm thanh trận lớn không còn bị giật trên tai nghe và loa 7.1",
+      "after": "Âm thanh trong các trận lớn hẳn sẽ không còn bị giật trên tai nghe và loa 7.1"
+    },
+    {
+      "english": "a slow moment no longer leaves the game at a lower update rate for the rest of the match",
+      "before": "Một khoảnh khắc chậm không còn khiến game duy trì tần suất cập nhật thấp suốt phần còn lại của trận",
+      "after": "Những lúc game chạy chậm trong chốc lát không còn khiến tần suất cập nhật bị giảm suốt phần còn lại của trận"
+    },
+    {
+      "english": "a defend war no longer shows up as the frontlines war you carry on with",
+      "before": "Cuộc chiến PHÒNG THỦ không còn xuất hiện dưới dạng chiến tuyến đang tiếp tục trong CHIẾN TUYẾN",
+      "after": "Cuộc chiến PHÒNG THỦ không còn bị liệt kê nhầm là cuộc chiến CHIẾN TUYẾN đang chơi dở"
+    },
+    {
+      "english": "a base or a shed you only placed no longer lights up the fog around it",
+      "before": "Căn cứ hoặc nhà kho mới chỉ được đặt vị trí không còn soi sáng vùng sương mù chiến tranh xung quanh",
+      "after": "Căn cứ hoặc nhà kho mới chỉ được đánh dấu vị trí, chưa xây, không còn làm tan sương mù chiến tranh xung quanh"
+    },
+    {
+      "english": "In very large online matches, players who joined should see less delay.",
+      "before": "Trong các trận trực tuyến có quy mô rất lớn, người tham gia nay sẽ ít gặp độ trễ hơn.",
+      "after": "Trong các trận trực tuyến có quy mô rất lớn, người tham gia có thể thấy độ trễ giảm."
+    },
+    {
+      "english": "the army cap is off by default now in single player and multiplayer, you can still set one in a skirmish or in a lobby, also small ones of 35 and 50 each",
+      "before": "GIỚI HẠN LỰC LƯỢNG nay mặc định tắt trong cả chơi đơn và nhiều người chơi. Bạn vẫn có thể đặt giới hạn trong Giao tranh hoặc phòng chờ, kể cả các mức nhỏ 35 và 50 cho mỗi bên.",
+      "after": "GIỚI HẠN LỰC LƯỢNG nay mặc định tắt cả trong chơi đơn và nhiều người chơi. Bạn vẫn có thể đặt giới hạn trong Giao tranh hoặc phòng chờ, kể cả mức thấp 35 và 50 cho mỗi người chơi."
+    },
+    {
+      "english": "infantry mode is coming soon to single player, the playtesters are on it right now",
+      "before": "Chế độ Bộ binh sẽ sớm có trong chơi đơn; đội ngũ chơi thử đang kiểm tra ngay lúc này.",
+      "after": "Chế độ BỘ BINH sắp có trong chơi đơn. Đội ngũ chơi thử đang kiểm tra chế độ này."
+    }
+  ],
+  "checked_primary_count": 11,
+  "runtime": "NOT_TESTED"
+}
