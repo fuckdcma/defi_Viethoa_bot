@@ -1,0 +1,875 @@
+{
+  "checked_head": "668c46f2c61de3ddabdff451c80fe80e617550c5",
+  "source": "https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/data/defilade.pot",
+  "note": "Tiếng Việt không biến đổi danh từ theo số lượng. Với template English có %d danh-từ%s, bản chính vẫn giữ %s để an toàn hợp đồng định dạng, nhưng nếu tham số là hậu tố số nhiều tiếng Anh, bản Việt render cần bỏ hậu tố. Các ví dụ bên dưới là chuỗi giả lập ngôn ngữ với số 1/2, không phải screenshot, không khẳng định runtime. Không thay đổi bộ nạp/game hoặc tự đưa vào catalog, không dùng ký tự vô hình.",
+  "explicit_cases": [
+    {
+      "suffix": "IES",
+      "blank_primary": "Translated/02_UI.json:1768",
+      "template": "Translated/01_Game.json:556",
+      "same_POT_reference": "scripts/ui/fob_menu.gd:443",
+      "recommendation": "Bỏ hậu tố số nhiều khi ghép nhãn xe tải bằng cơ chế đúng của bộ nạp, giữ %s trong nguồn chính."
+    },
+    {
+      "suffix": "ES",
+      "blank_primary": "Translated/02_UI.json:1416",
+      "template": "Translated/02_UI.json:289",
+      "same_POT_reference": "scripts/ui/skirmish_lab_page.gd:423",
+      "recommendation": "Bỏ hậu tố số nhiều nếu xác minh đây là tham số số nhiều."
+    },
+    {
+      "prefix": "THE ",
+      "blank_primary": "Translated/02_UI.json:2991",
+      "references": [
+        "scripts/ui/general_league_board.gd:359",
+        "scripts/ui/general_match_pick.gd:45"
+      ],
+      "recommendation": "Ứng viên bỏ mạo từ trong ngữ cảnh tên chỉ huy; chưa kiểm chính xác chuỗi sau ghép. Không điền giá trị rỗng giả."
+    }
+  ],
+  "candidates": 30,
+  "examples": 60,
+  "rows": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 125,
+      "template": "%d BASE%s CUT OFF",
+      "vi_template": "%d CĂN CỨ%s BỊ CÔ LẬP",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/console_look.gd:203"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 BASE CUT OFF",
+          "vi_candidate": "1 CĂN CỨ BỊ CÔ LẬP"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 BASES CUT OFF",
+          "vi_candidate": "2 CĂN CỨ BỊ CÔ LẬP"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 126,
+      "template": "%d BASE%s SUPPLIED",
+      "vi_template": "%d CĂN CỨ%s ĐƯỢC TIẾP TẾ",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/console_look.gd:204"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 BASE SUPPLIED",
+          "vi_candidate": "1 CĂN CỨ ĐƯỢC TIẾP TẾ"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 BASES SUPPLIED",
+          "vi_candidate": "2 CĂN CỨ ĐƯỢC TIẾP TẾ"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 133,
+      "template": "%d COMMAND%s WITH NO KEY",
+      "vi_template": "%d LỆNH%s CHƯA GÁN PHÍM",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:997"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 COMMAND WITH NO KEY",
+          "vi_candidate": "1 LỆNH CHƯA GÁN PHÍM"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 COMMANDS WITH NO KEY",
+          "vi_candidate": "2 LỆNH CHƯA GÁN PHÍM"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 135,
+      "template": "%d day%s ago",
+      "vi_template": "%d ngày%s trước",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/clip_share_panel.gd:202"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 day ago",
+          "vi_candidate": "1 ngày trước"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 days ago",
+          "vi_candidate": "2 ngày trước"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 148,
+      "template": "%d hour%s ago",
+      "vi_template": "%d giờ%s trước",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/clip_share_panel.gd:200"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 hour ago",
+          "vi_candidate": "1 giờ trước"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 hours ago",
+          "vi_candidate": "2 giờ trước"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 149,
+      "template": "%d IFV%s FULL",
+      "vi_template": "%d XE CHIẾN ĐẤU BỘ BINH%s CHỞ ĐẦY QUÂN",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 IFV FULL",
+          "vi_candidate": "1 XE CHIẾN ĐẤU BỘ BINH CHỞ ĐẦY QUÂN"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 IFVS FULL",
+          "vi_candidate": "2 XE CHIẾN ĐẤU BỘ BINH CHỞ ĐẦY QUÂN"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 214,
+      "template": "%d TYRE%s BLOWN",
+      "vi_template": "%d LỐP%s BỊ NỔ",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:533 scripts/ui/hull_readout.gd:684"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 TYRE BLOWN",
+          "vi_candidate": "1 LỐP BỊ NỔ"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 TYRES BLOWN",
+          "vi_candidate": "2 LỐP BỊ NỔ"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 217,
+      "template": "%d WAYPOINT%s",
+      "vi_template": "%d MỐC LỘ TRÌNH%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_tray.gd:404"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 WAYPOINT",
+          "vi_candidate": "1 MỐC LỘ TRÌNH"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 WAYPOINTS",
+          "vi_candidate": "2 MỐC LỘ TRÌNH"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 556,
+      "template": "A MINUTE, %d LORR%s",
+      "vi_template": "MỖI PHÚT, %d XE TẢI%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/fob_menu.gd:443"
+          ]
+        }
+      ],
+      "suffix_evidence": "exact_same_callsite_IES_with_inferred_singular_Y",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "A MINUTE, 1 LORRY",
+          "vi_candidate": "MỖI PHÚT, 1 XE TẢI"
+        },
+        {
+          "count": 2,
+          "english_candidate": "A MINUTE, 2 LORRIES",
+          "vi_candidate": "MỖI PHÚT, 2 XE TẢI"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2397,
+      "template": "HELD %d WAVE%s",
+      "vi_template": "CẦM CỰ ĐƯỢC %d ĐỢT%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/match_end.gd:481"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "HELD 1 WAVE",
+          "vi_candidate": "CẦM CỰ ĐƯỢC 1 ĐỢT"
+        },
+        {
+          "count": 2,
+          "english_candidate": "HELD 2 WAVES",
+          "vi_candidate": "CẦM CỰ ĐƯỢC 2 ĐỢT"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 42,
+      "template": "   [color=#666]%d base%s[/color]",
+      "vi_template": "   [color=#666]%d căn cứ%s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/hud.gd:302"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "   [color=#666]1 base[/color]",
+          "vi_candidate": "   [color=#666]1 căn cứ[/color]"
+        },
+        {
+          "count": 2,
+          "english_candidate": "   [color=#666]2 bases[/color]",
+          "vi_candidate": "   [color=#666]2 căn cứ[/color]"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 137,
+      "template": " + %d hull%s",
+      "vi_template": " + %d xe%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:557"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " + 1 hull",
+          "vi_candidate": " + 1 xe"
+        },
+        {
+          "count": 2,
+          "english_candidate": " + 2 hulls",
+          "vi_candidate": " + 2 xe"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 142,
+      "template": " [color=#c9a227]+ %d hull%s[/color]",
+      "vi_template": " [color=#c9a227]+ %d xe%s[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/army_menu.gd:312 scripts/ui/force_menu.gd:420"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " [color=#c9a227]+ 1 hull[/color]",
+          "vi_candidate": " [color=#c9a227]+ 1 xe[/color]"
+        },
+        {
+          "count": 2,
+          "english_candidate": " [color=#c9a227]+ 2 hulls[/color]",
+          "vi_candidate": " [color=#c9a227]+ 2 xe[/color]"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 146,
+      "template": " and %d hull%s",
+      "vi_template": " và %d xe%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:514"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " and 1 hull",
+          "vi_candidate": " và 1 xe"
+        },
+        {
+          "count": 2,
+          "english_candidate": " and 2 hulls",
+          "vi_candidate": " và 2 xe"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 171,
+      "template": " with %d hull%s",
+      "vi_template": " với %d xe%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:516"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " with 1 hull",
+          "vi_candidate": " với 1 xe"
+        },
+        {
+          "count": 2,
+          "english_candidate": " with 2 hulls",
+          "vi_candidate": " với 2 xe"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 176,
+      "template": " · %d HULL%s",
+      "vi_template": " · %d XE%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/onemap_reinf_tags.gd:103"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " · 1 HULL",
+          "vi_candidate": " · 1 XE"
+        },
+        {
+          "count": 2,
+          "english_candidate": " · 2 HULLS",
+          "vi_candidate": " · 2 XE"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 187,
+      "template": " · [color=#c9a227]%d hull%s a wave[/color]",
+      "vi_template": " · [color=#c9a227]%d xe%s mỗi đợt[/color]",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/force_menu.gd:428"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " · [color=#c9a227]1 hull a wave[/color]",
+          "vi_candidate": " · [color=#c9a227]1 xe mỗi đợt[/color]"
+        },
+        {
+          "count": 2,
+          "english_candidate": " · [color=#c9a227]2 hulls a wave[/color]",
+          "vi_candidate": " · [color=#c9a227]2 xe mỗi đợt[/color]"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 266,
+      "template": "%d APC%s",
+      "vi_template": "%d xe bọc thép chở quân%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:492"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 APC",
+          "vi_candidate": "1 xe bọc thép chở quân"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 APCS",
+          "vi_candidate": "2 xe bọc thép chở quân"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 267,
+      "template": "%d base%s and a barracks",
+      "vi_template": "%d căn cứ%s và một doanh trại",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:540"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 base and a barracks",
+          "vi_candidate": "1 căn cứ và một doanh trại"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 bases and a barracks",
+          "vi_candidate": "2 căn cứ và một doanh trại"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 281,
+      "template": "%d HIT%s TAKEN",
+      "vi_template": "%d LẦN TRÚNG ĐẠN%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/hull_card.gd:361"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 HIT TAKEN",
+          "vi_candidate": "1 LẦN TRÚNG ĐẠN"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 HITS TAKEN",
+          "vi_candidate": "2 LẦN TRÚNG ĐẠN"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 289,
+      "template": "%d MATCH%s SINCE THE GAME OPENED",
+      "vi_template": "%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:423"
+          ]
+        }
+      ],
+      "suffix_evidence": "exact_same_callsite_ES_with_inferred_empty_singular",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 MATCH SINCE THE GAME OPENED",
+          "vi_candidate": "1 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 MATCHES SINCE THE GAME OPENED",
+          "vi_candidate": "2 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 304,
+      "template": "%d number%s moved.",
+      "vi_template": "đã điều chỉnh %d thông số%s.",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/skirmish_sheet_pane.gd:163"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 number moved.",
+          "vi_candidate": "đã điều chỉnh 1 thông số."
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 numbers moved.",
+          "vi_candidate": "đã điều chỉnh 2 thông số."
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 327,
+      "template": "%d tank%s",
+      "vi_template": "%d xe tăng%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:490"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 tank",
+          "vi_candidate": "1 xe tăng"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 tanks",
+          "vi_candidate": "2 xe tăng"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 330,
+      "template": "%d UNIT%s",
+      "vi_template": "%d ĐƠN VỊ%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/onemap_reinf_tags.gd:99"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 UNIT",
+          "vi_candidate": "1 ĐƠN VỊ"
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 UNITS",
+          "vi_candidate": "2 ĐƠN VỊ"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 544,
+      "template": "1 tank and %d APC%s",
+      "vi_template": "1 xe tăng và %d xe bọc thép chở quân%s",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/menu.gd:479"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 tank and 1 APC",
+          "vi_candidate": "1 xe tăng và 1 xe bọc thép chở quân"
+        },
+        {
+          "count": 2,
+          "english_candidate": "1 tank and 2 APCS",
+          "vi_candidate": "1 xe tăng và 2 xe bọc thép chở quân"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 735,
+      "template": "[color=#c9a227]%d APC%s[/color]  ",
+      "vi_template": "[color=#c9a227]%d xe bọc thép chở quân%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:641"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "[color=#c9a227]1 APC[/color]  ",
+          "vi_candidate": "[color=#c9a227]1 xe bọc thép chở quân[/color]  "
+        },
+        {
+          "count": 2,
+          "english_candidate": "[color=#c9a227]2 APCS[/color]  ",
+          "vi_candidate": "[color=#c9a227]2 xe bọc thép chở quân[/color]  "
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 743,
+      "template": "[color=#c9a227]%d tank%s[/color]  ",
+      "vi_template": "[color=#c9a227]%d xe tăng%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:638"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "[color=#c9a227]1 tank[/color]  ",
+          "vi_candidate": "[color=#c9a227]1 xe tăng[/color]  "
+        },
+        {
+          "count": 2,
+          "english_candidate": "[color=#c9a227]2 tanks[/color]  ",
+          "vi_candidate": "[color=#c9a227]2 xe tăng[/color]  "
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 744,
+      "template": "[color=#c9a227]%d technical%s[/color]  ",
+      "vi_template": "[color=#c9a227]%d xe bán tải vũ trang%s[/color]  ",
+      "refs": [
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/loadout_menu.gd:647"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "[color=#c9a227]1 technical[/color]  ",
+          "vi_candidate": "[color=#c9a227]1 xe bán tải vũ trang[/color]  "
+        },
+        {
+          "count": 2,
+          "english_candidate": "[color=#c9a227]2 technicals[/color]  ",
+          "vi_candidate": "[color=#c9a227]2 xe bán tải vũ trang[/color]  "
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 317,
+      "template": " and %d vehicle%s",
+      "vi_template": " và %d phương tiện%s",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/general_mind.gd:329"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": " and 1 vehicle",
+          "vi_candidate": " và 1 phương tiện"
+        },
+        {
+          "count": 2,
+          "english_candidate": " and 2 vehicles",
+          "vi_candidate": " và 2 phương tiện"
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 898,
+      "template": "%d player%s with you. Press PLAY and they come too.",
+      "vi_template": "%d người chơi%s cùng bạn. Nhấn CHƠI để họ cùng tham gia.",
+      "refs": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/net_game.gd:3767"
+          ]
+        }
+      ],
+      "suffix_evidence": "inferred_english_grammar_and_POT_exact_context",
+      "examples": [
+        {
+          "count": 1,
+          "english_candidate": "1 player with you. Press PLAY and they come too.",
+          "vi_candidate": "1 người chơi cùng bạn. Nhấn CHƠI để họ cùng tham gia."
+        },
+        {
+          "count": 2,
+          "english_candidate": "2 players with you. Press PLAY and they come too.",
+          "vi_candidate": "2 người chơi cùng bạn. Nhấn CHƠI để họ cùng tham gia."
+        }
+      ],
+      "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
+    }
+  ],
+  "other_fragments": "ARE, IS, ...for, The map's chỉ có tham chiếu Assets/lang/zh_CN.json; chưa đủ context để đặt từ tiếng Việt. TOW đã có override theo ngữ cảnh riêng."
+}

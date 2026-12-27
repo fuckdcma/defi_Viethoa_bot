@@ -315,3 +315,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 152 (27/12 VN): thêm 19 giá trị nguồn cũ, gồm nhãn thông dụng/đồ họa, ATT/DEF theo nguồn, từ viết tắt SMG/DMR theo QĐND, và mảnh tên phương tiện có mạo từ. Có ghi bằng chứng và giới hạn hiển thị, không thêm key catalog.
 
 - Batch 153 (27/12 VN): thêm 15 nhãn Review có căn cứ từ thuật ngữ cùng nguồn, sửa 10 khóa với nghĩa cache trong Royale/Squads là kho vật tư, không phải bộ đệm; xe đa dụng theo nhãn. Cache riêng còn chờ context override.
+
+- Batch 154 (27/12 VN): 43 quyết định giữ dạng nguồn theo nhóm model/định danh/trường kỹ thuật/viết tắt, và 30 template UI có hậu tố số nhiều với 60 ví dụ render ngôn ngữ giả lập. IES/ES exact cùng callsite; THE mạo từ còn cần kiểm loader. Không bỏ placeholder trong bản chính, không thay game, không tính vào khóa dịch mới.
