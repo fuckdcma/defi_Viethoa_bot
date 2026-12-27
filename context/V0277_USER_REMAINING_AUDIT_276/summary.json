@@ -3646,5 +3646,164 @@
     "new_base_proposals": 5,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "east_radio_reference_QA_502": {
+    "scope": "All 495 distinct user-supplied East radio take English metadata captions converted to Vietnamese reference; preserve exact take and moment IDs, no actual audio listening, runtime lookup proof or technical weapon enhancement. Do not import automatically.",
+    "distinct_caption_records": 495,
+    "take_count": 1487,
+    "reused_exact_HQ": 24,
+    "new_direct_reference": 471,
+    "source_status_counts": {
+      "NO_CURRENT_TEXT_ALIAS": 389,
+      "NORMALIZED_ALIAS_ONE_VI_FORM": 58,
+      "SCRATCH_UPPERCASE_ONLY": 27,
+      "NORMALIZED_ALIAS_MULTIPLE_VI_FORMS": 16,
+      "SCRATCH_EXACT": 5
+    },
+    "static_flags": [],
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "jimmy_radio_reference_QA_503": {
+    "scope": "391 distinct user-supplied fictional Jimmy radio take transcript metadata reviewed. Vietnamese reference only; no actual audio listening or proven runtime dictionary lookup. No automatic import.",
+    "distinct_caption_records": 391,
+    "take_count": 448,
+    "translated_reference": 390,
+    "pending_transcript_indices": [
+      814
+    ],
+    "source_status_counts": {
+      "SCRATCH_UPPERCASE_ONLY": 53,
+      "NO_CURRENT_TEXT_ALIAS": 262,
+      "NORMALIZED_ALIAS_ONE_VI_FORM": 45,
+      "NORMALIZED_ALIAS_MULTIPLE_VI_FORMS": 30,
+      "SCRATCH_EXACT": 1
+    },
+    "static_flags": [],
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "take_cross_file_QA_503": {
+    "scope": "Exact source captions across 3 take-specific files; no global overwrite or native lookup proof.",
+    "text_rows": 2133,
+    "distinct_file_text_pairs": 1038,
+    "distinct_combined_texts": 1001,
+    "reference_reviewed": 1038,
+    "translated_reference_pairs": 1037,
+    "pending_transcript_pairs": 1,
+    "overlap_exact_english": 37,
+    "exact_vi_agreement": 32,
+    "semantic_actor_variant": 5,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "overlay_regression_QA_504": {
+    "build": "27690032",
+    "scope": "Independent canonical readback, 8 HQ wording edits and one exact campaign asset label in standalone scratch only. Per-take reference captions not imported; no actual game runtime tested.",
+    "entries": 27005,
+    "source_sha256": "48aa15d208227837e5327d5e61927d85b8289f67f1dfeaaa4f22e10a38198809",
+    "base_proposals": 603,
+    "canonical_revisions": 3,
+    "new_base_review_proposals_applied": 5,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 2232,
+    "new_mission_asset_supplement": 1,
+    "per_take_imported": 0,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "scratch_overlay_QA_505": {
+    "report": "scratch_overlay_QA_505.json",
+    "entries": 27005,
+    "actual_messages_accepted": 27005,
+    "loader_errors": 0,
+    "base_overlay_candidates": 603,
+    "short_labels_measured": 583,
+    "relative_width_warnings": 125,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "new_QA490_width_measurements": 792,
+    "new_QA490_short_width_warnings": 32,
+    "new_QA490_width_by_group": {
+      "UI_join": {
+        "measured": 92,
+        "relative_150pct": 1
+      },
+      "UI_forms": {
+        "measured": 20,
+        "relative_150pct": 1
+      },
+      "patch_note": {
+        "measured": 617,
+        "relative_150pct": 29
+      },
+      "tutorial": {
+        "measured": 10,
+        "relative_150pct": 0
+      },
+      "residual": {
+        "measured": 19,
+        "relative_150pct": 6
+      },
+      "dynamic": {
+        "measured": 34,
+        "relative_150pct": 9
+      }
+    },
+    "ui_case_supplement": 29,
+    "ui_case_supplement_150pct_warnings": 5,
+    "campaign_pot_supplement": 8,
+    "new_campaign_source_labels_measured": 8,
+    "new_campaign_source_150pct_expansion_warnings": 3,
+    "radio_pot_supplement": 488,
+    "new_radio_source_labels_measured": 488,
+    "new_radio_source_150pct_expansion_warnings": 29
+  },
+  "scratch_overlay_retest_506": {
+    "entries": 27005,
+    "actual_Godot_messages_accepted": 27005,
+    "loader_errors": 0,
+    "source_sha256": "48aa15d208227837e5327d5e61927d85b8289f67f1dfeaaa4f22e10a38198809",
+    "short_labels_measured": 583,
+    "relative_width_warnings": 125,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_506": {
+    "file": "static_QA_506.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
+  },
+  "numeric_ledger_QA_507": {
+    "checked_keys": 24772,
+    "base_proposals": 603,
+    "mismatch_candidates": 156,
+    "status_counts": {
+      "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE": 57,
+      "NUMERIC_PUNCTUATION_EQUIVALENCE": 45,
+      "VERIFIED_RANK_DESIGNATION": 6,
+      "VERIFIED_MONTH_LABEL": 24,
+      "VERIFIED_EXACT_ORDINAL_ALIAS": 23,
+      "PENDING_NUMERIC_SEMANTIC_REVIEW": 1
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "report": "numeric_ledger_QA_507.json"
+  },
+  "scope_ledger_QA_507": {
+    "file": "scope_ledger_QA_507.json",
+    "scratch_entries": 27005,
+    "voice_metadata_reviewed": 1038,
+    "voice_metadata_translated_reference": 1037,
+    "voice_pending_transcript": 1,
+    "actual_game_runtime": "NOT_TESTED"
   }
 }
