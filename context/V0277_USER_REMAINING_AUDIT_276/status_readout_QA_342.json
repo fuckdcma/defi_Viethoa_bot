@@ -1,0 +1,336 @@
+{
+  "build": "27690032",
+  "new_base_proposals": [
+    {
+      "english": "ENEMY IN",
+      "base_vi": "Địch tới sau",
+      "proposed_vi": "ĐỊCH TRONG KHU VỰC",
+      "reason": "hunt_hud #61 status near YOUR SHARE and TIME, official 敌方在场 (enemy present). Prior Địch tới sau incorrectly indicates coming later.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 313373
+        }
+      ],
+      "official_zh": "敌方在场",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ENEMY IT KNOWS OF",
+      "base_vi": "Địch đã biết",
+      "proposed_vi": "SỐ ĐỊCH ĐÃ GHI NHẬN",
+      "reason": "sandbox_squads #35 and ui_guide_sandbox #234–235: number of opponents its side has seen or heard. Not enemy knowledge of the player.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 331901
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "234",
+          "type": "String",
+          "line": 343583
+        }
+      ],
+      "official_zh": "已知敌军",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ENEMY KNOWN",
+      "base_vi": "Địch đã phát hiện",
+      "proposed_vi": "ĐỊCH ĐÃ GHI NHẬN",
+      "reason": "sandbox_squads #65, following %d SEEN %d REMEMBERED and ui_guide_sandbox #282–283; includes remembered/heard opponents, not only current visual detection.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 332017
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "282",
+          "type": "String",
+          "line": 343795
+        }
+      ],
+      "official_zh": "已知敌人",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ENGINEER AT WORK",
+      "base_vi": "Công binh đang làm việc",
+      "proposed_vi": "CÔNG BINH ĐANG SỬA CHỮA",
+      "reason": "hull_readout #132 beside DAMAGED, NEEDS AN ENGINEER and IMMOBILISED. Official 工兵维修中. In-game vehicle repair status.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "132",
+          "type": "String",
+          "line": 312537
+        }
+      ],
+      "official_zh": "工兵维修中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FIGHTING VEHICLE",
+      "base_vi": "Xe chiến đấu",
+      "proposed_vi": "XE CHIẾN ĐẤU BỘ BINH",
+      "reason": "hull_readout #11 named vehicle class, official 步兵战车. Align IFV terminology, not generic fighting vehicle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 312437
+        }
+      ],
+      "official_zh": "步兵战车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FIRING",
+      "base_vi": "Bắn",
+      "proposed_vi": "ĐANG BẮN",
+      "reason": "Exact ongoing game unit status next to other states in command/hull_readout; Chinese 射击中. Distinguish FIRE order from current status.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "700",
+          "type": "String",
+          "line": 293882
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "162",
+          "type": "String",
+          "line": 312665
+        },
+        {
+          "script": "res://scripts/ui/tos_fire_plan.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 341125
+        },
+        {
+          "script": "res://scripts/units/mortar_team.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 368341
+        },
+        {
+          "script": "res://scripts/vehicles/heli_barrage.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 384839
+        }
+      ],
+      "official_zh": "射击中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FIRST",
+      "base_vi": "Đầu",
+      "proposed_vi": "ĐẦU TIÊN",
+      "reason": "stats_sheet #219 following FIRST SHOT. Natural abbreviated label, not isolated Đầu which can imply physical head.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "2321",
+          "type": "String",
+          "line": 119306
+        },
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "219",
+          "type": "String",
+          "line": 338279
+        }
+      ],
+      "official_zh": "首发",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FRAME",
+      "base_vi": "Khung hình",
+      "proposed_vi": "THỜI GIAN KHUNG HÌNH",
+      "reason": "sandbox_mind #306 and ui_guide_sandbox #115–116 explicitly frame duration in milliseconds. Not frame count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "306",
+          "type": "String",
+          "line": 331197
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 343055
+        }
+      ],
+      "official_zh": "帧时间",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GUN SILENT",
+      "base_vi": "Pháo ngừng bắn",
+      "proposed_vi": "KHÔNG CÓ XẠ THỦ",
+      "reason": "hull_readout #140 beside NO DRIVER and NO [role]; official 武器无人操作 (weapon unattended). Prior Pháo ngừng bắn could falsely imply active crew cease-fire state.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "140",
+          "type": "String",
+          "line": 312573
+        }
+      ],
+      "official_zh": "武器无人操作",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HIS RANK",
+      "base_vi": "Cấp bậc",
+      "proposed_vi": "QUÂN HÀM",
+      "reason": "stats_sheet #115 and ui_guide_stats #43 explanation about military promotion ladder, Chinese 军衔.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 337947
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 346887
+        }
+      ],
+      "official_zh": "军衔",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HIS SPOTTER",
+      "base_vi": "Lính quan sát",
+      "proposed_vi": "QUAN SÁT VIÊN",
+      "reason": "royale_page #65 exact role label, official 观察手; natural military role title.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 328631
+        }
+      ],
+      "official_zh": "观察手",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HITS",
+      "base_vi": "Trúng",
+      "proposed_vi": "TỶ LỆ BẮN TRÚNG",
+      "reason": "stats_sheet #207 and ui_guide_stats #138–139 explicitly share of hits at each rank, official 命中率. Distinguish hit count and rate.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "207",
+          "type": "String",
+          "line": 338239
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "138",
+          "type": "String",
+          "line": 346507
+        }
+      ],
+      "official_zh": "命中率",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HITS TAKEN",
+      "base_vi": "Số phát trúng phải",
+      "proposed_vi": "SỐ LẦN TRÚNG ĐẠN",
+      "reason": "hull_readout #200 count of received hits, official 受击次数; distinguish from hit rate.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "200",
+          "type": "String",
+          "line": 312833
+        }
+      ],
+      "official_zh": "受击次数",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FIELD OF FIRE",
+      "base_vi": "Góc bắn",
+      "proposed_vi": "VÙNG BẮN",
+      "reason": "stance_menu #35 and ui_guide_words #245–246 defines selected area/circle, not only an angle. Match FIELD and CLEAR FIELD game labels.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 337661
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "245",
+          "type": "String",
+          "line": 347789
+        }
+      ],
+      "official_zh": "射界",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HIS MIND",
+      "base_vi": "Suy nghĩ của lính",
+      "proposed_vi": "TRẠNG THÁI AI",
+      "reason": "sandbox_squads #56 and ui_guide_sandbox #273–274 describes OFF and HELD AI states; not the character's inner thoughts.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 331981
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "273",
+          "type": "String",
+          "line": 343755
+        }
+      ],
+      "official_zh": "他的思维",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "retained_contexts": [
+    {
+      "english": "FIRE TEAM",
+      "vi": "Tổ chiến đấu",
+      "reason": "ui_guide_words #178 defines one of squad's two teams. Existing tổ chiến đấu preserves general group role; no real-world scale imposed."
+    },
+    {
+      "english": "GEN",
+      "vi": "Tướng",
+      "reason": "Fictional ladder labels COL/BRIG/GEN. Tướng is safe generic rank; no exact national rank mapping established."
+    },
+    {
+      "english": "HEAVY GUN",
+      "vi": "Súng hạng nặng",
+      "reason": "unit_stats #170 distinct from HEAVY MG, keep generic heavy-gun label without conflating equipment classes."
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "scope": "Verified in-game labels and UI stats terminology only, no weapon behavior, code, release or loader changes."
+}
