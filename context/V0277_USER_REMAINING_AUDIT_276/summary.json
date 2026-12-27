@@ -2090,5 +2090,31 @@
     "runtime": "NOT_TESTED",
     "V02_frozen": true,
     "report": "numeric_ledger_QA_453.json"
+  },
+  "voice_alias_QA_454": {
+    "scope": "Case/punctuation aliases between exact asset captions and canonical keys. Normalized similarity is not lookup evidence; no translations imported or excluded. Separate source references QA448.",
+    "all_noncanonical_exact_keys": 731,
+    "with_normalized_alias": 225,
+    "alias_records": 225,
+    "pending_with_alias": 92,
+    "counts": {
+      "NO_CANONICAL_NORMALIZED_ALIAS": 506,
+      "ALIAS_TRANSLATION_FORMS_AGREE": 148,
+      "ONE_CASE_ONLY_ALIAS_FILLED": 163,
+      "ALIAS_TRANSLATION_FORMS_DIVERGE": 77,
+      "MULTIPLE_CASE_ONLY_ALIASES": 23,
+      "PUNCTUATION_OR_EDGE_SPACE_ALIAS_ONLY": 39
+    },
+    "by_group": {
+      "radio": 92,
+      "shout": 133
+    },
+    "candidate_alias_agreement": {
+      "None": 92,
+      "True": 93,
+      "False": 40
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
