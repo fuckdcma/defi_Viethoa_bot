@@ -1,0 +1,47 @@
+{
+  "base": "9dc74159b997ebe1b606ef58c8949a08984bdc33",
+  "reference": "https://defiladerts.com/",
+  "scope": "Ví dụ nhãn trên trang chính thức, các phần Infantry, Wounded and medics, Base building and supply. Chỉ dùng nhãn khớp nguồn anh cung cấp; không phải ảnh game đang chạy v0.1.277, không sao chép nội dung hướng dẫn hay bổ sung chi tiết cơ chế.",
+  "rows": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1660,
+      "key": "DRAGGING",
+      "meaning": "ĐANG KÉO THƯƠNG BINH",
+      "reason": "Official site phần Wounded and medics mô tả trạng thái Dragging khi đưa thương binh về, và cùng callsite soldier_brain:20292 với TO CASUALTY. Không phải kéo vật thể chung."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2591,
+      "key": "ROPE",
+      "meaning": "KÉO BẰNG DÂY",
+      "reason": "Official site phần Wounded and medics minh họa trạng thái Rope trong cứu thương; POT soldier_brain:20295 cùng HAND UP. Đây là hành động trạng thái, không phải tên vật phẩm. Giữ Rope chữ thường/title case ở ngữ cảnh khác."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1308,
+      "key": "DEPOT",
+      "meaning": "KHO TIẾP TẾ",
+      "reason": "Official site phần Base building and supply minh họa Depot trên sơ đồ tuyến tiếp tế; POT campaign_supply_card:827 xác nhận ngữ cảnh logistics."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7912,
+      "key": "SCAVENGE",
+      "meaning": "NHẶT ĐẠN",
+      "reason": "Official site phần Infantry minh họa Scavenge và giải thích thu nhặt đạn, POT soldier_brain:20293. Dịch nhãn trạng thái, không thêm cơ chế."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4917,
+      "key": "peek",
+      "meaning": "nhô ra quan sát",
+      "reason": "Có exact PEEK = NHÔ RA QUAN SÁT ở 01_Game:3887 cùng nhãn minh họa Peek trên trang chính thức; lowercase Review chưa có callsite, nguồn-only."
+    }
+  ],
+  "context_updated": [
+    "WATCH",
+    "DOWN"
+  ],
+  "notes": "ROPE uppercase là trạng thái binh sĩ, Rope title case có thể là danh từ. DEPOT trong logistics là kho tiếp tế, depot lowercase Review có thể khác ngữ cảnh. Không thay loader."
+}

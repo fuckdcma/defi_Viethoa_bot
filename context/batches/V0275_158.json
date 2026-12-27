@@ -1,0 +1,49 @@
+{
+  "base": "9dc74159b997ebe1b606ef58c8949a08984bdc33",
+  "changes": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1660,
+      "key": "DRAGGING",
+      "before": "ĐANG KÉO",
+      "after": "ĐANG KÉO THƯƠNG BINH",
+      "reason": "Official site phần Wounded and medics mô tả trạng thái Dragging khi đưa thương binh về, và cùng callsite soldier_brain:20292 với TO CASUALTY. Không phải kéo vật thể chung."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2591,
+      "key": "ROPE",
+      "before": "DÂY THỪNG",
+      "after": "KÉO BẰNG DÂY",
+      "reason": "Official site phần Wounded and medics minh họa trạng thái Rope trong cứu thương; POT soldier_brain:20295 cùng HAND UP. Đây là hành động trạng thái, không phải tên vật phẩm. Giữ Rope chữ thường/title case ở ngữ cảnh khác."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1308,
+      "key": "DEPOT",
+      "before": "KHO",
+      "after": "KHO TIẾP TẾ",
+      "reason": "Official site phần Base building and supply minh họa Depot trên sơ đồ tuyến tiếp tế; POT campaign_supply_card:827 xác nhận ngữ cảnh logistics."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7912,
+      "key": "SCAVENGE",
+      "before": "THU NHẶT",
+      "after": "NHẶT ĐẠN",
+      "reason": "Official site phần Infantry minh họa Scavenge và giải thích thu nhặt đạn, POT soldier_brain:20293. Dịch nhãn trạng thái, không thêm cơ chế."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4917,
+      "key": "peek",
+      "before": "",
+      "after": "nhô ra quan sát",
+      "reason": "Có exact PEEK = NHÔ RA QUAN SÁT ở 01_Game:3887 cùng nhãn minh họa Peek trên trang chính thức; lowercase Review chưa có callsite, nguồn-only."
+    }
+  ],
+  "new_count": 1,
+  "revision_count": 4,
+  "checklist_added": 8,
+  "notes": "Đối chiếu minh họa trang chính thức, source-only peek, không kiểm runtime."
+}
