@@ -1,0 +1,445 @@
+{
+  "changes": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 8,
+      "english": "Add stronger sunlight and cooler shadows. Press again for the standard enhanced look.",
+      "old_vi": "Tăng độ sáng ánh nắng và làm bóng đổ dịu lạnh hơn. Nhấn lại để về hiệu ứng tăng cường tiêu chuẩn.",
+      "new_vi": "Tăng cường ánh nắng và chuyển bóng đổ sang tông lạnh hơn. Nhấn lại để trở về hiệu ứng tăng cường tiêu chuẩn.",
+      "reason": "Graphics: cooler denotes colour temperature, not softness.",
+      "script_refs": [
+        [
+          "res://scripts/core/hotkey_book.gdc",
+          105,
+          48771
+        ]
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 9,
+      "english": "AMMO TRUCKS, TECHNICALS AND APCS AT 3× SKIRMISH PRICES",
+      "old_vi": "XE CHỞ ĐẠN, XE BÁN TẢI VŨ TRANG VÀ XE BỌC THÉP CHỞ QUÂN CÓ GIÁ GẤP 3× CHẾ ĐỘ GIAO TRANH",
+      "new_vi": "XE CHỞ ĐẠN, XE BÁN TẢI VŨ TRANG VÀ XE BỌC THÉP CHỞ QUÂN CÓ GIÁ GẤP 3 LẦN SO VỚI GIAO TRANH",
+      "reason": "Game-mode price comparison; preserve 3 and exact vehicle classes.",
+      "script_refs": [
+        [
+          "res://scripts/modes/infantry_mode.gdc",
+          9,
+          265260
+        ]
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 14,
+      "english": "ATTACK RESERVES",
+      "old_vi": "DỰ BỊ BÊN TIẾN CÔNG",
+      "new_vi": "QUÂN DỰ BỊ BÊN TIẾN CÔNG",
+      "reason": "UI opposing-side reserves label, exact military noun.",
+      "script_refs": [
+        [
+          "res://scripts/ui/conquest_hud.gdc",
+          79,
+          295456
+        ]
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 15,
+      "english": "ATTACKER",
+      "old_vi": "BÊN TẤN CÔNG",
+      "new_vi": "BÊN TIẾN CÔNG",
+      "reason": "Align with ATTACK RESERVES and attacker/defender game sides.",
+      "script_refs": [
+        [
+          "res://scripts/core/lobby_games.gdc",
+          72,
+          51845
+        ]
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 59,
+      "english": "In Infantry Conquest only soldiers on foot take flags. Ammo trucks, technicals and APCs cost three times their Skirmish price. Units carry half the usual ammunition. Keep ammo trucks close. No tanks, IFVs, aircraft, artillery, ATGMs, mortars or paratroopers.",
+      "old_vi": "Trong chế độ Chinh phục bộ binh, chỉ binh sĩ đi bộ mới chiếm cờ. Xe chở đạn, xe bán tải vũ trang và xe bọc thép chở quân có giá gấp ba so với Giao tranh. Đơn vị mang một nửa cơ số đạn thông thường. Giữ xe chở đạn ở gần. Không có xe tăng, xe chiến đấu bộ binh, máy bay, pháo binh, tên lửa chống tăng có điều khiển, súng cối hay lính dù.",
+      "new_vi": "Trong chế độ Chiếm cứ điểm (Bộ binh), chỉ binh sĩ đi bộ mới chiếm cờ. Xe chở đạn, xe bán tải vũ trang và xe bọc thép chở quân có giá gấp ba so với Giao tranh. Đơn vị mang một nửa cơ số đạn thông thường. Giữ xe chở đạn ở gần. Không có xe tăng, xe chiến đấu bộ binh, máy bay, pháo binh, tên lửa chống tăng có điều khiển, súng cối hay lính dù.",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 74,
+      "english": "Lays the light of a real day and weathered surfaces over the picture; nights stay as they are. Drag for how much.",
+      "old_vi": "Phủ ánh sáng ban ngày chân thực và hiệu ứng bề mặt phong hóa lên hình ảnh; ban đêm vẫn giữ nguyên. Kéo để điều chỉnh mức độ.",
+      "new_vi": "Tái hiện ánh sáng ban ngày chân thực và hiệu ứng bề mặt phong hóa; cảnh đêm vẫn giữ nguyên. Kéo để điều chỉnh mức hiệu ứng.",
+      "reason": "Graphics effect description; smoother localized instruction.",
+      "script_refs": [
+        [
+          "res://scripts/ui/real_look_switch.gdc",
+          12,
+          327119
+        ]
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 166,
+      "english": "The enemy will try to take it back. Select your squad, right click the house and pick GARRISON, they take the windows and doors and hold it.",
+      "old_vi": "Địch sẽ tìm cách chiếm lại. Chọn tiểu đội, nhấp chuột phải vào ngôi nhà và chọn ĐÓNG QUÂN. Binh sĩ sẽ trấn giữ cửa sổ và cửa ra vào.",
+      "new_vi": "Địch sẽ tìm cách chiếm lại. Chọn tiểu đội, nhấp chuột phải vào ngôi nhà và chọn ĐÓNG QUÂN. Binh sĩ sẽ trấn giữ cửa sổ và cửa ra vào để giữ ngôi nhà.",
+      "reason": "Restore source final clause omitted previously; game directions only.",
+      "script_refs": [
+        [
+          "res://scripts/modes/first_battle_lines.gdc",
+          33,
+          259794
+        ]
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 9,
+      "english": "a sign over the building the player marked, wherever that is on the screen",
+      "old_vi": "dấu hiệu trên công trình người chơi đã đánh dấu, bất kể vị trí trên màn hình",
+      "new_vi": "ký hiệu trên công trình người chơi đã đánh dấu, bất kể vị trí trên màn hình",
+      "reason": "Screen marker, rather than indication/sign in abstract.",
+      "script_refs": [
+        [
+          "res://scripts/ui/take_down_sign.gdc",
+          42,
+          339141
+        ]
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 24,
+      "english": "In Infantry Conquest only soldiers on foot take flags. Ammo trucks, technicals and APCs cost ",
+      "old_vi": "Trong Chinh phục bộ binh, chỉ binh sĩ đi bộ mới chiếm cờ. Xe chở đạn, xe bán tải vũ trang và xe bọc thép chở quân có giá ",
+      "new_vi": "Trong Chiếm cứ điểm (Bộ binh), chỉ binh sĩ đi bộ mới chiếm cờ. Xe chở đạn, xe bán tải vũ trang và xe bọc thép chở quân có giá ",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/ui/map_pick.gdc",
+          10,
+          319057
+        ]
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 30,
+      "english": "one-way drone\n- the East and the REBELS can send a drone at a vehicle, a building or one floor of it, or the ground, anywhere you can see\n- it flies in low and crashes into what you aimed at. its blast is as strong as a heavy artillery shell, and a hit that locks on destroys a vehicle\n- it needs no building and no research. it costs 1700 supply for the East and 1900 for the REBELS, paid when you aim, and at most three are in the air at once\n- machine guns can bring it down\n- neither INFANTRY nor FRONTLINES has the one-way drone\n\nfpv drones\n- the drone operator carries 4 FPV drones. he is on the RECON AND SNIPERS page of SOLDIERS",
+      "old_vi": "UAV một chiều\n- trong game, phe Phương Đông và NỔI DẬY có thể gửi UAV tới phương tiện, công trình hoặc một tầng của công trình, hay mặt đất bất cứ nơi nào trong tầm nhìn\n- UAV bay thấp và lao vào điểm được chỉ định trong game. Sát thương vụ nổ tương đương đạn pháo hạng nặng; phát trúng đã khóa mục tiêu phá hủy phương tiện\n- không cần công trình hay nghiên cứu. Có giá 1700 điểm tiếp tế với Phương Đông và 1900 với NỔI DẬY, trả khi chỉ định mục tiêu; tối đa ba chiếc trên không cùng lúc\n- súng máy có thể bắn hạ UAV\n- cả BỘ BINH lẫn CHIẾN TUYẾN đều không có UAV một chiều\n\nUAV FPV\n- người điều khiển UAV mang 4 UAV FPV. Có mặt trên trang TRINH SÁT VÀ BẮN TỈA của mục BINH SĨ",
+      "new_vi": "UAV cảm tử\n- trong game, Phe Phương Đông và Phe Nổi dậy có thể gửi UAV tới phương tiện, công trình hoặc một tầng của công trình, hay mặt đất bất cứ nơi nào trong tầm nhìn\n- UAV bay thấp và lao vào điểm được chỉ định trong game. Sát thương vụ nổ tương đương đạn pháo hạng nặng; phát trúng đã khóa mục tiêu phá hủy phương tiện\n- không cần công trình hay nghiên cứu. Có giá 1700 điểm tiếp tế với Phe Phương Đông và 1900 với Phe Nổi dậy, trả khi chỉ định mục tiêu; tối đa ba chiếc trên không cùng lúc\n- súng máy có thể bắn hạ UAV\n- cả BỘ BINH lẫn CHIẾN TUYẾN đều không có UAV cảm tử\n\nUAV FPV\n- người điều khiển UAV mang 4 UAV FPV. Có mặt trên trang TRINH SÁT VÀ BẮN TỈA của mục BINH SĨ",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change. Faction names consistent with established glossary.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_words.gdc",
+          131,
+          354473
+        ]
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 34,
+      "english": "overview\n- this is the full game. you build bases, bring up supply and train an army\n- it is played against generals, with friends against generals, or against other players\n\nsetup\n- the map comes first. the first card is MAP GENERATOR, which makes a new map for the match. the other cards are fixed maps\n- the next page has YOUR SIDE, ENEMY, MODE, FOG OF WAR, MAP SIZE and the seats\n- ENEMY is one side, or THE OTHER TWO and THE OTHER FIVE when three or six sides play\n- MODE is LEGACY or CONQUEST\n- FOG OF WAR is OFF, ON or BLACK. under BLACK the ground nobody has seen is black, trees included\n- AI SUPPLY sets how much the generals earn, from 50% to 200%\n- WATCH THE AI PLAY gives your side to a general as well, and you watch\n- ARMY CAP, on the seats page, is the largest army each player can have. it is OFF unless you set one, and a cap reads like 150 EACH · 300 TOTAL\n\nseats\n- the seats can be 1v1, 2v2, 3v3, three sides, three sides of two, or six sides\n- each seat is empty, a player, or a bot with its own general. a bot can also sit on your side\n- every side has at least one player or bot\n\ngenerals\n- every bot seat has its own general. ECHELON is the first on the row, and it pairs its infantry squads with vehicles\n- the others on the row are EXPERIMENTAL, SPEARHEAD, DEM, PLAYER 1 and DEFAULT\n- a general sees only what its own soldiers see, and pays the same prices as you\n\nlegacy\n- a side wins by taking or destroying every enemy base\n- a side with no base left has lost\n- an enemy general with next to nobody left gives the match up. it holds no flag and one base at most then, and has a handful of soldiers against your army for three minutes\n\nconquest\n- each side has 150 tickets at the start, or 200, 400, 600 or 800 if you change the row\n- the side holding fewer flags loses tickets over time\n- every soldier lost costs 1 ticket and a base costs 25\n- losing a tank or a helicopter takes 4 tickets, an armoured carrier 3, a supply vehicle 1 and any other vehicle 2\n- there are 3 flags in a 1v1 and 5 when a side has two players. a warning shows when your tickets drop under a quarter\n- a side with no tickets left has lost",
+      "old_vi": "tổng quan\n- đây là chế độ đầy đủ. Bạn xây căn cứ, vận chuyển vật tư tiếp tế và huấn luyện lực lượng\n- chơi với chỉ huy AI, cùng bạn bè chống AI hoặc đấu với người chơi khác\n\nthiết lập\n- trước hết chọn bản đồ. thẻ đầu tiên là TẠO BẢN ĐỒ, tạo ngẫu nhiên bản đồ mới cho trận này. các thẻ còn lại là bản đồ cố định\n- trang tiếp theo có PHE CỦA BẠN, ĐỊCH, CHẾ ĐỘ, SƯƠNG MÙ CHIẾN TRANH, KÍCH THƯỚC BẢN ĐỒ và các vị trí người chơi\n- mục ĐỊCH có thể chọn một phe, hoặc HAI PHE CÒN LẠI và NĂM PHE CÒN LẠI khi có ba hoặc sáu phe\n- CHẾ ĐỘ là CỔ ĐIỂN hoặc CHINH PHỤC\n- SƯƠNG MÙ CHIẾN TRANH là TẮT, BẬT hoặc ĐEN. Với ĐEN, địa hình chưa ai nhìn thấy sẽ có màu đen, kể cả cây cối\n- ĐIỂM TIẾP TẾ AI quy định lượng điểm tiếp tế mà các chỉ huy AI nhận, từ 50% đến 200%\n- XEM AI CHƠI giao phe của bạn cho chỉ huy AI và bạn chỉ quan sát\n- GIỚI HẠN LỰC LƯỢNG ở trang vị trí người chơi quy định lực lượng tối đa của mỗi người chơi. Mặc định TẮT, trừ khi bạn bật giới hạn, ví dụ 150 MỖI VỊ TRÍ · 300 TỔNG CỘNG\n\nvị trí người chơi\n- có thể chọn 1v1, 2v2, 3v3, ba phe, ba phe mỗi phe hai người hoặc sáu phe\n- mỗi vị trí có thể bỏ trống, có người chơi hoặc bot với chỉ huy riêng. Bot cũng có thể ở phe của bạn\n- mỗi phe có ít nhất một người chơi hoặc bot\n\ncác chỉ huy AI\n- mỗi vị trí bot có chỉ huy riêng. ECHELON đứng đầu danh sách và phối hợp tiểu đội bộ binh với phương tiện\n- các lựa chọn còn lại là THỬ NGHIỆM, SPEARHEAD, DEM, NGƯỜI CHƠI 1 và MẶC ĐỊNH\n- chỉ huy AI chỉ nhìn thấy những gì binh sĩ của họ thấy và trả cùng mức giá như bạn\n\ncổ điển\n- một phe thắng khi chiếm hoặc phá hủy mọi căn cứ địch\n- phe không còn căn cứ nào sẽ thua\n- chỉ huy AI địch sẽ bỏ trận khi gần như không còn ai, không giữ cờ nào và còn tối đa một căn cứ, chỉ có vài binh sĩ chống lại lực lượng của bạn trong ba phút\n\nchinh phục\n- mỗi phe bắt đầu với 150 điểm lực lượng, hoặc 200, 400, 600 hay 800 nếu đổi thiết lập\n- phe giữ ít cờ hơn sẽ mất dần điểm lực lượng theo thời gian\n- mất mỗi binh sĩ bị trừ 1 điểm, mất một căn cứ bị trừ 25 điểm\n- mất xe tăng hoặc trực thăng bị trừ 4 điểm, xe bọc thép chở quân 3 điểm, xe tiếp tế 1 điểm và các phương tiện khác 2 điểm\n- có 3 lá cờ ở trận 1v1 và 5 lá khi một phe có hai người chơi. cảnh báo hiện khi điểm còn dưới một phần tư\n- phe cạn điểm lực lượng sẽ thua",
+      "new_vi": "tổng quan\n- đây là chế độ đầy đủ. Bạn xây căn cứ, vận chuyển vật tư tiếp tế và huấn luyện lực lượng\n- chơi với chỉ huy AI, cùng bạn bè chống AI hoặc đấu với người chơi khác\n\nthiết lập\n- trước hết chọn bản đồ. thẻ đầu tiên là TẠO BẢN ĐỒ, tạo ngẫu nhiên bản đồ mới cho trận này. các thẻ còn lại là bản đồ cố định\n- trang tiếp theo có PHE CỦA BẠN, ĐỊCH, CHẾ ĐỘ, SƯƠNG MÙ CHIẾN TRANH, KÍCH THƯỚC BẢN ĐỒ và các vị trí người chơi\n- mục ĐỊCH có thể chọn một phe, hoặc HAI PHE CÒN LẠI và NĂM PHE CÒN LẠI khi có ba hoặc sáu phe\n- CHẾ ĐỘ là CỔ ĐIỂN hoặc CHIẾM CỨ ĐIỂM\n- SƯƠNG MÙ CHIẾN TRANH là TẮT, BẬT hoặc ĐEN. Với ĐEN, địa hình chưa ai nhìn thấy sẽ có màu đen, kể cả cây cối\n- ĐIỂM TIẾP TẾ AI quy định lượng điểm tiếp tế mà các chỉ huy AI nhận, từ 50% đến 200%\n- XEM AI CHƠI giao phe của bạn cho chỉ huy AI và bạn chỉ quan sát\n- GIỚI HẠN LỰC LƯỢNG ở trang vị trí người chơi quy định lực lượng tối đa của mỗi người chơi. Mặc định TẮT, trừ khi bạn bật giới hạn, ví dụ 150 MỖI VỊ TRÍ · 300 TỔNG CỘNG\n\nvị trí người chơi\n- có thể chọn 1v1, 2v2, 3v3, ba phe, ba phe mỗi phe hai người hoặc sáu phe\n- mỗi vị trí có thể bỏ trống, có người chơi hoặc bot với chỉ huy riêng. Bot cũng có thể ở phe của bạn\n- mỗi phe có ít nhất một người chơi hoặc bot\n\ncác chỉ huy AI\n- mỗi vị trí bot có chỉ huy riêng. ECHELON đứng đầu danh sách và phối hợp tiểu đội bộ binh với phương tiện\n- các lựa chọn còn lại là THỬ NGHIỆM, SPEARHEAD, DEM, NGƯỜI CHƠI 1 và MẶC ĐỊNH\n- chỉ huy AI chỉ nhìn thấy những gì binh sĩ của họ thấy và trả cùng mức giá như bạn\n\ncổ điển\n- một phe thắng khi chiếm hoặc phá hủy mọi căn cứ địch\n- phe không còn căn cứ nào sẽ thua\n- chỉ huy AI địch sẽ bỏ trận khi gần như không còn ai, không giữ cờ nào và còn tối đa một căn cứ, chỉ có vài binh sĩ chống lại lực lượng của bạn trong ba phút\n\nchiếm cứ điểm\n- mỗi phe bắt đầu với 150 điểm lực lượng, hoặc 200, 400, 600 hay 800 nếu đổi thiết lập\n- phe giữ ít cờ hơn sẽ mất dần điểm lực lượng theo thời gian\n- mất mỗi binh sĩ bị trừ 1 điểm, mất một căn cứ bị trừ 25 điểm\n- mất xe tăng hoặc trực thăng bị trừ 4 điểm, xe bọc thép chở quân 3 điểm, xe tiếp tế 1 điểm và các phương tiện khác 2 điểm\n- có 3 lá cờ ở trận 1v1 và 5 lá khi một phe có hai người chơi. cảnh báo hiện khi điểm còn dưới một phần tư\n- phe cạn điểm lực lượng sẽ thua",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_words.gdc",
+          70,
+          356093
+        ]
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 35,
+      "english": "overview\n- you can order ammo trucks at your bases, technicals and APCs at the factory and ambulances at medic tents\n- choose CONQUEST or BREAKTHROUGH on the map card. only soldiers on foot take a flag\n- units carry half their usual ammunition. a rifleman has 135 rounds, a machine gunner has 650 and an RPG man has two rockets\n- bring ammunition up to your squads. bases, crates and ammo trucks still hold the same amount\n- every vehicle costs three times its price in SKIRMISH, including any factory discount\n- the West has the Stryker and MAXXPRO, the East has the BTR-80 and Kozak-5, and the REBELS have the pickup and jeep\n- it is on the GAME row in a MULTIPLAYER lobby\n\nnot in this mode\n- there are no tanks, IFVs, artillery, mortars, drones or paratroopers\n- you can train RPG teams but no ATGM teams\n- you cannot build a helipad, so there are no helicopters, air strikes, jets, napalm or nuke\n- there is no air defence, the MANPADS team included, as nothing flies\n\nbreakthrough\n- choose ATTACKER or DEFENDER. in a lobby the host sets which side attacks\n- take both towns together, then the piazza, then both far towns. defenders can retake a town until the line falls\n- attackers start with 12 minutes and 120 reserves. each soldier lost costs one reserve. each of the first two lines adds 6 minutes and restores up to 40 reserves\n- hold until the attack runs out of time or reserves to win on defence\n\ncity settings\n- the city generator has its own rows on the map page\n- SIZE is SMALL or MEDIUM. MEDIUM is all city and can run slowly on older computers. the page says so when you pick it\n- RIVER is NONE, ONE or TWO. a river runs along one side of the city, with a street on each bank and a bridge wherever an avenue crosses it. with sea or cliffs round the city there is no river\n- PARKS is FEW, SOME or MANY. the blocks round a park face onto it, so a park always has buildings round it\n- INDUSTRY is NONE, SOME or MORE, industrial works on the edges of the city\n- OUTSKIRTS is FEW, SOME or MANY, houses with gardens round the edge of the city",
+      "old_vi": "tổng quan\n- có thể đặt mua xe chở đạn tại căn cứ, xe bán tải vũ trang và xe bọc thép chở quân tại nhà máy, xe cứu thương tại lều quân y\n- chọn CHINH PHỤC hoặc ĐỘT PHÁ trên thẻ bản đồ. Chỉ binh sĩ đi bộ mới chiếm cờ\n- đơn vị mang một nửa cơ số đạn thông thường trong game. Lính súng trường có 135 viên, lính súng máy có 650 viên và lính RPG có hai quả rốc-két\n- chuyển đạn dược đến các tiểu đội. Căn cứ, hòm đạn và xe chở đạn vẫn chứa lượng đạn như cũ\n- mọi phương tiện có giá gấp ba giá trong GIAO TRANH, có tính cả giảm giá nhà máy\n- phe Phương Tây có Stryker và MAXXPRO, Phương Đông có BTR-80 và Kozak-5, phe NỔI DẬY có xe bán tải và xe jeep\n- chế độ nằm ở dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI\n\nkhông có trong chế độ này\n- không có xe tăng, xe chiến đấu bộ binh, pháo binh, súng cối, UAV hay lính dù\n- có thể huấn luyện tổ RPG nhưng không có tổ tên lửa chống tăng có điều khiển\n- không xây được bãi đáp trực thăng, nên không có trực thăng, không kích, máy bay phản lực, bom napalm hay vũ khí hạt nhân\n- không có lực lượng phòng không, kể cả tổ tên lửa phòng không vác vai, vì không có phương tiện bay\n\nđột phá\n- chọn BÊN TẤN CÔNG hoặc BÊN PHÒNG THỦ. Trong phòng chờ, chủ phòng chọn phe tấn công\n- chiếm đồng thời cả hai thị trấn, rồi quảng trường và cuối cùng là hai thị trấn phía xa. Bên phòng thủ có thể chiếm lại thị trấn cho tới khi tuyến bị mất\n- bên tấn công bắt đầu với 12 phút và 120 quân dự bị. Mỗi binh sĩ bị loại trừ một quân dự bị. Mỗi tuyến trong hai tuyến đầu tiên cộng 6 phút và hồi tối đa 40 quân dự bị\n- giữ vững cho đến khi bên tấn công hết thời gian hoặc quân dự bị để thắng phòng thủ\n\nthiết lập thành phố\n- trình tạo thành phố có các dòng tùy chỉnh riêng trên trang bản đồ\n- KÍCH THƯỚC gồm NHỎ và TRUNG BÌNH. TRUNG BÌNH là toàn bộ thành phố và có thể chạy chậm trên máy tính cũ. trang thiết lập cảnh báo khi bạn chọn\n- SÔNG là KHÔNG CÓ, MỘT hoặc HAI. sông chạy dọc một bên thành phố, có đường phố trên mỗi bờ và cầu tại nơi đại lộ cắt qua. nếu thành phố có biển hoặc vách đá bao quanh thì không có sông\n- CÔNG VIÊN là ÍT, VỪA hoặc NHIỀU. Các khu nhà quanh công viên quay mặt về phía đó nên công viên luôn có công trình bao quanh\n- CÔNG NGHIỆP gồm KHÔNG CÓ, VỪA hoặc NHIỀU HƠN; các cơ sở công nghiệp nằm ở rìa thành phố\n- NGOẠI Ô gồm ÍT, VỪA hoặc NHIỀU, gồm nhà có vườn quanh rìa thành phố",
+      "new_vi": "tổng quan\n- có thể đặt mua xe chở đạn tại căn cứ, xe bán tải vũ trang và xe bọc thép chở quân tại nhà máy, xe cứu thương tại lều quân y\n- chọn CHIẾM CỨ ĐIỂM hoặc ĐỘT PHÁ trên thẻ bản đồ. Chỉ binh sĩ đi bộ mới chiếm cờ\n- đơn vị mang một nửa cơ số đạn thông thường trong game. Lính súng trường có 135 viên, lính súng máy có 650 viên và lính RPG có hai quả rốc-két\n- chuyển đạn dược đến các tiểu đội. Căn cứ, hòm đạn và xe chở đạn vẫn chứa lượng đạn như cũ\n- mọi phương tiện có giá gấp ba giá trong GIAO TRANH, có tính cả giảm giá nhà máy\n- phe Phương Tây có Stryker và MAXXPRO, Phương Đông có BTR-80 và Kozak-5, phe NỔI DẬY có xe bán tải và xe jeep\n- chế độ nằm ở dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI\n\nkhông có trong chế độ này\n- không có xe tăng, xe chiến đấu bộ binh, pháo binh, súng cối, UAV hay lính dù\n- có thể huấn luyện tổ RPG nhưng không có tổ tên lửa chống tăng có điều khiển\n- không xây được bãi đáp trực thăng, nên không có trực thăng, không kích, máy bay phản lực, bom napalm hay vũ khí hạt nhân\n- không có lực lượng phòng không, kể cả tổ tên lửa phòng không vác vai, vì không có phương tiện bay\n\nđột phá\n- chọn BÊN TẤN CÔNG hoặc BÊN PHÒNG THỦ. Trong phòng chờ, chủ phòng chọn phe tấn công\n- chiếm đồng thời cả hai thị trấn, rồi quảng trường và cuối cùng là hai thị trấn phía xa. Bên phòng thủ có thể chiếm lại thị trấn cho tới khi tuyến bị mất\n- bên tấn công bắt đầu với 12 phút và 120 quân dự bị. Mỗi binh sĩ bị loại trừ một quân dự bị. Mỗi tuyến trong hai tuyến đầu tiên cộng 6 phút và hồi tối đa 40 quân dự bị\n- giữ vững cho đến khi bên tấn công hết thời gian hoặc quân dự bị để thắng phòng thủ\n\nthiết lập thành phố\n- trình tạo thành phố có các dòng tùy chỉnh riêng trên trang bản đồ\n- KÍCH THƯỚC gồm NHỎ và TRUNG BÌNH. TRUNG BÌNH là toàn bộ thành phố và có thể chạy chậm trên máy tính cũ. trang thiết lập cảnh báo khi bạn chọn\n- SÔNG là KHÔNG CÓ, MỘT hoặc HAI. sông chạy dọc một bên thành phố, có đường phố trên mỗi bờ và cầu tại nơi đại lộ cắt qua. nếu thành phố có biển hoặc vách đá bao quanh thì không có sông\n- CÔNG VIÊN là ÍT, VỪA hoặc NHIỀU. Các khu nhà quanh công viên quay mặt về phía đó nên công viên luôn có công trình bao quanh\n- CÔNG NGHIỆP gồm KHÔNG CÓ, VỪA hoặc NHIỀU HƠN; các cơ sở công nghiệp nằm ở rìa thành phố\n- NGOẠI Ô gồm ÍT, VỪA hoặc NHIỀU, gồm nhà có vườn quanh rìa thành phố",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_words.gdc",
+          72,
+          356101
+        ]
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 50,
+      "english": "where they come from\n- their cards are on the ARMOUR tab. artillery and rockets are built at the FACTORY, and helicopters and air strikes need a HELIPAD\n- the HELIPAD can be built only while you have a RESEARCH building standing, and it cannot stand on a hill. each one holds one aircraft at a time\n- the REBELS have no HELIPAD, so they have no aircraft and no air strikes. they have rockets, the SCUD and the one-way drone\n\nreach\n- in a skirmish artillery and rockets reach twice as far as in the other modes\n\nin the other modes\n- in INFANTRY there are no aircraft, air strikes, drones, artillery or mortars\n- DEFEND sells no aircraft and no strikes\n- in FRONTLINES the HELIPAD needs no research, and the build cards sell the five air strikes. artillery and helicopters are trained at a main base, under TRAIN",
+      "old_vi": "nguồn đơn vị\n- thẻ của họ nằm trong mục THIẾT GIÁP. Pháo binh và rốc-két được sản xuất tại NHÀ MÁY; trực thăng và không kích cần BÃI ĐÁP TRỰC THĂNG\n- chỉ có thể xây BÃI ĐÁP TRỰC THĂNG khi đã có công trình NGHIÊN CỨU đang hoạt động và không thể xây trên đồi. Mỗi bãi đáp phục vụ một máy bay tại một thời điểm\n- phe NỔI DẬY không có BÃI ĐÁP TRỰC THĂNG, nên không có máy bay hoặc không kích. Phe này có rốc-két, SCUD và UAV một chiều\n\ntầm bắn\n- trong Giao tranh, tầm bắn của pháo binh và rốc-két gấp đôi các chế độ khác\n\ntrong các chế độ khác\n- trong BỘ BINH không có máy bay, không kích, UAV, pháo binh hay súng cối\n- PHÒNG THỦ không bán máy bay hay không kích\n- trong CHIẾN TUYẾN, BÃI ĐÁP TRỰC THĂNG không cần nghiên cứu; thẻ xây dựng bán năm loại không kích. Pháo binh và trực thăng được huấn luyện tại căn cứ chính, trong mục HUẤN LUYỆN",
+      "new_vi": "nơi tạo đơn vị\n- thẻ các đơn vị này nằm trong mục THIẾT GIÁP. Pháo binh và rốc-két được sản xuất tại NHÀ MÁY; trực thăng và không kích cần BÃI ĐÁP TRỰC THĂNG\n- chỉ có thể xây BÃI ĐÁP TRỰC THĂNG khi đã có công trình NGHIÊN CỨU đang hoạt động và không thể xây trên đồi. Mỗi bãi đáp phục vụ một máy bay tại một thời điểm\n- Phe Nổi dậy không có BÃI ĐÁP TRỰC THĂNG, nên không có máy bay hoặc không kích. Phe này có rốc-két, SCUD và UAV cảm tử\n\ntầm bắn\n- trong Giao tranh, tầm bắn của pháo binh và rốc-két gấp đôi các chế độ khác\n\ntrong các chế độ khác\n- trong BỘ BINH không có máy bay, không kích, UAV, pháo binh hay súng cối\n- PHÒNG THỦ không bán máy bay hay không kích\n- trong CHIẾN TUYẾN, BÃI ĐÁP TRỰC THĂNG không cần nghiên cứu; thẻ xây dựng bán năm loại không kích. Pháo binh và trực thăng được huấn luyện tại căn cứ chính, trong mục HUẤN LUYỆN",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change. Wiki section headings and pronouns refer to unit cards, not people; consistent faction name.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_words.gdc",
+          123,
+          354437
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1114,
+      "english": "it is always CONQUEST. hold more flags and their tickets run down",
+      "old_vi": "chế độ luôn là CHINH PHỤC; phe kiểm soát ít cờ hơn sẽ mất điểm lực lượng dần",
+      "new_vi": "chế độ luôn là CHIẾM CỨ ĐIỂM; phe kiểm soát ít cờ hơn sẽ mất điểm lực lượng dần",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1270,
+      "english": "MODE is LEGACY or CONQUEST",
+      "old_vi": "CHẾ ĐỘ là CỔ ĐIỂN hoặc CHINH PHỤC",
+      "new_vi": "CHẾ ĐỘ là CỔ ĐIỂN hoặc CHIẾM CỨ ĐIỂM",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1429,
+      "english": "One big city on the map generator's ground, in its three seasons and three sizes. In RTS the infantry mode with it: conquest, only men on foot take a flag, armour at twice the price, no air and no heavy guns.",
+      "old_vi": "Một thành phố lớn trên địa hình do công cụ tạo bản đồ sinh ra, có ba mùa và ba kích cỡ. Trong RTS, bản đồ này có chế độ Bộ binh: Chinh phục, chỉ binh sĩ đi bộ có thể chiếm cờ, phương tiện thiết giáp có giá gấp đôi, không có máy bay và pháo hạng nặng.",
+      "new_vi": "Một thành phố lớn trên địa hình do công cụ tạo bản đồ sinh ra, có ba mùa và ba kích cỡ. Trong RTS, bản đồ này có chế độ Bộ binh: Chiếm cứ điểm, chỉ binh sĩ đi bộ có thể chiếm cờ, phương tiện thiết giáp có giá gấp đôi, không có máy bay và pháo hạng nặng.",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1445,
+      "english": "ONE-WAY DRONE   INTO THE BUILDING -- FLOOR %d",
+      "old_vi": "UAV MỘT CHIỀU   VÀO CÔNG TRÌNH -- TẦNG %d",
+      "new_vi": "UAV CẢM TỬ   VÀO CÔNG TRÌNH -- TẦNG %d",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change.",
+      "script_refs": [
+        [
+          "res://scripts/ui/shahed_aim.gdc",
+          59,
+          333265
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2303,
+      "english": "what it is\n- a skirmish inside one big city. no aircraft, no heavy guns and no nuke, it is your guys in the streets and the houses\n- it is always CONQUEST. hold more flags and their tickets run down\n- only men on foot take a flag\n- armour costs twice as much, and that goes for every tank, carrier, MRAP, technical and jeep\n\nwhat is out\n- there is no GRAD, howitzer, TOS, SCUD or KATYUSHA\n- you cant build a helipad, so nothing comes from it, and there are no air strikes, jets, napalm or nuke\n- there is no air defence either, the MANPADS men included, since nothing flies\n\nthe city\n- every map is a new city, made on the map page with rows of its own\n- SIZE is SMALL or MEDIUM. MEDIUM is all city so it may lag on slower computers, the page says so when you pick it\n- RIVER is NONE, ONE or TWO. a river runs down a side of the city with a street along each bank and a bridge wherever an avenue crosses it. with the sea or cliffs round the city there is no river\n- PARKS is FEW, SOME or MANY. the blocks round a park face onto it, so there are always buildings round a park to fight from\n- INDUSTRY is NONE, SOME or MORE, works on the flanks of the city\n- OUTSKIRTS is FEW, SOME or MANY, houses in their gardens round the edge of the city\n\nwhere it is\n- on SINGLE PLAYER, and on the GAME row in a MULTIPLAYER lobby",
+      "old_vi": "tổng quan\n- Giao tranh trong một thành phố lớn. Không có máy bay, súng hạng nặng hay vũ khí hạt nhân; binh sĩ của bạn chiến đấu trên phố và trong các ngôi nhà\n- luôn là CHINH PHỤC. Giữ nhiều cờ hơn làm điểm lực lượng địch giảm dần\n- chỉ binh sĩ đi bộ mới chiếm cờ\n- thiết giáp có giá gấp đôi, áp dụng cho tất cả xe tăng, xe chở quân, MRAP, xe bán tải vũ trang và xe jeep\n\nkhông có trong chế độ này\n- không có GRAD, lựu pháo, TOS, SCUD hay KATYUSHA\n- không thể xây bãi đáp trực thăng nên không có đơn vị từ bãi đáp, không có không kích, máy bay phản lực, napalm hay vũ khí hạt nhân\n- không có phòng không, kể cả xạ thủ tên lửa phòng không vác vai, vì không có phương tiện bay\n\nthành phố\n- mỗi bản đồ là một thành phố mới được tạo trên trang bản đồ bằng các dòng thiết lập riêng\n- KÍCH THƯỚC là NHỎ hoặc VỪA. VỪA phủ toàn bộ thành phố nên có thể giật trên máy chậm; trang sẽ cảnh báo khi bạn chọn\n- SÔNG là KHÔNG, MỘT hoặc HAI. Sông chạy dọc một bên thành phố, có đường phố ở mỗi bờ và cầu tại nơi đại lộ cắt qua. Nếu thành phố được bao quanh bởi biển hoặc vách đá thì không có sông\n- CÔNG VIÊN là ÍT, VỪA hoặc NHIỀU. Các khối nhà quanh công viên quay mặt về phía đó nên luôn có công trình bao quanh để giao chiến\n- CÔNG NGHIỆP là KHÔNG, MỘT SỐ hoặc NHIỀU HƠN, gồm cơ sở sản xuất ở rìa thành phố\n- NGOẠI Ô là ÍT, VỪA hoặc NHIỀU, gồm nhà và vườn quanh mép thành phố\n\nvị trí chế độ\n- trong mục CHƠI ĐƠN hoặc dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI",
+      "new_vi": "tổng quan\n- Giao tranh trong một thành phố lớn. Không có máy bay, súng hạng nặng hay vũ khí hạt nhân; binh sĩ của bạn chiến đấu trên phố và trong các ngôi nhà\n- luôn là CHIẾM CỨ ĐIỂM. Giữ nhiều cờ hơn làm điểm lực lượng địch giảm dần\n- chỉ binh sĩ đi bộ mới chiếm cờ\n- thiết giáp có giá gấp đôi, áp dụng cho tất cả xe tăng, xe chở quân, MRAP, xe bán tải vũ trang và xe jeep\n\nkhông có trong chế độ này\n- không có GRAD, lựu pháo, TOS, SCUD hay KATYUSHA\n- không thể xây bãi đáp trực thăng nên không có đơn vị từ bãi đáp, không có không kích, máy bay phản lực, napalm hay vũ khí hạt nhân\n- không có phòng không, kể cả xạ thủ tên lửa phòng không vác vai, vì không có phương tiện bay\n\nthành phố\n- mỗi bản đồ là một thành phố mới được tạo trên trang bản đồ bằng các dòng thiết lập riêng\n- KÍCH THƯỚC là NHỎ hoặc VỪA. VỪA phủ toàn bộ thành phố nên có thể giật trên máy chậm; trang sẽ cảnh báo khi bạn chọn\n- SÔNG là KHÔNG, MỘT hoặc HAI. Sông chạy dọc một bên thành phố, có đường phố ở mỗi bờ và cầu tại nơi đại lộ cắt qua. Nếu thành phố được bao quanh bởi biển hoặc vách đá thì không có sông\n- CÔNG VIÊN là ÍT, VỪA hoặc NHIỀU. Các khối nhà quanh công viên quay mặt về phía đó nên luôn có công trình bao quanh để giao chiến\n- CÔNG NGHIỆP là KHÔNG, MỘT SỐ hoặc NHIỀU HƠN, gồm cơ sở sản xuất ở rìa thành phố\n- NGOẠI Ô là ÍT, VỪA hoặc NHIỀU, gồm nhà và vườn quanh mép thành phố\n\nvị trí chế độ\n- trong mục CHƠI ĐƠN hoặc dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2308,
+      "english": "what it is\n- this is the full game. you build bases, bring up supply and train an army until the map is yours\n- you can play it against generals, with friends on your side against generals, or against people\n\nsetting it up\n- you pick the map first. MAP GENERATOR is the first card and makes a new map for the match, the other cards are fixed maps\n- then comes the side page, which has YOUR SIDE, ENEMY, MODE, FOG OF WAR, MAP SIZE and the seats\n- ENEMY is one side, or THE OTHER TWO and THE OTHER FIVE when you play three or six sides\n- MODE is LEGACY or CONQUEST\n- FOG OF WAR is OFF, ON or BLACK. under BLACK the ground nobody has seen is black, trees and all\n- AI SUPPLY sets how much the generals earn, from 50% to 200%\n- WATCH THE AI PLAY gives your side to a general too and you just watch\n- ARMY CAP is how big each players army can get. 75 to 200 or OFF, and the game picks a size for the seats if you leave it. in a lobby everyone has to agree before it goes bigger\n\nthe seats\n- the seats can be 1v1, 2v2, 3v3, three sides, three sides of two or six sides\n- each seat is empty, a person or a bot with its own general, and a bot can sit on your side too\n- a side is never left with nobody on it\n\nthe generals\n- every bot seat has its own general. ECHELON is the first one, it pairs squads with vehicles and keeps the pressure on even when the odds are against it\n- the others on the row are EXPERIMENTAL, SPEARHEAD, DEM, PLAYER 1 and DEFAULT\n- none of them cheat. a general only sees what his own men see and pays for everything the way you do\n\nlegacy\n- take or destroy every enemy base to win\n- a side with no base left standing has lost\n\nconquest\n- hold more flags than the enemy and his tickets run down\n- each side gets 150 tickets, or 200, 400, 600 or 800 if you change the row\n- every man lost costs 1 ticket, a base 25 and a vehicle the men in it\n- the side holding fewer flags bleeds tickets\n- 3 flags in a 1v1, 5 when a side has two players. you get a warning when you drop under a quarter",
+      "old_vi": "tổng quan\n- đây là chế độ đầy đủ. Bạn xây căn cứ, nhận hàng tiếp tế và huấn luyện binh lính cho đến khi kiểm soát bản đồ\n- có thể chơi đấu với các tướng, cùng phe với bạn bè đấu các tướng hoặc đấu với người chơi khác\n\nthiết lập\n- trước hết chọn bản đồ. TẠO BẢN ĐỒ là thẻ đầu tiên để tạo bản đồ mới cho trận đấu; các thẻ còn lại là bản đồ cố định\n- tiếp theo là trang chọn phe với PHE CỦA BẠN, ĐỊCH, CHẾ ĐỘ, SƯƠNG MÙ CHIẾN TRANH, KÍCH THƯỚC BẢN ĐỒ và các vị trí người chơi\n- ĐỊCH là một phe, hoặc HAI PHE CÒN LẠI và NĂM PHE CÒN LẠI khi chơi với ba hoặc sáu phe\n- CHẾ ĐỘ là CỔ ĐIỂN hoặc CHINH PHỤC\n- SƯƠNG MÙ CHIẾN TRANH có thể TẮT, BẬT hoặc ĐEN. Ở mức ĐEN, địa hình chưa được quan sát đều có màu đen, kể cả cây cối\n- ĐIỂM TIẾP TẾ AI quy định lượng điểm tiếp tế mà các chỉ huy AI nhận, từ 50% đến 200%\n- XEM AI CHƠI giao phe của bạn cho một tướng AI, còn bạn chỉ quan sát\n- GIỚI HẠN LỰC LƯỢNG xác định quy mô lực lượng tối đa của từng người chơi, từ 75 tới 200 hoặc TẮT. Nếu giữ nguyên, trò chơi tự chọn giới hạn theo số vị trí. Trong phòng chờ, mọi người phải đồng ý trước khi tăng giới hạn\n\nvị trí người chơi\n- có thể chọn thể thức 1v1, 2v2, 3v3, ba phe, ba phe hai người hoặc sáu phe\n- từng vị trí có thể trống, có người chơi hoặc có máy với tướng riêng. Máy cũng có thể ở cùng phe với bạn\n- không phe nào bị bỏ trống hoàn toàn\n\ncác chỉ huy AI\n- mỗi vị trí của máy có tướng riêng. ECHELON là lựa chọn đầu tiên, phối hợp tiểu đội với phương tiện và duy trì sức ép dù tương quan lực lượng bất lợi\n- các lựa chọn còn lại là THỬ NGHIỆM, SPEARHEAD, DEM, NGƯỜI CHƠI 1 và MẶC ĐỊNH\n- không tướng nào gian lận. Tướng chỉ thấy những gì quân mình thấy và trả cùng giá mua mọi thứ như bạn\n\ncổ điển\n- chiếm hoặc phá hủy tất cả căn cứ địch để thắng\n- phe không còn căn cứ nào sẽ thua\n\nchinh phục\n- kiểm soát nhiều cờ hơn đối phương để điểm lực lượng của họ giảm dần\n- mỗi phe được 150 điểm lực lượng, hoặc 200, 400, 600 hay 800 nếu bạn đổi thiết lập\n- mất một lính bị trừ 1 điểm lực lượng, một căn cứ 25 điểm, phương tiện tính theo quân số bên trong\n- phe kiểm soát ít cờ hơn mất điểm lực lượng dần\n- trận 1v1 có 3 cờ, trận có hai người mỗi phe có 5 cờ. Bạn nhận cảnh báo khi điểm lực lượng còn dưới một phần tư",
+      "new_vi": "tổng quan\n- đây là chế độ đầy đủ. Bạn xây căn cứ, nhận hàng tiếp tế và huấn luyện binh lính cho đến khi kiểm soát bản đồ\n- có thể chơi đấu với các tướng, cùng phe với bạn bè đấu các tướng hoặc đấu với người chơi khác\n\nthiết lập\n- trước hết chọn bản đồ. TẠO BẢN ĐỒ là thẻ đầu tiên để tạo bản đồ mới cho trận đấu; các thẻ còn lại là bản đồ cố định\n- tiếp theo là trang chọn phe với PHE CỦA BẠN, ĐỊCH, CHẾ ĐỘ, SƯƠNG MÙ CHIẾN TRANH, KÍCH THƯỚC BẢN ĐỒ và các vị trí người chơi\n- ĐỊCH là một phe, hoặc HAI PHE CÒN LẠI và NĂM PHE CÒN LẠI khi chơi với ba hoặc sáu phe\n- CHẾ ĐỘ là CỔ ĐIỂN hoặc CHIẾM CỨ ĐIỂM\n- SƯƠNG MÙ CHIẾN TRANH có thể TẮT, BẬT hoặc ĐEN. Ở mức ĐEN, địa hình chưa được quan sát đều có màu đen, kể cả cây cối\n- ĐIỂM TIẾP TẾ AI quy định lượng điểm tiếp tế mà các chỉ huy AI nhận, từ 50% đến 200%\n- XEM AI CHƠI giao phe của bạn cho một tướng AI, còn bạn chỉ quan sát\n- GIỚI HẠN LỰC LƯỢNG xác định quy mô lực lượng tối đa của từng người chơi, từ 75 tới 200 hoặc TẮT. Nếu giữ nguyên, trò chơi tự chọn giới hạn theo số vị trí. Trong phòng chờ, mọi người phải đồng ý trước khi tăng giới hạn\n\nvị trí người chơi\n- có thể chọn thể thức 1v1, 2v2, 3v3, ba phe, ba phe hai người hoặc sáu phe\n- từng vị trí có thể trống, có người chơi hoặc có máy với tướng riêng. Máy cũng có thể ở cùng phe với bạn\n- không phe nào bị bỏ trống hoàn toàn\n\ncác chỉ huy AI\n- mỗi vị trí của máy có tướng riêng. ECHELON là lựa chọn đầu tiên, phối hợp tiểu đội với phương tiện và duy trì sức ép dù tương quan lực lượng bất lợi\n- các lựa chọn còn lại là THỬ NGHIỆM, SPEARHEAD, DEM, NGƯỜI CHƠI 1 và MẶC ĐỊNH\n- không tướng nào gian lận. Tướng chỉ thấy những gì quân mình thấy và trả cùng giá mua mọi thứ như bạn\n\ncổ điển\n- chiếm hoặc phá hủy tất cả căn cứ địch để thắng\n- phe không còn căn cứ nào sẽ thua\n\nchiếm cứ điểm\n- kiểm soát nhiều cờ hơn đối phương để điểm lực lượng của họ giảm dần\n- mỗi phe được 150 điểm lực lượng, hoặc 200, 400, 600 hay 800 nếu bạn đổi thiết lập\n- mất một lính bị trừ 1 điểm lực lượng, một căn cứ 25 điểm, phương tiện tính theo quân số bên trong\n- phe kiểm soát ít cờ hơn mất điểm lực lượng dần\n- trận 1v1 có 3 cờ, trận có hai người mỗi phe có 5 cờ. Bạn nhận cảnh báo khi điểm lực lượng còn dưới một phần tư",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1284,
+      "english": "infantry mode with it: conquest, only men on foot take a flag, armour at twice the price, no air ",
+      "old_vi": "chế độ Bộ binh với bản đồ này: Chinh phục, chỉ binh sĩ đi bộ được chiếm cờ, thiết giáp có giá gấp đôi, không có máy bay ",
+      "new_vi": "chế độ Bộ binh với bản đồ này: Chiếm cứ điểm, chỉ binh sĩ đi bộ được chiếm cờ, thiết giáp có giá gấp đôi, không có máy bay ",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/ui/map_pick.gdc",
+          8,
+          319101
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1633,
+      "english": "one-way drone\n- the East and the REBELS can send a drone at a vehicle, a building or one floor of it, or the ground, anywhere you can see\n- it flies in low and crashes into what you aimed at. its blast is as strong as a heavy artillery shell, and a hit that locks on destroys a vehicle\n- it needs no building and no research. it costs 1700 supply for the East and 1900 for the REBELS, paid when you aim, and at most three are in the air at once\n- machine guns can bring it down\n- the INFANTRY mode has the one-way drone. FRONTLINES has no one-way drone\n\nfpv drones\n- the drone operator carries 4 FPV drones. he is on the RECON AND SNIPERS page of SOLDIERS",
+      "old_vi": "UAV một chiều\n- trong game, phe Phương Đông và NỔI DẬY có thể gửi UAV tới phương tiện, công trình hoặc một tầng của công trình, hay mặt đất bất cứ nơi nào trong tầm nhìn\n- UAV bay thấp và lao vào điểm được chỉ định trong game. Sát thương vụ nổ tương đương đạn pháo hạng nặng; phát trúng đã khóa mục tiêu phá hủy phương tiện\n- không cần công trình hay nghiên cứu. Có giá 1700 điểm tiếp tế với Phương Đông và 1900 với NỔI DẬY, trả khi chỉ định mục tiêu; tối đa ba chiếc trên không cùng lúc\n- súng máy có thể bắn hạ UAV\n- chế độ BỘ BINH có UAV một chiều. CHIẾN TUYẾN không có UAV một chiều\n\nUAV FPV\n- người điều khiển UAV mang 4 UAV FPV. Có mặt trên trang TRINH SÁT VÀ BẮN TỈA của mục BINH SĨ",
+      "new_vi": "UAV cảm tử\n- trong game, Phe Phương Đông và Phe Nổi dậy có thể gửi UAV tới phương tiện, công trình hoặc một tầng của công trình, hay mặt đất bất cứ nơi nào trong tầm nhìn\n- UAV bay thấp và lao vào điểm được chỉ định trong game. Sát thương vụ nổ tương đương đạn pháo hạng nặng; phát trúng đã khóa mục tiêu phá hủy phương tiện\n- không cần công trình hay nghiên cứu. Có giá 1700 điểm tiếp tế với Phe Phương Đông và 1900 với Phe Nổi dậy, trả khi chỉ định mục tiêu; tối đa ba chiếc trên không cùng lúc\n- súng máy có thể bắn hạ UAV\n- chế độ BỘ BINH có UAV cảm tử. CHIẾN TUYẾN không có UAV cảm tử\n\nUAV FPV\n- người điều khiển UAV mang 4 UAV FPV. Có mặt trên trang TRINH SÁT VÀ BẮN TỈA của mục BINH SĨ",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change. Faction names consistent with established glossary.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_before.gdc",
+          11,
+          353769
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1654,
+      "english": "overview\n- INFANTRY is a skirmish in one large city with no aircraft, no heavy artillery and no nuke\n- it is always CONQUEST, and only soldiers on foot take a flag\n- tanks, carriers, MRAPs, technicals and jeeps are twice the price\n- it is on the GAME row in a MULTIPLAYER lobby\n\nnot in this mode\n- there is no GRAD, howitzer, TOS, SCUD or KATYUSHA\n- you cannot build a helipad, so there are no helicopters, air strikes, jets, napalm or nuke\n- there is no air defence, the MANPADS team included, as nothing flies\n\ncity settings\n- every map is a new city, made on the map page with rows of its own\n- SIZE is SMALL or MEDIUM. MEDIUM is all city and can run slowly on older computers. the page says so when you pick it\n- RIVER is NONE, ONE or TWO. a river runs along one side of the city, with a street on each bank and a bridge wherever an avenue crosses it. with sea or cliffs round the city there is no river\n- PARKS is FEW, SOME or MANY. the blocks round a park face onto it, so a park always has buildings round it\n- INDUSTRY is NONE, SOME or MORE, industrial works on the edges of the city\n- OUTSKIRTS is FEW, SOME or MANY, houses with gardens round the edge of the city",
+      "old_vi": "tổng quan\n- BỘ BINH là chế độ Giao tranh trong một thành phố lớn, không có máy bay, pháo hạng nặng và vũ khí hạt nhân\n- luôn chơi theo chế độ CHINH PHỤC; chỉ binh sĩ đi bộ mới có thể chiếm cờ\n- xe tăng, xe bọc thép chở quân, MRAP, xe bán tải vũ trang và jeep có giá gấp đôi\n- chế độ nằm ở dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI\n\nkhông có trong chế độ này\n- không có GRAD, lựu pháo, TOS, SCUD hay KATYUSHA\n- không xây được bãi đáp trực thăng, nên không có trực thăng, không kích, máy bay phản lực, bom napalm hay vũ khí hạt nhân\n- không có lực lượng phòng không, kể cả tổ tên lửa phòng không vác vai, vì không có phương tiện bay\n\nthiết lập thành phố\n- mỗi bản đồ là một thành phố mới được tạo trên trang bản đồ bằng các dòng thiết lập riêng\n- KÍCH THƯỚC gồm NHỎ và TRUNG BÌNH. TRUNG BÌNH là toàn bộ thành phố và có thể chạy chậm trên máy tính cũ. trang thiết lập cảnh báo khi bạn chọn\n- SÔNG là KHÔNG CÓ, MỘT hoặc HAI. sông chạy dọc một bên thành phố, có đường phố trên mỗi bờ và cầu tại nơi đại lộ cắt qua. nếu thành phố có biển hoặc vách đá bao quanh thì không có sông\n- CÔNG VIÊN là ÍT, VỪA hoặc NHIỀU. Các khu nhà quanh công viên quay mặt về phía đó nên công viên luôn có công trình bao quanh\n- CÔNG NGHIỆP gồm KHÔNG CÓ, VỪA hoặc NHIỀU HƠN; các cơ sở công nghiệp nằm ở rìa thành phố\n- NGOẠI Ô gồm ÍT, VỪA hoặc NHIỀU, gồm nhà có vườn quanh rìa thành phố",
+      "new_vi": "tổng quan\n- BỘ BINH là chế độ Giao tranh trong một thành phố lớn, không có máy bay, pháo hạng nặng và vũ khí hạt nhân\n- luôn chơi theo chế độ CHIẾM CỨ ĐIỂM; chỉ binh sĩ đi bộ mới có thể chiếm cờ\n- xe tăng, xe bọc thép chở quân, MRAP, xe bán tải vũ trang và jeep có giá gấp đôi\n- chế độ nằm ở dòng TRÒ CHƠI trong phòng chờ NHIỀU NGƯỜI CHƠI\n\nkhông có trong chế độ này\n- không có GRAD, lựu pháo, TOS, SCUD hay KATYUSHA\n- không xây được bãi đáp trực thăng, nên không có trực thăng, không kích, máy bay phản lực, bom napalm hay vũ khí hạt nhân\n- không có lực lượng phòng không, kể cả tổ tên lửa phòng không vác vai, vì không có phương tiện bay\n\nthiết lập thành phố\n- mỗi bản đồ là một thành phố mới được tạo trên trang bản đồ bằng các dòng thiết lập riêng\n- KÍCH THƯỚC gồm NHỎ và TRUNG BÌNH. TRUNG BÌNH là toàn bộ thành phố và có thể chạy chậm trên máy tính cũ. trang thiết lập cảnh báo khi bạn chọn\n- SÔNG là KHÔNG CÓ, MỘT hoặc HAI. sông chạy dọc một bên thành phố, có đường phố trên mỗi bờ và cầu tại nơi đại lộ cắt qua. nếu thành phố có biển hoặc vách đá bao quanh thì không có sông\n- CÔNG VIÊN là ÍT, VỪA hoặc NHIỀU. Các khu nhà quanh công viên quay mặt về phía đó nên công viên luôn có công trình bao quanh\n- CÔNG NGHIỆP gồm KHÔNG CÓ, VỪA hoặc NHIỀU HƠN; các cơ sở công nghiệp nằm ở rìa thành phố\n- NGOẠI Ô gồm ÍT, VỪA hoặc NHIỀU, gồm nhà có vườn quanh rìa thành phố",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_before.gdc",
+          3,
+          353777
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2550,
+      "english": "where they come from\n- their cards are on the ARMOUR tab. artillery and rockets are built at the FACTORY, and helicopters and air strikes need a HELIPAD\n- the HELIPAD can be built only while you have a RESEARCH building standing, and it cannot stand on a hill. each one holds one aircraft at a time\n- the REBELS have no HELIPAD, so they have no aircraft and no air strikes. they have rockets, the SCUD and the one-way drone\n\nreach\n- in a skirmish artillery and rockets reach twice as far as in the other modes\n\nin the other modes\n- the INFANTRY mode has no artillery, rockets, helicopters or air strikes. it still has the one-way drone\n- DEFEND sells no aircraft and no strikes\n- in FRONTLINES the HELIPAD needs no research, and the build cards sell the five air strikes. artillery and helicopters are trained at a main base, under TRAIN",
+      "old_vi": "nguồn đơn vị\n- thẻ của họ nằm trong mục THIẾT GIÁP. Pháo binh và rốc-két được sản xuất tại NHÀ MÁY; trực thăng và không kích cần BÃI ĐÁP TRỰC THĂNG\n- chỉ có thể xây BÃI ĐÁP TRỰC THĂNG khi đã có công trình NGHIÊN CỨU đang hoạt động và không thể xây trên đồi. Mỗi bãi đáp phục vụ một máy bay tại một thời điểm\n- phe NỔI DẬY không có BÃI ĐÁP TRỰC THĂNG, nên không có máy bay hoặc không kích. Phe này có rốc-két, SCUD và UAV một chiều\n\ntầm bắn\n- trong Giao tranh, tầm bắn của pháo binh và rốc-két gấp đôi các chế độ khác\n\ntrong các chế độ khác\n- chế độ BỘ BINH không có pháo binh, rốc-két, trực thăng hay không kích. Vẫn có UAV một chiều\n- PHÒNG THỦ không bán máy bay hay không kích\n- trong CHIẾN TUYẾN, BÃI ĐÁP TRỰC THĂNG không cần nghiên cứu; thẻ xây dựng bán năm loại không kích. Pháo binh và trực thăng được huấn luyện tại căn cứ chính, trong mục HUẤN LUYỆN",
+      "new_vi": "nơi tạo đơn vị\n- thẻ các đơn vị này nằm trong mục THIẾT GIÁP. Pháo binh và rốc-két được sản xuất tại NHÀ MÁY; trực thăng và không kích cần BÃI ĐÁP TRỰC THĂNG\n- chỉ có thể xây BÃI ĐÁP TRỰC THĂNG khi đã có công trình NGHIÊN CỨU đang hoạt động và không thể xây trên đồi. Mỗi bãi đáp phục vụ một máy bay tại một thời điểm\n- Phe Nổi dậy không có BÃI ĐÁP TRỰC THĂNG, nên không có máy bay hoặc không kích. Phe này có rốc-két, SCUD và UAV cảm tử\n\ntầm bắn\n- trong Giao tranh, tầm bắn của pháo binh và rốc-két gấp đôi các chế độ khác\n\ntrong các chế độ khác\n- chế độ BỘ BINH không có pháo binh, rốc-két, trực thăng hay không kích. Vẫn có UAV cảm tử\n- PHÒNG THỦ không bán máy bay hay không kích\n- trong CHIẾN TUYẾN, BÃI ĐÁP TRỰC THĂNG không cần nghiên cứu; thẻ xây dựng bán năm loại không kích. Pháo binh và trực thăng được huấn luyện tại căn cứ chính, trong mục HUẤN LUYỆN",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change. Wiki section headings and pronouns refer to unit cards, not people; consistent faction name.",
+      "script_refs": [
+        [
+          "res://scripts/ui/wiki/wiki_before.gdc",
+          9,
+          353801
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 95,
+      "english": "   ·   CONQUEST",
+      "old_vi": "   ·   CHINH PHỤC",
+      "new_vi": "   ·   CHIẾM CỨ ĐIỂM",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/modes/rts_lobby.gdc",
+          64,
+          268762
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3578,
+      "english": "CONQUEST: HOLD MORE FLAGS, THEIR TICKETS RUN DOWN",
+      "old_vi": "CHINH PHỤC: GIỮ NHIỀU CỜ HƠN ĐỂ ĐỊCH MẤT ĐIỂM LỰC LƯỢNG DẦN",
+      "new_vi": "CHIẾM CỨ ĐIỂM: GIỮ NHIỀU CỜ HƠN ĐỂ ĐỊCH MẤT ĐIỂM LỰC LƯỢNG DẦN",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/modes/infantry_mode.gdc",
+          7,
+          265252
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7605,
+      "english": "rules CONQUEST",
+      "old_vi": "quy tắc CHINH PHỤC",
+      "new_vi": "quy tắc CHIẾM CỨ ĐIỂM",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/core/play_log.gdc",
+          250,
+          101122
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7606,
+      "english": "rules CONQUEST %d",
+      "old_vi": "quy tắc CHINH PHỤC %d",
+      "new_vi": "quy tắc CHIẾM CỨ ĐIỂM %d",
+      "reason": "Actual base-release CONQUEST and conquest both use Chiếm cứ điểm; align mode titles/wiki/player-facing descriptions.",
+      "script_refs": [
+        [
+          "res://scripts/core/play_log.gdc",
+          249,
+          101118
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 274,
+      "english": "- the one-way drone costs 1700 supply for the east and 1900 for the rebels",
+      "old_vi": "- Drone tấn công một chiều có giá 1700 điểm tiếp tế với Phe Phương Đông và 1900 điểm với Phe Nổi dậy.",
+      "new_vi": "- UAV cảm tử có giá 1700 điểm tiếp tế với Phe Phương Đông và 1900 điểm với Phe Nổi dậy.",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 275,
+      "english": "- the one-way drone is easier to shoot down, every hit on it does 35% more",
+      "old_vi": "- UAV một chiều dễ bị bắn hạ hơn trong game; sát thương mỗi phát trúng tăng 35%",
+      "new_vi": "- UAV cảm tử dễ bị bắn hạ hơn trong game; sát thương mỗi phát trúng tăng 35%",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 310,
+      "english": "- vehicles and weapons go by plain military names now instead of the makers names, so you will see the 2A7V, M1A2, M2A3, M1130, UH-60, AH-64 and MRAP, the flakpanzer, the blast wall, the guided bomb, the one-way drone and the ATGM",
+      "old_vi": "- Phương tiện và vũ khí nay dùng tên gọi quân sự thông dụng thay cho tên nhà sản xuất. Bạn sẽ thấy các tên 2A7V, M1A2, M2A3, M1130, UH-60, AH-64 và MRAP, xe pháo phòng không, tường chắn nổ, bom điều khiển, drone tấn công một chiều và tên lửa chống tăng có điều khiển.",
+      "new_vi": "- Phương tiện và vũ khí nay dùng tên gọi quân sự thông dụng thay cho tên nhà sản xuất. Bạn sẽ thấy các tên 2A7V, M1A2, M2A3, M1130, UH-60, AH-64 và MRAP, xe pháo phòng không, tường chắn nổ, bom điều khiển, UAV cảm tử và tên lửa chống tăng có điều khiển.",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 386,
+      "english": "v0.1.236\n2026-12-15\n\nGRAPHICS\n- the game no longer moves a proper graphics card over to the older PCs picture (opengl) by itself after a crash. only the built-in graphics chips on older PCs still go there, when they cannot run the normal picture\n- if the game moved your proper graphics card to the older PCs picture before, it comes back to the normal picture the next time you start it. if you picked OPENGL (OLDER PCS) yourself under RENDERER, it stays as you chose\n- if your graphics card stops answering, the next start turns GRAPHICS down one step instead, never below MEDIUM, and you can turn it back up any time\n\nmenu\n- everything locked in the menu and the multiplayer lobby now says COMING SOON\n\nECHELON\n- FRONTAL is now called ECHELON on every seat, page and lobby in SKIRMISH and FRONTLINES. it is the same general and plays the same way\n\nfixes\n- helicopters no longer come back full of ammo after a quick hop off the pad. the minute of re-arming only counts down while it sits on its own pad, so if you send it off and land it again it carries on from where it stopped. you still only pay for it once\n- in DEFEND the panel of the performance lab no longer sits on top of the wave countdown when the countdown comes up\n- a match against ECHELON no longer crashes when a bridge tank lays its bridge. the hosts game froze and everyone was sent back to the menu. thanks to pablocz for the report\n\nnew\n- the bridge tank is now in FRONTLINES on every map with a river, not only in the infantry mode. train it from the TRAIN panel and lay your own crossing where you want it\n\nMAIN MENU\n- the main menu now shows the new DEFILADE logo on its own, without the line under it. the build and its version stay at the bottom\n- PATCH NOTES now keeps the last 30 updates, and the tab, the card and the notes themselves are bigger and easier to read\n- the menu has two quiet sounds now, a soft click as you move between buttons and another when you press one or go back. scrolling fast stays soft\n- the main menu now plays a film behind it, with smoke drifting over it and the sound of a battle far off. the film and the battle start from a different place every time the menu opens\n\nthe east\n- the computers in the research centre office are gone. their screens were facing out of the windows the wrong way\n- the two computers on the desk in the HQ command tent are gone too\n\nthe desert\n- the bright patch on the ground round every date palm is gone. it flickered as you moved the camera, most of all in the market of the desert city. the sand round a palm is just a little darker now, and it holds still. on older PCs that run the game in OPENGL it stays as it was for now\n\nsound\n- the music is off now until you turn it on. turn MUSIC up under OPTIONS and it plays at once and stays on\n- if you had set a music level before, it is kept\n\nc-ram\n- the c-ram up on every hq tower has a new gun model, with a lot more detail up close. it shoots the same as before\n\nnames\n- vehicles and weapons go by plain military names now instead of the makers names, so you will see the 2A7V, M1A2, M2A3, M1130, UH-60, AH-64 and MRAP, the flakpanzer, the blast wall, the guided bomb, the one-way drone and the ATGM\n\nstill on the list\n- the ai building and using the bridge tank in FRONTLINES\n",
+      "old_vi": "v0.1.236\n2026-12-15\n\nĐỒ HỌA\n- Game không còn tự chuyển card đồ họa rời sang chế độ hiển thị dành cho máy đời cũ (OpenGL) sau khi văng game. Giờ chỉ chip đồ họa tích hợp trên máy đời cũ, vốn không chạy được chế độ hiển thị thông thường, mới được chuyển sang đó.\n- Nếu trước đây game từng tự chuyển card đồ họa rời của bạn sang chế độ hiển thị dành cho máy đời cũ, lần khởi động tới game sẽ trở về chế độ hiển thị thông thường. Nếu bạn tự chọn OPENGL (MÁY ĐỜI CŨ) trong mục TRÌNH KẾT XUẤT, game sẽ giữ nguyên lựa chọn đó.\n- Nếu card đồ họa ngừng phản hồi, lần khởi động tiếp theo game sẽ hạ ĐỒ HỌA một mức, nhưng không thấp hơn TRUNG BÌNH. Bạn có thể tăng lại bất cứ lúc nào.\n\nmenu\n- Các mục còn khóa trong menu và phòng chờ chơi mạng nay đều có dòng SẮP CÓ.\n\nECHELON\n- FRONTAL nay đổi tên thành ECHELON ở mọi vị trí người chơi, trang và phòng chờ của hai chế độ GIAO TRANH và CHIẾN TUYẾN. Vẫn là vị tướng cũ, cách chơi không thay đổi.\n\nSửa lỗi\n- trực thăng không còn hồi đầy đạn sau khi rời bãi đáp một thoáng. Một phút tiếp đạn chỉ đếm khi nó ở đúng bãi đáp của mình; nếu điều đi rồi hạ cánh lại, đếm tiếp từ chỗ dừng. Bạn vẫn chỉ trả phí một lần\n- Trong chế độ PHÒNG THỦ, bảng thử hiệu năng không còn che đồng hồ đếm ngược tới đợt tấn công tiếp theo.\n- Đã sửa lỗi văng game khi đấu với ECHELON mà xe tăng bắc cầu triển khai cầu. Trước đây, game của chủ phòng bị treo, còn mọi người bị đưa về menu. Cảm ơn pablocz đã báo lỗi.\n\nTính năng mới\n- Xe tăng bắc cầu nay có mặt trong CHIẾN TUYẾN trên mọi bản đồ có sông, không chỉ ở chế độ Bộ binh. Bạn có thể mua xe từ bảng TUYỂN QUÂN và tự chọn vị trí bắc cầu.\n\nMENU CHÍNH\n- Menu chính nay chỉ hiển thị logo DEFILADE mới, không còn dòng chữ bên dưới. Số bản dựng và phiên bản vẫn nằm ở phía cuối.\n- Mục GHI CHÚ CẬP NHẬT nay lưu 30 bản cập nhật gần nhất. Thẻ, bảng và phần nội dung đều được phóng lớn để dễ đọc hơn.\n- Menu nay có hai âm thanh nhẹ: tiếng tách nhỏ khi chuyển giữa các nút và một tiếng khác khi nhấn nút hoặc quay lại. Cuộn nhanh cũng không làm âm thanh quá lớn.\n- Menu chính nay có video chạy nền với khói trôi và tiếng trận đánh từ xa. Mỗi lần mở menu, video và âm thanh trận đánh lại bắt đầu từ một đoạn khác nhau.\n\nPhe Phương Đông\n- Đã bỏ các máy tính trong văn phòng trung tâm nghiên cứu vì màn hình của chúng quay nhầm hướng, ra phía cửa sổ.\n- Hai máy tính trên bàn trong lều chỉ huy tại sở chỉ huy cũng đã được bỏ đi.\n\nSa mạc\n- Vệt sáng trên mặt đất quanh mỗi cây chà là đã được loại bỏ. Vệt sáng nhấp nháy khi bạn di chuyển góc nhìn, dễ thấy nhất trong khu chợ của thành phố sa mạc. Nay cát quanh gốc cây chỉ tối hơn một chút và màu sắc ổn định. Với máy đời cũ sử dụng OPENGL, hình ảnh này tạm thời vẫn như trước.\n\nÂm thanh\n- Nhạc nay được tắt mặc định cho đến khi bạn bật lên. Tăng âm lượng ở mục NHẠC trong TÙY CHỌN để nhạc phát ngay. Thiết lập này sẽ được giữ nguyên.\n- Nếu bạn đã chỉnh âm lượng nhạc thì game sẽ giữ nguyên mức đã chọn.\n\nC-RAM\n- Hệ thống C-RAM trên tháp của mỗi sở chỉ huy có mẫu pháo mới, chi tiết hơn khi nhìn gần. Hoạt động trong game vẫn như trước.\n\nTên gọi\n- Phương tiện và vũ khí nay dùng tên gọi quân sự thông dụng thay cho tên nhà sản xuất. Bạn sẽ thấy các tên 2A7V, M1A2, M2A3, M1130, UH-60, AH-64 và MRAP, xe pháo phòng không, tường chắn nổ, bom điều khiển, drone tấn công một chiều và tên lửa chống tăng có điều khiển.\n\nVẫn đang xử lý\n- Việc AI xây dựng và sử dụng xe tăng bắc cầu trong CHIẾN TUYẾN.\n",
+      "new_vi": "v0.1.236\n2026-12-15\n\nĐỒ HỌA\n- Game không còn tự chuyển card đồ họa rời sang chế độ hiển thị dành cho máy đời cũ (OpenGL) sau khi văng game. Giờ chỉ chip đồ họa tích hợp trên máy đời cũ, vốn không chạy được chế độ hiển thị thông thường, mới được chuyển sang đó.\n- Nếu trước đây game từng tự chuyển card đồ họa rời của bạn sang chế độ hiển thị dành cho máy đời cũ, lần khởi động tới game sẽ trở về chế độ hiển thị thông thường. Nếu bạn tự chọn OPENGL (MÁY ĐỜI CŨ) trong mục TRÌNH KẾT XUẤT, game sẽ giữ nguyên lựa chọn đó.\n- Nếu card đồ họa ngừng phản hồi, lần khởi động tiếp theo game sẽ hạ ĐỒ HỌA một mức, nhưng không thấp hơn TRUNG BÌNH. Bạn có thể tăng lại bất cứ lúc nào.\n\nmenu\n- Các mục còn khóa trong menu và phòng chờ chơi mạng nay đều có dòng SẮP CÓ.\n\nECHELON\n- FRONTAL nay đổi tên thành ECHELON ở mọi vị trí người chơi, trang và phòng chờ của hai chế độ GIAO TRANH và CHIẾN TUYẾN. Vẫn là vị tướng cũ, cách chơi không thay đổi.\n\nSửa lỗi\n- trực thăng không còn hồi đầy đạn sau khi rời bãi đáp một thoáng. Một phút tiếp đạn chỉ đếm khi nó ở đúng bãi đáp của mình; nếu điều đi rồi hạ cánh lại, đếm tiếp từ chỗ dừng. Bạn vẫn chỉ trả phí một lần\n- Trong chế độ PHÒNG THỦ, bảng thử hiệu năng không còn che đồng hồ đếm ngược tới đợt tấn công tiếp theo.\n- Đã sửa lỗi văng game khi đấu với ECHELON mà xe tăng bắc cầu triển khai cầu. Trước đây, game của chủ phòng bị treo, còn mọi người bị đưa về menu. Cảm ơn pablocz đã báo lỗi.\n\nTính năng mới\n- Xe tăng bắc cầu nay có mặt trong CHIẾN TUYẾN trên mọi bản đồ có sông, không chỉ ở chế độ Bộ binh. Bạn có thể mua xe từ bảng TUYỂN QUÂN và tự chọn vị trí bắc cầu.\n\nMENU CHÍNH\n- Menu chính nay chỉ hiển thị logo DEFILADE mới, không còn dòng chữ bên dưới. Số bản dựng và phiên bản vẫn nằm ở phía cuối.\n- Mục GHI CHÚ CẬP NHẬT nay lưu 30 bản cập nhật gần nhất. Thẻ, bảng và phần nội dung đều được phóng lớn để dễ đọc hơn.\n- Menu nay có hai âm thanh nhẹ: tiếng tách nhỏ khi chuyển giữa các nút và một tiếng khác khi nhấn nút hoặc quay lại. Cuộn nhanh cũng không làm âm thanh quá lớn.\n- Menu chính nay có video chạy nền với khói trôi và tiếng trận đánh từ xa. Mỗi lần mở menu, video và âm thanh trận đánh lại bắt đầu từ một đoạn khác nhau.\n\nPhe Phương Đông\n- Đã bỏ các máy tính trong văn phòng trung tâm nghiên cứu vì màn hình của chúng quay nhầm hướng, ra phía cửa sổ.\n- Hai máy tính trên bàn trong lều chỉ huy tại sở chỉ huy cũng đã được bỏ đi.\n\nSa mạc\n- Vệt sáng trên mặt đất quanh mỗi cây chà là đã được loại bỏ. Vệt sáng nhấp nháy khi bạn di chuyển góc nhìn, dễ thấy nhất trong khu chợ của thành phố sa mạc. Nay cát quanh gốc cây chỉ tối hơn một chút và màu sắc ổn định. Với máy đời cũ sử dụng OPENGL, hình ảnh này tạm thời vẫn như trước.\n\nÂm thanh\n- Nhạc nay được tắt mặc định cho đến khi bạn bật lên. Tăng âm lượng ở mục NHẠC trong TÙY CHỌN để nhạc phát ngay. Thiết lập này sẽ được giữ nguyên.\n- Nếu bạn đã chỉnh âm lượng nhạc thì game sẽ giữ nguyên mức đã chọn.\n\nC-RAM\n- Hệ thống C-RAM trên tháp của mỗi sở chỉ huy có mẫu pháo mới, chi tiết hơn khi nhìn gần. Hoạt động trong game vẫn như trước.\n\nTên gọi\n- Phương tiện và vũ khí nay dùng tên gọi quân sự thông dụng thay cho tên nhà sản xuất. Bạn sẽ thấy các tên 2A7V, M1A2, M2A3, M1130, UH-60, AH-64 và MRAP, xe pháo phòng không, tường chắn nổ, bom điều khiển, UAV cảm tử và tên lửa chống tăng có điều khiển.\n\nVẫn đang xử lý\n- Việc AI xây dựng và sử dụng xe tăng bắc cầu trong CHIẾN TUYẾN.\n",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change.",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 403,
+      "english": "v0.1.261\n2026-12-21\n\nnew\n- hotkeys is now a big button right at the top of options, in the main menu and in the pause menu\n- the hotkeys page opens full size in a match now, ui size was shrinking it\n- tanks now reverse the way you draw. right click and hold on your tank, drag the path you want behind it and let go. it backs along it straight away, almost as fast as it drives forward. trucks and other wheeled vehicles reverse at the same speed as before\n- every reverse you give now stops short of the map edge, water, wrecks and buildings and says why, instead of grinding into them\n- tanks have direct fire again. select a tank, press f or the direct fire button and the turret follows your mouse, left click fires one round where you point\n- if the tank cant fire it now tells you why right at the cursor, like loading, no line or out of range\n- you can still drive it with right click while you aim, esc or f again gives the gun back to the crew\n- units now tell you why they wont fire. right click an enemy they cant hit and you get a quick word over it like out of range, no line or cant hurt armor, and a tank or atgm team waiting on your order says why on its card\n- pick a drill and the squad shows its planning just above the drills bar, and when the plan is made the waypoints draw in bigger and stronger for a moment before they settle\n- rebels can now dig a barracks into a tunnel wall. it trains squads 4 times slower than one up top, and they come out underground\n- press on a tunnel and drag toward the wall you want it in. its tag sits at the top next to tunnels, click it, buy squads and they train there, right click the ground to set where they go\n- if an enemy stands in its doorway with none of your men there it gets wrecked, the doorway caves in and you dont get the money back\n\nfixes\n- floors in tall buildings dont switch on their own anymore. a building opens at the floor your men walk in on and stays on it until you pick another one\n- the floor you pick stays picked, it doesnt flip back after a minute\n- once all your men have left a building it goes back to normal after a few seconds\n- men back from the medic tent, off the ambulance, out of a refill, turned prisoners and a posts own men now take their own players orders in co-op, not just the hosts\n- when the host cant take your order you now see why, a quiet word where you gave it, and the line goes\n- a bot on your side wont drive off with your ammo trucks any more, and if you drop out and come back your army is yours again\n- men now climb over the low walls they used to stop at, on the hill villages too, and over the knee high heaps\n- the ruined houses now have doorways a man can get through\n- hesco, fob walls, wire and tank traps still stop men on foot, that is what they are built for\n- squads sent over a river from far back now take the way over the nearest bridge from the very first step, they no longer walk down to the water first and then along the bank looking for a crossing\n- long moves across a river are shorter and your men get there sooner, on every map with a river and in multiplayer too\n- soldiers under fire now run for cover close by before they go prone, a wall or a corner a short sprint away wins over lying in the open\n- on a move order your men take the cover on their way when the fire finds them, then carry on to where you sent them\n- a man who gets up off the ground now runs his rush before he drops again, no more bobbing up and down under fire\n- men getting off a 4x4 that is standing still now step down and walk on right away, no stumble and no roll on the ground. jumping off a moving one still knocks them about\n- an order you give while your men are still getting off a 4x4 is kept, they go the moment their feet touch the ground, and after getting out of a 4x4 a long move order no longer puts them back in it\n- an ied now takes 4 seconds to set instead of 11. if every man you picked is sitting in a vehicle one of them gets out to do it, and with nobody picked a free man nearby goes after half a second instead of 6\n- the man who walks out to plant an ied now sets it himself. before he could walk up to it and stand there while another man of the squad came over and set it\n\nbalance\n- the one-way drone is easier to shoot down, every hit on it does 35% more\n- the one-way drone costs 1700 supply for the east and 1900 for the rebels\n- the rebels scud costs 2200 supply\n\nstill on the list\n- the bright flicker some of you have seen in the desert market is still being hunted. we could not make it show yet. if you see it, a note pressed with the camera on it is what lets us find it\n- climbing the taller walls with the parkour moves is not in yet, men still go round those\n- adding a friend from the multiplayer lobby is built but stays off until it is ready on steam\n",
+      "old_vi": "v0.1.261\n2026-12-21\n\nTính năng mới\n- PHÍM TẮT nay là một nút lớn ngay đầu trang tùy chọn, cả ở menu chính lẫn menu tạm dừng.\n- Trong trận, trang phím tắt đã mở ở kích thước đầy đủ. Trước đây, tùy chỉnh kích thước giao diện làm trang này bị thu nhỏ.\n- Xe tăng nay lùi theo đường bạn vẽ. Giữ chuột phải trên xe tăng, kéo theo lộ trình mong muốn ở phía sau xe rồi thả chuột. Xe sẽ lùi ngay theo đường đó, gần bằng tốc độ chạy tiến. Tốc độ lùi của xe tải và các xe bánh lốp khác không đổi.\n- Khi bạn ra lệnh lùi, xe sẽ dừng trước mép bản đồ, mép nước, xác xe hoặc công trình và báo rõ lý do, thay vì cứ cố lùi vào vật cản.\n- xe tăng có lại tính năng bắn trực tiếp. Chọn xe, nhấn F hoặc nút bắn trực tiếp; tháp pháo theo chuột và nhấp chuột trái bắn một viên vào nơi trỏ trong game\n- Nếu xe tăng không thể khai hỏa, game nay hiển thị lý do ngay bên con trỏ, chẳng hạn đang nạp đạn, không có đường bắn hoặc ngoài tầm.\n- trong game, vẫn có thể điều khiển xe bằng chuột phải khi đang ngắm; nhấn ESC hoặc F lần nữa để giao súng lại cho kíp xe\n- đơn vị nay giải thích vì sao không khai hỏa. Nhấp chuột phải địch mà họ không thể bắn trúng sẽ hiện nhanh lý do như ngoài tầm, không có đường bắn hoặc không thể xuyên giáp; tổ tên lửa chống tăng hay xe tăng đang chờ lệnh cũng báo lý do trên thẻ\n- Khi chọn một bài diễn tập, trạng thái lập kế hoạch của tiểu đội hiện ngay phía trên thanh diễn tập. Khi lập xong kế hoạch, các điểm trên lộ trình sẽ lớn và đậm hơn trong chốc lát rồi trở lại bình thường.\n- phe Nổi dậy nay có thể đào doanh trại trong vách đường hầm. Trong game, huấn luyện tiểu đội chậm gấp 4 lần doanh trại mặt đất và binh sĩ xuất phát dưới lòng đất\n- nhấn vào đường hầm và kéo về phía vách muốn đặt doanh trại. Thẻ nằm phía trên cạnh các đường hầm, nhấp để mua tiểu đội huấn luyện tại đó; nhấp chuột phải vào đất để chọn nơi họ đến\n- nếu có địch đứng tại cửa và không có quân ta ở đó, công trình bị phá hủy, cửa sập và không được hoàn lại điểm\n\nSửa lỗi\n- Game không còn tự chuyển tầng trong nhà cao tầng. Khi quân của bạn vào nhà ở tầng nào, game sẽ hiển thị tầng đó cho đến khi bạn chọn tầng khác.\n- Tầng bạn chọn sẽ được giữ nguyên, không còn tự chuyển lại sau một phút.\n- Vài giây sau khi toàn bộ quân của bạn rời khỏi nhà, tòa nhà sẽ hiển thị bình thường trở lại.\n- Binh sĩ trở về từ lều quân y, xuống xe cứu thương, vừa được bổ sung, tù binh đã đổi phe và quân thuộc tiền đồn nay nhận lệnh của đúng người chơi quản lý họ trong chế độ phối hợp, không chỉ của chủ phòng.\n- Khi máy của chủ phòng không thể nhận lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường biểu thị lệnh.\n- Bot đồng minh không còn tự ý điều xe chở đạn của bạn đi. Nếu mất kết nối rồi vào lại, bạn sẽ được trả quyền chỉ huy quân của mình.\n- Binh sĩ nay trèo qua được những bức tường thấp trước đây từng chắn đường họ, kể cả trong các ngôi làng trên đồi. Họ cũng trèo qua được những ụ cao ngang gối.\n- Các ngôi nhà đổ nát nay có lối cửa để binh sĩ đi qua.\n- HESCO, tường căn cứ tiền phương, dây thép gai và vật cản chống tăng vẫn chặn binh sĩ đi bộ; trong game chúng được xây vì mục đích đó\n- Các tiểu đội được điều từ xa sang bên kia sông nay tìm đường qua cầu gần nhất ngay từ lúc bắt đầu di chuyển. Trước đây, họ đi đến mép nước rồi mới men theo bờ tìm lối qua.\n- Quân của bạn nay đến nơi nhanh hơn khi nhận lệnh di chuyển đường dài qua sông, do đường đi được rút ngắn. Thay đổi áp dụng trên mọi bản đồ có sông, cả khi chơi mạng.\n- trong game, binh sĩ bị bắn nay chạy tới chỗ nấp gần trước khi nằm rạp; bức tường hoặc góc nhà cách một quãng chạy ngắn được ưu tiên hơn nằm ngoài trống\n- khi nhận lệnh di chuyển, binh sĩ nay tìm chỗ nấp trên đường lúc bị bắn, rồi tiếp tục tới nơi được điều\n- binh sĩ đứng dậy từ mặt đất nay hoàn thành đợt chạy trước khi nằm xuống lại; không còn liên tục nhấp nhổm khi bị bắn\n- Binh sĩ xuống xe 4x4 đang đỗ sẽ bước xuống rồi đi tiếp ngay, không còn loạng choạng hay lăn ra đất. Nếu nhảy khỏi xe đang chạy, họ vẫn sẽ mất thăng bằng.\n- Lính sẽ ghi nhận lệnh ngay cả khi đang xuống xe 4x4 và thi hành ngay khi chạm đất. Sau khi xuống xe 4x4, họ cũng không còn tự lên lại xe khi nhận lệnh di chuyển đến một điểm ở xa.\n- trong game, thao tác đặt thiết bị nổ tự tạo nay mất 4 giây thay vì 11. Nếu mọi binh sĩ được chọn đều ngồi trên xe, một người xuống xe thực hiện; nếu chưa chọn ai, một binh sĩ rảnh gần đó đi tới sau nửa giây thay vì 6\n- trong game, binh sĩ đi ra để đặt thiết bị nổ tự tạo nay tự thực hiện thao tác. Trước đây họ có thể đứng chờ tại vị trí, một người khác trong tiểu đội phải đến thực hiện\n\nCân bằng game\n- UAV một chiều dễ bị bắn hạ hơn trong game; sát thương mỗi phát trúng tăng 35%\n- Drone tấn công một chiều có giá 1700 điểm tiếp tế với Phe Phương Đông và 1900 điểm với Phe Nổi dậy.\n- Scud của Phe Nổi dậy có giá 2200 điểm tiếp tế.\n\nVẫn đang xử lý\n- Chúng tôi vẫn đang tìm nguyên nhân hiện tượng ánh sáng chớp nháy mà một số người chơi gặp trong khu chợ sa mạc. Hiện chưa tái hiện được lỗi. Nếu gặp phải, hãy gửi ghi chú khi góc nhìn đang hướng vào chỗ bị lỗi để chúng tôi có thể xác định nguyên nhân.\n- Chưa có động tác parkour để trèo qua những bức tường cao hơn. Lính vẫn đi vòng qua đó.\n- Tính năng kết bạn từ phòng chờ chơi mạng đã làm xong nhưng vẫn tạm tắt cho đến khi sẵn sàng trên Steam.\n",
+      "new_vi": "v0.1.261\n2026-12-21\n\nTính năng mới\n- PHÍM TẮT nay là một nút lớn ngay đầu trang tùy chọn, cả ở menu chính lẫn menu tạm dừng.\n- Trong trận, trang phím tắt đã mở ở kích thước đầy đủ. Trước đây, tùy chỉnh kích thước giao diện làm trang này bị thu nhỏ.\n- Xe tăng nay lùi theo đường bạn vẽ. Giữ chuột phải trên xe tăng, kéo theo lộ trình mong muốn ở phía sau xe rồi thả chuột. Xe sẽ lùi ngay theo đường đó, gần bằng tốc độ chạy tiến. Tốc độ lùi của xe tải và các xe bánh lốp khác không đổi.\n- Khi bạn ra lệnh lùi, xe sẽ dừng trước mép bản đồ, mép nước, xác xe hoặc công trình và báo rõ lý do, thay vì cứ cố lùi vào vật cản.\n- xe tăng có lại tính năng bắn trực tiếp. Chọn xe, nhấn F hoặc nút bắn trực tiếp; tháp pháo theo chuột và nhấp chuột trái bắn một viên vào nơi trỏ trong game\n- Nếu xe tăng không thể khai hỏa, game nay hiển thị lý do ngay bên con trỏ, chẳng hạn đang nạp đạn, không có đường bắn hoặc ngoài tầm.\n- trong game, vẫn có thể điều khiển xe bằng chuột phải khi đang ngắm; nhấn ESC hoặc F lần nữa để giao súng lại cho kíp xe\n- đơn vị nay giải thích vì sao không khai hỏa. Nhấp chuột phải địch mà họ không thể bắn trúng sẽ hiện nhanh lý do như ngoài tầm, không có đường bắn hoặc không thể xuyên giáp; tổ tên lửa chống tăng hay xe tăng đang chờ lệnh cũng báo lý do trên thẻ\n- Khi chọn một bài diễn tập, trạng thái lập kế hoạch của tiểu đội hiện ngay phía trên thanh diễn tập. Khi lập xong kế hoạch, các điểm trên lộ trình sẽ lớn và đậm hơn trong chốc lát rồi trở lại bình thường.\n- phe Nổi dậy nay có thể đào doanh trại trong vách đường hầm. Trong game, huấn luyện tiểu đội chậm gấp 4 lần doanh trại mặt đất và binh sĩ xuất phát dưới lòng đất\n- nhấn vào đường hầm và kéo về phía vách muốn đặt doanh trại. Thẻ nằm phía trên cạnh các đường hầm, nhấp để mua tiểu đội huấn luyện tại đó; nhấp chuột phải vào đất để chọn nơi họ đến\n- nếu có địch đứng tại cửa và không có quân ta ở đó, công trình bị phá hủy, cửa sập và không được hoàn lại điểm\n\nSửa lỗi\n- Game không còn tự chuyển tầng trong nhà cao tầng. Khi quân của bạn vào nhà ở tầng nào, game sẽ hiển thị tầng đó cho đến khi bạn chọn tầng khác.\n- Tầng bạn chọn sẽ được giữ nguyên, không còn tự chuyển lại sau một phút.\n- Vài giây sau khi toàn bộ quân của bạn rời khỏi nhà, tòa nhà sẽ hiển thị bình thường trở lại.\n- Binh sĩ trở về từ lều quân y, xuống xe cứu thương, vừa được bổ sung, tù binh đã đổi phe và quân thuộc tiền đồn nay nhận lệnh của đúng người chơi quản lý họ trong chế độ phối hợp, không chỉ của chủ phòng.\n- Khi máy của chủ phòng không thể nhận lệnh của bạn, game nay hiện lý do bằng dòng chữ nhỏ tại nơi ra lệnh rồi xóa đường biểu thị lệnh.\n- Bot đồng minh không còn tự ý điều xe chở đạn của bạn đi. Nếu mất kết nối rồi vào lại, bạn sẽ được trả quyền chỉ huy quân của mình.\n- Binh sĩ nay trèo qua được những bức tường thấp trước đây từng chắn đường họ, kể cả trong các ngôi làng trên đồi. Họ cũng trèo qua được những ụ cao ngang gối.\n- Các ngôi nhà đổ nát nay có lối cửa để binh sĩ đi qua.\n- HESCO, tường căn cứ tiền phương, dây thép gai và vật cản chống tăng vẫn chặn binh sĩ đi bộ; trong game chúng được xây vì mục đích đó\n- Các tiểu đội được điều từ xa sang bên kia sông nay tìm đường qua cầu gần nhất ngay từ lúc bắt đầu di chuyển. Trước đây, họ đi đến mép nước rồi mới men theo bờ tìm lối qua.\n- Quân của bạn nay đến nơi nhanh hơn khi nhận lệnh di chuyển đường dài qua sông, do đường đi được rút ngắn. Thay đổi áp dụng trên mọi bản đồ có sông, cả khi chơi mạng.\n- trong game, binh sĩ bị bắn nay chạy tới chỗ nấp gần trước khi nằm rạp; bức tường hoặc góc nhà cách một quãng chạy ngắn được ưu tiên hơn nằm ngoài trống\n- khi nhận lệnh di chuyển, binh sĩ nay tìm chỗ nấp trên đường lúc bị bắn, rồi tiếp tục tới nơi được điều\n- binh sĩ đứng dậy từ mặt đất nay hoàn thành đợt chạy trước khi nằm xuống lại; không còn liên tục nhấp nhổm khi bị bắn\n- Binh sĩ xuống xe 4x4 đang đỗ sẽ bước xuống rồi đi tiếp ngay, không còn loạng choạng hay lăn ra đất. Nếu nhảy khỏi xe đang chạy, họ vẫn sẽ mất thăng bằng.\n- Lính sẽ ghi nhận lệnh ngay cả khi đang xuống xe 4x4 và thi hành ngay khi chạm đất. Sau khi xuống xe 4x4, họ cũng không còn tự lên lại xe khi nhận lệnh di chuyển đến một điểm ở xa.\n- trong game, thao tác đặt thiết bị nổ tự tạo nay mất 4 giây thay vì 11. Nếu mọi binh sĩ được chọn đều ngồi trên xe, một người xuống xe thực hiện; nếu chưa chọn ai, một binh sĩ rảnh gần đó đi tới sau nửa giây thay vì 6\n- trong game, binh sĩ đi ra để đặt thiết bị nổ tự tạo nay tự thực hiện thao tác. Trước đây họ có thể đứng chờ tại vị trí, một người khác trong tiểu đội phải đến thực hiện\n\nCân bằng game\n- UAV cảm tử dễ bị bắn hạ hơn trong game; sát thương mỗi phát trúng tăng 35%\n- UAV cảm tử có giá 1700 điểm tiếp tế với Phe Phương Đông và 1900 điểm với Phe Nổi dậy.\n- Scud của Phe Nổi dậy có giá 2200 điểm tiếp tế.\n\nVẫn đang xử lý\n- Chúng tôi vẫn đang tìm nguyên nhân hiện tượng ánh sáng chớp nháy mà một số người chơi gặp trong khu chợ sa mạc. Hiện chưa tái hiện được lỗi. Nếu gặp phải, hãy gửi ghi chú khi góc nhìn đang hướng vào chỗ bị lỗi để chúng tôi có thể xác định nguyên nhân.\n- Chưa có động tác parkour để trèo qua những bức tường cao hơn. Lính vẫn đi vòng qua đó.\n- Tính năng kết bạn từ phòng chờ chơi mạng đã làm xong nhưng vẫn tạm tắt cho đến khi sẵn sàng trên Steam.\n",
+      "reason": "Standardize fictional unit label to UAV cảm tử (consistent meaning with base Drone cảm tử); terminology-only change.",
+      "script_refs": []
+    }
+  ],
+  "edited_files": [
+    {
+      "file": "Dich/01_Game.json",
+      "changes": 7
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "changes": 6
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "changes": 6
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "changes": 4
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "changes": 4
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "changes": 5
+    }
+  ],
+  "note": "Exact existing source keys only; no changes to Release or loader. Static QA not a runtime test."
+}

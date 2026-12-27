@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 41,
+  "proposed_count": 45,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -872,6 +872,67 @@
           "script": "res://scripts/ui/campaign_map.gdc",
           "constant": 231,
           "line": 282315
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A one-way drone you aim at a tank, a building or the ground. It flies in low and slow, and machine guns can shoot it down. It hits like heavy artillery.",
+      "base_vi": "Drone cảm tử có thể nhắm vào xe tăng, công trình hoặc mặt đất. Nó bay thấp và chậm nên súng máy có thể bắn hạ. Sức công phá tương đương pháo hạng nặng.",
+      "proposed_vi": "UAV cảm tử có thể nhắm vào xe tăng, công trình hoặc mặt đất. Nó bay thấp và chậm nên súng máy có thể bắn hạ. Sức công phá tương đương pháo hạng nặng.",
+      "reason": "Standardize the in-game unit label across base and editable content; proposed only, Release not edited.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": 591,
+          "line": 349325
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ONE-WAY DRONE",
+      "base_vi": "Drone cảm tử",
+      "proposed_vi": "UAV cảm tử",
+      "reason": "Standardize the in-game unit label across base and editable content; proposed only, Release not edited.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 125,
+          "line": 291894
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 611,
+          "line": 355989
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ONE-WAY DRONE   INTO THE GROUND",
+      "base_vi": "Drone cảm tử   Lao xuống đất",
+      "proposed_vi": "UAV cảm tử   Lao xuống đất",
+      "reason": "Standardize the in-game unit label across base and editable content; proposed only, Release not edited.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/shahed_aim.gdc",
+          "constant": 60,
+          "line": 333269
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ONE-WAY DRONE   LOCK: A TANK",
+      "base_vi": "Drone cảm tử   Đã khóa xe tăng",
+      "proposed_vi": "UAV cảm tử   Đã khóa xe tăng",
+      "reason": "Standardize the in-game unit label across base and editable content; proposed only, Release not edited.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/shahed_aim.gdc",
+          "constant": 58,
+          "line": 333261
         }
       ],
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
