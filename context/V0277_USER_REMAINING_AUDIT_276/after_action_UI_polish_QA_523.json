@@ -1,0 +1,176 @@
+{
+  "scope": "Review exact populated after-action, dossier, after-action map and report guide strings. Refine nine clear report and transport labels; retain shared HOME, DOWN and PINNED collisions; no game/runtime or release changes.",
+  "distinct_existing_keys_reviewed": 264,
+  "source_constant_refs_by_script": {
+    "dossier.gdc": 134,
+    "after_action.gdc": 99,
+    "report_guide.gdc": 35,
+    "aar_map.gdc": 30
+  },
+  "source_constant_refs_reviewed": 298,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1948,
+      "english": "THE FALLEN   ·   %d OF OURS   ·   %d OF THEIRS",
+      "old_vi": "QUÂN TỬ TRẬN   ·   %d PHE TA   ·   %d PHE ĐỊCH",
+      "new_vi": "QUÂN NHÂN TỬ TRẬN   ·   %d PHE TA   ·   %d PHE ĐỊCH",
+      "reason": "Neutral casualty count for both sides, preserve whitespace, delimiter and argument order. Chinese source counts deceased personnel.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "273",
+          "type": "String",
+          "line": 277613
+        }
+      ],
+      "chinese_reference": "阵亡   ·   我方 %d 人   ·   敌方 %d 人"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1742,
+      "english": "put away%s",
+      "old_vi": "đã cất%s",
+      "new_vi": "đã đóng%s",
+      "reason": "Report guide note closure, same wording as campaign note; preserve suffix argument.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 327767
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "THE MEN",
+      "base_vi": "Binh lính",
+      "proposed_vi": "Binh sĩ",
+      "reason": "After-action report heading, consistent with project soldier terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 277389
+        }
+      ],
+      "chinese_reference": "士兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEIR BEST",
+      "base_vi": "Lính địch xuất sắc nhất",
+      "proposed_vi": "Binh sĩ địch xuất sắc nhất",
+      "reason": "After-action top performer heading, avoid inconsistent colloquial lính.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "269",
+          "type": "String",
+          "line": 277597
+        }
+      ],
+      "chinese_reference": "敌方精锐",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%d ABOARD",
+      "base_vi": "%d lính trên xe",
+      "proposed_vi": "Chở %d người",
+      "reason": "Exact dossier transport count; Chinese 搭载 %d 人 and no assumption of soldier-only passengers.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "408",
+          "type": "String",
+          "line": 302224
+        }
+      ],
+      "chinese_reference": "搭载 %d 人",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN THE HULLS",
+      "base_vi": "Đang trong xe",
+      "proposed_vi": "Đang trên xe",
+      "reason": "Natural vehicle status in dossier; keep existing generic vehicle scope.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "459",
+          "type": "String",
+          "line": 302428
+        }
+      ],
+      "chinese_reference": "在载具中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN HULLS",
+      "base_vi": "Đang trong xe",
+      "proposed_vi": "Đang trên xe",
+      "reason": "Same dossier status, preserve consistency with IN THE HULLS.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "469",
+          "type": "String",
+          "line": 302464
+        }
+      ],
+      "chinese_reference": "载具中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "%d DOWN",
+      "base_vi": "%d quân gục",
+      "proposed_vi": "%d người gục",
+      "reason": "Dossier and hover plate status count, not necessarily dead, neutral human noun.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "466",
+          "type": "String",
+          "line": 302456
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 310839
+        }
+      ],
+      "chinese_reference": "击倒 %d",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The generals' plans",
+      "base_vi": "Kế hoạch các chỉ huy",
+      "proposed_vi": "Kế hoạch của các chỉ huy",
+      "reason": "Natural Vietnamese possessive, parallel singular heading.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 277313
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 632,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

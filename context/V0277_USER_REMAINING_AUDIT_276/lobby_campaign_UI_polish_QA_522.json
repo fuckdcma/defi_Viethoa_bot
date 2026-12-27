@@ -1,0 +1,126 @@
+{
+  "scope": "Review exact populated campaign start-page, lobby map card and lobby page keys, plus targeted loading tip against current currency reward. Refine six clear UI and source-context labels; no release or engine changes.",
+  "distinct_existing_keys_reviewed": 292,
+  "source_constant_refs_by_script": {
+    "lobby_page.gdc": 179,
+    "campaign_page.gdc": 98,
+    "lobby_map_card.gdc": 25
+  },
+  "source_constant_refs_reviewed": 302,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 23,
+      "english": "     %d searching",
+      "old_vi": "     %d đang tìm",
+      "new_vi": "     %d người đang tìm trận",
+      "reason": "Exact quick-match count, preserve leading spaces and placeholder.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 317691
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "THE AUTUMN FRONT AS IT REALLY IS",
+      "base_vi": "Mặt trận mùa thu thực tế",
+      "proposed_vi": "Mặt trận mùa thu chân thực",
+      "reason": "Map title; Chinese 真实还原 supports realistic visual style, not general real-life claim.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 285841
+        }
+      ],
+      "chinese_reference": "真实还原的秋季战线",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE SNOW FRONT AS IT REALLY IS",
+      "base_vi": "Mặt trận mùa đông thực tế",
+      "proposed_vi": "Mặt trận tuyết phủ chân thực",
+      "reason": "Map title, source snow and Chinese 雪地; preserve distinction from season.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 285857
+        }
+      ],
+      "chinese_reference": "真实还原的雪地战线",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "BOT",
+      "base_vi": "Máy",
+      "proposed_vi": "AI",
+      "reason": "Lobby seat type opposite HOST and YOU, same terminology as other bot labels; exact shared seat constant retained as key.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/rts_seat.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 233533
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "229",
+          "type": "String",
+          "line": 317963
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your army",
+      "base_vi": "Quân của bạn",
+      "proposed_vi": "Lực lượng của bạn",
+      "reason": "Lobby force builder heading, consistent with ARMY and weighted force limit terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "281",
+          "type": "String",
+          "line": 318163
+        }
+      ],
+      "chinese_reference": "你的军队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "When an enemy gives up he walks to your nearest base with his hands up, when he gets there you get supplies for him and the base he came from shows on your map for a few seconds, his own side can still save him on the way by running a man or a vehicle up to him.",
+      "base_vi": "Lính địch đầu hàng sẽ giơ tay đi tới căn cứ gần nhất của bạn. Khi tù binh đến nơi, bạn nhận được vật tư và căn cứ xuất phát của lính đó sẽ hiện trên bản đồ trong vài giây. Trên đường đi, địch vẫn có thể đưa lính hoặc xe đến gần để giải cứu tù binh.",
+      "proposed_vi": "Lính địch đầu hàng sẽ giơ tay đi tới căn cứ gần nhất của bạn. Khi tù binh đến nơi, bạn nhận được điểm tiếp tế và căn cứ xuất phát của lính đó sẽ hiện trên bản đồ trong vài giây. Trên đường đi, địch vẫn có thể đưa lính hoặc xe đến gần để giải cứu tù binh.",
+      "reason": "Direct user-provided fictional game loading-tip wording; exact game reward +%d SUPPLY · A PRISONER CLAIMED and existing first-battle caption establish currency points rather than physical supplies. Preserve other current source facts.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 316211
+        }
+      ],
+      "chinese_reference": "敌人投降后会举着双手走向你最近的基地，到达后你会因他获得补给，他原来所在的基地也会在你的地图上显示几秒钟。在路上，他那一方仍然可以派一名士兵或一辆载具冲过去把他救回。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 625,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
