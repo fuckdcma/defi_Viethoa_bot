@@ -2973,5 +2973,195 @@
     "new_fills": 0,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "ui_forms_QA_485": {
+    "scope": "20 additional exact current UI compositions / bullet aliases / cross-script weather case candidates. No source, release, or loader modifications. Runtime lookup untested.",
+    "new_supplement": 20,
+    "types": {
+      "EXACT_FULL_HUD_BLOCK": 3,
+      "EXACT_REUSED_SUFFIX": 3,
+      "EXACT_WIKI_BULLET": 8,
+      "EXACT_DYNAMIC_UI_VARIANT": 3,
+      "CROSS_SCRIPT_WEATHER_CASE_ALIAS": 3
+    },
+    "remaining_P1": 22,
+    "remaining_status": {
+      "VERSION_VARIANT_RAILHEAD_EXISTING": 7,
+      "KEEP_PROPER_NAME": 1,
+      "KEEP_OR_DEFER_EXACT_SOURCE_FORM": 12,
+      "NO_CURRENT_EXACT_SOURCE_CONFIRMATION": 2
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "patch_alias_QA_486": {
+    "scope": "625 residual patch-notes POT exact keys compared against current user-supplied version blocks and existing translated lines. Source bullet markers stripped only when exact, headings case-matched, dates exact day plus established Vietnamese month alias. Existing translations reused without adding weapon technical guidance. Supplement scratch only; four literal-percent aliases remain separately blocked by legacy loader, four proper names retain source.",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "checked": 625,
+    "candidate_count": 617,
+    "source_kind_counts": {
+      "EXACT_DATE_MONTH_LABEL": 13,
+      "EXACT_CURRENT_PATCH_BULLET": 575,
+      "EXACT_CURRENT_PATCH_HEADING_CASE": 29
+    },
+    "numeric_equivalence_records": [
+      {
+        "key": "11 DEC",
+        "source_tokens": [
+          "11"
+        ],
+        "vi_tokens": [
+          "11",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "12 DEC",
+        "source_tokens": [
+          "12"
+        ],
+        "vi_tokens": [
+          "12",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "13 DEC",
+        "source_tokens": [
+          "13"
+        ],
+        "vi_tokens": [
+          "13",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "14 DEC",
+        "source_tokens": [
+          "14"
+        ],
+        "vi_tokens": [
+          "14",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "15 DEC",
+        "source_tokens": [
+          "15"
+        ],
+        "vi_tokens": [
+          "15",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "16 DEC",
+        "source_tokens": [
+          "16"
+        ],
+        "vi_tokens": [
+          "16",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "17 DEC",
+        "source_tokens": [
+          "17"
+        ],
+        "vi_tokens": [
+          "17",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "18 DEC",
+        "source_tokens": [
+          "18"
+        ],
+        "vi_tokens": [
+          "18",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "19 DEC",
+        "source_tokens": [
+          "19"
+        ],
+        "vi_tokens": [
+          "19",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "20 DEC",
+        "source_tokens": [
+          "20"
+        ],
+        "vi_tokens": [
+          "20",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "21 DEC",
+        "source_tokens": [
+          "21"
+        ],
+        "vi_tokens": [
+          "21",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "25 DEC",
+        "source_tokens": [
+          "25"
+        ],
+        "vi_tokens": [
+          "25",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "26 DEC",
+        "source_tokens": [
+          "26"
+        ],
+        "vi_tokens": [
+          "26",
+          "12"
+        ],
+        "reason": "DEC is December, exact current patch date and existing DEC alias Thg 12; day retained."
+      },
+      {
+        "key": "A bug report now has room for 1,500 characters of your own words.",
+        "source_tokens": [
+          "1,500"
+        ],
+        "vi_tokens": [
+          "1.500"
+        ],
+        "reason": "Existing Vietnamese thousands separator localization, integer quantity unchanged."
+      }
+    ],
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "source_names": 4,
+    "legacy_MARK_blocked": 4
   }
 }

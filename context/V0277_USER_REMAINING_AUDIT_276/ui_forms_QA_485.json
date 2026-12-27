@@ -1,0 +1,1021 @@
+{
+  "scope": "20 additional exact current UI compositions / bullet aliases / cross-script weather case candidates. No source, release, or loader modifications. Runtime lookup untested.",
+  "new_supplement": 20,
+  "types": {
+    "EXACT_FULL_HUD_BLOCK": 3,
+    "EXACT_REUSED_SUFFIX": 3,
+    "EXACT_WIKI_BULLET": 8,
+    "EXACT_DYNAMIC_UI_VARIANT": 3,
+    "CROSS_SCRIPT_WEATHER_CASE_ALIAS": 3
+  },
+  "remaining_P1": 22,
+  "remaining_status": {
+    "VERSION_VARIANT_RAILHEAD_EXISTING": 7,
+    "KEEP_PROPER_NAME": 1,
+    "KEEP_OR_DEFER_EXACT_SOURCE_FORM": 12,
+    "NO_CURRENT_EXACT_SOURCE_CONFIRMATION": 2
+  },
+  "records": [
+    {
+      "key": "[b]CONTROLS[/b]\n[color=#9aa]2 fingers[/color] pan\n[color=#9aa]pinch[/color]     zoom\n[color=#9aa]⇧ drag[/color]    grab the map\n[color=#9aa]Q / E[/color]     rotate view\n[color=#9aa]WASD[/color]      pan\n[color=#9aa]TAB[/color]       debug overlay\n[color=#9aa]SPACE[/color]     pause\n[color=#9aa]R[/color]         restart round\n[color=#9aa]ESC[/color]       menu",
+      "candidate_vi": "[b]Điều khiển[/b]\n[color=#9aa]2 ngón[/color]    di chuyển góc nhìn\n[color=#9aa]chụm/mở[/color]   thu phóng\n[color=#9aa]⇧ kéo[/color]     kéo bản đồ\n[color=#9aa]Q / E[/color]     xoay góc nhìn\n[color=#9aa]WASD[/color]      di chuyển góc nhìn\n[color=#9aa]TAB[/color]       thông tin gỡ lỗi\n[color=#9aa]SPACE[/color]     tạm dừng\n[color=#9aa]R[/color]         chơi lại vòng này\n[color=#9aa]ESC[/color]       trình đơn",
+      "POT_refs": [
+        {
+          "line": 59286,
+          "refs": [
+            "scripts/ui/hud.gd:113"
+          ]
+        }
+      ],
+      "kind": "EXACT_FULL_HUD_BLOCK",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 19,
+          "text": "[b]CONTROLS[/b]\n",
+          "vi": "[b]Điều khiển[/b]\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 20,
+          "text": "[color=#9aa]2 fingers[/color] pan\n",
+          "vi": "[color=#9aa]2 ngón[/color]    di chuyển góc nhìn\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 21,
+          "text": "[color=#9aa]pinch[/color]     zoom\n",
+          "vi": "[color=#9aa]chụm/mở[/color]   thu phóng\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 22,
+          "text": "[color=#9aa]⇧ drag[/color]    grab the map\n",
+          "vi": "[color=#9aa]⇧ kéo[/color]     kéo bản đồ\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 23,
+          "text": "[color=#9aa]Q / E[/color]     rotate view\n",
+          "vi": "[color=#9aa]Q / E[/color]     xoay góc nhìn\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 24,
+          "text": "[color=#9aa]WASD[/color]      pan\n",
+          "vi": "[color=#9aa]WASD[/color]      di chuyển góc nhìn\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 25,
+          "text": "[color=#9aa]TAB[/color]       debug overlay\n",
+          "vi": "[color=#9aa]TAB[/color]       thông tin gỡ lỗi\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 26,
+          "text": "[color=#9aa]SPACE[/color]     pause\n",
+          "vi": "[color=#9aa]SPACE[/color]     tạm dừng\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 27,
+          "text": "[color=#9aa]R[/color]         restart round\n",
+          "vi": "[color=#9aa]R[/color]         chơi lại vòng này\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 28,
+          "text": "[color=#9aa]ESC[/color]       menu",
+          "vi": "[color=#9aa]ESC[/color]       trình đơn"
+        }
+      ],
+      "reason": "Exact current UI control block composition, all existing fragments translated; preserve exact keyboard tokens, tags and newlines.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "[b]CONTROLS[/b]\n[color=#9aa]drag[/color] select men   [color=#9aa]dbl[/color] whole squad\n[color=#9aa]RMB[/color] send them   [color=#9aa]BKSP[/color] hand back\n[color=#9aa]1-4[/color] pick squad   [color=#9aa]RMB[/color] order\n[color=#9aa]M[/color] move  [color=#9aa]F[/color] hold  [color=#9aa]V[/color] suppress\n[color=#9aa]Z[/color]/[color=#9aa]X[/color] flank L/R  [color=#9aa]C[/color] follow selected / assault squad\n[color=#9aa]P[/color] capture   [color=#666]stand on the point and hold it[/color]\n[color=#9aa]U[/color] fetch casualty   [color=#9aa]BKSP[/color] stand down\n[color=#9aa]R[/color] call a section   [color=#9aa]Y[/color] look at the LZ\n[color=#9aa]B[/color] build   [color=#9aa]5-8[/color] trench/wire/mine/net\n[color=#9aa]TAB[/color] debug   [color=#9aa]SPACE[/color] pause   [color=#9aa]ESC[/color] menu\n[color=#666]enemies are shown only while your men can see them[/color]",
+      "candidate_vi": "[b]Điều khiển[/b]\n[color=#9aa]kéo[/color] chọn lính   [color=#9aa]nhấp đúp[/color] chọn cả tiểu đội\n[color=#9aa]RMB[/color] điều quân   [color=#9aa]BKSP[/color] trả quyền điều khiển\n[color=#9aa]1-4[/color] chọn tiểu đội   [color=#9aa]RMB[/color] ra lệnh\n[color=#9aa]M[/color] di chuyển  [color=#9aa]F[/color] giữ vị trí  [color=#9aa]V[/color] áp chế\n[color=#9aa]Z[/color]/[color=#9aa]X[/color] đánh sườn trái/phải  [color=#9aa]C[/color] đi theo đơn vị đã chọn / xung kích theo tiểu đội\n[color=#9aa]P[/color] chiếm điểm   [color=#666]đứng tại cứ điểm và giữ vị trí[/color]\n[color=#9aa]U[/color] cứu thương binh   [color=#9aa]BKSP[/color] ngừng điều khiển\n[color=#9aa]R[/color] gọi một phân đội   [color=#9aa]Y[/color] xem bãi đáp\n[color=#9aa]B[/color] xây dựng   [color=#9aa]5-8[/color] hào/rào thép gai/mìn/lưới\n[color=#9aa]TAB[/color] gỡ lỗi   [color=#9aa]SPACE[/color] tạm dừng   [color=#9aa]ESC[/color] trình đơn\n[color=#666]chỉ hiện quân địch khi lính của bạn nhìn thấy chúng[/color]",
+      "POT_refs": [
+        {
+          "line": 59808,
+          "refs": [
+            "scripts/ui/hud.gd:696"
+          ]
+        }
+      ],
+      "kind": "EXACT_FULL_HUD_BLOCK",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 19,
+          "text": "[b]CONTROLS[/b]\n",
+          "vi": "[b]Điều khiển[/b]\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 209,
+          "text": "[color=#9aa]drag[/color] select men   [color=#9aa]dbl[/color] whole squad\n",
+          "vi": "[color=#9aa]kéo[/color] chọn lính   [color=#9aa]nhấp đúp[/color] chọn cả tiểu đội\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 210,
+          "text": "[color=#9aa]RMB[/color] send them   [color=#9aa]BKSP[/color] hand back\n",
+          "vi": "[color=#9aa]RMB[/color] điều quân   [color=#9aa]BKSP[/color] trả quyền điều khiển\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 211,
+          "text": "[color=#9aa]1-4[/color] pick squad   [color=#9aa]RMB[/color] order\n",
+          "vi": "[color=#9aa]1-4[/color] chọn tiểu đội   [color=#9aa]RMB[/color] ra lệnh\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 212,
+          "text": "[color=#9aa]M[/color] move  [color=#9aa]F[/color] hold  ",
+          "vi": "[color=#9aa]M[/color] di chuyển  [color=#9aa]F[/color] giữ vị trí  "
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 213,
+          "text": "[color=#9aa]V[/color] suppress\n",
+          "vi": "[color=#9aa]V[/color] áp chế\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 214,
+          "text": "[color=#9aa]Z[/color]/[color=#9aa]X[/color] flank L/R  ",
+          "vi": "[color=#9aa]Z[/color]/[color=#9aa]X[/color] đánh sườn trái/phải  "
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 215,
+          "text": "[color=#9aa]C[/color] follow selected / assault squad\n",
+          "vi": "[color=#9aa]C[/color] đi theo đơn vị đã chọn / xung kích theo tiểu đội\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 216,
+          "text": "[color=#9aa]P[/color] capture   [color=#666]stand on the point and hold it[/color]\n",
+          "vi": "[color=#9aa]P[/color] chiếm điểm   [color=#666]đứng tại cứ điểm và giữ vị trí[/color]\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 217,
+          "text": "[color=#9aa]U[/color] fetch casualty   [color=#9aa]BKSP[/color] stand down\n",
+          "vi": "[color=#9aa]U[/color] cứu thương binh   [color=#9aa]BKSP[/color] ngừng điều khiển\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 218,
+          "text": "[color=#9aa]R[/color] call a section   [color=#9aa]Y[/color] look at the LZ\n",
+          "vi": "[color=#9aa]R[/color] gọi một phân đội   [color=#9aa]Y[/color] xem bãi đáp\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 219,
+          "text": "[color=#9aa]B[/color] build   [color=#9aa]5-8[/color] trench/wire/mine/net\n",
+          "vi": "[color=#9aa]B[/color] xây dựng   [color=#9aa]5-8[/color] hào/rào thép gai/mìn/lưới\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 220,
+          "text": "[color=#9aa]TAB[/color] debug   [color=#9aa]SPACE[/color] pause   ",
+          "vi": "[color=#9aa]TAB[/color] gỡ lỗi   [color=#9aa]SPACE[/color] tạm dừng   "
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 221,
+          "text": "[color=#9aa]ESC[/color] menu\n",
+          "vi": "[color=#9aa]ESC[/color] trình đơn\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 222,
+          "text": "[color=#666]enemies are shown only while your men can see them[/color]",
+          "vi": "[color=#666]chỉ hiện quân địch khi lính của bạn nhìn thấy chúng[/color]"
+        }
+      ],
+      "reason": "Exact current UI control block composition, all existing fragments translated; preserve exact keyboard tokens, tags and newlines.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "[color=#9aa]right-click[/color] give the order\n[color=#9aa]M F V[/color]     move / hold / suppress\n[color=#9aa]Z X[/color]       flank L / flank R\n[color=#9aa]C[/color]         follow unit / assault squad\n[color=#9aa]U[/color]         get him (spends the squad)\n[color=#9aa]⌫[/color]         release the squad\n\n[b]BUILD[/b]\n[color=#9aa]B[/color]         toggle build mode\n[color=#9aa]5 6 7 8[/color]   trench / wire / mines / camo net\n[color=#9aa]TAB[/color]       cycle tool\n[color=#9aa]drag[/color]      stake out a run\n[color=#9aa]right-click[/color] put the tool down (or double-tap)\n[color=#9aa]right-drag[/color] call it off\n[color=#666]nearby men dig it; send some if none are[/color]\n\n[color=#9aa]2 fingers[/color] pan   [color=#9aa]pinch[/color] zoom\n[color=#9aa]Q / E[/color] rotate   [color=#9aa]TAB[/color] debug\n[color=#9aa]SPACE[/color] pause   [color=#9aa]ESC[/color] menu",
+      "candidate_vi": "[color=#9aa]chuột phải[/color] ra lệnh\n[color=#9aa]M F V[/color]     di chuyển / giữ vị trí / áp chế\n[color=#9aa]Z X[/color]       đánh sườn trái / phải\n[color=#9aa]C[/color]         đi theo đơn vị / xung kích theo tiểu đội\n[color=#9aa]U[/color]         cứu thương binh (cần cả tiểu đội)\n[color=#9aa]⌫[/color]         ngừng điều khiển tiểu đội\n\n[b]Xây dựng[/b]\n[color=#9aa]B[/color]         bật/tắt chế độ xây dựng\n[color=#9aa]5 6 7 8[/color]   hào / dây thép gai / mìn / lưới ngụy trang\n[color=#9aa]TAB[/color]       đổi công cụ\n[color=#9aa]kéo[/color]      vạch tuyến\n[color=#9aa]chuột phải[/color] bỏ công cụ (hoặc bấm hai lần)\n[color=#9aa]giữ chuột phải rồi kéo[/color] để hủy\n[color=#666]Lính gần đó sẽ đào. Nếu chưa có ai, điều lính tới.[/color]\n\n[color=#9aa]2 ngón[/color] di chuyển góc nhìn   [color=#9aa]chụm/mở[/color] thu phóng\n[color=#9aa]Q / E[/color] xoay   [color=#9aa]TAB[/color] gỡ lỗi\n[color=#9aa]SPACE[/color] tạm dừng   [color=#9aa]ESC[/color] trình đơn",
+      "POT_refs": [
+        {
+          "line": 59700,
+          "refs": [
+            "scripts/ui/hud.gd:567"
+          ]
+        }
+      ],
+      "kind": "EXACT_FULL_HUD_BLOCK",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 167,
+          "text": "[color=#9aa]right-click[/color] give the order\n",
+          "vi": "[color=#9aa]chuột phải[/color] ra lệnh\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 168,
+          "text": "[color=#9aa]M F V[/color]     move / hold / suppress\n",
+          "vi": "[color=#9aa]M F V[/color]     di chuyển / giữ vị trí / áp chế\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 169,
+          "text": "[color=#9aa]Z X[/color]       flank L / flank R\n",
+          "vi": "[color=#9aa]Z X[/color]       đánh sườn trái / phải\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 170,
+          "text": "[color=#9aa]C[/color]         follow unit / assault squad\n",
+          "vi": "[color=#9aa]C[/color]         đi theo đơn vị / xung kích theo tiểu đội\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 171,
+          "text": "[color=#9aa]U[/color]         get him (spends the squad)\n",
+          "vi": "[color=#9aa]U[/color]         cứu thương binh (cần cả tiểu đội)\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 172,
+          "text": "[color=#9aa]⌫[/color]         release the squad\n\n",
+          "vi": "[color=#9aa]⌫[/color]         ngừng điều khiển tiểu đội\n\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 173,
+          "text": "[b]BUILD[/b]\n",
+          "vi": "[b]Xây dựng[/b]\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 174,
+          "text": "[color=#9aa]B[/color]         toggle build mode\n",
+          "vi": "[color=#9aa]B[/color]         bật/tắt chế độ xây dựng\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 175,
+          "text": "[color=#9aa]5 6 7 8[/color]   trench / wire / mines / camo net\n",
+          "vi": "[color=#9aa]5 6 7 8[/color]   hào / dây thép gai / mìn / lưới ngụy trang\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 176,
+          "text": "[color=#9aa]TAB[/color]       cycle tool\n",
+          "vi": "[color=#9aa]TAB[/color]       đổi công cụ\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 177,
+          "text": "[color=#9aa]drag[/color]      stake out a run\n",
+          "vi": "[color=#9aa]kéo[/color]      vạch tuyến\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 178,
+          "text": "[color=#9aa]right-click[/color] put the tool down (or double-tap)\n",
+          "vi": "[color=#9aa]chuột phải[/color] bỏ công cụ (hoặc bấm hai lần)\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 179,
+          "text": "[color=#9aa]right-drag[/color] call it off\n",
+          "vi": "[color=#9aa]giữ chuột phải rồi kéo[/color] để hủy\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 180,
+          "text": "[color=#666]nearby men dig it; send some if none are[/color]\n\n",
+          "vi": "[color=#666]Lính gần đó sẽ đào. Nếu chưa có ai, điều lính tới.[/color]\n\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 181,
+          "text": "[color=#9aa]2 fingers[/color] pan   [color=#9aa]pinch[/color] zoom\n",
+          "vi": "[color=#9aa]2 ngón[/color] di chuyển góc nhìn   [color=#9aa]chụm/mở[/color] thu phóng\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 182,
+          "text": "[color=#9aa]Q / E[/color] rotate   [color=#9aa]TAB[/color] debug\n",
+          "vi": "[color=#9aa]Q / E[/color] xoay   [color=#9aa]TAB[/color] gỡ lỗi\n"
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": 183,
+          "text": "[color=#9aa]SPACE[/color] pause   [color=#9aa]ESC[/color] menu",
+          "vi": "[color=#9aa]SPACE[/color] tạm dừng   [color=#9aa]ESC[/color] trình đơn"
+        }
+      ],
+      "reason": "Exact current UI control block composition, all existing fragments translated; preserve exact keyboard tokens, tags and newlines.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "how loud high command is when it calls about your bases, on the radio or from the command post. Each step plays a line at the new level. Remembered.",
+      "candidate_vi": "âm lượng của bộ tư lệnh khi thông báo về các căn cứ của bạn qua vô tuyến hoặc từ sở chỉ huy. Mỗi nấc phát một câu thoại ở mức âm lượng mới. Trò chơi sẽ ghi nhớ.",
+      "POT_refs": [
+        {
+          "line": 63686,
+          "refs": [
+            "scripts/ui/menu.gd:908"
+          ]
+        }
+      ],
+      "kind": "EXACT_REUSED_SUFFIX",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 389,
+          "text": "how loud high command is when it calls about your bases, on the radio ",
+          "vi": "âm lượng của bộ tư lệnh khi thông báo về các căn cứ của bạn qua vô tuyến "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 390,
+          "text": "or from the command post. Each step plays a line at the new level. ",
+          "vi": "hoặc từ sở chỉ huy. Mỗi nấc phát một câu thoại ở mức âm lượng mới. "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 369,
+          "text": "Remembered.",
+          "vi": "Trò chơi sẽ ghi nhớ."
+        }
+      ],
+      "reason": "Exact current menu setting fragments plus separately reused Remembered suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the rivers' mirror image of the bridges and of the trees along the banks. Costs some frame time on the water; OFF draws none of it. Until set, it follows the graphics preset (on from MEDIUM up). Remembered.",
+      "candidate_vi": "hình phản chiếu trên sông của cầu và cây dọc bờ. Gây giảm nhẹ hiệu năng ở mặt nước; chọn TẮT sẽ không hiển thị. Nếu chưa chỉnh, sẽ dùng thiết lập đồ họa (bật từ TRUNG BÌNH trở lên). Trò chơi sẽ ghi nhớ.",
+      "POT_refs": [
+        {
+          "line": 63693,
+          "refs": [
+            "scripts/ui/menu.gd:912"
+          ]
+        }
+      ],
+      "kind": "EXACT_REUSED_SUFFIX",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 391,
+          "text": "the rivers' mirror image of the bridges and of the trees along the ",
+          "vi": "hình phản chiếu trên sông của cầu và cây dọc "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 392,
+          "text": "banks. Costs some frame time on the water; OFF draws none of it. ",
+          "vi": "bờ. Gây giảm nhẹ hiệu năng ở mặt nước; chọn TẮT sẽ không hiển thị. "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 393,
+          "text": "Until set, it follows the graphics preset (on from MEDIUM up). ",
+          "vi": "Nếu chưa chỉnh, sẽ dùng thiết lập đồ họa (bật từ TRUNG BÌNH trở lên). "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 369,
+          "text": "Remembered.",
+          "vi": "Trò chơi sẽ ghi nhớ."
+        }
+      ],
+      "reason": "Exact current menu setting fragments plus separately reused Remembered suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the wounds on the men -- where each round went in, soaking the cloth -- and the blood on the ground: pools, spatter, drops and the smear of a man dragged or crawling. OFF draws none of it and costs nothing. Remembered.",
+      "candidate_vi": "các vết thương trên binh sĩ -- vị trí từng phát đạn trúng, làm ướt vải -- và máu trên mặt đất: vũng máu, vết bắn tóe, giọt máu và vệt kéo lê khi một người bị kéo đi hoặc bò. Chọn TẮT để không hiển thị, không tốn hiệu năng. Trò chơi sẽ ghi nhớ.",
+      "POT_refs": [
+        {
+          "line": 63644,
+          "refs": [
+            "scripts/ui/menu.gd:888"
+          ]
+        }
+      ],
+      "kind": "EXACT_REUSED_SUFFIX",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 376,
+          "text": "the wounds on the men -- where each round went in, soaking the cloth ",
+          "vi": "các vết thương trên binh sĩ -- vị trí từng phát đạn trúng, làm ướt vải "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 377,
+          "text": "-- and the blood on the ground: pools, spatter, drops and the smear ",
+          "vi": "-- và máu trên mặt đất: vũng máu, vết bắn tóe, giọt máu và vệt kéo lê "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 378,
+          "text": "of a man dragged or crawling. OFF draws none of it and costs nothing. ",
+          "vi": "khi một người bị kéo đi hoặc bò. Chọn TẮT để không hiển thị, không tốn hiệu năng. "
+        },
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 369,
+          "text": "Remembered.",
+          "vi": "Trò chơi sẽ ghi nhớ."
+        }
+      ],
+      "reason": "Exact current menu setting fragments plus separately reused Remembered suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "INFANTRY is a skirmish in one city with no aircraft and no heavy artillery",
+      "candidate_vi": "BỘ BINH là trận giao tranh trong một thành phố không có máy bay hay pháo hạng nặng",
+      "POT_refs": [
+        {
+          "line": 66170,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:8"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 1,
+          "line_in_block": 8,
+          "source_line": "- INFANTRY is a skirmish in one city with no aircraft and no heavy artillery",
+          "translated_line": "- BỘ BINH là trận giao tranh trong một thành phố không có máy bay hay pháo hạng nặng",
+          "candidate": "BỘ BINH là trận giao tranh trong một thành phố không có máy bay hay pháo hạng nặng"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "INFANTRY is a skirmish in one large city with no aircraft, no heavy artillery and no nuke",
+      "candidate_vi": "BỘ BINH là chế độ Giao tranh trong một thành phố lớn, không có máy bay, pháo hạng nặng và vũ khí hạt nhân",
+      "POT_refs": [
+        {
+          "line": 66236,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:9"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 3,
+          "line_in_block": 2,
+          "source_line": "- INFANTRY is a skirmish in one large city with no aircraft, no heavy artillery and no nuke",
+          "translated_line": "- BỘ BINH là chế độ Giao tranh trong một thành phố lớn, không có máy bay, pháo hạng nặng và vũ khí hạt nhân",
+          "candidate": "BỘ BINH là chế độ Giao tranh trong một thành phố lớn, không có máy bay, pháo hạng nặng và vũ khí hạt nhân"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "in a skirmish and in the INFANTRY mode armour costs twice its table price. the prices on these pages are the skirmish prices",
+      "candidate_vi": "trong Giao tranh và chế độ BỘ BINH, thiết giáp có giá gấp đôi giá trong bảng. Giá trên các trang này là giá Giao tranh",
+      "POT_refs": [
+        {
+          "line": 66026,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:11"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 7,
+          "line_in_block": 3,
+          "source_line": "- in a skirmish and in the INFANTRY mode armour costs twice its table price. the prices on these pages are the skirmish prices",
+          "translated_line": "- trong Giao tranh và chế độ BỘ BINH, thiết giáp có giá gấp đôi giá trong bảng. Giá trên các trang này là giá Giao tranh",
+          "candidate": "trong Giao tranh và chế độ BỘ BINH, thiết giáp có giá gấp đôi giá trong bảng. Giá trên các trang này là giá Giao tranh"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "it is always CONQUEST, and only soldiers on foot take a flag",
+      "candidate_vi": "luôn chơi theo chế độ CHIẾM CỨ ĐIỂM; chỉ binh sĩ đi bộ mới có thể chiếm cờ",
+      "POT_refs": [
+        {
+          "line": 66282,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:9"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 3,
+          "line_in_block": 3,
+          "source_line": "- it is always CONQUEST, and only soldiers on foot take a flag",
+          "translated_line": "- luôn chơi theo chế độ CHIẾM CỨ ĐIỂM; chỉ binh sĩ đi bộ mới có thể chiếm cờ",
+          "candidate": "luôn chơi theo chế độ CHIẾM CỨ ĐIỂM; chỉ binh sĩ đi bộ mới có thể chiếm cờ"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "tanks, carriers, MRAPs, technicals and jeeps are twice the price",
+      "candidate_vi": "xe tăng, xe bọc thép chở quân, MRAP, xe bán tải vũ trang và jeep có giá gấp đôi",
+      "POT_refs": [
+        {
+          "line": 66292,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:9"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 3,
+          "line_in_block": 4,
+          "source_line": "- tanks, carriers, MRAPs, technicals and jeeps are twice the price",
+          "translated_line": "- xe tăng, xe bọc thép chở quân, MRAP, xe bán tải vũ trang và jeep có giá gấp đôi",
+          "candidate": "xe tăng, xe bọc thép chở quân, MRAP, xe bán tải vũ trang và jeep có giá gấp đôi"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the INFANTRY mode has no MANPADS team",
+      "candidate_vi": "chế độ BỘ BINH không có tổ tên lửa phòng không vác vai",
+      "POT_refs": [
+        {
+          "line": 65956,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:10"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 5,
+          "line_in_block": 19,
+          "source_line": "- the INFANTRY mode has no MANPADS team",
+          "translated_line": "- chế độ BỘ BINH không có tổ tên lửa phòng không vác vai",
+          "candidate": "chế độ BỘ BINH không có tổ tên lửa phòng không vác vai"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the INFANTRY mode has no artillery, rockets, helicopters or air strikes. it still has the one-way drone",
+      "candidate_vi": "chế độ BỘ BINH không có pháo binh, rốc-két, trực thăng hay không kích. Vẫn có UAV cảm tử",
+      "POT_refs": [
+        {
+          "line": 66087,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:12"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 9,
+          "line_in_block": 10,
+          "source_line": "- the INFANTRY mode has no artillery, rockets, helicopters or air strikes. it still has the one-way drone",
+          "translated_line": "- chế độ BỘ BINH không có pháo binh, rốc-két, trực thăng hay không kích. Vẫn có UAV cảm tử",
+          "candidate": "chế độ BỘ BINH không có pháo binh, rốc-két, trực thăng hay không kích. Vẫn có UAV cảm tử"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the INFANTRY mode has the one-way drone. FRONTLINES has no one-way drone",
+      "candidate_vi": "chế độ BỘ BINH có UAV cảm tử. CHIẾN TUYẾN không có UAV cảm tử",
+      "POT_refs": [
+        {
+          "line": 66146,
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:13"
+          ]
+        }
+      ],
+      "kind": "EXACT_WIKI_BULLET",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_before.gdc",
+          "constant": 11,
+          "line_in_block": 6,
+          "source_line": "- the INFANTRY mode has the one-way drone. FRONTLINES has no one-way drone",
+          "translated_line": "- chế độ BỘ BINH có UAV cảm tử. CHIẾN TUYẾN không có UAV cảm tử",
+          "candidate": "chế độ BỘ BINH có UAV cảm tử. CHIẾN TUYẾN không có UAV cảm tử"
+        }
+      ],
+      "reason": "Exact whole translated wiki block and matching bullet ordinal; remove matching bullet marker only.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%s get %s.",
+      "candidate_vi": "%s nhận %s.",
+      "POT_refs": [
+        {
+          "line": 37373,
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1117"
+          ]
+        }
+      ],
+      "kind": "EXACT_DYNAMIC_UI_VARIANT",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": 210,
+          "text": "%s %s %s."
+        },
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": 211,
+          "text": "get"
+        }
+      ],
+      "reason": "Exact POT dynamic sentence, source format and English verb branch in same script. Do not change bare get/gets in timed tutorial or debug contexts.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%s gets %s.",
+      "candidate_vi": "%s nhận %s.",
+      "POT_refs": [
+        {
+          "line": 37378,
+          "refs": [
+            "scripts/ui/hotkeys_page.gd:1117"
+          ]
+        }
+      ],
+      "kind": "EXACT_DYNAMIC_UI_VARIANT",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": 210,
+          "text": "%s %s %s."
+        },
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": 212,
+          "text": "gets"
+        }
+      ],
+      "reason": "Exact POT dynamic sentence, source format and English verb branch in same script. Do not change bare get/gets in timed tutorial or debug contexts.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "to everybody",
+      "candidate_vi": "gửi cho mọi người",
+      "POT_refs": [
+        {
+          "line": 56501,
+          "refs": [
+            "scripts/ui/chat_box.gd:767"
+          ]
+        }
+      ],
+      "kind": "EXACT_DYNAMIC_UI_VARIANT",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/chat_box.gdc",
+          "constant": 157,
+          "text": "to %s"
+        },
+        {
+          "script": "res://scripts/ui/chat_box.gdc",
+          "constant": 160,
+          "text": "everybody"
+        }
+      ],
+      "reason": "Exact POT chat destination and source template with existing everybody argument; matches chat context.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "OVERCAST",
+      "candidate_vi": "Trời âm u",
+      "POT_refs": [
+        {
+          "line": 50344,
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "kind": "CROSS_SCRIPT_WEATHER_CASE_ALIAS",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": 180,
+          "text": "overcast",
+          "vi": "trời âm u"
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": 22,
+          "text": "weather"
+        }
+      ],
+      "reason": "Exact POT weather display label, current game weather data value and top bar weather field; cross-script case alias, runtime lookup not demonstrated.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "BLIZZARD",
+      "candidate_vi": "Bão tuyết",
+      "POT_refs": [
+        {
+          "line": 50329,
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "kind": "CROSS_SCRIPT_WEATHER_CASE_ALIAS",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": 182,
+          "text": "blizzard",
+          "vi": "bão tuyết"
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": 22,
+          "text": "weather"
+        }
+      ],
+      "reason": "Exact POT weather display label, current game weather data value and top bar weather field; cross-script case alias, runtime lookup not demonstrated.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "FOG",
+      "candidate_vi": "Sương mù",
+      "POT_refs": [
+        {
+          "line": 50339,
+          "refs": [
+            "scripts/ui/campaign_top_bar.gd:244"
+          ]
+        }
+      ],
+      "kind": "CROSS_SCRIPT_WEATHER_CASE_ALIAS",
+      "source_evidence": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": 183,
+          "text": "fog",
+          "vi": "sương mù"
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": 22,
+          "text": "weather"
+        }
+      ],
+      "reason": "Exact POT weather display label, current game weather data value and top bar weather field; cross-script case alias, runtime lookup not demonstrated.",
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "remaining_records": [
+    {
+      "key": "DRIVE EVERYONE OUT OF THEIR HQ",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "133",
+          "key": "DRIVE EVERYONE OUT OF THEIR RAILHEAD",
+          "similarity": 0.8788,
+          "token_overlap": 0.7143,
+          "scratch_vi": "ĐẨY TOÀN BỘ ĐỊCH KHỎI GA TIẾP VẬN",
+          "canonical_vi": "ĐẨY TOÀN BỘ ĐỊCH KHỎI GA TIẾP VẬN"
+        }
+      ]
+    },
+    {
+      "key": "GODOT ENGINE",
+      "status": "KEEP_PROPER_NAME",
+      "reason": "Exact case variant of Godot Engine in credits source. Preserve proper product name, not untranslated natural phrase.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "HOLD THEIR HQ WITH %d SOLDIERS ON FOOT",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "134",
+          "key": "HOLD THEIR RAILHEAD WITH %d SOLDIERS ON FOOT",
+          "similarity": 0.9024,
+          "token_overlap": 0.7778,
+          "scratch_vi": "GIỮ GA TIẾP VẬN ĐỊCH VỚI %d BINH SĨ ĐI BỘ",
+          "canonical_vi": "GIỮ GA TIẾP VẬN ĐỊCH VỚI %d BINH SĨ ĐI BỘ"
+        }
+      ]
+    },
+    {
+      "key": "JDAM_A10",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact internal entity/designation identifier, retain literal spelling; no weapon implementation analysis.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "NAPALM_A10",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact internal entity/designation identifier, retain literal spelling; no weapon implementation analysis.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "NO TRAIN UNTIL THE HQ IS OURS",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "170",
+          "key": "NO TRAIN UNTIL THE RAILHEAD IS OURS",
+          "similarity": 0.875,
+          "token_overlap": 0.75,
+          "scratch_vi": "Chưa kiểm soát ga tiếp vận thì chưa có tàu",
+          "canonical_vi": "Phải chiếm đầu mối đường sắt mới có tàu"
+        }
+      ]
+    },
+    {
+      "key": "SU35_A10",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact internal entity/designation identifier, retain literal spelling; no weapon implementation analysis.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "THE ",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "English article fragment shared between generated labels and names; cannot independently omit because loader treats empty as untranslated. Canonical unresolved remains.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "THEIR HQ CANNOT FALL IN THE FIRST %d MINUTES",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "131",
+          "key": "THEIR RAILHEAD CANNOT FALL IN THE FIRST %d MINUTES",
+          "similarity": 0.9149,
+          "token_overlap": 0.8,
+          "scratch_vi": "GA TIẾP VẬN ĐỊCH KHÔNG THỂ THẤT THỦ TRONG %d PHÚT ĐẦU",
+          "canonical_vi": "GA TIẾP VẬN ĐỊCH KHÔNG THỂ THẤT THỦ TRONG %d PHÚT ĐẦU"
+        }
+      ]
+    },
+    {
+      "key": "THEIR HQ FALLS ONCE EVERYONE IS OUT OF IT",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "135",
+          "key": "THEIR RAILHEAD FALLS ONCE EVERYONE IS OUT OF IT",
+          "similarity": 0.9091,
+          "token_overlap": 0.8,
+          "scratch_vi": "GA TIẾP VẬN ĐỊCH THẤT THỦ KHI KHÔNG CÒN AI BÊN TRONG",
+          "canonical_vi": "GA TIẾP VẬN ĐỊCH THẤT THỦ KHI KHÔNG CÒN AI BÊN TRONG"
+        }
+      ]
+    },
+    {
+      "key": "THEIR HQ FALLS WITH %d SOLDIERS IN IT",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/front_line_bar.gdc",
+          "constant": "136",
+          "key": "THEIR RAILHEAD FALLS WITH %d SOLDIERS IN IT",
+          "similarity": 0.9,
+          "token_overlap": 0.7778,
+          "scratch_vi": "GA TIẾP VẬN ĐỊCH THẤT THỦ KHI CÓ %d BINH SĨ BÊN TRONG",
+          "canonical_vi": "GA TIẾP VẬN ĐỊCH THẤT THỦ KHI CÓ %d BINH SĨ BÊN TRONG"
+        }
+      ]
+    },
+    {
+      "key": "TO THE HQ IN %s",
+      "status": "VERSION_VARIANT_RAILHEAD_EXISTING",
+      "reason": "Current exact same-script key uses RAILHEAD and has Vietnamese translation. External POT HQ version is not current source; do not substitute different gameplay entity.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "32",
+          "key": "TO THE RAILHEAD IN %s",
+          "similarity": 0.7778,
+          "token_overlap": 0.6667,
+          "scratch_vi": "ĐẾN GA TIẾP VẬN SAU %s",
+          "canonical_vi": "ĐẾN GA TIẾP VẬN SAU %s"
+        }
+      ]
+    },
+    {
+      "key": "TRACKED SHIELD",
+      "status": "NO_CURRENT_EXACT_SOURCE_CONFIRMATION",
+      "reason": "External POT only; current sidebar contains no exact tracked shield label. Preserve reference, not a proven game display key.",
+      "same_script_top_matches": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "154",
+          "key": "towns_held",
+          "similarity": 0.5,
+          "token_overlap": 0.0,
+          "scratch_vi": null,
+          "canonical_vi": null
+        }
+      ]
+    },
+    {
+      "key": "TRACKED SHIELD · RIFLES",
+      "status": "NO_CURRENT_EXACT_SOURCE_CONFIRMATION",
+      "reason": "External POT only; current sidebar contains no exact tracked shield label. Preserve reference, not a proven game display key.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "depots.fuel.fuel_hour",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact dotted property path, preserve code literal.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "economy.train_every",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact dotted property path, preserve code literal.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "menu_smoke_back.ogv",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact video asset filename; preserve source.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "menu_smoke_front.ogv",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact video asset filename; preserve source.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "recovery.repair_s",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact dotted property path, preserve code literal.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "steam://open/settings/gamerecording",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact URI, not UI prose.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "towns.capture_s",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact dotted property path, preserve code literal.",
+      "same_script_top_matches": []
+    },
+    {
+      "key": "towns.city_k",
+      "status": "KEEP_OR_DEFER_EXACT_SOURCE_FORM",
+      "reason": "Exact dotted property path, preserve code literal.",
+      "same_script_top_matches": []
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
