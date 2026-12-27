@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 530,
+  "proposed_count": 529,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -3320,22 +3320,6 @@
         }
       ],
       "official_zh": "每名士兵消耗 1 点人力，每辆载具按乘员人数消耗。人力会自动回补，你占领的据点越多，回补得越快。",
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
-    },
-    {
-      "english": "GARRISON",
-      "base_vi": "Trấn giữ",
-      "proposed_vi": "ĐÓNG QUÂN",
-      "reason": "fortify_menu #21–22 named option distinguished from FORTIFY; existing project HUD term.",
-      "script_refs": [
-        {
-          "script": "res://scripts/ui/fortify_menu.gdc",
-          "constant": "21",
-          "type": "String",
-          "line": 305855
-        }
-      ],
-      "official_zh": "驻守",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     },
     {
@@ -11681,9 +11665,9 @@
     }
   ],
   "latest_batch": {
-    "seq": 426,
+    "seq": 433,
+    "removed_stale_superseded_overlap": 1,
     "new": 0,
-    "revised_existing": 8,
     "V02_frozen": true
   }
 }

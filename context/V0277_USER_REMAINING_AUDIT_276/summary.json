@@ -227,7 +227,7 @@
   "old_hotfix_MARK_mismatches_merged": 0,
   "runtime": "NOT_TESTED_NEW_MERGE",
   "scope": "Source references establish constant occurrences, not runtime display sinks. Pending entries are not treated as unnecessary. Release and packaged vi.json preserved.",
-  "base_review_proposals": 530,
+  "base_review_proposals": 529,
   "context_collision_reviews": 30,
   "official_remaining_status_counts": {
     "KEEP_FORMAT_UNIT_HOTKEY": 20,
@@ -1769,10 +1769,103 @@
     "canonical_revision_operations": 55,
     "new_base_proposals": 38,
     "revised_base_proposals": 8,
-    "active_base_proposals": 530,
+    "active_base_proposals": 529,
     "context_collision_records": 30,
     "dynamic_plural_suffix_risks": 11,
     "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "stale_superseded_proposals_removed": 1
+  },
+  "overlay_regression_QA_433": {
+    "build": "27690032",
+    "scope": "Independent canonical-to-scratch readback, not game runtime. One stale active proposal also marked superseded was found and withdrawn. Restore the exact frozen V02 command label that prior screenshot-led wiki QA approved.",
+    "restored": {
+      "english": "GARRISON",
+      "V02": "Trấn giữ",
+      "prior_scratch": "ĐÓNG QUÂN",
+      "restored_scratch": "Trấn giữ",
+      "reason": "Prior proposal was superseded by screenshot-led wiki QA 295 and tutorial QA 296, which deliberately match the current actual command label Trấn giữ. Do not change that label to ĐÓNG QUÂN in isolation."
+    },
+    "active_proposals": 529,
+    "superseded_active_overlap_count": 0,
+    "canonical_entries": 24772,
+    "exact_matches": 24676,
+    "definition_marker_stripped_matches": 96,
+    "other_scratch_entries": 915,
+    "other_scratch_key_set_unchanged": true,
+    "scratch_entries": 25687,
+    "new_scratch_sha256": "035c31e64c945fe96e2724355d58c1d4b3bd19e28fc9cf7b01373b56d7481e3f",
+    "V02_frozen": true,
+    "runtime": "NOT_TESTED"
+  },
+  "scratch_overlay_QA_434": {
+    "report": "scratch_overlay_QA_434.json",
+    "entries": 25687,
+    "actual_messages_accepted": 25687,
+    "loader_errors": 0,
+    "base_overlay_candidates": 529,
+    "short_labels_measured": 486,
+    "relative_width_warnings": 106,
+    "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "scratch_overlay_retest_435": {
+    "entries": 25687,
+    "actual_Godot_messages_accepted": 25687,
+    "loader_errors": 0,
+    "source_sha256": "035c31e64c945fe96e2724355d58c1d4b3bd19e28fc9cf7b01373b56d7481e3f",
+    "short_labels_measured": 486,
+    "relative_width_warnings": 106,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_435": {
+    "file": "static_QA_435.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
+  },
+  "pending_priority_QA_436": {
+    "report": "pending_priority_QA_436.json",
+    "queue_priority_counts": {
+      "P1_OTHER_KEYS_WITH_UI_REFERENCE": 107,
+      "P1_REMAINING_UI_TARGET_KEYS": 12,
+      "P2_POSSIBLE_RENDERED_FRAGMENT_OR_REPORT": 2,
+      "P2_TIMED_TUTORIAL_RENDER": 22,
+      "P3_OTHER_EXACT_SOURCE_CONTEXT": 296,
+      "P3_SHARED_KEY_CONTEXT": 21,
+      "P3_TAGGED_LOG_VERIFY_SINK": 218
+    },
+    "official_coverage": {
+      "total": 6853,
+      "populated": 6815,
+      "source_different": 6800,
+      "source_form_populated": 15,
+      "source_form_blank": 33,
+      "old_loader_blocked": 5
+    },
+    "canonical_counts_unchanged": true,
+    "V02_frozen": true
+  },
+  "numeric_ledger_QA_437": {
+    "checked_keys": 24772,
+    "base_proposals": 529,
+    "mismatch_candidates": 156,
+    "status_counts": {
+      "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE": 57,
+      "NUMERIC_PUNCTUATION_EQUIVALENCE": 45,
+      "VERIFIED_RANK_DESIGNATION": 6,
+      "VERIFIED_MONTH_LABEL": 24,
+      "VERIFIED_EXACT_ORDINAL_ALIAS": 23,
+      "PENDING_NUMERIC_SEMANTIC_REVIEW": 1
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "report": "numeric_ledger_QA_437.json"
   }
 }
