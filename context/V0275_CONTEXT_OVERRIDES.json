@@ -1508,19 +1508,31 @@
         {
           "ctx": "script",
           "refs": [
-            "scripts/ui/campaign_arrivals.gd:430,582,620,664,713,715,836; scripts/ui/match_wait_card.gd:107"
+            "scripts/ui/campaign_arrivals.gd:430",
+            "scripts/ui/campaign_arrivals.gd:582",
+            "scripts/ui/campaign_arrivals.gd:620",
+            "scripts/ui/campaign_arrivals.gd:664",
+            "scripts/ui/campaign_arrivals.gd:713",
+            "scripts/ui/campaign_arrivals.gd:715",
+            "scripts/ui/campaign_arrivals.gd:836"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/match_wait_card.gd:107"
           ]
         }
       ],
       "overrides": [
         {
-          "context": "candidate:ui:scripts/ui/match_wait_card.gd",
+          "context": "ui",
           "vi": "ĐÃ VÀO",
-          "matched_pot_context": false,
+          "matched_pot_context": true,
           "status": "draft_contextual"
         }
       ],
-      "notes": "IN danh sách quân đã tới, trạng thái chờ phòng đã vào; IN có khoảng trắng cuối là thời gian SAU."
+      "notes": "POT exact tách script campaign_arrivals (ĐÃ TỚI) và ui match_wait_card.gd:107 (ĐÃ VÀO); context ui chỉ một file. IN có khoảng trắng cuối là thời gian SAU. Không giả định loader."
     },
     {
       "english": "JUMP",
@@ -1629,7 +1641,10 @@
         {
           "ctx": "script",
           "refs": [
-            "scripts/ui/sandbox_squads.gd:197,200,201 scripts/ui/tent_care_list.gd:125"
+            "scripts/ui/sandbox_squads.gd:197",
+            "scripts/ui/sandbox_squads.gd:200",
+            "scripts/ui/sandbox_squads.gd:201",
+            "scripts/ui/tent_care_list.gd:125"
           ]
         }
       ],
@@ -1822,10 +1837,18 @@
           "ctx": "script",
           "refs": [
             "scripts/ui/campaign_supply_card.gd:651",
-            "scripts/ui/sandbox_mind.gd:1433,80,94,95,96",
+            "scripts/ui/sandbox_mind.gd:1433",
+            "scripts/ui/sandbox_mind.gd:80",
+            "scripts/ui/sandbox_mind.gd:94",
+            "scripts/ui/sandbox_mind.gd:95",
+            "scripts/ui/sandbox_mind.gd:96",
             "scripts/ui/sandbox_squads.gd:158",
             "scripts/ui/sandbox_view.gd:38",
-            "scripts/ui/ui_guide_sandbox.gd:123,125,127,161,49"
+            "scripts/ui/ui_guide_sandbox.gd:123",
+            "scripts/ui/ui_guide_sandbox.gd:125",
+            "scripts/ui/ui_guide_sandbox.gd:127",
+            "scripts/ui/ui_guide_sandbox.gd:161",
+            "scripts/ui/ui_guide_sandbox.gd:49"
           ]
         }
       ],
@@ -2550,5 +2573,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "a600b7ba336d3e24c7774e1bd1e466bc5365603e"
+  "checked_main": "f2e5475e15145fca85ab3c20afe57eb4d9924d08"
 }

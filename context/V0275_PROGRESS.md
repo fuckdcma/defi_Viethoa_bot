@@ -425,3 +425,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 206 — sửa nghĩa theo ngữ cảnh giao diện
 - 15 chỉnh sửa: VÀNG CHUẨN, GOT IT = ĐÃ HIỂU ở nút xác nhận; các General trong bot/lab = CHỈ HUY AI. Thêm 2 khóa context riêng: ON IT tại gun_panel = ĐÃ VÀO VỊ TRÍ, GENERALS trong wiki = CÁC CHỈ HUY AI; giữ flat cũ.
+
+### Lô 207 — kiểm exact toàn bộ POT tham chiếu độc lập
+- Đọc blob POT pin 1ec942b11cc5ca266bf0b7581ef67dd8ebf8a2e2; 12.772 bản ghi theo context, 12.436 khóa duy nhất. Đối chiếu union catalog/giữ nguyên/chờ: 0 thiếu, 0 thừa, 0 chồng nhóm. 316 khóa đa context. Phát hiện IN trước đó gộp nhầm ref UI vào script; tách đúng POT `ui` match_wait_card và đổi thành context exact. WHOLE/HELD mở đầy đủ các reference đã rút gọn; cache vẫn source-only. Không phải trích xuất .277 hoặc thử bộ nạp.

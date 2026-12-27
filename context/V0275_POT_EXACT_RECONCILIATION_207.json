@@ -1,0 +1,162 @@
+{
+  "pot_blob_sha1": "1ec942b11cc5ca266bf0b7581ef67dd8ebf8a2e2",
+  "source_commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+  "pot_entries": 12772,
+  "pot_exact_unique": 12436,
+  "manifest_unique": 12436,
+  "missing_exact": 0,
+  "extra_exact": 0,
+  "partition_overlap": 0,
+  "context_status_counts": {
+    "catalog": 12351,
+    "preserve": 393,
+    "pending": 28
+  },
+  "source_exact_pot_rows": 10454,
+  "source_exact_pot_populated_rows": 10095,
+  "source_exact_pot_blank_rows": 359,
+  "multi_context_keys": 316,
+  "overrides_matched_pot_context": 64,
+  "overrides_context_candidates_only": 47,
+  "override_context_errors": [],
+  "reference_warning_count": 5,
+  "reference_warnings": [
+    {
+      "key": "IN",
+      "ctx": "script",
+      "not_in_exact_ref": [
+        "scripts/ui/campaign_arrivals.gd:430,582,620,664,713,715,836;",
+        "scripts/ui/match_wait_card.gd:107"
+      ],
+      "missing_ctx": false
+    },
+    {
+      "key": "WHOLE",
+      "ctx": "script",
+      "not_in_exact_ref": [
+        "scripts/ui/sandbox_squads.gd:197,200,201"
+      ],
+      "missing_ctx": false
+    },
+    {
+      "key": "HELD",
+      "ctx": "script",
+      "not_in_exact_ref": [
+        "scripts/ui/sandbox_mind.gd:1433,80,94,95,96",
+        "scripts/ui/ui_guide_sandbox.gd:123,125,127,161,49"
+      ],
+      "missing_ctx": false
+    },
+    {
+      "key": "cache",
+      "ctx": "candidate:royale loot and SQUADS logs",
+      "not_in_exact_ref": [
+        "Translated/04_Extra.json:8240,8244,8246",
+        "Translated/05_Review.json:3038–3039,3043"
+      ],
+      "missing_ctx": true
+    },
+    {
+      "key": "cache",
+      "ctx": "candidate:graphics or process cache",
+      "not_in_exact_ref": [
+        "Translated/04_Extra.json:806–807,9838",
+        "Translated/05_Review.json:1085–1086"
+      ],
+      "missing_ctx": true
+    }
+  ],
+  "actual_runtime": "NOT_TESTED",
+  "checked_head": "f2e5475e15145fca85ab3c20afe57eb4d9924d08",
+  "method": "Independent Python parse exact pinned POT blob SHA (no external translation used); compare every msgid to catalog/preserve/pending union. Context reference check exposed one incorrectly grouped IN context, and two compressed reference strings; fixed in batch207. Two cache entries are intentionally source-only context candidates, not POT references. Final recheck after commit.",
+  "reference_fixes": [
+    {
+      "key": "IN",
+      "before": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_arrivals.gd:430,582,620,664,713,715,836; scripts/ui/match_wait_card.gd:107"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_arrivals.gd:430",
+            "scripts/ui/campaign_arrivals.gd:582",
+            "scripts/ui/campaign_arrivals.gd:620",
+            "scripts/ui/campaign_arrivals.gd:664",
+            "scripts/ui/campaign_arrivals.gd:713",
+            "scripts/ui/campaign_arrivals.gd:715",
+            "scripts/ui/campaign_arrivals.gd:836"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/match_wait_card.gd:107"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WHOLE",
+      "before": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_squads.gd:197,200,201 scripts/ui/tent_care_list.gd:125"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_squads.gd:197",
+            "scripts/ui/sandbox_squads.gd:200",
+            "scripts/ui/sandbox_squads.gd:201",
+            "scripts/ui/tent_care_list.gd:125"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HELD",
+      "before": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_supply_card.gd:651",
+            "scripts/ui/sandbox_mind.gd:1433,80,94,95,96",
+            "scripts/ui/sandbox_squads.gd:158",
+            "scripts/ui/sandbox_view.gd:38",
+            "scripts/ui/ui_guide_sandbox.gd:123,125,127,161,49"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_supply_card.gd:651",
+            "scripts/ui/sandbox_mind.gd:1433",
+            "scripts/ui/sandbox_mind.gd:80",
+            "scripts/ui/sandbox_mind.gd:94",
+            "scripts/ui/sandbox_mind.gd:95",
+            "scripts/ui/sandbox_mind.gd:96",
+            "scripts/ui/sandbox_squads.gd:158",
+            "scripts/ui/sandbox_view.gd:38",
+            "scripts/ui/ui_guide_sandbox.gd:123",
+            "scripts/ui/ui_guide_sandbox.gd:125",
+            "scripts/ui/ui_guide_sandbox.gd:127",
+            "scripts/ui/ui_guide_sandbox.gd:161",
+            "scripts/ui/ui_guide_sandbox.gd:49"
+          ]
+        }
+      ]
+    }
+  ]
+}
