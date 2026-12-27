@@ -1,0 +1,148 @@
+{
+  "batch": 215,
+  "base": "c9247b97cb92c2c793fa8bc441e5f1052584c981",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 15,
+  "notes": "QA 15 nhãn/mô tả theo màn hình lobby, map generator, loadout và menu. Kiểm exact POT và các chuỗi nguồn liên quan; chưa runtime.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 4
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 5
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 62,
+      "key": " %d bots.",
+      "before": " %d người chơi máy.",
+      "after": " %d AI.",
+      "reason": "POT lobby context in string join, count, consistent with BOT = AI."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 89,
+      "key": " One bot.",
+      "before": " Một người chơi máy.",
+      "after": " Một AI.",
+      "reason": "POT lobby context in string join, count, consistent with BOT = AI."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 129,
+      "key": "%d BOTS",
+      "before": "%d NGƯỜI CHƠI MÁY",
+      "after": "%d AI",
+      "reason": "POT seats_page: player slot count; consistent with BOT = AI."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1117,
+      "key": "Bots on this side",
+      "before": "Người chơi máy ở phe này",
+      "after": "Số AI của phe này",
+      "reason": "POT lobby_page:1277 cùng số lượng người chơi máy; dùng AI nhất quán với BOT."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4224,
+      "key": "REQUISITION",
+      "before": "TRƯNG DỤNG",
+      "after": "CẤP TRANG BỊ",
+      "reason": "POT loadout_menu:321, :474, :478, :499; màn hình cấp trang bị theo điểm, mua/bán đơn vị trong game, không trưng dụng tài sản."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4356,
+      "key": "Runs on",
+      "before": "Tiếp tục chạy tại",
+      "after": "Chạy trên",
+      "reason": "POT lobby_page:1434; nguồn .275 Game 103 và UI 3168–3169 xác định máy chạy trận, không phải tiếp tục sau khi dừng."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5550,
+      "key": "Then your side, the fog and the rules, as on any map.",
+      "before": "Sau đó chọn phe của bạn, sương mù chiến tranh và quy tắc như trên mọi bản đồ.",
+      "after": "Sau đó chọn phe, thiết lập sương mù chiến tranh và luật chơi như với mọi bản đồ khác.",
+      "reason": "POT map_gen_page:169; lựa chọn cài đặt, không chọn hiện tượng sương mù."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 919,
+      "key": "an isometric game. 60 costs nothing visually. 30 halves it again. ",
+      "before": "trò chơi góc nhìn đẳng trục. Mức 60 không làm thay đổi hình ảnh đáng kể. Mức 30 tiếp tục giảm một nửa. ",
+      "after": "trò chơi góc nhìn đẳng cự. Mức 60 không làm thay đổi hình ảnh đáng kể. Mức 30 tiếp tục giảm một nửa. ",
+      "reason": "Đồng nhất thuật ngữ góc nhìn đẳng cự."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1811,
+      "key": "isometric tactical AI sandbox",
+      "before": "chế độ tự do mô phỏng AI chiến thuật góc nhìn đẳng trục",
+      "after": "chế độ tự do mô phỏng AI chiến thuật góc nhìn đẳng cự",
+      "reason": "Đồng nhất thuật ngữ góc nhìn đẳng cự với 01 Game 2813/2814 và 02 UI 1810."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2547,
+      "key": "Requisition",
+      "before": "Trưng dụng",
+      "after": "Điểm trang bị",
+      "reason": "POT menu.gd:34; :523 %d credits (about %d men), tên cài đặt điểm dùng cho màn hình cấp trang bị."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2654,
+      "key": "SEARCH WORLDWIDE",
+      "before": "TÌM TRÊN TOÀN THẾ GIỚI",
+      "after": "TÌM TRẬN TOÀN CẦU",
+      "reason": "POT lobby_page và lựa chọn 1V1, 2V2, REJOIN; nút tìm trận mạng."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2809,
+      "key": "Spectator",
+      "before": "Người xem",
+      "after": "Quan sát viên",
+      "reason": "POT menu.gd cài đặt chế độ xem trận, thuật ngữ UI sát vai trò."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3635,
+      "key": "You against the general, on this map.",
+      "before": "Bạn đối đầu vị tướng trên bản đồ này.",
+      "after": "Bạn đối đầu chỉ huy AI trên bản đồ này.",
+      "reason": "POT map_gen_page:169; skirmish map selection với AI commander, đồng nhất glossary."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2981,
+      "key": "[reqtest] no requisition screen -- it is built with the ",
+      "before": "[reqtest] không có màn hình yêu cầu tiếp tế -- màn hình được dựng cùng ",
+      "after": "[reqtest] không có màn hình cấp trang bị -- màn hình được dựng cùng ",
+      "reason": "Exact requisition screen debug label matches loadout UI; distinguish physical supply."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2982,
+      "key": "[reqtest] requisition open",
+      "before": "[reqtest] đã mở màn hình yêu cầu tiếp tế",
+      "after": "[reqtest] đã mở màn hình cấp trang bị",
+      "reason": "Exact requisition screen debug label matches loadout UI."
+    }
+  ]
+}
