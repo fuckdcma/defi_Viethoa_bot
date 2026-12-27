@@ -5586,5 +5586,66 @@
     "runtime": "NOT_TESTED",
     "V02_frozen": true,
     "new_short_width_warnings": 0
+  },
+  "patch_notes_consistency_QA_590": {
+    "before": {
+      "version_blocks": 30,
+      "exact_bullet_matches": 587,
+      "exact_POT_alias_matches": 583,
+      "mismatches": 0
+    },
+    "after": {
+      "version_blocks": 30,
+      "exact_bullet_matches": 587,
+      "exact_POT_alias_matches": 583,
+      "mismatches": 0
+    },
+    "canonical_revisions": 29,
+    "alias_supersessions": 15,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "overlay_regression_QA_591": {
+    "build": "27690032",
+    "scope": "Independent canonical overlay and exact historical patch-note bullet/alias synchronization; standalone scratch only, no actual game runtime tested.",
+    "entries": 27005,
+    "source_sha256": "e8d3dd162e3f227d35bcf64dd41234a2e9a9d8293ccb706f771d686a78dad71f",
+    "base_proposals": 690,
+    "canonical_revisions": 29,
+    "alias_revisions": 15,
+    "unique_semantic_items": 15,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 2218,
+    "prior_total_values_unchanged": 26961,
+    "per_take_imported": 0,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "incremental_QA_592": {
+    "incremental_changed_values": 29,
+    "new_numeric_discrepancies": 0,
+    "new_MARK_discrepancies": 0,
+    "new_structure_discrepancies": 0,
+    "V02_to_scratch": {
+      "new_keys": 1403,
+      "changed_existing": 1087,
+      "unchanged": 24515,
+      "removed": 0,
+      "source_identical": 25
+    },
+    "scratch_sha256": "e8d3dd162e3f227d35bcf64dd41234a2e9a9d8293ccb706f771d686a78dad71f",
+    "actual_standalone_Godot_accepted": 27005,
+    "loader_errors": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "incremental_width_QA_593": {
+    "measured": 44,
+    "new_missing_glyphs": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "new_short_width_warnings": 0
   }
 }
