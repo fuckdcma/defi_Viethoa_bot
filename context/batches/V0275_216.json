@@ -1,0 +1,96 @@
+{
+  "batch": 216,
+  "base": "ba9ed336045b963cf645d63ade62a4e4b365f950",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 9,
+  "notes": "Sửa 9 nhãn theo PTO màn hình thực: xưởng tùy chỉnh, vị trí AI, lưu báo cáo từng trận, mô tả báo cáo, cài camera/hiệu ứng, vùng thử tải. Đồng bộ THE WORKSHOP theo nhãn gốc trung tính.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 3
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1090,
+      "key": "Blood",
+      "before": "Máu",
+      "after": "Hiệu ứng máu",
+      "reason": "POT pause_menu:400 and tester_menu:1287 are display/game effect settings."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1224,
+      "key": "Camera speed",
+      "before": "Tốc độ góc nhìn",
+      "after": "Tốc độ di chuyển góc nhìn",
+      "reason": "POT pause_menu:389 and tester_menu:1332 graphic/game interface settings; camera movement speed."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4374,
+      "key": "Save every match",
+      "before": "Lưu mọi trận đấu",
+      "after": "Lưu báo cáo mọi trận",
+      "reason": "POT tester_menu:1255 within REPORTS :1251, Reports :1252, user name on reports :1256. Not save games."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4402,
+      "key": "Seats",
+      "before": "Chỗ",
+      "after": "Vị trí người chơi",
+      "reason": "POT tester_menu:1551 adjacent AI:1554; lobby seats page, not vehicle seats."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4792,
+      "key": "STAYS",
+      "before": "Ở LẠI",
+      "after": "GIỮ NGUYÊN",
+      "reason": "POT perf_loads_page:52 grouped STOP CLEAR SET ADD; persistent test load, not a soldier staying."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5494,
+      "key": "The workshop",
+      "before": "Xưởng sửa chữa",
+      "after": "Xưởng",
+      "reason": "Legacy exact, keep neutral Xưởng because workshop_page:209 describes customization screen; lowercase repair workshop separate."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6299,
+      "key": "WORKSHOP",
+      "before": "XƯỞNG SỬA CHỮA",
+      "after": "XƯỞNG",
+      "reason": "POT tester_menu:1006 main menu and workshop_page:209; same page SKIN, Name this tank, THE FACTORY BUILDS. Not a repair-only menu or verified Steam Workshop."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 496,
+      "key": "(no words)",
+      "before": "(không có lời)",
+      "after": "(không có mô tả)",
+      "reason": "POT pause_menu:640 and match_end:751 are report contexts; no extra complaint text entered, not absence of voice."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3580,
+      "key": "where you are looking",
+      "before": "hướng bạn đang nhìn",
+      "after": "tại vùng bạn đang xem",
+      "reason": "POT perf_loads_page:170 alternative to over the whole map; entities are placed in current view, not camera direction."
+    }
+  ]
+}
