@@ -2956,6 +2956,39 @@
         }
       ],
       "notes": "Evacuation function/equipment vs individual role; no change to generic label. POT provides exact source and soldier_class callsite, but does not register a separate file-scoped context; loader support NOT_TESTED."
+    },
+    {
+      "english": "SAVES",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4376,
+          "vi": "TIẾT KIỆM"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/perf_zoom_page.gd:94"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "BẢN LƯU",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "New .277 POT exact ui context at core/patch_notes.gd:43, patch category 'New, Saves, Soldiers'. Existing script context perf_zoom_page.gd:94 means performance savings; keep TIẾT KIỆM flat. Do not apply globally, actual loader NOT_TESTED."
     }
   ],
   "rendered_example_candidates": [
@@ -3028,5 +3061,5 @@
       "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
     }
   ],
-  "checked_main": "e37857b52b3d55914bd72020ff9a9512bb99ce7d"
+  "checked_main": "9895cb3fff33f7cc42d5bd672f62287e87110b04"
 }

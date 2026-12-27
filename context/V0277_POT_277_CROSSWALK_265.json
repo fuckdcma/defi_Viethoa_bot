@@ -1,0 +1,2028 @@
+{
+  "schema": 1,
+  "checked_main": "9895cb3fff33f7cc42d5bd672f62287e87110b04",
+  "scope": "New independent POT .277 build 27690032, source contexts only, no external translations copied. This is an exact new-reference crosswalk, not the game's full extraction or runtime proof. Existing 0.1.275 POT and primary source pins remain unchanged.",
+  "reference": {
+    "repo": "Minidoracat/Defilade_zh",
+    "commit": "eaa95fe48d86de14a4e34e09bba048c2725366cd",
+    "path": "data/defilade.pot",
+    "blob": "2278bb7c950ca0597908fb3bbe66009757c17255",
+    "reported_build": "v0.1.277 (Build 27690032); v0.5.2"
+  },
+  "counts": {
+    "old_unique": 12436,
+    "old_entries": 12772,
+    "new_unique": 12581,
+    "new_entries": 12920,
+    "new_exact_keys": 156,
+    "removed_exact_keys": 11,
+    "added_already_covered": 151,
+    "added_now_translated": 2,
+    "added_pending": 3,
+    "existing_reference_changes": 1202,
+    "existing_context_label_set_changes": 3
+  },
+  "new_candidates": [
+    {
+      "key": "THEIR GROUND",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Where your forward base stands. NEAR and MID are close to the enemy's edge of the map. FAR is in front of your HQ.",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "MORALE BROKEN, FALLING BACK",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ai/order_why.gd:38"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "TRANSPORT ONLY",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ai/order_why.gd:38"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Brings the camera closer while it is held.",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:116"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "ZOOM IN",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:116"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Takes the camera farther away while it is held.",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:117"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "ZOOM OUT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:117"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "New, Saves, Soldiers",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "reading the battle took too long",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/core/save_watch.gd:35"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Their HQ cannot be blown up. Drive everyone out and hold it for %s.",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/logistics/front_morale.gd:545"
+          ]
+        }
+      ],
+      "decision": "new_exact_render_candidate",
+      "vi_candidate": "Không thể phá hủy sở chỉ huy địch. Đẩy hết quân địch ra ngoài và giữ sở chỉ huy trong %s."
+    },
+    {
+      "key": "Their railhead cannot be blown up. Drive everyone out and hold it for %s.",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/logistics/front_morale.gd:545"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THE ENEMY'S HQ HAS FALLEN",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/modes/campaign_end.gd:28"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "SOLDIERS LAY MINES",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/digger_word.gd:12"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "SOLDIERS DIG TUNNELS",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/digger_word.gd:13"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "SOLDIERS REPAIR THIS",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/digger_word.gd:14"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THEIR HQ CANNOT FALL IN THE FIRST %d MINUTES",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:519"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THEIR RAILHEAD CANNOT FALL IN THE FIRST %d MINUTES",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:519"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "DRIVE EVERYONE OUT OF THEIR HQ",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:521"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "DRIVE EVERYONE OUT OF THEIR RAILHEAD",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:521"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "HOLD THEIR HQ WITH %d SOLDIERS ON FOOT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:523"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "HOLD THEIR RAILHEAD WITH %d SOLDIERS ON FOOT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:523"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THEIR HQ FALLS ONCE EVERYONE IS OUT OF IT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:531"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THEIR RAILHEAD FALLS ONCE EVERYONE IS OUT OF IT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:531"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THEIR HQ FALLS WITH %d SOLDIERS IN IT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:533"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THEIR RAILHEAD FALLS WITH %d SOLDIERS IN IT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/front_line_bar.gd:533"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": ", NEEDS A SOLDIER",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:546"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "NEEDS A SOLDIER",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/hull_readout.gd:700"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "OFF (UNIT UI)",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/mark_words.gd:16"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "UNIT UI IS OFF.  %s BRINGS IT BACK",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/mark_words.gd:17"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "NOT TAKEN: TRY ANOTHER SPOT",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/outpost_place.gd:190"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "THE OUTPOST'S TRENCH  CANCEL THE OUTPOST INSTEAD",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/trench_markers.gd:504"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Repairs your buildings and vehicles, by himself when he is left near them. To send him, right-click a damaged building, or hold right-click on a damaged vehicle.",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:364"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "zoom in and out while held",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:495 scripts/ui/ui_guide_words.gd:521"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "YOUR PARTNER'S BASE",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/whose_base.gd:18"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "YOUR PARTNER'S BUILDING",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/whose_base.gd:19"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "YOUR PARTNER'S OUTPOST",
+      "contexts": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/whose_base.gd:20"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "26 DEC",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "new_exact_render_candidate",
+      "vi_candidate": "26 THÁNG 12"
+    },
+    {
+      "key": "A base you take down in FRONTLINES or DEFEND no longer comes back.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A bug report now also tells me what you had selected, how good your connection was and whether your game is modded.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A bug report now has room for 1,500 characters of your own words.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A bunker you place on a trench now faces the same way as the trench.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A click right beside a trench now sends your squad into it, and several squads share the trench.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A digger no longer comes out of its factory into a walled yard that it cannot leave.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A digger no longer picks work that it cannot drive to.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A digger you send to lay mines, dig a tunnel or repair something now tells you that this is a job for soldiers.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A helicopter that only carries soldiers now says so.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A new ATGM gunner now pairs up with the soldier who came with him, so the two can set up their launcher.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A sniper on a roof now sees the real view through his scope. The building below him stays whole.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A soldier wounded inside a house is now treated there. Nobody drags him out into the open anymore.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A squad that falls back because its morale broke now says so.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A squad you send at an enemy now keeps closing in when it comes under fire. It no longer lies down too far away to shoot back.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A tank in its tank trench can now be repaired and get a new driver.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A tank that leaves its tank trench to get ammo now drives back into it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A vehicle that waits at a base without enough ammo now takes it from an ammo truck beside it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A vehicle you send away no longer waits for soldiers who are still far from it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "A vehicle you send to a spot right beside it now parks there. It no longer drives in circles.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "ATGM teams can now pick up missiles at a base while a tank is waiting there for its ammo.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "ATGM teams now fire on their own at targets they can see.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Against the REBELS, your vehicles and your soldiers now wear the same color.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Alerts no longer appear underneath the open PERFORMANCE LAB.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An AI teammate no longer puts its own ambulance at your medic tent.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An IFV that shells a spot now reloads and uses up its ammo.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An air strike or a trench you were about to place no longer follows the mouse after the match has ended.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An air strike, jet or bomb you buy is now yours alone. An AI teammate no longer uses it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An ammo truck you send to one of your bases now fills up there.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An outpost now always faces the way its blueprint shows.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "An outpost, bunker or machine gun you place with a quick click now faces the enemy.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "As the REBELS, you can now click a tunnel barracks in the tunnel view to select it, so you choose where a squad is trained.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "BUILDING AND SUPPLY",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "CARRY ON in FRONTLINES now keeps the concrete walls, helipads, medic tents, bunkers and outposts you built.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "DEFEND AND FRONTLINES",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Desert markets should no longer flash white when you zoom out.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Diggers can now cross a bridge that a bridge tank has laid.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Engineers no longer run after a damaged supply truck and ignore your orders.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Fixed a save that never finished in long matches and froze the battle.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Fixed explosions, smoke grenades, fires and rocket trails that were not shown when the game runs on OPENGL.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Fixed the build menu that kept flickering between two pages so that nothing could be bought.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Fixed the first diggers of FRONTLINES and the first squads of DEFEND being placed in a lake or inside a mountain.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Fixed the missing red squares around enemy FPV drones.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Having hundreds of soldiers selected now costs far less FPS.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Hold right click on a damaged vehicle to repair it. Your engineers no longer climb in when you do that.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "If a save ever gets stuck again, it now stops by itself after a few minutes and your battle goes on.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "If you come back into a long match, the map is no longer empty.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "If you lose the connection and come back right away, you now get your own units back.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In DEFEND, a wave no longer stops and stands still at the edge of the map.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In DEFEND, the FOB setting FAR now puts your forward base in front of your own HQ.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In DEFEND, the bar now shows the wave that is attacking you, and that wave now brings its aircraft too.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In DEFEND, you can no longer build on the attackers' ground, where your soldiers are not allowed to go.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In FRONTLINES and DEFEND, an ammo truck now belongs to the player who bought it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In SKIRMISH, a beaten enemy now builds up again if it can and gives up if it cannot. A match no longer goes on with nobody left to fight.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In matches with 3 or more sides, bases and ammo trucks now resupply the soldiers of every side.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "In very large online matches, players who joined should see less delay.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Mortar teams no longer wait at a base whose ammo is already meant for somebody else.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "ONLINE AND TEAMMATES",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "On desert maps, barrels and crates in a yard no longer block the door of a house and trap your soldiers inside.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "On maps with a river, supply trucks no longer take a long way around past another base.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "On maps with a river, your new base now connects to your own supply route and not to a teammate's.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Orders to very large groups are now spread over several frames, so the click itself no longer makes the game stutter.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Planes no longer stutter as they fly across the map.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Point at a teammate's base or building to see whose it is.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Right click a planned tunnel to have your soldiers dig it. This now also works on one that was left half done.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Right click your own damaged forward base to put soldiers into it. Hold right click to repair it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Rocket launchers now fire at targets close to them. They no longer say A WALL IN THE WAY on open ground.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "pending_detailed_weapon_behavior"
+    },
+    {
+      "key": "SCREEN AND MENUS",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "SHELL now tells you when a spot is out of range. An APC or IFV with such an order now still shoots at the enemies around it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "pending_detailed_weapon_behavior"
+    },
+    {
+      "key": "Sniper teams now walk to the rally point of their barracks.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers and diggers no longer wall themselves in when they build a ring of concrete walls.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers from a new barracks now come out where they can walk away, even between houses and walls.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers get into vehicles and helicopters again after you load a save.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers in a tunnel no longer dig at a trench above their heads. They go up through the hatch first.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers no longer run at a target that is already destroyed, and a recon team stays where it is while its drone flies.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers no longer turn into outlines after you load a save.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers no longer turn invisible after they get out of a vehicle or survive a helicopter crash.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers now dig a trench forward from inside it when the enemy is near. They no longer climb out into the fire.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers now find their way out of houses with a walled yard. They no longer turn back at the gate again and again.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers who are shut in a yard with no way out now climb over its wall.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers with rocket launchers who ride on a vehicle now also fire at supply trucks when there is nothing more dangerous around.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "pending_detailed_weapon_behavior"
+    },
+    {
+      "key": "Soldiers you drop by rope over a mountain now come down on open ground beside it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Soldiers you send into a tunnel now take the nearest hatch. They no longer attack across the open ground above it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Squads now walk around a mountain. They no longer stop at its foot.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The crew of a crashed helicopter no longer ends up inside a mountain or in a lake.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The defeat screen no longer says that the enemy's HQ has fallen when it was yours.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The dug earth around your trenches is there again after you load a save.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The gunner on the roof of a MAXXPRO or a KOZAK is now back at his gun a few seconds after the enemy stops shooting at him.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The map now colors the ground of every side in matches with 3 or more sides.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The medic of an outpost no longer runs around in circles.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The name and the capture timer of a town now stand over the flag you have to hold.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The number of the floor you are looking at now has a gold frame.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The subtitles of the tutorial are now in Chinese when you play in Chinese.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The timer for the next supply truck now stops while the game is paused.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The trench bar no longer covers the START bar in SANDBOX.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "The trench between an outpost and its base can no longer be erased by accident.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "There is now room for buildings around a forward base inside a long house.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "This update is all about fixes. Most of them come straight from your reports. Thank you for sending them!",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Vehicles no longer drive into a river when its bridge is broken.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When an outpost cannot be built at a spot, the game now tells you. It no longer shows green and then does nothing.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When the driver dies, a soldier who rides inside now takes over.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When the enemy shoots at the supply runners of an outpost, the runners now carry their crates bent down below the edge of the trench.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When you cancel a hatch, the tunnel planned from it now goes too, and you get its supply back.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When you cancel a helipad, its circle and its H now disappear from the ground.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When you click a house again, the soldiers who already stand at its windows now stay there.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When you hide the unit markers with F4, the game now tells you how to get them back.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "When your soldiers reach the enemy's main base in FRONTLINES, the game now tells you what is missing to take it.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "With FOG OF WAR on, you can again see the enemies your vehicles are firing at.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Wounded soldiers now crawl to cover and lie on the stretcher when medics carry them. They no longer slide over the ground.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "You can now click soldiers on their heads and arms too.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "You can now switch between the floors of a house while the game is paused.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "You can now take down your own buildings and outposts. Press PULL DOWN on one twice, then select some soldiers and right click it. You get half of a building's cost back once it is gone. The soldiers of an outpost return to your army.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "You can now zoom with the + and - keys.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Your Ctrl+number groups are now saved with the game.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Your first base in DEFEND no longer stands in a river or on a bridge.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Your supply trucks now use a bridge that your own bridge tank has laid when it makes their way shorter or safer.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "Zooming while the game is paused no longer costs a lot of FPS or leaves units invisible.",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "an enemy general with next to nobody left gives the match up. it holds no flag and one base at most then, and has a handful of soldiers against your army for three minutes",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:53"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    },
+    {
+      "key": "to repair a building, right click it with an engineer held. on a damaged vehicle, hold the right mouse button. the whole squad goes",
+      "contexts": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:86"
+          ]
+        }
+      ],
+      "decision": "existing_exact_dictionary"
+    }
+  ],
+  "removed_keys": [
+    "skirmish, multiplayer",
+    "You can now take down your own buildings, towers and outposts. Press PULL DOWN on one twice, then select some soldiers and right click it. You get half of a building's cost back once it is gone. A tower gives back the full value of what is left of it. The soldiers of an outpost return to your army.",
+    "a bot on a team with players runs its own men, money and bases. it never takes over a players units",
+    "click a bot again to change its personality. there are four of them, SPEARHEAD, DEM, PLAYER 1 and EXPERIMENTAL",
+    "click a seat to put a bot in it or leave it empty. put bots on your own side to fight with you and fill the other side however you want",
+    "in a FRONTLINES lobby the bots go in by hand the same way, so put the enemy sides bots in before you start",
+    "in a skirmish lobby the host puts a bot in any free seat with Bots on this side, on either team, up to 3v3. click a bot to change its personality",
+    "the AI row on the side page is now Seats. it opens a page where you pick who sits in every seat, from 1v1 up to 3v3",
+    "the ai no longer fills empty seats by itself. an empty seat stays empty, and every side needs at least one player or bot on it",
+    "the map generator is open in single player skirmish. pick MAP GENERATOR at the bottom of the map page, set the map up the way you want it and play it",
+    "to repair a building, right click it with an engineer held. on a vehicle, hold the right mouse button and pick REPAIR. the whole squad goes"
+  ],
+  "note_removed": "Do not delete existing source or POT .275 rows; compatibility only, no runtime/non-display claim.",
+  "context_label_changes": [
+    {
+      "key": "SAVES",
+      "old": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/perf_zoom_page.gd:94"
+          ]
+        }
+      ],
+      "new": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/perf_zoom_page.gd:94"
+          ]
+        },
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "review": "New exact ui override BẢN LƯU; existing flat TIẾT KIỆM retained."
+    },
+    {
+      "key": "COMING",
+      "old": [
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        }
+      ],
+      "new": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/hover_plate.gd:545"
+          ]
+        },
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        }
+      ],
+      "review": "ĐANG ĐẾN remains appropriate new hover/readout status; preserve existing."
+    },
+    {
+      "key": "NEW",
+      "old": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/command_layout.gd:61 scripts/ui/command_layout.gd:70",
+            "scripts/ui/command_layout.gd:76"
+          ]
+        },
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "new": [
+        {
+          "context": "script",
+          "refs": [
+            "scripts/ui/command_layout.gd:61 scripts/ui/command_layout.gd:70",
+            "scripts/ui/command_layout.gd:76"
+          ]
+        },
+        {
+          "context": "script:scripts/ui/patch_notes_view.gd",
+          "refs": [
+            "scripts/ui/patch_notes_view.gd:404"
+          ]
+        },
+        {
+          "context": "ui",
+          "refs": [
+            "scripts/core/patch_notes.gd:43"
+          ]
+        }
+      ],
+      "review": "MỚI label remains appropriate across registered contexts."
+    }
+  ],
+  "source_anchors": [
+    {
+      "key": "Their HQ cannot be blown up. Drive everyone out and hold it for %s.",
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 1370,
+      "english": "Their railhead cannot be blown up. Drive everyone out and hold it for %s.",
+      "vi": "Không thể phá hủy ga tiếp vận địch. Đẩy hết quân địch ra ngoài và giữ ga trong %s."
+    },
+    {
+      "key": "26 DEC",
+      "path": "Translated/01_Game.json",
+      "ordinal": 1524,
+      "english": "DEC",
+      "vi": "THÁNG 12",
+      "numeric_exception": "Month name DEC represented in Vietnamese as numeric month 12; day 26 unchanged."
+    }
+  ],
+  "export": "context/render_supplement/V0277_POT_NEW_EXACT_UI.json",
+  "runtime": "NOT_TESTED"
+}
