@@ -1,7 +1,7 @@
 {
-  "parent": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
-  "batch": 246,
-  "checked": "2026-12-27T05:31:37.705Z",
+  "parent": "6f539850950e5d2c6e5c4d04ed3141f3902e8fe4",
+  "batch": 256,
+  "checked": "2026-12-27T06:04:07.865Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "00db9b58c98e920eaecb08bf0844896d2dc19daf",
+      "baseSha": "4b82b5a795809fb7f2b848e1e97c1c8541b3bb66",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -42,7 +42,7 @@
       "filled": 2815,
       "unfilled": 886,
       "unchangedValues": 1,
-      "baseSha": "d55a851c25b0015fc47a1517a9e32a8d7509ed02",
+      "baseSha": "46f4a56e1779dec7d066a65bde59908e3ccd9850",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -98,7 +98,7 @@
       "filled": 8649,
       "unfilled": 1967,
       "unchangedValues": 2,
-      "baseSha": "822025a4ebe97a86833bc0d90be62dd047b68366",
+      "baseSha": "5f3a612f9b8c747025b30b6e14f3335ca2110672",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -219,25 +219,25 @@
         "path": "context/display_catalog/part_01.json",
         "keys": 3105,
         "rawkeys": 3105,
-        "sha": "88495d3088612662760e3d2fe65ee87b6d8cabdd"
+        "sha": "47ca52b6bbc06764646fb34d6c13a7e40d4c83ec"
       },
       {
         "path": "context/display_catalog/part_02.json",
         "keys": 3288,
         "rawkeys": 3288,
-        "sha": "b7bba1de0eaeb30e4078a179f9cebb73ccc03292"
+        "sha": "40025071ec02a5853b076395927b883225f0886d"
       },
       {
         "path": "context/display_catalog/part_03.json",
         "keys": 3233,
         "rawkeys": 3233,
-        "sha": "ebcc368532ede2ab1cf8de4c1064dd656f32cfe0"
+        "sha": "3b083e7e15d5773f2c8e7e826ba5537fb6053063"
       },
       {
         "path": "context/display_catalog/part_04.json",
         "keys": 2288,
         "rawkeys": 2288,
-        "sha": "375e89f6bebf5d489c3f2c0c9c4c6539052ee683"
+        "sha": "dccf71f6c0fa182e876d49436259f0f6856ff5b5"
       },
       {
         "path": "context/display_catalog/part_05.json",
@@ -2282,7 +2282,7 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "QA .277 current supplement: 1.700 exact candidates, 0 overlap/format/source error, 19 reviewed numeric (months, rank abbreviations, locale thousands). 1.197 source-anchored +308 direct current extra candidates. Primary +1 OWN; no runtime test. Độc lập 46 blob chính/catalog/anchor khớp GitHub, 14 pin nguồn +6 pin tham chiếu, 22/22 unit tests, 211 cờ số cũ không tăng/giảm; 0 lỗi primary/POT; 449 runtime PENDING (202 exact filled, 1 exact blank, 246 other).",
+  "notes": "19 primary revisions +1,057 new exact current render candidates; 2,757 total, no supplement overlap/format/source errors, 31 reviewed numeric, 211 baseline primary/POT warnings unchanged. 54 verified current blobs, 22 tests. No runtime test.",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
@@ -2359,8 +2359,8 @@
     "undecided": 2182
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_246.json",
-    "verified_primary_catalog_and_anchor_blobs": 46,
+    "report": "context/V0275_INDEPENDENT_QA_256.json",
+    "verified_primary_catalog_and_anchor_blobs": 54,
     "verified_source_pins": 14,
     "unit_tests": 22,
     "errors": 0,
@@ -2369,9 +2369,9 @@
     "actual_runtime": "NOT_TESTED",
     "pot_exact_union_missing": 0,
     "pot_exact_union_extra": 0,
-    "render_supplement_entries": 1700,
+    "render_supplement_entries": 2757,
     "render_supplement_errors": 0,
-    "render_supplement_numeric_reviewed": 19,
+    "render_supplement_numeric_reviewed": 31,
     "older_compatibility_entries": 174,
     "older_overlap_current": 45,
     "verified_reference_blobs": 6
@@ -2383,9 +2383,9 @@
     "ja_pending": 15,
     "source_form_preserve": 7,
     "not_runtime": true,
-    "current_total": 1700,
-    "current_additional": 1505,
-    "numeric_reviewed": 19,
+    "current_total": 2757,
+    "current_additional": 1057,
+    "numeric_reviewed": 31,
     "unexplained_errors": 0,
     "older_overlap": 45,
     "older_exclusive": 129

@@ -525,3 +525,10 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 253: +164 exact .277 UI/hiệu năng/bảng kết quả, thông báo kết nối, map/nhãn căn cứ và trạng thái; 1 mẫu FPS literal giữ nguồn. Tổng 2.060 maco .277, còn 890 novel chưa đối chiếu +7 aligned pending +17 source preserve. 18 sửa primary lô 249–252. Chưa runtime.
 
 - 254: sửa grounded by the %s theo campaign_air.gd (không thể cất cánh do %s), không phải bị giữ lại chung chung.
+
+
+## 2026-12-27 13:05 VN — QA 248–256
+- Primary: 24.786/30.022 (82,56%), 19 mục hiệu đính, không thêm khóa primary. 5.236 trống, gồm 3.054 quyết định dạng nguồn và 2.182 chưa quyết định.
+- Thêm 1.057 exact render .277; tổng 2.757 current candidates, 26 ứng viên dynamic cũ hiệu đính. 2.550 Maco novel / 2.974, còn 396 chưa khớp, 21 giữ dạng nguồn, 7 aligned chờ.
+- 54 blob đối chiếu, 22 unit tests, 0 lỗi static, 211 cờ số baseline không đổi, 31 exception số render đã rà. 119 cờ chiều rộng tham chiếu, không phải lỗi game. Chưa test game/loader.
+- Commit dữ liệu: 6f539850950e5d2c6e5c4d04ed3141f3902e8fe4
