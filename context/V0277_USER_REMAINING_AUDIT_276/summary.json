@@ -2897,5 +2897,74 @@
       "prior_QA478_missing": 1172,
       "resolved_case_aliases": 29
     }
+  },
+  "ui_residual_QA_482": {
+    "scope": "All 134 remaining P1 external POT UI keys after case-alias supplement. User current compiled UI evidence same script comparison; fuzzy similarity is not proof of runtime or correct translation. Exact source identifiers and unresolved article recorded; no weapon functionality analysis.",
+    "P1_reviewed": 134,
+    "decisions": {
+      "POSSIBLE_SAME_SCRIPT_VERSION_VARIANT_REVIEW": 30,
+      "PROPOSE_EXACT_UI_UNIT_LABEL": 1,
+      "NO_STRONG_CURRENT_SOURCE_MATCH": 86,
+      "KEEP_PROPER_NAME": 1,
+      "CLOSE_SAME_SCRIPT_VERSION_VARIANT_REVIEW": 4,
+      "KEEP_OR_DEFER_EXACT_SOURCE_FORM": 12
+    },
+    "exact_current_UI": 13,
+    "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "ui_join_QA_483": {
+    "scope": "91 exact concatenations of consecutive current-build String constants from same UI script matching an external POT key; all original fragments already have Vietnamese values and are preserved. Additional /MIN exact display unit. Source text and existing translation joins only; no added weapon procedures. Stage in experimental scratch, runtime lookup still untested.",
+    "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "exact_join_count": 91,
+    "numeric_decimal_equivalence": [
+      {
+        "key_sha256": "7a7a6e0b615db35c8383d2eed0238cee1618139dc80fbb925a7bd8c37e810617",
+        "source_tokens": [
+          "1.44",
+          "4096"
+        ],
+        "candidate_tokens": [
+          "1,44",
+          "4096"
+        ],
+        "reason": "Existing Vietnamese decimal comma localization, same numeric value; no numeric transformation beyond punctuation."
+      },
+      {
+        "key_sha256": "454fda960b3b21bf326f887789fd07089d0ee6d9c8a3b66396265c468e53b9c0",
+        "source_tokens": [
+          "2048",
+          "0.7",
+          "60"
+        ],
+        "candidate_tokens": [
+          "2048",
+          "0,7",
+          "60"
+        ],
+        "reason": "Existing Vietnamese decimal comma localization, same numeric value; no numeric transformation beyond punctuation."
+      },
+      {
+        "key_sha256": "cea7130dfb988010a1bd9d73b7d80a358b9b4c5e2f033ffe01430f7c599a99c8",
+        "source_tokens": [
+          "560",
+          "920",
+          "1.47"
+        ],
+        "candidate_tokens": [
+          "560",
+          "920",
+          "1,47"
+        ],
+        "reason": "Existing Vietnamese decimal comma localization, same numeric value; no numeric transformation beyond punctuation."
+      }
+    ],
+    "new_unit_label": 1,
+    "candidate_total": 92,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
