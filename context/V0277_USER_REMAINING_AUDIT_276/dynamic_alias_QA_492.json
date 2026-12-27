@@ -1,0 +1,856 @@
+{
+  "scope": "34 exact POT dynamic, composed or punctuation/case variants supported by current user-provided source templates and game display context. One canonical terrain term revision; no new operational/weapon function guidance. Scratch proposal only, actual lookup untested.",
+  "new_supplement": 34,
+  "canonical_revisions": [
+    {
+      "file": "Dich/04_Extra.json",
+      "ordinal": 63,
+      "english": " · %d lake%s · %d ridges",
+      "old_vi": " · %d hồ%s · %d sườn núi",
+      "new_vi": " · %d hồ%s · %d sống núi",
+      "reason": "Use established Ridge = Sống núi, map topography not mountain slope; literal plural %s must remain for loader. POT aliases independently preserve singular/plural in Vietnamese.",
+      "source_refs": [
+        {
+          "script": "res://scripts/world/map_gen.gdc",
+          "constant": 143,
+          "text": " · %d lake%s · %d ridges"
+        }
+      ]
+    }
+  ],
+  "remaining_no_exact_after": 35,
+  "records": [
+    {
+      "key": "our army is broken",
+      "candidate_vi": "quân ta đã tan rã",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 36,
+          "text": "the enemy's army is broken"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 51,
+          "text": "the enemy's"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 52,
+          "text": "our"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 24566,
+          "refs": [
+            "scripts/logistics/campaign_victory.gd:172"
+          ]
+        }
+      ],
+      "reason": "Exact current victory inverse prefix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "our railhead is theirs",
+      "candidate_vi": "ga tiếp vận của ta đã thuộc về địch",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 33,
+          "text": "the enemy's railhead is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 51,
+          "text": "the enemy's"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 52,
+          "text": "our"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 53,
+          "text": "is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 54,
+          "text": "is theirs"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 24530,
+          "refs": [
+            "scripts/logistics/campaign_victory.gd:163"
+          ]
+        }
+      ],
+      "reason": "Exact current railhead term and victory inverse replacements, not obsolete HQ.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "our will is broken",
+      "candidate_vi": "ý chí chiến đấu của ta đã tan vỡ",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_will.gdc",
+          "constant": 39,
+          "text": "the enemy's will is broken"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 51,
+          "text": "the enemy's"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 52,
+          "text": "our"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 24766,
+          "refs": [
+            "scripts/logistics/campaign_will.gd:104"
+          ]
+        }
+      ],
+      "reason": "Exact current will loss phrase and victory inverse prefix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the city is theirs",
+      "candidate_vi": "thành phố đã thuộc về địch",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 41,
+          "text": "the city is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 53,
+          "text": "is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 54,
+          "text": "is theirs"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 24592,
+          "refs": [
+            "scripts/logistics/campaign_victory.gd:234"
+          ]
+        }
+      ],
+      "reason": "Exact current victory inverse suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "every town is theirs",
+      "candidate_vi": "tất cả thị trấn đều thuộc về địch",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 35,
+          "text": "every town is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 53,
+          "text": "is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 54,
+          "text": "is theirs"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 24561,
+          "refs": [
+            "scripts/logistics/campaign_victory.gd:169",
+            "scripts/logistics/campaign_victory.gd:207"
+          ]
+        }
+      ],
+      "reason": "Exact current victory inverse suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "the front is theirs",
+      "candidate_vi": "địch đã làm chủ chiến tuyến",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 34,
+          "text": "the front is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 53,
+          "text": "is ours"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_victory.gdc",
+          "constant": 54,
+          "text": "is theirs"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 24550,
+          "refs": [
+            "scripts/logistics/campaign_victory.gd:166"
+          ]
+        }
+      ],
+      "reason": "Exact current victory inverse suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d lake",
+      "candidate_vi": "%d hồ",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/map_gen.gdc",
+          "constant": 143,
+          "text": " · %d lake%s · %d ridges"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50108,
+          "refs": [
+            "scripts/world/map_gen.gd:481"
+          ]
+        }
+      ],
+      "reason": "Exact POT rendered plural branch from lake%s, Vietnamese no plural ending.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d lakes",
+      "candidate_vi": "%d hồ",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/map_gen.gdc",
+          "constant": 143,
+          "text": " · %d lake%s · %d ridges"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50113,
+          "refs": [
+            "scripts/world/map_gen.gd:481"
+          ]
+        }
+      ],
+      "reason": "Exact POT rendered plural branch from lake%s, Vietnamese unchanged.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d ridges",
+      "candidate_vi": "%d sống núi",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/map_gen.gdc",
+          "constant": 143,
+          "text": " · %d lake%s · %d ridges"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50118,
+          "refs": [
+            "scripts/world/map_gen.gd:481"
+          ]
+        }
+      ],
+      "reason": "Exact count fragment and established Ridge = Sống núi.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d ridges.",
+      "candidate_vi": "%d sống núi.",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/map_gen.gdc",
+          "constant": 143,
+          "text": " · %d lake%s · %d ridges"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50123,
+          "refs": [
+            "scripts/world/map_gen.gd:481"
+          ]
+        }
+      ],
+      "reason": "POT punctuation variant of exact current count, preserve period.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "NORTH COURT",
+      "candidate_vi": "SÂN PHÍA BẮC",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 167,
+          "text": "NORTH"
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 172,
+          "text": " COURT"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50078,
+          "refs": [
+            "scripts/world/mall_arcade.gd:207"
+          ]
+        }
+      ],
+      "reason": "Exact composed fictional mall place label, distinguish compass directions from factions.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "SOUTH COURT",
+      "candidate_vi": "SÂN PHÍA NAM",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 168,
+          "text": "SOUTH"
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 172,
+          "text": " COURT"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50083,
+          "refs": [
+            "scripts/world/mall_arcade.gd:207"
+          ]
+        }
+      ],
+      "reason": "Exact composed fictional mall place label.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "WEST COURT",
+      "candidate_vi": "SÂN PHÍA TÂY",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 169,
+          "text": "WEST"
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 172,
+          "text": " COURT"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50088,
+          "refs": [
+            "scripts/world/mall_arcade.gd:207"
+          ]
+        }
+      ],
+      "reason": "Exact composed mall place label, not Phe Phương Tây.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "EAST COURT",
+      "candidate_vi": "SÂN PHÍA ĐÔNG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 170,
+          "text": "EAST"
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": 172,
+          "text": " COURT"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50073,
+          "refs": [
+            "scripts/world/mall_arcade.gd:207"
+          ]
+        }
+      ],
+      "reason": "Exact composed mall place label, not Phe Phương Đông.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "Joining the match on the host's computer ...",
+      "candidate_vi": "Đang vào trận trên máy của chủ phòng ...",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": 89,
+          "text": "the host"
+        },
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": 96,
+          "text": "Joining the match on %s's computer ...\nYour game loads the map as soon as you are in."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55539,
+          "refs": [
+            "scripts/core/quick_match.gd:430"
+          ]
+        }
+      ],
+      "reason": "Exact POT render of current host name placeholder and already translated status line.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "Building the map on the host's computer ...",
+      "candidate_vi": "Đang tạo bản đồ trên máy của chủ phòng ...",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": 89,
+          "text": "the host"
+        },
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": 92,
+          "text": "Building the map on %s's computer ...\nYou join as soon as it is up."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55500,
+          "refs": [
+            "scripts/core/quick_match.gd:426"
+          ]
+        }
+      ],
+      "reason": "Exact POT render of host name placeholder.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%s AND %s",
+      "candidate_vi": "%s VÀ %s",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/defend_incoming.gdc",
+          "constant": 37,
+          "text": " AND "
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 28068,
+          "refs": [
+            "scripts/modes/defend_incoming.gd:230"
+          ]
+        }
+      ],
+      "reason": "Exact POT conjunction composition and current AND separator.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "EMPTY SEATS",
+      "candidate_vi": "VỊ TRÍ CÒN TRỐNG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 58,
+          "text": "EMPTY SEATS   ·   %s"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55879,
+          "refs": [
+            "scripts/modes/rts_lobby.gd:478"
+          ]
+        }
+      ],
+      "reason": "Exact left label of current composed lobby string.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "LOST ITS LAST BASE",
+      "candidate_vi": "ĐÃ MẤT CĂN CỨ CUỐI CÙNG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": 24,
+          "text": "%s has lost its last base"
+        },
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": 34,
+          "text": "ITS"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30310,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact POT result reason suffix with current base-loss template and possessive.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "LOST THEIR LAST BASE",
+      "candidate_vi": "ĐÃ MẤT CĂN CỨ CUỐI CÙNG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": 24,
+          "text": "%s has lost its last base"
+        },
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": 33,
+          "text": "THEIR"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30315,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact POT result reason suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "LOST YOUR LAST BASE",
+      "candidate_vi": "BẠN ĐÃ MẤT CĂN CỨ CUỐI CÙNG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": 24,
+          "text": "%s has lost its last base"
+        },
+        {
+          "script": "res://scripts/modes/three_sides.gdc",
+          "constant": 32,
+          "text": "YOUR"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30320,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact POT second-person result reason.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "NO BASE AND NOBODY LEFT",
+      "candidate_vi": "KHÔNG CÒN CĂN CỨ VÀ QUÂN",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/rts_conquest.gdc",
+          "constant": 106,
+          "text": "%s has no base and nobody left"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30325,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact POT result reason and current full status sentence.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "NO INFANTRY LEFT AND NO BASE",
+      "candidate_vi": "KHÔNG CÒN BỘ BINH LẪN CĂN CỨ",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1883,
+          "text": "%s has no infantry left and no base"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30330,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact POT result reason and current full status sentence.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "RUN OUT OF TICKETS",
+      "candidate_vi": "ĐÃ HẾT ĐIỂM LỰC LƯỢNG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/modes/rts_conquest.gdc",
+          "constant": 105,
+          "text": "%s has run out of tickets"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30335,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact current full status sentence and established tickets term.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "SURRENDERED: NOTHING LEFT TO FIGHT WITH",
+      "candidate_vi": "ĐẦU HÀNG: KHÔNG CÒN LỰC LƯỢNG CHIẾN ĐẤU",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": 149,
+          "text": "%s surrendered: nothing left to fight with"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 30340,
+          "refs": [
+            "scripts/modes/three_sides.gd:179"
+          ]
+        }
+      ],
+      "reason": "Exact current full status sentence.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "REGULARS IN CAMOUFLAGE",
+      "candidate_vi": "QUÂN CHÍNH QUY MẶC QUÂN PHỤC NGỤY TRANG",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 12,
+          "text": "Regulars in camouflage with the 2A7V, APC and M2A3."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 18260,
+          "refs": [
+            "scripts/core/faction.gd:73"
+          ]
+        }
+      ],
+      "reason": "Exact uppercase subphrase of current full faction card.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "WITH THE 2A7V, APC AND M2A3",
+      "candidate_vi": "TRANG BỊ 2A7V, XE BỌC THÉP CHỞ QUÂN VÀ M2A3",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 12,
+          "text": "Regulars in camouflage with the 2A7V, APC and M2A3."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 18265,
+          "refs": [
+            "scripts/core/faction.gd:73"
+          ]
+        }
+      ],
+      "reason": "Exact uppercase subphrase, keep supplied model names.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "REGULARS IN DIGITAL CAMOUFLAGE",
+      "candidate_vi": "QUÂN CHÍNH QUY DÙNG RẰN RI SỐ",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 13,
+          "text": "Regulars in digital camouflage with the T-90 and BMP."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 18270,
+          "refs": [
+            "scripts/core/faction.gd:74"
+          ]
+        }
+      ],
+      "reason": "Exact uppercase subphrase of current full faction card.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "WITH THE T-90 AND BMP",
+      "candidate_vi": "TRANG BỊ T-90 VÀ BMP",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 13,
+          "text": "Regulars in digital camouflage with the T-90 and BMP."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 18275,
+          "refs": [
+            "scripts/core/faction.gd:74"
+          ]
+        }
+      ],
+      "reason": "Exact uppercase subphrase, keep supplied model names.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "IRREGULARS",
+      "candidate_vi": "QUÂN PHI CHÍNH QUY",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 14,
+          "text": "Irregulars with a buried vehicle factory. The only side that digs tunnels."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 18280,
+          "refs": [
+            "scripts/core/faction.gd:75"
+          ]
+        }
+      ],
+      "reason": "Exact uppercase subphrase of current full faction card.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "WITH A BURIED VEHICLE FACTORY. THE ONLY SIDE THAT DIGS TUNNELS",
+      "candidate_vi": "CÓ NHÀ MÁY SẢN XUẤT XE DƯỚI LÒNG ĐẤT. PHE DUY NHẤT ĐÀO ĐƯỢC ĐƯỜNG HẦM",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 14,
+          "text": "Irregulars with a buried vehicle factory. The only side that digs tunnels."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 18285,
+          "refs": [
+            "scripts/core/faction.gd:75"
+          ]
+        }
+      ],
+      "reason": "Exact uppercase subphrase of current fictional faction description, no added construction details.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "They are laying a bridge %s",
+      "candidate_vi": "Địch đang bắc cầu %s",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": 92,
+          "text": "They are laying a bridge %s."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 12060,
+          "refs": [
+            "scripts/ai/defend_bridge.gd:337"
+          ]
+        }
+      ],
+      "reason": "Exact punctuation-only variant of current translated source.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "by the sea",
+      "candidate_vi": "ven biển",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/infantry_city.gdc",
+          "constant": 34,
+          "text": " · by the sea"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50013,
+          "refs": [
+            "scripts/world/infantry_city.gd:106"
+          ]
+        }
+      ],
+      "reason": "Exact source fragment, strip matching dot-space prefix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "walled by cliffs",
+      "candidate_vi": "được bao quanh bởi vách đá",
+      "current_source_refs": [
+        {
+          "script": "res://scripts/world/infantry_city.gdc",
+          "constant": 35,
+          "text": " · walled by cliffs"
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 50018,
+          "refs": [
+            "scripts/world/infantry_city.gd:106"
+          ]
+        }
+      ],
+      "reason": "Exact source fragment, strip matching dot-space prefix.",
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
