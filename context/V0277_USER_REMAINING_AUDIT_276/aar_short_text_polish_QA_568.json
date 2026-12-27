@@ -1,0 +1,648 @@
+{
+  "scope": "Review short existing after-action narrative/report labels (<45 source characters), including exact neighboring achievement and rank strings. Three revisions; release preserved.",
+  "distinct_existing_keys_reviewed": 456,
+  "source_constant_refs_by_script": {
+    "aar_story.gdc": 292,
+    "aar_general.gdc": 178,
+    "aar_ground.gdc": 20
+  },
+  "source_constant_refs_reviewed": 490,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 950,
+      "english": "destroyed ",
+      "old_vi": "đã bị phá hủy ",
+      "new_vi": "đã phá hủy ",
+      "reason": "Exact AAR personal achievement fragment next to put down, destroyed a vehicle and destroyed %d vehicles; active verb, not a passive loss.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "370",
+          "type": "String",
+          "line": 276691
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "rose to",
+      "base_vi": "thăng cấp lên",
+      "proposed_vi": "được thăng quân hàm lên",
+      "reason": "Exact after-action rank promotion narration; use military rank term rather than generic level-up.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "261",
+          "type": "String",
+          "line": 276215
+        }
+      ],
+      "chinese_reference": "升为",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Rose to",
+      "base_vi": "Thăng cấp lên",
+      "proposed_vi": "Được thăng quân hàm lên",
+      "reason": "Exact after-action rank promotion heading, same terminology as lowercase narrative form.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "461",
+          "type": "String",
+          "line": 277055
+        }
+      ],
+      "chinese_reference": "升为",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 683,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "Made",
+      "current_vi": "Được thăng quân hàm",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "462",
+          "type": "String",
+          "line": 277059
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 354015
+        }
+      ],
+      "reason": "After-action report meaning or placeholder binding may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "streak",
+      "current_vi": "vệt",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/film_look.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 148328
+        },
+        {
+          "script": "res://scripts/logistics/rts_closer.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 223899
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 276115
+        },
+        {
+          "script": "res://scripts/world/building.gdc",
+          "constant": "330",
+          "type": "String",
+          "line": 404854
+        },
+        {
+          "script": "res://scripts/world/ground_style.gdc",
+          "constant": "423",
+          "type": "String",
+          "line": 415582
+        },
+        {
+          "script": "res://scripts/world/hill_ruins.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 417602
+        },
+        {
+          "script": "res://scripts/world/village_house.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 439424
+        }
+      ],
+      "reason": "After-action report meaning or placeholder binding may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "sections",
+      "current_vi": "tổ",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 33379
+        },
+        {
+          "script": "res://scripts/core/save_codec.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 107038
+        },
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 107828
+        },
+        {
+          "script": "res://scripts/logistics/fob_house_dress.gdc",
+          "constant": "148",
+          "type": "String",
+          "line": 178927
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 226675
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "413",
+          "type": "String",
+          "line": 276867
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "1135",
+          "type": "String",
+          "line": 291446
+        },
+        {
+          "script": "res://scripts/world/camo_net.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 406790
+        },
+        {
+          "script": "res://scripts/world/defence_line.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 410001
+        },
+        {
+          "script": "res://scripts/world/hesco_line.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 417359
+        },
+        {
+          "script": "res://scripts/world/net_line.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 424123
+        },
+        {
+          "script": "res://scripts/world/run_nets.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 429707
+        },
+        {
+          "script": "res://scripts/world/trap_line.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 434956
+        },
+        {
+          "script": "res://scripts/world/wire_line.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 442044
+        }
+      ],
+      "reason": "After-action report meaning or placeholder binding may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "last",
+      "current_vi": "cuối cùng",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_dry.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 2916
+        },
+        {
+          "script": "res://scripts/ai/campaign_lines.gdc",
+          "constant": "128",
+          "type": "String",
+          "line": 3840
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_attention.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 4120
+        },
+        {
+          "script": "res://scripts/ai/dig_party.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 14164
+        },
+        {
+          "script": "res://scripts/ai/mind_dials.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 20985
+        },
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 36106
+        },
+        {
+          "script": "res://scripts/core/net_defend.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 64523
+        },
+        {
+          "script": "res://scripts/core/net_medical.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 80957
+        },
+        {
+          "script": "res://scripts/core/net_post_runners.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 84454
+        },
+        {
+          "script": "res://scripts/core/net_signs_test.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 87442
+        },
+        {
+          "script": "res://scripts/core/net_tunnel.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 90874
+        },
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": "688",
+          "type": "String",
+          "line": 112044
+        },
+        {
+          "script": "res://scripts/fx/wind_ambience.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 162229
+        },
+        {
+          "script": "res://scripts/logistics/campaign_economy.gdc",
+          "constant": "113",
+          "type": "String",
+          "line": 165709
+        },
+        {
+          "script": "res://scripts/logistics/campaign_exchange.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 166069
+        },
+        {
+          "script": "res://scripts/logistics/exp_general.gdc",
+          "constant": "123",
+          "type": "String",
+          "line": 175637
+        },
+        {
+          "script": "res://scripts/logistics/exp_v2.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 176177
+        },
+        {
+          "script": "res://scripts/logistics/gambit_answer.gdc",
+          "constant": "116",
+          "type": "String",
+          "line": 183539
+        },
+        {
+          "script": "res://scripts/logistics/gambit_arrive.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 184679
+        },
+        {
+          "script": "res://scripts/logistics/gambit_battle.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 185781
+        },
+        {
+          "script": "res://scripts/logistics/gambit_book.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 187019
+        },
+        {
+          "script": "res://scripts/logistics/gambit_closed.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 187641
+        },
+        {
+          "script": "res://scripts/logistics/gambit_dry.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 189557
+        },
+        {
+          "script": "res://scripts/logistics/gambit_finish.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 190081
+        },
+        {
+          "script": "res://scripts/logistics/gambit_foothold.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 191089
+        },
+        {
+          "script": "res://scripts/logistics/gambit_gatepost.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 191659
+        },
+        {
+          "script": "res://scripts/logistics/gambit_growth.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 192497
+        },
+        {
+          "script": "res://scripts/logistics/gambit_hunter.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 195045
+        },
+        {
+          "script": "res://scripts/logistics/gambit_last_men.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 195573
+        },
+        {
+          "script": "res://scripts/logistics/gambit_memory.gdc",
+          "constant": "7",
+          "type": "StringName",
+          "line": 197809
+        },
+        {
+          "script": "res://scripts/logistics/gambit_one_flag.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 199015
+        },
+        {
+          "script": "res://scripts/logistics/gambit_own_start.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 200303
+        },
+        {
+          "script": "res://scripts/logistics/gambit_race.gdc",
+          "constant": "135",
+          "type": "String",
+          "line": 202487
+        },
+        {
+          "script": "res://scripts/logistics/gambit_sprint.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 206163
+        },
+        {
+          "script": "res://scripts/logistics/gambit_strike.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 207615
+        },
+        {
+          "script": "res://scripts/logistics/gambit_wings.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 208927
+        },
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "202",
+          "type": "String",
+          "line": 210007
+        },
+        {
+          "script": "res://scripts/logistics/rebel_raiders.gdc",
+          "constant": "205",
+          "type": "String",
+          "line": 219158
+        },
+        {
+          "script": "res://scripts/logistics/repair_jobs.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 221142
+        },
+        {
+          "script": "res://scripts/logistics/rts_brain.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 223679
+        },
+        {
+          "script": "res://scripts/logistics/rts_force.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 227387
+        },
+        {
+          "script": "res://scripts/logistics/rts_strike_plan.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 234197
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 252412
+        },
+        {
+          "script": "res://scripts/modes/royale_ring.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 267754
+        },
+        {
+          "script": "res://scripts/modes/skirmish_lab.gdc",
+          "constant": "107",
+          "type": "String",
+          "line": 271076
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 274883
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 275755
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "252",
+          "type": "String",
+          "line": 277565
+        },
+        {
+          "script": "res://scripts/ui/campaign_delivery.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 281177
+        },
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 288078
+        },
+        {
+          "script": "res://scripts/ui/coach_arrow.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 290686
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 336257
+        },
+        {
+          "script": "res://scripts/ui/unit_marks.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 351801
+        },
+        {
+          "script": "res://scripts/units/crew_stand.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 360885
+        },
+        {
+          "script": "res://scripts/units/vault_take.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 378448
+        },
+        {
+          "script": "res://scripts/vehicles/smoke_launcher.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 389240
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": "285",
+          "type": "String",
+          "line": 397719
+        },
+        {
+          "script": "res://scripts/world/defence_line.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 409877
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": "202",
+          "type": "String",
+          "line": 420156
+        },
+        {
+          "script": "res://scripts/world/parl_front_stage.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 426132
+        }
+      ],
+      "reason": "After-action report meaning or placeholder binding may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "was ",
+      "current_vi": "trước là ",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "329",
+          "type": "String",
+          "line": 276511
+        }
+      ],
+      "reason": "After-action report meaning or placeholder binding may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "Their %s %s %s",
+      "current_vi": "%s %s %s của địch",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "331",
+          "type": "String",
+          "line": 276523
+        }
+      ],
+      "reason": "After-action report meaning or placeholder binding may differ from other contexts; no global override without actual display/source binding."
+    }
+  ],
+  "new_context_collisions": [
+    {
+      "key": "Made",
+      "current_vi": "Được thăng quân hàm",
+      "reason": "AAR promotion heading adjacent Rose to and military rank labels means Được thăng quân hàm, while wiki_page Made follows made and Card, supply/asset data; wiki may be production/creation label. Do not globally replace without actual display context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "462",
+          "type": "String",
+          "line": 277059
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 354015
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    }
+  ]
+}

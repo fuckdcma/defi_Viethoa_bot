@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 681,
+  "proposed_count": 683,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -14085,6 +14085,38 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "rose to",
+      "base_vi": "thăng cấp lên",
+      "proposed_vi": "được thăng quân hàm lên",
+      "reason": "Exact after-action rank promotion narration; use military rank term rather than generic level-up.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "261",
+          "type": "String",
+          "line": 276215
+        }
+      ],
+      "chinese_reference": "升为",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Rose to",
+      "base_vi": "Thăng cấp lên",
+      "proposed_vi": "Được thăng quân hàm lên",
+      "reason": "Exact after-action rank promotion heading, same terminology as lowercase narrative form.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "461",
+          "type": "String",
+          "line": 277055
+        }
+      ],
+      "chinese_reference": "升为",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -16211,6 +16243,26 @@
         }
       ],
       "status": "DYNAMIC_SUFFIX_CONTEXT_PENDING"
+    },
+    {
+      "key": "Made",
+      "current_vi": "Được thăng quân hàm",
+      "reason": "AAR promotion heading adjacent Rose to and military rank labels means Được thăng quân hàm, while wiki_page Made follows made and Card, supply/asset data; wiki may be production/creation label. Do not globally replace without actual display context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "462",
+          "type": "String",
+          "line": 277059
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 354015
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
     }
   ],
   "superseded_proposals": [
@@ -16262,7 +16314,7 @@
     }
   ],
   "latest_batch": {
-    "seq": 567,
+    "seq": 568,
     "new": 2,
     "V02_frozen": true
   }
