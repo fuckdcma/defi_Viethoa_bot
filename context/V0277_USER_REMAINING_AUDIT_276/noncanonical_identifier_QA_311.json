@@ -1,0 +1,2777 @@
+{
+  "build": "27690032",
+  "source_report": "source_extraction_gap_QA_308.json",
+  "reviewed_singleword_noncanonical": 69,
+  "remaining_singleword_noncanonical_pending": 3756,
+  "decisions": [
+    {
+      "key": "LeftHand",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1675,
+          "line": 40949
+        },
+        {
+          "script": "res://scripts/core/net_climb_take_test.gdc",
+          "constant": 64,
+          "line": 60301
+        },
+        {
+          "script": "res://scripts/core/net_vault_take_test.gdc",
+          "constant": 119,
+          "line": 91796
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 27,
+          "line": 143339
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 30,
+          "line": 358303
+        },
+        {
+          "script": "res://scripts/units/blind_take.gdc",
+          "constant": 117,
+          "line": 358537
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "constant": 51,
+          "line": 359581
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 105,
+          "line": 360043
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 108,
+          "line": 362062
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 13,
+          "line": 362456
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 5,
+          "line": 363028
+        },
+        {
+          "script": "res://scripts/units/lip_take.gdc",
+          "constant": 89,
+          "line": 366095
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 24,
+          "line": 366841
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 27,
+          "line": 367043
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 82,
+          "line": 367495
+        },
+        {
+          "script": "res://scripts/units/melee_anim.gdc",
+          "constant": 68,
+          "line": 367685
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 38,
+          "line": 369341
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 30,
+          "line": 369521
+        },
+        {
+          "script": "res://scripts/units/rope_take.gdc",
+          "constant": 55,
+          "line": 371495
+        },
+        {
+          "script": "res://scripts/units/scoot_take.gdc",
+          "constant": 66,
+          "line": 372545
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 20,
+          "line": 372775
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 19,
+          "line": 377503
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 15,
+          "line": 377578
+        },
+        {
+          "script": "res://scripts/units/trench_climb_take.gdc",
+          "constant": 57,
+          "line": 377900
+        }
+      ]
+    },
+    {
+      "key": "RightHand",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1676,
+          "line": 40953
+        },
+        {
+          "script": "res://scripts/core/net_climb_take_test.gdc",
+          "constant": 65,
+          "line": 60305
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 31,
+          "line": 143355
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 31,
+          "line": 358307
+        },
+        {
+          "script": "res://scripts/units/blind_take.gdc",
+          "constant": 98,
+          "line": 358825
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "constant": 52,
+          "line": 359585
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 106,
+          "line": 360047
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 109,
+          "line": 362066
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 6,
+          "line": 363048
+        },
+        {
+          "script": "res://scripts/units/lip_take.gdc",
+          "constant": 79,
+          "line": 366071
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 62,
+          "line": 366933
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 30,
+          "line": 367059
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 83,
+          "line": 367499
+        },
+        {
+          "script": "res://scripts/units/melee_anim.gdc",
+          "constant": 69,
+          "line": 367689
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 39,
+          "line": 369345
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 34,
+          "line": 369537
+        },
+        {
+          "script": "res://scripts/units/rope_take.gdc",
+          "constant": 56,
+          "line": 371499
+        },
+        {
+          "script": "res://scripts/units/run_cover_take.gdc",
+          "constant": 65,
+          "line": 371943
+        },
+        {
+          "script": "res://scripts/units/scoot_take.gdc",
+          "constant": 67,
+          "line": 372549
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 21,
+          "line": 372783
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 23,
+          "line": 377523
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 29,
+          "line": 377630
+        },
+        {
+          "script": "res://scripts/units/trench_climb_take.gdc",
+          "constant": 58,
+          "line": 377904
+        }
+      ]
+    },
+    {
+      "key": "UpperChest",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1670,
+          "line": 40929
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 17,
+          "line": 143311
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 18,
+          "line": 358251
+        },
+        {
+          "script": "res://scripts/units/blind_take.gdc",
+          "constant": 118,
+          "line": 358541
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 99,
+          "line": 360579
+        },
+        {
+          "script": "res://scripts/units/cover_take_pose.gdc",
+          "constant": 25,
+          "line": 360585
+        },
+        {
+          "script": "res://scripts/units/cqb_pose.gdc",
+          "constant": 14,
+          "line": 360779
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 25,
+          "line": 361812
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 7,
+          "line": 362524
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 4,
+          "line": 362992
+        },
+        {
+          "script": "res://scripts/units/hurt_life.gdc",
+          "constant": 37,
+          "line": 364772
+        },
+        {
+          "script": "res://scripts/units/hurt_take.gdc",
+          "constant": 85,
+          "line": 365103
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 29,
+          "line": 366857
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 5,
+          "line": 367091
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 24,
+          "line": 369289
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 24,
+          "line": 369493
+        },
+        {
+          "script": "res://scripts/units/scoot_body.gdc",
+          "constant": 123,
+          "line": 372125
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 303,
+          "line": 377051
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 13,
+          "line": 377479
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 20,
+          "line": 377594
+        },
+        {
+          "script": "res://scripts/units/wall_take.gdc",
+          "constant": 36,
+          "line": 380486
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 28,
+          "line": 427260
+        }
+      ]
+    },
+    {
+      "key": "LeftUpperArm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1673,
+          "line": 40941
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 24,
+          "line": 143331
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 26,
+          "line": 358287
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "constant": 66,
+          "line": 359605
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 101,
+          "line": 360027
+        },
+        {
+          "script": "res://scripts/units/dive_take.gdc",
+          "constant": 38,
+          "line": 361746
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 110,
+          "line": 362070
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 11,
+          "line": 362448
+        },
+        {
+          "script": "res://scripts/units/medevac_body.gdc",
+          "constant": 66,
+          "line": 366645
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 59,
+          "line": 366921
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 25,
+          "line": 367035
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 77,
+          "line": 367475
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 29,
+          "line": 369305
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 28,
+          "line": 369509
+        },
+        {
+          "script": "res://scripts/units/rise_anim.gdc",
+          "constant": 73,
+          "line": 371251
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 12,
+          "line": 372643
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": 1172,
+          "line": 374043
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 17,
+          "line": 377495
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 24,
+          "line": 377610
+        }
+      ]
+    },
+    {
+      "key": "RightUpperArm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 29,
+          "line": 143343
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 27,
+          "line": 358291
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "constant": 67,
+          "line": 359609
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 102,
+          "line": 360031
+        },
+        {
+          "script": "res://scripts/units/dive_take.gdc",
+          "constant": 39,
+          "line": 361750
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 111,
+          "line": 362074
+        },
+        {
+          "script": "res://scripts/units/medevac_body.gdc",
+          "constant": 67,
+          "line": 366649
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 60,
+          "line": 366925
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 28,
+          "line": 367047
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 78,
+          "line": 367479
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 32,
+          "line": 369317
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 32,
+          "line": 369529
+        },
+        {
+          "script": "res://scripts/units/rise_anim.gdc",
+          "constant": 74,
+          "line": 371255
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 14,
+          "line": 372707
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": 1173,
+          "line": 374047
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 21,
+          "line": 377515
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 27,
+          "line": 377622
+        }
+      ]
+    },
+    {
+      "key": "LeftFoot",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1678,
+          "line": 40961
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 35,
+          "line": 143367
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 109,
+          "line": 360059
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 17,
+          "line": 361780
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 96,
+          "line": 362350
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 14,
+          "line": 362460
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 9,
+          "line": 363080
+        },
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 111,
+          "line": 363130
+        },
+        {
+          "script": "res://scripts/units/hurt_take.gdc",
+          "constant": 82,
+          "line": 365091
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 79,
+          "line": 367483
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 40,
+          "line": 369349
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 37,
+          "line": 369549
+        },
+        {
+          "script": "res://scripts/units/run_cover_take.gdc",
+          "constant": 71,
+          "line": 371959
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 22,
+          "line": 372811
+        },
+        {
+          "script": "res://scripts/units/wall_take.gdc",
+          "constant": 34,
+          "line": 380478
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 33,
+          "line": 427280
+        }
+      ]
+    },
+    {
+      "key": "RightFoot",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 39,
+          "line": 143379
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 110,
+          "line": 360067
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 21,
+          "line": 361796
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 98,
+          "line": 362358
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 15,
+          "line": 362464
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 10,
+          "line": 362928
+        },
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 112,
+          "line": 363134
+        },
+        {
+          "script": "res://scripts/units/hurt_take.gdc",
+          "constant": 83,
+          "line": 365095
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 80,
+          "line": 367491
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 41,
+          "line": 369353
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 41,
+          "line": 369569
+        },
+        {
+          "script": "res://scripts/units/run_cover_take.gdc",
+          "constant": 72,
+          "line": 371963
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 23,
+          "line": 372831
+        },
+        {
+          "script": "res://scripts/units/wall_take.gdc",
+          "constant": 35,
+          "line": 380482
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 36,
+          "line": 427292
+        }
+      ]
+    },
+    {
+      "key": "LeftLowerArm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1674,
+          "line": 40945
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 25,
+          "line": 143335
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 28,
+          "line": 358295
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 103,
+          "line": 360035
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 12,
+          "line": 362452
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 25,
+          "line": 366845
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 26,
+          "line": 367039
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 30,
+          "line": 369309
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 29,
+          "line": 369513
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 13,
+          "line": 372675
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": 575,
+          "line": 375147
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 18,
+          "line": 377499
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 25,
+          "line": 377614
+        }
+      ]
+    },
+    {
+      "key": "LeftLowerLeg",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1677,
+          "line": 40957
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 33,
+          "line": 143363
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 107,
+          "line": 360051
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 16,
+          "line": 361776
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 7,
+          "line": 363072
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 84,
+          "line": 367503
+        },
+        {
+          "script": "res://scripts/units/melee_anim.gdc",
+          "constant": 71,
+          "line": 367701
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 35,
+          "line": 369329
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 36,
+          "line": 369545
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 17,
+          "line": 372759
+        },
+        {
+          "script": "res://scripts/units/slide_anim.gdc",
+          "constant": 27,
+          "line": 373395
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 32,
+          "line": 427276
+        }
+      ]
+    },
+    {
+      "key": "LeftToes",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/units/breach_foot.gdc",
+          "constant": 15,
+          "line": 359421
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 18,
+          "line": 361784
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 97,
+          "line": 362354
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 19,
+          "line": 362940
+        },
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 109,
+          "line": 363118
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 38,
+          "line": 369553
+        },
+        {
+          "script": "res://scripts/units/ride_anim.gdc",
+          "constant": 34,
+          "line": 369697
+        },
+        {
+          "script": "res://scripts/units/slide_anim.gdc",
+          "constant": 25,
+          "line": 373387
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 403,
+          "line": 377187
+        },
+        {
+          "script": "res://scripts/units/trench_climb_pose.gdc",
+          "constant": 14,
+          "line": 377762
+        },
+        {
+          "script": "res://scripts/units/trench_climb_take.gdc",
+          "constant": 59,
+          "line": 377908
+        },
+        {
+          "script": "res://scripts/units/trench_drop_take.gdc",
+          "constant": 69,
+          "line": 378062
+        }
+      ]
+    },
+    {
+      "key": "RightLowerArm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 30,
+          "line": 143351
+        },
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 29,
+          "line": 358299
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 104,
+          "line": 360039
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 61,
+          "line": 366929
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 29,
+          "line": 367051
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 33,
+          "line": 369321
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 33,
+          "line": 369533
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 15,
+          "line": 372743
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": 576,
+          "line": 375151
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 22,
+          "line": 377519
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 28,
+          "line": 377626
+        }
+      ]
+    },
+    {
+      "key": "RightLowerLeg",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 38,
+          "line": 143375
+        },
+        {
+          "script": "res://scripts/units/cover_take.gdc",
+          "constant": 108,
+          "line": 360055
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 20,
+          "line": 361792
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 8,
+          "line": 363076
+        },
+        {
+          "script": "res://scripts/units/medevac_take.gdc",
+          "constant": 85,
+          "line": 367507
+        },
+        {
+          "script": "res://scripts/units/melee_anim.gdc",
+          "constant": 73,
+          "line": 367709
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 37,
+          "line": 369337
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 40,
+          "line": 369565
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 19,
+          "line": 372767
+        },
+        {
+          "script": "res://scripts/units/slide_anim.gdc",
+          "constant": 28,
+          "line": 373399
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 35,
+          "line": 427288
+        }
+      ]
+    },
+    {
+      "key": "RightToes",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/units/breach_foot.gdc",
+          "constant": 16,
+          "line": 359425
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 22,
+          "line": 361800
+        },
+        {
+          "script": "res://scripts/units/drag_take.gdc",
+          "constant": 99,
+          "line": 362362
+        },
+        {
+          "script": "res://scripts/units/fluid_take.gdc",
+          "constant": 20,
+          "line": 362944
+        },
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 110,
+          "line": 363126
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 42,
+          "line": 369573
+        },
+        {
+          "script": "res://scripts/units/ride_anim.gdc",
+          "constant": 35,
+          "line": 369701
+        },
+        {
+          "script": "res://scripts/units/slide_anim.gdc",
+          "constant": 26,
+          "line": 373391
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 404,
+          "line": 377191
+        },
+        {
+          "script": "res://scripts/units/trench_climb_take.gdc",
+          "constant": 60,
+          "line": 377912
+        },
+        {
+          "script": "res://scripts/units/trench_drop_take.gdc",
+          "constant": 70,
+          "line": 378066
+        }
+      ]
+    },
+    {
+      "key": "LeftUpperLeg",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 960,
+          "line": 48185
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 32,
+          "line": 143359
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 15,
+          "line": 361772
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 29,
+          "line": 362488
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 34,
+          "line": 369325
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 35,
+          "line": 369541
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 16,
+          "line": 372747
+        },
+        {
+          "script": "res://scripts/units/snap_turn.gdc",
+          "constant": 11,
+          "line": 373429
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 31,
+          "line": 427272
+        }
+      ]
+    },
+    {
+      "key": "RightUpperLeg",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 961,
+          "line": 48189
+        },
+        {
+          "script": "res://scripts/fx/blood_body.gdc",
+          "constant": 37,
+          "line": 143371
+        },
+        {
+          "script": "res://scripts/units/door_kick.gdc",
+          "constant": 19,
+          "line": 361788
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 30,
+          "line": 362492
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 36,
+          "line": 369333
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 39,
+          "line": 369557
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "constant": 18,
+          "line": 372763
+        },
+        {
+          "script": "res://scripts/units/snap_turn.gdc",
+          "constant": 12,
+          "line": 373433
+        },
+        {
+          "script": "res://scripts/world/plank_duck.gdc",
+          "constant": 34,
+          "line": 427284
+        }
+      ]
+    },
+    {
+      "key": "LeftShoulder",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 24,
+          "line": 358279
+        },
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 10,
+          "line": 362444
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 28,
+          "line": 369301
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 27,
+          "line": 369505
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 326,
+          "line": 377103
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 16,
+          "line": 377491
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 23,
+          "line": 377606
+        }
+      ]
+    },
+    {
+      "key": "RightShoulder",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skeletal rig bone names in CamelCase. Repeated in animation/pose/body and core test source; preserve literal bone lookup names, not natural dialogue.",
+      "neighbor_anchors": [
+        "game.gdc #1669–1678: Spine, UpperChest, Neck, Head, LeftUpperArm, LeftLowerArm, LeftHand, RightHand, LeftLowerLeg, LeftFoot",
+        "game.gdc #960–961: LeftUpperLeg, RightUpperLeg",
+        "blind_body.gdc #22–27: LeftEye, RightEye, LeftShoulder, RightShoulder, LeftUpperArm, RightUpperArm"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "constant": 25,
+          "line": 358283
+        },
+        {
+          "script": "res://scripts/units/ragdoll.gdc",
+          "constant": 31,
+          "line": 369313
+        },
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 31,
+          "line": 369525
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 327,
+          "line": 377107
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 20,
+          "line": 377511
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 26,
+          "line": 377618
+        }
+      ]
+    },
+    {
+      "key": "UpperLeg",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact limb/bone-name suffixes, paired with Hand, Foot and associated skeletal references; preserve rig identifiers.",
+      "neighbor_anchors": [
+        "para_canopy.gdc #65–76: UpperArm, LowerArm, Hand, UpperLeg, LowerLeg, Foot",
+        "royale_drop.gdc corresponding bone-name schema"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/para_canopy.gdc",
+          "constant": 74,
+          "line": 153243
+        },
+        {
+          "script": "res://scripts/modes/royale_drop.gdc",
+          "constant": 104,
+          "line": 267178
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "constant": 46,
+          "line": 359565
+        },
+        {
+          "script": "res://scripts/units/grounded_gait.gdc",
+          "constant": 86,
+          "line": 363618
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 39,
+          "line": 366885
+        },
+        {
+          "script": "res://scripts/units/para_landing.gdc",
+          "constant": 33,
+          "line": 368495
+        },
+        {
+          "script": "res://scripts/units/plate_swing.gdc",
+          "constant": 28,
+          "line": 368563
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 304,
+          "line": 377055
+        }
+      ]
+    },
+    {
+      "key": "LowerLeg",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact limb/bone-name suffixes, paired with Hand, Foot and associated skeletal references; preserve rig identifiers.",
+      "neighbor_anchors": [
+        "para_canopy.gdc #65–76: UpperArm, LowerArm, Hand, UpperLeg, LowerLeg, Foot",
+        "royale_drop.gdc corresponding bone-name schema"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/para_canopy.gdc",
+          "constant": 75,
+          "line": 153247
+        },
+        {
+          "script": "res://scripts/modes/royale_drop.gdc",
+          "constant": 105,
+          "line": 267182
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "constant": 47,
+          "line": 359569
+        },
+        {
+          "script": "res://scripts/units/grounded_gait.gdc",
+          "constant": 87,
+          "line": 363622
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 38,
+          "line": 366881
+        },
+        {
+          "script": "res://scripts/units/para_landing.gdc",
+          "constant": 34,
+          "line": 368499
+        },
+        {
+          "script": "res://scripts/units/plate_swing.gdc",
+          "constant": 29,
+          "line": 368567
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 305,
+          "line": 377059
+        }
+      ]
+    },
+    {
+      "key": "UpperArm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact limb/bone-name suffixes, paired with Hand, Foot and associated skeletal references; preserve rig identifiers.",
+      "neighbor_anchors": [
+        "para_canopy.gdc #65–76: UpperArm, LowerArm, Hand, UpperLeg, LowerLeg, Foot",
+        "royale_drop.gdc corresponding bone-name schema"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/para_canopy.gdc",
+          "constant": 65,
+          "line": 153227
+        },
+        {
+          "script": "res://scripts/modes/royale_drop.gdc",
+          "constant": 99,
+          "line": 267350
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 37,
+          "line": 366877
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 43,
+          "line": 367075
+        },
+        {
+          "script": "res://scripts/units/para_landing.gdc",
+          "constant": 30,
+          "line": 368483
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 298,
+          "line": 377031
+        }
+      ]
+    },
+    {
+      "key": "LowerArm",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact limb/bone-name suffixes, paired with Hand, Foot and associated skeletal references; preserve rig identifiers.",
+      "neighbor_anchors": [
+        "para_canopy.gdc #65–76: UpperArm, LowerArm, Hand, UpperLeg, LowerLeg, Foot",
+        "royale_drop.gdc corresponding bone-name schema"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/para_canopy.gdc",
+          "constant": 66,
+          "line": 153231
+        },
+        {
+          "script": "res://scripts/modes/royale_drop.gdc",
+          "constant": 100,
+          "line": 267170
+        },
+        {
+          "script": "res://scripts/units/medevac_grip.gdc",
+          "constant": 36,
+          "line": 366873
+        },
+        {
+          "script": "res://scripts/units/medevac_hang.gdc",
+          "constant": 44,
+          "line": 367079
+        },
+        {
+          "script": "res://scripts/units/para_landing.gdc",
+          "constant": 31,
+          "line": 368487
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 299,
+          "line": 377035
+        }
+      ]
+    },
+    {
+      "key": "AnimationPlayer",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine/Godot class or resource type identifiers; not natural UI phrases.",
+      "neighbor_anchors": [
+        "game.gdc #679–682: soldier.glb, AnimationPlayer, Skeleton3D, Root",
+        "battle_shouts.gdc #363–366: east_man1, files, AudioStream, BLUE",
+        "perf_map_parts.gdc #343–347: material record, MultiMesh, formatting",
+        "mp_split.gdc #43–47: MpSplit, headless, SteamMultiplayerPeer, --host, --port="
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 680,
+          "line": 47485
+        },
+        {
+          "script": "res://scripts/units/blind_take.gdc",
+          "constant": 128,
+          "line": 358573
+        },
+        {
+          "script": "res://scripts/units/lip_take.gdc",
+          "constant": 96,
+          "line": 366115
+        },
+        {
+          "script": "res://scripts/units/run_cover_take.gdc",
+          "constant": 91,
+          "line": 372027
+        },
+        {
+          "script": "res://scripts/units/scoot_take.gdc",
+          "constant": 79,
+          "line": 372581
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": 363,
+          "line": 374607
+        }
+      ]
+    },
+    {
+      "key": "AudioStream",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine/Godot class or resource type identifiers; not natural UI phrases.",
+      "neighbor_anchors": [
+        "game.gdc #679–682: soldier.glb, AnimationPlayer, Skeleton3D, Root",
+        "battle_shouts.gdc #363–366: east_man1, files, AudioStream, BLUE",
+        "perf_map_parts.gdc #343–347: material record, MultiMesh, formatting",
+        "mp_split.gdc #43–47: MpSplit, headless, SteamMultiplayerPeer, --host, --port="
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": 365,
+          "line": 140621
+        },
+        {
+          "script": "res://scripts/fx/blast_sound.gdc",
+          "constant": 190,
+          "line": 142437
+        },
+        {
+          "script": "res://scripts/fx/cqb_gunfire.gdc",
+          "constant": 71,
+          "line": 145517
+        },
+        {
+          "script": "res://scripts/fx/gunfire.gdc",
+          "constant": 146,
+          "line": 148956
+        },
+        {
+          "script": "res://scripts/fx/menu_music.gdc",
+          "constant": 26,
+          "line": 151931
+        },
+        {
+          "script": "res://scripts/fx/radio_book.gdc",
+          "constant": 22,
+          "line": 154441
+        }
+      ]
+    },
+    {
+      "key": "MultiMesh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine/Godot class or resource type identifiers; not natural UI phrases.",
+      "neighbor_anchors": [
+        "game.gdc #679–682: soldier.glb, AnimationPlayer, Skeleton3D, Root",
+        "battle_shouts.gdc #363–366: east_man1, files, AudioStream, BLUE",
+        "perf_map_parts.gdc #343–347: material record, MultiMesh, formatting",
+        "mp_split.gdc #43–47: MpSplit, headless, SteamMultiplayerPeer, --host, --port="
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 345,
+          "line": 99530
+        },
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 113,
+          "line": 107164
+        },
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 960,
+          "line": 113252
+        }
+      ]
+    },
+    {
+      "key": "SteamMultiplayerPeer",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine/Godot class or resource type identifiers; not natural UI phrases.",
+      "neighbor_anchors": [
+        "game.gdc #679–682: soldier.glb, AnimationPlayer, Skeleton3D, Root",
+        "battle_shouts.gdc #363–366: east_man1, files, AudioStream, BLUE",
+        "perf_map_parts.gdc #343–347: material record, MultiMesh, formatting",
+        "mp_split.gdc #43–47: MpSplit, headless, SteamMultiplayerPeer, --host, --port="
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/mp_split.gdc",
+          "constant": 45,
+          "line": 54225
+        },
+        {
+          "script": "res://scripts/core/net.gdc",
+          "constant": 94,
+          "line": 55419
+        }
+      ]
+    },
+    {
+      "key": "TankPit",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1616,
+          "line": 40713
+        },
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": 272,
+          "line": 94340
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 90,
+          "line": 99870
+        },
+        {
+          "script": "res://scripts/modes/war_keeps.gdc",
+          "constant": 50,
+          "line": 273818
+        }
+      ]
+    },
+    {
+      "key": "TownFlag",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 101,
+          "line": 98534
+        },
+        {
+          "script": "res://scripts/core/save_rules.gdc",
+          "constant": 878,
+          "line": 112888
+        },
+        {
+          "script": "res://scripts/world/parliament_stage.gdc",
+          "constant": 102,
+          "line": 426692
+        },
+        {
+          "script": "res://scripts/world/town_flag.gdc",
+          "constant": 16,
+          "line": 434798
+        }
+      ]
+    },
+    {
+      "key": "TrenchRuns",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": 115,
+          "line": 97458
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 87,
+          "line": 99854
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 83,
+          "line": 398371
+        }
+      ]
+    },
+    {
+      "key": "FarGround",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": 129,
+          "line": 97518
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 49,
+          "line": 99686
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 112,
+          "line": 397443
+        }
+      ]
+    },
+    {
+      "key": "FloorBody",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": 130,
+          "line": 97526
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 50,
+          "line": 99694
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 303,
+          "line": 397791
+        }
+      ]
+    },
+    {
+      "key": "WallHearts",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": 135,
+          "line": 97546
+        },
+        {
+          "script": "res://scripts/world/ground_style.gdc",
+          "constant": 647,
+          "line": 416110
+        },
+        {
+          "script": "res://scripts/world/wall_cut.gdc",
+          "constant": 50,
+          "line": 440822
+        }
+      ]
+    },
+    {
+      "key": "VillageGlass",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 68,
+          "line": 99770
+        },
+        {
+          "script": "res://scripts/world/vh_kit.gdc",
+          "constant": 89,
+          "line": 438504
+        },
+        {
+          "script": "res://scripts/world/village_glass.gdc",
+          "constant": 47,
+          "line": 439234
+        }
+      ]
+    },
+    {
+      "key": "VillageDoors",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 69,
+          "line": 99774
+        },
+        {
+          "script": "res://scripts/world/vh_kit.gdc",
+          "constant": 90,
+          "line": 438512
+        },
+        {
+          "script": "res://scripts/world/village_doors.gdc",
+          "constant": 38,
+          "line": 438558
+        }
+      ]
+    },
+    {
+      "key": "CityCars",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 78,
+          "line": 99814
+        },
+        {
+          "script": "res://scripts/world/city_cars.gdc",
+          "constant": 129,
+          "line": 407530
+        },
+        {
+          "script": "res://scripts/world/street_props.gdc",
+          "constant": 14,
+          "line": 430398
+        }
+      ]
+    },
+    {
+      "key": "WallStones",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": 134,
+          "line": 97542
+        },
+        {
+          "script": "res://scripts/world/ground_style.gdc",
+          "constant": 646,
+          "line": 416106
+        }
+      ]
+    },
+    {
+      "key": "FelledPictures",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 103,
+          "line": 98542
+        },
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "constant": 987,
+          "line": 434296
+        }
+      ]
+    },
+    {
+      "key": "TerrainProps",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 104,
+          "line": 98546
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 102,
+          "line": 397403
+        }
+      ]
+    },
+    {
+      "key": "PanelBlock",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 60,
+          "line": 99738
+        },
+        {
+          "script": "res://scripts/world/panel_block.gdc",
+          "constant": 63,
+          "line": 424831
+        }
+      ]
+    },
+    {
+      "key": "IndHall",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 61,
+          "line": 99742
+        },
+        {
+          "script": "res://scripts/world/ind_hall.gdc",
+          "constant": 36,
+          "line": 418906
+        }
+      ]
+    },
+    {
+      "key": "IndYard",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 62,
+          "line": 99746
+        },
+        {
+          "script": "res://scripts/world/ind_yard.gdc",
+          "constant": 24,
+          "line": 419216
+        }
+      ]
+    },
+    {
+      "key": "RoomKit",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 65,
+          "line": 99758
+        },
+        {
+          "script": "res://scripts/world/room_real.gdc",
+          "constant": 114,
+          "line": 429371
+        }
+      ]
+    },
+    {
+      "key": "ParlGlass",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 67,
+          "line": 99766
+        },
+        {
+          "script": "res://scripts/world/parl_glass.gdc",
+          "constant": 3,
+          "line": 426250
+        }
+      ]
+    },
+    {
+      "key": "StoneWalls",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 73,
+          "line": 99794
+        },
+        {
+          "script": "res://scripts/world/village_dress.gdc",
+          "constant": 123,
+          "line": 438688
+        }
+      ]
+    },
+    {
+      "key": "MudWalls",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 74,
+          "line": 99798
+        },
+        {
+          "script": "res://scripts/world/desert_villages.gdc",
+          "constant": 20,
+          "line": 410839
+        }
+      ]
+    },
+    {
+      "key": "WallFoot",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 75,
+          "line": 99802
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 103,
+          "line": 397407
+        }
+      ]
+    },
+    {
+      "key": "StreetProps",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 76,
+          "line": 99806
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 94,
+          "line": 398415
+        }
+      ]
+    },
+    {
+      "key": "CityProps",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 77,
+          "line": 99810
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 96,
+          "line": 398423
+        }
+      ]
+    },
+    {
+      "key": "VillagePark",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 79,
+          "line": 99818
+        },
+        {
+          "script": "res://scripts/world/village_dress.gdc",
+          "constant": 109,
+          "line": 438632
+        }
+      ]
+    },
+    {
+      "key": "FarmProps",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 80,
+          "line": 99826
+        },
+        {
+          "script": "res://scripts/world/village_dress.gdc",
+          "constant": 329,
+          "line": 438996
+        }
+      ]
+    },
+    {
+      "key": "CityYards",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 81,
+          "line": 99830
+        },
+        {
+          "script": "res://scripts/world/city_yards.gdc",
+          "constant": 91,
+          "line": 408695
+        }
+      ]
+    },
+    {
+      "key": "RoadPlanks",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 82,
+          "line": 99834
+        },
+        {
+          "script": "res://scripts/world/road_planks.gdc",
+          "constant": 15,
+          "line": 427865
+        }
+      ]
+    },
+    {
+      "key": "GrassSkirt",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 83,
+          "line": 99838
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 104,
+          "line": 397411
+        }
+      ]
+    },
+    {
+      "key": "GrassBlades",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Scene/geometry node or performance-map category keys. Exact compiled CamelCase names recur in scene-producing scripts, while descriptive labels are separate uppercase constants. Preserve node/filter keys; diagnostic UI may display them as identifiers.",
+      "neighbor_anchors": [
+        "perf_map_parts.gdc #60–104: PanelBlock, IndHall, IndYard, RoomKit, ParlGlass, VillageGlass, VillageDoors, StoneWalls, MudWalls, WallFoot, StreetProps, CityProps, CityCars, VillagePark, FarmProps, CityYards, RoadPlanks, GrassSkirt, GrassBlades, TrenchRuns, TankPit, TownFlag, WallNet, FelledPictures, TerrainProps; neighboring CARS AND STREET THINGS, WALLS AND FENCES",
+        "perf_lab_switches.gdc #113–137: TrenchRuns, FarGround, FloorBody, WallStones, WallHearts; separate category label TREES AND PLANTS",
+        "game.gdc #1614–1617: tower, pit, TankPit, Tower"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": 84,
+          "line": 99842
+        },
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 106,
+          "line": 397419
+        }
+      ]
+    },
+    {
+      "key": "MallWalls",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mall scene construction component node names; source context is scene geometry data, not translated signage.",
+      "neighbor_anchors": [
+        "borgo_masonry.gdc #15–18: MallWalls, Canopy, ShopWindows, FloorShade; separate shop geometry references",
+        "borgo_shop.gdc #464–465: ShopFront, ShopGlass; repeated exact component names"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_masonry.gdc",
+          "constant": 15,
+          "line": 402270
+        },
+        {
+          "script": "res://scripts/world/borgo_scars.gdc",
+          "constant": 25,
+          "line": 403490
+        },
+        {
+          "script": "res://scripts/world/mall_look.gdc",
+          "constant": 128,
+          "line": 421812
+        },
+        {
+          "script": "res://scripts/world/mall_section.gdc",
+          "constant": 56,
+          "line": 422420
+        }
+      ]
+    },
+    {
+      "key": "ShopWindows",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mall scene construction component node names; source context is scene geometry data, not translated signage.",
+      "neighbor_anchors": [
+        "borgo_masonry.gdc #15–18: MallWalls, Canopy, ShopWindows, FloorShade; separate shop geometry references",
+        "borgo_shop.gdc #464–465: ShopFront, ShopGlass; repeated exact component names"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_masonry.gdc",
+          "constant": 17,
+          "line": 402278
+        },
+        {
+          "script": "res://scripts/world/borgo_scars.gdc",
+          "constant": 29,
+          "line": 403506
+        },
+        {
+          "script": "res://scripts/world/borgo_shop.gdc",
+          "constant": 75,
+          "line": 403926
+        },
+        {
+          "script": "res://scripts/world/mall_section.gdc",
+          "constant": 58,
+          "line": 422428
+        }
+      ]
+    },
+    {
+      "key": "FloorShade",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mall scene construction component node names; source context is scene geometry data, not translated signage.",
+      "neighbor_anchors": [
+        "borgo_masonry.gdc #15–18: MallWalls, Canopy, ShopWindows, FloorShade; separate shop geometry references",
+        "borgo_shop.gdc #464–465: ShopFront, ShopGlass; repeated exact component names"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_masonry.gdc",
+          "constant": 18,
+          "line": 402282
+        },
+        {
+          "script": "res://scripts/world/mall_section.gdc",
+          "constant": 70,
+          "line": 422468
+        }
+      ]
+    },
+    {
+      "key": "ShopFront",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mall scene construction component node names; source context is scene geometry data, not translated signage.",
+      "neighbor_anchors": [
+        "borgo_masonry.gdc #15–18: MallWalls, Canopy, ShopWindows, FloorShade; separate shop geometry references",
+        "borgo_shop.gdc #464–465: ShopFront, ShopGlass; repeated exact component names"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_masonry.gdc",
+          "constant": 21,
+          "line": 402298
+        },
+        {
+          "script": "res://scripts/world/borgo_shop.gdc",
+          "constant": 464,
+          "line": 403810
+        }
+      ]
+    },
+    {
+      "key": "ShopGlass",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mall scene construction component node names; source context is scene geometry data, not translated signage.",
+      "neighbor_anchors": [
+        "borgo_masonry.gdc #15–18: MallWalls, Canopy, ShopWindows, FloorShade; separate shop geometry references",
+        "borgo_shop.gdc #464–465: ShopFront, ShopGlass; repeated exact component names"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_masonry.gdc",
+          "constant": 22,
+          "line": 402302
+        },
+        {
+          "script": "res://scripts/world/borgo_shop.gdc",
+          "constant": 465,
+          "line": 403814
+        }
+      ]
+    },
+    {
+      "key": "MallFloor",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mall scene construction component node names; source context is scene geometry data, not translated signage.",
+      "neighbor_anchors": [
+        "borgo_masonry.gdc #15–18: MallWalls, Canopy, ShopWindows, FloorShade; separate shop geometry references",
+        "borgo_shop.gdc #464–465: ShopFront, ShopGlass; repeated exact component names"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_shop.gdc",
+          "constant": 78,
+          "line": 403934
+        },
+        {
+          "script": "res://scripts/world/mall_look.gdc",
+          "constant": 102,
+          "line": 421748
+        }
+      ]
+    },
+    {
+      "key": "FilmLook",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact rendering/camera component node names. Preserve internal identifiers; player options have separate human-readable labels.",
+      "neighbor_anchors": [
+        "game.gdc #306–312: fx_wait, fx, FilmLook, EdgeBokeh, TurnBlur, MenMask, script resource",
+        "game.gdc #787–792: --oldcamclock, --oldpausedturn, UnitCam"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 308,
+          "line": 46089
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 181,
+          "line": 96252
+        }
+      ]
+    },
+    {
+      "key": "EdgeBokeh",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact rendering/camera component node names. Preserve internal identifiers; player options have separate human-readable labels.",
+      "neighbor_anchors": [
+        "game.gdc #306–312: fx_wait, fx, FilmLook, EdgeBokeh, TurnBlur, MenMask, script resource",
+        "game.gdc #787–792: --oldcamclock, --oldpausedturn, UnitCam"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 309,
+          "line": 46093
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 182,
+          "line": 96256
+        }
+      ]
+    },
+    {
+      "key": "TurnBlur",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact rendering/camera component node names. Preserve internal identifiers; player options have separate human-readable labels.",
+      "neighbor_anchors": [
+        "game.gdc #306–312: fx_wait, fx, FilmLook, EdgeBokeh, TurnBlur, MenMask, script resource",
+        "game.gdc #787–792: --oldcamclock, --oldpausedturn, UnitCam"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 310,
+          "line": 46097
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": 183,
+          "line": 96260
+        },
+        {
+          "script": "res://scripts/fx/turn_blur.gdc",
+          "constant": 10,
+          "line": 161803
+        }
+      ]
+    },
+    {
+      "key": "UnitCam",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact rendering/camera component node names. Preserve internal identifiers; player options have separate human-readable labels.",
+      "neighbor_anchors": [
+        "game.gdc #306–312: fx_wait, fx, FilmLook, EdgeBokeh, TurnBlur, MenMask, script resource",
+        "game.gdc #787–792: --oldcamclock, --oldpausedturn, UnitCam"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 792,
+          "line": 47661
+        },
+        {
+          "script": "res://scripts/core/unit_cam.gdc",
+          "constant": 15,
+          "line": 137921
+        }
+      ]
+    },
+    {
+      "key": "SentryAttachment",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact diagnostic integration object/class identifiers, separate descriptive report text.",
+      "neighbor_anchors": [
+        "report_budget.gdc #36–41: sentry/options/attach_log, report prose, SentryAttachment, create_with_path, filename",
+        "sentry_report.gdc #199–203: _idle_frame_ok, WARNING, SentryAutoMetrics, demo build prose"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/report_budget.gdc",
+          "constant": 38,
+          "line": 103752
+        },
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 301,
+          "line": 133880
+        }
+      ]
+    },
+    {
+      "key": "SentryAutoMetrics",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact diagnostic integration object/class identifiers, separate descriptive report text.",
+      "neighbor_anchors": [
+        "report_budget.gdc #36–41: sentry/options/attach_log, report prose, SentryAttachment, create_with_path, filename",
+        "sentry_report.gdc #199–203: _idle_frame_ok, WARNING, SentryAutoMetrics, demo build prose"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 201,
+          "line": 133460
+        },
+        {
+          "script": "res://scripts/modes/sim_lab.gdc",
+          "constant": 176,
+          "line": 270644
+        }
+      ]
+    },
+    {
+      "key": "GripL",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact rig anchor labels paired with Eyepiece/CluCarry and other animation components; preserve source identifiers, no gameplay or model changes.",
+      "neighbor_anchors": [
+        "atgm_drill.gdc #116,146,147,159: Eyepiece, GripL, GripR, CluCarry"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/units/atgm_drill.gdc",
+          "constant": 146,
+          "line": 357505
+        },
+        {
+          "script": "res://scripts/units/mg_nest.gdc",
+          "constant": 117,
+          "line": 367777
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 394,
+          "line": 377155
+        },
+        {
+          "script": "res://scripts/vehicles/door_gun.gdc",
+          "constant": 81,
+          "line": 383726
+        },
+        {
+          "script": "res://scripts/vehicles/hatch_gunner.gdc",
+          "constant": 46,
+          "line": 384437
+        },
+        {
+          "script": "res://scripts/vehicles/jeep_hull.gdc",
+          "constant": 75,
+          "line": 386699
+        }
+      ]
+    },
+    {
+      "key": "GripR",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact rig anchor labels paired with Eyepiece/CluCarry and other animation components; preserve source identifiers, no gameplay or model changes.",
+      "neighbor_anchors": [
+        "atgm_drill.gdc #116,146,147,159: Eyepiece, GripL, GripR, CluCarry"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/units/atgm_drill.gdc",
+          "constant": 147,
+          "line": 357509
+        },
+        {
+          "script": "res://scripts/units/mg_nest.gdc",
+          "constant": 118,
+          "line": 367781
+        },
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "constant": 393,
+          "line": 377151
+        },
+        {
+          "script": "res://scripts/vehicles/door_gun.gdc",
+          "constant": 82,
+          "line": 383730
+        },
+        {
+          "script": "res://scripts/vehicles/hatch_gunner.gdc",
+          "constant": 47,
+          "line": 384441
+        },
+        {
+          "script": "res://scripts/vehicles/jeep_hull.gdc",
+          "constant": 76,
+          "line": 386703
+        }
+      ]
+    },
+    {
+      "key": "ComingSoon",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact internal page/scene identifiers, corresponding separate display text Coming Soon and START HERE present in same script.",
+      "neighbor_anchors": [
+        "demo_front.gdc #40–41: ComingSoon, coming_soon; #76–81: START HERE, StartHere, soon_page"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/demo_front.gdc",
+          "constant": 40,
+          "line": 37070
+        }
+      ]
+    },
+    {
+      "key": "StartHere",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact internal page/scene identifiers, corresponding separate display text Coming Soon and START HERE present in same script.",
+      "neighbor_anchors": [
+        "demo_front.gdc #40–41: ComingSoon, coming_soon; #76–81: START HERE, StartHere, soon_page"
+      ],
+      "refs": [
+        {
+          "script": "res://scripts/core/demo_front.gdc",
+          "constant": 80,
+          "line": 37102
+        }
+      ]
+    }
+  ],
+  "note": "Exact noncanonical literal source references, grouped by corroborated script context; original singleword inventory is frozen, this is a decision overlay. No runtime invisibility claim, no code or localization output change."
+}
