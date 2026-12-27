@@ -1,0 +1,986 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "scope": "Separate noncanonical exact source one-word inventory. No canonical count, game code, release or V02 change.",
+  "decisions": [
+    {
+      "key": "fatal",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact saved-game restoration/report result schema fields beside cfg_skipped, live, stats and missing. Preserve machine-readable result keys.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 174,
+          "line": 107424
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": 118,
+          "line": 132124
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 174,
+          "neighbor_constants": [
+            171,
+            172,
+            173,
+            175,
+            176,
+            177
+          ]
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": 118,
+          "neighbor_constants": [
+            115,
+            116,
+            117,
+            119,
+            120,
+            121
+          ]
+        }
+      ]
+    },
+    {
+      "key": "errors",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact saved-game restoration/report result schema fields beside cfg_skipped, live, stats and missing. Preserve machine-readable result keys.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 187,
+          "line": 107480
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": 119,
+          "line": 132128
+        },
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 133,
+          "line": 133188
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 187,
+          "neighbor_constants": [
+            184,
+            185,
+            186,
+            188,
+            189,
+            190
+          ]
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": 119,
+          "neighbor_constants": [
+            116,
+            117,
+            118,
+            120,
+            121,
+            122
+          ]
+        },
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 133,
+          "neighbor_constants": [
+            130,
+            131,
+            132,
+            134,
+            135,
+            136
+          ]
+        }
+      ]
+    },
+    {
+      "key": "physics",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact report processing-stage identifiers alongside start, drawing, after drawing. Preserve phase code in telemetry.",
+      "refs": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 51,
+          "line": 134172
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 51,
+          "neighbor_constants": [
+            50,
+            52,
+            53,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scripts",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact report processing-stage identifiers alongside start, drawing, after drawing. Preserve phase code in telemetry.",
+      "refs": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 52,
+          "line": 134176
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "constant": 52,
+          "neighbor_constants": [
+            50,
+            51,
+            53,
+            54,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sidx",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact media-container box identifiers in Steam recording reader alongside other FourCC values; preserve binary format identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 113,
+          "line": 136554
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 113,
+          "neighbor_constants": [
+            110,
+            111,
+            112,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mehd",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact media-container box identifiers in Steam recording reader alongside other FourCC values; preserve binary format identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 120,
+          "line": 136570
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 120,
+          "neighbor_constants": [
+            118,
+            121,
+            122,
+            123
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mfhd",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact media-container box identifiers in Steam recording reader alongside other FourCC values; preserve binary format identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 136,
+          "line": 136634
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 136,
+          "neighbor_constants": [
+            133,
+            134,
+            135,
+            137,
+            138,
+            139
+          ]
+        }
+      ]
+    },
+    {
+      "key": "moof",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact media-container box identifiers in Steam recording reader alongside other FourCC values; preserve binary format identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 71,
+          "line": 136850
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 71,
+          "neighbor_constants": [
+            68,
+            70,
+            73,
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "key": "traf",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact media-container box identifiers in Steam recording reader alongside other FourCC values; preserve binary format identifiers.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 73,
+          "line": 136854
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 73,
+          "neighbor_constants": [
+            70,
+            71,
+            74,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ProgramFiles",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact path component, environment-variable name, or Steam registry value name. Preserve lookup strings; not user-visible localization prose.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 12,
+          "line": 136566
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 12,
+          "neighbor_constants": [
+            9,
+            11,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "key": "userdata",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact path component, environment-variable name, or Steam registry value name. Preserve lookup strings; not user-visible localization prose.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 25,
+          "line": 136698
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 25,
+          "neighbor_constants": [
+            22,
+            23,
+            24,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gamerecordings",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact path component, environment-variable name, or Steam registry value name. Preserve lookup strings; not user-visible localization prose.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 27,
+          "line": 136702
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 27,
+          "neighbor_constants": [
+            24,
+            25,
+            29,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SteamPath",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact path component, environment-variable name, or Steam registry value name. Preserve lookup strings; not user-visible localization prose.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 33,
+          "line": 136726
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 33,
+          "neighbor_constants": [
+            30,
+            31,
+            32,
+            34,
+            35,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "key": "InstallPath",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact path component, environment-variable name, or Steam registry value name. Preserve lookup strings; not user-visible localization prose.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 35,
+          "line": 136734
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 35,
+          "neighbor_constants": [
+            32,
+            33,
+            34,
+            36,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chunk-stream",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Steam recording file/path component or data key adjacent to fragment filename template and clip metadata. Preserve literal file/schema names.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 129,
+          "line": 136602
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 129,
+          "neighbor_constants": [
+            126,
+            127,
+            130,
+            131,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "key": "video",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact Steam recording file/path component or data key adjacent to fragment filename template and clip metadata. Preserve literal file/schema names.",
+      "refs": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 48,
+          "line": 136774
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": 48,
+          "neighbor_constants": [
+            46,
+            47,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "key": "edit",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-editor dispatch or field identifiers adjacent to separate THE GROUND / BRIEFING / REDO player-facing labels. Preserve control keys.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 341,
+          "line": 241107
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 341,
+          "neighbor_constants": [
+            338,
+            340,
+            342,
+            343,
+            344
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trig",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-editor dispatch or field identifiers adjacent to separate THE GROUND / BRIEFING / REDO player-facing labels. Preserve control keys.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 353,
+          "line": 241159
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 353,
+          "neighbor_constants": [
+            350,
+            351,
+            352,
+            354,
+            355,
+            356
+          ]
+        }
+      ]
+    },
+    {
+      "key": "brief",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-editor dispatch or field identifiers adjacent to separate THE GROUND / BRIEFING / REDO player-facing labels. Preserve control keys.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 76,
+          "line": 241419
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 76,
+          "neighbor_constants": [
+            73,
+            74,
+            75,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "key": "redo",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission-editor dispatch or field identifiers adjacent to separate THE GROUND / BRIEFING / REDO player-facing labels. Preserve control keys.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 84,
+          "line": 241451
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 84,
+          "neighbor_constants": [
+            81,
+            82,
+            83,
+            85,
+            86,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionEditorLayer",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine UI component/scene/class names in mission editor/card setup. Preserve literal names.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 46,
+          "line": 241319
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 46,
+          "neighbor_constants": [
+            45,
+            48,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionEditor",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine UI component/scene/class names in mission editor/card setup. Preserve literal names.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 48,
+          "line": 241323
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 48,
+          "neighbor_constants": [
+            45,
+            46,
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionEditorBar",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine UI component/scene/class names in mission editor/card setup. Preserve literal names.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 66,
+          "line": 241387
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 66,
+          "neighbor_constants": [
+            63,
+            64,
+            65,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "key": "MissionCard",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact engine UI component/scene/class names in mission editor/card setup. Preserve literal names.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_card.gdc",
+          "constant": 15,
+          "line": 242551
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/mission_card.gdc",
+          "constant": 15,
+          "neighbor_constants": [
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "key": "blurb",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission file/system stored metadata or counter-record keys beside version/name/title/map and triggers/holding. Keep schema.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_file.gdc",
+          "constant": 28,
+          "line": 242809
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/mission_file.gdc",
+          "constant": 28,
+          "neighbor_constants": [
+            25,
+            26,
+            27,
+            29,
+            30,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "key": "counters",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact mission file/system stored metadata or counter-record keys beside version/name/title/map and triggers/holding. Keep schema.",
+      "refs": [
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": 178,
+          "line": 244067
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": 178,
+          "neighbor_constants": [
+            175,
+            176,
+            177,
+            179,
+            180,
+            181
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sgen",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 10,
+          "line": 268558
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 10,
+          "neighbor_constants": [
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "key": "igen",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 11,
+          "line": 268562
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 11,
+          "neighbor_constants": [
+            8,
+            9,
+            10,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sthree",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 12,
+          "line": 268566
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 12,
+          "neighbor_constants": [
+            9,
+            10,
+            11,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "key": "slay",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 21,
+          "line": 268606
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 21,
+          "neighbor_constants": [
+            18,
+            19,
+            20,
+            22,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sfill",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 22,
+          "line": 268610
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 22,
+          "neighbor_constants": [
+            19,
+            20,
+            21,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sbot",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 23,
+          "line": 268614
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 23,
+          "neighbor_constants": [
+            20,
+            21,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sground",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 4,
+          "line": 268658
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 4,
+          "neighbor_constants": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ssize",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 5,
+          "line": 268698
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 5,
+          "neighbor_constants": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sarmies",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 6,
+          "line": 268742
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 6,
+          "neighbor_constants": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "key": "srules",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 7,
+          "line": 268786
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 7,
+          "neighbor_constants": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stickets",
+      "status": "KEEP_EXACT_NONCANONICAL_IDENTIFIER",
+      "reason": "Exact skirmish lobby game metadata fields adjacent to SKIRMISH RTS, WEST/EAST/REBELS display and settings identifiers. Preserve lobby schema.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 9,
+          "line": 268818
+        }
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 9,
+          "neighbor_constants": [
+            6,
+            7,
+            8,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed_this_batch": 37,
+  "total_exact_source_form_reviewed": 255,
+  "remaining_inventory_pending_including_proposals": 3570,
+  "unresolved_excluding_four_separate_proposals": 3566,
+  "V02_frozen": true
+}
