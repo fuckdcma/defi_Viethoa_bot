@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "checked_main": "f978ac66e62722e5199e1803a46f5ef0cd95f807",
+  "source_pot": "eaa95fe48d86de14a4e34e09bba048c2725366cd",
+  "scope": "Review exact .277 POT UI contexts for sandbox, campaign territory, save menu, co-op and roster; no actual game test. Translation-only changes.",
+  "edits": [
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1689,
+      "key": "HELD WHOLE",
+      "before": "CHỌN CẢ NHÓM",
+      "after": "ĐÃ KIỂM SOÁT TOÀN BỘ",
+      "reason": "POT .277 campaign_plate.gd:193/268 near YOURS/THEIRS, EVERY %d MIN; it describes territory control/revenue, not selecting a group."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2162,
+      "key": "NO FOBS LEFT",
+      "before": "HẾT CĂN CỨ TIỀN PHƯƠNG",
+      "after": "ĐÃ HẾT SUẤT CĂN CỨ TIỀN PHƯƠNG",
+      "reason": "POT command.gd:4084 placement rejection alongside TOO NEAR, NEEDS A BASE; 04_Extra:6181 'no FOBs left (%d of %d)' explicitly uses remaining slots, not absent bases."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2165,
+      "key": "NO GENERAL",
+      "before": "KHÔNG CÓ TƯỚNG",
+      "after": "KHÔNG CÓ CHỈ HUY AI",
+      "reason": "POT sandbox_squads.gd:70/78, context each section fights where it stands, no general automation rather than no officer rank."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2190,
+      "key": "NO SITES. THEY'RE HOLDING WHAT THEY HAVE.",
+      "before": "KHÔNG CÓ VỊ TRÍ XÂY DỰNG. CHÚNG SẼ GIỮ NHỮNG GÌ ĐANG CÓ.",
+      "after": "KHÔNG CÓ CÔNG TRƯỜNG NÀO. CHÚNG CHỈ GIỮ NHỮNG GÌ ĐANG CÓ.",
+      "reason": "POT interrogation.gd:1013 follows NOTHING. THEY'VE STOPPED BUILDING. Preserve current holding, not future promise."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1729,
+      "key": "HOSTING CO-OP. YOU BOTH COMMAND YOUR ARMY",
+      "before": "BẠN LÀ CHỦ PHÒNG PHỐI HỢP. CẢ HAI CÙNG CHỈ HUY LỰC LƯỢNG PHE BẠN",
+      "after": "BẠN LÀ CHỦ PHÒNG PHỐI HỢP. CẢ HAI CÙNG CHỈ HUY LỰC LƯỢNG CỦA PHE MÌNH",
+      "reason": "POT auto_battler_page.gd:617, both command shared side force, natural co-op wording."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2551,
+      "key": "RETAKE A FLAG",
+      "before": "GIÀNH LẠI ĐIỂM CỜ",
+      "after": "CHIẾM LẠI MỘT ĐIỂM KIỂM SOÁT",
+      "reason": "POT city_assault_plate.gd:66 beside HOLD THE CITY TO WIN; flag represents capture point, article a preserved."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2632,
+      "key": "SAVED GAME",
+      "before": "TRẬN ĐÃ LƯU",
+      "after": "BẢN LƯU",
+      "reason": "POT saved_games_page.gd:293 adjacent damaged/version status; standard game-save UI label."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2095,
+      "key": "MORTAR, 2 MEN",
+      "before": "SÚNG CỐI, 2 NGƯỜI",
+      "after": "KHẨU ĐỘI SÚNG CỐI, 2 NGƯỜI",
+      "reason": "POT royale_page.gd:29 roster and game 01_Game MORTAR TEAM = KHẨU ĐỘI SÚNG CỐI; not just equipment."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 971,
+      "key": "ATGM, 2 MEN",
+      "before": "TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN, 2 NGƯỜI",
+      "after": "TỔ TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN, 2 NGƯỜI",
+      "reason": "POT royale roster: explicitly two-person group, ATGM TEAM terminology retained."
+    }
+  ],
+  "changed_catalog": 9,
+  "updated_runtime_checklist_anchors": 0,
+  "runtime": "NOT_TESTED"
+}
