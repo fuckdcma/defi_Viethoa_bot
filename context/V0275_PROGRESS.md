@@ -340,3 +340,8 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 164 (27/12 VN): 31 từ đơn có đối chiếu đa từ, 46 quyết định dạng nguồn: 17 token viết liền có nhãn phân tách đã dịch (POT exact) và 29 chuỗi đậm dạng tên/handle. Không coi các token/tên đó đã dịch hoặc chứng minh không hiển thị.
 
 - Batch 165 (27/12 VN): delta .275 thêm 7 mảnh từ rõ nghĩa, 5 sửa nhãn/tháo dỡ theo PatchNotes:224, 14 quyết định tên biển hiệu/mã/format. Danh mục riêng 51 tên/nhãn nhóm biển thương mại/kiến trúc Ý, 32 cần context; chưa có ảnh từng tên. Không sửa nhãn hiệu mơ hồ chỉ dựa trên từ điển.
+
+
+- 08:04 VN 27/12, audit 166: 24.508/30.022 khóa đã điền (81,63%); 24.487 khác nguồn, 21 giữ nguyên có giá trị; 5.514 trống, 2.978 quyết định giữ dạng nguồn có căn cứ, 2.536 chưa quyết định. +112 khóa, 74 lượt hiệu đính (74 khóa riêng), 71 quyết định nguồn mới. 14 nguồn pin/14 output/5 catalog đọc lại, 0 lỗi cấu trúc, 116 cờ số nguồn và 95 cờ catalog không thay đổi; Godot format/BBCode không hồi quy, 0 mâu thuẫn khóa/dòng dài, 23 biến thể ngắn. Catalog 12.042 mục khác nguồn, 367 giữ, 27 chờ; 123 mục runtime chưa test. Changelog .277 119/119 khớp. Main dịch ad1c00c, chưa kiểm trực tiếp game.
+
+- Tạo `context/V0275_FONT_STRESS.txt` từ codepoint thực tế để thử font Việt hóa; không phải kiểm tra font đã nạp.
