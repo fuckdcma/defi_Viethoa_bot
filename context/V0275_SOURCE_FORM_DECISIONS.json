@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "391dba42294853782304e518e055110527d6db91",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị.",
+  "base": "ad493731477dccc48755c9f3ad6690d8331b4ad7",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -14,7 +14,7 @@
     "keep_source_form_literal_code": 31,
     "literal_identifier_format": 254,
     "keep_source_form_printf_only": 15,
-    "proper_name_or_credit_title": 143,
+    "proper_name_or_credit_title": 147,
     "structured_record_keep_and_localize_labels": 75,
     "literal_technical_name": 43,
     "recognized_personal_name": 257,
@@ -26,7 +26,7 @@
     "keep_source_form_exact_code": 41,
     "verified_place_name": 3,
     "keep_source_form_compact_format": 40,
-    "keep_source_form_structured_record": 175,
+    "keep_source_form_structured_record": 177,
     "keep_source_form_log_or_template": 121,
     "keep_source_form_alphabet": 5,
     "file_or_resource_reference": 64,
@@ -45,8 +45,8 @@
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 3018,
-  "remaining_pending": 2417,
+  "total": 3024,
+  "remaining_pending": 2401,
   "row_fields": [
     "path",
     "ordinal",
@@ -18161,6 +18161,42 @@
       5554,
       "keep_source_form_format_unit",
       "LAN là ký hiệu mạng cục bộ tiêu chuẩn; giữ nguyên acronym và khoảng trắng cuối, chưa rõ vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4741,
+      "proper_name_or_credit_title",
+      "MotionCapify is an animation asset seller's public name; exact brand in source https://www.fab.com/sellers/MotionCapify. Keep literal, not a claim about game credits."
+    ],
+    [
+      "Translated/05_Review.json",
+      4738,
+      "proper_name_or_credit_title",
+      "MorStudios is an animation assets brand, exact spelling on publisher page https://www.fab.com/sellers/MorStudios/about. No independent game attribution confirmed."
+    ],
+    [
+      "Translated/05_Review.json",
+      4778,
+      "proper_name_or_credit_title",
+      "NeoStarStudios matches public 3D model designer's handle (case-insensitive) https://www.cgtrader.com/designers/neostarstudios. Retain source casing; no game credit callsite confirmed."
+    ],
+    [
+      "Translated/05_Review.json",
+      4791,
+      "proper_name_or_credit_title",
+      "NexaFrame appears as a public animation asset brand/title https://www.fab.com/listings/11e10f81-b8a6-4524-8f0b-0ebfa319bdd6. Keep literal; not a claim of authorship for this game."
+    ],
+    [
+      "Translated/04_Extra.json",
+      4561,
+      "keep_source_form_structured_record",
+      "GPU/API are conventional abbreviations in a record of hardware/API placeholders; only literal separators and four %s placeholders. Preserve as exact source-form, not proof invisible."
+    ],
+    [
+      "Translated/05_Review.json",
+      823,
+      "keep_source_form_structured_record",
+      "[gpu] tag and API label, five %s hardware/API placeholders; only technical abbreviations and separators; preserve source-form without inferring runtime."
     ]
   ]
 }
