@@ -309,3 +309,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - 07:03 VN 27/12, audit 149: 24.343 / 30.022 khóa đã điền (81,08%); 24.321 khác nguồn, 22 giữ nguyên có giá trị; 5.679 trống, 2.816 quyết định giữ literal/danh xưng theo bằng chứng và 2.863 chưa quyết định. +67 khóa, 89 lượt hiệu đính (84 khóa riêng), 653 quyết định nguồn mới trong lô 140–148. 14 file + 5 catalog readback, 0 lỗi cấu trúc; 116 cờ số (2 mới là Dec -> tháng 12), catalog 95 cờ đã ghi chú, 0 mâu thuẫn exact. 12.041 mục POT khác nguồn, 368 giữ, 27 chờ; chưa chạy game.
 
 - Batch 150 (27/12 VN): kiểm 119 dòng (111 bullet, 8 tiêu đề) của thông báo Steam .277, tất cả khớp exact delta 06_PatchNotes và có giá trị Việt; 21 câu hiệu đính, đồng bộ 21 dòng ghép trong 22 khóa. So POT .261/.275: 98 key bỏ ở .275, 95 có dòng nguồn cũ đã Việt hóa. Chưa có full extraction .277/kiểm trực tiếp game; không tự thêm nguồn web.
+
+- Batch 151 (27/12 VN): thống nhất BUNKER = HẦM CHIẾN ĐẤU, DUGOUT = HẦM TRÚ ẨN và TUNNEL BARRACKS theo nhãn, các trạng thái sĩ khí cá nhân và quyền sở hữu của đồng đội. 46 dòng trong 39 khóa, 10 render variant, 0 joined. Không thay cơ chế, số liệu hoặc code.
