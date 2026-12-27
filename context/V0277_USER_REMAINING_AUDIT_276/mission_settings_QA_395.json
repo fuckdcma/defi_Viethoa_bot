@@ -1,0 +1,216 @@
+{
+  "build": "27690032",
+  "scope": "Exact game mission editor conditional/action validation and in-game AI economy time-label wording; no game logic or mechanics changes.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 262,
+      "english": "+ ANOTHER THEN",
+      "old_vi": "+ THÊM MỘT SAU ĐÓ",
+      "new_vi": "+ THÊM HÀNH ĐỘNG",
+      "reason": "Mission trigger editor then_add/action/+ ANOTHER THEN. THEN is an action consequent, not literal temporal adverb as standalone button.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 239737
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 784,
+      "english": "Factory by",
+      "old_vi": "Nhà máy gần",
+      "new_vi": "Thời hạn có nhà máy",
+      "reason": "Exact AI economy timing parameter ai_factory_by, description When it wants its factory paid for. English by indicates time deadline, not proximity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "338",
+          "type": "String",
+          "line": 105286
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 978,
+      "english": "Helipad by",
+      "old_vi": "Bãi đáp trực thăng gần",
+      "new_vi": "Thời hạn có bãi đáp",
+      "reason": "Exact ai_helipad_by timing parameter and description When it wants a helipad; not a nearby structure.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "348",
+          "type": "String",
+          "line": 105318
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1626,
+      "english": "Research by",
+      "old_vi": "Nghiên cứu do",
+      "new_vi": "Thời hạn có trạm nghiên cứu",
+      "reason": "Exact ai_research_by timing label, description When it wants its research block paid for. By is deadline, not passive agent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "343",
+          "type": "String",
+          "line": 105302
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1112,
+      "english": "%s does nothing (no then)",
+      "old_vi": "%s không làm gì (không có bước tiếp theo)",
+      "new_vi": "%s không thực hiện gì (thiếu hành động)",
+      "reason": "Mission validation error #45–49 when/then. Missing THEN means no action to execute.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 243537
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1162,
+      "english": "%s has no when",
+      "old_vi": "%s không có điều kiện when",
+      "new_vi": "%s chưa có điều kiện kích hoạt",
+      "reason": "Exact trigger validation missing WHEN condition, not literal untranslated English when.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 243529
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1482,
+      "english": "%s: a then the library has not (%s)",
+      "old_vi": "%s: điều kiện then mà thư viện không có (%s)",
+      "new_vi": "%s: hành động không có trong thư viện (%s)",
+      "reason": "Exact THEN action library validation, not a condition. Adjacent when/then and action group.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 243541
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 1483,
+      "english": "%s: a when the library has not (%s)",
+      "old_vi": "%s: điều kiện when mà thư viện không có (%s)",
+      "new_vi": "%s: điều kiện kích hoạt không có trong thư viện (%s)",
+      "reason": "WHEN trigger-condition library validation adjacent all/any/not/done/failed, distinguish from THEN action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 243709
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2480,
+      "english": "a then the library has not: %s",
+      "old_vi": "điều kiện then mà thư viện không có: %s",
+      "new_vi": "hành động không có trong thư viện: %s",
+      "reason": "Same exact action-library validation in mission execution.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 243895
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8446,
+      "english": "the carriers then",
+      "old_vi": "sau đó đến xe chở quân",
+      "new_vi": "sau đó xe chở quân",
+      "reason": "Mission task editor stage heading before GO IN WITH THEM/COVER THEM/PULL BACK; carriers are the subject doing the following action, not destination.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 245419
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10135,
+      "english": "When it wants a helipad, if its side flies the Hind.",
+      "old_vi": "Thời điểm AI muốn có bãi đáp nếu phe đó có Hind.",
+      "new_vi": "Mốc thời gian AI muốn có bãi đáp, nếu phe đó sử dụng trực thăng Hind.",
+      "reason": "Exact Helipad by tooltip, timing not location; game designation retained.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "350",
+          "type": "String",
+          "line": 105322
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10136,
+      "english": "When it wants its factory paid for.",
+      "old_vi": "Thời điểm AI muốn đủ kinh phí nhà máy.",
+      "new_vi": "Mốc thời gian AI muốn hoàn tất việc chi điểm tiếp tế cho nhà máy.",
+      "reason": "Exact tooltip for Factory by timing parameter, game supply currency purchase time.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "340",
+          "type": "String",
+          "line": 105290
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10137,
+      "english": "When it wants its research block paid for.",
+      "old_vi": "Thời điểm AI muốn đủ kinh phí khu nghiên cứu.",
+      "new_vi": "Mốc thời gian AI muốn hoàn tất việc chi điểm tiếp tế cho trạm nghiên cứu.",
+      "reason": "Exact tooltip for Research by, match research structure glossary and in-game currency.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "345",
+          "type": "String",
+          "line": 105306
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
