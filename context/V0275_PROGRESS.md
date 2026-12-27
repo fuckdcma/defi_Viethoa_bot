@@ -532,3 +532,11 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Thêm 1.057 exact render .277; tổng 2.757 current candidates, 26 ứng viên dynamic cũ hiệu đính. 2.550 Maco novel / 2.974, còn 396 chưa khớp, 21 giữ dạng nguồn, 7 aligned chờ.
 - 54 blob đối chiếu, 22 unit tests, 0 lỗi static, 211 cờ số baseline không đổi, 31 exception số render đã rà. 119 cờ chiều rộng tham chiếu, không phải lỗi game. Chưa test game/loader.
 - Commit dữ liệu: 6f539850950e5d2c6e5c4d04ed3141f3902e8fe4
+
+
+## 2026-12-27 13:35 VN — QA 257–266
+- Primary 24.789/30.022 (82,57%): +3 khóa, 8 hiệu đính theo POT/class roles; 5.233 trống, trong đó 3.072 quyết định dạng nguồn, 2.161 chưa quyết định.
+- +358 Maco .277, +2 POT .277 mới; xuất flat 2 nhãn ảnh user đã ghi. Tổng current render 3.119, optional union 29.862 exact dictionary keys (không phải số câu hay độ phủ game).
+- POT .277 độc lập v0.5.2 commit eaa95fe: 12.920 records /12.581 unique; 156 mới (151 đã có, 2 vừa dịch, 3 chờ), 11 bỏ so .275. 12.191 có giá trị, 360 giữ dạng nguồn, 30 chờ. Thêm context SAVES BẢN LƯU trong patch notes, bảo toàn TIẾT KIỆM cho performance.
+- 71 blob kiểm hash trước commit, 22 tests; 211 cờ số baseline không đổi; 32 ngoại lệ số render đã rà. Không có xung đột trong union; 34 nhãn kiểm tra hiển thị ưu tiên, PENDING. Actual game/loader NOT_TESTED.
+- Commit dữ liệu: cd28ba5657c12b6085bbb44c224e4c5a616c0913

@@ -1,7 +1,7 @@
 {
-  "parent": "6f539850950e5d2c6e5c4d04ed3141f3902e8fe4",
-  "batch": 256,
-  "checked": "2026-12-27T06:04:07.865Z",
+  "parent": "cd28ba5657c12b6085bbb44c224e4c5a616c0913",
+  "batch": 266,
+  "checked": "2026-12-27T06:33:48.177Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "4b82b5a795809fb7f2b848e1e97c1c8541b3bb66",
+      "baseSha": "1f3898b86a9ed1b5dc135b6d3ff082505a00a9fa",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -95,10 +95,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8649,
-      "unfilled": 1967,
+      "filled": 8652,
+      "unfilled": 1964,
       "unchangedValues": 2,
-      "baseSha": "5f3a612f9b8c747025b30b6e14f3335ca2110672",
+      "baseSha": "660e840ca445aeb814b3f6ada41f6381e9f1f921",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -202,8 +202,8 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24786,
-    "unfilled": 5236,
+    "filled": 24789,
+    "unfilled": 5233,
     "unchangedValues": 18
   },
   "structuralErrors": [],
@@ -219,19 +219,19 @@
         "path": "context/display_catalog/part_01.json",
         "keys": 3105,
         "rawkeys": 3105,
-        "sha": "47ca52b6bbc06764646fb34d6c13a7e40d4c83ec"
+        "sha": "c0781824c31135cbe3e857213e3eb0edfac64ffd"
       },
       {
         "path": "context/display_catalog/part_02.json",
         "keys": 3288,
         "rawkeys": 3288,
-        "sha": "40025071ec02a5853b076395927b883225f0886d"
+        "sha": "701f085df109a06183dcad1a040f4fdedd689b36"
       },
       {
         "path": "context/display_catalog/part_03.json",
         "keys": 3233,
         "rawkeys": 3233,
-        "sha": "3b083e7e15d5773f2c8e7e826ba5537fb6053063"
+        "sha": "eabaef42d45ae2b114826435fc1cdfa67c6a1de8"
       },
       {
         "path": "context/display_catalog/part_04.json",
@@ -255,7 +255,7 @@
     "numericFlags": 95,
     "primaryOverlap": 10079,
     "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26740,
+    "combinedUniqueNonblank": 26743,
     "pot_exact_union": true
   },
   "crossFileExactDuplicates": {
@@ -263,7 +263,7 @@
     "conflicts": 0
   },
   "godot47Format": {
-    "primary_formatted": 7741,
+    "primary_formatted": 7742,
     "catalog_formatted": 1661,
     "primary_literal_percent": 56,
     "catalog_literal_percent": 44,
@@ -2282,7 +2282,7 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "19 primary revisions +1,057 new exact current render candidates; 2,757 total, no supplement overlap/format/source errors, 31 reviewed numeric, 211 baseline primary/POT warnings unchanged. 54 verified current blobs, 22 tests. No runtime test.",
+  "notes": "3 primary new, 8 primary revisions +8 POT mirrors; 358 exact Maco +2 new .277 POT +2 existing screenshot exported. 3.119 current render total, zero supplemental structural errors. 211 existing numeric warnings unchanged; 32 reviewed separately. 71 verified data blobs, 22 tests, no actual loader/game test.",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
@@ -2327,40 +2327,40 @@
     "stale": 0
   },
   "context_override_readback": {
-    "rows": 77,
-    "overrides": 122,
+    "rows": 82,
+    "overrides": 127,
     "matched_pot_errors": 0,
-    "matched_exact_contexts": 67,
-    "context_only_candidates": 55,
+    "matched_exact_contexts": 68,
+    "context_only_candidates": 59,
     "reference_not_exact": 0,
     "source_only_reference_groups": 7
   },
   "queue": {
-    "count": 2182,
+    "count": 2161,
     "groups": {
-      "natural_or_other_review": 274,
+      "natural_or_other_review": 271,
       "single_word_review": 752,
-      "format_or_units_only": 7,
+      "format_or_units_only": 6,
       "single_identifier_candidate": 182,
-      "format_text_review": 316,
-      "tagged_human_review": 300,
-      "explicit_test_marker_review": 351
+      "format_text_review": 315,
+      "tagged_human_review": 297,
+      "explicit_test_marker_review": 338
     },
     "signals": {
       "POT_EXACT_UNRESOLVED": 17,
       "NORMALIZED_VARIANT_REVIEW": 57,
       "LEXICAL_CONTEXT_CANDIDATE": 245,
-      "NO_NEW_CONTEXT": 1863
+      "NO_NEW_CONTEXT": 1842
     }
   },
   "remaining": {
-    "blank_keys": 5236,
-    "source_form_decisions": 3054,
-    "undecided": 2182
+    "blank_keys": 5233,
+    "source_form_decisions": 3072,
+    "undecided": 2161
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_256.json",
-    "verified_primary_catalog_and_anchor_blobs": 54,
+    "report": "context/V0275_INDEPENDENT_QA_266.json",
+    "verified_primary_catalog_and_anchor_blobs": 71,
     "verified_source_pins": 14,
     "unit_tests": 22,
     "errors": 0,
@@ -2369,9 +2369,9 @@
     "actual_runtime": "NOT_TESTED",
     "pot_exact_union_missing": 0,
     "pot_exact_union_extra": 0,
-    "render_supplement_entries": 2757,
+    "render_supplement_entries": 3119,
     "render_supplement_errors": 0,
-    "render_supplement_numeric_reviewed": 31,
+    "render_supplement_numeric_reviewed": 32,
     "older_compatibility_entries": 174,
     "older_overlap_current": 45,
     "verified_reference_blobs": 6
@@ -2383,9 +2383,9 @@
     "ja_pending": 15,
     "source_form_preserve": 7,
     "not_runtime": true,
-    "current_total": 2757,
-    "current_additional": 1057,
-    "numeric_reviewed": 31,
+    "current_total": 3119,
+    "current_additional": 360,
+    "numeric_reviewed": 32,
     "unexplained_errors": 0,
     "older_overlap": 45,
     "older_exclusive": 129

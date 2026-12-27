@@ -1,5 +1,5 @@
 {
-  "warning": "Danh mục ứng viên render-time POT độc lập. 10.079 trùng primary, 0 khác giá trị, 26.740 key distinct nếu ghép. 2.757 ứng viên exact .275/.277 riêng; không coi tổng là độ phủ trong game.",
+  "warning": "POT .275 12.436 exact keys. 10.079 trùng primary, 0 khác giá trị, 26.743 distinct primary/POT candidate union. 3.119 current exact render riêng, gồm POT .277 và user screenshot. POT .277 crosswalk riêng không đổi pin .275; chưa test trong game.",
   "source": {
     "repo": "https://github.com/Minidoracat/Defilade_zh",
     "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
@@ -33,17 +33,17 @@
     {
       "path": "context/display_catalog/part_01.json",
       "keys": 3105,
-      "characters": 283568
+      "characters": 283577
     },
     {
       "path": "context/display_catalog/part_02.json",
       "keys": 3288,
-      "characters": 283946
+      "characters": 283958
     },
     {
       "path": "context/display_catalog/part_03.json",
       "keys": 3233,
-      "characters": 283679
+      "characters": 283689
     },
     {
       "path": "context/display_catalog/part_04.json",
@@ -71,7 +71,7 @@
     "numeric_note": "59 cờ nguồn chính, 19 dòng variant, 5 joined và 12 ngày tháng (cờ cũ); đã xử lý 1 SECOND SQUAD dùng HAI thay số 2. Chưa runtime.",
     "primary_overlap": 10079,
     "primary_catalog_value_conflicts": 0,
-    "combined_unique_nonblank_candidates": 26740
+    "combined_unique_nonblank_candidates": 26743
   },
   "unresolved": [
     {

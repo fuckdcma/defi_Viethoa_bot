@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_main": "6f539850950e5d2c6e5c4d04ed3141f3902e8fe4",
-  "scope": "9 file render .275/.277 tùy chọn, tách khỏi 14 JSON chính. Chưa kiểm thử runtime/loader.",
+  "checked_main": "cd28ba5657c12b6085bbb44c224e4c5a616c0913",
+  "scope": "14 file dữ liệu render tùy chọn: 12 exact external/source-derived .275/.277, 1 new .277 POT export, 1 user screenshot exact export. Tách khỏi 14 JSON chính; không cài loader, chưa kiểm thử trong game.",
   "files": [
     {
       "path": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
@@ -47,20 +47,48 @@
       "path": "context/render_supplement/V0277_MACO_CAMPAIGN_DOSSIER.json",
       "keys": 490,
       "blob": "d8ec576a0320cf335371cfa217cdf923a9aa6289"
+    },
+    {
+      "path": "context/render_supplement/V0277_MACO_PATCH_AND_STATUS.json",
+      "keys": 180,
+      "blob": "540ed93759259128552f602f969ff59576e1f420"
+    },
+    {
+      "path": "context/render_supplement/V0277_MACO_GAME_HISTORY.json",
+      "keys": 166,
+      "blob": "82567bcf9fcd6ebbf1ad080b93a9d9a874061967"
+    },
+    {
+      "path": "context/render_supplement/V0277_MACO_FINAL_STATUS.json",
+      "keys": 12,
+      "blob": "7ab4fbe4c6e64ea4e4a26c751590fe100543b97c"
+    },
+    {
+      "path": "context/render_supplement/V0277_POT_NEW_EXACT_UI.json",
+      "keys": 2,
+      "blob": "dbeacbb6b63193e8f7f70cda58768fed0220af4c"
+    },
+    {
+      "path": "context/render_supplement/V0277_USER_SCREENSHOT_EXACT_UI.json",
+      "keys": 2,
+      "blob": "1bd16f781a1f9aa9726f5d0250c1b89ec1b666d7"
     }
   ],
   "counts": {
-    "current_distinct": 2757,
-    "added_this_run": 1057,
+    "current_distinct": 3119,
+    "added_this_run": 360,
     "primary_overlap": 0,
     "pot_overlap": 0,
     "mutual_overlap": 0,
-    "primary_catalog_union": 26740,
-    "optional_combined_unique": 29497,
+    "primary_catalog_union": 26743,
+    "optional_combined_unique": 29862,
     "older_256_overlap": 45,
     "older_256_exclusive": 129,
-    "optional_with_older_exclusive": 29626,
-    "not_runtime": true
+    "optional_with_older_exclusive": 29991,
+    "not_runtime": true,
+    "external_current_distinct": 3117,
+    "user_screenshot_distinct": 2,
+    "previously_known_screenshot_exported": 2
   },
   "references": [
     "context/V0277_JA_RENDER_CANDIDATES.json",
@@ -71,14 +99,21 @@
     "context/V0277_MACO_SOURCE_CLAUSE_REFERENCE.json",
     "context/V0277_MACO_INTERROGATION_RADIO_REFERENCE.json",
     "context/V0277_MACO_PERF_AND_RESULT_REFERENCE.json",
-    "context/V0277_MACO_CAMPAIGN_DOSSIER_REFERENCE.json"
+    "context/V0277_MACO_CAMPAIGN_DOSSIER_REFERENCE.json",
+    "context/V0277_MACO_PATCH_AND_STATUS_REFERENCE.json",
+    "context/V0277_MACO_GAME_HISTORY_REFERENCE.json",
+    "context/V0277_MACO_FINAL_STATUS_REFERENCE.json",
+    "context/V0277_POT_277_CROSSWALK_265.json",
+    "context/V0277_SCREENSHOT_LABEL_CANDIDATES.json"
   ],
   "qa": {
-    "source_anchors": 1836,
-    "direct_exact_translation": 726,
-    "numeric_reviewed": 31,
+    "source_anchors": 2028,
+    "direct_exact_translation": 892,
+    "numeric_reviewed": 32,
     "unexplained": 0,
-    "width_flags": 119,
-    "runtime": "NOT_TESTED"
+    "width_flags": 144,
+    "runtime": "NOT_TESTED",
+    "screenshot_exact_qa": 2,
+    "new_POT_exact_qa": 2
   }
 }

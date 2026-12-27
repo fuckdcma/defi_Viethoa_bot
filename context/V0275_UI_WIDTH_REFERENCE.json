@@ -1,5 +1,5 @@
 {
-  "base": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
+  "base": "cd28ba5657c12b6085bbb44c224e4c5a616c0913",
   "scope": "Inter Regular tham chiếu, 18 px, Pillow FreeType. Không phải font/theme game thực tế; không biết chiều rộng nút. Độ rộng đo bằng pixel của chuỗi độc lập, không phải fit test.",
   "source_dataset": "2688 nhãn 01_Game/02_UI có POT exact, uppercase English 2–35 ký tự; cùng 2.688 nhãn gốc, refresh giá trị hiện hành",
   "risk_rule": "VI >=140 px và >=1,7× width EN; đây là ngưỡng ưu tiên rà, không phải lỗi hiển thị",
@@ -23,6 +23,56 @@
       "after": "CÚI THẤP",
       "before_px": 143.73,
       "after_px": 85.36
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 959,
+      "key": "AT THE MEN'S PACE",
+      "before": "THEO NHỊP ĐỘ BINH LÍNH",
+      "after": "THEO TỐC ĐỘ BỘ BINH",
+      "reason": "POT hull_readout.gd:822/827 on vehicle movement pace, not tempo of soldiers' actions.",
+      "before_px": 225.58,
+      "after_px": 203.94
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1304,
+      "key": "CLEAR FIELD",
+      "before": "XÓA XẠ GIỚI",
+      "after": "BỎ GIỚI HẠN XẠ GIỚI",
+      "reason": "POT stance_menu.gd:53 plus line65 'Back to watching everything' (01_Game:1004) vs 'Watches the arc you draw first' (01_Game:5983); clearing a direction restriction in game UI, not deleting a field.",
+      "before_px": 108.89,
+      "after_px": 183.48
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3256,
+      "key": "MORTAR NO. 2",
+      "before": "SÚNG CỐI SỐ 2",
+      "after": "PHÁO THỦ CỐI SỐ 2",
+      "reason": "POT royale_page.gd:384 role; compare soldier_class.gd:56 and QĐND uses pháo thủ số 1/2 for personnel in khẩu đội súng cối, not a numbered weapon.",
+      "before_px": 135.17,
+      "after_px": 177.14
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3257,
+      "key": "MORTAR NO.1",
+      "before": "SÚNG CỐI SỐ 1",
+      "after": "PHÁO THỦ CỐI SỐ 1",
+      "reason": "POT soldier_class.gd:56 names a soldier class; QĐND terminology.",
+      "before_px": 131.52,
+      "after_px": 173.48
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3258,
+      "key": "MORTAR NO.2",
+      "before": "SÚNG CỐI SỐ 2",
+      "after": "PHÁO THỦ CỐI SỐ 2",
+      "reason": "POT soldier_class.gd:56 names a soldier class; QĐND terminology.",
+      "before_px": 135.17,
+      "after_px": 177.14
     }
   ],
   "risk_rows": [
