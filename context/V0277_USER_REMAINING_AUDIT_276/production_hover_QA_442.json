@@ -1,0 +1,40 @@
+{
+  "build": "27690032",
+  "scope": "Exact generic production interface guidance and captions.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 100,
+      "english": "ORDERS GO TO THE ONE WITH A RALLY POINT",
+      "old_vi": "LỆNH ĐƯỢC GỬI ĐẾN NƠI CÓ ĐIỂM TẬP KẾT",
+      "new_vi": "LỆNH HUẤN LUYỆN GỬI ĐẾN NƠI CÓ ĐIỂM TẬP KẾT",
+      "reason": "Recruitment order context, adjacent SELECT THIS ONE TO TRAIN HERE, official 订单. Not general unit orders.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 310727
+        }
+      ]
+    },
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 133,
+      "english": "SELECT THIS ONE TO TRAIN HERE",
+      "old_vi": "CHỌN NƠI NÀY ĐỂ HUẤN LUYỆN QUÂN",
+      "new_vi": "CHỌN CƠ SỞ NÀY ĐỂ HUẤN LUYỆN TẠI CHỖ",
+      "reason": "Choose a specific production facility for recruitment instead of generic location.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "183",
+          "type": "String",
+          "line": 310731
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

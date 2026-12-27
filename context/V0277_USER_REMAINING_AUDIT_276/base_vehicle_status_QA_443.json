@@ -1,0 +1,209 @@
+{
+  "build": "27690032",
+  "scope": "Fictional game equipment noun and vehicle status label localization only; no real-world technical or operational advice; review-only.",
+  "new_base_proposals": [
+    {
+      "english": "LAUNCHERS",
+      "base_vi": "Bắn vào khu vực vừa chọn",
+      "proposed_vi": "Bệ phóng",
+      "reason": "Exact fictional equipment noun label in hover_plate and hull_readout, official 发射器; not an action instruction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 310499
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 312493
+        }
+      ],
+      "official_zh": "发射器",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "LAID",
+      "base_vi": "Đã ngắm",
+      "proposed_vi": "Đã đặt cầu",
+      "reason": "Bridge status label in hull_readout beside BRIDGE and in bridge_head/defend_bridge, official 已架设.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "constant": "94",
+          "type": "String",
+          "line": 2060
+        },
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 13026
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 312509
+        }
+      ],
+      "official_zh": "已架设",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO FLARES, GOING HOME TO RE-ARM",
+      "base_vi": "Hết pháo sáng, đang về căn cứ nạp lại",
+      "proposed_vi": "Hết mồi bẫy nhiệt, đang về căn cứ bổ sung",
+      "reason": "Game aircraft status label, official 干扰弹 and existing FLARES caption MỒI BẪY NHIỆT; no functionality added.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 310455
+        }
+      ],
+      "official_zh": "干扰弹耗尽，返回补充",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "READY FOR THE NEXT HULL",
+      "base_vi": "Sẵn sàng triển khai xe tiếp theo",
+      "proposed_vi": "Sẵn sàng nhận xe tiếp theo",
+      "reason": "Dossier personnel readout adjacent WALKING HOME and HOME, official 等待下一辆载具. Not deploying a vehicle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "463",
+          "type": "String",
+          "line": 302444
+        }
+      ],
+      "official_zh": "等待下一辆载具",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE OUTPOST BEHIND IT",
+      "base_vi": "Tiền đồn phía sau nó.",
+      "proposed_vi": "Tiền đồn phía sau",
+      "reason": "Generic supply source label, shorter natural Vietnamese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "148",
+          "type": "String",
+          "line": 310595
+        }
+      ],
+      "official_zh": "后方的前哨",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ARRIVED",
+      "base_vi": "Đến rồi",
+      "proposed_vi": "Đã đến",
+      "reason": "Neutral UI status, avoid conversational Đến rồi.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/tactical_retreat.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 32584
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "139",
+          "type": "String",
+          "line": 310559
+        }
+      ],
+      "official_zh": "已到达",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AT THE MEN'S PACE",
+      "base_vi": "Theo bước chân binh sĩ",
+      "proposed_vi": "Cùng tốc độ bộ binh",
+      "reason": "Vehicle status, official 与步兵同速 means same pace, not following footsteps.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_hull_walk.gdc",
+          "constant": "102",
+          "type": "String",
+          "line": 76945
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 312725
+        }
+      ],
+      "official_zh": "与步兵同速",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WAITING FOR ITS MEN",
+      "base_vi": "Đang chờ quân",
+      "proposed_vi": "Đang chờ bộ binh theo kịp",
+      "reason": "Same vehicle status set, official 等待步兵跟上.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_hull_walk.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 76949
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 312721
+        }
+      ],
+      "official_zh": "等待步兵跟上",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON THE GROUND",
+      "base_vi": "Trên mặt đất",
+      "proposed_vi": "Đã hạ cánh",
+      "reason": "Exact aircraft status immediately after GOING DOWN, official 已着陆.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 312633
+        }
+      ],
+      "official_zh": "已着陆",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEDEVACS",
+      "base_vi": "Tổ tải thương",
+      "proposed_vi": "Lực lượng tải thương",
+      "reason": "Hover/outpost category, not necessarily whole teams; align single-person medevac recruitment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 310619
+        },
+        {
+          "script": "res://scripts/ui/outpost_panel.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 323247
+        }
+      ],
+      "official_zh": "医疗后送",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
