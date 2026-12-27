@@ -1,0 +1,1114 @@
+{
+  "build": "27690032",
+  "scope": "Exact rerun after latest mode setup, credits, simulation, inspector and AAR wording polish; source and candidate hashes only. Numeric token check separate from semantic translation QA, no game mechanics changes.",
+  "checked_keys": 24772,
+  "base_proposals": 685,
+  "mismatch_candidates": 156,
+  "status_counts": {
+    "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE": 57,
+    "NUMERIC_PUNCTUATION_EQUIVALENCE": 45,
+    "VERIFIED_RANK_DESIGNATION": 6,
+    "VERIFIED_MONTH_LABEL": 24,
+    "VERIFIED_EXACT_ORDINAL_ALIAS": 23,
+    "PENDING_NUMERIC_SEMANTIC_REVIEW": 1
+  },
+  "records": [
+    {
+      "source_sha256": "60e6cf8f3ec38cd48e3333dbc83a9234fa5407d0b186f77c95a19088c6874278",
+      "candidate_sha256": "123b22b5e274cb802ba3b3ca0efd5c0fd2d9fd42b0996e2d871689482c9e4fd3",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English ordinal tenth conveyed by digit 10, exact source 0 key preserved."
+    },
+    {
+      "source_sha256": "3c108626f16d84751f561bf3a76b753d0562442fcbaa16074afbee54d80e31ad",
+      "candidate_sha256": "fc60de95ad43245c889033cee66f29f38c74e7b0b70d24c6848afda163c929e8",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "25bc0a42a3868d286056516ee6ee2eeed210e662d0439645bfea943d958afee6",
+      "candidate_sha256": "473dbf87563de38e702a36e95b1f9740c0f5150b5f9b37671d985445c857df24",
+      "scope": "base_proposed",
+      "status": "VERIFIED_RANK_DESIGNATION",
+      "reason": "Exact military rank abbreviation, not a quantity."
+    },
+    {
+      "source_sha256": "f2a9274b69ef9827bdfb018dbd074afa981918daa4b1ab9c9967d742d016009e",
+      "candidate_sha256": "300a2d11db053544dc213fc14d732812252cb16ba22d03dcf1544a837e15ace0",
+      "scope": "base_proposed",
+      "status": "VERIFIED_RANK_DESIGNATION",
+      "reason": "Exact military rank abbreviation, not a quantity."
+    },
+    {
+      "source_sha256": "bbd2e83c533d5897a8e3cdc7b432bdff669399ab9b3e1d5cdd7027b61d96d41c",
+      "candidate_sha256": "ccf66126cff07b4425c10ef66195a6961c2987a71fd9aa4b071031149125cc26",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Same proper equipment designation repeated in the Vietnamese sentence for clarity; no additional count or designation changed."
+    },
+    {
+      "source_sha256": "9a3b47f49ea7d9731c6e2f5e34a393b39c913311dc844be28bb9ce6e6fad57d0",
+      "candidate_sha256": "ac9fb6393a37ecb0226ba92caf469df55f34f056ead5e32967d9fb3bf96d5ab7",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "8d4fb0787cf9a55fddf9fa1a02f7a5ee2388eb9b5c3c6f5c0aa866f9922fb3ee",
+      "candidate_sha256": "e6ad9d0e226e3f73ca39fcabcbfce7be1f514fd4fb4f17467631a6c20e45b729",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Same proper equipment designation repeated in the Vietnamese sentence for clarity; no additional count or designation changed."
+    },
+    {
+      "source_sha256": "d1b9a15444571038cc7b9943c1961bab08d49264592eb557fc1f0cd1c38e2716",
+      "candidate_sha256": "d43b29d1ddd3344469abd66fe7409d3e87185d89391db736edac165139a7510a",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "0.55 and 0.45 converted to equivalent percentages; English three points and one point converted to digits."
+    },
+    {
+      "source_sha256": "0239a4124021d4745fdfce1ef6d6d9ae3092c41de37f387d15adb43d9176c144",
+      "candidate_sha256": "91e54139cd41b3abecca92883ce63e070b0bb077efbcc24bf726a7043e43f5da",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "f688ade67902b7635b6868388c89da78ecababeb556755677a715bb737f7d528",
+      "candidate_sha256": "2e6f9e0bcb8f677d1a6117ec4c9e0059ea701de41ce76834c074d42ef51f94fd",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "9a62faad1aafb63ce5d718deb2363a57c0fc0ae3b28be8c46b8d65231ee7dd5f",
+      "candidate_sha256": "4662235dccbbd817f24f3b8cd03bc41d5a9567862f71cb5e9cc1309d3c93c798",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "4bc04668c1d32bda93f0842b49737604ab020722bf62c55127cd852f6baeeb95",
+      "candidate_sha256": "a4b401a80d551ff0629b4e3760b0f36df0008c8779cbc08dfe6b62cca9ea4a51",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "b208119dcea07fd343346a54695673651281d77d39f0c4099330f1ee3811c92e",
+      "candidate_sha256": "cb10cdf233bfdd73d028b918f6096e2dd4343af11aa88ac52293fffdeb862842",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "cb95983a110ffad13df0609e7676c4ffcd209e52bd6121fab47c585ffc729adb",
+      "candidate_sha256": "baf554dc3eb4b60967525802d91e3e3ae7a6893cfdb8367457df81a2ce9fab87",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "One quarter equals 25 percent, exact map area comparison."
+    },
+    {
+      "source_sha256": "3e7e64594c3c9333c7c009e99aa561eaa0f374fc23a06f2c6f5e4ecaf1746eb9",
+      "candidate_sha256": "3fb24d03592a78af71b9f9c881113c7299fb120b432f83d0e45d46a0c230c92f",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Same proper equipment designation repeated in the Vietnamese sentence for clarity; no additional count or designation changed."
+    },
+    {
+      "source_sha256": "dbcd7f4a048b2b2f5cd6ed9eeeb4946cc84c5403086d109fef736bc6fa127eae",
+      "candidate_sha256": "1636d735e283e3e4bdac346adab4dabcfeef38b984ce3c724e879960cc69bcf4",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English fourteen converted to 14, same squad personnel count."
+    },
+    {
+      "source_sha256": "f857998df7c8131768a41d0ef541f6cd9cfd4659bb6f02b4830abef5f748f702",
+      "candidate_sha256": "f1c6b2300965332d4f55d8dc53b68ad0c3b0a207d0d00a349510e4bd370fb779",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Equivalent unit notation conversion in existing game description; original personnel number translated as word. No change or new technical recommendation."
+    },
+    {
+      "source_sha256": "2a609f990fe757578d912d3a8aeeb1f95c004ceb94e98d0e3acc44d2761f8035",
+      "candidate_sha256": "e800cbea9d5c9cc9c5ca11f0940b17a598918175e36bd1cf71aabd625e82b177",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "b95657630c58f67d203c02472f8357d4d58fa6276ed0bc70042181daeb2a675d",
+      "candidate_sha256": "0cfc7c030f051f98a31d7c29f100f20e10e8f33fc1563b686a69a457ec9c2185",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "d2fdbb367293c1ead2af84702a6d7ed6ff010694f77fb59638952ae37c95465e",
+      "candidate_sha256": "e9c01d385a3a13e7f2a18cd8c097ee79332bf36cff7c6043d6292308b35b6f78",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "aa70c20cd1abf9d932ad8f961a73ddd70fb3f1911f618e172e52e43a229334e6",
+      "candidate_sha256": "ba79dc976a347a10e4036be78c614be24b7364e72f4ed1a47b40c3dd8a9e15f1",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "fd59961734024af17ef3851daac60ea9615f2aa1f2ba0a03ea0adbed632276b4",
+      "candidate_sha256": "5320e2617643d81887681d65531c728633b1fc119787014e4a00494d65777c6a",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "402fbe620d720227f80f4ea94fe040e70ea4e1906ddb15ef0d594cfde91a3a23",
+      "candidate_sha256": "bf39aad5ce98e849c0e901271304a624372f37a7824c8ee0e5bfb6c294996d67",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "2ab7aee6a6d3128569527e9eb1cffe55429cfe1c968af2a6f6aebc79fab8d2ce",
+      "candidate_sha256": "68adcc7c2507632f1d45df60276a4a9975e7e55bb3fb9e3dd19596572cdddd27",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English FIVE converted to 5 for same UI action."
+    },
+    {
+      "source_sha256": "dc89c0e70d9222fb4d6182336f1f10b88784db876b5598662beafbfec83ece29",
+      "candidate_sha256": "ea04c236dcb79759f5f441a278f93c75e6d9f4a45f48ad7bf640b6fd25832e61",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "a04f893c18b79818433e25b2552c303cb68eb0a4bd09dbc8be97982fed8ed4ac",
+      "candidate_sha256": "f737003dd55d3f0a9ff69c66643152db8e4a21cf3f90b0514ddb5c898c96d051",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "1c429b61ca094cf08f6b18b953b8dc67dbed4027cc3f4cc93435e3696ad9cd07",
+      "candidate_sha256": "9dbea2b7a51790a70723f4d331368aa1a35d71adac147935531db5d8605286ab",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "9b04acc5c7f0a2777bbd5a687a443834e5d54af17842a9ab544c607021a0652d",
+      "candidate_sha256": "97190262cb99b55f1251cb48968f34c5376045603d2fecf9d449014312fc6401",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "12a96145cc266799da708cc47fd38f5caf200aa8a435eed233709b46dfe9f84a",
+      "candidate_sha256": "df15d42b7774084fde5d9f523ba546acd237868170fba5aede2902dbe0473c44",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "635af5aa8f4249c1cc71a07f5c8c445ddc5229ec8d3375ae14f7b19c0e18c292",
+      "candidate_sha256": "ed2fc812ce80a4c627a3a58cf7e03f4d0fc390d44045eba24e6993f414968467",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "b7881ead245012ce24afbf84cf655f0cad73489d783fdce81133d8349f920853",
+      "candidate_sha256": "9ac95bdf94102d0653e6dceb9fb038b018e951a89e109f01ac1e9ba5cfe5b9a7",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "9c6c1d6d1f7abab7369e8204f0a6c43d805338b333206cd7d44d7370003f8a5e",
+      "candidate_sha256": "f2a7cb21e83634323b46f0e549e60d53c5a2d00a527642eebaad323a49a109ed",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "792e52554f0653ddcef3463050f6c5627a23bea409b83b6ece700bd68f2c4a78",
+      "candidate_sha256": "d83be0e7451c7c1612ba453d635d409021eedb63619f6400f3b465b0477b94eb",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "b08ccb6571a634456b6c7d9a2ae3af6c6236295bcd28a2157dde7184575928b2",
+      "candidate_sha256": "834df26c0ec48b671520fcd402263552450e1b6e5523d33e60afb0bc53c41558",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "two to four minutes converted to 2–4 minutes; original three zooms expressed in Vietnamese words."
+    },
+    {
+      "source_sha256": "05017041596a6074c55b0b4024df3fefc480d2f6d39f9ef4443d835ee548d0c3",
+      "candidate_sha256": "12eaf9cb0f61399074ad2f6bef30750f9fd63537d2c7aa42a8287e12adc09e08",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "a6ababbc54e67c01615efe9ad88e5078177ddbe35f345b2b1f075a7bfa317884",
+      "candidate_sha256": "831d1380694df35f7f15aec61d8a5beb49665b055728adbcdb475136437943c4",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "two, three, four animation frequencies converted to corresponding digits; no change to timing."
+    },
+    {
+      "source_sha256": "1dadc55be752e60bb84c4e615a52cb46a15e88dbf0bac40101cf6aeeecb4184a",
+      "candidate_sha256": "01822ece170aadcfb2165a569598193430f3f764270780b5460472ca01d7a095",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "One quarter equals 25 percent, game health slider."
+    },
+    {
+      "source_sha256": "ffab3c71e12548b2e46e36edaa5720b931b96e7b636e7568b346970e8744c8a7",
+      "candidate_sha256": "903ddff3a3b5873228f1409a60889ef7b1b91cf83e15faa3b62f313a4cbd6fc9",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "a9b687bc26a5c976c363c6717c1412e70044745b23a1abbb9b068b0e7bf21a28",
+      "candidate_sha256": "e45c7e386287a1b190530d6e27c90dfb454271d2cb489fa92717ad56eb581de0",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "482bf63aacb2376c2d6a30569199bd3876fe585bc1321ba273fa710f0b6de384",
+      "candidate_sha256": "aef98aeb7be8a9fb111860198997d94a14a00ab41a7cc667735c97790f825cbd",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "6eeb2fdb72aa88fb17cdd63060a07831a78366324e4837c49d12ecf4915f5083",
+      "candidate_sha256": "1b9a8d6552121aa2efd3975303d901103ee78f1d1a53cc2742b8580186bcd3ad",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "8904c61a98dbed62e64054642dff2f3227718c6f6d27d5c435535a036ce66408",
+      "candidate_sha256": "6d2493fc720d8d74fccf686a1862acbc8f931d91eeed4a322948cd877ecdb3c3",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "8f0e1fea3d96d35071f6002db92c675180c6603fcf7cc157c78b147a9d839a62",
+      "candidate_sha256": "c7851476fe3d143aab5a654acd8cafdd94d374e44a25bb010d5c16080d8a4055",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "843b26957629d6c42e2d00863d67cc4e83d8ae74cfea3a1a8294b5032f8a1ab2",
+      "candidate_sha256": "72d5b14b2be506815c02a8034199e701a5ffc86b17f4bda64e41d48a1dc3488e",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "0a2850e4d1ce6af63e241d02fbf9267ec0fa53cd5820d606e1c3922d26503c34",
+      "candidate_sha256": "c54a3e87cf28aeda3e26405cf067dff9af142b776e11e7ee788ab8f4846a5785",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "d1c7368f3ed200e6cac9ca782e701da3cc9d95b8ed9e2cfa78fb5b50193fb91d",
+      "candidate_sha256": "2d53e051d42f2f644b52d7b70966bd1f62405c042e8e96553c2da44dc12f2a2a",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "d48b6d5cf1c1d3cc98e44692040e3443a144347282b0fbeb1ad69f413809dbd5",
+      "candidate_sha256": "933e146f58f091bd67fed90391512b406f3c6ce8a935b37402a2e0ece728caff",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "dd730736eb1b7fb47c4a22b1410be65a416b9763c73b5e5c027662eafb19b904",
+      "candidate_sha256": "b25ed0c93aafe9c7648babf1c542a710e367f79ec44c02e6a6f3ed455ea18e51",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "08f2e1178ab25c7fd5622809dffdcdddbb6a839a60cf53ba8fa836fb851b4a81",
+      "candidate_sha256": "56de5dd7f8fed3b7b469420d7685611a9285a48e8c8e9fb07dddd3e43d8eb4d1",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "186c306779edfa241da28a71f5dd5985c1be1b1de98625efaf6f794b35c147ac",
+      "candidate_sha256": "9c525bdd578c833e7210a2e54564bd68c56346d6a57ba7b54cd91066a53d51dc",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "9afcefa1bd5dd81274bb3855e2e9b6595d6011cba5153f29783ac23a1aab0871",
+      "candidate_sha256": "3c114c198d4b75db51e832f8819825a3c2ba7cabf6edd1bba1e1b4503e6b0216",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "b1124f60a4bc3b5cf512bc87de0a38c81cff5a5fe3f3ad508c7090bf44063797",
+      "candidate_sha256": "0fc4a907a20e384b724a827d165f9e2f405cb9d14210dfe71fe51c5503f670b1",
+      "scope": "base_original",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "bfc1e4c2fab2ac24e8e2132921ece3fbad990676ee84c67afbd1cc84fd9f2e7e",
+      "candidate_sha256": "6f6ac73e17df4c509e70c02cfef45e10ee39ce61a9707f54be5119c0d029d1c9",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "17eeb86ca48181d33aed327233a3e688a7d184161c204071a38ba3ac09352e2a",
+      "candidate_sha256": "401713f4f37f87580d4616e1ce26af50dbbdd0f2da860bdd63b9bfb4b5eb397e",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "d418d8eacb94541136a96becc74c2a7f94d2f04e411328bc4bda7b82c354ef7e",
+      "candidate_sha256": "44801d84db7e2d750ee7fad6f36bb721b171a0d2d2688bf2230ab20de6bb007b",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "dab3c627bf83f950f8cdb068fe5efd045afb1530f943353c3c51e6d0d8e1a9bc",
+      "candidate_sha256": "631099337838581462ecc3ba8081c86d8b1439eea8789870e92a8658ad3e79bc",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "46e0cde1fc0e5ae1ab3eb651850fef7ff80bfb5dc015eb56c996e5a7559adf4b",
+      "candidate_sha256": "8980b241b07fcbc7f32be1cbfd676e5747e1fb3ce05df88e8850e3b7299ea58b",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "46a8e6c8b72b4aad8253343c9c37ac8ac30d1272b50d0576615ca3707e1a009f",
+      "candidate_sha256": "9fe2f153aecb500ead9265ae12c823bf51c2494b18311ebedbbbe77f1cdd2f49",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "92acfb29f2eedd6442080378970b5e390baa7bb08220bd04998ed950f8b3c71c",
+      "candidate_sha256": "8ea8032ab9f20fddec0dad89c0782a9c12f4f06f14876747ba70aaa6c605e8c5",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "b6cb1069c3484df57bbf6ca296030eacc3d0d9121da1be9358cb3c92d3257975",
+      "candidate_sha256": "0d7e82203629b52fe970c9582d118b15b28afa8a077eba17a3ded3a203e8dd1a",
+      "scope": "base_original",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "2d6cb8d9913e0cd8bdafb7ff9de84133939fae405a6a144fa3c270f1f32cddb0",
+      "candidate_sha256": "6c71d346fc498ec60248cc72c5cb56b886827f6cbbf62784c8a145dde58ec7fe",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "303721bfee5c7522e2ca8b32c23a984bb4959f8c760f179de6b98992e1f64750",
+      "candidate_sha256": "8ab7add09741eb5626a95e8d66498aa43d9a43c74af6d529c31f378e49976b83",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "TEN converted to 10; exact minimum preserved."
+    },
+    {
+      "source_sha256": "dfa892bce102466b721a25b28b2331d7154b3e7cbc80ec8799280b379e88fdb5",
+      "candidate_sha256": "54751dc9a8b3cce6b64f357c9961ac1c377020b3d4a82d0b161135c31c3506a6",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "3d0318d96de8527585bfff4b6bbdc0fe6334ab4c78b28fb3c8aeefe22b98636a",
+      "candidate_sha256": "903635f29d22977cf965a98b0a0e4605be452b926124eba17462626a5d867ef3",
+      "scope": "base_proposed",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Scope-specific ordinal equivalence in team/group label."
+    },
+    {
+      "source_sha256": "8f7b24a9849441b2e3441e5f2866249c88ca2aa8cbdc818d79f2af53fe852d42",
+      "candidate_sha256": "ea3fb8c68504b54d6a1d47df32357457dd09669e6db05d33983b6bd6d35091d6",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Existing Vietnamese vehicle-category nomenclature is the equivalent descriptive term, not a missing quantity."
+    },
+    {
+      "source_sha256": "d847b3845d9310cbb8c155dc87785227b2230b160f79c56967cc412ebe2849d2",
+      "candidate_sha256": "f585ad853fda323b3d451363cfe824b2dce7ca1f9e54f38f1e9f61fd05e02e90",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "One in one hundred equals 1 percent; original 15-second window retained."
+    },
+    {
+      "source_sha256": "33d864731fd65c518477238e6a615058145a7c56a4393500dca0bb522dcf5588",
+      "candidate_sha256": "97c1a3b8712dd70f43e7b318510de26896867d3113a6e57a964a00311ad9c37a",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "One quarter equals 25 percent, game health slider."
+    },
+    {
+      "source_sha256": "b09d2dac132a8b32b4895294c02044c27425bdc7c90e7db506bdc12653e8aaf0",
+      "candidate_sha256": "137368d96d8960b0be3ccfd29f349e23cfc22127bf84f6b73c9be0df81377977",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "5c95534502f03ec4caf8a1bda6978f427febb63602d134fbe88059a8f4aff546",
+      "candidate_sha256": "8d12ac1de116ab5179d151293a5ef41e1b2de447e4321e95256c21ca7e1fbd56",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English spelled-out fraction converted to the equivalent percentage; other number remains translated as word."
+    },
+    {
+      "source_sha256": "ae90579d41ef55a46bc126fd61b9d613471c1ab8354ebd177cc0ed5a68a325e8",
+      "candidate_sha256": "ddf0e23e15c240a26985fb6ee4e715906eb5a2fad2e2c9f060a52095e2827e38",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English spelled-out fraction converted to the equivalent percentage; other number remains translated as word."
+    },
+    {
+      "source_sha256": "9c7f819aea0ac45c68e350fdb274c4c645609daed9760f6ac4acc3cfd4c0df0b",
+      "candidate_sha256": "abebcca7cfa1a6a8153f751a2eb05ca7052054c2903f33f711032c1c5bda2975",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English spelled-out fraction converted to the equivalent percentage; other number remains translated as word."
+    },
+    {
+      "source_sha256": "f18474510391a245a31af9393e46d63b563b3eff4e06dd353560cf82f4ae090c",
+      "candidate_sha256": "69c22de4af379a3500e3c4cef63fdc5756cab867714a5dc5d08b7e990bd52dc1",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English twenty converted to 20 for exact benchmark count (and duration when present); other digits retained."
+    },
+    {
+      "source_sha256": "d8e707aa0791622e306a075e0be28a2bdea5fa9fac442a4384b3bfaa4645fd0b",
+      "candidate_sha256": "8b6f293b477b87ee935ac9486f691601e5030c11862c68dbbcee4ac3d80ac198",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English twenty converted to 20 for exact benchmark count (and duration when present); other digits retained."
+    },
+    {
+      "source_sha256": "9efe4d568d630fae969868df2378a802fa8d9a80d23beccf13629fd7f43d42bc",
+      "candidate_sha256": "40f8b50dd9aa57adec00c9fcdf13677512cc4e723e7e3112421ddda548d9af5d",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "9ae99287a84d28bbcae27862cc0374e50cdd34c21894ef628ee29155396e1c39",
+      "candidate_sha256": "ae829b8db40a700207548fa42a2f234f62d63be49e4663021035cd86b364e22f",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "five converted to 5; unchanged 25 and single addition/removal semantics."
+    },
+    {
+      "source_sha256": "5cc02309b515e97528227209d9968714076b876eb9bc28a2aed0778eb8aac620",
+      "candidate_sha256": "cdbc5b887335adab72f90762aa023cbf15213e40e34e2d58d8fff02693481e33",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "five converted to 5, exact UI quantity."
+    },
+    {
+      "source_sha256": "8cf5413f23b93e7e1faf2e95b77f471b51b017de9305ee61859e2d5918c47b7c",
+      "candidate_sha256": "e955a6f0e1125b4315d5018085dba3a483cfcc49fdb8a2ee3b5a1636df2de0bb",
+      "scope": "base_original",
+      "status": "PENDING_NUMERIC_SEMANTIC_REVIEW",
+      "reason": "Digit word conversions are present, but one quantity wording may be ambiguous or omitted in the prior game description. Retain for contextual review; no technical elaboration."
+    },
+    {
+      "source_sha256": "7427bcb24f08e8053503c1a96b52626d3da552c17f6f72a85d8a05714d059492",
+      "candidate_sha256": "839206070af7eb9ae8b89af9d3b99aa049c434ff21c3c865aa784da30d7b6900",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "b9a9cdbff98a40a7ffae8a5ca2b28fa5036b97e8461e631718ff1b3f24f6df04",
+      "candidate_sha256": "41bdae342429083b1d6fe65b731ac7bd3cb460a6ed21a46909e2befd1ad7fb27",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Exact English spelled-out quantities represented by equivalent Vietnamese digits; original numeric tokens and remaining textual quantity meanings preserved."
+    },
+    {
+      "source_sha256": "cb8cd7a8e39c569bbc1e32e1e947e2303c4baab995078448555672da563d0042",
+      "candidate_sha256": "700c8d3a2c542c31a89963e0302e3cdcec85711ec45f4f3e333c664e8f48b53d",
+      "scope": "base_original",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English number word and fractional minute converted to equivalent digit values/seconds; remaining amount word retained. Text-only comparison."
+    },
+    {
+      "source_sha256": "213f4ca65fb02b571aa32d011b279c6720e37b91c1e294e642fe9b44e32f1911",
+      "candidate_sha256": "4d44abb8b3f1b3e78836f89c5ffc95d93d3318e8134a53ec8e15cc74c5d94f11",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "341aaf05c926169c72e8cb0698d3116494d5a09a73d6ef6a7f9a42f228d010fa",
+      "candidate_sha256": "ed49de6fbc735908d246fcdd8bb2a61630299ea139abcc6feced8c03b445ddef",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "7c38ce687b92649f5df4130618c9300556823e93ffd23d084a566cf20d6ce50e",
+      "candidate_sha256": "754f9133a9fd1b44d27cb88af4da11669ba343a2c99233becb34cc9c51c45b2b",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "f8d9c9b37bdd6fa8390f6ef83b4b93b0d3d19d619a75575674bc53c04084be0e",
+      "candidate_sha256": "b2f47b5603f04f4c3aca9624685028c4d191b51d5a9c10120a1ab06af57abd81",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "58bdfc070252a1d746fba4d9cd22bb8c1a7bc39df2f39605b55c601dd50dc267",
+      "candidate_sha256": "9a31b9a828b8893beb476992d03c043dc00b89a076ee6520ed411aad8fd79733",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "44a6c2b702b2ab65028088fc88340ad9136ebe8f64eee54943a2158640f86239",
+      "candidate_sha256": "8b335b7ae24f1d2bae2561df54132b10e9b4b9b79a5cb59bbdde467f57754760",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "b633e3021660876393daebb0d3e8ae0ccb9d38419b8f1cd321a22f37a5e75696",
+      "candidate_sha256": "2e179bb585f58f13141688754e7fcb4c9e4ca1ad740d81e243b5f2fed728530a",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "781bc1a485f8ed39b004e5770e1a573ecf5c9a775692cdbd5e00c667359c7bab",
+      "candidate_sha256": "9b9d8600b0beb381891f3e091f95475796bdebafcbd5a332cd4048862cf71576",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "3a9bd77868d431e303feddd641606dc6fdc31218fbe1b9367465212dd60fb88e",
+      "candidate_sha256": "5d5d98e3829d71c2195a6b9b89da10d9833fe0130dbcedcd8e5436ca6b6e52c8",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "December rendered as 12 in Vietnamese date; same day and clock time."
+    },
+    {
+      "source_sha256": "7b4183b3232d67b28b3928721946b47c90f25c3a0bdd5aad18afcfbfbd9ff289",
+      "candidate_sha256": "e1f29b0dfbfdf47c665356dc90f432a52cac2783c0fa3e94a074e1e9eecf1f4c",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "513a3149fb5fcda135c530d2f5bfdb74893a9b7079bb591b616b3a9558ea1205",
+      "candidate_sha256": "1e4185fff60f1894a1c9b3c1cc8f9f8f34ab8b2235d21a9649843aebddce5ffb",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "251b5b852c0cf473942d20f36108a92b6aa52e2cf7ace045299c73cea544cad8",
+      "candidate_sha256": "59e03cd2493dbd0ea2b28b5628e3607536d3613c71d5e2aaa9df248f82d60e69",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "01632eeb2c4749797fab365051ce396de026322e01e64fa09f3923bdb99a5bd5",
+      "candidate_sha256": "6f7721573a435869bb8a18223fa4fed582d1cb59fc6004a961faabc6b6b9182b",
+      "scope": "canonical_target",
+      "status": "VERIFIED_RANK_DESIGNATION",
+      "reason": "Exact military rank abbreviation, not a quantity."
+    },
+    {
+      "source_sha256": "96a561a8d04ea40e75b62775813a5e3a95e220d5c2653015e6e351347d93a182",
+      "candidate_sha256": "b74f9d0ddb682298bf82103c5333dc0fd2b32266c81e0e48898ef989365594ae",
+      "scope": "canonical_target",
+      "status": "VERIFIED_RANK_DESIGNATION",
+      "reason": "Exact military rank abbreviation, not a quantity."
+    },
+    {
+      "source_sha256": "303674cd34370c1babbeb1d4129d42d2610f3d0700a1080718b03620d3511002",
+      "candidate_sha256": "ce9a91d787493eedba663389be22d75fb1ca2172f2a395276ba3fa7352f81304",
+      "scope": "canonical_target",
+      "status": "VERIFIED_RANK_DESIGNATION",
+      "reason": "Exact military rank abbreviation, not a quantity."
+    },
+    {
+      "source_sha256": "8e3afa16be7b63ef553c53d88f2f70a91939e42204743436bfa10f394fc86637",
+      "candidate_sha256": "1031f6af67815743ea2a2de621015b48397b5213cd24cce431eeab21821f7566",
+      "scope": "canonical_target",
+      "status": "VERIFIED_RANK_DESIGNATION",
+      "reason": "Exact military rank abbreviation, not a quantity."
+    },
+    {
+      "source_sha256": "769c9426c0518172b036b39e0be2720aac8a616598a2256f0de5e59db5e78541",
+      "candidate_sha256": "3f9f6f11b891a580b2cb2bfa9d62a304033944f353b3d296dc6ab90e7bac8159",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Reordered label 1v1 before 3 flags in Vietnamese; 5 and two players still same clause."
+    },
+    {
+      "source_sha256": "582317713c52a42f28aa8b1cfe316fb9415ad07374b8252432873b4a687e8dea",
+      "candidate_sha256": "93a45e28d65ae1563dee40d61ee6d0f9f3d7138e8c3b2ba0f2830a54a43a0187",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "76fd42ce03e07edfb2fe6acb2e9af23bd1cf6dce295debd23ed1ffa9458f9919",
+      "candidate_sha256": "4fd2a7b3d34c9b40ac5fb65035c1866b6896b4e4568edb9f18b0a3fe2d4bf5f2",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "96960fc077eec2f06c80a2a3162c3e2b180dbe2858ee1be0dadf3c6bda8a07ac",
+      "candidate_sha256": "d2e0fd0367903e7b56a6d68f72fd1b37c54d27c64ed2a57dd2bc1025634051ba",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "2e53b43cf67955fa71cea723c57edbfdcbaee95fa4eb006a5556ebf10fc2481d",
+      "candidate_sha256": "ff5245840ce40134e3877454ebbbb202370e652a4bf0b9549fad45bfc0e628bb",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "7c6cb6d12e43212e8fb0afbb2faadd7aefd1fc4362eb8fc94ee26d6e2a6b4e6c",
+      "candidate_sha256": "8b25d158111707765f85be034f3ed3c06446d53b6c6e400682f4b1d265b5d7e2",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "0cce3820353c57d5795a743b5a3bea666c938e7272e591abada374cd09c4e246",
+      "candidate_sha256": "1bbb4048eeac50b7f32c36e8816a2b16efb2d1fdaa4e1ea49776af84c00b1606",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Timer runs out explicitly expressed as countdown reaches zero; remaining timing and percent retained."
+    },
+    {
+      "source_sha256": "b5b046c789ef87303a07189d48b271dc88ed2dd3a4657e469460c656af9cfb7e",
+      "candidate_sha256": "792251c89ba66d6bc72f1ef04c83e79eb4893f3065c742aeaeceef45ed58554c",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "f11331d2d0b46b47a52edfeb01fcdd02b62f8535f747013a19d9ed5f368f9b81",
+      "candidate_sha256": "1356d2044f7a8a5092080f1968a13643ec230217b80124cd17d98ebbff2001a8",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Full wiki page line alignment; only numeric discrepancy is Vietnamese word order on the equivalent 1v1 / 3 flags line."
+    },
+    {
+      "source_sha256": "7e2dee1733b3b6c5bf0b7c2aea7293a167e15692cd90d7952c7e3368e36cd778",
+      "candidate_sha256": "53df4b156376d61190a4426196ffd3aa58e7900b66b05db519026d941538ecf6",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "38b4550d3c10f01c262ab0a5c0d0c5ae60c82aae6618553c8d565d257ae72dac",
+      "candidate_sha256": "bec30351dbd0fddb75ee5ad12199820bcee696b10d33d65cc910412f4587f16c",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "2f8c88030601af30c42ba77ea82ad7caf6a2eb31231371ad434d2d8f704fc675",
+      "candidate_sha256": "0844880910f12a7d3aae10c80a0f20219929ca6f0a39f97bc51d950c127d6f55",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "5400833db6bae46bea162d7a54a950fdaeeba68b9971b53c6bc6ffbafa47e875",
+      "candidate_sha256": "6747015fa8b3de09bb69ddd5ed7b9b15247d0d6af75437011d38943f5f325c93",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "8b6f88dd7193cddd0569874d55cc5c54df5375d5bb0724c6726d21cbca0e090f",
+      "candidate_sha256": "0bd27026fcc3a7280a8ab9f40b4508789f5826bbfd1a57a8d58ffe4bba9fd72a",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "2b2a1b495db5140602d5aeb023e85979de0bd2fc5d1602f802f42c5b951b1fd3",
+      "candidate_sha256": "fcd94d40c24ffdd4ebab7067b3e156e82c50d86f6f111b8128098352df64877e",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "95ff4bcf07fd712ac6f86706f44e6b6c54c2384478bd197fe3b135ee65ded537",
+      "candidate_sha256": "19485dde594323bcf92ef2b845dd7327754f1d718ae505bc5dfde3b955775c21",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "771d8eaf250424b0f5aacaa18192f1f4a9c1153860a41d7251deff876c798b91",
+      "candidate_sha256": "e060e9bc9806b9833e0f49e28b49352bed00965972b5031d5734ee1446fa5b09",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "e74a0dc75e7281e348272b01ed6289c95bdf87e8ae9a2b824e64a8f6023905c7",
+      "candidate_sha256": "119c0e6f271130d9aee09a13b0495310fa93fd38d21252001ecbc941e982286f",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "00a786e1fb0a637ad924faa595be1b495bc07a8095bd5d4cd7eca691ad8ad9a5",
+      "candidate_sha256": "a36152e4c8a93dc6e409556b75392f352c24b06e58600007dc0274fa7a661d3a",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "1d647dafc749beb3995766d61debd5959c7029bb8f16dad392c0e7b3fb410ee6",
+      "candidate_sha256": "6ed88ac00a62ab1569faf67a91cbfc60e5fa89b06b52b742ecf3a763afbdef51",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "59d33e95de6258713c684ffbfb8b72fb346630693662277024aeb743c55c2441",
+      "candidate_sha256": "a2d401382a90f7820b4677ed3da3d9d135ff70636c836733dfac4bb59ef1fde5",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "f9877c130912a86964d1f43d2b945c98718f60a46b566a69cc17dec68d123573",
+      "candidate_sha256": "54ebb38980cfa9b76f6d8e272513f7e4f6bacde2e5e866ddeafa7ec2312619e7",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "cf2beba3cae20a778621d9b587d9457ec93e85e5d98e7154a19e38508d5e33c0",
+      "candidate_sha256": "e1cc2731b3ffccd6616f91471d4c3f3540e16eaac218b35a5454c0af3b0fc9e2",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "c851d62bd26b934c2be76de530e937eaa7977701d036f4e1f22b923f76004491",
+      "candidate_sha256": "4ff8552cb6e0cc27956744b801747dbd8bd2f415661abe9e70e08ea39c2567c3",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "b5e2f8b1aed5cc0cac21d71d05ef0a03c36a4286ae4cbf63c61e2e9052f74d18",
+      "candidate_sha256": "708fb552a30e8364624d6f8f2e750585ba70e28f22049a7fa5f1f1e62a89e33c",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "3707b3bf370afa466a8949ebaaa2c641bc4db5ac30676b46c48ce34813b65012",
+      "candidate_sha256": "573785989c65fe5b603bf95b6b001bddec0a46df68edb93f7cdf2004dd60ab47",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "ee7c0df47c94f2c3822100839b6bd10aca4d2b84a15d39f18b9beeedc0380797",
+      "candidate_sha256": "89e7d89c553695d178978b2ea02ae7f2ded6c7fd333f6f8473435e1a3cc35f44",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "7e3cfe4836eafdd8b00f740d6ba99284ecd1b08b314b53bcc738314165a71df6",
+      "candidate_sha256": "b3e5f8d3805e6017668cb6018e5c16d9311b3920ebdfc050fa2a18149350dcbc",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "184b8c0fdda4eca640ae5cc0a8f08137c1b6f209a8af3d87d078792a345aecb7",
+      "candidate_sha256": "4957b23d72c5be088c41bea5417151543d428993d7f1d2d69744b58d2aa5e188",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Attribution preserves both exact model designations and ownership relation; Vietnamese word order changes only their sequence."
+    },
+    {
+      "source_sha256": "fecfb67d5bba866c6b1bb46b2aa0cc38df3debf08e076f3d24f68976e6647e3f",
+      "candidate_sha256": "7b166122c3bb79168959ab4bc06d17d5a5a1bd1bd5110e82a4d8b17ddd59ea51",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "02360d063e6693267501eee55b5dff1ceaaa672620cafcdb681d57454aec3d8d",
+      "candidate_sha256": "6c49edcc12b52d8ddbb93f0c2113efd01e5431231ec9f36708e01391d7dd7a8f",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "ac81654c9b35a17ad9249e73132236afc0de1a05c38522d96be15a6097b511ee",
+      "candidate_sha256": "9adfc556ec0ebffa0475c69bc52d3d144c074a5c6ba13fac03d012ad0332f2f7",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "6fb5db3f6c1de72cc0fc0a25f21ee2fc97cf0ba11f610b99a7a16e2c9931e4b5",
+      "candidate_sha256": "776f82a2fcc049d72caa09aa26edf4e482807c6125d79f959adf68dd0c05e325",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "None health expressed as zero in game status text; other numeric tokens unchanged."
+    },
+    {
+      "source_sha256": "b0606bfa6581be8a6b69ac2a70e048cf021172e92b5dec9ffc826ac1a6e61fbe",
+      "candidate_sha256": "3a9523ada286674b4c7614b60e3640dd9ac961901d1fe9f22a252035d34b1719",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "8bf7ff7da414886734563a9807cc35ab301ba416065b2f526cdefadc122039be",
+      "candidate_sha256": "864792f161825cc9b0912420a8db5cde41ff1995d15e1cbb0837d0d83d6c45e1",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "English ordinal second translated to equivalent numeral for established phân đội label."
+    },
+    {
+      "source_sha256": "eee1203e6bc697bf24321388e58d65fe29c9e68677373fe5c3b215a4e0c4b7fe",
+      "candidate_sha256": "a235ad3b49b7ddc29fe74ac24d9e7b83d50a5c0ba430d002ab695d8518bd7de1",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "2e5de4af5af6a8ea3e7ca3616617587c4593402199050d929194413cf96e670c",
+      "candidate_sha256": "c472369285962cb06bc5be44ffc22c564347e7ac005c639595f69901e07a3fe0",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_ORDINAL_ALIAS",
+      "reason": "Exact source ordinal equals value digit in unit label."
+    },
+    {
+      "source_sha256": "617531b4fec3488c34f60417bf571d1c30e7e2cd8fec9fb06206815345f1df74",
+      "candidate_sha256": "018aaf337671fbfdda5a72d0622edb2f19644375f5ddca0b50848349ee663482",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "41e1d82aa990ee7b9d49c0c4a32101b687e5aea2ee2b6f75ea9ee3877a299bfb",
+      "candidate_sha256": "b79ee0389712d3f00f8b0539c92fb45ae73078383b98146aa15677c6a7cd9736",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "77a1f34b2e0a8dd784b0ccfae7a35e3230c39b1b5c925cc87cabd9aab2dbef17",
+      "candidate_sha256": "96f2b985e45084c2385f741371743822ca9e826b8a056e67e530c8b0c4db7703",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "f2a0cfbcf1910783adcc6a7c149b5d7b9e8e9d2f88afa56a035f55cc9f8a8cf1",
+      "candidate_sha256": "cc5cb5d90095cae87e4133d64fb8c1ee76e9a23486b78614909524ebd841de31",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "97168ae7d9bf55061ffa61494ffd724b3c45000f9eedaef519c122cda3794e5d",
+      "candidate_sha256": "7a039392db225d36c1ea065020c80e8ba38ab678df45aa57067f75cd04e01e57",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "c60bbabdb60c9d83169d28bf3c4d51ecd65a144072a2fdeb19613f2a0286df3c",
+      "candidate_sha256": "68b9be7d25ef1471309a0fa773c6fb8aa0052ed987af233f3120abe54e54eca1",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "caf71b3f582dbfc33256782f4539ef3787b93b278d08e0c3c6a26243370e0a33",
+      "candidate_sha256": "f730ad6ccd9764e0bbe462061f1e5f64d5c7d584f77d3b324b47bc7238eeca0e",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "909e27c2b987e032d439c8c82c2fa00e9972ddb235f21fa096fd6bc2784af4c1",
+      "candidate_sha256": "10f7a7789c8c3f6649fbeb1d6e9028f175e29f0b9a4273ca2be90480a3cadf4e",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "All four English spelled-out game benchmark unit counts explicitly map to their exact Vietnamese digit values; no changes."
+    },
+    {
+      "source_sha256": "ff801a4a3fb05b9df6d86d05811dcde44ccb3fd3840019b7522ac2c206c6f653",
+      "candidate_sha256": "fecfde137a61a2718f8f6fbd3c1bcf97507e6b870347e7b0d3591da295a9c3d1",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Fifty converted to 50, same benchmark preset count."
+    },
+    {
+      "source_sha256": "60b66adab5f1a56d04a81827abd25debdf6ab034b2ded99a32fb78cce5565463",
+      "candidate_sha256": "0d8c4146e692e43ff0b9b18a4035818d963bf8a4b31ee184a3519430670e1515",
+      "scope": "canonical_target",
+      "status": "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE",
+      "reason": "Five hundred converted to 500, same game benchmark count."
+    },
+    {
+      "source_sha256": "5c5db120cb11bee138ff3143edcbedaead684de7a0ba140e12287d436c5dc487",
+      "candidate_sha256": "57395958adf7dbee431e5942729ae68a7c63dd1cd6b7d3983205ef6ba03ab9da",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "c43f56b9807e6ed74ff04d6279a7d032203d9d5acb85e4a25a5f239e3deff0d4",
+      "candidate_sha256": "db2f126ba02e88e37d44559a0d5282838a82e20cdd3b5b6638c4f0af6fdc8ddd",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "b27fd46ed1b6949014457c2cd46af800f9515c849ba80ae9eddff5392b1b090f",
+      "candidate_sha256": "ed965e689e17b0dd6be1ec688751085a277becdcb42f98c6a30f01bf8953b86d",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "b4b7d3818dbf673ecb386258e0a9e8dd9ab013cb3be2a041c26e65e293baec14",
+      "candidate_sha256": "b5df875a9b6cab2609effd57610e49ff9410af2423a9bf3d58a1e5c6408de84e",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "8c78fe5b9936488c111733d36f3da4b246a4d206159efe5cd64cdb229c38f069",
+      "candidate_sha256": "34c87eab8e67887dc4e736e17af9de0cbd74495bf8b19d984dfe247fbf728f5f",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "3e630d2964a0461060d44a608353c061614fbf93ff26f7ea5289091ebc6455d1",
+      "candidate_sha256": "189d624fb7896c5cd46c0445c2686acb165d95f810a99b08b015485066818eb4",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "6877e8494c3adc69c645ce6e0c4ca9df2b224e79401f94d9d7d381519895aa48",
+      "candidate_sha256": "4315597b66b170304e57a4a87bdcffa32df10f071f608155ddbe66e72ed5af9b",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "451e2b719061fdaed685a5342c8859d5fe5badbfb952cf120c6f1671891be25a",
+      "candidate_sha256": "fdd5994e8336b2b0753101f122efd564db0952618d22e3003c35d5c7eb64425b",
+      "scope": "canonical_target",
+      "status": "VERIFIED_MONTH_LABEL",
+      "reason": "Exact calendar month abbreviation translated to Vietnamese month number."
+    },
+    {
+      "source_sha256": "9d84692f998867edd6d3228e8362846e4c69c23ad1b0c797bb832adcb9f25ee9",
+      "candidate_sha256": "6c7748334b30855f21a372bcf4a9f6989ef08a19d610b7542fc99b081a672dcd",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "f36a2aa08c72b94c437f61ae30102ae64f659ae8e16441e11ee10e83f8de6441",
+      "candidate_sha256": "140d551e56ad3dc3e497596a6f832a63490d24f3c35eb985175edce770705416",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "6d8731c2c94570392b4c92283c3bb5111ce85be410d51e7864904696be9350a5",
+      "candidate_sha256": "30423908d7e73a305765ecba2c866d79e3dfe2019e3e2424364160b959bc5074",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "c6df6787eb112da8ad49bf2a73ddccadf68445335635080f164fd7c1441b16ef",
+      "candidate_sha256": "c5db0325d07a92cd0b6d5efd153c90488a447e1c2b18e28880365570c1861aba",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    },
+    {
+      "source_sha256": "046ce9bb4323b684a77bd0bbe1058d64cd430806d51e6eb215f21a2626ec92dc",
+      "candidate_sha256": "2fb98aa0c2d6f0024cbbd852e95ab1dae4af271ce62dd95733c4d36c45004cdf",
+      "scope": "canonical_target",
+      "status": "NUMERIC_PUNCTUATION_EQUIVALENCE",
+      "reason": "Same numeric character sequence after decimal/group separator convention normalization; other text still needs semantic QA."
+    }
+  ],
+  "updated_candidate_hashes_same_token_sequence": [],
+  "new_candidates": [],
+  "resolved_prior_records": [],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
