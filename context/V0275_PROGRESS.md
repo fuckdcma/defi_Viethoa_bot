@@ -445,3 +445,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 212 — đối chiếu từ ngữ và tên trang bị
 - 19 khóa mới (13 dịch nhãn, 6 tên dạng số nhiều chuẩn hóa); 1 hiệu đính nhãn UAV FPV. Toàn bộ source-only là ứng viên, chưa thử runtime.
+
+- Lô 213: thêm 12 nhãn đơn (2 đối chiếu cụm nguồn; 10 nghĩa từ vựng dự kiến), tiếp tục giữ bằng chứng hiển thị riêng.
