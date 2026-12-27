@@ -467,3 +467,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 224: kiểm fingerprint nguồn Babel .275 (10.725), 7.947 row exact, 59 blank trước lô 223; 2 đã điền. Tái dựng 85 khóa ghép, hash exact 85/85; 84 ứng viên Việt, 1 giữ FPS, 2 trùng nhóm Nhật, thêm 82 distinct. Bổ sung ví dụ 4 fragment ghép ngữ cảnh; chưa bộ nạp/runtime.
 
 - Lô 225: xuất riêng JSON phẳng 143 ứng viên render mới duy nhất từ 61 nhóm Nhật + 84 nhóm Babel − 2 trùng. Không trộn primary/POT, không coi đã kiểm thử game; giữ FPS nguyên dạng riêng.
+
+- Lô 226: đồng bộ tiêu đề Wiki chữ thường/chữ hoa theo nguồn Babel fingerprint exact: xe tải bị phá hủy, đợt tiến công, công sự, hàng tiếp tế, dây kéo thương binh, không kích, tác dụng cấp bậc.
