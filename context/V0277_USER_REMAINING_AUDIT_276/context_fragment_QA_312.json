@@ -1,0 +1,2991 @@
+{
+  "build": "27690032",
+  "decisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2770,
+      "english": "as ",
+      "vi": "dưới tên ",
+      "source_ordinal": 3224,
+      "status": "TRANSLATED",
+      "reason": "sentry_report.gdc #92 exact prefix immediately following [report] on: %s and preceding anonymous #93, a reporting identity log, not command.",
+      "refs": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "id": 92,
+          "line": 134336,
+          "total": 1,
+          "nearby": [
+            [
+              88,
+              "String",
+              "[report] Sentry did not start with the DSN given"
+            ],
+            [
+              89,
+              "String",
+              "logger"
+            ],
+            [
+              90,
+              "String",
+              "SentryReport"
+            ],
+            [
+              91,
+              "String",
+              "[report] on: %s"
+            ],
+            [
+              93,
+              "String",
+              "anonymous"
+            ],
+            [
+              94,
+              "String",
+              "[report] the launch's budget: %s"
+            ],
+            [
+              95,
+              "String",
+              "this install reports everything (one in %d does)"
+            ],
+            [
+              96,
+              "String",
+              "this install reports a crash and what its player sends, nothing else"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 417,
+      "english": "[clips] R: %s",
+      "vi": null,
+      "source_ordinal": 467,
+      "status": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "clip_recorder exact compact diagnostic format next to [clips] R: not sent (%s); kept at %s, and separate CLIP NOT SENT status. Preserve log tag and status field. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "id": 117,
+          "line": 35926,
+          "total": 1,
+          "nearby": [
+            [
+              113,
+              "String",
+              "on Defilade Clips: %s"
+            ],
+            [
+              114,
+              "String",
+              "CLIP NOT SENT  ·  %s"
+            ],
+            [
+              115,
+              "String",
+              "[clips] R: not sent (%s); kept at %s"
+            ],
+            [
+              116,
+              "String",
+              "not sent: %s"
+            ],
+            [
+              118,
+              "String",
+              "failed: %s  (%s)"
+            ],
+            [
+              119,
+              "String",
+              "nothing saved: %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3693,
+      "english": "blastwarm",
+      "vi": null,
+      "source_ordinal": 3970,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "game.gdc and load_progress exact phase key next to fightwarm/buildwarm; blast_warm script shares job identifier. Separate natural progress descriptions exist. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 648,
+          "line": 47349,
+          "total": 4,
+          "nearby": [
+            [
+              644,
+              "String",
+              "Supply"
+            ],
+            [
+              645,
+              "StringName",
+              "supply"
+            ],
+            [
+              646,
+              "String",
+              "Studio"
+            ],
+            [
+              647,
+              "String",
+              "RtsCommander"
+            ],
+            [
+              649,
+              "StringName",
+              "fightwarm"
+            ],
+            [
+              650,
+              "StringName",
+              "buildwarm_sheds"
+            ],
+            [
+              651,
+              "StringName",
+              "buildwarm_utility"
+            ],
+            [
+              652,
+              "StringName",
+              "buildwarm"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/fx/blast_warm.gdc",
+          "id": 1,
+          "line": 142893,
+          "total": 4,
+          "nearby": [
+            [
+              0,
+              "String",
+              "debriswarm"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 105,
+          "line": 314871,
+          "total": 4,
+          "nearby": [
+            [
+              101,
+              "String",
+              "prewarm_"
+            ],
+            [
+              102,
+              "String",
+              "style"
+            ],
+            [
+              103,
+              "String",
+              "buildwarm"
+            ],
+            [
+              104,
+              "String",
+              "fightwarm"
+            ],
+            [
+              106,
+              "String",
+              "smoke"
+            ],
+            [
+              107,
+              "String",
+              "settle_"
+            ],
+            [
+              108,
+              "String",
+              "map_photo"
+            ],
+            [
+              109,
+              "String",
+              "drawing the map"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress_ref.gdc",
+          "id": 93,
+          "line": 316017,
+          "total": 4,
+          "nearby": [
+            [
+              89,
+              "String",
+              "deck_stamp"
+            ],
+            [
+              90,
+              "String",
+              "deck"
+            ],
+            [
+              91,
+              "String",
+              "post_dress"
+            ],
+            [
+              92,
+              "String",
+              "post"
+            ],
+            [
+              94,
+              "String",
+              "fightwarm_crew"
+            ],
+            [
+              95,
+              "String",
+              "fightwarm_cookoff"
+            ],
+            [
+              96,
+              "String",
+              "fightwarm_debris"
+            ],
+            [
+              97,
+              "String",
+              "fightwarm_blast"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3713,
+      "english": "booked",
+      "vi": null,
+      "source_ordinal": 3991,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_save/prisoners/men and campaign_prisoners_panel same data record state alongside hold/worth/t/pen_t/walk_to; separate THEY HOLD and OF OURS labels. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "id": 168,
+          "line": 34510,
+          "total": 6,
+          "nearby": [
+            [
+              164,
+              "String",
+              "hold"
+            ],
+            [
+              165,
+              "String",
+              "worth"
+            ],
+            [
+              166,
+              "String",
+              "t"
+            ],
+            [
+              167,
+              "String",
+              "pen_t"
+            ],
+            [
+              170,
+              "String",
+              "walk_to"
+            ],
+            [
+              171,
+              "String",
+              "ride"
+            ],
+            [
+              172,
+              "String",
+              "leave"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "id": 77,
+          "line": 286649,
+          "total": 6,
+          "nearby": [
+            [
+              73,
+              "String",
+              "warn"
+            ],
+            [
+              74,
+              "String",
+              "worth"
+            ],
+            [
+              75,
+              "String",
+              "THEY HOLD"
+            ],
+            [
+              76,
+              "String",
+              "OF OURS"
+            ],
+            [
+              78,
+              "String",
+              "freed"
+            ],
+            [
+              79,
+              "String",
+              "TO THE REAR"
+            ],
+            [
+              80,
+              "String",
+              "THEIRS GOT AWAY"
+            ],
+            [
+              81,
+              "String",
+              "OURS FREED"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "id": 77,
+          "line": 286649,
+          "total": 6,
+          "nearby": [
+            [
+              73,
+              "String",
+              "warn"
+            ],
+            [
+              74,
+              "String",
+              "worth"
+            ],
+            [
+              75,
+              "String",
+              "THEY HOLD"
+            ],
+            [
+              76,
+              "String",
+              "OF OURS"
+            ],
+            [
+              78,
+              "String",
+              "freed"
+            ],
+            [
+              79,
+              "String",
+              "TO THE REAR"
+            ],
+            [
+              80,
+              "String",
+              "THEIRS GOT AWAY"
+            ],
+            [
+              81,
+              "String",
+              "OURS FREED"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3745,
+      "english": "buildwarm",
+      "vi": null,
+      "source_ordinal": 4027,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "game.gdc/load_progress/load_progress_ref prewarm phase identifier next to buildwarm_sheds/buildwarm_utility and cmd labels. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 652,
+          "line": 47365,
+          "total": 3,
+          "nearby": [
+            [
+              648,
+              "StringName",
+              "blastwarm"
+            ],
+            [
+              649,
+              "StringName",
+              "fightwarm"
+            ],
+            [
+              650,
+              "StringName",
+              "buildwarm_sheds"
+            ],
+            [
+              651,
+              "StringName",
+              "buildwarm_utility"
+            ],
+            [
+              653,
+              "String",
+              "Command"
+            ],
+            [
+              654,
+              "StringName",
+              "command"
+            ],
+            [
+              655,
+              "String",
+              "res://scripts/ui/fog_ground.gd"
+            ],
+            [
+              656,
+              "StringName",
+              "spawn_round"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 103,
+          "line": 314863,
+          "total": 3,
+          "nearby": [
+            [
+              99,
+              "String",
+              "setting up the command"
+            ],
+            [
+              100,
+              "String",
+              "cmd_"
+            ],
+            [
+              101,
+              "String",
+              "prewarm_"
+            ],
+            [
+              102,
+              "String",
+              "style"
+            ],
+            [
+              104,
+              "String",
+              "fightwarm"
+            ],
+            [
+              105,
+              "String",
+              "blastwarm"
+            ],
+            [
+              106,
+              "String",
+              "smoke"
+            ],
+            [
+              107,
+              "String",
+              "settle_"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress_ref.gdc",
+          "id": 103,
+          "line": 315517,
+          "total": 3,
+          "nearby": [
+            [
+              99,
+              "String",
+              "fightwarm"
+            ],
+            [
+              100,
+              "String",
+              "buildwarm_item"
+            ],
+            [
+              101,
+              "String",
+              "buildwarm_sheds"
+            ],
+            [
+              102,
+              "String",
+              "buildwarm_utility"
+            ],
+            [
+              104,
+              "String",
+              "cmd_ring"
+            ],
+            [
+              105,
+              "String",
+              "cmd_sidebar"
+            ],
+            [
+              106,
+              "String",
+              "cmd_plates"
+            ],
+            [
+              107,
+              "String",
+              "cmd_help"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4050,
+      "english": "earlyaccess",
+      "vi": null,
+      "source_ordinal": 4352,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bridge_head, command, extreme_note and other refs use release-mode selector in exact tester/template/demo/earlyaccess list. Preserve mode ID. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "id": 37,
+          "line": 1852,
+          "total": 23,
+          "nearby": [
+            [
+              33,
+              "String",
+              "--bridgehead"
+            ],
+            [
+              34,
+              "String",
+              "tester"
+            ],
+            [
+              35,
+              "String",
+              "template"
+            ],
+            [
+              36,
+              "String",
+              "demo"
+            ],
+            [
+              38,
+              "String",
+              "key"
+            ],
+            [
+              39,
+              "String",
+              "uid"
+            ],
+            [
+              40,
+              "String",
+              "side"
+            ],
+            [
+              41,
+              "String",
+              "gate"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 387,
+          "line": 292662,
+          "total": 23,
+          "nearby": [
+            [
+              383,
+              "String",
+              "res://scripts/ui/rearm_mark.gd"
+            ],
+            [
+              384,
+              "String",
+              "res://scripts/ui/ui_guide.gd"
+            ],
+            [
+              385,
+              "String",
+              "tester"
+            ],
+            [
+              386,
+              "String",
+              "demo"
+            ],
+            [
+              388,
+              "String",
+              "template"
+            ],
+            [
+              389,
+              "String",
+              "DEFILADE_BATTLE"
+            ],
+            [
+              390,
+              "String",
+              ""
+            ],
+            [
+              391,
+              "String",
+              "headless"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/extreme_note.gdc",
+          "id": 7,
+          "line": 303734,
+          "total": 23,
+          "nearby": [
+            [
+              3,
+              "String",
+              "--extremenote"
+            ],
+            [
+              5,
+              "String",
+              "tester"
+            ],
+            [
+              6,
+              "String",
+              "demo"
+            ],
+            [
+              8,
+              "String",
+              "template"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/gen_budget.gdc",
+          "id": 10,
+          "line": 413572,
+          "total": 23,
+          "nearby": [
+            [
+              8,
+              "String",
+              "tester"
+            ],
+            [
+              9,
+              "String",
+              "demo"
+            ],
+            [
+              11,
+              "String",
+              "template"
+            ],
+            [
+              12,
+              "String",
+              "--genbudget"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4082,
+      "english": "etas",
+      "vi": null,
+      "source_ordinal": 4390,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_mind_reinforce/campaign/map_eta record key beside full_control/reinf and --nomapeta, not full ETA display label. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_reinforce.gdc",
+          "id": 94,
+          "line": 7720,
+          "total": 3,
+          "nearby": [
+            [
+              90,
+              "String",
+              "ratio"
+            ],
+            [
+              92,
+              "String",
+              "need"
+            ],
+            [
+              93,
+              "String",
+              "got"
+            ],
+            [
+              95,
+              "String",
+              "mech_n"
+            ],
+            [
+              96,
+              "String",
+              "base"
+            ],
+            [
+              97,
+              "String",
+              "again"
+            ],
+            [
+              98,
+              "String",
+              "local"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/campaign.gdc",
+          "id": 188,
+          "line": 248763,
+          "total": 3,
+          "nearby": [
+            [
+              184,
+              "String",
+              "campaign line"
+            ],
+            [
+              185,
+              "String",
+              "cards"
+            ],
+            [
+              186,
+              "String",
+              "ids"
+            ],
+            [
+              187,
+              "String",
+              "known"
+            ],
+            [
+              189,
+              "String",
+              "full_control"
+            ],
+            [
+              190,
+              "String",
+              "artillery"
+            ],
+            [
+              191,
+              "String",
+              "fire_at_will"
+            ],
+            [
+              192,
+              "String",
+              "reinf"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_eta.gdc",
+          "id": 10,
+          "line": 282974,
+          "total": 3,
+          "nearby": [
+            [
+              6,
+              "String",
+              "--nomapeta"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4128,
+      "english": "fig",
+      "vi": null,
+      "source_ordinal": 4442,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_top_bar/post_units/prisoner_intel/ui_guide_stats/unit_marks abbreviated count field beside kind/key/str and separate labels. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "id": 74,
+          "line": 288658,
+          "total": 5,
+          "nearby": [
+            [
+              71,
+              "String",
+              "%s %s"
+            ],
+            [
+              75,
+              "String",
+              "low"
+            ],
+            [
+              76,
+              "String",
+              "trend"
+            ],
+            [
+              77,
+              "String",
+              "why"
+            ],
+            [
+              78,
+              "String",
+              "prisoners"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/post_units.gdc",
+          "id": 28,
+          "line": 326446,
+          "total": 5,
+          "nearby": [
+            [
+              24,
+              "String",
+              "hull"
+            ],
+            [
+              25,
+              "String",
+              "post"
+            ],
+            [
+              26,
+              "String",
+              "at"
+            ],
+            [
+              27,
+              "String",
+              "men"
+            ],
+            [
+              29,
+              "String",
+              "faction"
+            ],
+            [
+              30,
+              "String",
+              "kind"
+            ],
+            [
+              31,
+              "String",
+              "key"
+            ],
+            [
+              32,
+              "String",
+              "str"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/prisoner_intel.gdc",
+          "id": 46,
+          "line": 326646,
+          "total": 5,
+          "nearby": [
+            [
+              42,
+              "String",
+              "shroud"
+            ],
+            [
+              43,
+              "String",
+              "reveal_told"
+            ],
+            [
+              45,
+              "String",
+              "who"
+            ],
+            [
+              47,
+              "String",
+              "born"
+            ],
+            [
+              50,
+              "String",
+              "match_over"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "id": 189,
+          "line": 346711,
+          "total": 5,
+          "nearby": [
+            [
+              185,
+              "String",
+              "st_"
+            ],
+            [
+              186,
+              "String",
+              "depth"
+            ],
+            [
+              187,
+              "String",
+              "entry"
+            ],
+            [
+              188,
+              "String",
+              ":"
+            ],
+            [
+              190,
+              "String",
+              ""
+            ],
+            [
+              191,
+              "String",
+              "sec"
+            ],
+            [
+              192,
+              "String",
+              "cell"
+            ],
+            [
+              193,
+              "String",
+              "The share under it is the rounds that hit, at 30 m."
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/unit_marks.gdc",
+          "id": 96,
+          "line": 351861,
+          "total": 5,
+          "nearby": [
+            [
+              92,
+              "String",
+              "below"
+            ],
+            [
+              93,
+              "String",
+              "brain"
+            ],
+            [
+              94,
+              "String",
+              "id"
+            ],
+            [
+              95,
+              "String",
+              "sq"
+            ],
+            [
+              97,
+              "String",
+              "low"
+            ],
+            [
+              98,
+              "String",
+              "faction"
+            ],
+            [
+              99,
+              "String",
+              "kind"
+            ],
+            [
+              100,
+              "String",
+              "count"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4132,
+      "english": "fightwarm",
+      "vi": null,
+      "source_ordinal": 4446,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "game.gdc/load_progress/load_progress_ref and fight_warm resource exact phase identifier, paired with blastwarm/buildwarm. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 649,
+          "line": 47353,
+          "total": 4,
+          "nearby": [
+            [
+              645,
+              "StringName",
+              "supply"
+            ],
+            [
+              646,
+              "String",
+              "Studio"
+            ],
+            [
+              647,
+              "String",
+              "RtsCommander"
+            ],
+            [
+              648,
+              "StringName",
+              "blastwarm"
+            ],
+            [
+              650,
+              "StringName",
+              "buildwarm_sheds"
+            ],
+            [
+              651,
+              "StringName",
+              "buildwarm_utility"
+            ],
+            [
+              652,
+              "StringName",
+              "buildwarm"
+            ],
+            [
+              653,
+              "String",
+              "Command"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/fx/fight_warm.gdc",
+          "id": 0,
+          "line": 148182,
+          "total": 4,
+          "nearby": [
+            [
+              4,
+              "String",
+              "res://scripts/fx/ammo_cookoff.gd"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 104,
+          "line": 314867,
+          "total": 4,
+          "nearby": [
+            [
+              100,
+              "String",
+              "cmd_"
+            ],
+            [
+              101,
+              "String",
+              "prewarm_"
+            ],
+            [
+              102,
+              "String",
+              "style"
+            ],
+            [
+              103,
+              "String",
+              "buildwarm"
+            ],
+            [
+              105,
+              "String",
+              "blastwarm"
+            ],
+            [
+              106,
+              "String",
+              "smoke"
+            ],
+            [
+              107,
+              "String",
+              "settle_"
+            ],
+            [
+              108,
+              "String",
+              "map_photo"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress_ref.gdc",
+          "id": 99,
+          "line": 316041,
+          "total": 4,
+          "nearby": [
+            [
+              95,
+              "String",
+              "fightwarm_cookoff"
+            ],
+            [
+              96,
+              "String",
+              "fightwarm_debris"
+            ],
+            [
+              97,
+              "String",
+              "fightwarm_blast"
+            ],
+            [
+              98,
+              "String",
+              "fightwarm_walk"
+            ],
+            [
+              100,
+              "String",
+              "buildwarm_item"
+            ],
+            [
+              101,
+              "String",
+              "buildwarm_sheds"
+            ],
+            [
+              102,
+              "String",
+              "buildwarm_utility"
+            ],
+            [
+              103,
+              "String",
+              "buildwarm"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4167,
+      "english": "fmode",
+      "vi": null,
+      "source_ordinal": 4485,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "net_front_mode_test/net_lobby/front_infantry/lobby_page mode record key next to mode/places/seated and separate THE CITY FIGHT descriptor. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_front_mode_test.gdc",
+          "id": 42,
+          "line": 68167,
+          "total": 4,
+          "nearby": [
+            [
+              38,
+              "String",
+              "river"
+            ],
+            [
+              39,
+              "String",
+              "bt"
+            ],
+            [
+              40,
+              "String",
+              "bt_cards"
+            ],
+            [
+              41,
+              "String",
+              "bt_mine"
+            ],
+            [
+              43,
+              "String",
+              "?"
+            ],
+            [
+              45,
+              "String",
+              "[nettest] %s  FRONTLINES' MODE: the joiner plays the host's %s off the match's config: CITY ASSAULT's rules for the units %s, %s (WEST/EAST) of the %d banned units let through its book, %d anti-air ca"
+            ],
+            [
+              46,
+              "String",
+              "PASS"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/core/net_lobby.gdc",
+          "id": 140,
+          "line": 78901,
+          "total": 4,
+          "nearby": [
+            [
+              136,
+              "String",
+              "id"
+            ],
+            [
+              137,
+              "String",
+              "n"
+            ],
+            [
+              138,
+              "String",
+              "same"
+            ],
+            [
+              139,
+              "String",
+              "mode"
+            ],
+            [
+              141,
+              "String",
+              "places"
+            ],
+            [
+              142,
+              "String",
+              "seated"
+            ],
+            [
+              143,
+              "String",
+              "seats"
+            ],
+            [
+              144,
+              "String",
+              "out"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/front_infantry.gdc",
+          "id": 11,
+          "line": 262994,
+          "total": 4,
+          "nearby": [
+            [
+              7,
+              "String",
+              "THE CITY FIGHT: NO TANKS OR BMPS, NO HEAVY GUNS, SMALL MAPS"
+            ],
+            [
+              8,
+              "String",
+              "mode:assault"
+            ],
+            [
+              9,
+              "String",
+              "mode:soviet"
+            ],
+            [
+              10,
+              "String",
+              "mode:industrial"
+            ],
+            [
+              12,
+              "String",
+              "infantry"
+            ],
+            [
+              13,
+              "String",
+              "res://scripts/world/map_door.gd"
+            ],
+            [
+              15,
+              "String",
+              "front_infantry"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "id": 107,
+          "line": 317499,
+          "total": 4,
+          "nearby": [
+            [
+              103,
+              "String",
+              "id"
+            ],
+            [
+              105,
+              "String",
+              "host"
+            ],
+            [
+              106,
+              "String",
+              "a player"
+            ],
+            [
+              108,
+              "String",
+              "   ·   "
+            ],
+            [
+              109,
+              "String",
+              "game:%d"
+            ],
+            [
+              110,
+              "String",
+              "Looking for that host on Steam ..."
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4580,
+      "english": "man's.",
+      "vi": "lính chống tăng.",
+      "source_ordinal": 4928,
+      "status": "TRANSLATED",
+      "reason": "force_menu.gdc #16 finishes #15 rocket + man's. Read the contiguous game description. Previous translated fragment already carried both words, causing orphan English possessive. Move the complete Vietnamese role name to this fragment and preserve the prior boundary space.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "id": 16,
+          "line": 305361,
+          "total": 1,
+          "nearby": [
+            [
+              12,
+              "String",
+              "trench_attack_techs"
+            ],
+            [
+              14,
+              "String",
+              "the body that holds a bay. Two grenades for whoever gets close; a hull "
+            ],
+            [
+              15,
+              "String",
+              "that has parked up and started shooting into your line is the rocket "
+            ],
+            [
+              17,
+              "String",
+              "the crate. A trench is the one position nobody can walk back from "
+            ],
+            [
+              18,
+              "String",
+              "under fire, so a line with no support in it goes quiet in about two "
+            ],
+            [
+              19,
+              "String",
+              "minutes and stays quiet for the rest of the wave."
+            ],
+            [
+              20,
+              "String",
+              "a hundred rounds at 800 rpm down a fixed line of approach. This is the "
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4751,
+      "english": "nudge",
+      "vi": null,
+      "source_ordinal": 5118,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_morale/prisoners/takes/map_words event field beside morale change and separate natural messages. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/logistics/campaign_morale.gdc",
+          "id": 77,
+          "line": 169293,
+          "total": 4,
+          "nearby": [
+            [
+              73,
+              "String",
+              "side"
+            ],
+            [
+              74,
+              "String",
+              "label"
+            ],
+            [
+              75,
+              "String",
+              "%s gave up"
+            ],
+            [
+              76,
+              "String",
+              "enemy %s taken"
+            ],
+            [
+              80,
+              "String",
+              "the rear"
+            ],
+            [
+              81,
+              "String",
+              "move"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "id": 59,
+          "line": 169889,
+          "total": 4,
+          "nearby": [
+            [
+              55,
+              "String",
+              "%d %s got away on the road back."
+            ],
+            [
+              56,
+              "String",
+              "freed"
+            ],
+            [
+              57,
+              "String",
+              "road"
+            ],
+            [
+              58,
+              "String",
+              "will"
+            ],
+            [
+              62,
+              "String",
+              "%d freed on the road"
+            ],
+            [
+              63,
+              "String",
+              "lorry from the HQ"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/logistics/campaign_takes.gdc",
+          "id": 46,
+          "line": 171635,
+          "total": 4,
+          "nearby": [
+            [
+              42,
+              "String",
+              "were"
+            ],
+            [
+              43,
+              "String",
+              "%d of our men were taken from %s."
+            ],
+            [
+              44,
+              "String",
+              "taken"
+            ],
+            [
+              45,
+              "String",
+              "will"
+            ],
+            [
+              47,
+              "String",
+              "%d taken"
+            ],
+            [
+              48,
+              "String",
+              "%d of ours taken"
+            ],
+            [
+              49,
+              "String",
+              "beaten"
+            ],
+            [
+              50,
+              "String",
+              "left"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_words.gdc",
+          "id": 25,
+          "line": 284541,
+          "total": 4,
+          "nearby": [
+            [
+              21,
+              "String",
+              "at"
+            ],
+            [
+              22,
+              "String",
+              "lines"
+            ],
+            [
+              23,
+              "String",
+              "prio"
+            ],
+            [
+              24,
+              "String",
+              "centre"
+            ],
+            [
+              26,
+              "String",
+              "font"
+            ],
+            [
+              27,
+              "String",
+              "halo"
+            ],
+            [
+              28,
+              "String",
+              "w"
+            ],
+            [
+              29,
+              "String",
+              "below"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4770,
+      "english": "onemap",
+      "vi": null,
+      "source_ordinal": 5138,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_save, campaign_page, tester_campaign and related references use mode identifier beside --oldwarmap/autumn/assault and separate THE TRENCH WAR label. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "id": 44,
+          "line": 34826,
+          "total": 21,
+          "nearby": [
+            [
+              40,
+              "String",
+              "BLACKHAWK"
+            ],
+            [
+              41,
+              "String",
+              "user://campaigns/front.json"
+            ],
+            [
+              42,
+              "String",
+              "user://campaigns/test.json"
+            ],
+            [
+              43,
+              "String",
+              "--oldwarmap"
+            ],
+            [
+              45,
+              "String",
+              "autumn"
+            ],
+            [
+              46,
+              "String",
+              "assault"
+            ],
+            [
+              47,
+              "String",
+              "desert"
+            ],
+            [
+              48,
+              "String",
+              "desert_river"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "id": 42,
+          "line": 285709,
+          "total": 21,
+          "nearby": [
+            [
+              38,
+              "String",
+              "zero"
+            ],
+            [
+              39,
+              "String",
+              "FROM YOUR FOB"
+            ],
+            [
+              40,
+              "String",
+              "trench"
+            ],
+            [
+              41,
+              "String",
+              "THE TRENCH WAR"
+            ],
+            [
+              43,
+              "String",
+              "FRONTLINE ASSAULT"
+            ],
+            [
+              44,
+              "String",
+              "assault"
+            ],
+            [
+              45,
+              "String",
+              "soviet"
+            ],
+            [
+              46,
+              "String",
+              "industrial"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/tester_campaign.gdc",
+          "id": 4,
+          "line": 339585,
+          "total": 21,
+          "nearby": [
+            [
+              8,
+              "String",
+              "[armycap] the lobby's switch: %s"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/front_stage.gdc",
+          "id": 18,
+          "line": 413360,
+          "total": 21,
+          "nearby": [
+            [
+              15,
+              "String",
+              "--campaignseed="
+            ],
+            [
+              16,
+              "String",
+              "--campaignsize="
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4919,
+      "english": "prims",
+      "vi": null,
+      "source_ordinal": 5299,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "field_profile and performance UI telemetry field paired with draws/objects/vram. Separate explanatory triangles text shows display label. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/field_profile.gdc",
+          "id": 55,
+          "line": 38368,
+          "total": 6,
+          "nearby": [
+            [
+              51,
+              "String",
+              "zoom"
+            ],
+            [
+              52,
+              "String",
+              "cap"
+            ],
+            [
+              53,
+              "String",
+              "vsync"
+            ],
+            [
+              54,
+              "String",
+              "draws"
+            ],
+            [
+              56,
+              "String",
+              "vram_mb"
+            ],
+            [
+              58,
+              "String",
+              "objects"
+            ],
+            [
+              59,
+              "String",
+              "nodes"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "id": 171,
+          "line": 324601,
+          "total": 6,
+          "nearby": [
+            [
+              167,
+              "String",
+              "Held up by "
+            ],
+            [
+              168,
+              "String",
+              "drawing"
+            ],
+            [
+              169,
+              "String",
+              "%s draws · %.1f M triangles · %d MB video memory"
+            ],
+            [
+              170,
+              "String",
+              "draws"
+            ],
+            [
+              173,
+              "String",
+              "vram"
+            ],
+            [
+              174,
+              "String",
+              "WHERE THE CPU GOES · MS A FRAME"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "id": 24,
+          "line": 325977,
+          "total": 6,
+          "nearby": [
+            [
+              20,
+              "String",
+              "%.1f ms a frame · %s draws · %.1f M triangles"
+            ],
+            [
+              21,
+              "String",
+              "ms"
+            ],
+            [
+              22,
+              "String",
+              "draws"
+            ],
+            [
+              28,
+              "String",
+              "FROM ZOOM %d"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "id": 24,
+          "line": 325977,
+          "total": 6,
+          "nearby": [
+            [
+              20,
+              "String",
+              "%.1f ms a frame · %s draws · %.1f M triangles"
+            ],
+            [
+              21,
+              "String",
+              "ms"
+            ],
+            [
+              22,
+              "String",
+              "draws"
+            ],
+            [
+              28,
+              "String",
+              "FROM ZOOM %d"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4920,
+      "english": "prints",
+      "vi": null,
+      "source_ordinal": 5300,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "perf_loads #0 and perf_loads_page #86 metric field paired with explicitly localized FOOTPRINTS and count/ground explanation. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "id": 0,
+          "line": 98040,
+          "total": 2,
+          "nearby": [
+            [
+              1,
+              "String",
+              "FOOTPRINTS"
+            ],
+            [
+              2,
+              "String",
+              "steps"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "id": 86,
+          "line": 325451,
+          "total": 2,
+          "nearby": [
+            [
+              82,
+              "String",
+              "%s dug"
+            ],
+            [
+              83,
+              "String",
+              "none"
+            ],
+            [
+              84,
+              "String",
+              "smoke"
+            ],
+            [
+              85,
+              "String",
+              "%s lit"
+            ],
+            [
+              87,
+              "String",
+              "the ground: %d of %d squares hold marks, %d drawn near the view"
+            ],
+            [
+              89,
+              "String",
+              " "
+            ],
+            [
+              90,
+              "String",
+              "…"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4933,
+      "english": "promos",
+      "vi": null,
+      "source_ordinal": 5314,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "net_after_action/aar_map/aar_story event data key beside grade/t/team and plans/look/veh; promotion prose separate. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_after_action.gdc",
+          "id": 45,
+          "line": 55577,
+          "total": 3,
+          "nearby": [
+            [
+              41,
+              "String",
+              "corner"
+            ],
+            [
+              42,
+              "String",
+              "\n"
+            ],
+            [
+              43,
+              "String",
+              "%d:%s:%d:%s"
+            ],
+            [
+              44,
+              "String",
+              "grade"
+            ],
+            [
+              46,
+              "String",
+              "%.1f|%d|%s|%s|%s|%s|%s"
+            ],
+            [
+              47,
+              "String",
+              "t"
+            ],
+            [
+              48,
+              "String",
+              "team"
+            ],
+            [
+              49,
+              "String",
+              "k"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "id": 60,
+          "line": 275515,
+          "total": 3,
+          "nearby": [
+            [
+              56,
+              "StringName",
+              "px"
+            ],
+            [
+              57,
+              "StringName",
+              "reveal"
+            ],
+            [
+              58,
+              "String",
+              "?"
+            ],
+            [
+              59,
+              "String",
+              "sq"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 182,
+          "line": 275995,
+          "total": 3,
+          "nearby": [
+            [
+              180,
+              "String",
+              "for a share in %s destroyed"
+            ],
+            [
+              181,
+              "String",
+              "for leading his section"
+            ],
+            [
+              183,
+              "String",
+              "plans"
+            ],
+            [
+              184,
+              "String",
+              "look"
+            ],
+            [
+              186,
+              "String",
+              "veh"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4977,
+      "english": "rats",
+      "vi": null,
+      "source_ordinal": 5367,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "game.gdc, load_progress and load_progress_ref exact phase/node key beside nets/defences/nav; separate mapping the routes progress label. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 583,
+          "line": 47101,
+          "total": 3,
+          "nearby": [
+            [
+              579,
+              "StringName",
+              "nets"
+            ],
+            [
+              580,
+              "StringName",
+              "defences"
+            ],
+            [
+              581,
+              "StringName",
+              "works"
+            ],
+            [
+              582,
+              "String",
+              "Rats"
+            ],
+            [
+              585,
+              "StringName",
+              "view"
+            ],
+            [
+              586,
+              "String",
+              "RoofView"
+            ],
+            [
+              587,
+              "String",
+              "CollapseFX"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 80,
+          "line": 315411,
+          "total": 3,
+          "nearby": [
+            [
+              76,
+              "String",
+              "works"
+            ],
+            [
+              77,
+              "String",
+              "setting up the defences"
+            ],
+            [
+              78,
+              "String",
+              "defences"
+            ],
+            [
+              79,
+              "String",
+              "nets"
+            ],
+            [
+              81,
+              "String",
+              "nav"
+            ],
+            [
+              82,
+              "String",
+              "mapping the routes"
+            ],
+            [
+              83,
+              "String",
+              "w_nav"
+            ],
+            [
+              84,
+              "String",
+              "w_water"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress_ref.gdc",
+          "id": 79,
+          "line": 315953,
+          "total": 3,
+          "nearby": [
+            [
+              75,
+              "String",
+              "style_muzzle"
+            ],
+            [
+              76,
+              "String",
+              "style"
+            ],
+            [
+              77,
+              "String",
+              "nets"
+            ],
+            [
+              78,
+              "String",
+              "defences"
+            ],
+            [
+              80,
+              "String",
+              "view"
+            ],
+            [
+              81,
+              "String",
+              "gate_route"
+            ],
+            [
+              82,
+              "String",
+              "gate_publish"
+            ],
+            [
+              83,
+              "String",
+              "gate_clear"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5002,
+      "english": "reinf",
+      "vi": null,
+      "source_ordinal": 5396,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_reinforcements, campaign.gdc and onemap_reinf_tags use exact abbreviated data key beside etas/full_control/forces/stock and natural reinforcement message. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/logistics/campaign_reinforcements.gdc",
+          "id": 32,
+          "line": 170827,
+          "total": 3,
+          "nearby": [
+            [
+              29,
+              "String",
+              "Enemy reinforcements on their way%s: %d unit%s, about %d minute%s out."
+            ],
+            [
+              30,
+              "String",
+              " to "
+            ],
+            [
+              31,
+              "String",
+              "s"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/campaign.gdc",
+          "id": 192,
+          "line": 248783,
+          "total": 3,
+          "nearby": [
+            [
+              188,
+              "String",
+              "etas"
+            ],
+            [
+              189,
+              "String",
+              "full_control"
+            ],
+            [
+              190,
+              "String",
+              "artillery"
+            ],
+            [
+              191,
+              "String",
+              "fire_at_will"
+            ],
+            [
+              193,
+              "String",
+              "forces"
+            ],
+            [
+              194,
+              "String",
+              "stock"
+            ],
+            [
+              195,
+              "String",
+              "supply"
+            ],
+            [
+              196,
+              "String",
+              "manpower"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/onemap_reinf_tags.gdc",
+          "id": 11,
+          "line": 323061,
+          "total": 3,
+          "nearby": [
+            [
+              8,
+              "String",
+              "OneMapReinfTags"
+            ],
+            [
+              14,
+              "String",
+              "console_width"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5045,
+      "english": "rigs",
+      "vi": null,
+      "source_ordinal": 5442,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "game.gdc, load_progress/load_progress_ref and self_aid use exact progress/rig resource key beside rigs_foliage and separate kitting out the soldiers. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 626,
+          "line": 47261,
+          "total": 4,
+          "nearby": [
+            [
+              622,
+              "StringName",
+              "match_head"
+            ],
+            [
+              623,
+              "StringName",
+              "wind"
+            ],
+            [
+              624,
+              "String",
+              "--campaigncontinue"
+            ],
+            [
+              625,
+              "StringName",
+              "factions"
+            ],
+            [
+              627,
+              "StringName",
+              "rigs_foliage"
+            ],
+            [
+              628,
+              "String",
+              "[faction] every rig on the field built in %.1f ms"
+            ],
+            [
+              629,
+              "StringName",
+              "smoke"
+            ],
+            [
+              630,
+              "String",
+              "[net] this machine plays side %d (%s) of %d"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 91,
+          "line": 315455,
+          "total": 4,
+          "nearby": [
+            [
+              87,
+              "String",
+              "laying the supply lines"
+            ],
+            [
+              88,
+              "String",
+              "supply"
+            ],
+            [
+              89,
+              "String",
+              "post"
+            ],
+            [
+              90,
+              "String",
+              "setting up the capture points"
+            ],
+            [
+              92,
+              "String",
+              "kitting out the soldiers"
+            ],
+            [
+              93,
+              "String",
+              "wake"
+            ],
+            [
+              94,
+              "String",
+              "bringing in the troops"
+            ],
+            [
+              95,
+              "String",
+              "spawn_round"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress_ref.gdc",
+          "id": 5,
+          "line": 315817,
+          "total": 4,
+          "nearby": [
+            [
+              1,
+              "String",
+              "begin"
+            ],
+            [
+              2,
+              "String",
+              "match_head"
+            ],
+            [
+              3,
+              "String",
+              "wind"
+            ],
+            [
+              4,
+              "String",
+              "factions"
+            ],
+            [
+              6,
+              "String",
+              "rigs_foliage"
+            ],
+            [
+              7,
+              "String",
+              "smoke"
+            ],
+            [
+              8,
+              "String",
+              "prepare"
+            ],
+            [
+              9,
+              "String",
+              "quality"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/self_aid.gdc",
+          "id": 163,
+          "line": 372755,
+          "total": 4,
+          "nearby": [
+            [
+              162,
+              "String",
+              "%s|%d|%d"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5202,
+      "english": "sim",
+      "vi": null,
+      "source_ordinal": 5619,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "field_profile/perf_lab/perf_loads/perf_map_parts/perf_zoom and sim_clock telemetry field beside draw/gpu/wait, separate The battle descriptor. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/field_profile.gdc",
+          "id": 46,
+          "line": 38332,
+          "total": 7,
+          "nearby": [
+            [
+              42,
+              "String",
+              "draw_ms"
+            ],
+            [
+              43,
+              "String",
+              "gpu_ms"
+            ],
+            [
+              44,
+              "String",
+              "bound"
+            ],
+            [
+              45,
+              "String",
+              "ms"
+            ],
+            [
+              47,
+              "String",
+              "draw"
+            ],
+            [
+              48,
+              "String",
+              "gpu"
+            ],
+            [
+              49,
+              "String",
+              "wait"
+            ],
+            [
+              50,
+              "String",
+              "frames"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "id": 152,
+          "line": 324529,
+          "total": 7,
+          "nearby": [
+            [
+              148,
+              "String",
+              "GPU not timed here"
+            ],
+            [
+              149,
+              "String",
+              "%s %.1f ms · drawing %.1f ms · %s"
+            ],
+            [
+              150,
+              "String",
+              "This window"
+            ],
+            [
+              151,
+              "String",
+              "The battle"
+            ],
+            [
+              153,
+              "String",
+              "draw"
+            ],
+            [
+              155,
+              "String",
+              "The battle's process: timing it ..."
+            ],
+            [
+              156,
+              "String",
+              "pace"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "id": 152,
+          "line": 324529,
+          "total": 7,
+          "nearby": [
+            [
+              148,
+              "String",
+              "GPU not timed here"
+            ],
+            [
+              149,
+              "String",
+              "%s %.1f ms · drawing %.1f ms · %s"
+            ],
+            [
+              150,
+              "String",
+              "This window"
+            ],
+            [
+              151,
+              "String",
+              "The battle"
+            ],
+            [
+              153,
+              "String",
+              "draw"
+            ],
+            [
+              155,
+              "String",
+              "The battle's process: timing it ..."
+            ],
+            [
+              156,
+              "String",
+              "pace"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5546,
+      "english": "unix",
+      "vi": null,
+      "source_ordinal": 5997,
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "save_game/save_session/save_store/saved_games_page timestamp field alongside build, format, slot and date records; Unix epoch format. No exact official POT/Chinese/asset string occurrence. Preserve exact field, not runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "id": 59,
+          "line": 107888,
+          "total": 4,
+          "nearby": [
+            [
+              55,
+              "String",
+              "kind"
+            ],
+            [
+              56,
+              "String",
+              "label"
+            ],
+            [
+              57,
+              "String",
+              "map"
+            ],
+            [
+              58,
+              "String",
+              "progress"
+            ],
+            [
+              60,
+              "String",
+              "build"
+            ],
+            [
+              61,
+              "String",
+              "format"
+            ],
+            [
+              62,
+              "String",
+              "objects"
+            ],
+            [
+              63,
+              "String",
+              "now"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/core/save_session.gdc",
+          "id": 26,
+          "line": 131614,
+          "total": 4,
+          "nearby": [
+            [
+              22,
+              "String",
+              "seed"
+            ],
+            [
+              24,
+              "String",
+              "child"
+            ],
+            [
+              25,
+              "String",
+              "split"
+            ],
+            [
+              27,
+              "StringName",
+              ""
+            ],
+            [
+              28,
+              "String",
+              "setup"
+            ],
+            [
+              29,
+              "StringName",
+              "net_game"
+            ],
+            [
+              30,
+              "String",
+              "cfg"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/core/save_store.gdc",
+          "id": 42,
+          "line": 131820,
+          "total": 4,
+          "nearby": [
+            [
+              38,
+              "String",
+              "recover"
+            ],
+            [
+              39,
+              "String",
+              "recover_gen"
+            ],
+            [
+              40,
+              "String",
+              "recover_file"
+            ],
+            [
+              41,
+              "String",
+              "newer"
+            ],
+            [
+              43,
+              "String",
+              "slot"
+            ],
+            [
+              44,
+              "String",
+              "%s/g%d%s"
+            ],
+            [
+              45,
+              "String",
+              " "
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "id": 92,
+          "line": 332875,
+          "total": 4,
+          "nearby": [
+            [
+              88,
+              "String",
+              "MADE BY A NEWER VERSION"
+            ],
+            [
+              89,
+              "String",
+              "savemapwords"
+            ],
+            [
+              90,
+              "String",
+              "map"
+            ],
+            [
+              91,
+              "String",
+              "progress"
+            ],
+            [
+              93,
+              "String",
+              " · "
+            ],
+            [
+              94,
+              "String",
+              "NEWEST DAMAGED · "
+            ],
+            [
+              95,
+              "String",
+              "?"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "file": "Dich/ConLai/02_UI.json",
+    "ordinal": 2113,
+    "english": "that has parked up and started shooting into your line is the rocket ",
+    "old_vi": "đỗ lại và bắt đầu bắn vào tuyến của bạn thì đó là việc của lính chống tăng ",
+    "new_vi": "đỗ lại và bắt đầu bắn vào tuyến của bạn thì đó là việc của ",
+    "reason": "Exactly paired force_menu.gdc #15 with #16 man's. Transfer the combined role phrase to the next fragment, so the assembled localized paragraph is grammatical."
+  },
+  "noncanonical_proposal": {
+    "english": "anonymous",
+    "proposed_vi": "ẩn danh",
+    "refs": [
+      {
+        "script": "res://scripts/core/sentry_report.gdc",
+        "constant": 93,
+        "line": 134340
+      }
+    ],
+    "status": "PROPOSED_ONLY",
+    "reason": "Exact sentry_report.gdc #93 identity label next to as . Absent from extracted JSON; report identity context only, no runtime sink confirmed."
+  },
+  "scope": "User-supplied game localization only; original release, loader and frozen V02 unchanged."
+}
