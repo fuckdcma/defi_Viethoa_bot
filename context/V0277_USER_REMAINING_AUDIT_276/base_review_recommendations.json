@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 284,
+  "proposed_count": 305,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -6036,6 +6036,522 @@
       ],
       "official_zh": "小队成员",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "LORRY",
+      "base_vi": "Xe tiếp tế",
+      "proposed_vi": "Xe tải",
+      "reason": "front_reserve_chip #84–90 explicitly passenger arrival/disembarkation and LORRY/LORRIES; fob_menu separately labels SUPPLY LORRY. Shared generic vehicle label must not assume cargo purpose.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 104006
+        },
+        {
+          "script": "res://scripts/logistics/lorry_rehome.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 214465
+        },
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "447",
+          "type": "String",
+          "line": 238807
+        },
+        {
+          "script": "res://scripts/ui/base_coming.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 279001
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 304294
+        },
+        {
+          "script": "res://scripts/ui/front_reserve_chip.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 306559
+        }
+      ],
+      "official_zh": "卡车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "LORRIES",
+      "base_vi": "Xe tiếp tế",
+      "proposed_vi": "Xe tải",
+      "reason": "front_reserve_chip #84–90 troop transport and fob_menu #19–27 supply vehicles, generic label. Vietnamese does not require plural suffix.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 304234
+        },
+        {
+          "script": "res://scripts/ui/front_reserve_chip.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 306563
+        },
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 308357
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "163",
+          "type": "String",
+          "line": 310651
+        }
+      ],
+      "official_zh": "卡车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAIN",
+      "base_vi": "Chính",
+      "proposed_vi": "Căn cứ chính",
+      "reason": "campaign_map_supply #58 near fobs/route/cut, official 主基地 and established MAIN BASE. Standalone map label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 13042
+        },
+        {
+          "script": "res://scripts/ai/defend_general.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 13468
+        },
+        {
+          "script": "res://scripts/modes/defend_plays.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 256042
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_supply.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 284397
+        }
+      ],
+      "official_zh": "主基地",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAGS... NEED MAGS",
+      "base_vi": "Đạn... cần băng đạn.",
+      "proposed_vi": "Băng đạn... cần thêm băng đạn",
+      "reason": "speech_bubbles #173 next to ammo replenishment phrases; both occurrences specifically mean magazines.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 335833
+        }
+      ],
+      "official_zh": "弹匣……得补弹匣",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEDIC!",
+      "base_vi": "Cứu thương!",
+      "proposed_vi": "Quân y!",
+      "reason": "speech_bubbles #66 direct call followed by HELP!, matches MEDIC role and MEDIC! OVER HERE!; not a non-specific rescue request.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 336485
+        }
+      ],
+      "official_zh": "医疗兵！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NEW DICE",
+      "base_vi": "Tạo ngẫu nhiên",
+      "proposed_vi": "Tạo bản đồ khác",
+      "reason": "perf_map_page #64–66 another map from same settings, vs LOAD reusing same ground; make button purpose clear.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 325693
+        }
+      ],
+      "official_zh": "重新随机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO MORE! NO MORE!",
+      "base_vi": "Không còn nữa!",
+      "proposed_vi": "Đừng bắn nữa! Đừng bắn nữa!",
+      "reason": "speech_bubbles #229–233 surrender cry next to I GIVE UP and PLEASE! DON’T SHOOT!; official 别打了！别打了！ not an item inventory count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "232",
+          "type": "String",
+          "line": 336077
+        }
+      ],
+      "official_zh": "别打了！别打了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO SIDE IS LEFT STANDING",
+      "base_vi": "Cả hai phe đều bị loại",
+      "proposed_vi": "Không phe nào trụ lại",
+      "reason": "match_end #83–87 game-end status, source does not limit to two factions.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 319919
+        }
+      ],
+      "official_zh": "没有任何一方幸存",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NOBODY, ITS BASE IS LOST",
+      "base_vi": "Chưa có quân vì đã mất căn cứ",
+      "proposed_vi": "Không còn nguồn, đã mất căn cứ",
+      "reason": "hover_plate #143–149 OUTPOST/TRENCH/FED FROM/source base labels. This answers supply-source question not number of people.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 310587
+        }
+      ],
+      "official_zh": "无，所属基地已失守",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NOT THIS TIME",
+      "base_vi": "Để lần sau",
+      "proposed_vi": "Từ chối lần này",
+      "reason": "campaign_prisoners_panel #175–177 AGREE/NOT THIS TIME/ALL FOR ALL; direct rejection in current prisoner exchange, not promise of later.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 286357
+        }
+      ],
+      "official_zh": "这次不行",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NOTHING COMING IN",
+      "base_vi": "Không có hàng về",
+      "proposed_vi": "Không có tiếp tế về",
+      "reason": "campaign_top_bar #185–190 hourly resource rate and SUPPLY ROUTES. In context this is supply income, not miscellaneous goods.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 288462
+        }
+      ],
+      "official_zh": "没有补给运入",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "OFFER",
+      "base_vi": "Đề nghị",
+      "proposed_vi": "Mời liên minh",
+      "reason": "royale_pact_panel #43–46 ALLY/END/OFFER, official 结盟; action initiates alliance offer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/royale_pact_panel.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 328465
+        }
+      ],
+      "official_zh": "结盟",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ONLINE",
+      "base_vi": "Trực tuyến",
+      "proposed_vi": "Đang hoạt động",
+      "reason": "hover_plate #171–177 status OFFLINE, NO BASE and OFFLINE, ROAD CUT, then IN PRODUCTION. Operational status, not network connectivity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "174",
+          "type": "String",
+          "line": 310695
+        }
+      ],
+      "official_zh": "运转中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Open games",
+      "base_vi": "Phòng đang mở",
+      "proposed_vi": "Phòng công khai",
+      "reason": "lobby_page #83–89 explicitly open a lobby anyone can find; official 公开房间. Distinguish public from currently open.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 318415
+        }
+      ],
+      "official_zh": "公开房间",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PATCH NOTES",
+      "base_vi": "CẬP NHẬT",
+      "proposed_vi": "Nhật ký cập nhật",
+      "reason": "patch_notes_view #35 title of patch history, not the action to update.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/patch_notes_view.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 323703
+        }
+      ],
+      "official_zh": "更新日志",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PAUSED",
+      "base_vi": "TẠM DỪNG",
+      "proposed_vi": "ĐÃ TẠM DỪNG",
+      "reason": "match_pause_banner #34–39 and campaign_note #195; status, separate PAUSE button.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/replay_play.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 103216
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab.gdc",
+          "constant": "421",
+          "type": "String",
+          "line": 253516
+        },
+        {
+          "script": "res://scripts/modes/tactical_pause.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 273330
+        },
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "195",
+          "type": "String",
+          "line": 284887
+        },
+        {
+          "script": "res://scripts/ui/match_pause_banner.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 320167
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "207",
+          "type": "String",
+          "line": 334039
+        },
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 334591
+        }
+      ],
+      "official_zh": "已暂停",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REACTION",
+      "base_vi": "Phản ứng",
+      "proposed_vi": "Thời gian phản ứng",
+      "reason": "ui_guide_sandbox #65–68 explicitly time in seconds, not a general response.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/cqb_lab_panel.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 295980
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 331477
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 334247
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 345111
+        }
+      ],
+      "official_zh": "反应时间",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REACTS",
+      "base_vi": "Phản ứng",
+      "proposed_vi": "Thời gian phản ứng",
+      "reason": "ui_guide_stats #22–23 explicit duration, match REACTION.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 337923
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 346795
+        }
+      ],
+      "official_zh": "反应时间",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REAR",
+      "base_vi": "Phía sau",
+      "proposed_vi": "Hậu phương",
+      "reason": "campaign_top_bar #83–85 FORWARD/RAILHEAD/REAR route stages; campaign_prisoners_panel REAR classification. Not simply spatial behind.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "996",
+          "type": "String",
+          "line": 31491
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "425",
+          "type": "String",
+          "line": 140857
+        },
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 169973
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_presets.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 246719
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 286701
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 288702
+        }
+      ],
+      "official_zh": "后方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RESEARCH",
+      "base_vi": "Nghiên cứu",
+      "proposed_vi": "Trạm nghiên cứu",
+      "reason": "wiki_words #261–263 production structure card and ui_guide_words #578–579, official 研究所. Match RESEARCH GOING UP; distinguish structure from research activity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/facility.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 176507
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 292758
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "578",
+          "type": "String",
+          "line": 349265
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 354179
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "262",
+          "type": "String",
+          "line": 354833
+        }
+      ],
+      "official_zh": "研究所",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Reports",
+      "base_vi": "Báo cáo",
+      "proposed_vi": "Gửi báo cáo lỗi",
+      "reason": "tester_menu #234 toggle; chat_box #109–110 saved locally vs sent. This setting controls sending reports rather than all report creation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "234",
+          "type": "String",
+          "line": 340019
+        }
+      ],
+      "official_zh": "错误报告",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -6388,10 +6904,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 349,
-    "new": 0,
-    "revised_existing": 22,
-    "retired_existing": 1,
+    "seq": 353,
+    "new": 21,
     "V02_frozen": true
   }
 }
