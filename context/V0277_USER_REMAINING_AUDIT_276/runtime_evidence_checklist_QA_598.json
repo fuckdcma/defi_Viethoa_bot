@@ -1,0 +1,1439 @@
+{
+  "build": "27690032",
+  "scope": "Prioritized native display checklist for a future playtest. Exact dictionary entries are separated from actual screen binding. The frozen V02 stays unchanged; current scratch is not a new released package. No actual screenshots collected or native game run in this QA.",
+  "frozen_V02_SHA256": "234d7e7e9cb3d685d66678856404ac48f71a4fd08bce5e209ab3f43fad56f840",
+  "current_scratch_SHA256": "e8d3dd162e3f227d35bcf64dd41234a2e9a9d8293ccb706f771d686a78dad71f",
+  "cases": [
+    {
+      "id": "UI01",
+      "category": "COLLISION",
+      "screen_or_context": "Mission editor toolbar and match end result",
+      "source_key_rows": [
+        {
+          "english": "DRAW",
+          "V02_vi": "Hòa",
+          "current_scratch_vi": "Hòa",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/logistics/tunnel_dump.gdc",
+              "constant": 21,
+              "type": "String",
+              "line": 239169
+            },
+            {
+              "script": "res://scripts/mission/editor/mission_editor.gdc",
+              "constant": 72,
+              "type": "String",
+              "line": 241403
+            },
+            {
+              "script": "res://scripts/ui/after_action.gdc",
+              "constant": 167,
+              "type": "String",
+              "line": 277405
+            },
+            {
+              "script": "res://scripts/ui/match_end.gdc",
+              "constant": 138,
+              "type": "String",
+              "line": 319603
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Vẽ in editor; Hòa in match result. A single flat-key value currently Hòa cannot prove both render correctly.",
+      "evidence_requested": "Two screenshots identifying each UI area; exact visible text.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI02",
+      "category": "COLLISION",
+      "screen_or_context": "Hotkey list and saved-game/mission delete action",
+      "source_key_rows": [
+        {
+          "english": "DELETE",
+          "V02_vi": "XÓA",
+          "current_scratch_vi": "XÓA",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 18,
+              "type": "String",
+              "line": 50637
+            },
+            {
+              "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+              "constant": 49,
+              "type": "String",
+              "line": 240121
+            },
+            {
+              "script": "res://scripts/mission/editor/mission_editor.gdc",
+              "constant": 307,
+              "type": "String",
+              "line": 240959
+            },
+            {
+              "script": "res://scripts/modes/sandbox.gdc",
+              "constant": 169,
+              "type": "String",
+              "line": 269162
+            },
+            {
+              "script": "res://scripts/ui/hotkey_words.gdc",
+              "constant": 74,
+              "type": "String",
+              "line": 309607
+            },
+            {
+              "script": "res://scripts/ui/saved_games_page.gdc",
+              "constant": 55,
+              "type": "String",
+              "line": 332739
+            },
+            {
+              "script": "res://scripts/ui/ui_guide.gdc",
+              "constant": 185,
+              "type": "String",
+              "line": 342403
+            },
+            {
+              "script": "res://scripts/ui/ui_guide_words.gdc",
+              "constant": 331,
+              "type": "String",
+              "line": 348173
+            }
+          ]
+        },
+        {
+          "english": "HOME",
+          "V02_vi": "Nhà",
+          "current_scratch_vi": "Nhà",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/clip_share.gdc",
+              "constant": 35,
+              "type": "String",
+              "line": 36360
+            },
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 19,
+              "type": "String",
+              "line": 50641
+            },
+            {
+              "script": "res://scripts/core/steam_footage.gdc",
+              "constant": 3,
+              "type": "String",
+              "line": 136710
+            },
+            {
+              "script": "res://scripts/logistics/rts_ops.gdc",
+              "constant": 29,
+              "type": "String",
+              "line": 232087
+            },
+            {
+              "script": "res://scripts/ui/dossier.gdc",
+              "constant": 462,
+              "type": "String",
+              "line": 302440
+            },
+            {
+              "script": "res://scripts/ui/hotkey_board.gdc",
+              "constant": 15,
+              "type": "String",
+              "line": 309029
+            },
+            {
+              "script": "res://scripts/units/veterancy.gdc",
+              "constant": 480,
+              "type": "String",
+              "line": 380122
+            },
+            {
+              "script": "res://scripts/weapons/scout_drone.gdc",
+              "constant": 5,
+              "type": "String",
+              "line": 396903
+            }
+          ]
+        },
+        {
+          "english": "END",
+          "V02_vi": "Kết thúc",
+          "current_scratch_vi": "Kết thúc",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 20,
+              "type": "String",
+              "line": 50649
+            },
+            {
+              "script": "res://scripts/logistics/gambit_battle.gdc",
+              "constant": 129,
+              "type": "String",
+              "line": 185697
+            },
+            {
+              "script": "res://scripts/ui/hotkey_board.gdc",
+              "constant": 16,
+              "type": "String",
+              "line": 309033
+            },
+            {
+              "script": "res://scripts/ui/royale_pact_panel.gdc",
+              "constant": 45,
+              "type": "String",
+              "line": 328461
+            }
+          ]
+        },
+        {
+          "english": "LEFT",
+          "V02_vi": "Còn lại",
+          "current_scratch_vi": "Còn lại",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/assault_play.gdc",
+              "constant": 338,
+              "type": "String",
+              "line": 993
+            },
+            {
+              "script": "res://scripts/ai/front_plan.gdc",
+              "constant": 5,
+              "type": "String",
+              "line": 17660
+            },
+            {
+              "script": "res://scripts/ai/squad_talk.gdc",
+              "constant": 991,
+              "type": "String",
+              "line": 31483
+            },
+            {
+              "script": "res://scripts/core/hotkey_book.gdc",
+              "constant": 323,
+              "type": "String",
+              "line": 49739
+            },
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 23,
+              "type": "String",
+              "line": 50661
+            },
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 155,
+              "type": "String",
+              "line": 100742
+            },
+            {
+              "script": "res://scripts/fx/battle_shouts.gdc",
+              "constant": 423,
+              "type": "String",
+              "line": 140849
+            },
+            {
+              "script": "res://scripts/fx/radio_chatter.gdc",
+              "constant": 224,
+              "type": "String",
+              "line": 155077
+            },
+            {
+              "script": "res://scripts/modes/defend_plays.gdc",
+              "constant": 1,
+              "type": "String",
+              "line": 255930
+            },
+            {
+              "script": "res://scripts/ui/hotkey_board.gdc",
+              "constant": 21,
+              "type": "String",
+              "line": 309053
+            },
+            {
+              "script": "res://scripts/ui/royale_hud.gdc",
+              "constant": 161,
+              "type": "String",
+              "line": 328151
+            },
+            {
+              "script": "res://scripts/weapons/scope_view.gdc",
+              "constant": 141,
+              "type": "String",
+              "line": 396559
+            }
+          ]
+        },
+        {
+          "english": "RIGHT",
+          "V02_vi": "PHẢI",
+          "current_scratch_vi": "PHẢI",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/assault_play.gdc",
+              "constant": 339,
+              "type": "String",
+              "line": 997
+            },
+            {
+              "script": "res://scripts/ai/front_plan.gdc",
+              "constant": 9,
+              "type": "String",
+              "line": 17708
+            },
+            {
+              "script": "res://scripts/ai/squad_talk.gdc",
+              "constant": 990,
+              "type": "String",
+              "line": 31479
+            },
+            {
+              "script": "res://scripts/core/hotkey_book.gdc",
+              "constant": 326,
+              "type": "String",
+              "line": 49751
+            },
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 25,
+              "type": "String",
+              "line": 50669
+            },
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 156,
+              "type": "String",
+              "line": 100746
+            },
+            {
+              "script": "res://scripts/fx/battle_shouts.gdc",
+              "constant": 424,
+              "type": "String",
+              "line": 140853
+            },
+            {
+              "script": "res://scripts/fx/radio_chatter.gdc",
+              "constant": 226,
+              "type": "String",
+              "line": 155085
+            },
+            {
+              "script": "res://scripts/modes/defend_plays.gdc",
+              "constant": 3,
+              "type": "String",
+              "line": 255994
+            },
+            {
+              "script": "res://scripts/ui/hotkey_board.gdc",
+              "constant": 22,
+              "type": "String",
+              "line": 309057
+            },
+            {
+              "script": "res://scripts/weapons/scope_view.gdc",
+              "constant": 142,
+              "type": "String",
+              "line": 396563
+            }
+          ]
+        },
+        {
+          "english": "UP",
+          "V02_vi": "Lên",
+          "current_scratch_vi": "Lên",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/game.gdc",
+              "constant": 1158,
+              "type": "String",
+              "line": 39157
+            },
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 24,
+              "type": "String",
+              "line": 50665
+            },
+            {
+              "script": "res://scripts/core/net_ride_click_test.gdc",
+              "constant": 62,
+              "type": "String",
+              "line": 85580
+            },
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 153,
+              "type": "String",
+              "line": 100734
+            },
+            {
+              "script": "res://scripts/logistics/tunnel_dump.gdc",
+              "constant": 28,
+              "type": "String",
+              "line": 239197
+            },
+            {
+              "script": "res://scripts/ui/hotkey_board.gdc",
+              "constant": 19,
+              "type": "String",
+              "line": 309045
+            },
+            {
+              "script": "res://scripts/ui/level_tab.gdc",
+              "constant": 90,
+              "type": "String",
+              "line": 314695
+            },
+            {
+              "script": "res://scripts/vehicles/hatch_gunner.gdc",
+              "constant": 1,
+              "type": "String",
+              "line": 384405
+            }
+          ]
+        },
+        {
+          "english": "DOWN",
+          "V02_vi": "XUỐNG",
+          "current_scratch_vi": "XUỐNG",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/bridge_head.gdc",
+              "constant": 93,
+              "type": "String",
+              "line": 2056
+            },
+            {
+              "script": "res://scripts/ai/defend_bridge.gdc",
+              "constant": 63,
+              "type": "String",
+              "line": 13014
+            },
+            {
+              "script": "res://scripts/ai/soldier_brain.gdc",
+              "constant": 561,
+              "type": "String",
+              "line": 24877
+            },
+            {
+              "script": "res://scripts/core/game.gdc",
+              "constant": 817,
+              "type": "String",
+              "line": 47729
+            },
+            {
+              "script": "res://scripts/core/hotkeys.gdc",
+              "constant": 26,
+              "type": "String",
+              "line": 50673
+            },
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 154,
+              "type": "String",
+              "line": 100738
+            },
+            {
+              "script": "res://scripts/logistics/outpost_runners.gdc",
+              "constant": 36,
+              "type": "String",
+              "line": 217378
+            },
+            {
+              "script": "res://scripts/logistics/tunnel_dump.gdc",
+              "constant": 24,
+              "type": "String",
+              "line": 239181
+            },
+            {
+              "script": "res://scripts/modes/first_battle_acts.gdc",
+              "constant": 184,
+              "type": "String",
+              "line": 258338
+            },
+            {
+              "script": "res://scripts/ui/campaign_unit_card.gdc",
+              "constant": 101,
+              "type": "String",
+              "line": 288772
+            },
+            {
+              "script": "res://scripts/ui/dossier.gdc",
+              "constant": 374,
+              "type": "String",
+              "line": 302096
+            },
+            {
+              "script": "res://scripts/ui/hotkey_board.gdc",
+              "constant": 20,
+              "type": "String",
+              "line": 309049
+            },
+            {
+              "script": "res://scripts/ui/hover_plate.gdc",
+              "constant": 71,
+              "type": "String",
+              "line": 310835
+            },
+            {
+              "script": "res://scripts/ui/hull_readout.gdc",
+              "constant": 198,
+              "type": "String",
+              "line": 312817
+            },
+            {
+              "script": "res://scripts/ui/level_tab.gdc",
+              "constant": 89,
+              "type": "String",
+              "line": 314691
+            },
+            {
+              "script": "res://scripts/weapons/airburst_harm.gdc",
+              "constant": 45,
+              "type": "String",
+              "line": 392965
+            },
+            {
+              "script": "res://scripts/weapons/scout_drone.gdc",
+              "constant": 7,
+              "type": "String",
+              "line": 396931
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Keyboard labels retain names Delete/Home/End, directional keys use correct directions; delete action translates Xóa. LEFT can mean Còn lại in mode HUD.",
+      "evidence_requested": "Screenshot of keyboard guide and separate action menu; no need to change settings.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI03",
+      "category": "COLLISION",
+      "screen_or_context": "Multiplayer room creation button and player roster",
+      "source_key_rows": [
+        {
+          "english": "HOST",
+          "V02_vi": "CHỦ PHÒNG",
+          "current_scratch_vi": "CHỦ PHÒNG",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 399,
+              "type": "String",
+              "line": 101710
+            },
+            {
+              "script": "res://scripts/ui/lobby_page.gdc",
+              "constant": 227,
+              "type": "String",
+              "line": 317955
+            },
+            {
+              "script": "res://scripts/ui/royale_roster.gdc",
+              "constant": 37,
+              "type": "String",
+              "line": 328737
+            },
+            {
+              "script": "res://scripts/ui/team_roster.gdc",
+              "constant": 101,
+              "type": "String",
+              "line": 339175
+            },
+            {
+              "script": "res://scripts/ui/tester_menu.gdc",
+              "constant": 208,
+              "type": "String",
+              "line": 339931
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Room creation action Tạo phòng vs host identity Chủ phòng.",
+      "evidence_requested": "One room-selection screenshot and one roster screenshot if present.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI04",
+      "category": "COLLISION",
+      "screen_or_context": "Generals league leaderboard",
+      "source_key_rows": [
+        {
+          "english": "LOST",
+          "V02_vi": "ĐÃ MẤT",
+          "current_scratch_vi": "ĐÃ MẤT",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/tactical_retreat.gdc",
+              "constant": 17,
+              "type": "String",
+              "line": 32596
+            },
+            {
+              "script": "res://scripts/core/net_works.gdc",
+              "constant": 239,
+              "type": "String",
+              "line": 94232
+            },
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 340,
+              "type": "String",
+              "line": 101462
+            },
+            {
+              "script": "res://scripts/core/report_facts.gdc",
+              "constant": 16,
+              "type": "String",
+              "line": 104018
+            },
+            {
+              "script": "res://scripts/core/steam_clips.gdc",
+              "constant": 11,
+              "type": "String",
+              "line": 136368
+            },
+            {
+              "script": "res://scripts/ui/campaign_staff.gdc",
+              "constant": 131,
+              "type": "String",
+              "line": 287108
+            },
+            {
+              "script": "res://scripts/ui/general_league_board.gdc",
+              "constant": 12,
+              "type": "String",
+              "line": 306625
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Leaderboard column means Thua rather than Đã mất.",
+      "evidence_requested": "Screenshot including Won/Level/Lost columns.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI05",
+      "category": "COLLISION",
+      "screen_or_context": "Credits fonts section and game setup type label",
+      "source_key_rows": [
+        {
+          "english": "Type",
+          "V02_vi": "Loại",
+          "current_scratch_vi": "Loại",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/modes/defend_setup.gdc",
+              "constant": 36,
+              "type": "String",
+              "line": 256156
+            },
+            {
+              "script": "res://scripts/ui/credits_roll.gdc",
+              "constant": 272,
+              "type": "String",
+              "line": 297534
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Credits heading Phông chữ, other setup label Loại.",
+      "evidence_requested": "One credits screenshot and setup screenshot.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI06",
+      "category": "COLLISION",
+      "screen_or_context": "Performance map component restore status versus after-action recovery label",
+      "source_key_rows": [
+        {
+          "english": "Brought back",
+          "V02_vi": "Đã đưa trở về",
+          "current_scratch_vi": "Đã đưa trở về",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/aar_story.gdc",
+              "constant": 307,
+              "type": "String",
+              "line": 276415
+            },
+            {
+              "script": "res://scripts/ui/perf_map_page.gdc",
+              "constant": 77,
+              "type": "String",
+              "line": 325741
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Map status Hiện lại/Đã hiện lại versus recovered-person context; do not infer a global change.",
+      "evidence_requested": "Screenshots of actual status text only if naturally encountered.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI07",
+      "category": "DYNAMIC_SUFFIX",
+      "screen_or_context": "Quick match waiting room",
+      "source_key_rows": [
+        {
+          "english": "In a room: waiting for %d more player%s ...",
+          "V02_vi": "Trong phòng: đang chờ thêm %d người chơi%s ...",
+          "current_scratch_vi": "Trong phòng: đang chờ thêm %d người chơi%s ...",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/quick_match.gdc",
+              "constant": 145,
+              "type": "String",
+              "line": 102578
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "No stray English plural s after Vietnamese người chơi. Keep formatting arguments until actual native evidence.",
+      "evidence_requested": "Screenshot of waiting for more than one player, if available.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI08",
+      "category": "DYNAMIC_SUFFIX",
+      "screen_or_context": "Defilade Clips relative time labels",
+      "source_key_rows": [
+        {
+          "english": "%d hour%s ago",
+          "V02_vi": "%d giờ%s trước",
+          "current_scratch_vi": "%d giờ%s trước",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/clip_share_panel.gdc",
+              "constant": 43,
+              "type": "String",
+              "line": 289842
+            }
+          ]
+        },
+        {
+          "english": "%d day%s ago",
+          "V02_vi": "%d ngày%s trước",
+          "current_scratch_vi": "%d ngày%s trước",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/clip_share_panel.gdc",
+              "constant": 45,
+              "type": "String",
+              "line": 289850
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "No stray English plural s after giờ/ngày.",
+      "evidence_requested": "Screenshot of existing clip timestamp at plural quantity.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI09",
+      "category": "DYNAMIC_SUFFIX",
+      "screen_or_context": "Simulation lab counters",
+      "source_key_rows": [
+        {
+          "english": "%d MATCH%s SINCE THE GAME OPENED",
+          "V02_vi": "%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+          "current_scratch_vi": "%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/skirmish_lab_page.gdc",
+              "constant": 155,
+              "type": "String",
+              "line": 334667
+            }
+          ]
+        },
+        {
+          "english": "%d number%s moved.",
+          "V02_vi": "đã điều chỉnh %d thông số%s.",
+          "current_scratch_vi": "đã điều chỉnh %d thông số%s.",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+              "constant": 59,
+              "type": "String",
+              "line": 335391
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "No stray English plural suffix after trận/thông số.",
+      "evidence_requested": "Screenshot of counters at plural quantity.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI10",
+      "category": "SOURCE_SCREENSHOT_PREVIOUS",
+      "screen_or_context": "Main menu version header",
+      "source_key_rows": [
+        {
+          "english": "EARLY ACCESS · %s · © 2026 RBGames",
+          "V02_vi": "TRUY CẬP SỚM · %s · © 2026 RBGames",
+          "current_scratch_vi": "TRUY CẬP SỚM · %s · © 2026 RBGames",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/early_access.gdc",
+              "constant": 5,
+              "type": "String",
+              "line": 37162
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "TRUY CẬP SỚM and original version/copyright values. Earlier user screenshot had live dynamic build label, but no current native proof.",
+      "evidence_requested": "Main menu screenshot with mod/version visible.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI11",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Conquest HUD points counter",
+      "source_key_rows": [
+        {
+          "english": "TICKETS",
+          "V02_vi": "Điểm trận",
+          "current_scratch_vi": "ĐIỂM LỰC LƯỢNG",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/conquest_hud.gdc",
+              "constant": 29,
+              "type": "String",
+              "line": 295392
+            }
+          ]
+        },
+        {
+          "english": "   [color=#444]%3d tickets[/color]   %s",
+          "V02_vi": "   [color=#444]%3d điểm trận[/color]   %s",
+          "current_scratch_vi": "   [color=#444]%3d điểm lực lượng[/color]   %s",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/hud.gdc",
+              "constant": 225,
+              "type": "String",
+              "line": 311519
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Current candidate uses Điểm lực lượng consistently in standalone and dynamic display. Frozen V02 still uses Điểm trận.",
+      "evidence_requested": "Screenshot from a future exported candidate; V02 mismatch is expected.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI12",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Rank ladder and compact title badges",
+      "source_key_rows": [
+        {
+          "english": "JR SGT",
+          "V02_vi": "Trung sĩ",
+          "current_scratch_vi": "Hạ sĩ",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 32,
+              "type": "String",
+              "line": 337285
+            },
+            {
+              "script": "res://scripts/units/veterancy.gdc",
+              "constant": 21,
+              "type": "String",
+              "line": 378978
+            }
+          ]
+        },
+        {
+          "english": "JSGT",
+          "V02_vi": "HS",
+          "current_scratch_vi": "HS",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 33,
+              "type": "String",
+              "line": 337289
+            }
+          ]
+        },
+        {
+          "english": "FIGHTER",
+          "V02_vi": "Chiến sĩ",
+          "current_scratch_vi": "Chiến sĩ",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 24,
+              "type": "String",
+              "line": 337249
+            },
+            {
+              "script": "res://scripts/units/veterancy.gdc",
+              "constant": 24,
+              "type": "String",
+              "line": 379110
+            }
+          ]
+        },
+        {
+          "english": "FTR",
+          "V02_vi": "CB",
+          "current_scratch_vi": "CS",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 25,
+              "type": "String",
+              "line": 337253
+            }
+          ]
+        },
+        {
+          "english": "VETERAN",
+          "V02_vi": "Dày dạn",
+          "current_scratch_vi": "Kỳ cựu",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 28,
+              "type": "String",
+              "line": 337265
+            },
+            {
+              "script": "res://scripts/units/veterancy.gdc",
+              "constant": 26,
+              "type": "String",
+              "line": 379198
+            }
+          ]
+        },
+        {
+          "english": "VET",
+          "V02_vi": "K.CỰU",
+          "current_scratch_vi": "K.CỰU",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 29,
+              "type": "String",
+              "line": 337269
+            }
+          ]
+        },
+        {
+          "english": "CHIEF",
+          "V02_vi": "Trưởng nhóm",
+          "current_scratch_vi": "Thủ lĩnh",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/squad_talk.gdc",
+              "constant": 223,
+              "type": "String",
+              "line": 28247
+            },
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 30,
+              "type": "String",
+              "line": 337277
+            },
+            {
+              "script": "res://scripts/units/veterancy.gdc",
+              "constant": 27,
+              "type": "String",
+              "line": 379242
+            }
+          ]
+        },
+        {
+          "english": "CHF",
+          "V02_vi": "TL",
+          "current_scratch_vi": "TL",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/squad_pips.gdc",
+              "constant": 31,
+              "type": "String",
+              "line": 337281
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Hạ sĩ / HS; Chiến sĩ / CS; Kỳ cựu / K.CỰU; Thủ lĩnh / TL. Short-label width estimates are not actual render.",
+      "evidence_requested": "Screenshots of visible full and compact rank labels, if encountered in normal play.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI13",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Mission chooser and map keep button",
+      "source_key_rows": [
+        {
+          "english": "KEEP FOR A MISSION",
+          "V02_vi": "GIỮ LẠI CHO MỘT NHIỆM VỤ",
+          "current_scratch_vi": "LƯU LÀM NHIỆM VỤ",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/mission/mission_keep.gdc",
+              "constant": 6,
+              "type": "String",
+              "line": 243261
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "LƯU LÀM NHIỆM VỤ, consistent chooser instructions.",
+      "evidence_requested": "Screenshot of button and mission chooser after future candidate exported.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI14",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Royale appearance selector",
+      "source_key_rows": [
+        {
+          "english": "HIS LOOK  %d",
+          "V02_vi": "GÓC NHÌN CỦA ÔNG ẤY  %d",
+          "current_scratch_vi": "NGOẠI HÌNH  %d",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/royale_page.gdc",
+              "constant": 93,
+              "type": "String",
+              "line": 328687
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "NGOẠI HÌNH, not góc nhìn.",
+      "evidence_requested": "Screenshot of appearance selector after future candidate exported.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI15",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Multiplayer roster removal controls",
+      "source_key_rows": [
+        {
+          "english": "KICK",
+          "V02_vi": "Mời ra",
+          "current_scratch_vi": "Loại",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/lobby_parts.gdc",
+              "constant": 60,
+              "type": "String",
+              "line": 318529
+            }
+          ]
+        },
+        {
+          "english": "CONFIRM KICK",
+          "V02_vi": "Xác nhận mời ra",
+          "current_scratch_vi": "Xác nhận loại",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/lobby_parts.gdc",
+              "constant": 59,
+              "type": "String",
+              "line": 318525
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Loại and Xác nhận loại, not physical kick; no need to remove a real player.",
+      "evidence_requested": "Screenshot of visible action label only, if available.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI16",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Performance zoom settings",
+      "source_key_rows": [
+        {
+          "english": "FROM ZOOM %d",
+          "V02_vi": "THU PHÓNG BẮT ĐẦU %d",
+          "current_scratch_vi": "NGƯỠNG THU PHÓNG %d",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/perf_zoom_page.gdc",
+              "constant": 28,
+              "type": "String",
+              "line": 325981
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "NGƯỠNG THU PHÓNG with numeric slot preserved.",
+      "evidence_requested": "Screenshot of settings label after candidate exported.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI17",
+      "category": "FONT_CMAP_WARNING",
+      "screen_or_context": "Performance uncapped status text",
+      "source_key_rows": [
+        {
+          "english": "  ·  ⏱ UNCAPPED",
+          "V02_vi": "  ·  ⏱ KHÔNG GIỚI HẠN",
+          "current_scratch_vi": "  ·  ⏱ KHÔNG GIỚI HẠN",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/dev_panel.gdc",
+              "constant": 605,
+              "type": "String",
+              "line": 300790
+            }
+          ]
+        },
+        {
+          "english": "  ·  ⏱ UNCAPPED %.1f fps (%.2f ms)",
+          "V02_vi": "  ·  ⏱ KHÔNG GIỚI HẠN %.1f fps (%.2f ms)",
+          "current_scratch_vi": "  ·  ⏱ KHÔNG GIỚI HẠN %.1f fps (%.2f ms)",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/dev_panel.gdc",
+              "constant": 604,
+              "type": "String",
+              "line": 300786
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Stopwatch U+23F1 may lack a glyph in configured face cmap; check actual visible fallback before font alteration.",
+      "evidence_requested": "Screenshot of displayed uncapped status if present.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI18",
+      "category": "COLLISION",
+      "screen_or_context": "Visual developer panel performance measurement toggle",
+      "source_key_rows": [
+        {
+          "english": "MEASURE",
+          "V02_vi": "Đo khoảng cách",
+          "current_scratch_vi": "Đo khoảng cách",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/dev_panel.gdc",
+              "constant": 555,
+              "type": "String",
+              "line": 300630
+            },
+            {
+              "script": "res://scripts/ui/sandbox_mind.gdc",
+              "constant": 62,
+              "type": "String",
+              "line": 331437
+            },
+            {
+              "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+              "constant": 203,
+              "type": "String",
+              "line": 343447
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Performance measurement, not distance measurement. Current flat source key may render Đo khoảng cách in the wrong context; no change until screen evidence.",
+      "evidence_requested": "If already accessible, screenshot of the visual developer panel; no need to exercise or enable unrelated modes.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI19",
+      "category": "COLLISION",
+      "screen_or_context": "General staff composition label and developer visual blend mode",
+      "source_key_rows": [
+        {
+          "english": "MIX",
+          "V02_vi": "Thành phần",
+          "current_scratch_vi": "Thành phần",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/campaign_staff.gdc",
+              "constant": 243,
+              "type": "String",
+              "line": 287308
+            },
+            {
+              "script": "res://scripts/ui/dev_panel.gdc",
+              "constant": 220,
+              "type": "String",
+              "line": 299302
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Campaign staff composition Thành phần vs graphics blend mode Hòa trộn. One shared exact value cannot establish both.",
+      "evidence_requested": "Screenshots of menu labels, not any actual game combat.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI20",
+      "category": "COLLISION",
+      "screen_or_context": "Road/recovery status and after-action prisoner status",
+      "source_key_rows": [
+        {
+          "english": "CAPTURED",
+          "V02_vi": "Bị bắt",
+          "current_scratch_vi": "Bị bắt",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/core/play_log.gdc",
+              "constant": 341,
+              "type": "String",
+              "line": 101466
+            },
+            {
+              "script": "res://scripts/core/report_facts.gdc",
+              "constant": 17,
+              "type": "String",
+              "line": 104022
+            },
+            {
+              "script": "res://scripts/core/steam_clips.gdc",
+              "constant": 7,
+              "type": "String",
+              "line": 136484
+            },
+            {
+              "script": "res://scripts/logistics/outpost_fight.gdc",
+              "constant": 46,
+              "type": "String",
+              "line": 216635
+            },
+            {
+              "script": "res://scripts/ui/after_action.gdc",
+              "constant": 299,
+              "type": "String",
+              "line": 277685
+            },
+            {
+              "script": "res://scripts/ui/campaign_map_roads.gdc",
+              "constant": 100,
+              "type": "String",
+              "line": 284171
+            },
+            {
+              "script": "res://scripts/ui/dossier.gdc",
+              "constant": 358,
+              "type": "String",
+              "line": 302044
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Bị bắt is correct for people; if the road/recovery label is for a vehicle it needs a distinct context.",
+      "evidence_requested": "Screenshot only if encountered during normal play, with the entity and label visible.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI21",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Help panel exact menu action names",
+      "source_key_rows": [
+        {
+          "english": "ATTACK MOVE",
+          "V02_vi": "Vừa tiến vừa đánh",
+          "current_scratch_vi": "Vừa tiến vừa đánh",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/field_order.gdc",
+              "constant": 0,
+              "type": "String",
+              "line": 15362
+            },
+            {
+              "script": "res://scripts/ai/standing_order.gdc",
+              "constant": 2,
+              "type": "String",
+              "line": 31509
+            },
+            {
+              "script": "res://scripts/ui/stance_menu.gdc",
+              "constant": 9,
+              "type": "String",
+              "line": 337869
+            },
+            {
+              "script": "res://scripts/ui/ui_guide_words.gdc",
+              "constant": 190,
+              "type": "String",
+              "line": 347545
+            }
+          ]
+        },
+        {
+          "english": "SECURE AREA",
+          "V02_vi": "Giữ khu vực",
+          "current_scratch_vi": "Kiểm soát khu vực",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ai/field_order.gdc",
+              "constant": 1,
+              "type": "String",
+              "line": 15366
+            },
+            {
+              "script": "res://scripts/ai/standing_order.gdc",
+              "constant": 3,
+              "type": "String",
+              "line": 31513
+            },
+            {
+              "script": "res://scripts/ui/stance_menu.gdc",
+              "constant": 15,
+              "type": "String",
+              "line": 337557
+            },
+            {
+              "script": "res://scripts/ui/ui_guide_words.gdc",
+              "constant": 192,
+              "type": "String",
+              "line": 347553
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Vừa tiến vừa đánh and Kiểm soát khu vực match button labels, not alternate phrasing. Current candidate revised help copy; V02 remains unchanged.",
+      "evidence_requested": "Screenshot of help text and label if available in a later exported build.",
+      "native_runtime_verified": false
+    },
+    {
+      "id": "UI22",
+      "category": "CANDIDATE_REGRESSION",
+      "screen_or_context": "Patch notes and corresponding options, room search and loading screens",
+      "source_key_rows": [
+        {
+          "english": "HOST A GAME",
+          "V02_vi": "Tạo phòng chơi",
+          "current_scratch_vi": "Tạo phòng chơi",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/lobby_page.gdc",
+              "constant": 81,
+              "type": "String",
+              "line": 318403
+            }
+          ]
+        },
+        {
+          "english": "KICK",
+          "V02_vi": "Mời ra",
+          "current_scratch_vi": "Loại",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/lobby_parts.gdc",
+              "constant": 60,
+              "type": "String",
+              "line": 318529
+            }
+          ]
+        },
+        {
+          "english": "CONFIRM KICK",
+          "V02_vi": "Xác nhận mời ra",
+          "current_scratch_vi": "Xác nhận loại",
+          "changed_since_V02": true,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/lobby_parts.gdc",
+              "constant": 59,
+              "type": "String",
+              "line": 318525
+            }
+          ]
+        },
+        {
+          "english": "LOAD GAME",
+          "V02_vi": "Tải trận",
+          "current_scratch_vi": "Tải trận",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/pause_menu.gdc",
+              "constant": 45,
+              "type": "String",
+              "line": 324093
+            }
+          ]
+        },
+        {
+          "english": "OPENGL (OLDER PCS)",
+          "V02_vi": "OpenGL (máy cũ)",
+          "current_scratch_vi": "OpenGL (máy cũ)",
+          "changed_since_V02": false,
+          "exact_source_refs": [
+            {
+              "script": "res://scripts/ui/tester_menu.gdc",
+              "constant": 343,
+              "type": "String",
+              "line": 340451
+            }
+          ]
+        }
+      ],
+      "expected_language_or_observation": "Exact patch-note names synchronized with current UI wording. Frozen V02 may differ; candidate not delivered.",
+      "evidence_requested": "Screenshot of current patch-note pane if a later candidate is exported.",
+      "native_runtime_verified": false
+    }
+  ],
+  "case_count": 22,
+  "prior_context_collision_records": 58,
+  "current_exact_key_count": 27005,
+  "native_runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

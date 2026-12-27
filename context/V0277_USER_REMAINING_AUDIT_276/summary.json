@@ -5684,5 +5684,63 @@
     "new_actionable_residual_prose": 0,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "V02_exact_delta_QA_597": {
+    "build": "27690032",
+    "scope": "Exact frozen V02 to current standalone scratch comparison. Distinguishes canonical fills and revisions, review-only base proposals, canonical blanks with existing scratch-only values, and noncanonical lookup aliases/supplements. This is not another delivered mod, and not native-runtime coverage.",
+    "frozen_V02_entries": 25602,
+    "frozen_V02_SHA256": "234d7e7e9cb3d685d66678856404ac48f71a4fd08bce5e209ab3f43fad56f840",
+    "current_scratch_entries": 27005,
+    "current_scratch_SHA256": "e8d3dd162e3f227d35bcf64dd41234a2e9a9d8293ccb706f771d686a78dad71f",
+    "added": 1403,
+    "changed_existing": 1087,
+    "unchanged_existing": 24515,
+    "removed": 0,
+    "delta_by_scope": {
+      "UNCHANGED": {
+        "CANONICAL_POPULATED": 23642,
+        "CANONICAL_BLANK_SCRATCH_ONLY": 25,
+        "NONCANONICAL_LOOKUP_ALIAS_OR_SUPPLEMENT": 848
+      },
+      "CHANGED": {
+        "BASE_REVIEW_PROPOSAL_ONLY": 690,
+        "CANONICAL_POPULATED": 391,
+        "CANONICAL_BLANK_SCRATCH_ONLY": 2,
+        "NONCANONICAL_LOOKUP_ALIAS_OR_SUPPLEMENT": 4
+      },
+      "ADDED": {
+        "CANONICAL_POPULATED": 49,
+        "NONCANONICAL_LOOKUP_ALIAS_OR_SUPPLEMENT": 1354
+      }
+    },
+    "POT_exact_by_delta": {
+      "UNCHANGED": 10013,
+      "CHANGED": 875,
+      "ADDED": 1342
+    },
+    "equal_source_by_delta": {
+      "UNCHANGED": 19,
+      "CHANGED": 6
+    },
+    "delta_rows": 2490,
+    "active_base_proposals": 690,
+    "native_runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "runtime_evidence_checklist_QA_598": {
+    "case_count": 22,
+    "report": "runtime_evidence_checklist_QA_598.json",
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_handoff_599": {
+    "report": "static_QA_handoff_599.json",
+    "all_canonical_blank_rows_crosswalked": 5137,
+    "all_context_pending_rechecked": 678,
+    "official_exact_missing_scratch": 29,
+    "shared_context_records": 58,
+    "native_checklist_cases": 22,
+    "native_runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
