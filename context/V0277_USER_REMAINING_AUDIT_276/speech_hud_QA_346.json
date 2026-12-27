@@ -1,0 +1,413 @@
+{
+  "build": "27690032",
+  "new_base_proposals": [
+    {
+      "english": "I'M DONE!",
+      "base_vi": "Tôi xong rồi!",
+      "proposed_vi": "Tôi chịu thua!",
+      "reason": "speech_bubbles #233 adjacent PLEASE! DON’T SHOOT! and NO MORE! NO MORE!, official 我认输. Surrender cry, not task completed.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "233",
+          "type": "String",
+          "line": 336081
+        }
+      ],
+      "official_zh": "我认输！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "I'VE GOT IT!",
+      "base_vi": "Tôi hiểu rồi!",
+      "proposed_vi": "Tôi giữ được rồi!",
+      "reason": "speech_bubbles #221 adjacent GOT IT! PULL!, PULL ME IN!, and PULL!. Physical hold/recovery speech, not acknowledgement of understanding.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "642",
+          "type": "String",
+          "line": 30031
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "221",
+          "type": "String",
+          "line": 336033
+        }
+      ],
+      "official_zh": "交给我！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "I NEED A MEDIC!",
+      "base_vi": "Tôi cần cứu thương!",
+      "proposed_vi": "Tôi cần quân y!",
+      "reason": "speech_bubbles #77 injured call, exact MEDIC title Quân y; source requests a medic rather than an unspecified rescue.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 336533
+        }
+      ],
+      "official_zh": "我需要医疗兵！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN PLACE",
+      "base_vi": "Vào vị trí.",
+      "proposed_vi": "ĐÃ VÀO VỊ TRÍ",
+      "reason": "outpost_garrison #35, net_garrison #14, post_units_drop #27 status distinct from ON THE WAY. Official 已就位, not imperative.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_garrison.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 74633
+        },
+        {
+          "script": "res://scripts/logistics/outpost_garrison.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 216733
+        },
+        {
+          "script": "res://scripts/ui/post_units_drop.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 326544
+        }
+      ],
+      "official_zh": "已就位",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "INSTRUCTOR",
+      "base_vi": "Người hướng dẫn",
+      "proposed_vi": "GIÁO QUAN",
+      "reason": "coach_screen #101 tutorial narrator role, official 教官; military training title rather than generic instructor.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/coach_screen.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 290844
+        }
+      ],
+      "official_zh": "教官",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ITS GUNNER'S RANK",
+      "base_vi": "Cấp bậc xạ thủ",
+      "proposed_vi": "QUÂN HÀM XẠ THỦ",
+      "reason": "stats_sheet #155 and ui_guide_stats #51–52 describes promotion ladder, align rank as quân hàm.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 338059
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 346923
+        }
+      ],
+      "official_zh": "炮手军衔",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ITS GUNS",
+      "base_vi": "Súng của nó.",
+      "proposed_vi": "VŨ KHÍ TRANG BỊ",
+      "reason": "ui_guide_stats #45–46 describes its weapons, stats_sheet #124 equipment overview, not singular colloquial Súng của nó.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 337971
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 346895
+        }
+      ],
+      "official_zh": "武器",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "JUMP",
+      "base_vi": "Nhảy",
+      "proposed_vi": "NHẢY DÙ",
+      "reason": "hotkey_book #400 exact royale_jump cue, Out of the aircraft; royale_hud #165, official 跳伞. In-game parachute action label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "400",
+          "type": "String",
+          "line": 50083
+        },
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "165",
+          "type": "String",
+          "line": 328167
+        }
+      ],
+      "official_zh": "跳伞",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "LINE MOVES",
+      "base_vi": "Phòng tuyến dịch chuyển",
+      "proposed_vi": "VÒNG BO THU HẸP",
+      "reason": "hunt_hud #37 circle-progress countdown, official 下次缩圈. Not a military frontline moving.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 313325
+        }
+      ],
+      "official_zh": "下次缩圈",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAKE THEM COUNT...",
+      "base_vi": "Bắn cho chuẩn nhé...",
+      "proposed_vi": "Phải quý từng viên đạn...",
+      "reason": "speech_bubbles #217 after low-ammo cries, official 省着点打. Retain resource concern rather than introduce new action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "217",
+          "type": "String",
+          "line": 336017
+        }
+      ],
+      "official_zh": "省着点打……",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAN IT",
+      "base_vi": "Vào vị trí",
+      "proposed_vi": "CỬ LÍNH VẬN HÀNH",
+      "reason": "gun_panel #25 exact UI assignment, label indicates assigning nearest free man to operate; not generic move to place.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/gun_panel.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 307957
+        }
+      ],
+      "official_zh": "派人操作",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HULLS IN ITS OWN HAND",
+      "base_vi": "Xe đang trực tiếp chỉ huy",
+      "proposed_vi": "XE DO TƯỚNG TRỰC TIẾP CHỈ HUY",
+      "reason": "sandbox_squads #36 and ui_guide_sandbox #237–238 explicit description of vehicles general moves himself instead of assigning each to squads. Fix agent/subject ambiguity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 331905
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "237",
+          "type": "String",
+          "line": 343595
+        }
+      ],
+      "official_zh": "亲自指挥的载具",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "High command",
+      "base_vi": "Bộ chỉ huy",
+      "proposed_vi": "Giọng bộ chỉ huy",
+      "reason": "menu #44 and sound_rows #9 audio channel alongside Music and Shouts. Not a game command headquarters feature.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 321707
+        },
+        {
+          "script": "res://scripts/ui/sound_rows.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 335527
+        }
+      ],
+      "official_zh": "最高指挥部",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEDEVAC MEN",
+      "base_vi": "Tổ tải thương",
+      "proposed_vi": "LÍNH TẢI THƯƠNG",
+      "reason": "tent_menu #17 personnel count label adjacent MEDIC TENT/PATIENTS; men, not necessarily whole squad. Existing MEDEVAC terminology Tải thương.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 339447
+        }
+      ],
+      "official_zh": "医疗后送兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ITS MEN",
+      "base_vi": "Quân số",
+      "proposed_vi": "BINH SĨ TIỂU ĐỘI",
+      "reason": "ui_guide_words #173–174 displays the squad members with leader first; roster heading rather than generic manpower pool.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 347469
+        }
+      ],
+      "official_zh": "小队成员",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "shared_flat_key_conflicts": [
+    {
+      "english": "LEFT",
+      "current_base_vi": "Còn lại",
+      "reason": "Exact shared key hotkey_board #21, hotkeys #23, play_log #155 and game direction contexts use TRÁI; royale_hud #161 between time/TIME/NEXT CIRCLE can mean CÒN LẠI. Current Còn lại is wrong for the direction contexts. No universal standalone Vietnamese term; do not automatically change. Need separate context/complete caption or actual screenshot.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "338",
+          "type": "String",
+          "line": 993
+        },
+        {
+          "script": "res://scripts/ai/front_plan.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 17660
+        },
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "991",
+          "type": "String",
+          "line": 31483
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "323",
+          "type": "String",
+          "line": 49739
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 50661
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 100742
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "423",
+          "type": "String",
+          "line": 140849
+        },
+        {
+          "script": "res://scripts/fx/radio_chatter.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 155077
+        },
+        {
+          "script": "res://scripts/modes/defend_plays.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 255930
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 309053
+        },
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "161",
+          "type": "String",
+          "line": 328151
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "constant": "141",
+          "type": "String",
+          "line": 396559
+        }
+      ]
+    },
+    {
+      "english": "LINE",
+      "current_base_vi": "Hàng ngang",
+      "reason": "squad_formation #2 means HÀNG NGANG, hunt_hud #32 may refer to circle boundary, site_menu #33 may be line placement. Exact flat shared key; retain until context-specific reference. Separate full LINE MOVES corrected.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_formation.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 26775
+        },
+        {
+          "script": "res://scripts/logistics/rts_front_plan.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 228537
+        },
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 313309
+        },
+        {
+          "script": "res://scripts/ui/site_menu.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 334355
+        },
+        {
+          "script": "res://scripts/vehicles/way_back.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 392491
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "scope": "Exact game speech and HUD semantics. No code, loader or original release changes."
+}
