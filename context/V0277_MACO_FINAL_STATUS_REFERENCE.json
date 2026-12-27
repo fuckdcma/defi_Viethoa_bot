@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "checked_main": "e5f11f23e41c4567a784c939c59f3d387294b999",
+  "scope": "Exact source-anchored current game stance menu, compact range/airfield display labels, and fictional campaign history outcomes. No real-world weapon operation, no actual game/loader changes.",
+  "reference": {
+    "repo": "maco27/defilade-translation-performance",
+    "commit": "225c45d9e0eb5f9c6545f03af8c422762b06ce5d",
+    "path": "mods/plus/lang/ja.json",
+    "blob": "f1b0800dce9ffd5901c100ab4286aea170957f57",
+    "schema": "messages",
+    "reported_build": "v0.1.277; v0.4.11",
+    "readme": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/README.md#L77",
+    "changelog": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/CHANGELOG.md#L4",
+    "license": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/LICENSE.txt; author notes game English belongs to RBGames and translations noncommercial; only source key membership and source-derived Vietnamese used."
+  },
+  "counts": {
+    "new": 12,
+    "source_form_preserve": 0,
+    "maco_current_total": 2908,
+    "maco_source_preserve_total": 22,
+    "maco_aligned_pending": 7,
+    "remaining_unmatched": 37,
+    "methods": {
+      "current_exact_game_display_context": 12
+    }
+  },
+  "qa": {
+    "format_errors": 0,
+    "numeric_flags": 0,
+    "source_anchors_verified": true,
+    "runtime": "NOT_TESTED"
+  },
+  "candidates": [
+    {
+      "english": "%s steps your squad through AUTO, CROUCH and PRONE, %s flips it between FIRE FREE and HOLD FIRE, a squad on hold fire still calls out CONTACT when it spots the enemy but does not shoot.",
+      "vi": "%s chuyển tiểu đội qua các tư thế TỰ ĐỘNG, KHOM NGƯỜI và NẰM RẠP; %s chuyển giữa TỰ DO KHAI HỎA và CHỜ LỆNH KHAI HỎA. Khi chờ lệnh khai hỏa, tiểu đội vẫn báo CHẠM ĐỊCH khi phát hiện địch nhưng không nổ súng.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 977,
+          "line": 0,
+          "english": "AUTO",
+          "vi": "TỰ ĐỘNG"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1501,
+          "line": 0,
+          "english": "CROUCH",
+          "vi": "KHOM NGƯỜI"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4016,
+          "line": 0,
+          "english": "PRONE",
+          "vi": "NẰM RẠP"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1993,
+          "line": 0,
+          "english": "FIRE FREE",
+          "vi": "TỰ DO KHAI HỎA"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2482,
+          "line": 0,
+          "english": "HOLD FIRE",
+          "vi": "CHỜ LỆNH KHAI HỎA"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1436,
+          "line": 0,
+          "english": "CONTACT",
+          "vi": "CHẠM ĐỊCH"
+        }
+      ],
+      "external_ordinal": 11389,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "REACH %s",
+      "vi": "PHẠM VI %s",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4105,
+          "line": 0,
+          "english": "REACH",
+          "vi": "PHẠM VI"
+        }
+      ],
+      "external_ordinal": 11702,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "STRIP  AIR %d%%",
+      "vi": "ĐƯỜNG BĂNG  KHÔNG QUÂN %d%%",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2865,
+          "line": 0,
+          "english": "STRIP",
+          "vi": "ĐƯỜNG BĂNG"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 746,
+          "line": 0,
+          "english": "AIR",
+          "vi": "KHÔNG QUÂN"
+        }
+      ],
+      "external_ordinal": 11714,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The main effort from %s.",
+      "vi": "Hướng chủ yếu từ %s.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3097,
+          "line": 0,
+          "english": "MAIN EFFORT",
+          "vi": "HƯỚNG CHỦ YẾU"
+        }
+      ],
+      "external_ordinal": 12749,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "%d groups at %s: the main effort from %s.",
+      "vi": "%d nhóm tại %s: hướng chủ yếu từ %s.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 277,
+          "line": 0,
+          "english": "%d groups at %s: the main effort from %s%s. Nobody goes until all are on their lines.",
+          "vi": "%d nhóm tại %s: hướng chủ yếu từ %s%s. Không ai tiến trước khi mọi nhóm vào tuyến."
+        }
+      ],
+      "external_ordinal": 12754,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "On its line.",
+      "vi": "Đã vào tuyến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 277,
+          "line": 0,
+          "english": "%d groups at %s: the main effort from %s%s. Nobody goes until all are on their lines.",
+          "vi": "%d nhóm tại %s: hướng chủ yếu từ %s%s. Không ai tiến trước khi mọi nhóm vào tuyến."
+        }
+      ],
+      "external_ordinal": 12759,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The probe is held up %d s, %d m short, by %d of theirs: it clears them and goes on.",
+      "vi": "Đội thăm dò bị chặn trong %d giây khi còn cách đích %d m, do %d quân địch cản đường; đã vượt qua và tiếp tục tiến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4008,
+          "line": 0,
+          "english": "PROBE",
+          "vi": "THĂM DÒ"
+        }
+      ],
+      "external_ordinal": 12767,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The raid is held up %d s, %d m short, by %d of theirs: it clears them and goes on.",
+      "vi": "Đội đột kích bị chặn trong %d giây khi còn cách đích %d m, do %d quân địch cản đường; đã vượt qua và tiếp tục tiến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4087,
+          "line": 0,
+          "english": "RAID",
+          "vi": "ĐỘT KÍCH"
+        }
+      ],
+      "external_ordinal": 12772,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The assault is held up %d s, %d m short, by %d of theirs: it clears them and goes on.",
+      "vi": "Lực lượng xung phong bị chặn trong %d giây khi còn cách đích %d m, do %d quân địch cản đường; đã vượt qua và tiếp tục tiến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 943,
+          "line": 0,
+          "english": "ASSAULT",
+          "vi": "XUNG PHONG"
+        }
+      ],
+      "external_ordinal": 12777,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The armour is held up %d s, %d m short, by %d of theirs: it clears them and goes on.",
+      "vi": "Lực lượng thiết giáp bị chặn trong %d giây khi còn cách đích %d m, do %d quân địch cản đường; đã vượt qua và tiếp tục tiến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 913,
+          "line": 0,
+          "english": "ARMOUR",
+          "vi": "THIẾT GIÁP"
+        }
+      ],
+      "external_ordinal": 12782,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The airborne is held up %d s, %d m short, by %d of theirs: it clears them and goes on.",
+      "vi": "Lực lượng đổ bộ đường không bị chặn trong %d giây khi còn cách đích %d m, do %d quân địch cản đường; đã vượt qua và tiếp tục tiến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 768,
+          "line": 0,
+          "english": "AIRBORNE",
+          "vi": "ĐỔ BỘ ĐƯỜNG KHÔNG"
+        }
+      ],
+      "external_ordinal": 12787,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    },
+    {
+      "english": "The combined is held up %d s, %d m short, by %d of theirs: it clears them and goes on.",
+      "vi": "Lực lượng kết hợp bị chặn trong %d giây khi còn cách đích %d m, do %d quân địch cản đường; đã vượt qua và tiếp tục tiến.",
+      "method": "current_exact_game_display_context",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1395,
+          "line": 0,
+          "english": "COMBINED",
+          "vi": "KẾT HỢP"
+        }
+      ],
+      "external_ordinal": 12792,
+      "manual_review": "Exact current .277 key; corresponding source vocabulary or full composition family corroborates wording. Game controls/status/report only; actual game loader NOT_TESTED."
+    }
+  ],
+  "preserve": [],
+  "export": "context/render_supplement/V0277_MACO_FINAL_STATUS.json"
+}
