@@ -1,0 +1,180 @@
+{
+  "batch": 182,
+  "base": "35e68b50b6691ad086ae45ee86c7f3d585aee16d",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 19,
+  "notes": "Hiệu đính tập trung quân hàm, chiến sĩ tải thương, thuật ngữ thiết lập đồ họa và đồng bộ bản ghép. Không sửa NO ROOM · THE WOUNDED MAN LET GO khi POT scripts/modes/royale.gd:1445 gần dòng prisoner release 1410, chưa đủ bằng chứng là đặt cáng hay thả người. Chỉ thay chỗ có lý do, không điều chỉnh cơ chế. Chưa game runtime.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 4
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 4
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 2
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 3
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 550,
+      "key": "A medic has him up in %.0f s, anyone else %.1f s",
+      "before": "Quân y cứu anh ta dậy sau %.0f giây, người khác mất %.1f giây",
+      "after": "Quân y giúp người lính đứng dậy sau %.0f giây, người khác mất %.1f giây",
+      "reason": "Đây là thời gian phục hồi trạng thái gục, không phải kéo dậy bằng tay."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 551,
+      "key": "A medic is working on him and will get him back on his feet.",
+      "before": "Nhân viên quân y đang chữa trị để anh ta đứng dậy.",
+      "after": "Nhân viên quân y đang chữa trị, người lính sẽ lại đứng dậy được.",
+      "reason": "Giữ sự chắc chắn will get him back."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 646,
+      "key": "A stretcher bearer for this tent: he carries the wounded in",
+      "before": "Hộ lý khiêng cáng cho lều quân y này: đưa thương binh về",
+      "after": "Chiến sĩ khiêng cáng của lều quân y này: đưa thương binh về",
+      "reason": "Thống nhất stretcher bearer với 01_Game:4840, TRAIN MEDEVAC."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2576,
+      "key": "How long it takes to get him back on his feet. A medic is quicker than anyone else.",
+      "before": "Thời gian cần để đỡ người lính đứng dậy. Nhân viên quân y thực hiện nhanh hơn mọi người khác.",
+      "after": "Thời gian để người lính hồi phục đủ sức đứng dậy. Nhân viên quân y thực hiện nhanh hơn mọi người khác.",
+      "reason": "Thời gian hồi phục trạng thái gục trong game."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5756,
+      "key": "Trains medevac men and heals the casualties they bring in.",
+      "before": "Huấn luyện nhân viên tải thương và chữa trị thương binh họ đưa về.",
+      "after": "Huấn luyện chiến sĩ tải thương và chữa trị thương binh họ đưa về.",
+      "reason": "Thống nhất chiến sĩ tải thương thay nhân viên tải thương."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4015,
+      "key": "PROMOTED",
+      "before": "ĐÃ THĂNG BẬC",
+      "after": "ĐÃ THĂNG QUÂN HÀM",
+      "reason": "Thông báo quân hàm tăng theo kinh nghiệm, không phải cấp bậc chung."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1648,
+      "key": "down a rank, up a rank",
+      "before": "hạ một cấp, tăng một cấp",
+      "after": "hạ một cấp quân hàm, tăng một cấp quân hàm",
+      "reason": "Rank ở điều chỉnh quân hàm; nêu đúng nghĩa."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1288,
+      "key": "CHECK MY PC goes through every graphics preset, three zooms and every switch on your PC in two to four minutes, then gives you your own settings back. the result goes into your match report",
+      "before": "KIỂM TRA MÁY TÍNH chạy qua mọi cấu hình đồ họa có sẵn, ba mức thu phóng và mọi công tắc trên máy bạn trong hai đến bốn phút, rồi khôi phục thiết lập riêng của bạn. Kết quả được đưa vào báo cáo trận đấu",
+      "after": "KIỂM TRA MÁY TÍNH chạy qua mọi cấu hình đồ họa có sẵn, ba mức thu phóng và mọi tùy chọn bật/tắt trên máy bạn trong hai đến bốn phút, rồi khôi phục thiết lập riêng của bạn. Kết quả được đưa vào báo cáo trận đấu",
+      "reason": "Đồng nhất bản đầy đủ với mảnh ở 02_UI:1628."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2231,
+      "key": "Goes through every graphics preset, three zooms and every switch on this PC, in two to four minutes. The battle pauses while the drawing is timed, then runs while the AI is. Your own settings come back after. The result goes to RBGames with your reports, and into the match report.",
+      "before": "Chạy qua mọi cấu hình đồ họa có sẵn, ba mức thu phóng và mọi công tắc trên máy, trong hai đến bốn phút. Trận đấu tạm dừng khi đo thời gian kết xuất rồi tiếp tục khi đo AI. Sau đó thiết lập riêng của bạn sẽ được khôi phục. Kết quả được gửi tới RBGames cùng báo cáo của bạn và được lưu trong báo cáo trận đấu.",
+      "after": "Chạy qua mọi cấu hình đồ họa có sẵn, ba mức thu phóng và mọi tùy chọn bật/tắt trên máy, trong hai đến bốn phút. Trận đấu tạm dừng khi đo thời gian kết xuất rồi tiếp tục khi đo AI. Sau đó thiết lập riêng của bạn sẽ được khôi phục. Kết quả được gửi tới RBGames cùng báo cáo của bạn và được lưu trong báo cáo trận đấu.",
+      "reason": "Đồng nhất bản đầy đủ với mảnh ở 02_UI:1628."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6383,
+      "key": "Your CPU holds the frame here. The drawing switches were timed with the battle paused, and they show in the frame rate only once the battle itself is lighter.",
+      "before": "CPU là yếu tố giới hạn tốc độ khung hình ở đây. Các công tắc kết xuất được đo khi trận đấu tạm dừng; ảnh hưởng lên tốc độ khung hình chỉ rõ ràng khi bản thân trận đấu nhẹ hơn.",
+      "after": "CPU là yếu tố giới hạn tốc độ khung hình ở đây. Các tùy chọn dựng hình được đo khi trận đấu tạm dừng; ảnh hưởng lên tốc độ khung hình chỉ rõ ràng khi bản thân trận đấu nhẹ hơn.",
+      "reason": "Đồng nhất drawing switches với mảnh 02_UI:3652."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6156,
+      "key": "when a switch is off the top left of the screen says so next to the FPS. ALL BACK ON turns everything back on",
+      "before": "khi một công tắc tắt, góc trên bên trái màn hình hiện trạng thái bên cạnh FPS. BẬT LẠI TẤT CẢ sẽ bật mọi mục",
+      "after": "khi một tùy chọn bị tắt, góc trên bên trái màn hình hiện trạng thái bên cạnh FPS. BẬT LẠI TẤT CẢ sẽ bật mọi mục",
+      "reason": "Đồng nhất mô tả performance wiki."
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 128,
+      "key": "Right-click to cycle Soft Gold, Neutral, Ember, Silver, Storm, Dramatic and Gold Standard.",
+      "before": "Nhấp chuột phải để chuyển lần lượt qua Vàng dịu, Trung tính, Than hồng, Bạc, Bão, Kịch tính và Vàng tiêu chuẩn.",
+      "after": "Nhấp chuột phải để chuyển lần lượt qua Vàng dịu, Trung tính, Ánh than hồng, Bạc, Bão, Kịch tính và Vàng tiêu chuẩn.",
+      "reason": "Đồng bộ EMBER với nhãn v0.1.275:39."
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 77,
+      "key": "LIGHTING",
+      "before": "CHIẾU SÁNG",
+      "after": "ÁNH SÁNG",
+      "reason": "Nhãn panel Lighting, thống nhất Lighting với Enhanced lighting và 04_Extra:5654."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1114,
+      "key": "%s cannot haul himself in (%s): the next medic's",
+      "before": "%s không thể tự kéo mình vào (%s): thuộc quân y tiếp theo",
+      "after": "%s không thể tự kéo mình vào (%s): quân y tiếp theo sẽ tiếp nhận",
+      "reason": "The next medic's: chỉ thuộc quyền hỗ trợ của quân y tiếp theo; tránh diễn đạt sở hữu người."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2344,
+      "key": "a medic carries him",
+      "before": "một quân y đang vận chuyển anh ta",
+      "after": "một nhân viên quân y đang vận chuyển người lính",
+      "reason": "Medic là người, carries là vận chuyển; tự nhiên hơn một quân y."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2345,
+      "key": "a medic down",
+      "before": "một quân y đã gục",
+      "after": "một nhân viên quân y đã gục",
+      "reason": "Medic là người, thống nhất nhân viên quân y."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2347,
+      "key": "a medic lost: %s",
+      "before": "mất một quân y: %s",
+      "after": "mất một nhân viên quân y: %s",
+      "reason": "Đồng nhất cách gọi người."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2346,
+      "key": "a medic has him",
+      "before": "đã có quân y ở bên",
+      "after": "đã có nhân viên quân y ở bên",
+      "reason": "Đồng nhất cách gọi người."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2348,
+      "key": "a medic still out",
+      "before": "một quân y vẫn đang ở ngoài",
+      "after": "một nhân viên quân y vẫn đang ở ngoài",
+      "reason": "Đồng nhất cách gọi người."
+    }
+  ]
+}

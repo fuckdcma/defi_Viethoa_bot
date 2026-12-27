@@ -368,3 +368,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Queue riêng 2.417 mục chưa quyết định: 17 khớp POT exact (chưa giải quyết context/giới hạn), 73 biến thể cần rà, 393 ứng viên đối chiếu từ trong câu, 1.934 chưa thêm context. Không dùng heuristic làm chứng minh không hiển thị. 03_Missions 307/332, 20 dạng nguồn có căn cứ, 5 mảnh giới từ+số thiếu context.
 
 Lô 181 (27/12, 09:17 VN): thêm 10 giá trị có đối chiếu nguồn, hiệu đính 32 nhãn/câu (quầng sáng, xe đa dụng, ghi/phát lại, phòng chờ, lượng từ, nhật ký máy khách). Đồng bộ 16+ giá trị catalog exact. Rà các dấu hiệu biến thể chuẩn hóa/lexical và giữ mục còn đa nghĩa. QA cấu trúc và đối số của mục thay đổi đạt; chưa kiểm trực tiếp trong game. Chi tiết context/batches/V0275_181.json.
+
+Lô 182: sửa 19 mục quân hàm, quân y/tải thương và tên cài đặt đồ họa, đồng nhất cụm đầy đủ với mảnh ghép. Chi tiết context/batches/V0275_182.json; QA tĩnh từng mục, chưa thử game.
