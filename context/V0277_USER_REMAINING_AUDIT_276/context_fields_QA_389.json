@@ -1,0 +1,501 @@
+{
+  "build": "27690032",
+  "decisions": [
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3559,
+      "english": "absorb",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact water-render parameter; dev_panel #115–119 mid_/deep_/absorb/clarity/film, water #35 and #332 StringName. Preserve field name, not human heading.",
+      "script_refs": [
+        [
+          "res://scripts/ui/dev_panel.gdc",
+          "117",
+          "String",
+          298906
+        ],
+        [
+          "res://scripts/world/water.gdc",
+          "332",
+          "StringName",
+          441546
+        ],
+        [
+          "res://scripts/world/water.gdc",
+          "35",
+          "String",
+          441578
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3576,
+      "english": "aid",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Five exact building/state/category keys. rts_tunnel #80–84 wire/charge/aid/quarters/room, command #1208–1212 dump/charge/aid/quarters/room, tunnel_net same aid/quarters/room; soldier #836 StringName. Keep field, separate aid-post display labels.",
+      "script_refs": [
+        [
+          "res://scripts/core/game.gdc",
+          "1171",
+          "String",
+          39209
+        ],
+        [
+          "res://scripts/logistics/rts_tunnel.gdc",
+          "82",
+          "String",
+          234789
+        ],
+        [
+          "res://scripts/ui/command.gdc",
+          "1210",
+          "String",
+          291750
+        ],
+        [
+          "res://scripts/units/soldier.gdc",
+          "836",
+          "StringName",
+          376003
+        ],
+        [
+          "res://scripts/world/tunnel_net.gdc",
+          "81",
+          "String",
+          438074
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3577,
+      "english": "aiding",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Three exact state/record literals: net_soldier #122 StringName, note_men #67–71 blast/aid_body/aiding/act/t, jam_drill #80 state key. Preserve exact state token, not spoken aid call.",
+      "script_refs": [
+        [
+          "res://scripts/core/net_soldier.gdc",
+          "122",
+          "StringName",
+          88002
+        ],
+        [
+          "res://scripts/ui/note_men.gdc",
+          "69",
+          "String",
+          322663
+        ],
+        [
+          "res://scripts/units/jam_drill.gdc",
+          "80",
+          "String",
+          365565
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3630,
+      "english": "assaults",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Four exact roster/statistics/specification keys, including StringName in field_general/defend, rts_mounted #72–75 teams/assaults/launched_hulls/aboard_at_go, campaign_note #102–106 sector/hulls/assaults/economy/stock. Preserve metadata, not standalone caption.",
+      "script_refs": [
+        [
+          "res://scripts/ai/field_general.gdc",
+          "161",
+          "StringName",
+          15172
+        ],
+        [
+          "res://scripts/logistics/rts_mounted.gdc",
+          "73",
+          "String",
+          230923
+        ],
+        [
+          "res://scripts/modes/defend.gdc",
+          "139",
+          "StringName",
+          254892
+        ],
+        [
+          "res://scripts/ui/campaign_note.gdc",
+          "104",
+          "String",
+          284599
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3729,
+      "english": "break",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Three exact phase/state keys: defend_setup #27–31 wavelen/build/break/strength/supply, campaign_descent #85–87 idle/fall/break, air_evade #4 state. Do not assign one Vietnamese sense to shared field.",
+      "script_refs": [
+        [
+          "res://scripts/modes/defend_setup.gdc",
+          "29",
+          "String",
+          256128
+        ],
+        [
+          "res://scripts/ui/campaign_descent.gdc",
+          "87",
+          "String",
+          281479
+        ],
+        [
+          "res://scripts/vehicles/air_evade.gdc",
+          "4",
+          "String",
+          380934
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3958,
+      "english": "decks",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Two exact geometry record keys: docks_visual #189–193 phantom/walk/decks/depth/ramps and command #1236–1238 decks/pontoon/flag. Not a deck label for passengers.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/docks_visual.gdc",
+          "191",
+          "String",
+          175145
+        ],
+        [
+          "res://scripts/ui/command.gdc",
+          "1236",
+          "String",
+          291846
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4098,
+      "english": "eye",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Five exact state/data/render keys: rts_radar #113–116 pos/range/eye/weapon_range, sight_lens #95 StringName, helmet_off #49 component, other scenario record fields. Preserve shared record token.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/gambit_finish.gdc",
+          "40",
+          "String",
+          190065
+        ],
+        [
+          "res://scripts/logistics/gambit_race.gdc",
+          "96",
+          "String",
+          202851
+        ],
+        [
+          "res://scripts/ui/rts_radar.gdc",
+          "115",
+          "String",
+          329025
+        ],
+        [
+          "res://scripts/ui/sight_lens.gdc",
+          "95",
+          "StringName",
+          333525
+        ],
+        [
+          "res://scripts/units/helmet_off.gdc",
+          "49",
+          "String",
+          364232
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4102,
+      "english": "fac",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Six exact compact record/action fields in economy/scout/journal/campaign/command data. net_command #306–310 k/fob/fac/tower/bunker; campaign_mind #144–148 works/by/fac/pri/dec; preserve opaque shared abbreviation.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_mind_economy.gdc",
+          "48",
+          "String",
+          4782
+        ],
+        [
+          "res://scripts/ai/campaign_mind_scout.gdc",
+          "185",
+          "String",
+          8664
+        ],
+        [
+          "res://scripts/core/campaign_mind_journal.gdc",
+          "97",
+          "String",
+          34216
+        ],
+        [
+          "res://scripts/core/net_command.gdc",
+          "308",
+          "String",
+          61201
+        ],
+        [
+          "res://scripts/logistics/campaign_mind.gdc",
+          "146",
+          "String",
+          168471
+        ],
+        [
+          "res://scripts/ui/command.gdc",
+          "769",
+          "String",
+          294118
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4232,
+      "english": "gave",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Four exact morale/state record keys; campaign_morale #83–87 separate human broken/cut off text, then gave/cap/break_at; campaign_war #177–181 full Enemy %s gave up to us report then morale/gave/men/label; map_morale #23–25 BROKEN/clock/gave. Preserve field literal.",
+      "script_refs": [
+        [
+          "res://scripts/ai/bridge_head.gdc",
+          "88",
+          "String",
+          2036
+        ],
+        [
+          "res://scripts/logistics/campaign_morale.gdc",
+          "85",
+          "String",
+          169317
+        ],
+        [
+          "res://scripts/logistics/campaign_war.gdc",
+          "179",
+          "String",
+          172955
+        ],
+        [
+          "res://scripts/ui/campaign_map_morale.gdc",
+          "25",
+          "String",
+          283785
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4256,
+      "english": "give",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Four exact action/schema fields: royale_pact_panel #19–23 yes/no/give/step/kit, net_royale #49 after separate human response, save_rules #175–179 read/_img/give/restore_found/why, mission_orders #87–90 economy/give/separate supply message/order. Not button caption.",
+      "script_refs": [
+        [
+          "res://scripts/core/net_royale.gdc",
+          "49",
+          "String",
+          86404
+        ],
+        [
+          "res://scripts/core/save_rules.gdc",
+          "177",
+          "String",
+          109788
+        ],
+        [
+          "res://scripts/mission/tasks/mission_orders.gdc",
+          "88",
+          "String",
+          246653
+        ],
+        [
+          "res://scripts/ui/royale_pact_panel.gdc",
+          "21",
+          "String",
+          328405
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4276,
+      "english": "grads",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Five exact game equipment category keys: army #0–4 tanks/apcs/grads/technicals/artillery, loadout_menu #8–9 separate GRAD display title and grads field, wave inventories use same category. Preserve identifier, not equipment caption.",
+      "script_refs": [
+        [
+          "res://scripts/core/army.gdc",
+          "2",
+          "String",
+          33267
+        ],
+        [
+          "res://scripts/modes/defend_waves.gdc",
+          "55",
+          "String",
+          256530
+        ],
+        [
+          "res://scripts/modes/survival.gdc",
+          "71",
+          "String",
+          273080
+        ],
+        [
+          "res://scripts/modes/survival_waves.gdc",
+          "12",
+          "String",
+          273176
+        ],
+        [
+          "res://scripts/ui/loadout_menu.gdc",
+          "9",
+          "String",
+          317249
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4870,
+      "english": "pins",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Six exact record keys; campaign_exchange #41–45 wounded/booked/pins/all and campaign_prisoners_panel #55–59 clock/back/pins/card/pens. Tutorial #128–132 flags/arena/pins/spacing/own_spacing. Shared fields, not standalone plural noun.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/botfor_general.gdc",
+          "69",
+          "String",
+          163479
+        ],
+        [
+          "res://scripts/logistics/campaign_exchange.gdc",
+          "43",
+          "String",
+          166197
+        ],
+        [
+          "res://scripts/logistics/campaign_mind.gdc",
+          "246",
+          "String",
+          168899
+        ],
+        [
+          "res://scripts/logistics/rts_army_goes.gdc",
+          "211",
+          "String",
+          222277
+        ],
+        [
+          "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "57",
+          "String",
+          286565
+        ],
+        [
+          "res://scripts/ui/tutorial.gdc",
+          "130",
+          "String",
+          341711
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5260,
+      "english": "some",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Four exact status/quantifier record fields with separate displayed text. interrogation #461 followed by SOME. NOT MUCH. and A LORRY OR TWO. THAT’S IT.; direct_strip #84–88 %d M/r/some/%d OF %d/n; other scenario data records. Keep source code token.",
+      "script_refs": [
+        [
+          "res://scripts/ai/interrogation.gdc",
+          "461",
+          "String",
+          20090
+        ],
+        [
+          "res://scripts/logistics/gambit_guard.gdc",
+          "66",
+          "String",
+          192811
+        ],
+        [
+          "res://scripts/ui/command.gdc",
+          "962",
+          "String",
+          294886
+        ],
+        [
+          "res://scripts/ui/direct_strip.gdc",
+          "86",
+          "String",
+          301446
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5297,
+      "english": "stake",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Five exact game record/dispatch labels: game #2602–2606 --paintat=/spawn/stake/--nopaint/--nofront; gambit_memory #159–163 sprint/stake/standby; aar_general #31 classification key adjacent regex and separate full text. Preserve tag, not display verb.",
+      "script_refs": [
+        [
+          "res://scripts/core/game.gdc",
+          "2604",
+          "String",
+          44665
+        ],
+        [
+          "res://scripts/logistics/gambit_digger.gdc",
+          "60",
+          "String",
+          188733
+        ],
+        [
+          "res://scripts/logistics/gambit_memory.gdc",
+          "161",
+          "String",
+          197401
+        ],
+        [
+          "res://scripts/logistics/rts_war.gdc",
+          "191",
+          "String",
+          235225
+        ],
+        [
+          "res://scripts/ui/aar_general.gdc",
+          "31",
+          "String",
+          274807
+        ]
+      ]
+    }
+  ],
+  "source_string_occurrences_exactly_verified": 59,
+  "note": "Exact source code/data field review, not blanket exclusion or proof of runtime invisibility. UI references and labels distinguished. No canonical values, release or V02 changed."
+}
