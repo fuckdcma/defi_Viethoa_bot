@@ -503,3 +503,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 242: phát hiện tham chiếu v0.1.277 mới công bố 12:00 VN (13.981 khóa). Đối chiếu được 9.694 row chính, 169 blank (120 dạng nguồn, 49 chưa quyết định); ngoài primary/POT/195 có 2.974 khóa, 695 ứng viên đã dịch/đối chiếu chính xác, 5 dạng nguồn, 7 aligned còn chờ và 2.267 chưa khớp. 122/125 khóa novel thêm trong diff .277 của tác giả đã xử lý; 45 alias .256 đã có bằng chứng thành viên .277 độc lập. Không cộng vào số row chính, không dùng bản dịch ngoại, không thử runtime.
 
 - 243: thêm 482 exact dynamic render key .277 (đếm số lượng trong game, quân hàm, ngày tháng, phòng chơi, lưu game, hiệu năng và UI). Tổng 1.177 ứng viên từ tham chiếu .277 mới, 18 cờ số đã giải thích: tháng và viết tắt quân hàm. Còn 1.785 key tham chiếu novel chưa khớp +7 pending +5 giữ nguyên. Không cộng row chính, chưa thử game.
+
+- 244: +1 primary OWN → TỰ CHIẾN ĐẤU, exact .277 SQ status và hướng dẫn user-source. Không áp cho own chữ thường.
