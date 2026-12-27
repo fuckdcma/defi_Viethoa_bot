@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 659,
+  "proposed_count": 661,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13713,6 +13713,38 @@
       ],
       "chinese_reference": "本游戏使用 Godot 引擎，其许可证如下：",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON THE SCREEN NOW:  ",
+      "base_vi": "Trận hiện tại  ",
+      "proposed_vi": "Trận hiện tại:  ",
+      "reason": "Restore source colon introducing current matchup.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/general_match_pick.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 307581
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No challenger yet: one is made once the trials lean somewhere, and he must then beat the champion in pairs of his own.",
+      "base_vi": "Chưa có người thách đấu. Khi thử nghiệm cho kết quả rõ ràng, đối thủ mới phải đánh bại nhà vô địch qua các cặp trận riêng.",
+      "proposed_vi": "Chưa có người thách đấu. Khi các trận thử nghiệm cho thấy xu hướng rõ ràng, hệ thống sẽ tạo người thách đấu để tranh tài với nhà vô địch; người đó phải thắng qua các cặp trận riêng.",
+      "reason": "Restore omitted creation of challenger, retain two-leg pair wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/general_league_pane.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 307383
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15558,8 +15590,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 535,
-    "new": 5,
+    "seq": 542,
+    "new": 2,
     "V02_frozen": true
   }
 }
