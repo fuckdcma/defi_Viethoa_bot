@@ -1,0 +1,1544 @@
+{
+  "batch": 175,
+  "base": "376bbfc583db5f5ad279056292092a2395ea8691",
+  "source": {
+    "repo": "https://github.com/Minidoracat/Defilade_zh",
+    "commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+    "file": "data/zh_CN.po",
+    "sha": "1ef8e45edad1fd447395d0de5b1d8fb0d5c056ec",
+    "license": "CC BY-NC 4.0 — used only as comparison signal; no Chinese translated strings or code reused or published",
+    "note": "Bản dịch bên thứ ba được tạo bởi AI, không phải bản gốc/tài liệu chính thức. Chỉ đối chiếu có khác biệt theo ngữ cảnh, quyết định bản Việt từ key tiếng Anh và vị trí POT/câu liên quan trong nguồn người dùng."
+  },
+  "counts": {
+    "unique": 12436,
+    "multiple_context_keys": 316,
+    "reference_divergent_keys": 88,
+    "already_covered_contexts": 30,
+    "safe_triage_candidates": 57,
+    "new_context_keys": 8,
+    "refreshed_context_keys": 1,
+    "primary_revisions": 4,
+    "catalog_revisions": 4
+  },
+  "decisions": [
+    {
+      "key": "DELETE",
+      "path": "Translated/01_Game.json",
+      "ordinal": 1556,
+      "contexts": [
+        [
+          "script",
+          "DELETE",
+          true
+        ],
+        [
+          "ui",
+          "XÓA",
+          true
+        ]
+      ],
+      "note": "POT hotkey_words:73,86,101; ui_guide:1077 cạnh SPACE/ENTER/ESC và guide_words:181,501,600 chỉ phím thật. saved_games_page:186,406 là nút xóa. Giữ flat XÓA hiện tại, chưa thử loader."
+    },
+    {
+      "key": "TRAINING",
+      "path": "Translated/01_Game.json",
+      "ordinal": 5750,
+      "contexts": [
+        [
+          "script",
+          "ĐANG HUẤN LUYỆN",
+          true
+        ],
+        [
+          "ui",
+          "HUẤN LUYỆN",
+          true
+        ]
+      ],
+      "note": "campaign_base_panel:600 là trạng thái; wiki_before:10, wiki_words:82 cùng tiêu đề PRICES/IN THE OTHER MODES là tên mục. Không đổi mặc định."
+    },
+    {
+      "key": "BUILDING",
+      "path": "Translated/01_Game.json",
+      "ordinal": 1173,
+      "contexts": [
+        [
+          "script",
+          "ĐANG XÂY",
+          true
+        ],
+        [
+          "ui",
+          "XÂY DỰNG",
+          true
+        ]
+      ],
+      "note": "campaign_map:2006 cạnh CUT OFF/STORES ON THE WAY là trạng thái; wiki_words:67 cạnh PRODUCTION và BASE BUILDINGS là mục về xây dựng. Không đổi mặc định."
+    },
+    {
+      "key": "DIGGING IN",
+      "path": "Translated/01_Game.json",
+      "ordinal": 1610,
+      "contexts": [
+        [
+          "script",
+          "ĐANG ĐÀO CÔNG SỰ",
+          true
+        ],
+        [
+          "ui",
+          "ĐÀO CÔNG SỰ",
+          true
+        ]
+      ],
+      "note": "speech_bubbles:197 là thoại tình trạng hiện thời; wiki_words:73 là mục Cẩm nang. Không thay cơ chế hay hướng dẫn thực tế."
+    },
+    {
+      "key": "WATCHING",
+      "path": "Translated/01_Game.json",
+      "ordinal": 5984,
+      "contexts": [
+        [
+          "candidate:scripts/ui/dossier.gd",
+          "ĐANG BÁM THEO",
+          false
+        ],
+        [
+          "candidate:scripts/ui/hull_card.gd",
+          "ĐANG BÁM THEO",
+          false
+        ],
+        [
+          "ui",
+          "ĐANG XEM",
+          true
+        ]
+      ],
+      "note": "ui_guide_words:84 giải thích WATCH là camera bám theo đơn vị; dossier/hull_card có WATCHING cùng dòng. defend_page:149 là xem trận. Context script còn hunt_hud:427 chưa đủ bằng chứng nên không ghi đè cả script."
+    },
+    {
+      "key": "WATCH",
+      "path": "Translated/01_Game.json",
+      "ordinal": 5971,
+      "contexts": [
+        [
+          "candidate:scripts/ui/dossier.gd",
+          "BÁM THEO",
+          false
+        ],
+        [
+          "candidate:scripts/ui/hull_card.gd",
+          "BÁM THEO",
+          false
+        ],
+        [
+          "candidate:scripts/ui/ui_guide_words.gd",
+          "BÁM THEO",
+          false
+        ]
+      ],
+      "note": "01_Game:5085 mô tả camera follows him, :3313 dừng khi tự di chuyển; :2054 follows him or stops. Dossier/hull card là theo dõi đơn vị; campaign_staff:895 còn cần quan sát. Flat THEO DÕI bao quát hơn XEM."
+    },
+    {
+      "key": "HIDDEN",
+      "path": "Translated/01_Game.json",
+      "ordinal": 2417,
+      "contexts": [
+        [
+          "ui",
+          "ẨN",
+          true
+        ],
+        [
+          "script",
+          "ĐANG ẨN NẤP",
+          true
+        ]
+      ],
+      "note": "lobby_page:696 nằm cùng PASSWORD, SHOWN, ALL; bộ lọc nên dùng ẨN, đối ứng HIỆN. soldier_brain/recon_team là trạng thái ẩn nấp, cần xác minh runtime."
+    },
+    {
+      "key": "LEAVE",
+      "path": "Translated/01_Game.json",
+      "ordinal": 2967,
+      "contexts": [
+        [
+          "ui",
+          "RỜI PHÒNG",
+          true
+        ],
+        [
+          "script",
+          "RỜI",
+          true
+        ]
+      ],
+      "note": "lobby_page:1017 cạnh INVITE FRIENDS; các callsite lobby_page/tester_menu là giao diện phòng. quick_match_card:80 cạnh DECLINE là rời lượt/phòng nhanh; giữ nhãn trung tính theo context. Flat ưu tiên phòng chờ."
+    },
+    {
+      "key": "CUT OFF",
+      "path": "Translated/01_Game.json",
+      "ordinal": 1509,
+      "contexts": [
+        [
+          "candidate:scripts/ui/campaign_supply_card.gd",
+          "BỊ CẮT TIẾP TẾ",
+          false
+        ],
+        [
+          "candidate:scripts/ui/outpost_panel.gd",
+          "BỊ CẮT TIẾP TẾ",
+          false
+        ]
+      ],
+      "note": "cut off nguồn các đoạn AAR có BỊ CẮT ĐƯỜNG TIẾP TẾ và BỊ CÔ LẬP theo đối tượng. POT logistics/campaign_supply_card nói tình trạng tiếp tế nhưng chưa thấy trực tiếp; giữ flat BỊ CÔ LẬP."
+    }
+  ],
+  "other_candidates": [
+    {
+      "key": "NO ROAD",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3441,
+        "v": "KHÔNG CÓ ĐƯỜNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/hover_plate.gd:720"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/fob_menu.gd:351"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "OFFLINE, NO BASE",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3599,
+        "v": "NGỪNG HOẠT ĐỘNG, KHÔNG CÓ CĂN CỨ"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/hover_plate.gd:767"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/logistics/facility.gd:1194"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "YOUR SIDE",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 6424,
+        "v": "PHE CỦA BẠN"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/campaign_page.gd:1639 scripts/ui/team_roster.gd:424",
+            "scripts/ui/tester_menu.gd:1917"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/front_defend_page.gd:101"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "HOST",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 2540,
+        "v": "CHỦ PHÒNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:1224 scripts/ui/lobby_page.gd:1498",
+            "scripts/ui/lobby_page.gd:1612 scripts/ui/tester_menu.gd:1150",
+            "scripts/ui/tester_menu.gd:3641"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/royale_roster.gd:86 scripts/ui/team_roster.gd:453"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "TANKS",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 2956,
+        "v": "XE TĂNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ai/interrogation.gd:1230",
+            "scripts/ui/campaign_arrivals.gd:159 scripts/ui/campaign_glass.gd:578"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:93"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "EAST",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 1742,
+        "v": "PHE PHƯƠNG ĐÔNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ai/interrogation.gd:320 scripts/core/net_lobby.gd:980",
+            "scripts/modes/rts_lobby.gd:281 scripts/modes/rts_lobby.gd:287",
+            "scripts/modes/rts_lobby.gd:465 scripts/ui/after_action.gd:61",
+            "scripts/ui/campaign_page.gd:135 scripts/ui/hunt_army_view.gd:194",
+            "scripts/ui/outpost_place.gd:352 scripts/ui/quick_match_card.gd:235",
+            "scripts/ui/royale_page.gd:577 scripts/ui/team_roster.gd:293",
+            "scripts/world/conquest_sites.gd:45"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:891 scripts/ui/wiki/wiki_words.gd:160",
+            "scripts/ui/wiki/wiki_words.gd:161 scripts/ui/wiki/wiki_words.gd:162",
+            "scripts/ui/wiki/wiki_words.gd:163 scripts/ui/wiki/wiki_words.gd:164",
+            "scripts/ui/wiki/wiki_words.gd:165 scripts/ui/wiki/wiki_words.gd:166",
+            "scripts/ui/wiki/wiki_words.gd:167 scripts/ui/wiki/wiki_words.gd:168",
+            "scripts/ui/wiki/wiki_words.gd:169 scripts/ui/wiki/wiki_words.gd:171",
+            "scripts/ui/wiki/wiki_words.gd:172 scripts/ui/wiki/wiki_words.gd:173",
+            "scripts/ui/wiki/wiki_words.gd:174 scripts/ui/wiki/wiki_words.gd:175",
+            "scripts/ui/wiki/wiki_words.gd:176 scripts/ui/wiki/wiki_words.gd:177",
+            "scripts/ui/wiki/wiki_words.gd:178 scripts/ui/wiki/wiki_words.gd:183",
+            "scripts/ui/wiki/wiki_words.gd:184 scripts/ui/wiki/wiki_words.gd:185",
+            "scripts/ui/wiki/wiki_words.gd:186 scripts/ui/wiki/wiki_words.gd:187",
+            "scripts/ui/wiki/wiki_words.gd:188 scripts/ui/wiki/wiki_words.gd:189",
+            "scripts/ui/wiki/wiki_words.gd:190 scripts/ui/wiki/wiki_words.gd:191",
+            "scripts/ui/wiki/wiki_words.gd:192 scripts/ui/wiki/wiki_words.gd:193",
+            "scripts/ui/wiki/wiki_words.gd:194 scripts/ui/wiki/wiki_words.gd:195",
+            "scripts/ui/wiki/wiki_words.gd:196 scripts/ui/wiki/wiki_words.gd:197",
+            "scripts/ui/wiki/wiki_words.gd:200 scripts/ui/wiki/wiki_words.gd:202",
+            "scripts/ui/wiki/wiki_words.gd:203 scripts/ui/wiki/wiki_words.gd:204",
+            "scripts/ui/wiki/wiki_words.gd:205 scripts/ui/wiki/wiki_words.gd:207",
+            "scripts/ui/wiki/wiki_words.gd:209 scripts/ui/wiki/wiki_words.gd:210",
+            "scripts/ui/wiki/wiki_words.gd:211 scripts/ui/wiki/wiki_words.gd:212",
+            "scripts/ui/wiki/wiki_words.gd:213 scripts/ui/wiki/wiki_words.gd:214",
+            "scripts/ui/wiki/wiki_words.gd:215 scripts/ui/wiki/wiki_words.gd:219",
+            "scripts/ui/wiki/wiki_words.gd:220 scripts/ui/wiki/wiki_words.gd:221",
+            "scripts/ui/wiki/wiki_words.gd:222"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "WEST",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 6084,
+        "v": "PHE PHƯƠNG TÂY"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ai/interrogation.gd:320 scripts/core/net_lobby.gd:980",
+            "scripts/modes/rts_lobby.gd:281 scripts/modes/rts_lobby.gd:287",
+            "scripts/modes/rts_lobby.gd:465 scripts/ui/after_action.gd:61",
+            "scripts/ui/campaign_page.gd:135 scripts/ui/hunt_army_view.gd:194",
+            "scripts/ui/outpost_place.gd:352 scripts/ui/quick_match_card.gd:235",
+            "scripts/ui/royale_page.gd:576 scripts/ui/team_roster.gd:293",
+            "scripts/world/conquest_sites.gd:45"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:891 scripts/ui/wiki/wiki_words.gd:160",
+            "scripts/ui/wiki/wiki_words.gd:161 scripts/ui/wiki/wiki_words.gd:162",
+            "scripts/ui/wiki/wiki_words.gd:163 scripts/ui/wiki/wiki_words.gd:164",
+            "scripts/ui/wiki/wiki_words.gd:165 scripts/ui/wiki/wiki_words.gd:166",
+            "scripts/ui/wiki/wiki_words.gd:167 scripts/ui/wiki/wiki_words.gd:168",
+            "scripts/ui/wiki/wiki_words.gd:169 scripts/ui/wiki/wiki_words.gd:171",
+            "scripts/ui/wiki/wiki_words.gd:172 scripts/ui/wiki/wiki_words.gd:173",
+            "scripts/ui/wiki/wiki_words.gd:174 scripts/ui/wiki/wiki_words.gd:175",
+            "scripts/ui/wiki/wiki_words.gd:176 scripts/ui/wiki/wiki_words.gd:177",
+            "scripts/ui/wiki/wiki_words.gd:178 scripts/ui/wiki/wiki_words.gd:183",
+            "scripts/ui/wiki/wiki_words.gd:184 scripts/ui/wiki/wiki_words.gd:185",
+            "scripts/ui/wiki/wiki_words.gd:186 scripts/ui/wiki/wiki_words.gd:187",
+            "scripts/ui/wiki/wiki_words.gd:188 scripts/ui/wiki/wiki_words.gd:189",
+            "scripts/ui/wiki/wiki_words.gd:190 scripts/ui/wiki/wiki_words.gd:191",
+            "scripts/ui/wiki/wiki_words.gd:192 scripts/ui/wiki/wiki_words.gd:193",
+            "scripts/ui/wiki/wiki_words.gd:194 scripts/ui/wiki/wiki_words.gd:195",
+            "scripts/ui/wiki/wiki_words.gd:196 scripts/ui/wiki/wiki_words.gd:197",
+            "scripts/ui/wiki/wiki_words.gd:200 scripts/ui/wiki/wiki_words.gd:202",
+            "scripts/ui/wiki/wiki_words.gd:203 scripts/ui/wiki/wiki_words.gd:204",
+            "scripts/ui/wiki/wiki_words.gd:205 scripts/ui/wiki/wiki_words.gd:206",
+            "scripts/ui/wiki/wiki_words.gd:207 scripts/ui/wiki/wiki_words.gd:210",
+            "scripts/ui/wiki/wiki_words.gd:211 scripts/ui/wiki/wiki_words.gd:212",
+            "scripts/ui/wiki/wiki_words.gd:213 scripts/ui/wiki/wiki_words.gd:214",
+            "scripts/ui/wiki/wiki_words.gd:216 scripts/ui/wiki/wiki_words.gd:221",
+            "scripts/ui/wiki/wiki_words.gd:223"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "RESUME",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 30,
+        "v": "TIẾP TỤC"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/tactical_pause.gd:508"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/cqb_lab_panel.gd:210 scripts/ui/match_pause_banner.gd:78",
+            "scripts/ui/pause_menu.gd:284 scripts/ui/skirmish_lab_page.gd:425"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "DEFENCES",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 1536,
+        "v": "CÔNG SỰ PHÒNG THỦ"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/build_ring.gd:62 scripts/ui/console_look.gd:178",
+            "scripts/ui/sandbox_build_panel.gd:218 scripts/ui/ui_guide_words.gd:407",
+            "scripts/ui/ui_guide_words.gd:56"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:22 scripts/ui/wiki/wiki_words.gd:71",
+            "scripts/ui/wiki/wiki_words.gd:72"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "DEMO SKIRMISH",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 1565,
+        "v": "GIAO TRANH BẢN CHƠI THỬ"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/coach.gd:1315"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/core/demo_front.gd:125"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "NOT READY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3525,
+        "v": "CHƯA SẴN SÀNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ai/order_why.gd:36 scripts/ui/command.gd:7863",
+            "scripts/ui/command.gd:8088 scripts/ui/command.gd:8151"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_parts.gd:224"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "MEN",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3179,
+        "v": "QUÂN SỐ"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ai/interrogation.gd:813 scripts/ai/interrogation.gd:879",
+            "scripts/ai/interrogation.gd:965 scripts/ai/interrogation.gd:972",
+            "scripts/ai/interrogation.gd:991 scripts/ai/interrogation.gd:997",
+            "scripts/modes/sandbox.gd:2557 scripts/ui/campaign_base_panel.gd:1008",
+            "scripts/ui/campaign_base_panel.gd:1129 scripts/ui/campaign_delivery.gd:292",
+            "scripts/ui/campaign_delivery.gd:416 scripts/ui/campaign_supply_card.gd:666",
+            "scripts/ui/campaign_top_bar.gd:161 scripts/ui/command_wheel.gd:305",
+            "scripts/ui/console_look.gd:294 scripts/ui/console_look.gd:469",
+            "scripts/ui/console_look.gd:700 scripts/ui/dossier.gd:1540",
+            "scripts/ui/dossier.gd:1560 scripts/ui/front_reserve_chip.gd:448",
+            "scripts/ui/front_reserve_chip.gd:494 scripts/ui/hunt_army_view.gd:273",
+            "scripts/ui/hunt_hud.gd:283 scripts/ui/royale_hud.gd:980",
+            "scripts/ui/rts_sidebar.gd:442 scripts/ui/sandbox_mind.gd:1368",
+            "scripts/ui/sandbox_mind.gd:1470 scripts/ui/sandbox_tray.gd:348",
+            "scripts/ui/stance_menu.gd:559 scripts/ui/survival_page.gd:250",
+            "scripts/ui/ui_guide_sandbox.gd:151 scripts/ui/ui_guide_sandbox.gd:229",
+            "scripts/ui/ui_guide_sandbox.gd:99 scripts/ui/ui_guide_words.gd:44",
+            "scripts/ui/ui_guide_words.gd:95"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:658 scripts/ui/outpost_panel.gd:325",
+            "scripts/ui/skirmish_lab_page.gd:34 scripts/ui/wiki/wiki_words.gd:64"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "EAST  ·  1",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 1376,
+        "v": "PHE PHƯƠNG ĐÔNG  ·  1"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/sandbox_lobby.gd:28"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:52"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "EAST  ·  2",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 1377,
+        "v": "PHE PHƯƠNG ĐÔNG  ·  2"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/sandbox_lobby.gd:28"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:52"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "WEST  ·  1",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 3555,
+        "v": "PHE PHƯƠNG TÂY  ·  1"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/sandbox_lobby.gd:27"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:52"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "WEST  ·  2",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 3556,
+        "v": "PHE PHƯƠNG TÂY  ·  2"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/sandbox_lobby.gd:27"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:52"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "OFF",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3590,
+        "v": "TẮT"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/logistics/army_cap.gd:608 scripts/logistics/skirmish_cap.gd:69",
+            "scripts/modes/royale_pact.gd:110 scripts/modes/royale_pact.gd:192",
+            "scripts/ui/command.gd:19320 scripts/ui/command.gd:5000",
+            "scripts/ui/command.gd:5779 scripts/ui/lighting_switch.gd:120",
+            "scripts/ui/perf_lab_panel.gd:709 scripts/ui/sandbox_build_panel.gd:213",
+            "scripts/ui/sandbox_mind.gd:1243 scripts/ui/sandbox_mind.gd:1552",
+            "scripts/ui/sandbox_mind.gd:1662 scripts/ui/sandbox_mind.gd:757",
+            "scripts/ui/sandbox_mind.gd:766 scripts/ui/sandbox_mind.gd:789",
+            "scripts/ui/sandbox_mind.gd:94 scripts/ui/sandbox_mind.gd:95",
+            "scripts/ui/sandbox_mind.gd:96 scripts/ui/sandbox_mind.gd:97",
+            "scripts/ui/sandbox_mind.gd:98 scripts/ui/sandbox_squads.gd:158",
+            "scripts/ui/sandbox_squads.gd:203 scripts/ui/sandbox_view.gd:38",
+            "scripts/ui/squad_deck.gd:148 scripts/ui/squad_deck.gd:355",
+            "scripts/ui/ui_guide_sandbox.gd:123 scripts/ui/ui_guide_sandbox.gd:125",
+            "scripts/ui/ui_guide_sandbox.gd:127 scripts/ui/ui_guide_sandbox.gd:129",
+            "scripts/ui/ui_guide_sandbox.gd:131 scripts/ui/unit_badge.gd:242"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/cqb_lab_panel.gd:215 scripts/ui/defend_page.gd:78",
+            "scripts/ui/front_defend_page.gd:161 scripts/ui/lighting_rows.gd:22",
+            "scripts/ui/lighting_rows.gd:35 scripts/ui/lobby_page.gd:1731",
+            "scripts/ui/menu.gd:498 scripts/ui/menu.gd:501 scripts/ui/menu.gd:561",
+            "scripts/ui/menu.gd:562 scripts/ui/menu.gd:565 scripts/ui/menu.gd:568",
+            "scripts/ui/menu.gd:569 scripts/ui/menu.gd:576 scripts/ui/menu.gd:577",
+            "scripts/ui/tester_menu.gd:2379"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "ON",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3606,
+        "v": "BẬT"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/command.gd:19320 scripts/ui/command.gd:5779",
+            "scripts/ui/lighting_switch.gd:120 scripts/ui/perf_lab_panel.gd:709",
+            "scripts/ui/sandbox_build_panel.gd:213 scripts/ui/sandbox_mind.gd:1241",
+            "scripts/ui/sandbox_mind.gd:1552 scripts/ui/sandbox_mind.gd:1660",
+            "scripts/ui/sandbox_mind.gd:757 scripts/ui/sandbox_mind.gd:766",
+            "scripts/ui/sandbox_mind.gd:793 scripts/ui/sandbox_mind.gd:806",
+            "scripts/ui/sandbox_mind.gd:97 scripts/ui/squad_deck.gd:355",
+            "scripts/ui/ui_guide_sandbox.gd:129"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/cqb_lab_panel.gd:215 scripts/ui/defend_page.gd:78",
+            "scripts/ui/fob_menu.gd:546 scripts/ui/front_defend_page.gd:161",
+            "scripts/ui/lighting_rows.gd:30 scripts/ui/lobby_page.gd:1729",
+            "scripts/ui/lobby_page.gd:1731 scripts/ui/menu.gd:498 scripts/ui/menu.gd:501",
+            "scripts/ui/menu.gd:561 scripts/ui/menu.gd:562 scripts/ui/menu.gd:565",
+            "scripts/ui/menu.gd:568 scripts/ui/menu.gd:569 scripts/ui/menu.gd:576",
+            "scripts/ui/menu.gd:577 scripts/ui/tester_menu.gd:2379"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "NOBODY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3472,
+        "v": "KHÔNG AI"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/royale_pact.gd:112 scripts/modes/royale_pact.gd:194",
+            "scripts/ui/sandbox_mind.gd:1172 scripts/ui/sandbox_squads.gd:165"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/gun_panel.gd:213 scripts/ui/skirmish_lab_page.gd:408"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "HULLS",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 2637,
+        "v": "PHƯƠNG TIỆN"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/campaign_diary_panel.gd:109 scripts/ui/campaign_unit_card.gd:429",
+            "scripts/ui/dossier.gd:2345 scripts/ui/hull_readout.gd:853",
+            "scripts/ui/hunt_hud.gd:286"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:34"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "High command",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 2437,
+        "v": "Bộ tư lệnh"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/sound_rows.gd:23"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/menu.gd:62"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "Shouts",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4550,
+        "v": "Tiếng hô"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/sound_rows.gd:23"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/menu.gd:56"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "the same",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 5378,
+        "v": "giống nhau"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/ui_guide_sandbox.gd:211 scripts/ui/ui_guide_sandbox.gd:215",
+            "scripts/ui/ui_guide_sandbox.gd:253 scripts/ui/ui_guide_sandbox.gd:26",
+            "scripts/ui/ui_guide_sandbox.gd:28 scripts/ui/ui_guide_sandbox.gd:30",
+            "scripts/ui/ui_guide_sandbox.gd:40 scripts/ui/ui_guide_words.gd:112",
+            "scripts/ui/ui_guide_words.gd:114 scripts/ui/ui_guide_words.gd:116",
+            "scripts/ui/ui_guide_words.gd:118 scripts/ui/ui_guide_words.gd:154",
+            "scripts/ui/ui_guide_words.gd:156 scripts/ui/ui_guide_words.gd:158",
+            "scripts/ui/ui_guide_words.gd:164 scripts/ui/ui_guide_words.gd:181",
+            "scripts/ui/ui_guide_words.gd:193 scripts/ui/ui_guide_words.gd:212",
+            "scripts/ui/ui_guide_words.gd:39 scripts/ui/ui_guide_words.gd:42",
+            "scripts/ui/ui_guide_words.gd:77"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/chat_box.gd:646"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "THE MAP",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 5255,
+        "v": "BẢN ĐỒ"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/campaign_page.gd:1439 scripts/ui/hotkey_words.gd:285",
+            "scripts/ui/perf_map_page.gd:87 scripts/ui/ui_guide_words.gd:516"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/defend_page.gd:88"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "WINTER",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 6266,
+        "v": "MÙA ĐÔNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/units/veterancy.gd:250"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/core/match_config.gd:245"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "HEAVY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 2391,
+        "v": "NẶNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/core/match_config.gd:696"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/campaign_map_guns.gd:488"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "SEARCH AND DESTROY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4395,
+        "v": "TÌM VÀ DIỆT"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/core/match_config.gd:80 scripts/modes/hunt.gd:56",
+            "scripts/ui/hunt_page.gd:39"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/hunt_army_view.gd:189",
+            "scripts/ui/hunt_hud.gd:278"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "SURVIVAL",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4886,
+        "v": "SINH TỒN"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/core/match_config.gd:80"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/survival_page.gd:214"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "YOUR ARMY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 6371,
+        "v": "LỰC LƯỢNG CỦA BẠN"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:63"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/hunt_army_view.gd:190 scripts/ui/hunt_army_view.gd:191",
+            "scripts/ui/survival_page.gd:237"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "THIS ONE",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 5628,
+        "v": "MỤC NÀY"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/clip_rec_hud.gd:367"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/workshop_page.gd:425"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "SUPPLY A DELIVERY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4847,
+        "v": "ĐIỂM TIẾP TẾ MỖI CHUYẾN"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/fob_menu.gd:411"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/skirmish_sheet.gd:32 scripts/ui/base_worth.gd:379"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "MOUNTED",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3278,
+        "v": "ĐÃ LÊN XE"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/force_menu.gd:483"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/campaign_unit_card.gd:268"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "LEFT EMPTY",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 1931,
+        "v": "ĐỂ TRỐNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/rts_lobby.gd:478"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "ON IT",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3618,
+        "v": "ĐANG LÀM"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "match time  %d:%02d",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3156,
+        "v": "thời gian trận đấu  %d:%02d"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/match_end.gd:446 scripts/ui/match_end.gd:553"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/modes/defend.gd:961"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "TAKE COVER",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4911,
+        "v": "VÀO CHỖ NẤP"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/ride_menu.gd:94"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "CONTROLS",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 9,
+        "v": "ĐIỀU KHIỂN"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/ui_guide.gd:229 scripts/ui/ui_guide.gd:980",
+            "scripts/ui/wiki/wiki_words.gd:13"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/ui_guide_words.gd:23"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "FOB",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 1530,
+        "v": "CĂN CỨ TIỀN PHƯƠNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/logistics/outpost_link.gd:219",
+            "scripts/modes/first_battle_steps.gd:275",
+            "scripts/modes/first_battle_steps.gd:277 scripts/ui/rts_radar.gd:2327",
+            "scripts/ui/ui_guide_words.gd:327"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/outpost_panel.gd:291"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "READY",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4115,
+        "v": "SẴN SÀNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_parts.gd:224"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/build_ring.gd:900",
+            "scripts/ui/campaign_base_panel.gd:1142 scripts/ui/command.gd:3395",
+            "scripts/ui/command.gd:3407 scripts/ui/command.gd:3415",
+            "scripts/ui/command.gd:3426 scripts/ui/command.gd:3436",
+            "scripts/ui/command.gd:3457 scripts/ui/lobby_page.gd:1012",
+            "scripts/units/atgm_team.gd:483 scripts/units/drone_operator.gd:216",
+            "scripts/units/mortar_team.gd:561 scripts/units/mortar_team.gd:566"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "the pause is over",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 5338,
+        "v": "đã hết thời gian tạm dừng"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/match_pause_banner.gd:111"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/core/net_pause.gd:324"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "PRISONERS",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4003,
+        "v": "TÙ BINH"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/campaign_base_panel.gd:672",
+            "scripts/ui/campaign_diary_panel.gd:110 scripts/ui/campaign_map_pens.gd:157",
+            "scripts/ui/campaign_map_pens.gd:96",
+            "scripts/ui/campaign_prisoners_panel.gd:767",
+            "scripts/ui/campaign_prisoners_panel.gd:786",
+            "scripts/ui/campaign_prisoners_panel.gd:892",
+            "scripts/ui/campaign_top_bar.gd:388 scripts/ui/campaign_top_bar.gd:589",
+            "scripts/ui/campaign_top_bar.gd:616 scripts/ui/campaign_unit_card.gd:429",
+            "scripts/ui/dossier.gd:2345"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:121"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "ON THE ROAD",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3648,
+        "v": "TRÊN ĐƯỜNG"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/logistics/docks_visual.gd:315 scripts/ui/campaign_top_bar.gd:617",
+            "scripts/ui/high_command_alerts.gd:496 scripts/ui/high_command_alerts.gd:499",
+            "scripts/world/bunker.gd:646 scripts/world/tank_pit.gd:727",
+            "scripts/world/tank_pit.gd:736 scripts/world/tower.gd:198"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/fob_menu.gd:221"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "TOWN",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 5730,
+        "v": "THỊ TRẤN"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/core/match_config.gd:222"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/logistics/supply_net.gd:7863 scripts/logistics/supply_net.gd:7864"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "ONE SIZE",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 3736,
+        "v": "MỘT KÍCH THƯỚC"
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/tester_menu.gd:2538"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/perf_map_page.gd:135"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "GOOD",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 1632,
+        "v": "TỐT"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:116"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "REPORT",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 4216,
+        "v": "BÁO CÁO"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:120"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "SOLDIERS",
+      "source": {
+        "p": "Translated/02_UI.json",
+        "i": 2796,
+        "v": "BINH SĨ"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json scripts/ui/take_down_sign.gd:45"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:24 scripts/ui/wiki/wiki_words.gd:81",
+            "scripts/ui/wiki/wiki_words.gd:82"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "THE GENERALS",
+      "source": {
+        "p": "Translated/01_Game.json",
+        "i": 5190,
+        "v": "CÁC TƯỚNG CHỈ HUY"
+      },
+      "refs": [
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/ui/after_action.gd:702"
+          ]
+        },
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/skirmish_lab_page.gd:288 scripts/ui/wiki/wiki_words.gd:18",
+            "scripts/ui/wiki/wiki_words.gd:64"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    },
+    {
+      "key": "PvP",
+      "source": {
+        "p": "Translated/05_Review.json",
+        "i": 5020,
+        "v": ""
+      },
+      "refs": [
+        {
+          "ctx": "\"ui\"",
+          "refs": [
+            "scripts/ui/lobby_page.gd:1105 scripts/ui/lobby_page.gd:1130",
+            "scripts/ui/lobby_page.gd:1142"
+          ]
+        },
+        {
+          "ctx": "\"script\"",
+          "refs": [
+            "scripts/core/net_game.gd:3420 scripts/core/net_game.gd:3470"
+          ]
+        }
+      ],
+      "status": "DIVERGENCE_SIGNAL_ONLY",
+      "note": "Khác biệt ở bản tham chiếu không đủ để sửa flat; giữ chờ context nếu thấy lỗi thực tế."
+    }
+  ],
+  "known_unresolved": {
+    "TOW": "Tách tên gọi phương tiện/định danh TOW và nghĩa cứu kéo ở campaign_map_roads vẫn là ứng viên; không thay blank flat.",
+    "plural": "ES/IES trong bộ tham chiếu cũng giữ literal; không chứng minh cơ chế render trước/sau format. Giữ 60 ví dụ số nhiều riêng; chưa kiểm game.",
+    "prefix": "ARE, IS, THE, ...for, The map's còn thiếu callsite hoặc chỉ có legacy zh_CN. Không dịch gượng hay ghép sai ngữ pháp."
+  },
+  "runtime": "NOT_TESTED"
+}

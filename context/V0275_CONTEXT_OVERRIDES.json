@@ -1680,7 +1680,7 @@
         {
           "path": "Translated/01_Game.json",
           "ordinal": 5971,
-          "vi": "XEM"
+          "vi": "THEO DÕI"
         }
       ],
       "reference": [
@@ -1698,9 +1698,27 @@
           "vi": "CẢNH GIỚI",
           "matched_pot_context": false,
           "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/dossier.gd",
+          "vi": "BÁM THEO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/hull_card.gd",
+          "vi": "BÁM THEO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/ui_guide_words.gd",
+          "vi": "BÁM THEO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
         }
       ],
-      "notes": "Guide 'WATCH covers them' mô tả vai trò tổ trong AI, khác XEM trận hoặc hồ sơ. Không có context mã riêng trong POT. Official https://defiladerts.com/ minh họa nhãn WATCH ở thẻ binh sĩ/trạng thái thương binh; củng cố cách hiểu theo ngữ cảnh, không chứng minh loader .277 hỗ trợ."
+      "notes": "Guide 'WATCH covers them' mô tả vai trò tổ trong AI, khác XEM trận hoặc hồ sơ. Không có context mã riêng trong POT. Official https://defiladerts.com/ minh họa nhãn WATCH ở thẻ binh sĩ/trạng thái thương binh; củng cố cách hiểu theo ngữ cảnh, không chứng minh loader .277 hỗ trợ. 01_Game:5085 mô tả camera follows him, :3313 dừng khi tự di chuyển; :2054 follows him or stops. Dossier/hull card là theo dõi đơn vị; campaign_staff:895 còn cần quan sát. Flat THEO DÕI bao quát hơn XEM."
     },
     {
       "english": "LIGHT",
@@ -1945,6 +1963,324 @@
         }
       ],
       "notes": "Chưa xác nhận nơi dùng key lowercase đơn độc; không chọn flat vì hai nghĩa khác nhau thực sự trong nguồn."
+    },
+    {
+      "english": "DELETE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1556,
+          "vi": "XÓA"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/modes/sandbox.gd:2184 scripts/ui/hotkey_words.gd:101 scripts/ui/hotkey_words.gd:73 scripts/ui/hotkey_words.gd:86 scripts/ui/ui_guide.gd:1077 scripts/ui/ui_guide_words.gd:181 scripts/ui/ui_guide_words.gd:501 scripts/ui/ui_guide_words.gd:600"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/saved_games_page.gd:186 scripts/ui/saved_games_page.gd:406"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "DELETE",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "XÓA",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT hotkey_words:73,86,101; ui_guide:1077 cạnh SPACE/ENTER/ESC và guide_words:181,501,600 chỉ phím thật. saved_games_page:186,406 là nút xóa. Giữ flat XÓA hiện tại, chưa thử loader."
+    },
+    {
+      "english": "TRAINING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5750,
+          "vi": "ĐANG HUẤN LUYỆN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_base_panel.gd:600"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_before.gd:10 scripts/ui/wiki/wiki_words.gd:82"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "ĐANG HUẤN LUYỆN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "HUẤN LUYỆN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "campaign_base_panel:600 là trạng thái; wiki_before:10, wiki_words:82 cùng tiêu đề PRICES/IN THE OTHER MODES là tên mục. Không đổi mặc định."
+    },
+    {
+      "english": "BUILDING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1173,
+          "vi": "ĐANG XÂY"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_map.gd:2006 scripts/ui/shed_tab.gd:72 scripts/vehicles/digger_work.gd:418"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:67"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "ĐANG XÂY",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "XÂY DỰNG",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "campaign_map:2006 cạnh CUT OFF/STORES ON THE WAY là trạng thái; wiki_words:67 cạnh PRODUCTION và BASE BUILDINGS là mục về xây dựng. Không đổi mặc định."
+    },
+    {
+      "english": "DIGGING IN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1610,
+          "vi": "ĐANG ĐÀO CÔNG SỰ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/speech_bubbles.gd:197"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:73"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "ĐANG ĐÀO CÔNG SỰ",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "ĐÀO CÔNG SỰ",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "speech_bubbles:197 là thoại tình trạng hiện thời; wiki_words:73 là mục Cẩm nang. Không thay cơ chế hay hướng dẫn thực tế."
+    },
+    {
+      "english": "WATCHING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5984,
+          "vi": "ĐANG XEM"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/dossier.gd:1228 scripts/ui/hull_card.gd:538 scripts/ui/hunt_hud.gd:427"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/defend_page.gd:149"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/dossier.gd",
+          "vi": "ĐANG BÁM THEO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/hull_card.gd",
+          "vi": "ĐANG BÁM THEO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "ĐANG XEM",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "ui_guide_words:84 giải thích WATCH là camera bám theo đơn vị; dossier/hull_card có WATCHING cùng dòng. defend_page:149 là xem trận. Context script còn hunt_hud:427 chưa đủ bằng chứng nên không ghi đè cả script."
+    },
+    {
+      "english": "HIDDEN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2417,
+          "vi": "ẨN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/soldier_brain.gd:20278 scripts/units/recon_team.gd:305"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:696"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "ẨN",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script",
+          "vi": "ĐANG ẨN NẤP",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "lobby_page:696 nằm cùng PASSWORD, SHOWN, ALL; bộ lọc nên dùng ẨN, đối ứng HIỆN. soldier_brain/recon_team là trạng thái ẩn nấp, cần xác minh runtime."
+    },
+    {
+      "english": "LEAVE",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2967,
+          "vi": "RỜI PHÒNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/quick_match_card.gd:80"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:1017 scripts/ui/lobby_page.gd:1661 scripts/ui/lobby_page.gd:745 scripts/ui/tester_menu.gd:3644"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "RỜI PHÒNG",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "script",
+          "vi": "RỜI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "lobby_page:1017 cạnh INVITE FRIENDS; các callsite lobby_page/tester_menu là giao diện phòng. quick_match_card:80 cạnh DECLINE là rời lượt/phòng nhanh; giữ nhãn trung tính theo context. Flat ưu tiên phòng chờ."
+    },
+    {
+      "english": "CUT OFF",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1509,
+          "vi": "BỊ CÔ LẬP"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/logistics/front_zones.gd:571 scripts/ui/campaign_map.gd:2006 scripts/ui/campaign_map_ground.gd:82 scripts/ui/campaign_map_morale.gd:55 scripts/ui/campaign_map_posts.gd:83 scripts/ui/campaign_plate.gd:107 scripts/ui/campaign_plate.gd:243 scripts/ui/campaign_supply_card.gd:454 scripts/ui/campaign_supply_card.gd:474"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/outpost_panel.gd:288 scripts/ui/wiki/wiki_words.gd:62"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/campaign_supply_card.gd",
+          "vi": "BỊ CẮT TIẾP TẾ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/outpost_panel.gd",
+          "vi": "BỊ CẮT TIẾP TẾ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "cut off nguồn các đoạn AAR có BỊ CẮT ĐƯỜNG TIẾP TẾ và BỊ CÔ LẬP theo đối tượng. POT logistics/campaign_supply_card nói tình trạng tiếp tế nhưng chưa thấy trực tiếp; giữ flat BỊ CÔ LẬP."
     }
   ],
   "rendered_example_candidates": [
@@ -1981,5 +2317,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "9dc74159b997ebe1b606ef58c8949a08984bdc33"
+  "checked_main": "376bbfc583db5f5ad279056292092a2395ea8691"
 }
