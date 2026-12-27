@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "3c5847e795cb393660611a41c144a08bedacc1d6",
-  "updated_at": "2026-12-27T01:33:51.805Z",
+  "base_commit": "391dba42294853782304e518e055110527d6db91",
+  "updated_at": "2026-12-27T02:05:48.652Z",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24534,
-    "changed_from_english": 24513,
+    "filled_keys": 24587,
+    "changed_from_english": 24566,
     "verbatim_nonblank": 21,
-    "blank_keys": 5488,
-    "filled_percent": 81.72,
+    "blank_keys": 5435,
+    "filled_percent": 81.9,
     "original": {
       "total": 27634,
-      "filled": 22451,
-      "blank": 5183
+      "filled": 22504,
+      "blank": 5130
     },
     "delta": {
       "total": 2388,
@@ -34,7 +34,7 @@
       "blank": 63,
       "verbatim_nonblank": 2,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "09cbf67e117d687eca5c981600d38180e36e2419"
+      "output_blob": "c4ef13a48c6e88efb6833ba00c9ff00f95cd627f"
     },
     {
       "file": "v0.1.275/01_Game.json",
@@ -48,11 +48,11 @@
     {
       "file": "Translated/02_UI.json",
       "total": 3701,
-      "filled": 2810,
-      "blank": 891,
+      "filled": 2812,
+      "blank": 889,
       "verbatim_nonblank": 1,
       "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "96827ebd6884239c730da7be10cccd8ef78f238e"
+      "output_blob": "45a3235927023cafea7dae1bbbcb54447dbb570e"
     },
     {
       "file": "v0.1.275/02_UI.json",
@@ -70,7 +70,7 @@
       "blank": 25,
       "verbatim_nonblank": 0,
       "source_blob": "1907f41512c57f4ae702c2b4e4433cc902b05986",
-      "output_blob": "e173c74db940334b9008ec97e840ca822fd62678"
+      "output_blob": "aa65709b9223e4b7cdf26f969fc7bc7589f0706d"
     },
     {
       "file": "v0.1.275/03_Missions.json",
@@ -84,11 +84,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8562,
-      "blank": 2054,
+      "filled": 8566,
+      "blank": 2050,
       "verbatim_nonblank": 4,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "b7302fe227996776b548aeecd01640a46c90d33f"
+      "output_blob": "2a1e38f0d582ef6306e5a1e15ae3835fb56e32b8"
     },
     {
       "file": "v0.1.275/04_Extra.json",
@@ -102,11 +102,11 @@
     {
       "file": "Translated/05_Review.json",
       "total": 5819,
-      "filled": 3673,
-      "blank": 2146,
+      "filled": 3720,
+      "blank": 2099,
       "verbatim_nonblank": 5,
       "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "b8612b4edd249207e74fd7aa12dd6062664b2507"
+      "output_blob": "eac2c71d654238bb2435a54d3e35fefdc0390c88"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -133,7 +133,7 @@
       "blank": 0,
       "verbatim_nonblank": 0,
       "source_blob": "317dfa7f5b5d7276677443d6f87532f9cbe939b7",
-      "output_blob": "97a0c51400fecd462d3728f116e44eaf773ee4c1"
+      "output_blob": "97cbc2b46287bbf5fe8bddb21f5c12c8fd9ff68e"
     },
     {
       "file": "Translated/07_Custom.json",
@@ -155,15 +155,15 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "167–171",
-    "new": 26,
-    "modified": 78,
-    "distinct_modified_keys": 78,
-    "source_form_decisions_added": 8,
-    "verified_translation_commit": "3c5847e795cb393660611a41c144a08bedacc1d6",
-    "run_ended_vn": "2026-12-27T08:34:00+07:00",
-    "review_scope": "Font Caveat/Permanent Marker: 148 trường hợp Pillow/FreeType trước 114 rủi ro, sau 0; hai bản ứng viên đã gửi riêng. Godot 4.8 độc lập: 40 mẫu tra/dịch-format + 5 thử tổng hợp đạt; 148 trường hợp metrics, độ rộng không đổi. Rà độ rộng 2.688 nhãn Inter tham chiếu, 295→278 cờ; đồng bộ sảnh, bản phát lại, cấu hình, thuật ngữ tiếp đạn và log tải. 149 mục runtime, 0 đã test trong game.",
-    "notes": "Không coi số khóa điền là số câu/tỷ lệ runtime; không xác minh được GPT-6.2 Astra Max, chưa có full extraction .277 hoặc máy game."
+    "batches": "173–179",
+    "new": 53,
+    "modified": 100,
+    "distinct_modified_keys": 100,
+    "source_form_decisions_added": 32,
+    "verified_translation_commit": "391dba42294853782304e518e055110527d6db91",
+    "run_ended_vn": "2026-12-27T09:05:00+07:00",
+    "review_scope": "Sửa 48 mảnh 25 đoạn UI ghép exact, đồng bộ 51 lượt catalog; 8 context mới + WATCH, BỎ CUỘC, LOADS/OUT, lỗi lưu, 12 câu nhiệm vụ. 53 mục nguồn-only theo exact refs, 32 quyết định dạng nguồn. Godot độc lập 13 template/26 mẫu số nhiều, 14 hậu tố thừa khi truyền suffix English. Đã xin file bộ nạp thực tế; QA nguồn vẫn tiếp tục. 161 điểm runtime chưa thử, 155 ứng viên exact; 2.688 nhãn Inter đo lại giữ 278 cờ, 11 nhãn cập nhật.",
+    "notes": "Không coi số khóa điền là số câu/tỷ lệ runtime; không xác minh được GPT-6.2 Astra Max ở root, chưa có full extraction .277 hoặc máy game. Không đổi bộ nạp."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -173,19 +173,34 @@
     "pending": 27,
     "additional_screenshot_candidates": 2,
     "not_runtime_coverage": true,
-    "context_overrides": 52,
+    "context_overrides": 60,
     "primary_exact_overlap": 10079,
     "primary_catalog_conflicts": 0,
-    "combined_unique_nonblank_dictionary_candidates": 26488
+    "combined_unique_nonblank_dictionary_candidates": 26541
   },
   "remaining": {
-    "blank_keys": 5488,
-    "with_source_form_evidence": 2986,
-    "not_decided": 2502,
+    "blank_keys": 5435,
+    "with_source_form_evidence": 3018,
+    "not_decided": 2417,
     "explicit_test_markers_in_pending": 351,
     "field_format_candidates": 59,
     "field_context_candidates": 49,
-    "note": "2986 dạng nguồn có căn cứ theo key/ordinal, không coi đã dịch hay chứng minh không hiển thị; 2502 chưa quyết định."
+    "note": "3018 dạng nguồn có căn cứ theo key/ordinal, không coi đã dịch hay chứng minh không hiển thị; 2417 chưa quyết định. Queue riêng gồm 17 exact POT, 73 biến thể chuẩn hóa, 393 ứng viên từ trong câu, 1.934 chưa thêm context.",
+    "source_only_queue_signals": {
+      "POT_EXACT_UNRESOLVED": 17,
+      "NO_NEW_CONTEXT": 1934,
+      "LEXICAL_CONTEXT_CANDIDATE": 393,
+      "NORMALIZED_VARIANT_REVIEW": 73
+    },
+    "groups_not_decided": {
+      "natural_or_other_review": 293,
+      "single_word_review": 940,
+      "format_or_units_only": 7,
+      "format_text_review": 327,
+      "single_identifier_candidate": 198,
+      "tagged_human_review": 301,
+      "explicit_test_marker_review": 351
+    }
   },
   "qa": {
     "files": 14,
@@ -224,7 +239,24 @@
       "text_samples_pass": 40,
       "synthetic_probes_pass": 5,
       "font_metric_cases": 148,
-      "not_game_runtime": true
+      "not_game_runtime": true,
+      "plural_report": "context/V0275_PLURAL_ENGINE_QA.json",
+      "plural_templates": 13,
+      "plural_cases": 26,
+      "plural_probe_failures": 0,
+      "raw_suffix_visible": 14
+    },
+    "joined_exact_readback": {
+      "total": 115,
+      "filled_exact": 113,
+      "pending": 2,
+      "misaligned": 0
+    },
+    "context_override_readback": {
+      "rows": 60,
+      "overrides": 101,
+      "matched_pot_errors": 0,
+      "source_anchors_fixed": 2
     }
   },
   "references": {
@@ -249,7 +281,12 @@
     "font_qa": "context/V0275_FONT_QA.json",
     "width_reference": "context/V0275_UI_WIDTH_REFERENCE.json",
     "godot_text_qa": "context/V0275_GODOT_TEXT_QA.json",
-    "polish_171": "context/V0275_POLISH_171.json"
+    "polish_171": "context/V0275_POLISH_171.json",
+    "undecided_queue": "context/V0275_UNDECIDED_QUEUE.json",
+    "joined_seam_qa": "context/V0275_JOINED_SEAM_QA_173.json",
+    "plural_engine_qa": "context/V0275_PLURAL_ENGINE_QA.json",
+    "context_divergence_qa": "context/V0275_CONTEXT_DIVERGENCE_QA_175.json",
+    "mission_polish_qa": "context/V0275_MISSION_POLISH_179.json"
   },
   "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Thông báo .277 khớp PatchNotes delta, không chứng minh toàn bộ extraction .277. Nguồn pin giữ nguyên.",
   "dynamic_display_examples": {
@@ -262,9 +299,9 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 149,
+    "pending": 161,
     "passed": 0,
-    "exact_candidate_matches": 143,
+    "exact_candidate_matches": 155,
     "context_or_screenshot_font_targets": 6
   }
 }
