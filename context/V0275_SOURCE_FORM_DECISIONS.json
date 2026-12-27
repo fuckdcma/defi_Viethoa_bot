@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "base": "dff870aaf254773405b0d88bd46ae239766cca4b",
+  "base": "270b3414c11a55fb59e1833945cfac554dee68d8",
   "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
@@ -21,15 +21,15 @@
     "keep_source_form_designation": 59,
     "keep_source_form_numbered_component": 51,
     "keep_source_form_proper_name": 21,
-    "keep_source_form_engine_class": 15,
+    "keep_source_form_engine_class": 17,
     "standalone_runtime_variable": 10,
-    "keep_source_form_exact_code": 35,
+    "keep_source_form_exact_code": 38,
     "verified_place_name": 3,
     "keep_source_form_compact_format": 35,
     "keep_source_form_structured_record": 171,
-    "keep_source_form_log_or_template": 112,
+    "keep_source_form_log_or_template": 113,
     "keep_source_form_alphabet": 5,
-    "file_or_resource_reference": 62,
+    "file_or_resource_reference": 64,
     "keep_source_form_model_node": 4,
     "keep_source_form_numbered_id": 122,
     "keep_source_form_env_identifier": 5,
@@ -38,15 +38,15 @@
     "keep_source_form_format_unit": 7,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
-    "keep_source_form_field_name": 9,
+    "keep_source_form_field_name": 11,
     "keep_source_form_compound_label": 92,
     "designation": 1,
     "accepted_loanword": 1,
     "keep_source_form_stylized_name": 2,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 2908,
-  "remaining_pending": 2669,
+  "total": 2918,
+  "remaining_pending": 2634,
   "row_fields": [
     "path",
     "ordinal",
@@ -17501,6 +17501,66 @@
       4875,
       "proper_name_or_credit_title",
       "PabloCZ khớp tên người báo lỗi pablocz (khác hoa/thường) trong nguồn 06_PatchNotes:21; giữ nguyên tên, không khẳng định không hiển thị."
+    ],
+    [
+      "Translated/02_UI.json",
+      103,
+      "keep_source_form_exact_code",
+      "Câu chứa nguyên lệnh python3 tools/import_ue_sheet.py %s có đường dẫn và đối số, giữ dòng lệnh kỹ thuật."
+    ],
+    [
+      "Translated/04_Extra.json",
+      34,
+      "keep_source_form_exact_code",
+      "Cú pháp gán wallcut_pos = %s; với định dạng newline/tab giống source code, giữ nguyên."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3654,
+      "keep_source_form_exact_code",
+      "Khai báo const %s %s = %s; có grammar mã và placeholder, giữ dạng nguồn."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3860,
+      "file_or_resource_reference",
+      "Mẫu tên file báo cáo .zip có specifier timestamp, giữ nguyên mẫu tệp."
+    ],
+    [
+      "Translated/04_Extra.json",
+      3861,
+      "file_or_resource_reference",
+      "Mẫu tên file báo cáo .zip có specifier ngày/giờ và phút, giữ nguyên mẫu tệp."
+    ],
+    [
+      "Translated/05_Review.json",
+      4018,
+      "keep_source_form_field_name",
+      "desertriver xuất hiện nguyên tiền tố [desertriver] trong Review:564–568 và mode:desertriver ở Review:4721; label chế độ có thể khác, giữ token."
+    ],
+    [
+      "Translated/05_Review.json",
+      5275,
+      "keep_source_form_field_name",
+      "shroudpass xuất hiện nguyên tiền tố [shroudpass] trong Review:3164–3165, giữ token."
+    ],
+    [
+      "Translated/05_Review.json",
+      995,
+      "keep_source_form_log_or_template",
+      "[language] en là tiền tố log cộng mã locale en, giữ dạng nguồn."
+    ],
+    [
+      "Translated/05_Review.json",
+      5161,
+      "keep_source_form_engine_class",
+      "RtsPanel được nêu là tên panel DevTools trong tài liệu DefiladeSE của tác giả (https://www.nexusmods.com/defilade/mods/3?tab=description), giữ identifier; chưa biết có nhãn hiển thị khác."
+    ],
+    [
+      "Translated/05_Review.json",
+      4134,
+      "keep_source_form_engine_class",
+      "ExplosionPanel được nêu là tên panel DevTools trong tài liệu DefiladeSE của tác giả (https://www.nexusmods.com/defilade/mods/3?tab=description), giữ identifier; chưa biết có nhãn hiển thị khác."
     ]
   ]
 }
