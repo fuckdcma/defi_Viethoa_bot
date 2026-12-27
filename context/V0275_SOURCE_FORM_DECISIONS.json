@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "base": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
-  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị. Lô 205: 12 cặp dạng định danh giao diện có bằng chứng exact cặp trong nguồn (không phải bằng chứng không hiển thị), rút 1 quyết định exe cũ vì lô 203 đã điền bản Việt cho nhãn đọc được; kiểm partition ở audit. Lô 214: thêm Ber theo tên bản đồ Beranka trong hướng dẫn, không phải xác nhận ngữ cảnh riêng của khóa. Lô 219: 4 quyết định nguồn theo từng key từ placeholder DIR, thuật ngữ đồ họa shader/atlas, acronym FPV; không chứng minh không hiển thị. Lô 236: 2 dạng designation theo dòng nguồn chính xác; không chứng minh không hiển thị.",
+  "base": "4c7eadb787b2978462942453c974d7ce68ca7311",
+  "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị. Bổ sung 10 quyết định cho tag log thuần printf, cờ dòng lệnh và hậu tố đơn vị; không tự đánh dấu không hiển thị. Lô 177 thêm 22 mục theo dạng mã/regex/record, lớp Godot chính thức, nhãn chỉ số và định danh literal. Không coi là không hiển thị. Lô 186 thêm 6 quyết định: 4 tên thương hiệu tài nguyên có nguồn công khai và 2 record GPU/API chỉ chứa mã định dạng; không khẳng định các tên là credit đã hiện trong game hay record không hiển thị. Lô 193 thêm 12 quyết định theo exact nguồn: hai gốc tên bản đồ có bằng chứng hiển thị từ hướng dẫn cộng đồng, ba designation mẫu định dạng, ba mẫu compact F%d, hai record literal và hai loanword CLIP. Không coi đây là các mục không hiển thị. Lô 205: 12 cặp dạng định danh giao diện có bằng chứng exact cặp trong nguồn (không phải bằng chứng không hiển thị), rút 1 quyết định exe cũ vì lô 203 đã điền bản Việt cho nhãn đọc được; kiểm partition ở audit. Lô 214: thêm Ber theo tên bản đồ Beranka trong hướng dẫn, không phải xác nhận ngữ cảnh riêng của khóa. Lô 219: 4 quyết định nguồn theo từng key từ placeholder DIR, thuật ngữ đồ họa shader/atlas, acronym FPV; không chứng minh không hiển thị. Lô 236: 2 dạng designation theo dòng nguồn chính xác; không chứng minh không hiển thị. Lô 262: thêm 18 quyết định nguồn exact theo regex, log marker thuần printf/compact field và structured key=value. Không coi nhóm log là chứng minh không hiển thị; không điền giá trị tự đồng nhất.",
   "counts": {
     "keep_source_form_pot": 342,
     "literal_named_template": 4,
@@ -9,7 +9,7 @@
     "shader_source": 141,
     "source_reference_or_code": 222,
     "keep_source_form_flag_or_code": 20,
-    "regex_pattern": 72,
+    "regex_pattern": 73,
     "keep_source_form_structured_literal": 6,
     "keep_source_form_literal_code": 31,
     "literal_identifier_format": 254,
@@ -27,7 +27,7 @@
     "verified_place_name": 3,
     "keep_source_form_compact_format": 42,
     "keep_source_form_structured_record": 179,
-    "keep_source_form_log_or_template": 121,
+    "keep_source_form_log_or_template": 137,
     "keep_source_form_alphabet": 5,
     "file_or_resource_reference": 64,
     "keep_source_form_model_node": 4,
@@ -38,7 +38,7 @@
     "keep_source_form_format_unit": 10,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
-    "keep_source_form_field_name": 20,
+    "keep_source_form_field_name": 21,
     "keep_source_form_compound_label": 109,
     "designation": 1,
     "accepted_loanword": 5,
@@ -46,8 +46,8 @@
     "keep_source_form_roman_numeral": 9,
     "keep_source_form_paired_identifier": 12
   },
-  "total": 3054,
-  "remaining_pending": 2182,
+  "total": 3072,
+  "remaining_pending": 2164,
   "row_fields": [
     "path",
     "ordinal",
@@ -18378,6 +18378,114 @@
       5253,
       "keep_source_form_designation",
       "Exact user source PatchNotes:489 line 19 retains SHAHED designation; preserve lowercase form. No display assertion."
+    ],
+    [
+      "Translated/05_Review.json",
+      414,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      448,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      586,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      868,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      976,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      986,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1059,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1070,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1102,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1194,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1344,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1345,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1346,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      1705,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      2814,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      3122,
+      "keep_source_form_log_or_template",
+      "Exact test/log marker followed by printf values, punctuation or compact t/f/hp field labels only; preserve machine-format template. Does not imply non-display."
+    ],
+    [
+      "Translated/05_Review.json",
+      110,
+      "regex_pattern",
+      "Exact regex character class and repetition group; no human lexeme. Preserve syntax, not a non-display claim."
+    ],
+    [
+      "Translated/04_Extra.json",
+      563,
+      "keep_source_form_field_name",
+      "Exact compact t%d[...] record contains machine key=value placeholders teams, stealth, hidden, scope, fired, slipped; preserve field names and punctuation unchanged. No non-display claim."
     ]
   ]
 }
