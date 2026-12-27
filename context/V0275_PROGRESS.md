@@ -382,3 +382,5 @@ Lô 189 (27/12): kiểm lại đầy đủ 14 JSON đầu ra, 14 tệp nguồn p
 Lô 190: bổ sung công cụ kiểm bản dịch chỉ đọc `tools/qa_localization.py` và 14 ca test trung tính, hướng dẫn `tools/QA_README.md`. 43/43 blob GitHub khớp chính xác snapshot; chạy Python độc lập ~0,6 giây trên 14 nguồn, 14 đầu ra và 5 catalog, 0 lỗi, 116 cờ số chính +95 catalog có từ trước. Xác minh cả queue, context, mẫu ghép, variant, dynamic/plural và trạng thái runtime; không kiểm game hay mod loader. Kết quả context/V0275_INDEPENDENT_QA_190.json. Số khóa chính không đổi.
 
 Lô 191: hiệu đính 8 nhãn Map Generator, căn cứ nguồn và ảnh/ghi chú công khai ngày 21/12; bổ sung context FACING và ACROSS, không suy runtime .277. Chi tiết context/batches/V0275_191.json.
+
+Lô 192: điền 14 nhãn/cụm nguồn-only có đối chiếu, sửa LEAVE THE GAME tại màn hình kết quả = THOÁT TRẬN. Bản dịch đúng nghĩa từ nguồn ngắn, chưa xác minh callsite runtime. Chi tiết context/batches/V0275_192.json.

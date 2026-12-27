@@ -1,0 +1,136 @@
+{
+  "batch": 192,
+  "base": "552d9b9eb54064692fddbae67d8a998beea1107f",
+  "mode": "translation_review",
+  "new": 14,
+  "revised": 1,
+  "notes": "14 mục nguồn-only có bằng chứng biến thể/đối chiếu cụm và ngữ pháp (không khẳng định callsite). 1 nhãn kết thúc trận đúng ngữ cảnh. Giữ các token và dạng trường, không đưa mảnh chưa đủ thông tin vào bản dịch.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2383,
+      "key": "Pen",
+      "before": "",
+      "after": "Khu giam giữ",
+      "reason": "Biến thể Pen/PEN (04_Extra:7208); các mô tả tù binh và pen trong 01_Game:870,1098,5860 đều chỉ khu giam giữ, không phải bút."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8398,
+      "key": "Structure",
+      "before": "",
+      "after": "Công trình",
+      "reason": "Biến thể Structure/structure (05_Review:5433), cụm có nghĩa công trình trong dữ liệu nguồn."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3149,
+      "key": "Brain",
+      "before": "",
+      "after": "AI",
+      "reason": "Brain trong 04_Extra:1673,8659, UI:1772, Review:1278 chỉ hệ thống AI của game; không phải giải phẫu."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3748,
+      "key": "brain",
+      "before": "",
+      "after": "AI",
+      "reason": "Biến thể brain của Brain trên; đối chiếu cùng refs, acronym giữ AI."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3011,
+      "key": "BENCH",
+      "before": "",
+      "after": "ĐO HIỆU NĂNG",
+      "reason": "Đối chiếu bench result (04_Extra:3013) và BENCHMARK (05_Review:273–274) là nhãn phép đo game."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5828,
+      "key": "Mats",
+      "before": "",
+      "after": "Vật liệu",
+      "reason": "02_UI:1536 (foliage tint × mats) là số vật liệu; không sửa tên biến _mats."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7930,
+      "key": "SCRIPT",
+      "before": "",
+      "after": "TẬP LỆNH",
+      "reason": "Đối chiếu SCRIPT ERROR (04_Extra:7931) và lỗi script trong dữ liệu; chỉ nhãn, không sửa mã."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5203,
+      "key": "script",
+      "before": "",
+      "after": "tập lệnh",
+      "reason": "Biến thể chữ thường SCRIPT; cùng nghĩa nhãn kỹ thuật."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7156,
+      "key": "PAD",
+      "before": "",
+      "after": "BÃI ĐÁP",
+      "reason": "Đối chiếu LAND AT THE PAD (04_Extra:5555) và TO THE PAD TO RE-ARM (01_Game:5694); tên địa điểm trong game."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7157,
+      "key": "Pad",
+      "before": "",
+      "after": "Bãi đáp",
+      "reason": "Biến thể title-case PAD theo cùng refs; tên địa điểm trong game."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8572,
+      "key": "the %s",
+      "before": "",
+      "after": "%s",
+      "reason": "Mạo từ xác định the không có từ tương đương bắt buộc trong tiếng Việt; giữ đầy đủ %s, đối chiếu cách bỏ mạo từ trong 01_Game:5031,5032,365. Không phải giá trị giả."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2150,
+      "key": "a %s",
+      "before": "",
+      "after": "một %s",
+      "reason": "Mạo từ a đứng trước placeholder danh từ số ít; giữ đúng %s, không suy loại đối tượng."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1706,
+      "key": ", ground ",
+      "before": "",
+      "after": ", địa hình ",
+      "reason": "Cùng cụm ', ground %.2f' trong delta Extra:262 và delta Review:189, giữ dấu phẩy và khoảng trắng."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10613,
+      "key": "| rolls ",
+      "before": "",
+      "after": "| lăn ",
+      "reason": "Đối chiếu exact '// | rolls %s' tại 04_Extra:4592: '| lăn %s', giữ dấu phân cách và khoảng trắng."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2973,
+      "key": "LEAVE THE GAME",
+      "before": "RỜI TRÒ CHƠI",
+      "after": "THOÁT TRẬN",
+      "reason": "POT scripts/ui/match_end.gd:290, delta 01_Game:1 nói thoát trận rồi phòng chờ mở lại; khác thoát hẳn game."
+    }
+  ]
+}
