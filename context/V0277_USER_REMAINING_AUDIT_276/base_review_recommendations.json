@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 607,
+  "proposed_count": 615,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -12725,6 +12725,140 @@
         ]
       },
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PUT AWAY",
+      "base_vi": "Cất đi",
+      "proposed_vi": "Đóng ghi chú",
+      "reason": "Campaign note action, closing without implying send/save.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "206",
+          "type": "String",
+          "line": 284919
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "OPS",
+      "base_vi": "Chiến dịch",
+      "proposed_vi": "Đợt tác chiến",
+      "reason": "Campaign staff count heading next to ATTACKS and MEN LOST; Chinese 行动, not entire chiến dịch.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "135",
+          "type": "String",
+          "line": 287124
+        }
+      ],
+      "chinese_reference": "行动",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE FALLEN",
+      "base_vi": "Lính đã hy sinh",
+      "proposed_vi": "Quân nhân hy sinh",
+      "reason": "Diary and dossier list names/ranks, not just enlisted soldiers.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 281601
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "465",
+          "type": "String",
+          "line": 302452
+        }
+      ],
+      "chinese_reference": "阵亡将士",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "What happened? What felt wrong, or right? Write as much as you like.",
+      "base_vi": "Đã xảy ra chuyện gì? Bạn thấy điểm nào ổn, điểm nào chưa ổn? Hãy viết bao nhiêu tùy thích.",
+      "proposed_vi": "Đã xảy ra chuyện gì? Bạn thấy điểm nào chưa ổn, điểm nào ổn? Cứ viết thoải mái.",
+      "reason": "Natural feedback prompt including both negative and positive observations, no limit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 284931
+        }
+      ],
+      "chinese_reference": "发生了什么？哪里感觉不对，哪里感觉对？想写多少都行。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "asked once, so RBGames knows whose notes these are",
+      "base_vi": "Chỉ hỏi một lần để RBGames biết ai đã gửi góp ý",
+      "proposed_vi": "chỉ hỏi một lần để RBGames biết ai đã viết ghi chú",
+      "reason": "Feedback name field, distinguish author from sender; no assumption of sending.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 284983
+        }
+      ],
+      "chinese_reference": "只问一次，好让 RBGames 知道这些笔记是谁写的",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "what happens in it?",
+      "base_vi": "Đoạn phim này có gì?",
+      "proposed_vi": "Video có nội dung gì?",
+      "reason": "Exact recording title field prompt, concise.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 289930
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WALKING|",
+      "base_vi": "Đang đi bộ",
+      "proposed_vi": "WALKING|",
+      "reason": "Exact internal-looking prefix in campaign_prisoners_panel #104 adjacent #105 %s|%d; Chinese has no key, separate WALKING display key exists. Preserve literal source marker and pipe in base review only, no runtime proof.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 286161
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEY HOLD",
+      "base_vi": "Địch đang giữ",
+      "proposed_vi": "ĐỊCH ĐANG GIAM",
+      "reason": "Exact prisoner panel; Chinese 敌方关押 and paired WE HOLD → TA ĐANG GIAM.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 286641
+        }
+      ],
+      "chinese_reference": "敌方关押",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -14414,8 +14548,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 513,
-    "new": 4,
+    "seq": 515,
+    "new": 8,
     "V02_frozen": true
   }
 }
