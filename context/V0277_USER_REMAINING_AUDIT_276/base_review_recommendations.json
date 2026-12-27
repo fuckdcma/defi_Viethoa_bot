@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 26,
+  "proposed_count": 34,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -535,6 +535,188 @@
       ],
       "official_zh": "中",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ATGM TEAM",
+      "base_vi": "Tổ tên lửa chống tăng",
+      "proposed_vi": "TỔ TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN",
+      "reason": "ATGM denotes guided anti-tank missile, distinct from generic AT team, consistent project glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/hunt_shop.gdc",
+          "constant": 12,
+          "line": 264716
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 89,
+          "line": 294586
+        },
+        {
+          "script": "res://scripts/ui/unit_figures.gdc",
+          "constant": 33,
+          "line": 351439
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 366,
+          "line": 355205
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MECH SQUAD",
+      "base_vi": "Tiểu đội cơ giới",
+      "proposed_vi": "TIỂU ĐỘI BỘ BINH CƠ GIỚI",
+      "reason": "Unit-card label: mechanized infantry squad, align project glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 93,
+          "line": 294758
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RIFLE SQUAD",
+      "base_vi": "Tiểu đội súng trường",
+      "proposed_vi": "TIỂU ĐỘI BỘ BINH",
+      "reason": "Unit-card/wiki squad role distinct from rifle section (PHÂN ĐỘI BỘ BINH).",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 99,
+          "line": 294990
+        },
+        {
+          "script": "res://scripts/ui/unit_figures.gdc",
+          "constant": 25,
+          "line": 351403
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 435,
+          "line": 355429
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPORT SQUAD",
+      "base_vi": "Tiểu đội yểm trợ",
+      "proposed_vi": "TIỂU ĐỘI CHI VIỆN",
+      "reason": "Consistent project glossary; base yểm trợ is understandable, this is terminology consistency rather than factual error.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 108,
+          "line": 291234
+        },
+        {
+          "script": "res://scripts/ui/unit_figures.gdc",
+          "constant": 34,
+          "line": 351443
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 444,
+          "line": 355453
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "UNIT CAP REACHED",
+      "base_vi": "Đạt giới hạn đơn vị",
+      "proposed_vi": "ĐÃ ĐẠT GIỚI HẠN LỰC LƯỢNG",
+      "reason": "Same weighted unit/army cap as UNIT CAP %d/%d exact men_cap/command context, not unweighted unit count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/digger_book.gdc",
+          "constant": 9,
+          "line": 174893
+        },
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": 335,
+          "line": 238419
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 607,
+          "line": 293498
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CLEAR BUILDING",
+      "base_vi": "Lục soát nhà",
+      "proposed_vi": "QUÉT ĐỊCH TRONG NHÀ",
+      "reason": "Game command to eliminate enemies in a building, not merely search; command_rows and guide references.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command_rows.gdc",
+          "constant": 39,
+          "line": 295126
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": 291,
+          "line": 347993
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "REBELS",
+      "base_vi": "Quân nổi dậy",
+      "proposed_vi": "PHE NỔI DẬY",
+      "reason": "Faction label, consistent project glossary; do not global-replace EAST/WEST because they also occur as direction/mission tokens.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 2,
+          "line": 37268
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": 20,
+          "line": 268602
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": 32,
+          "line": 277761
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 231,
+          "line": 354717
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FPV DRONES",
+      "base_vi": "Drone FPV",
+      "proposed_vi": "UAV FPV",
+      "reason": "Airborne FPV label, align project glossary; preserve generic DRONE distinction where ground vehicles may be meant.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": 123,
+          "line": 346443
+        },
+        {
+          "script": "res://scripts/ui/unit_stats.gdc",
+          "constant": 121,
+          "line": 352101
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -790,7 +972,8 @@
         "input": "2 MATCHES SINCE THE GAME OPENED",
         "expected_vi": "2 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI",
         "test_status": "PENDING_RUNTIME"
-      }
+      },
+      "native_suffix_evidence": "Actual extracted language.gdc String#67 contains suffix alternatives S/ES/IES/Y; language interface includes _suffix(piece,pat) and _fill. This may resolve suffixes. Fixture pending runtime, not a known translation bug."
     },
     {
       "key": "A MINUTE, %d LORR%s",
@@ -808,7 +991,18 @@
         "input": "A MINUTE, 2 LORRIES",
         "expected_vi": "mỗi phút, 2 xe tiếp tế",
         "test_status": "PENDING_RUNTIME"
-      }
+      },
+      "native_suffix_evidence": "Actual extracted language.gdc String#67 contains suffix alternatives S/ES/IES/Y; language interface includes _suffix(piece,pat) and _fill. This may resolve suffixes. Fixture pending runtime, not a known translation bug."
+    },
+    {
+      "key": "WEST / EAST",
+      "reason": "Exact WEST/EAST constants occur in faction/lobby and directional mission/fob/compass contexts. Use context-specific labels; no global faction-name rewrite of base.",
+      "status": "PENDING_RUNTIME_CONTEXT"
+    },
+    {
+      "key": "EARLY ACCESS · v0.1.277 build label",
+      "reason": "Observed actual user menu has full dynamic build timestamp, dictionary currently has EARLY ACCESS · %s · © 2026 RBGames template. Native source recognizes suffix/placeholder patterns, actual inserted date/build text not runtime tested.",
+      "status": "PENDING_RUNTIME"
     }
   ]
 }
