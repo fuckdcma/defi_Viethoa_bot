@@ -15,10 +15,10 @@
     "BLOCKED_LOADER_PERCENT": 23,
     "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1765,
     "KEEP_STRUCTURED_TEMPLATE_REVIEW": 555,
-    "PENDING_CONTEXT_REVIEW": 856,
+    "PENDING_CONTEXT_REVIEW": 841,
     "KEEP_NAME_DESIGNATION": 935,
     "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
-    "KEEP_TEST_DIAGNOSTIC": 502
+    "KEEP_TEST_DIAGNOSTIC": 517
   },
   "newly_resolved": {
     "KEEP_FORMAT_UNIT_HOTKEY": 1,
@@ -40,12 +40,12 @@
     {
       "file": "remaining_04_Extra_part01.json",
       "count": 1533,
-      "sha256": "7f1f750200643f6b747bbf311f7450d9d99a28d47556c07c95e13a3dcc55f7f2"
+      "sha256": "151ceb37ea52c8e5a0b89f858e174a1b84ab95747d328f1d702d18d4eafdabdb"
     },
     {
       "file": "remaining_04_Extra_part02.json",
       "count": 584,
-      "sha256": "b70c2cf64856b7b12694ebcd2bb51e01c69d58261c901be9dab3d592afc18504"
+      "sha256": "d1799c8c9abcd4d31162eb101e8e167e58c634243df7252466586f19968752b8"
     },
     {
       "file": "remaining_05_Review_part01.json",
@@ -218,7 +218,7 @@
   "pending_subgroups": {
     "MULTI_CONTEXT_FRAGMENT": 179,
     "other": 1,
-    "OTHER_SOURCE_CONTEXT": 426,
+    "OTHER_SOURCE_CONTEXT": 411,
     "TEST_OR_LAB_CONTEXT": 3,
     "TIMED_TUTORIAL_WORD_CONTEXT": 22,
     "TAGGED_LOG_CONTEXT": 220,
@@ -641,5 +641,24 @@
     "canonical_counts_unchanged": true,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "network_test_source_QA_320": {
+    "report": "network_test_source_QA_320.json",
+    "reviewed_explicit_network_test_records": 15,
+    "one_without_marker_kept_pending": 1,
+    "canonical_counts_unchanged": true,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_321": {
+    "file": "static_QA_321.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true,
+    "remote_main_exact_files": 14,
+    "remote_main_readback": "bc9bf783855cac0a313ff1b1f1be1a78747d748b"
   }
 }
