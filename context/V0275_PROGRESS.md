@@ -372,3 +372,5 @@ Lô 181 (27/12, 09:17 VN): thêm 10 giá trị có đối chiếu nguồn, hiệ
 Lô 182: sửa 19 mục quân hàm, quân y/tải thương và tên cài đặt đồ họa, đồng nhất cụm đầy đủ với mảnh ghép. Chi tiết context/batches/V0275_182.json; QA tĩnh từng mục, chưa thử game.
 
 Lô 185: rút gọn ĐÃ THĂNG HÀM và QUẦNG SÁNG theo phép đo chữ Inter 18 px; chưa xác minh kích thước nút trong game. Chi tiết context/batches/V0275_185.json.
+
+Lô 186: sửa 7 khóa ROAD CUT/LINE CUT và đoạn Cẩm nang exact; xác minh context LOST, bổ sung RECORD và ứng viên MEN. Chi tiết context/batches/V0275_186.json.

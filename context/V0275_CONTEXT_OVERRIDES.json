@@ -692,13 +692,13 @@
           "status": "draft_contextual"
         },
         {
-          "context": "candidate:ui:scripts/ui/general_league_board.gd:29",
+          "context": "ui",
           "vi": "THUA",
-          "matched_pot_context": false,
+          "matched_pot_context": true,
           "status": "draft_contextual"
         }
       ],
-      "notes": "Separate by display context; keep physical key name/action conventional where applicable."
+      "notes": "general_league_board.gd:29 cột cùng WON, LEVEL, PLAYED = trận thua; POT context ui chỉ có ref này, nên đề xuất THUA theo đúng context ui. language.gd:215 đếm tổn thất dùng ĐÃ MẤT. Chưa xác nhận loader."
     },
     {
       "english": "HOLD",
@@ -2316,6 +2316,84 @@
         }
       ],
       "notes": "v0.1.275/01_Game:128 and 191 confirm lighting style STORM (BÃO); 01_Game:1021 BARRAGE AND STORM uses XUNG PHONG. Original STORM exact POT only legacy Assets/lang/zh_CN.json, no actual separate command callsite. Keep flat BÃO; only candidate if runtime shows standalone military action."
+    },
+    {
+      "english": "RECORD",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4148,
+          "vi": "GHI HÌNH"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:168"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/replay_warn_card.gd:88"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "script",
+          "vi": "GHI HÌNH",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "ui",
+          "vi": "LƯU BẢN PHÁT LẠI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "hotkey_book.gd:168 cùng RECORD A CLIP và clip goes to Defilade Clips = ghi video; replay_warn_card.gd:88–89 cùng REPLAYS và 02_UI:2518 = lưu dữ liệu replay, không phải quay video."
+    },
+    {
+      "english": "MEN",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3179,
+          "vi": "QUÂN SỐ"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ai/interrogation.gd:813 scripts/ai/interrogation.gd:879 scripts/ai/interrogation.gd:965 scripts/ai/interrogation.gd:972 scripts/ai/interrogation.gd:991 scripts/ai/interrogation.gd:997 scripts/modes/sandbox.gd:2557 scripts/ui/campaign_base_panel.gd:1008 scripts/ui/campaign_base_panel.gd:1129 scripts/ui/campaign_delivery.gd:292 scripts/ui/campaign_delivery.gd:416 scripts/ui/campaign_supply_card.gd:666 scripts/ui/campaign_top_bar.gd:161 scripts/ui/command_wheel.gd:305 scripts/ui/console_look.gd:294 scripts/ui/console_look.gd:469 scripts/ui/console_look.gd:700 scripts/ui/dossier.gd:1540 scripts/ui/dossier.gd:1560 scripts/ui/front_reserve_chip.gd:448 scripts/ui/front_reserve_chip.gd:494 scripts/ui/hunt_army_view.gd:273 scripts/ui/hunt_hud.gd:283 scripts/ui/royale_hud.gd:980 scripts/ui/rts_sidebar.gd:442 scripts/ui/sandbox_mind.gd:1368 scripts/ui/sandbox_mind.gd:1470 scripts/ui/sandbox_tray.gd:348 scripts/ui/stance_menu.gd:559 scripts/ui/survival_page.gd:250 scripts/ui/ui_guide_sandbox.gd:151 scripts/ui/ui_guide_sandbox.gd:229 scripts/ui/ui_guide_sandbox.gd:99 scripts/ui/ui_guide_words.gd:44 scripts/ui/ui_guide_words.gd:95"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/auto_battler_page.gd:658 scripts/ui/outpost_panel.gd:325 scripts/ui/skirmish_lab_page.gd:34 scripts/ui/wiki/wiki_words.gd:64"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/ui/auto_battler_page.gd:658",
+          "vi": "BINH SĨ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:scripts/ui/outpost_panel.gd:325",
+          "vi": "BINH SĨ",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "ui: auto_battler_page/outpost_panel có MAN/MEN cùng line, tức đơn vị đếm người; wiki_words.gd:64 và skirmish_lab_page.gd:34 có quỹ quân số. Không có context POT riêng cho file, không dùng override ui chung; flat QUÂN SỐ giữ nguyên."
     }
   ],
   "rendered_example_candidates": [
@@ -2352,5 +2430,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "a51dc76391c8760db283776c8551aab42fac7ef7"
+  "checked_main": "94da638356f6da65a8aa277d478e4ea8d0ca82e2"
 }
