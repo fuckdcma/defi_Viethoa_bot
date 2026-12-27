@@ -1,0 +1,91 @@
+{
+  "build": "27690032",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 492,
+      "english": "BREAK",
+      "old_vi": "NGHỈ GIỮA ĐỢT",
+      "new_vi": "TẠM NGHỈ",
+      "reason": "Exact Defend mode inter-wave status; shorter, still distinguishes break from combat and retains meaning.",
+      "relative_expansion_previous": 2.16
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1090,
+      "english": "IN!",
+      "old_vi": "VÀO ĐƯỢC RỒI!",
+      "new_vi": "VÀO RỒI!",
+      "reason": "Exact trench-entry status call, not imperative; more natural and compact spoken notification.",
+      "relative_expansion_previous": 2.07
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2283,
+      "english": "WE'RE OFF!",
+      "old_vi": "TA XUẤT PHÁT!",
+      "new_vi": "XUẤT PHÁT!",
+      "reason": "Departure status call; concise while retaining source meaning.",
+      "relative_expansion_previous": 1.99
+    }
+  ],
+  "base_proposal_refinements": [
+    {
+      "english": "UNIT CAP REACHED",
+      "prior_proposal": "ĐÃ ĐẠT GIỚI HẠN LỰC LƯỢNG",
+      "updated_proposal": "ĐẠT GIỚI HẠN LỰC LƯỢNG",
+      "relative_expansion_previous": 1.72,
+      "reason": "Exact weighted force cap reached status; remove redundant auxiliary ĐÃ."
+    },
+    {
+      "english": "SEATS",
+      "prior_proposal": "CHỖ CHỞ QUÂN",
+      "updated_proposal": "SỐ CHỖ",
+      "relative_expansion_previous": 4.15,
+      "reason": "stats_sheet #150 and ui_guide_stats #33 count the seats carrying soldiers; context already vehicle capacity. Shorter label retains exact count meaning."
+    },
+    {
+      "english": "SUPPLY BACK",
+      "prior_proposal": "HOÀN LẠI ĐIỂM TIẾP TẾ",
+      "updated_proposal": "HOÀN ĐIỂM TIẾP TẾ",
+      "relative_expansion_previous": 1.58,
+      "reason": "Exact refund event rather than restoration of route; more compact."
+    },
+    {
+      "english": "SUPPLY BONUS ON EVERY DELIVERY",
+      "prior_proposal": "ĐIỂM TIẾP TẾ THƯỞNG MỖI CHUYẾN",
+      "updated_proposal": "THƯỞNG ĐIỂM TIẾP TẾ MỖI CHUYẾN",
+      "relative_expansion_previous": 1.64,
+      "reason": "Compact natural noun label, retains per-delivery resource bonus."
+    },
+    {
+      "english": "NO SUPPLY",
+      "prior_proposal": "KHÔNG CÓ ĐIỂM TIẾP TẾ",
+      "updated_proposal": "HẾT ĐIỂM TIẾP TẾ",
+      "relative_expansion_previous": 2.24,
+      "reason": "Distinguish zero available resource from insufficient resource. Shorter phrasing."
+    },
+    {
+      "english": "NOT ENOUGH SUPPLY",
+      "prior_proposal": "KHÔNG ĐỦ ĐIỂM TIẾP TẾ",
+      "updated_proposal": "THIẾU ĐIỂM TIẾP TẾ",
+      "relative_expansion_previous": 2.23,
+      "reason": "Exact shortage of game resource, no semantic loss."
+    },
+    {
+      "english": "Your men are digging it in",
+      "prior_proposal": "Binh sĩ của bạn đang xây dựng căn cứ",
+      "updated_proposal": "Quân ta đang xây căn cứ",
+      "relative_expansion_previous": 2.14,
+      "reason": "Official Chinese states construction of base, preserve ownership and construction; reduce tutorial length."
+    },
+    {
+      "english": "SECTIONS",
+      "prior_proposal": "PHÂN ĐỘI",
+      "updated_proposal": "Phân đội",
+      "relative_expansion_previous": 4.23,
+      "reason": "Army menu compact count label, correct scale, no unnecessary all caps expansion."
+    }
+  ],
+  "retained_risk_note": "Full rank labels, ATGM TEAM and MECH SQUAD differ substantially in width from compact original. Do not truncate by default; await actual rendered UI. No loader or package change."
+}

@@ -584,8 +584,8 @@
     {
       "english": "UNIT CAP REACHED",
       "base_vi": "Đạt giới hạn đơn vị",
-      "proposed_vi": "ĐÃ ĐẠT GIỚI HẠN LỰC LƯỢNG",
-      "reason": "Same weighted unit/army cap as UNIT CAP %d/%d exact men_cap/command context, not unweighted unit count.",
+      "proposed_vi": "ĐẠT GIỚI HẠN LỰC LƯỢNG",
+      "reason": "Same weighted unit/army cap as UNIT CAP %d/%d exact men_cap/command context, not unweighted unit count. Width estimate refinement: Exact weighted force cap reached status; remove redundant auxiliary ĐÃ.",
       "script_refs": [
         {
           "script": "res://scripts/logistics/digger_book.gdc",
@@ -723,8 +723,8 @@
     {
       "english": "SEATS",
       "base_vi": "Ghế",
-      "proposed_vi": "CHỖ CHỞ QUÂN",
-      "reason": "Exact stats sheet and guide: Men it carries inside; title-case Seats is lobby player slots, distinct.",
+      "proposed_vi": "SỐ CHỖ",
+      "reason": "Exact stats sheet and guide: Men it carries inside; title-case Seats is lobby player slots, distinct. Width estimate refinement: stats_sheet #150 and ui_guide_stats #33 count the seats carrying soldiers; context already vehicle capacity. Shorter label retains exact count meaning.",
       "script_refs": [
         {
           "script": "res://scripts/ui/stats_sheet.gdc",
@@ -894,8 +894,8 @@
     {
       "english": "SUPPLY BACK",
       "base_vi": "Đã nối lại tiếp tế",
-      "proposed_vi": "HOÀN LẠI ĐIỂM TIẾP TẾ",
-      "reason": "supply_net.gdc #307 next to +%d and stranded. Chinese 补给退还 confirms resource refund, not reconnection of a supply line.",
+      "proposed_vi": "HOÀN ĐIỂM TIẾP TẾ",
+      "reason": "supply_net.gdc #307 next to +%d and stranded. Chinese 补给退还 confirms resource refund, not reconnection of a supply line. Width estimate refinement: Exact refund event rather than restoration of route; more compact.",
       "script_refs": [
         {
           "script": "res://scripts/logistics/supply_net.gdc",
@@ -960,8 +960,8 @@
     {
       "english": "SUPPLY BONUS ON EVERY DELIVERY",
       "base_vi": "Vật tư thêm mỗi chuyến",
-      "proposed_vi": "ĐIỂM TIẾP TẾ THƯỞNG MỖI CHUYẾN",
-      "reason": "town_banner.gdc #67 immediately after town/flag capture count and percentage bonus. Resource income, not physical goods.",
+      "proposed_vi": "THƯỞNG ĐIỂM TIẾP TẾ MỖI CHUYẾN",
+      "reason": "town_banner.gdc #67 immediately after town/flag capture count and percentage bonus. Resource income, not physical goods. Width estimate refinement: Compact natural noun label, retains per-delivery resource bonus.",
       "script_refs": [
         {
           "script": "res://scripts/ui/town_banner.gdc",
@@ -1008,8 +1008,8 @@
     {
       "english": "NO SUPPLY",
       "base_vi": "Thiếu vật tư",
-      "proposed_vi": "KHÔNG CÓ ĐIỂM TIẾP TẾ",
-      "reason": "Game purchase/order resource restriction, exact official Chinese and NOT ENOUGH SUPPLY companion.",
+      "proposed_vi": "HẾT ĐIỂM TIẾP TẾ",
+      "reason": "Game purchase/order resource restriction, exact official Chinese and NOT ENOUGH SUPPLY companion. Width estimate refinement: Distinguish zero available resource from insufficient resource. Shorter phrasing.",
       "script_refs": [
         {
           "script": "res://scripts/logistics/jdam_strike.gdc",
@@ -1066,8 +1066,8 @@
     {
       "english": "NOT ENOUGH SUPPLY",
       "base_vi": "Thiếu vật tư",
-      "proposed_vi": "KHÔNG ĐỦ ĐIỂM TIẾP TẾ",
-      "reason": "Exact outpost/place/build and supply_net resource restrictions; not absence of physical ammunition.",
+      "proposed_vi": "THIẾU ĐIỂM TIẾP TẾ",
+      "reason": "Exact outpost/place/build and supply_net resource restrictions; not absence of physical ammunition. Width estimate refinement: Exact shortage of game resource, no semantic loss.",
       "script_refs": [
         {
           "script": "res://scripts/core/net_garrison.gdc",
@@ -1351,8 +1351,8 @@
     {
       "english": "Your men are digging it in",
       "base_vi": "Quân ta đang đào",
-      "proposed_vi": "Binh sĩ của bạn đang xây dựng căn cứ",
-      "reason": "Official Chinese 你的士兵正在修筑基地; source context is base construction, not an unspecified digging action.",
+      "proposed_vi": "Quân ta đang xây căn cứ",
+      "reason": "Official Chinese 你的士兵正在修筑基地; source context is base construction, not an unspecified digging action. Width estimate refinement: Official Chinese states construction of base, preserve ownership and construction; reduce tutorial length.",
       "script_refs": [
         {
           "script": "res://scripts/modes/first_battle_steps.gdc",
@@ -1495,8 +1495,8 @@
     {
       "english": "SECTIONS",
       "base_vi": "Tổ",
-      "proposed_vi": "PHÂN ĐỘI",
-      "reason": "Exact plural label; Vietnamese noun does not need an English plural suffix.",
+      "proposed_vi": "Phân đội",
+      "reason": "Exact plural label; Vietnamese noun does not need an English plural suffix. Width estimate refinement: Army menu compact count label, correct scale, no unnecessary all caps expansion.",
       "script_refs": [
         {
           "script": "res://scripts/ui/army_menu.gdc",
@@ -3137,8 +3137,9 @@
     }
   ],
   "latest_batch": {
-    "seq": 315,
-    "new": 46,
+    "seq": 317,
+    "revised_existing_proposals": 8,
+    "new": 0,
     "V02_frozen": true
   }
 }
