@@ -1,0 +1,92 @@
+{
+  "batch": 191,
+  "base": "a6af499fd75f3d8d9a97a612f2c219320b0bcd12",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 8,
+  "notes": "Đối chiếu hướng dẫn công khai có ảnh giao diện bộ tạo bản đồ (21/12) và nguồn gốc: Starts = Vị trí xuất phát, ACROSS = lệch chéo, Industry = thị trấn công nghiệp, title-case Time/Ground là chọn thời điểm/kiểu mặt đất. FACING mặc định HƯỚNG ở trench_bar; ứng viên ĐỐI DIỆN riêng cho Map Generator, không áp toàn cục. Chưa xác minh UI v0.1.277.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 2
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 2
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4766,
+      "key": "Starts",
+      "before": "Bắt đầu",
+      "after": "Vị trí xuất phát",
+      "reason": "Starts is position of both bases, not start action. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2777,
+      "key": "Industry",
+      "before": "Công nghiệp",
+      "after": "Thị trấn công nghiệp",
+      "reason": "Industry counts industrial towns (source %d industrial town(s), 01_Game:153–154). https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2439,
+      "key": "Hills",
+      "before": "Đồi núi",
+      "after": "Đồi",
+      "reason": "Hills is the selector for hills; avoid adding mountains. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2298,
+      "key": "Ground",
+      "before": "Mặt đất",
+      "after": "Kiểu mặt đất",
+      "reason": "Ground is style selector REALISTIC/CLASSIC; title-case Ground only, uppercase GROUND elsewhere unchanged. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5666,
+      "key": "Time",
+      "before": "Thời gian",
+      "after": "Thời điểm",
+      "reason": "Time is DAY/DUSK selector, distinguish TIME on match timer. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1296,
+      "key": "Cities",
+      "before": "Các thành phố",
+      "after": "Thành phố",
+      "reason": "Count selector, concise label. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4289,
+      "key": "Rivers",
+      "before": "Các con sông",
+      "after": "Sông",
+      "reason": "Count selector, concise label. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 698,
+      "key": "ACROSS",
+      "before": "BĂNG QUA",
+      "after": "LỆCH CHÉO",
+      "reason": "ACROSS is diagonal offset start arrangement in Map Generator; exact POT only legacy zh_CN. Other across in full phrases unchanged; if any other use appears, validate context. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    }
+  ]
+}

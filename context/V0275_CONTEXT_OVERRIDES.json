@@ -2394,6 +2394,60 @@
         }
       ],
       "notes": "ui: auto_battler_page/outpost_panel có MAN/MEN cùng line, tức đơn vị đếm người; wiki_words.gd:64 và skirmish_lab_page.gd:34 có quỹ quân số. Không có context POT riêng cho file, không dùng override ui chung; flat QUÂN SỐ giữ nguyên."
+    },
+    {
+      "english": "FACING",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1932,
+          "vi": "HƯỚNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/trench_bar.gd:341"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:Map Generator Starts",
+          "vi": "ĐỐI DIỆN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Map Generator Starts FACING là hai vị trí xuất phát đối diện theo hướng dẫn công khai; POT exact chỉ trench_bar.gd:341 (nhãn hướng). Flat HƯỚNG giữ nguyên. Không giả định file/context lookup của generator. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "english": "ACROSS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 698,
+          "vi": "LỆCH CHÉO"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:Map Generator Starts",
+          "vi": "LỆCH CHÉO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Map Generator Starts ACROSS đặt hai vị trí xuất phát lệch chéo, không phải lệnh vượt qua. POT exact chỉ Assets/lang/zh_CN.json legacy; flat LỆCH CHÉO ưu tiên ngữ cảnh xác định, nếu gặp cách dùng khác cần kiểm lại. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
     }
   ],
   "rendered_example_candidates": [
@@ -2430,5 +2484,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "94da638356f6da65a8aa277d478e4ea8d0ca82e2"
+  "checked_main": "a6af499fd75f3d8d9a97a612f2c219320b0bcd12"
 }
