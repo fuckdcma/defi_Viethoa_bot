@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 598,
+  "proposed_count": 603,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -12279,6 +12279,175 @@
       "official_zh": "放烟！烟起来就冲！",
       "audio_listened": false,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Our main base is lost.",
+      "base_vi": "Căn cứ chính của chúng ta đã bị mất.",
+      "proposed_vi": "Ta đã mất căn cứ chính.",
+      "reason": "Natural active HQ status, preserve loss.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/hq_voice.gdc",
+          "constant": "163",
+          "type": "String",
+          "line": 150206
+        }
+      ],
+      "asset_take_refs": [
+        {
+          "take_id": "HC064_1",
+          "source_pointer": "/words/HC064_1",
+          "source_line": 12433,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC064_1",
+              "line": 12235,
+              "file_name": "EAST_HQ_HC064_1"
+            }
+          ]
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Our outpost is under attack.",
+      "base_vi": "Tiền đồn của chúng ta đang bị tấn công.",
+      "proposed_vi": "Tiền đồn của ta đang bị tấn công.",
+      "reason": "Consistent HQ register, preserve event.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/hq_voice.gdc",
+          "constant": "170",
+          "type": "String",
+          "line": 150238
+        }
+      ],
+      "asset_take_refs": [
+        {
+          "take_id": "HC177_1",
+          "source_pointer": "/words/HC177_1",
+          "source_line": 12533,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC177_1",
+              "line": 12335,
+              "file_name": "EAST_HQ_HC177_1"
+            }
+          ]
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Enemy outpost destroyed.",
+      "base_vi": "Tiền đồn của kẻ thù đã bị tiêu diệt.",
+      "proposed_vi": "Đã phá hủy tiền đồn địch.",
+      "reason": "Structure destroyed, not person killed; concise HQ status.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/hq_voice.gdc",
+          "constant": "183",
+          "type": "String",
+          "line": 150294
+        }
+      ],
+      "asset_take_refs": [
+        {
+          "take_id": "HC190_1",
+          "source_pointer": "/words/HC190_1",
+          "source_line": 12559,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC190_1",
+              "line": 12361,
+              "file_name": "EAST_HQ_HC190_1"
+            }
+          ]
+        },
+        {
+          "take_id": "HC190_2",
+          "source_pointer": "/words/HC190_2",
+          "source_line": 12560,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC190_2",
+              "line": 12362,
+              "file_name": "EAST_HQ_HC190_2"
+            }
+          ]
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "We've retaken our outpost.",
+      "base_vi": "Chúng ta đã chiếm lại tiền đồn.",
+      "proposed_vi": "Ta đã chiếm lại tiền đồn.",
+      "reason": "Consistent HQ collective pronoun.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/hq_voice.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 150266
+        }
+      ],
+      "asset_take_refs": [
+        {
+          "take_id": "HC184_2",
+          "source_pointer": "/words/HC184_2",
+          "source_line": 12548,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC184_2",
+              "line": 12350,
+              "file_name": "EAST_HQ_HC184_2"
+            }
+          ]
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Forward base going up.",
+      "base_vi": "Đang dựng căn cứ tiền phương.",
+      "proposed_vi": "Đang xây căn cứ tiền phương.",
+      "reason": "Generic construction status, align game build label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/hq_voice.gdc",
+          "constant": "158",
+          "type": "String",
+          "line": 150182
+        }
+      ],
+      "asset_take_refs": [
+        {
+          "take_id": "HC059_1",
+          "source_pointer": "/words/HC059_1",
+          "source_line": 12423,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC059_1",
+              "line": 12225,
+              "file_name": "EAST_HQ_HC059_1"
+            }
+          ]
+        },
+        {
+          "take_id": "HC059_2",
+          "source_pointer": "/words/HC059_2",
+          "source_line": 12424,
+          "take_refs": [
+            {
+              "pointer": "/takes/HC059_2",
+              "line": 12226,
+              "file_name": "EAST_HQ_HC059_2"
+            }
+          ]
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -13968,8 +14137,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 462,
-    "new": 7,
+    "seq": 501,
+    "new": 5,
     "V02_frozen": true
   }
 }

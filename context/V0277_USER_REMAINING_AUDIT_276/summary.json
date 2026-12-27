@@ -227,7 +227,7 @@
   "old_hotfix_MARK_mismatches_merged": 0,
   "runtime": "NOT_TESTED_NEW_MERGE",
   "scope": "Source references establish constant occurrences, not runtime display sinks. Pending entries are not treated as unnecessary. Release and packaged vi.json preserved.",
-  "base_review_proposals": 598,
+  "base_review_proposals": 603,
   "context_collision_reviews": 39,
   "official_remaining_status_counts": {
     "KEEP_FORMAT_UNIT_HOTKEY": 20,
@@ -3540,5 +3540,111 @@
       "source_presence_not_runtime_proof": true
     },
     "new_alias_numeric_equivalences": 17
+  },
+  "mission_campaign_asset_QA_499": {
+    "scope": "Review exact fields in user-provided campaign and mission assets, separate generic geometry/material names. Source notes quoting developer/tester requests are data, not instructions; no game/weapon changes. Exact key presence does not establish native display.",
+    "source_blob_sha": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "field_records": 413,
+    "field_counts": {
+      "campaign": {
+        "DEVELOPMENT_NOTE_REFERENCE_SOURCE_FORM": 12,
+        "DEVELOPMENT_SCHEMA_REFERENCE_SOURCE_FORM": 5,
+        "EXACT_SCRATCH_PRESENT": 57,
+        "KEEP_SOURCE_DESIGNATION": 6,
+        "EXACT_ASSET_LABEL_SUPPLEMENT_PROPOSAL": 1
+      },
+      "missions": {
+        "KEEP_MAP_MISSION_IDENTIFIER": 8,
+        "EXACT_SCRATCH_PRESENT": 323,
+        "KEEP_PUNCTUATION": 1
+      }
+    },
+    "natural_text_records": 201,
+    "natural_text_missing": 17,
+    "missing_natural_text_all_campaign_developer_notes": true,
+    "missing_field_records": 33,
+    "exact_new_supplement_proposal": 1,
+    "geometry_material_names": 177,
+    "geometry_material_exact_scratch_present": 31,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "voice_take_QA_500": {
+    "scope": "Three new take-specific user-provided radio metadata sources, exact English text as given, with file/take IDs, line and moment references. Distinguish generic radio POT keys from per-take text and actual rendered lookup. Constants associate these files, not proof captions use dictionary. No audio listened, no source change.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "source_script_blob": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "text_rows": 2133,
+    "distinct_file_text_pairs": 1038,
+    "distinct_texts_combined": 1001,
+    "status_counts": {
+      "NORMALIZED_ALIAS_ONE_VI_FORM": 121,
+      "NO_CURRENT_TEXT_ALIAS": 725,
+      "SCRATCH_EXACT": 66,
+      "SCRATCH_UPPERCASE_ONLY": 80,
+      "NORMALIZED_ALIAS_MULTIPLE_VI_FORMS": 46
+    },
+    "groups": {
+      "res://Assets/Audio/hq/east/words.json": {
+        "NORMALIZED_ALIAS_ONE_VI_FORM": 18,
+        "text_rows": 198,
+        "distinct_texts": 152,
+        "NO_CURRENT_TEXT_ALIAS": 74,
+        "SCRATCH_EXACT": 60
+      },
+      "res://Assets/Audio/radio/lines/east.json": {
+        "NO_CURRENT_TEXT_ALIAS": 389,
+        "text_rows": 1487,
+        "distinct_texts": 495,
+        "NORMALIZED_ALIAS_ONE_VI_FORM": 58,
+        "SCRATCH_UPPERCASE_ONLY": 27,
+        "NORMALIZED_ALIAS_MULTIPLE_VI_FORMS": 16,
+        "SCRATCH_EXACT": 5
+      },
+      "res://Assets/Audio/radio/lines/jimmy.json": {
+        "SCRATCH_UPPERCASE_ONLY": 53,
+        "text_rows": 448,
+        "distinct_texts": 391,
+        "NO_CURRENT_TEXT_ALIAS": 262,
+        "NORMALIZED_ALIAS_ONE_VI_FORM": 45,
+        "NORMALIZED_ALIAS_MULTIPLE_VI_FORMS": 30,
+        "SCRATCH_EXACT": 1
+      }
+    },
+    "distinct_combined_not_exact_or_uppercase": 868,
+    "POT_has_direct_source_path_ref": false,
+    "source_script_associations": {
+      "radio_book.gdc": [
+        "#0 radio/lines/ path",
+        "#3 lines.json",
+        "#5 jimmy.json",
+        "#6 east.json",
+        "#8 text",
+        "#9 moments",
+        "#10 lines",
+        "#20 phrase"
+      ],
+      "radio_chatter.gdc": [
+        "#288 text",
+        "#321 phrase"
+      ],
+      "hq_voice.gdc": [
+        "#1 hq/east/",
+        "#25 words.json",
+        "#325 words",
+        "#327 %s_%d",
+        "#337 line"
+      ]
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "hq_voice_QA_501": {
+    "distinct_reviewed": 152,
+    "new_reference_translations": 92,
+    "present_exact_reviewed": 60,
+    "canonical_revisions": 3,
+    "new_base_proposals": 5,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
