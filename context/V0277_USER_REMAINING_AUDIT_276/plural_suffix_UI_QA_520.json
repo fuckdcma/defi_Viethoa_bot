@@ -1,0 +1,813 @@
+{
+  "summary": {
+    "scope": "Extend prior 11-key plural-suffix UI audit by scanning all UI compiled string constants for adjacent noun%s and nearby literal suffix. Source constant proximity alone does not prove actual argument binding; no primary format keys or global suffix values modified, no game runtime test. Existing alternate dictionary keys recorded only when exact.",
+    "source_script_blob": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "unique_keys": 30,
+    "exact_refs": 33,
+    "old_QA404_keys": 11,
+    "new_keys": 19,
+    "status_counts": {
+      "MULTIPLE_ADJACENT_ARGUMENTS_NEED_RUNTIME": 1,
+      "NOT_CONFIRMED_SUFFIX_ALREADY_PLURAL": 1,
+      "PENDING_RUNTIME_SUFFIX_CONFIRMATION": 26,
+      "PREEXISTING_PENDING_DIAGNOSTIC_KEY": 1,
+      "SOURCE_FORM_MODEL_LABEL": 1
+    },
+    "keys_with_existing_alternate_format_alias": 1,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "records": [
+    {
+      "key": "Hunting %s with %s section%s and %s rocket%s.",
+      "current_scratch_vi": "Đang truy lùng %s với %s phân đội%s và %s quả rốc-két%s.",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "263",
+          "neighbors": [
+            {
+              "constant": "265",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "MULTIPLE_ADJACENT_ARGUMENTS_NEED_RUNTIME",
+      "reason": "Multiple noun-adjacent arguments; cannot infer argument bindings from constants alone.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d vehicles%s",
+      "current_scratch_vi": "%d phương tiện%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "384",
+          "neighbors": [
+            {
+              "constant": "386",
+              "literal": "y"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "y"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "NOT_CONFIRMED_SUFFIX_ALREADY_PLURAL",
+      "reason": "English noun already plural; nearby y is not sufficient evidence of plural suffix.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": " [color=#c9a227]+ %d hull%s[/color]",
+      "current_scratch_vi": " [color=#c9a227]+ %d xe%s[/color]",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "78",
+          "neighbors": [
+            {
+              "constant": "79",
+              "literal": "s"
+            }
+          ]
+        },
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": "152",
+          "neighbors": [
+            {
+              "constant": "151",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "+%s FROM %d SECTOR%s",
+      "current_scratch_vi": "+%s TỪ %d KHU VỰC%s",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "174",
+          "neighbors": [
+            {
+              "constant": "175",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d hour%s ago",
+      "current_scratch_vi": "%d giờ%s trước",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "43",
+          "neighbors": [
+            {
+              "constant": "44",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d day%s ago",
+      "current_scratch_vi": "%d ngày%s trước",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "45",
+          "neighbors": [
+            {
+              "constant": "44",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "WAY BACK %s  %d HULL%s",
+      "current_scratch_vi": "LỐI VỀ %s  %d XE%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "930",
+          "neighbors": [
+            {
+              "constant": "931",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "ATGM: set up at (%.0f, %.1f, %.0f), %d team%s",
+      "current_scratch_vi": null,
+      "canonical_populated": false,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "1008",
+          "neighbors": [
+            {
+              "constant": "1009",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PREEXISTING_PENDING_DIAGNOSTIC_KEY",
+      "reason": "Existing blank audit records diagnostic context and suffix uncertainty; no translation or mechanical advice added.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d BASE%s CUT OFF",
+      "current_scratch_vi": "%d căn cứ%s bị cắt tiếp tế",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "56",
+          "neighbors": [
+            {
+              "constant": "57",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d BASE%s SUPPLIED",
+      "current_scratch_vi": "%d CĂN CỨ%s ĐƯỢC TIẾP TẾ",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "58",
+          "neighbors": [
+            {
+              "constant": "57",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "A MINUTE, %d LORR%s",
+      "current_scratch_vi": "mỗi phút, %d xe tiếp tế%s",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "90",
+          "neighbors": [
+            {
+              "constant": "91",
+              "literal": "Y"
+            },
+            {
+              "constant": "92",
+              "literal": "IES"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "IES",
+        "Y"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": " · [b]%d[/b] squad%s in wave 1, %d by wave 5",
+      "current_scratch_vi": " · [b]%d[/b] tiểu đội%s ở đợt 1, đến đợt 5 là %d",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": "154",
+          "neighbors": [
+            {
+              "constant": "151",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%s (%+.2f a match over %d pairing%s)",
+      "current_scratch_vi": "%s (%+.2f mỗi trận qua %d cặp đấu%s)",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/general_league_board.gdc",
+          "constant": "83",
+          "neighbors": [
+            {
+              "constant": "85",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d COMMAND%s WITH NO KEY",
+      "current_scratch_vi": "%d LỆNH%s CHƯA GÁN PHÍM",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "151",
+          "neighbors": [
+            {
+              "constant": "152",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d TYRE%s BLOWN",
+      "current_scratch_vi": "%d LỐP%s BỊ NỔ",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "89",
+          "neighbors": [
+            {
+              "constant": "90",
+              "literal": "S"
+            }
+          ]
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "137",
+          "neighbors": [
+            {
+              "constant": "138",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "   [color=#666]%d base%s[/color]",
+      "current_scratch_vi": "   [color=#666]%d căn cứ%s[/color]",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "80",
+          "neighbors": [
+            {
+              "constant": "81",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d HIT%s TAKEN",
+      "current_scratch_vi": "Trúng %d phát%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/hull_card.gdc",
+          "constant": "100",
+          "neighbors": [
+            {
+              "constant": "101",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "[color=#c9a227]%d tank%s[/color]  ",
+      "current_scratch_vi": "[color=#c9a227]%d xe tăng%s[/color]  ",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "223",
+          "neighbors": [
+            {
+              "constant": "224",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "[color=#c9a227]%d APC%s[/color]  ",
+      "current_scratch_vi": "[color=#c9a227]%d xe bọc thép chở quân%s[/color]  ",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "225",
+          "neighbors": [
+            {
+              "constant": "224",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "[color=#c9a227]%d Grad%s[/color]  ",
+      "current_scratch_vi": null,
+      "canonical_populated": false,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "226",
+          "neighbors": [
+            {
+              "constant": "224",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "SOURCE_FORM_MODEL_LABEL",
+      "reason": "Exact source key contains Grad proper model designation and formatting only; current source-form disposition retained, no blanket claim about visibility.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "[color=#c9a227]%d technical%s[/color]  ",
+      "current_scratch_vi": "[color=#c9a227]%d xe bán tải vũ trang%s[/color]  ",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "constant": "227",
+          "neighbors": [
+            {
+              "constant": "224",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "HELD %d WAVE%s",
+      "current_scratch_vi": "Đã trụ qua %d đợt tấn công%s",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "109",
+          "neighbors": [
+            {
+              "constant": "110",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "1 tank and %d APC%s",
+      "current_scratch_vi": "1 xe tăng và %d xe bọc thép chở quân%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "117",
+          "neighbors": [
+            {
+              "constant": "118",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d tank%s",
+      "current_scratch_vi": "%d xe tăng%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "120",
+          "neighbors": [
+            {
+              "constant": "118",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d APC%s",
+      "current_scratch_vi": "%d xe bọc thép chở quân%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "121",
+          "neighbors": [
+            {
+              "constant": "118",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "s"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d UNIT%s",
+      "current_scratch_vi": "%d ĐƠN VỊ%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/onemap_reinf_tags.gdc",
+          "constant": "22",
+          "neighbors": [
+            {
+              "constant": "25",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [
+        {
+          "suffix": "S",
+          "exact_format_alias": "%d UNITS",
+          "scratch_vi": "%d ĐƠN VỊ"
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": " · %d HULL%s",
+      "current_scratch_vi": " · %d XE%s",
+      "canonical_populated": true,
+      "already_in_QA404": false,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/onemap_reinf_tags.gdc",
+          "constant": "27",
+          "neighbors": [
+            {
+              "constant": "25",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d WAYPOINT%s",
+      "current_scratch_vi": "%d ĐIỂM HÀNH TRÌNH%s",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_tray.gdc",
+          "constant": "85",
+          "neighbors": [
+            {
+              "constant": "86",
+              "literal": "S"
+            }
+          ]
+        },
+        {
+          "script": "res://scripts/modes/sandbox_goals.gdc",
+          "constant": "15",
+          "neighbors": [
+            {
+              "constant": "17",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "   ·   %d ROUND%s SINCE THE GAME OPENED",
+      "current_scratch_vi": "   ·   %d VÁN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "212",
+          "neighbors": [
+            {
+              "constant": "213",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "S"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "%d MATCH%s SINCE THE GAME OPENED",
+      "current_scratch_vi": "%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "canonical_populated": true,
+      "already_in_QA404": true,
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "155",
+          "neighbors": [
+            {
+              "constant": "156",
+              "literal": "ES"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_literals": [
+        "ES"
+      ],
+      "exact_alternate_format_aliases_already_in_scratch": [],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent suffix literal and source noun shape indicate likely English suffix. Preserve all primary placeholders and avoid altering globally shared suffix literals.",
+      "runtime": "NOT_TESTED"
+    }
+  ]
+}

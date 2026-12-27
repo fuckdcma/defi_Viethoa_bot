@@ -3994,5 +3994,134 @@
     "pipe_separator_mismatch_base_overlay": 0,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "overlay_regression_QA_516": {
+    "build": "27690032",
+    "scope": "Independent canonical readback and twelve campaign and save UI edits; all per-take reference alternatives remain separate. Standalone scratch only; no actual game runtime tested.",
+    "entries": 27005,
+    "source_sha256": "174876a6aad0d613e5653633f5d8c5041c5f5a684180fa768f280b076a6ca9d7",
+    "base_proposals": 615,
+    "canonical_revisions": 4,
+    "new_base_review_proposals_applied": 8,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 2233,
+    "prior_total_values_unchanged": 26993,
+    "per_take_imported": 0,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "scratch_overlay_QA_517": {
+    "report": "scratch_overlay_QA_517.json",
+    "entries": 27005,
+    "actual_messages_accepted": 27005,
+    "loader_errors": 0,
+    "base_overlay_candidates": 615,
+    "short_labels_measured": 601,
+    "relative_width_warnings": 128,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "new_QA490_width_measurements": 792,
+    "new_QA490_short_width_warnings": 32,
+    "new_QA490_width_by_group": {
+      "UI_join": {
+        "measured": 92,
+        "relative_150pct": 1
+      },
+      "UI_forms": {
+        "measured": 20,
+        "relative_150pct": 1
+      },
+      "patch_note": {
+        "measured": 617,
+        "relative_150pct": 29
+      },
+      "tutorial": {
+        "measured": 10,
+        "relative_150pct": 0
+      },
+      "residual": {
+        "measured": 19,
+        "relative_150pct": 6
+      },
+      "dynamic": {
+        "measured": 34,
+        "relative_150pct": 9
+      }
+    },
+    "ui_case_supplement": 29,
+    "ui_case_supplement_150pct_warnings": 5,
+    "campaign_pot_supplement": 8,
+    "new_campaign_source_labels_measured": 8,
+    "new_campaign_source_150pct_expansion_warnings": 3,
+    "radio_pot_supplement": 488,
+    "new_radio_source_labels_measured": 488,
+    "new_radio_source_150pct_expansion_warnings": 29
+  },
+  "scratch_overlay_retest_518": {
+    "entries": 27005,
+    "actual_Godot_messages_accepted": 27005,
+    "loader_errors": 0,
+    "source_sha256": "174876a6aad0d613e5653633f5d8c5041c5f5a684180fa768f280b076a6ca9d7",
+    "short_labels_measured": 601,
+    "relative_width_warnings": 128,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_518": {
+    "file": "static_QA_518.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
+  },
+  "numeric_ledger_QA_519": {
+    "checked_keys": 24772,
+    "base_proposals": 615,
+    "mismatch_candidates": 156,
+    "status_counts": {
+      "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE": 57,
+      "NUMERIC_PUNCTUATION_EQUIVALENCE": 45,
+      "VERIFIED_RANK_DESIGNATION": 6,
+      "VERIFIED_MONTH_LABEL": 24,
+      "VERIFIED_EXACT_ORDINAL_ALIAS": 23,
+      "PENDING_NUMERIC_SEMANTIC_REVIEW": 1
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "report": "numeric_ledger_QA_519.json"
+  },
+  "plural_suffix_UI_QA_520": {
+    "scope": "Extend prior 11-key plural-suffix UI audit by scanning all UI compiled string constants for adjacent noun%s and nearby literal suffix. Source constant proximity alone does not prove actual argument binding; no primary format keys or global suffix values modified, no game runtime test. Existing alternate dictionary keys recorded only when exact.",
+    "source_script_blob": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "unique_keys": 30,
+    "exact_refs": 33,
+    "old_QA404_keys": 11,
+    "new_keys": 19,
+    "status_counts": {
+      "MULTIPLE_ADJACENT_ARGUMENTS_NEED_RUNTIME": 1,
+      "NOT_CONFIRMED_SUFFIX_ALREADY_PLURAL": 1,
+      "PENDING_RUNTIME_SUFFIX_CONFIRMATION": 26,
+      "PREEXISTING_PENDING_DIAGNOSTIC_KEY": 1,
+      "SOURCE_FORM_MODEL_LABEL": 1
+    },
+    "keys_with_existing_alternate_format_alias": 1,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "scope_ledger_QA_520": {
+    "file": "scope_ledger_QA_520.json",
+    "scratch_entries": 27005,
+    "voice_metadata_russian_pairs_reviewed": 341,
+    "source_specific_reference_alternatives": 76,
+    "source_conflict_unresolved_pairs": 15,
+    "canonical_revisions_this_run": 9,
+    "base_proposals_this_run": 12,
+    "actual_game_runtime": "NOT_TESTED"
   }
 }
