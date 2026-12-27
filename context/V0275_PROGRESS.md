@@ -407,3 +407,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 200 — chuẩn hóa nhãn vị trí căn cứ và sĩ khí
 - 6 khóa sửa: MID = GIỮA trong lựa chọn GẦN/GIỮA/XA, đồng bộ hướng dẫn cũ và delta. MORALE BROKEN = SĨ KHÍ SUY SỤP.
+
+### Lô 201 — rà nhãn nguồn và thuật ngữ dạng ngắn
+- 30 khóa mới có căn cứ đối chiếu cụm trong dữ liệu; tập trung nhãn chung, đồ họa/hoạt ảnh và đơn vị đo.
