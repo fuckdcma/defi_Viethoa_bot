@@ -1,0 +1,183 @@
+{
+  "build": "27690032",
+  "scope": "Exact game rank promotion/roster semantics, no actual weapon function advice or code changes. Review-only.",
+  "new_base_proposals": [
+    {
+      "english": "Every soldier has a name and a rank, the squad card shows each guy with his rank, weapon, health and ammo, and rank makes them steadier under fire.",
+      "base_vi": "Mỗi lính có tên và cấp bậc. Thẻ tiểu đội hiện cấp bậc, vũ khí, sức khỏe và đạn của từng người. Lính cấp bậc cao giữ bình tĩnh tốt hơn dưới hỏa lực.",
+      "proposed_vi": "Mỗi binh sĩ có tên và quân hàm. Thẻ tiểu đội hiển thị quân hàm, vũ khí, sức khỏe và đạn của từng người; quân hàm cao giúp lính giữ bình tĩnh tốt hơn khi bị bắn.",
+      "reason": "loading_tips #32 exact game text. Align military rank with handbook labels; no gameplay change.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 316215
+        }
+      ],
+      "official_zh": "每名士兵都有名字和军衔，小队卡片会显示每个人的军衔、武器、生命值和弹药，军衔越高，在火力下越沉着。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "His rank and the ranks above it. The gold line is how far he has climbed: he climbs with experience from the fight.",
+      "base_vi": "Cấp bậc hiện tại và các bậc tiếp theo. Thanh vàng cho biết tiến độ thăng cấp nhờ kinh nghiệm chiến đấu.",
+      "proposed_vi": "Quân hàm hiện tại và những quân hàm cao hơn. Thanh vàng cho biết tiến độ thăng quân hàm nhờ kinh nghiệm chiến đấu.",
+      "reason": "ui_guide_stats #137 military promotion display; gold line indicates progress not rank itself.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "137",
+          "type": "String",
+          "line": 346503
+        }
+      ],
+      "official_zh": "他当前的军衔以及更高的军衔。金线表示他已经升到哪里：他靠战斗中积累的经验晋升。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Its gunner's rank and the ranks above it. He climbs with experience from the fight.",
+      "base_vi": "Cấp bậc hiện tại của pháo thủ và các bậc tiếp theo. Pháo thủ tích lũy kinh nghiệm trong trận để lên cấp.",
+      "proposed_vi": "Quân hàm hiện tại của xạ thủ và các quân hàm cao hơn. Xạ thủ tích lũy kinh nghiệm chiến đấu để thăng quân hàm.",
+      "reason": "ui_guide_stats #147 matches ITS GUNNER’S RANK = QUÂN HÀM XẠ THỦ, no technical function change.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "147",
+          "type": "String",
+          "line": 346547
+        }
+      ],
+      "official_zh": "它的炮手当前的军衔以及更高的军衔。他靠战斗中积累的经验晋升。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The ranks he can climb with experience from the fight. His own is gold, the ones still to come are faint, and under each is what it makes of him.",
+      "base_vi": "Các cấp bậc binh sĩ có thể đạt nhờ kinh nghiệm chiến đấu. Cấp hiện tại màu vàng. Các cấp cao hơn hiện mờ, kèm thay đổi ở từng cấp.",
+      "proposed_vi": "Các quân hàm binh sĩ có thể đạt được nhờ kinh nghiệm chiến đấu. Quân hàm hiện tại màu vàng, các quân hàm cao hơn hiện mờ; bên dưới mỗi quân hàm là những thay đổi về chỉ số.",
+      "reason": "ui_guide_stats #44 rank ladder, preserve differing colours and stat benefits.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 346891
+        }
+      ],
+      "official_zh": "他能靠战斗经验晋升的各级军衔。当前军衔是金色的，还没达到的显示为浅色，每一级下面写着它会给他带来什么提升。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The special forces team comes down by parachute wherever you click, five men all at the top rank.",
+      "base_vi": "Chọn điểm để năm lính đặc nhiệm nhảy dù xuống. Cả năm đều có cấp bậc cao nhất.",
+      "proposed_vi": "Tổ đặc nhiệm gồm năm người nhảy dù xuống vị trí bạn chọn; cả năm đều có quân hàm cao nhất.",
+      "reason": "loading_tips #58 game unit description and fictional rank, preserve count in words.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 316319
+        }
+      ],
+      "official_zh": "特种部队小组会在你点击的任何地方伞降，五个人都是最高军衔。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The squad's men by fire team. Each man's rank, weapon, wounds and ammunition are shown.",
+      "base_vi": "Binh sĩ trong tiểu đội được xếp theo tổ chiến đấu, kèm cấp bậc, vũ khí, thương tích và lượng đạn của từng người.",
+      "proposed_vi": "Danh sách binh sĩ trong tiểu đội theo từng tổ chiến đấu, hiển thị quân hàm, vũ khí, thương tích và lượng đạn của mỗi người.",
+      "reason": "ui_guide_words #277 rank/fire team roster.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "277",
+          "type": "String",
+          "line": 347929
+        }
+      ],
+      "official_zh": "按火力小组列出的小队成员。显示每个人的军衔、武器、伤势和弹药。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The top of the ladder: there is no rank above this.",
+      "base_vi": "Đây là cấp bậc cao nhất.",
+      "proposed_vi": "Quân hàm cao nhất: không còn quân hàm nào cao hơn.",
+      "reason": "ui_guide_stats #109 rank ladder end, source includes explicit no higher rank.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 346379
+        }
+      ],
+      "official_zh": "已经到顶了：没有比这更高的军衔。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The word is the rank most of them hold.",
+      "base_vi": "Cấp bậc hiển thị là cấp bậc phổ biến nhất trong nhóm.",
+      "proposed_vi": "Dòng chữ hiển thị quân hàm phổ biến nhất trong nhóm.",
+      "reason": "ui_guide_sandbox #102 aggregated rank label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "102",
+          "type": "String",
+          "line": 342999
+        }
+      ],
+      "official_zh": "显示的是他们大多数人的军衔。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "What the next rank brings, and the experience he still needs for it.",
+      "base_vi": "Quyền lợi ở cấp kế tiếp và số điểm kinh nghiệm binh sĩ còn thiếu để thăng cấp.",
+      "proposed_vi": "Những thay đổi khi thăng quân hàm và lượng kinh nghiệm binh sĩ còn thiếu để đạt quân hàm tiếp theo.",
+      "reason": "ui_guide_stats #146 stats ladder; stat changes rather than legal privileges.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 346543
+        }
+      ],
+      "official_zh": "下一级军衔会带来什么，以及他还需要多少经验。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "What the next rank brings, and the experience still needed for it.",
+      "base_vi": "Quyền lợi ở cấp kế tiếp và số điểm kinh nghiệm còn thiếu để thăng cấp.",
+      "proposed_vi": "Những thay đổi khi thăng quân hàm và lượng kinh nghiệm còn thiếu để đạt quân hàm tiếp theo.",
+      "reason": "ui_guide_stats #153 corresponding generic rank tooltip.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 346575
+        }
+      ],
+      "official_zh": "下一级军衔会带来什么，以及还需要多少经验。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "down a rank, up a rank",
+      "base_vi": "hạ hoặc tăng một bậc",
+      "proposed_vi": "hạ hoặc thăng một bậc quân hàm",
+      "reason": "ui_guide_sandbox #101 rank buttons.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 342995
+        }
+      ],
+      "official_zh": "降一级、升一级军衔",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
