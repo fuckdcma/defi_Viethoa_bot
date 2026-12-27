@@ -311,3 +311,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 150 (27/12 VN): kiểm 119 dòng (111 bullet, 8 tiêu đề) của thông báo Steam .277, tất cả khớp exact delta 06_PatchNotes và có giá trị Việt; 21 câu hiệu đính, đồng bộ 21 dòng ghép trong 22 khóa. So POT .261/.275: 98 key bỏ ở .275, 95 có dòng nguồn cũ đã Việt hóa. Chưa có full extraction .277/kiểm trực tiếp game; không tự thêm nguồn web.
 
 - Batch 151 (27/12 VN): thống nhất BUNKER = HẦM CHIẾN ĐẤU, DUGOUT = HẦM TRÚ ẨN và TUNNEL BARRACKS theo nhãn, các trạng thái sĩ khí cá nhân và quyền sở hữu của đồng đội. 46 dòng trong 39 khóa, 10 render variant, 0 joined. Không thay cơ chế, số liệu hoặc code.
+
+- Batch 152 (27/12 VN): thêm 19 giá trị nguồn cũ, gồm nhãn thông dụng/đồ họa, ATT/DEF theo nguồn, từ viết tắt SMG/DMR theo QĐND, và mảnh tên phương tiện có mạo từ. Có ghi bằng chứng và giới hạn hiển thị, không thêm key catalog.
