@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 389,
+  "proposed_count": 405,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -7992,6 +7992,262 @@
       ],
       "official_zh": "座位上还剩谁。【完好】：一个都不少。",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A line for each general: his rank, his stretch of the front and what it is doing. The switch at the top hands the whole front to the supreme command.",
+      "base_vi": "Mỗi dòng cho biết cấp bậc của một tướng, đoạn mặt trận do vị tướng đó phụ trách và tình hình tại đó. Bật nút ở trên cùng để giao toàn bộ mặt trận cho Bộ Tổng tư lệnh.",
+      "proposed_vi": "Mỗi dòng cho biết quân hàm của một tướng, đoạn mặt trận do người đó phụ trách và tình hình tại đó. Gạt công tắc trên cùng để giao toàn bộ mặt trận cho Bộ Tổng tư lệnh.",
+      "reason": "ui_guide_words campaign staff panel. Rank as military quân hàm; preserve switch function and command title.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "536",
+          "type": "String",
+          "line": 349081
+        }
+      ],
+      "official_zh": "每位将领占一行：他的军衔、他负责的战线，以及那里正在做什么。最上方的开关会把整条战线交给最高统帅。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A list of every man you have, squad by squad, with the fallen at the end.",
+      "base_vi": "Danh sách toàn quân theo từng tiểu đội. Lính tử trận ở cuối danh sách.",
+      "proposed_vi": "Danh sách toàn bộ binh sĩ của bạn, xếp theo từng tiểu đội. Những người đã hy sinh ở cuối danh sách.",
+      "reason": "ui_guide_words roster, men rather than the whole army including vehicles, explicit fallen soldiers.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 347405
+        }
+      ],
+      "official_zh": "你所有士兵的名单，按小队排列，阵亡者列在最后。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Amber or red under it: a base of yours is not being supplied yet.",
+      "base_vi": "Nếu bên dưới có màu vàng cam hoặc đỏ, một căn cứ của bạn đang thiếu tiếp tế.",
+      "proposed_vi": "Màu vàng cam hoặc đỏ bên dưới báo hiệu một căn cứ của bạn chưa được tiếp tế.",
+      "reason": "ui_guide_words ongoing supply state, not supplied yet vs merely insufficient supplies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 349097
+        }
+      ],
+      "official_zh": "下方显示橙色或红色：说明你有基地还没有得到补给。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Every number the game uses for him, and what each rank adds.",
+      "base_vi": "Xem toàn bộ chỉ số của người lính này và mức tăng ở từng cấp bậc.",
+      "proposed_vi": "Tất cả chỉ số game dùng cho người lính này, cùng mức tăng theo từng quân hàm.",
+      "reason": "ui_guide_words stats view, rank terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "141",
+          "type": "String",
+          "line": 347329
+        }
+      ],
+      "official_zh": "游戏为他计算的每一项数值，以及每级军衔带来的加成。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Every number the game uses for him. Gold is what his rank has added.",
+      "base_vi": "Xem toàn bộ chỉ số của người lính này. Phần tăng thêm nhờ cấp bậc có màu vàng.",
+      "proposed_vi": "Tất cả chỉ số game dùng cho người lính này. Phần màu vàng là mức tăng nhờ quân hàm.",
+      "reason": "ui_guide_words stats view, restore consistent military rank labels.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "340",
+          "type": "String",
+          "line": 348213
+        }
+      ],
+      "official_zh": "游戏为他计算的每一项数值。金色部分是他的军衔带来的加成。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Everyone you have selected, highest rank first.",
+      "base_vi": "Danh sách lính đang chọn, xếp theo cấp bậc từ cao xuống thấp.",
+      "proposed_vi": "Danh sách binh sĩ đang chọn, xếp theo quân hàm từ cao xuống thấp.",
+      "reason": "ui_guide_words selected roster, rank terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 347393
+        }
+      ],
+      "official_zh": "你选中的所有人，军衔高的排在前面。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Makes a squad of the men you have selected. A squad moves in formation, and works better the longer its men stay together.",
+      "base_vi": "Lập tiểu đội từ những lính đang chọn. Tiểu đội di chuyển theo đội hình. Các thành viên càng ở bên nhau lâu càng phối hợp tốt.",
+      "proposed_vi": "Lập tiểu đội từ những lính đang chọn. Tiểu đội di chuyển theo đội hình; các thành viên gắn bó trong cùng tiểu đội càng lâu thì phối hợp càng tốt.",
+      "reason": "ui_guide_words squad formation mechanics, natural togetherness not vague physical proximity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 347253
+        }
+      ],
+      "official_zh": "用你选中的士兵组建一个小队。小队会以队形行动，队员在一起的时间越长，配合得越好。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "On, the war slows down by itself when something big happens. Off, it keeps the speed you chose.",
+      "base_vi": "Khi bật, trận đấu tự giảm tốc mỗi khi có sự kiện lớn. Khi tắt, trận đấu giữ tốc độ bạn đã chọn.",
+      "proposed_vi": "Khi bật, diễn biến cuộc chiến tự chậm lại nếu có sự kiện lớn. Khi tắt, cuộc chiến giữ nguyên tốc độ bạn đã chọn.",
+      "reason": "ui_guide_words campaign time controls, distinguishes strategic time from individual battles.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "496",
+          "type": "String",
+          "line": 348901
+        }
+      ],
+      "official_zh": "开启时，一有大事发生，战争就会自动放慢。关闭时，保持你选择的速度。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One of your generals: his rank and record, a picture of his stretch of the front, and his orders as chips.",
+      "base_vi": "Thẻ của một tướng phe bạn cho biết cấp bậc, thành tích, hình ảnh đoạn mặt trận ông phụ trách và các nút ra lệnh.",
+      "proposed_vi": "Thẻ một tướng phe bạn: quân hàm, thành tích, sơ đồ đoạn mặt trận người đó phụ trách và các lệnh dưới dạng nút.",
+      "reason": "ui_guide_words campaign staff card, rank and map diagram.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "541",
+          "type": "String",
+          "line": 349105
+        }
+      ],
+      "official_zh": "你的一位将领：他的军衔和战绩、他负责战线的态势图，以及以标签列出的命令。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One of your squads. Each stroke is a man: white standing, amber pinned, a red outline down.",
+      "base_vi": "Mỗi vạch ứng với một lính trong tiểu đội. Vạch trắng là lính còn chiến đấu được, vàng cam là bị ghìm, viền đỏ là đã gục.",
+      "proposed_vi": "Một tiểu đội của bạn. Mỗi vạch ứng với một lính: trắng là còn đứng được, vàng cam là bị áp chế, viền đỏ là đã gục.",
+      "reason": "ui_guide_words squad mark state legend; avoid equating standing with fully combat-effective, preserve outlined red.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 347181
+        }
+      ],
+      "official_zh": "你的一个小队。每道线代表一个人：白色是站着的，橙色是被压制的，红色轮廓是倒下的。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Puts your buildings up faster than men do and digs trenches much faster. Draw a line with it selected, or right-click a site to send it.",
+      "base_vi": "Máy đào xây công trình nhanh hơn lính và đào hào nhanh hơn nhiều. Chọn máy rồi vẽ một đường hoặc nhấp chuột phải vào công trường để điều máy tới.",
+      "proposed_vi": "Máy xúc xây công trình nhanh hơn lính và đào hào nhanh hơn nhiều. Chọn máy rồi vẽ một đường, hoặc nhấp chuột phải vào công trường để điều máy tới.",
+      "reason": "ui_guide_words game Digger card description, align proposed Digger = Máy xúc. No change to game instructions.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "558",
+          "type": "String",
+          "line": 349177
+        }
+      ],
+      "official_zh": "盖建筑比士兵快，挖战壕更是快得多。选中它画一条线，或者右键点击工地派它过去。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The corner light is amber in a fight and red with a man down.",
+      "base_vi": "Đèn ở góc chuyển sang màu hổ phách khi giao chiến và màu đỏ khi có lính gục ngã.",
+      "proposed_vi": "Đèn ở góc có màu vàng cam khi giao chiến và màu đỏ khi có lính gục.",
+      "reason": "ui_guide_words consistent amber colour label and down state.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 347241
+        }
+      ],
+      "official_zh": "角落里的灯交战时为橙色，有人倒下时为红色。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The man you have selected: his rank, his record, his ammunition and what he is doing.",
+      "base_vi": "Xem cấp bậc, thành tích, lượng đạn và nhiệm vụ hiện tại của người lính đang chọn.",
+      "proposed_vi": "Thông tin người lính đang chọn: quân hàm, thành tích, lượng đạn và hành động hiện tại.",
+      "reason": "ui_guide_words dossier, military rank and ongoing action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "133",
+          "type": "String",
+          "line": 347293
+        }
+      ],
+      "official_zh": "你选中的士兵：他的军衔、战绩、弹药，以及他正在做的事。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The squad you have selected: what it is doing, how many are standing, how well it holds together, and its ammunition.",
+      "base_vi": "Tình trạng tiểu đội đang chọn, gồm nhiệm vụ hiện tại, số lính còn chiến đấu được, mức độ gắn kết và số đạn còn lại.",
+      "proposed_vi": "Thông tin tiểu đội đang chọn: hành động hiện tại, số lính còn đứng được, mức độ gắn kết và lượng đạn.",
+      "reason": "ui_guide_words squad card, match standing/down distinction and cohesion.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "167",
+          "type": "String",
+          "line": 347441
+        }
+      ],
+      "official_zh": "你选中的小队：正在做什么、还有多少人站着、凝聚力如何，以及弹药。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your army's will to fight, amber when it is low. Point at it for what last changed it.",
+      "base_vi": "Tinh thần chiến đấu của quân ta. Chỉ báo chuyển sang màu vàng cam khi tinh thần xuống thấp. Rê chuột vào đây để xem nguyên nhân thay đổi gần nhất.",
+      "proposed_vi": "Ý chí chiến đấu của quân bạn; chỉ báo chuyển vàng cam khi chỉ số xuống thấp. Rê chuột lên để xem nguyên nhân thay đổi gần nhất.",
+      "reason": "ui_guide_words campaign will-to-fight descriptor; align exact WILL TO FIGHT heading.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "480",
+          "type": "String",
+          "line": 348833
+        }
+      ],
+      "official_zh": "你军队的战斗意志，偏低时显示为橙色。把指针移上去，可以看到最近一次影响它的事件。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your generals, and which stretch of the front each commands.",
+      "base_vi": "Các tướng dưới quyền và đoạn mặt trận mà từng người phụ trách.",
+      "proposed_vi": "Các tướng phe bạn và đoạn mặt trận mỗi người phụ trách.",
+      "reason": "ui_guide_words general map context; source does not establish personal subordinate relationship.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "532",
+          "type": "String",
+          "line": 349065
+        }
+      ],
+      "official_zh": "你的将领，以及他们各自指挥的战线。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -8418,8 +8674,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 367,
-    "new": 20,
+    "seq": 374,
+    "new": 16,
     "V02_frozen": true
   }
 }
