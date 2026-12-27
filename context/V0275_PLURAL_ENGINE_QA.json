@@ -1,0 +1,309 @@
+{
+  "base": "e95b5c7539c1b614668f7d763baf477b6373cec8",
+  "scope": "Dự án Godot 4.8 headless độc lập; chỉ kiểm chuỗi mẫu, không tải game, không đổi loader hoặc mã trò chơi.",
+  "result": {
+    "engine": "4.8-stable (official)",
+    "templates": 13,
+    "cases": 26,
+    "failed": 0,
+    "english_render_exact": 26,
+    "vi_lookup_exact": 26,
+    "vi_reference_without_suffix_exact": 26,
+    "raw_suffix_visible": 14
+  },
+  "method": "TranslationServer locale vi + Godot String % với số giả 1/2 (hậu tố lấy từ các ví dụ ngôn ngữ đã ghi ở V0275_PLURAL_RENDER_REVIEW); so chuỗi EN, lookup VI, render vẫn truyền hậu tố English và render dùng chuỗi rỗng làm đối chứng. Đối chứng này chỉ mô tả ngôn ngữ, không phải sửa bộ nạp.",
+  "examples": [
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 125,
+      "path": "Translated/01_Game.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 CĂN CỨ BỊ CÔ LẬP",
+      "vi_without_suffix": "1 CĂN CỨ BỊ CÔ LẬP"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 125,
+      "path": "Translated/01_Game.json",
+      "suffix": "S",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 CĂN CỨS BỊ CÔ LẬP",
+      "vi_without_suffix": "2 CĂN CỨ BỊ CÔ LẬP"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 126,
+      "path": "Translated/01_Game.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 CĂN CỨ ĐƯỢC TIẾP TẾ",
+      "vi_without_suffix": "1 CĂN CỨ ĐƯỢC TIẾP TẾ"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 126,
+      "path": "Translated/01_Game.json",
+      "suffix": "S",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 CĂN CỨS ĐƯỢC TIẾP TẾ",
+      "vi_without_suffix": "2 CĂN CỨ ĐƯỢC TIẾP TẾ"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 133,
+      "path": "Translated/01_Game.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 LỆNH CHƯA GÁN PHÍM",
+      "vi_without_suffix": "1 LỆNH CHƯA GÁN PHÍM"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 133,
+      "path": "Translated/01_Game.json",
+      "suffix": "S",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 LỆNHS CHƯA GÁN PHÍM",
+      "vi_without_suffix": "2 LỆNH CHƯA GÁN PHÍM"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 135,
+      "path": "Translated/01_Game.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 ngày trước",
+      "vi_without_suffix": "1 ngày trước"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 135,
+      "path": "Translated/01_Game.json",
+      "suffix": "s",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 ngàys trước",
+      "vi_without_suffix": "2 ngày trước"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 148,
+      "path": "Translated/01_Game.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 giờ trước",
+      "vi_without_suffix": "1 giờ trước"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 148,
+      "path": "Translated/01_Game.json",
+      "suffix": "s",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 giờs trước",
+      "vi_without_suffix": "2 giờ trước"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 217,
+      "path": "Translated/01_Game.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 MỐC LỘ TRÌNH",
+      "vi_without_suffix": "1 MỐC LỘ TRÌNH"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 217,
+      "path": "Translated/01_Game.json",
+      "suffix": "S",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 MỐC LỘ TRÌNHS",
+      "vi_without_suffix": "2 MỐC LỘ TRÌNH"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 556,
+      "path": "Translated/01_Game.json",
+      "suffix": "Y",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "MỖI PHÚT, 1 XE TẢIY",
+      "vi_without_suffix": "MỖI PHÚT, 1 XE TẢI"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 556,
+      "path": "Translated/01_Game.json",
+      "suffix": "IES",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "MỖI PHÚT, 2 XE TẢIIES",
+      "vi_without_suffix": "MỖI PHÚT, 2 XE TẢI"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 42,
+      "path": "Translated/02_UI.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "   [color=#666]1 căn cứ[/color]",
+      "vi_without_suffix": "   [color=#666]1 căn cứ[/color]"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 42,
+      "path": "Translated/02_UI.json",
+      "suffix": "s",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "   [color=#666]2 căn cứs[/color]",
+      "vi_without_suffix": "   [color=#666]2 căn cứ[/color]"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 267,
+      "path": "Translated/02_UI.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 căn cứ và một doanh trại",
+      "vi_without_suffix": "1 căn cứ và một doanh trại"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 267,
+      "path": "Translated/02_UI.json",
+      "suffix": "s",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 căn cứs và một doanh trại",
+      "vi_without_suffix": "2 căn cứ và một doanh trại"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 289,
+      "path": "Translated/02_UI.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "vi_without_suffix": "1 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 289,
+      "path": "Translated/02_UI.json",
+      "suffix": "ES",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 TRẬNES KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "vi_without_suffix": "2 TRẬN KỂ TỪ KHI MỞ TRÒ CHƠI"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 304,
+      "path": "Translated/02_UI.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "đã điều chỉnh 1 thông số.",
+      "vi_without_suffix": "đã điều chỉnh 1 thông số."
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 304,
+      "path": "Translated/02_UI.json",
+      "suffix": "s",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "đã điều chỉnh 2 thông sốs.",
+      "vi_without_suffix": "đã điều chỉnh 2 thông số."
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 330,
+      "path": "Translated/02_UI.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 ĐƠN VỊ",
+      "vi_without_suffix": "1 ĐƠN VỊ"
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 330,
+      "path": "Translated/02_UI.json",
+      "suffix": "S",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 ĐƠN VỊS",
+      "vi_without_suffix": "2 ĐƠN VỊ"
+    },
+    {
+      "count": 1,
+      "en_exact": true,
+      "ordinal": 898,
+      "path": "Translated/04_Extra.json",
+      "suffix": "",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "1 người chơi cùng bạn. Nhấn CHƠI để họ cùng tham gia.",
+      "vi_without_suffix": "1 người chơi cùng bạn. Nhấn CHƠI để họ cùng tham gia."
+    },
+    {
+      "count": 2,
+      "en_exact": true,
+      "ordinal": 898,
+      "path": "Translated/04_Extra.json",
+      "suffix": "s",
+      "vi_lookup_exact": true,
+      "vi_neutral_exact": true,
+      "vi_raw": "2 người chơis cùng bạn. Nhấn CHƠI để họ cùng tham gia.",
+      "vi_without_suffix": "2 người chơi cùng bạn. Nhấn CHƠI để họ cùng tham gia."
+    }
+  ],
+  "limitations": [
+    "Không xác nhận callsite thực tế chạy lookup trước format hay sau format.",
+    "Không bỏ, thay hoặc đánh tráo placeholder trong JSON chính; không tự ghi giá trị rỗng vào suffix key và không dùng ký tự vô hình.",
+    "Cần file/script nạp locale đang dùng hoặc log text thiếu + context từ build đang chạy để đối chiếu."
+  ],
+  "next": "Khi có dữ liệu runtime, phân biệt tra template, tra chuỗi đã render, và cách xử lý context/số nhiều; chỉ kiểm văn bản hiển thị."
+}

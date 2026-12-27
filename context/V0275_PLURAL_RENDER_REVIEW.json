@@ -1,5 +1,5 @@
 {
-  "checked_head": "668c46f2c61de3ddabdff451c80fe80e617550c5",
+  "checked_head": "e95b5c7539c1b614668f7d763baf477b6373cec8",
   "source": "https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/data/defilade.pot",
   "note": "Tiếng Việt không biến đổi danh từ theo số lượng. Với template English có %d danh-từ%s, bản chính vẫn giữ %s để an toàn hợp đồng định dạng, nhưng nếu tham số là hậu tố số nhiều tiếng Anh, bản Việt render cần bỏ hậu tố. Các ví dụ bên dưới là chuỗi giả lập ngôn ngữ với số 1/2, không phải screenshot, không khẳng định runtime. Không thay đổi bộ nạp/game hoặc tự đưa vào catalog, không dùng ký tự vô hình.",
   "explicit_cases": [
@@ -871,5 +871,15 @@
       "action": "render_only; if loader supports context-aware final-string translation or explicit suffix suppression, review samples; do not remove primary placeholder without testing"
     }
   ],
-  "other_fragments": "ARE, IS, ...for, The map's chỉ có tham chiếu Assets/lang/zh_CN.json; chưa đủ context để đặt từ tiếng Việt. TOW đã có override theo ngữ cảnh riêng."
+  "other_fragments": "ARE, IS, ...for, The map's chỉ có tham chiếu Assets/lang/zh_CN.json; chưa đủ context để đặt từ tiếng Việt. TOW đã có override theo ngữ cảnh riêng.",
+  "engine_test": {
+    "report": "context/V0275_PLURAL_ENGINE_QA.json",
+    "independent_godot_version": "4.8-stable (official)",
+    "cases": 26,
+    "templates": 13,
+    "passed": 26,
+    "raw_suffix_visible": 14,
+    "game_runtime_tested": false,
+    "warning": "Nếu bộ nạp Việt hóa tra template trước format và truyền hậu tố English, ví dụ thử có dư S/ES/IES/Y. Không phải kiểm crash hay game .277; cần xác minh cơ chế bộ nạp thật."
+  }
 }

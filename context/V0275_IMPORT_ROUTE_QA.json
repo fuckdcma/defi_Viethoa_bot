@@ -1,5 +1,5 @@
 {
-  "base": "3c5847e795cb393660611a41c144a08bedacc1d6",
+  "base": "e95b5c7539c1b614668f7d763baf477b6373cec8",
   "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
   "references": [
     {
@@ -3926,7 +3926,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 149,
+  "runtime_checklist_count": 161,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3941,7 +3941,7 @@
     "report": "context/V0275_UI_WIDTH_REFERENCE.json",
     "font": "Inter Regular reference @ 18 px",
     "labels": 2688,
-    "flags_before": 285,
+    "flags_before": 278,
     "flags_after": 278,
     "not_game_pixel_budget": true
   },
@@ -3957,9 +3957,18 @@
     "actual_game_runtime_tested": 0
   },
   "runtime_checklist_reconciled": {
-    "exact_candidates": 143,
+    "exact_candidates": 155,
     "context_specific_unfilled": 1,
     "screenshot_font_targets": 5,
     "game_pass": 0
+  },
+  "plural_engine_qa": {
+    "report": "context/V0275_PLURAL_ENGINE_QA.json",
+    "independent_engine": "4.8-stable (official)",
+    "templates": 13,
+    "cases": 26,
+    "passed": 26,
+    "raw_suffix_visible": 14,
+    "not_real_loader": true
   }
 }
