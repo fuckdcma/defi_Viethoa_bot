@@ -1,0 +1,826 @@
+{
+  "scope": "Review existing performance UI for map, load, zoom, overlay, core-switch diagnostics; 15 improvements in display wording and punctuation, no original release changes.",
+  "distinct_existing_keys_reviewed": 363,
+  "source_constant_refs_by_script": {
+    "perf_lab_panel.gdc": 153,
+    "perf_lab_switches.gdc": 112,
+    "perf_map_page.gdc": 46,
+    "perf_overlay.gdc": 13,
+    "perf_zoom_page.gdc": 32,
+    "perf_loads_page.gdc": 39
+  },
+  "source_constant_refs_reviewed": 395,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 39,
+      "english": " Your last move, %s to %s: the frame %.1f → %.1f ms.",
+      "old_vi": " Thao tác vừa rồi, %s sang %s: khung hình %.1f → %.1f ms.",
+      "new_vi": " Thay đổi vừa rồi, %s sang %s: thời gian mỗi khung hình %.1f → %.1f ms.",
+      "reason": "Frame time in milliseconds, not the frame itself.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 326045
+        }
+      ],
+      "chinese_reference": "你上次从 %s 调到 %s：每帧 %.1f → %.1f 毫秒。"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 850,
+      "english": "FROM ZOOM %d",
+      "old_vi": "THU PHÓNG BẮT ĐẦU %d",
+      "new_vi": "NGƯỠNG THU PHÓNG %d",
+      "reason": "Exact zoom cutoff setting; not initial camera position.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 325981
+        }
+      ],
+      "chinese_reference": "起始缩放 %d"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1298,
+      "english": "MULTI-CORE: with it off the battle took %.1f ms a frame longer. That is what your other cores give here.",
+      "old_vi": "ĐA NHÂN: khi tắt, xử lý trận đấu chậm hơn %.1f ms/khung hình. Đó là mức đóng góp của các nhân còn lại.",
+      "new_vi": "ĐA LÕI: khi tắt, xử lý trận đấu chậm hơn %.1f ms/khung hình. Đó là mức đóng góp của các lõi còn lại.",
+      "reason": "Consistent Vietnamese CPU core terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "296",
+          "type": "String",
+          "line": 325009
+        }
+      ],
+      "chinese_reference": "多核：关闭后，战斗每帧多花 %.1f 毫秒。这就是你的其他核心在这里的贡献。"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1925,
+      "english": "The battle's process: %.1f ms a frame",
+      "old_vi": "Xử lý trận đấu: %.1f ms/khung hình",
+      "new_vi": "Tiến trình trận đấu: %.1f ms/khung hình",
+      "reason": "Match parallel label referring to independent process, not generic action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "160",
+          "type": "String",
+          "line": 324557
+        }
+      ],
+      "chinese_reference": "战斗进程：每帧 %.1f 毫秒"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2363,
+      "english": "Where zoomed out begins. Past it the cuts below are in force; %d under it they let go. Your camera is the thin mark.",
+      "old_vi": "Mức bắt đầu thu nhỏ góc nhìn. Khi vượt mức này, áp dụng các mức giảm chi tiết ở dưới; khi thấp hơn %d thì chúng hết hiệu lực. Dấu mảnh là góc nhìn hiện tại của bạn.",
+      "new_vi": "Ngưỡng bắt đầu giảm chi tiết khi thu nhỏ góc nhìn. Vượt ngưỡng sẽ áp dụng các mức giảm bên dưới; thấp hơn ngưỡng %d thì chúng hết hiệu lực. Vạch mảnh chỉ mức thu phóng hiện tại của camera.",
+      "reason": "Clarify threshold and current zoom indicator, preserve hysteresis value.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 325997
+        }
+      ],
+      "chinese_reference": "这里是“缩远”开始的位置。镜头拉远超过它，下方的削减就会生效；回到比它低 %d 的位置时，削减解除。细线是你镜头当前的位置。"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 176,
+      "english": "%.1f ms a frame · held up by %s",
+      "old_vi": "%.1f ms/khung hình · nghẽn ở %s",
+      "new_vi": "%.1f ms/khung hình · bị giới hạn bởi %s",
+      "reason": "Match Held up by label on performance overview; clear bottleneck wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 325315
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 325597
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2616,
+      "english": "Zoom out past FROM ZOOM and drag a row to cut it there; each row reads what your move saved. TIME EACH CUT ",
+      "old_vi": "Thu nhỏ góc nhìn qua ngưỡng THU PHÓNG BẮT ĐẦU rồi kéo thanh ở một dòng để giảm chi tiết; mỗi dòng cho biết thời gian tiết kiệm được. ĐO TỪNG MỤC ",
+      "new_vi": "Thu nhỏ góc nhìn qua NGƯỠNG THU PHÓNG rồi kéo thanh ở một dòng để giảm chi tiết tại mức đó. Mỗi dòng đo thời gian tiết kiệm được. ĐO TỪNG MỤC ",
+      "reason": "Exact revised setting label; preserve continuation whitespace.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_zoom_page.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 326105
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "MULTI-CORE",
+      "base_vi": "Đa nhân",
+      "proposed_vi": "Đa lõi",
+      "reason": "CPU core terminology matches multicore elsewhere.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 97830
+        }
+      ],
+      "chinese_reference": "多核",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MULTI-CORE made no difference in this battle. It works in the big infantry fights.",
+      "base_vi": "Đa nhân không tạo khác biệt trong trận này. Tính năng này hữu ích khi có nhiều bộ binh giao chiến.",
+      "proposed_vi": "Đa lõi không tạo khác biệt trong trận này. Tính năng này hữu ích khi có nhiều bộ binh giao chiến.",
+      "reason": "Direct existing game UI text; consistent CPU core terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "297",
+          "type": "String",
+          "line": 325013
+        }
+      ],
+      "chinese_reference": "多核在这场战斗中没有带来差别。它在大规模步兵战中才会起作用。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "On this map: ",
+      "base_vi": "Trên bản đồ này · ",
+      "proposed_vi": "Trên bản đồ này: ",
+      "reason": "Restore the source colon introducing a list.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 325721
+        }
+      ],
+      "chinese_reference": "本地图：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON: ",
+      "base_vi": "Bản đồ · ",
+      "proposed_vi": "Bản đồ: ",
+      "reason": "Restore colon introducing current map name.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 325805
+        }
+      ],
+      "chinese_reference": "当前地图：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SWITCHED OFF: ",
+      "base_vi": "Đã tắt ",
+      "proposed_vi": "Đã tắt: ",
+      "reason": "Restore colon before disabled-option list.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_overlay.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 325851
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your preset: ",
+      "base_vi": "Mức đồ họa của bạn · ",
+      "proposed_vi": "Mức đồ họa của bạn: ",
+      "reason": "Restore colon before preset name.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "312",
+          "type": "String",
+          "line": 325073
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Zoomed out: ",
+      "base_vi": "Khi thu nhỏ · ",
+      "proposed_vi": "Khi thu nhỏ: ",
+      "reason": "Restore colon introducing measured result.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "314",
+          "type": "String",
+          "line": 325081
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN VIEW",
+      "base_vi": "Trong tầm nhìn",
+      "proposed_vi": "Trong khung nhìn",
+      "reason": "Exact performance object placement selector referring to the camera, not line of sight.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 325335
+        }
+      ],
+      "chinese_reference": "视野内",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 669,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "bound",
+      "current_vi": "tiến luân phiên",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/field_profile.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 38324
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 96412
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": "203",
+          "type": "String",
+          "line": 132460
+        },
+        {
+          "script": "res://scripts/modes/bench_battles.gdc",
+          "constant": "191",
+          "type": "String",
+          "line": 247857
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "165",
+          "type": "String",
+          "line": 324573
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 325323
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 325605
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "1107",
+          "type": "String",
+          "line": 373831
+        },
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 377559
+        }
+      ],
+      "reason": "Performance meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "wall",
+      "current_vi": "tường",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "312",
+          "type": "String",
+          "line": 24029
+        },
+        {
+          "script": "res://scripts/core/clip_share.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 36332
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "998",
+          "type": "String",
+          "line": 48321
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "288",
+          "type": "String",
+          "line": 96620
+        },
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 98088
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "130",
+          "type": "String",
+          "line": 98662
+        },
+        {
+          "script": "res://scripts/core/perf_zoom.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 100166
+        },
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "4463",
+          "type": "String",
+          "line": 128822
+        },
+        {
+          "script": "res://scripts/core/sim_clock.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 134616
+        },
+        {
+          "script": "res://scripts/fx/blood_splat.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 143873
+        },
+        {
+          "script": "res://scripts/fx/strike_mix.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 158907
+        },
+        {
+          "script": "res://scripts/logistics/gambit_base_gun.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 185263
+        },
+        {
+          "script": "res://scripts/logistics/hesco_fob.gdc",
+          "constant": "344",
+          "type": "String",
+          "line": 213061
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 226555
+        },
+        {
+          "script": "res://scripts/mission/mission_works.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 244453
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab_glitch.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 253938
+        },
+        {
+          "script": "res://scripts/modes/sim_lab.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 270384
+        },
+        {
+          "script": "res://scripts/ui/campaign_descent.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 281451
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "291",
+          "type": "String",
+          "line": 324989
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 325375
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 325513
+        },
+        {
+          "script": "res://scripts/vehicles/vehicle_mesh.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 392191
+        },
+        {
+          "script": "res://scripts/world/farm_props.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 412237
+        },
+        {
+          "script": "res://scripts/world/house_deal.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 418178
+        },
+        {
+          "script": "res://scripts/world/trench.gdc",
+          "constant": "214",
+          "type": "String",
+          "line": 435452
+        },
+        {
+          "script": "res://scripts/world/village_house.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 439680
+        },
+        {
+          "script": "res://scripts/world/village_shed.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 440468
+        },
+        {
+          "script": "res://scripts/world/wall_net.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 441138
+        }
+      ],
+      "reason": "Performance meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "Brought back",
+      "current_vi": "Đã đưa trở về",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "307",
+          "type": "String",
+          "line": 276415
+        },
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 325741
+        }
+      ],
+      "reason": "Performance meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "LIVE",
+      "current_vi": "TỨC THỜI",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 272754
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "78",
+          "type": "String",
+          "line": 304406
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "160",
+          "type": "String",
+          "line": 310643
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 324377
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 329317
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "297",
+          "type": "String",
+          "line": 331181
+        },
+        {
+          "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 335339
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 343027
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 354255
+        }
+      ],
+      "reason": "Performance meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "focus",
+      "current_vi": "tiêu điểm",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "295",
+          "type": "String",
+          "line": 101286
+        },
+        {
+          "script": "res://scripts/fx/tiltshift/tiltshift_tuner.gdc",
+          "constant": "167",
+          "type": "String",
+          "line": 159985
+        },
+        {
+          "script": "res://scripts/logistics/gambit_plan.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 201221
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 239833
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 240379
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_outline.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 241613
+        },
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 269018
+        },
+        {
+          "script": "res://scripts/modes/tactical_pause.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 273382
+        },
+        {
+          "script": "res://scripts/ui/auto_battler_page.gdc",
+          "constant": "151",
+          "type": "String",
+          "line": 278751
+        },
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 284975
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "125",
+          "type": "String",
+          "line": 295570
+        },
+        {
+          "script": "res://scripts/ui/end_face.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 302768
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 304346
+        },
+        {
+          "script": "res://scripts/ui/gun_panel.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 307997
+        },
+        {
+          "script": "res://scripts/ui/jet_chip.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 313889
+        },
+        {
+          "script": "res://scripts/ui/lobby_friend_part.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 317315
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "64",
+          "type": "StringName",
+          "line": 318363
+        },
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 318593
+        },
+        {
+          "script": "res://scripts/ui/menu_style.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 322207
+        },
+        {
+          "script": "res://scripts/ui/outpost_panel.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 323291
+        },
+        {
+          "script": "res://scripts/ui/panel_tuck.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 323591
+        },
+        {
+          "script": "res://scripts/ui/patch_notes_view.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 323747
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 325213
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 325243
+        },
+        {
+          "script": "res://scripts/ui/radio_chip.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 327074
+        },
+        {
+          "script": "res://scripts/ui/renderer_line.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 327245
+        },
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 327651
+        },
+        {
+          "script": "res://scripts/ui/ride_menu.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 327883
+        },
+        {
+          "script": "res://scripts/ui/sandbox_card_tuck.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 330563
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 330865
+        },
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 332811
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 334199
+        },
+        {
+          "script": "res://scripts/ui/step_way.gdc",
+          "constant": "42",
+          "type": "StringName",
+          "line": 338613
+        },
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 339463
+        },
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 351095
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 353875
+        },
+        {
+          "script": "res://scripts/world/trench.gdc",
+          "constant": "196",
+          "type": "StringName",
+          "line": 435400
+        }
+      ],
+      "reason": "Performance meaning differs from other contexts; no global override without actual display/source binding."
+    }
+  ]
+}

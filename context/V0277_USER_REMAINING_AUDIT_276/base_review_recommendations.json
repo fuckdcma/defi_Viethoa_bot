@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 661,
+  "proposed_count": 669,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13745,6 +13745,134 @@
       ],
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MULTI-CORE",
+      "base_vi": "Đa nhân",
+      "proposed_vi": "Đa lõi",
+      "reason": "CPU core terminology matches multicore elsewhere.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_lab_switches.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 97830
+        }
+      ],
+      "chinese_reference": "多核",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MULTI-CORE made no difference in this battle. It works in the big infantry fights.",
+      "base_vi": "Đa nhân không tạo khác biệt trong trận này. Tính năng này hữu ích khi có nhiều bộ binh giao chiến.",
+      "proposed_vi": "Đa lõi không tạo khác biệt trong trận này. Tính năng này hữu ích khi có nhiều bộ binh giao chiến.",
+      "reason": "Direct existing game UI text; consistent CPU core terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "297",
+          "type": "String",
+          "line": 325013
+        }
+      ],
+      "chinese_reference": "多核在这场战斗中没有带来差别。它在大规模步兵战中才会起作用。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "On this map: ",
+      "base_vi": "Trên bản đồ này · ",
+      "proposed_vi": "Trên bản đồ này: ",
+      "reason": "Restore the source colon introducing a list.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 325721
+        }
+      ],
+      "chinese_reference": "本地图：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ON: ",
+      "base_vi": "Bản đồ · ",
+      "proposed_vi": "Bản đồ: ",
+      "reason": "Restore colon introducing current map name.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_map_page.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 325805
+        }
+      ],
+      "chinese_reference": "当前地图：",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SWITCHED OFF: ",
+      "base_vi": "Đã tắt ",
+      "proposed_vi": "Đã tắt: ",
+      "reason": "Restore colon before disabled-option list.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_overlay.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 325851
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your preset: ",
+      "base_vi": "Mức đồ họa của bạn · ",
+      "proposed_vi": "Mức đồ họa của bạn: ",
+      "reason": "Restore colon before preset name.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "312",
+          "type": "String",
+          "line": 325073
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Zoomed out: ",
+      "base_vi": "Khi thu nhỏ · ",
+      "proposed_vi": "Khi thu nhỏ: ",
+      "reason": "Restore colon introducing measured result.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "314",
+          "type": "String",
+          "line": 325081
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IN VIEW",
+      "base_vi": "Trong tầm nhìn",
+      "proposed_vi": "Trong khung nhìn",
+      "reason": "Exact performance object placement selector referring to the camera, not line of sight.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 325335
+        }
+      ],
+      "chinese_reference": "视野内",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15590,8 +15718,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 542,
-    "new": 2,
+    "seq": 543,
+    "new": 8,
     "V02_frozen": true
   }
 }
