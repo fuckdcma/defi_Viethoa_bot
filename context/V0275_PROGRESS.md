@@ -336,3 +336,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 162 (27/12 VN): 16 hiệu đính các nhãn thẻ binh sĩ/chỉ huy và DEFILADE LENS, 16 sửa catalog, 24 mục kiểm tra runtime. Đối chiếu tài liệu chính tác giả DefiladeSE/Godot 4.7; bảng riêng 1963 khóa catalog có bản Việt nhưng không nằm trong dictionary chính exact. 162 cờ độ dài và 157 ký tự ngoài ASCII cần đối chiếu font; không kiểm thực tế.
 
 - Batch 163 (27/12 VN): 25 từ rõ nghĩa nguồn-only và 10 quyết định giữ nguồn dựa trên lệnh/tên file/tag/panel. Thống kê 632 token Review chữ thường còn chờ: 381 xuất hiện trong ít nhất một khóa nhiều từ có bản Việt, 227 không tìm thấy trong chuỗi đa từ; 0 exact POT .275. Không coi là đã dịch/không hiển thị.
+
+- Batch 164 (27/12 VN): 31 từ đơn có đối chiếu đa từ, 46 quyết định dạng nguồn: 17 token viết liền có nhãn phân tách đã dịch (POT exact) và 29 chuỗi đậm dạng tên/handle. Không coi các token/tên đó đã dịch hoặc chứng minh không hiển thị.
