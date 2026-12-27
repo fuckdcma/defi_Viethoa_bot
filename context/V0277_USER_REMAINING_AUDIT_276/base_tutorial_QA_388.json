@@ -1,0 +1,279 @@
+{
+  "build": "27690032",
+  "scope": "Exact game tutorial UI and economy, social/rescue and camera text. Review-only, no game logic or actual weapon advice.",
+  "new_base_proposals": [
+    {
+      "english": "A base near the flags earns more from every load, and it is easier for the enemy to reach. Keep men inside it, a base with nobody in it can be taken.",
+      "base_vi": "Căn cứ gần cờ nhận được nhiều tiếp tế hơn mỗi chuyến, nhưng địch cũng dễ tiếp cận hơn. Hãy để quân trấn giữ, vì căn cứ bỏ trống có thể bị chiếm.",
+      "proposed_vi": "Căn cứ gần các cứ điểm thu được nhiều điểm tiếp tế hơn mỗi chuyến hàng, nhưng địch cũng dễ tiếp cận hơn. Hãy để quân giữ căn cứ; căn cứ bỏ trống có thể bị chiếm.",
+      "reason": "first_battle_lines #101 resource reward game explanation, match SUPPLY currency terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 259382
+        }
+      ],
+      "official_zh": "靠近据点的基地每车补给收益更高，但敌人也更容易打过来。基地里要留人，没人驻守的基地会被夺走。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A squad costs supply and it costs men. MEN up here is your manpower, every soldier you train comes out of it and it fills back up by itself, faster for each capture point you hold.",
+      "base_vi": "Mỗi tiểu đội tiêu tốn tiếp tế và quân số. Mỗi lính được huấn luyện sẽ trừ vào mục Quân số phía trên. Quân số tự hồi, càng giữ nhiều cứ điểm càng hồi nhanh.",
+      "proposed_vi": "Huấn luyện một tiểu đội tốn điểm tiếp tế và quân số dự trữ. Mục QUÂN SỐ phía trên là nguồn quân của bạn; mỗi lính được huấn luyện đều trừ vào đó. Nguồn quân tự bổ sung, càng giữ nhiều cứ điểm càng bổ sung nhanh.",
+      "reason": "first_battle_lines #83 explicitly currency and replenishable manpower, distinguish reserve recruitment pool from active army cap.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 260014
+        }
+      ],
+      "official_zh": "组建小队需要消耗补给和兵员。上方的【兵员】就是你的兵源储备，你训练的每一名士兵都会从中扣除。它会自动恢复，你占领的据点越多，恢复速度就越快。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A supply drop is coming down",
+      "base_vi": "Vật tư đang được thả xuống",
+      "proposed_vi": "Một kiện tiếp tế đang được thả xuống",
+      "reason": "first_battle_steps #279 physical crate notification, not generic materials.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "279",
+          "type": "String",
+          "line": 260954
+        }
+      ],
+      "official_zh": "空投补给正在落下",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Ammunition costs you nothing, your men carry their own and when they run low they walk back to a base and refill from its crates, which the lorries keep full.",
+      "base_vi": "Đạn được cấp miễn phí. Lính tự mang đạn và khi sắp hết sẽ về căn cứ lấy thêm từ các thùng đạn mà xe tải bổ sung thường xuyên.",
+      "proposed_vi": "Đạn không tiêu tốn điểm tiếp tế. Lính tự mang đạn, khi sắp hết sẽ quay về căn cứ lấy thêm từ các hòm đạn được xe tải bổ sung thường xuyên.",
+      "reason": "first_battle_lines #85 explicit ammo free in game economy.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 260022
+        }
+      ],
+      "official_zh": "弹药无需消耗你的资源；士兵们随身携带弹药，若弹药不足，他们会返回基地，从基地内的弹药箱中进行补充——而这些弹药箱始终由卡车负责补满。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Bodies, wrecks, craters and tracks stay for the whole match, wrecks are cover and bullets leave little pits in the ground.",
+      "base_vi": "Thi thể, xác xe, hố bom và vệt bánh xe tồn tại suốt trận. Xác xe có thể dùng làm chỗ nấp. Đạn để lại vết lõm nhỏ trên đất.",
+      "proposed_vi": "Thi thể, xác xe, hố nổ và dấu vết tồn tại suốt trận. Xác xe là chỗ nấp; đạn để lại những vết lõm nhỏ trên mặt đất.",
+      "reason": "loading_tips #77 graphics/world persistence description, crater generic rather than only bomb crater.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 316403
+        }
+      ],
+      "official_zh": "尸体、残骸、弹坑和痕迹在整个对局都将保留；残骸可作为掩体，子弹则会在地面上留下细小的凹坑。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Build a medic tent, click it and press TRAIN MEDEVAC, stretcher bearers will run out and carry your wounded back, select the tent and right click the ground to set where they pick them up.",
+      "base_vi": "Xây lều quân y, chọn lều rồi bấm Huấn luyện tổ tải thương. Tổ sẽ chạy ra đưa thương binh về. Chọn lều rồi nhấn chuột phải xuống đất để đặt điểm gom thương binh.",
+      "proposed_vi": "Xây lều quân y, nhấp vào lều rồi bấm HUẤN LUYỆN TỔ TẢI THƯƠNG. Lính cáng thương sẽ chạy ra đưa thương binh về. Chọn lều rồi nhấp chuột phải xuống đất để đặt điểm gom thương binh.",
+      "reason": "loading_tips #38 game UI, specify stretcher bearers and exact TRAIN MEDEVAC label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 316239
+        }
+      ],
+      "official_zh": "建一座医疗帐篷，点击它，按【训练医疗后送】，担架兵就会跑出去把你的伤员抬回来。选中帐篷后右键点击地面，可以设定接伤员的位置。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Clearing the rooms takes a while, so let them finish.",
+      "base_vi": "Việc lục soát từng phòng cần chút thời gian. Hãy đợi họ hoàn tất.",
+      "proposed_vi": "Kiểm soát các căn phòng cần một chút thời gian, hãy chờ họ hoàn tất.",
+      "reason": "first_battle_lines #29 clear rooms game state, not a search/lục soát.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 259774
+        }
+      ],
+      "official_zh": "清理房间需要些时间，让他们解决吧。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "INFANTRY is one big city, street by street, room by room.",
+      "base_vi": "Bộ binh diễn ra trong một thành phố lớn, qua từng con phố và từng căn phòng.",
+      "proposed_vi": "Chế độ BỘ BINH diễn ra trong một thành phố lớn, qua từng con phố, từng căn phòng.",
+      "reason": "loading_tips #85 INFANTRY is specific game mode, not generic troops.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 316439
+        }
+      ],
+      "official_zh": "在【步兵模式】模式下，整座城市都是战场，你得逐街推进，逐屋争夺。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "In CONQUEST both sides start with 150 tickets, hold more flags than the enemy and his tickets start bleeding away.",
+      "base_vi": "Trong chế độ Chiếm cứ điểm, mỗi phe bắt đầu với 150 điểm trận. Phe giữ ít cờ hơn sẽ dần mất điểm.",
+      "proposed_vi": "Trong chế độ CHIẾM CỨ ĐIỂM, mỗi phe có 150 điểm lực lượng ban đầu. Nếu giữ nhiều cứ điểm hơn địch, điểm lực lượng của địch sẽ giảm dần.",
+      "reason": "loading_tips #70 fictional match score. Align TICKETS=ĐIỂM LỰC LƯỢNG and CONQUEST=Chiếm cứ điểm; preserve 150.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "70",
+          "type": "String",
+          "line": 316375
+        }
+      ],
+      "official_zh": "在“征服”模式中，双方初始各有 150 点数；若己方占领的旗帜数量多于敌方，敌方的点数便会开始持续流失。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Nothing pops out of the ground, place a building and your men walk over and build it by hand, even in the middle of a fight.",
+      "base_vi": "Sau khi bạn đặt công trình, lính phải đi tới đó xây, kể cả khi đang giao tranh.",
+      "proposed_vi": "Công trình không tự xuất hiện ngay trên mặt đất; sau khi bạn đặt, lính phải tới đó tự tay xây, kể cả khi đang giao tranh.",
+      "reason": "loading_tips #67 game construction timing; restore not instant clause.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 316359
+        }
+      ],
+      "official_zh": "没有任何东西会凭空从地里冒出来；当你放置一座建筑后，你的士兵会走过去亲手将其建造起来，即便是在战斗中也不例外。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Select some men and press CREATE SQUAD or shift and S, they become one squad with a leader and move and fight together.",
+      "base_vi": "Chọn một nhóm lính rồi bấm Lập tiểu đội hoặc nhấn Shift+S. Họ sẽ lập đội có người chỉ huy, cùng di chuyển và chiến đấu.",
+      "proposed_vi": "Chọn một nhóm lính rồi nhấn LẬP TIỂU ĐỘI hoặc Shift+S. Họ trở thành một tiểu đội có tiểu đội trưởng, cùng di chuyển và chiến đấu.",
+      "reason": "loading_tips #11 exact control and unit scale.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "11",
+          "type": "String",
+          "line": 316083
+        }
+      ],
+      "official_zh": "选中几名士兵，按【组建小队】或 shift 加 S，他们就会组成一个有队长的小队，一起行动、一起作战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "That enemy soldier has given up and he is your prisoner now. He walks to your nearest base by himself with his hands up.",
+      "base_vi": "Tên lính địch kia đã đầu hàng. Giờ là tù binh của bạn, anh ta sẽ tự giơ tay đi về căn cứ gần nhất.",
+      "proposed_vi": "Người lính địch đó đã đầu hàng và trở thành tù binh của bạn. Anh ta sẽ tự giơ tay đi về căn cứ gần nhất của bạn.",
+      "reason": "first_battle_lines #123 neutral instructor register; preserve surrender state, destination is player’s nearest base.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "123",
+          "type": "String",
+          "line": 259478
+        }
+      ],
+      "official_zh": "那名敌兵投降了，现在是你的俘虏。他会举着双手自己走到你最近的基地。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The capture point is yours and it shows up here. Each point you hold adds men to your manpower, next to it.",
+      "base_vi": "Bạn đã chiếm được cứ điểm. Điểm vừa chiếm hiện ở phía trên. Mỗi điểm bạn giữ đều bổ sung quân số ở bên cạnh.",
+      "proposed_vi": "Cứ điểm đã thuộc về bạn và được hiển thị tại đây. Mỗi cứ điểm giữ được giúp bổ sung nguồn quân số dự trữ ở bên cạnh.",
+      "reason": "first_battle_lines #91 HUD tutorial, clarify recruitment pool rather than active count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 260050
+        }
+      ],
+      "official_zh": "据点归你了，会显示在这里。你占领的每个据点都会给你的人力增加兵员，数字就在旁边。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The enemy general did nothing during this lesson. Keep playing and he starts fighting back, or start a skirmish of your own.",
+      "base_vi": "Trong suốt bài tập này, tướng địch vẫn án binh bất động. Nếu bạn chơi tiếp, quân địch sẽ phản công. Bạn cũng có thể tự mở một trận giao tranh mới.",
+      "proposed_vi": "Chỉ huy địch không hành động trong bài hướng dẫn này. Nếu chơi tiếp, chỉ huy ấy sẽ bắt đầu giao chiến với bạn; hoặc tự mở một trận giao tranh mới.",
+      "reason": "coach #280 final tutorial, fighting back does not necessarily mean counterattack.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/coach.gdc",
+          "constant": "280",
+          "type": "String",
+          "line": 290388
+        }
+      ],
+      "official_zh": "本课中敌方将领一直按兵不动。继续游戏，他就会开始反击；你也可以自己开一局遭遇战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "You lost that squad, so here is another one.",
+      "base_vi": "Tiểu đội ấy đã bị tiêu diệt. Tôi điều cho bạn một tiểu đội khác.",
+      "proposed_vi": "Bạn đã mất tiểu đội đó, đây là một tiểu đội khác.",
+      "reason": "first_battle_lines #131 fallback tutorial; source does not assert every member was killed.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "131",
+          "type": "String",
+          "line": 259514
+        }
+      ],
+      "official_zh": "你失去了那个小队，这里给你补一个。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your prisoner has reached your base. You get supplies for him, and the base he came from shows on your map for a few seconds.",
+      "base_vi": "Tù binh đã về đến căn cứ. Bạn nhận được tiếp tế và vị trí căn cứ xuất phát của anh ta sẽ hiện trên bản đồ trong vài giây.",
+      "proposed_vi": "Tù binh đã tới căn cứ của bạn. Bạn nhận được điểm tiếp tế và căn cứ xuất phát của anh ta sẽ hiện trên bản đồ vài giây.",
+      "reason": "first_battle_lines #125 game reward, distinguish currency from physical goods.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "125",
+          "type": "String",
+          "line": 259486
+        }
+      ],
+      "official_zh": "你的俘虏已经到达基地。你会因此获得补给，他原来所在的基地也会在你的地图上显示几秒钟。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Zoom all the way in and you hear the field around your men, crickets, grasshoppers and the odd bird.",
+      "base_vi": "Thu góc nhìn sát mặt đất để nghe tiếng dế, châu chấu và đôi lúc có tiếng chim quanh lính.",
+      "proposed_vi": "Phóng góc nhìn sát mặt đất để nghe tiếng dế, châu chấu và đôi lúc có tiếng chim quanh lính.",
+      "reason": "loading_tips #81 camera and ambient sound; not thu nhỏ.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 316423
+        }
+      ],
+      "official_zh": "将视角完全拉近，你便能听见环绕在你部下身边的自然音效——蟋蟀、蚱蜢，偶尔还能听到几声鸟鸣。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
