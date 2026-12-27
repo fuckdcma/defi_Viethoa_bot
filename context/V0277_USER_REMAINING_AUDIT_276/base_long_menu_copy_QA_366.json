@@ -1,0 +1,327 @@
+{
+  "build": "27690032",
+  "scope": "Verified longer player-facing lobby, mode and report text (source wording only, no external actions). Review-only.",
+  "new_base_proposals": [
+    {
+      "english": " An open seat stays empty: add bots to a side, and click a bot to change its personality.",
+      "base_vi": " Vị trí trống sẽ được giữ nguyên. Thêm máy vào phe rồi nhấp vào máy để đổi tính cách.",
+      "proposed_vi": " Chỗ trống không tự được lấp. Thêm AI vào một phe rồi nhấp vào AI để đổi tính cách.",
+      "reason": "lobby_page #219 empty-seat explanation, player adds AI bots. Maintain leading space and consistent AI wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "219",
+          "type": "String",
+          "line": 317923
+        }
+      ],
+      "official_zh": "空位不会自动填补：给一方添加机器人，点击机器人可更改它的性格。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": " An open seat stays empty: add bots to a side, and click a bot to take it out.",
+      "base_vi": " Vị trí trống sẽ được giữ nguyên. Thêm máy vào phe, nhấp vào máy để xóa.",
+      "proposed_vi": " Chỗ trống không tự được lấp. Thêm AI vào một phe rồi nhấp vào AI để loại khỏi phe.",
+      "reason": "lobby_page #224 distinct remove-bot action, not delete whole player profile.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 317947
+        }
+      ],
+      "official_zh": "空位不会自动填补：给一方添加机器人，点击机器人可将其移除。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": " The AI general takes the empty seat.",
+      "base_vi": " Tướng máy nhận vị trí trống.",
+      "proposed_vi": " Chỉ huy AI sẽ nhận chỗ trống.",
+      "reason": "lobby_page #202 explicit AI commander, glossary Chỉ huy AI. Preserve leading space.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "202",
+          "type": "String",
+          "line": 317855
+        }
+      ],
+      "official_zh": "AI 将领会接管这个空位。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A set of missions, each briefed on the war table before it.",
+      "base_vi": "Xem chỉ thị trên sa bàn trước mỗi nhiệm vụ trong chiến dịch.",
+      "proposed_vi": "Một chuỗi nhiệm vụ, mỗi nhiệm vụ đều có phần phổ biến kế hoạch trên sa bàn trước khi bắt đầu.",
+      "reason": "tester_menu #138 campaign mode description. Preserve set of missions and mission briefing, not only imperative Xem chỉ thị.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "138",
+          "type": "String",
+          "line": 339723
+        }
+      ],
+      "official_zh": "一系列任务，每个任务开始前都会在作战沙盘上进行简报。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "About two thirds more ground. Can overload weaker systems, so HIGH or below is advised.",
+      "base_vi": "Diện tích lớn hơn khoảng hai phần ba. Máy yếu nên đặt đồ họa ở mức Cao trở xuống.",
+      "proposed_vi": "Diện tích lớn hơn khoảng hai phần ba. Có thể làm máy yếu quá tải, nên chọn mức đồ họa Cao trở xuống.",
+      "reason": "tester_menu graphics/map size recommendation. Restore explicit overload possibility, not simply lower settings.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "142",
+          "type": "String",
+          "line": 339743
+        }
+      ],
+      "official_zh": "面积多出约三分之二。可能让低配电脑不堪重负，建议画质设为【高】或更低。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Against the AI general. A friend on your side makes it 2v2 co-op.",
+      "base_vi": "Đấu với tướng máy. Mời bạn vào cùng phe để chơi phối hợp 2 đấu 2.",
+      "proposed_vi": "Đấu với chỉ huy AI. Có bạn bè vào cùng phe sẽ thành chế độ phối hợp 2v2.",
+      "reason": "lobby_page co-op mode explanation; maintain exact 2v2 and AI term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "211",
+          "type": "String",
+          "line": 317891
+        }
+      ],
+      "official_zh": "对抗 AI 将领。有好友加入你这一方，就变成 2v2 合作。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Co-op against the AI general. Sit on the other side to play against each other.",
+      "base_vi": "Cùng đấu với tướng máy. Chọn phe đối diện để đấu với nhau.",
+      "proposed_vi": "Phối hợp chống lại chỉ huy AI. Chọn phe đối diện để đấu với nhau.",
+      "reason": "lobby_page alternate team assignment. Consistent AI nomenclature.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "215",
+          "type": "String",
+          "line": 317907
+        }
+      ],
+      "official_zh": "合作对抗 AI 将领。坐到另一方，就能互相对战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Build bases and bring up supply until the map is yours.",
+      "base_vi": "Xây căn cứ, tiếp tế cho tiền tuyến và giành quyền kiểm soát bản đồ.",
+      "proposed_vi": "Xây căn cứ và đưa tiếp tế tới cho đến khi kiểm soát toàn bộ bản đồ.",
+      "reason": "tester_menu #129 conquest description. Source does not specify only frontline supply.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 339683
+        }
+      ],
+      "official_zh": "建造基地、运送补给，直到拿下整张地图。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No open games from a host by that name. Type the start of their Steam name.",
+      "base_vi": "Không có phòng mở nào của người này. Hãy nhập phần đầu tên Steam của họ.",
+      "proposed_vi": "Không tìm thấy phòng công khai của chủ phòng có tên đó. Hãy nhập phần đầu tên Steam của họ.",
+      "reason": "lobby_page #112 public-room search, align Open games = Phòng công khai.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 317519
+        }
+      ],
+      "official_zh": "没有找到这个房主的公开房间。请输入对方 Steam 名称的开头部分。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No open games of what the rows above ask for. Change them to see more.",
+      "base_vi": "Không có phòng mở phù hợp. Hãy đổi bộ lọc ở trên.",
+      "proposed_vi": "Không có phòng công khai phù hợp. Hãy đổi bộ lọc ở trên để xem thêm.",
+      "reason": "lobby_page #113 public-room filters, restore see more.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "113",
+          "type": "String",
+          "line": 317523
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No open games right now. Host one, or wait here: the list looks again every few seconds.",
+      "base_vi": "Chưa có phòng mở. Bạn có thể tạo phòng hoặc chờ danh sách tự cập nhật sau vài giây.",
+      "proposed_vi": "Hiện chưa có phòng công khai. Hãy tạo phòng hoặc chờ tại đây, danh sách sẽ tự cập nhật sau mỗi vài giây.",
+      "reason": "lobby_page #114 public room list periodic refresh; preserve exact meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 317527
+        }
+      ],
+      "official_zh": "目前没有公开房间。你可以创建一个，或在这里等待：列表每隔几秒会自动刷新。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No recordings found on this computer yet. Record a match with any recorder and it shows up here, or pick a file.",
+      "base_vi": "Máy này chưa có bản ghi nào. Hãy ghi một trận bằng công cụ bạn chọn hoặc chọn tệp có sẵn.",
+      "proposed_vi": "Máy này chưa tìm thấy bản ghi nào. Dùng công cụ ghi hình bất kỳ để ghi một trận, video sẽ xuất hiện ở đây; hoặc chọn tệp có sẵn.",
+      "reason": "clip_share_panel #52, prior omits recorded video automatically appears here.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 289878
+        }
+      ],
+      "official_zh": "这台电脑上还没有找到任何录像。用任意录制软件录下一场对局，它就会出现在这里；你也可以直接选择文件。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Sit on one side to play together against the AI, or on both to play each other.",
+      "base_vi": "Chọn cùng phe để đấu máy hoặc chia phe để đấu với nhau.",
+      "proposed_vi": "Chọn cùng phe để phối hợp với nhau chống AI, hoặc chia hai phe để đấu với nhau.",
+      "reason": "lobby_page team seat UI, align AI rather than Máy.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "216",
+          "type": "String",
+          "line": 317911
+        }
+      ],
+      "official_zh": "都坐在同一方即可一起对抗 AI，分坐两方则互相对战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The AI plays all three sides.",
+      "base_vi": "Máy điều khiển cả ba phe.",
+      "proposed_vi": "AI điều khiển cả ba phe.",
+      "reason": "tester_menu #276 match existing all six/both sides variants and AI glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "276",
+          "type": "String",
+          "line": 340187
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Twenty squads of five drop in and the last one standing wins.",
+      "base_vi": "20 tiểu đội, mỗi đội 5 người, cùng đổ bộ. Đội trụ lại cuối cùng chiến thắng.",
+      "proposed_vi": "Hai mươi tiểu đội, mỗi tiểu đội năm người, nhảy dù xuống. Tiểu đội trụ lại cuối cùng thắng.",
+      "reason": "tester_menu #131 royale description, actual game parachute entry; source number words preserved.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "131",
+          "type": "String",
+          "line": 339695
+        }
+      ],
+      "official_zh": "二十支五人小队一起空降，最后存活的小队获胜。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "West, East and the Rebels, every side against the other two.",
+      "base_vi": "Tây, Đông và quân nổi dậy, mỗi phe chống lại hai phe kia.",
+      "proposed_vi": "Phe Phương Tây, phe Phương Đông và phe Nổi dậy; mỗi phe đấu với hai phe còn lại.",
+      "reason": "lobby_page #221 and exact %s variant #205 already canonical translated with established faction glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "221",
+          "type": "String",
+          "line": 317935
+        }
+      ],
+      "official_zh": "西方、东方和叛军，每一方都对抗另外两方。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR INFANTRY ARE GONE AND YOU HAVE NO BASE",
+      "base_vi": "Bạn đã mất hết bộ binh và căn cứ",
+      "proposed_vi": "Bạn không còn bộ binh và cũng không có căn cứ",
+      "reason": "match_end #95 loss condition: no infantry and no base, not necessarily loss of a previously possessed base.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 319955
+        }
+      ],
+      "official_zh": "你的步兵已全军覆没，也没有基地了",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your note comes to us with a picture of your screen and the match so far.",
+      "base_vi": "Ghi chú được gửi kèm ảnh màn hình và dữ liệu trận đấu đến lúc bạn báo lỗi.",
+      "proposed_vi": "Chúng tôi sẽ nhận ghi chú của bạn kèm ảnh chụp màn hình và dữ liệu trận đấu tính đến lúc đó.",
+      "reason": "report_guide #82 explicit recipient and attached information; preserve transparency of report submission.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 327735
+        }
+      ],
+      "official_zh": "你的备注会连同一张屏幕截图和目前的对局记录一起发给我们。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "press M in a match to mark a moment for it",
+      "base_vi": "Trong trận, bấm M để đánh dấu thời điểm đó",
+      "proposed_vi": "trong trận, nhấn M để đánh dấu một thời điểm cho báo cáo trận đấu",
+      "reason": "pause_menu #95 report-related marking, official 为战报标记某一时刻. Restore report referent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 324277
+        }
+      ],
+      "official_zh": "对局中按 M 为战报标记某一时刻",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "starts after a count of three",
+      "base_vi": "bắt đầu sau khi đếm đến ba",
+      "proposed_vi": "tiếp tục sau khi đếm đến ba",
+      "reason": "pause_menu #120 resume countdown, not initial match launch.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/pause_menu.gdc",
+          "constant": "120",
+          "type": "String",
+          "line": 323913
+        }
+      ],
+      "official_zh": "倒数三秒后继续",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
