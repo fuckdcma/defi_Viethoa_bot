@@ -451,3 +451,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 215: sửa 15 nhãn/mô tả UI và log theo exact POT (máy chạy trận, chỉ huy AI, điểm/cấp trang bị, ghép số AI, góc nhìn đẳng cự).
 
 - Lô 216: sửa 9 nhãn UI, quan trọng WORKSHOP không phải nhà sửa chữa và Save every match nằm trong REPORTS. Đồng bộ variant THE WORKSHOP.
+
+- Lô 217: sửa 13 mục UI/mô tả theo POT, gồm Metal (API, không phải kim loại), kích thước bản đồ cố định, dải nhận diện màu, bàn chiến dịch.

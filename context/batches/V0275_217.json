@@ -1,0 +1,132 @@
+{
+  "batch": 217,
+  "base": "247f717e046bbf287582a177c2a5a90c2a1b8c50",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 13,
+  "notes": "Rà các mục renderer, map preset, lobby tên phe và brief mission. Sửa Metal vốn bị dịch nhầm thành vật liệu; giữ tên API Apple. Tên war table thống nhất theo nguồn.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 6
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 407,
+      "key": ". The same kit as yours fights as the %s, in %s bands.",
+      "before": ". Trang bị giống quân ta chiến đấu với tư cách %s, theo %s dải.",
+      "after": ". Phe %s dùng trang bị giống phe bạn, với dải nhận diện màu %s.",
+      "reason": "POT tester_menu:3389, :3402 colour names; bands = coloured team identification, not abstract ranges."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 618,
+      "key": "A set of missions, each briefed on the war table before it.",
+      "before": "Một chuỗi nhiệm vụ, mỗi nhiệm vụ được giới thiệu tại bàn chiến sự trước khi bắt đầu.",
+      "after": "Một chuỗi nhiệm vụ, mỗi nhiệm vụ được phổ biến tại bàn chiến dịch trước khi bắt đầu.",
+      "reason": "POT tester_menu:569, official UI briefing; consistent war table = bàn chiến dịch."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1168,
+      "key": "Build bases and bring up supply until the map is yours.",
+      "before": "Xây căn cứ và đưa tiếp tế lên cho đến khi kiểm soát bản đồ.",
+      "after": "Xây căn cứ và tổ chức tiếp tế cho đến khi kiểm soát toàn bộ bản đồ.",
+      "reason": "POT tester_menu:560; concise natural objective description."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3235,
+      "key": "Mission by mission, briefed on the war table.",
+      "before": "Từng nhiệm vụ được giới thiệu tại bàn chiến sự.",
+      "after": "Lần lượt từng nhiệm vụ, đều được phổ biến tại bàn chiến dịch.",
+      "reason": "Exact legacy POT and campaign briefing; glossary consistency."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3736,
+      "key": "ONE SIZE",
+      "before": "MỘT KÍCH THƯỚC",
+      "after": "KÍCH THƯỚC CỐ ĐỊNH",
+      "reason": "POT tester_menu:2538; map fixed size unlike editable map size. Exact source descriptions list fixed km."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3737,
+      "key": "One size, 1.5 km across. Longer to build than the village.",
+      "before": "Một kích thước, rộng 1,5 km. Tạo lâu hơn bản đồ làng.",
+      "after": "Kích thước cố định, rộng 1,5 km. Tạo bản đồ lâu hơn bản đồ làng.",
+      "reason": "POT tester_menu:2526; fixed map size."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3738,
+      "key": "One size, 1.7 km across. Longer to build than the village.",
+      "before": "Một kích thước, rộng 1,7 km. Tạo lâu hơn bản đồ làng.",
+      "after": "Kích thước cố định, rộng 1,7 km. Tạo bản đồ lâu hơn bản đồ làng.",
+      "reason": "POT tester_menu:2518,2524,2525; fixed map size."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3739,
+      "key": "One size, 2.2 km across. Longer to build, hard on weak systems.",
+      "before": "Một kích thước, rộng 2,2 km. Tạo lâu hơn và nặng trên máy cấu hình thấp.",
+      "after": "Kích thước cố định, rộng 2,2 km. Tạo bản đồ lâu hơn và nặng trên máy cấu hình thấp.",
+      "reason": "POT tester_menu:2519–2522; fixed map size."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4488,
+      "key": "SET WITH THE MAP",
+      "before": "ĐẶT THEO BẢN ĐỒ",
+      "after": "THEO THIẾT LẬP BẢN ĐỒ",
+      "reason": "POT tester_menu:2538 in map size selection, value controlled by map rather than fixed size."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4643,
+      "key": "SNOW FARMS",
+      "before": "NÔNG TRẠI TUYẾT",
+      "after": "NÔNG TRẠI PHỦ TUYẾT",
+      "reason": "POT tester_menu:214 map title; snow describes environment."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5528,
+      "key": "their RETURN CODE",
+      "before": "MÃ KẾT NỐI LẠI của họ",
+      "after": "MÃ KẾT NỐI LẠI của người chơi đó",
+      "reason": "POT tester_menu:1653, input field for player; pronoun clarity."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2067,
+      "key": "METAL",
+      "before": "KIM LOẠI",
+      "after": "METAL (APPLE)",
+      "reason": "POT tester_menu:2404 lists DIRECT3D 12, VULKAN, METAL as renderers. Metal is Apple's proper API name, not material. https://developer.apple.com/metal/"
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2068,
+      "key": "Metal",
+      "before": "Kim loại",
+      "after": "Metal (Apple)",
+      "reason": "Exact same renderer menu line, proper API name. https://developer.apple.com/metal/"
+    }
+  ]
+}
