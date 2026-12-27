@@ -396,3 +396,8 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 197 — đối chiếu thêm nhãn nguồn
 - 31 khóa mới, gồm các từ kỹ thuật/giao diện có đối chiếu rõ và biến thể chữ thường; chưa kiểm thử ở runtime.
+
+### Lô 198 — kiểm toán độc lập và đồng bộ thống kê
+- Main bản dịch trước audit: `755dea0791a5da37f9daaddb21b8ed256069d311`. 24.687/30.022 (82.23%) khóa có giá trị, 24.666 khác nguồn, 21 dạng nguyên văn; 90 khóa mới, 12 lượt sửa cũ, 12 quyết định dạng nguồn. Bản cũ 22.603/27.634, delta 2.084/2.388.
+- 5.335 khóa trống; 3.036 quyết định có căn cứ dạng nguồn và 2.299 chưa quyết định, không phải bằng chứng không hiển thị. Catalog 12.042 ứng viên, 10.079 trùng khóa với bản chính, 0 mâu thuẫn, 26.641 khóa ứng viên duy nhất khi ghép; không phải tỷ lệ phủ runtime.
+- Python QA độc lập: 25/25 blob readback, 14 pin nguồn; 0 lỗi, 116+95 cờ số cần rà, 17/17 unit tests; 113 đoạn ghép, 1.102 biến thể dòng, 38 template, 30 plural, 65 khóa/109 overrides đúng anchor. 2.688 nhãn font tham chiếu giữ 278 cờ; 182 mục game chưa thử, 0 pass runtime. Chưa có bộ nạp thực.

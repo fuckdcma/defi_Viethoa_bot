@@ -1,5 +1,5 @@
 {
-  "base": "ad493731477dccc48755c9f3ad6690d8331b4ad7",
+  "base": "755dea0791a5da37f9daaddb21b8ed256069d311",
   "scope": "Inter Regular tham chiếu, 18 px, Pillow FreeType. Không phải font/theme game thực tế; không biết chiều rộng nút. Độ rộng đo bằng pixel của chuỗi độc lập, không phải fit test.",
   "source_dataset": "2688 nhãn 01_Game/02_UI có POT exact, uppercase English 2–35 ký tự; cùng 2.688 nhãn gốc, refresh giá trị hiện hành",
   "risk_rule": "VI >=140 px và >=1,7× width EN; đây là ngưỡng ưu tiên rà, không phải lỗi hiển thị",
@@ -8,48 +8,39 @@
   "changes_measured": [
     {
       "path": "Translated/01_Game.json",
-      "ordinal": 3009,
-      "key": "LINE CUT",
-      "before": "ĐƯỜNG SẮT BỊ CHẶN",
-      "after": "ĐƯỜNG SẮT BỊ CẮT",
-      "before_px": 185.67,
-      "after_px": 168.48
+      "ordinal": 698,
+      "key": "ACROSS",
+      "before": "BĂNG QUA",
+      "after": "LỆCH CHÉO",
+      "before_px": 95.5,
+      "after_px": 103.69
     },
     {
       "path": "Translated/01_Game.json",
-      "ordinal": 3600,
-      "key": "OFFLINE, ROAD CUT",
-      "before": "NGỪNG HOẠT ĐỘNG, ĐƯỜNG BỊ CHẶN",
-      "after": "NGỪNG HOẠT ĐỘNG, ĐƯỜNG BỊ CẮT",
-      "before_px": 337.31,
-      "after_px": 320.12
+      "ordinal": 1047,
+      "key": "BATTLES",
+      "before": "CÁC TRẬN ĐẤU",
+      "after": "TRẬN THỬ",
+      "before_px": 135.8,
+      "after_px": 92.59
     },
     {
       "path": "Translated/01_Game.json",
-      "ordinal": 4015,
-      "key": "PROMOTED",
-      "before": "ĐÃ THĂNG BẬC",
-      "after": "ĐÃ THĂNG HÀM",
-      "before_px": 136.95,
-      "after_px": 142.27
+      "ordinal": 2973,
+      "key": "LEAVE THE GAME",
+      "before": "RỜI TRÒ CHƠI",
+      "after": "THOÁT TRẬN",
+      "before_px": 122.3,
+      "after_px": 114.92
     },
     {
       "path": "Translated/01_Game.json",
-      "ordinal": 4292,
-      "key": "ROAD CUT",
-      "before": "ĐƯỜNG BỊ CHẶN",
-      "after": "ĐƯỜNG BỊ CẮT",
-      "before_px": 146.55,
-      "after_px": 129.36
-    },
-    {
-      "path": "v0.1.275/01_Game.json",
-      "ordinal": 77,
-      "key": "LIGHTING",
-      "before": "CHIẾU SÁNG",
-      "after": "ÁNH SÁNG",
-      "before_px": 111.59,
-      "after_px": 95.39
+      "ordinal": 3978,
+      "key": "POTATO",
+      "before": "SIÊU THẤP",
+      "after": "TỐI THIỂU",
+      "before_px": 94.56,
+      "after_px": 88.78
     }
   ],
   "risk_rows": [
@@ -2565,6 +2556,15 @@
       "initial_px": 215.14,
       "final_vi": "QUẦNG SÁNG",
       "final_px": 122.27,
+      "fixed_dataset": false
+    },
+    {
+      "key": "EXTREME",
+      "en_px": 83.47,
+      "initial_vi": "CỰC CAO",
+      "initial_px": 83.11,
+      "final_vi": "CỰC HẠN",
+      "final_px": 84.08,
       "fixed_dataset": false
     }
   ]

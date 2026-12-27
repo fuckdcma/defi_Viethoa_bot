@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "0ab884391435fc5c92e6c15c12d55918767c5ce3",
-  "updated_at": "2026-12-27T02:31:31.169Z",
+  "base_commit": "755dea0791a5da37f9daaddb21b8ed256069d311",
+  "updated_at": "2026-12-27T03:01:40.025Z",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24597,
-    "changed_from_english": 24576,
+    "filled_keys": 24687,
+    "changed_from_english": 24666,
     "verbatim_nonblank": 21,
-    "blank_keys": 5425,
-    "filled_percent": 81.93,
+    "blank_keys": 5335,
+    "filled_percent": 82.23,
     "original": {
       "total": 27634,
-      "filled": 22513,
-      "blank": 5121
+      "filled": 22603,
+      "blank": 5031
     },
     "delta": {
       "total": 2388,
@@ -34,7 +34,7 @@
       "blank": 63,
       "verbatim_nonblank": 2,
       "source_blob": "38b77324952958f66fffc500f46dea7d4ff650dd",
-      "output_blob": "a3bf799403e4cdad112357ad77456831a6621710"
+      "output_blob": "3fe40899816b5066b4a4afd3e095a8737d17e9d4"
     },
     {
       "file": "v0.1.275/01_Game.json",
@@ -48,11 +48,11 @@
     {
       "file": "Translated/02_UI.json",
       "total": 3701,
-      "filled": 2812,
-      "blank": 889,
+      "filled": 2815,
+      "blank": 886,
       "verbatim_nonblank": 1,
       "source_blob": "1d158958c80e81177874a1d782be7a9ffc094e6a",
-      "output_blob": "8e189a6957ab15a95b522875d0cf9a06749be625"
+      "output_blob": "646387839af925cb02f34af5c73d24640a12dfd5"
     },
     {
       "file": "v0.1.275/02_UI.json",
@@ -84,11 +84,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8573,
-      "blank": 2043,
+      "filled": 8608,
+      "blank": 2008,
       "verbatim_nonblank": 4,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "1b1ec8d8b8740f3b0a75bf2a0307c813174ff35d"
+      "output_blob": "c7390d052757fdc4a40fad3b3e27bf38f0e9bbcf"
     },
     {
       "file": "v0.1.275/04_Extra.json",
@@ -102,11 +102,11 @@
     {
       "file": "Translated/05_Review.json",
       "total": 5819,
-      "filled": 3722,
-      "blank": 2097,
+      "filled": 3774,
+      "blank": 2045,
       "verbatim_nonblank": 5,
       "source_blob": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88",
-      "output_blob": "8a565893f5aca7d018607d0896b120f3e9b6043c"
+      "output_blob": "28395c6b4a09a6e33125a2410d4a9a98a34e863b"
     },
     {
       "file": "v0.1.275/05_Review.json",
@@ -155,15 +155,15 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "181–188",
-    "new": 10,
-    "modified": 69,
-    "distinct_modified_keys": 67,
-    "source_form_decisions_added": 6,
-    "verified_translation_commit": "ad493731477dccc48755c9f3ad6690d8331b4ad7",
-    "run_ended_vn": "2026-12-27T09:31:55.528+07:00",
-    "review_scope": "73 normalized variants, 393 lexical candidates, 198 identifier candidates exact cross-source check; sửa 67 khóa có giá trị cũ, 10 khóa mới, 3 joined + 1 render variant, 41 lượt catalog, 6 quyết định dạng nguồn, 7 mục runtime mới. Width 2688 labels giữ 278 flags; BLOOM 215.14→122.27 px. Không xác minh runtime/loader.",
-    "notes": "Không coi key điền là độ phủ runtime; root model GPT-6.2 Astra Max chưa xác minh. Chưa nhận bộ nạp."
+    "batches": "190–197",
+    "new": 90,
+    "modified": 12,
+    "distinct_modified_keys": 12,
+    "source_form_decisions_added": 12,
+    "verified_translation_commit": "755dea0791a5da37f9daaddb21b8ed256069d311",
+    "run_ended_vn": "2026-12-27T10:01:40.051+07:00",
+    "review_scope": "Rà nguồn và hiệu đính map generator/graphics settings, giữ ngữ cảnh riêng; 90 khóa mới, 12 sửa cũ; 12 quyết định dạng nguồn. Bộ kiểm Python độc lập; chưa kiểm thử game/loader. 0 lỗi kiểm dữ liệu Python; 17/17 phép thử; đo 2.688 nhãn tham chiếu, giữ 278 cờ.",
+    "notes": "Không coi key điền là độ phủ runtime. Model yêu cầu chưa xác minh."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -173,31 +173,31 @@
     "pending": 27,
     "additional_screenshot_candidates": 2,
     "not_runtime_coverage": true,
-    "context_overrides": 63,
+    "context_overrides": 65,
     "primary_exact_overlap": 10079,
     "primary_catalog_conflicts": 0,
-    "combined_unique_nonblank_dictionary_candidates": 26551
+    "combined_unique_nonblank_dictionary_candidates": 26641
   },
   "remaining": {
-    "blank_keys": 5425,
-    "with_source_form_evidence": 3024,
-    "not_decided": 2401,
+    "blank_keys": 5335,
+    "with_source_form_evidence": 3036,
+    "not_decided": 2299,
     "explicit_test_markers_in_pending": 351,
     "field_format_candidates": 59,
     "field_context_candidates": 49,
-    "note": "3.024 quyết định dạng nguồn có evidence theo khóa, 2.401 chưa quyết định. Không khẳng định không hiển thị, cần game build .277/loader thực.",
+    "note": "3.036 quyết định dạng nguồn theo khóa, 2.299 chưa quyết định. Không khẳng định không hiển thị; cần game .277/loader.",
     "source_only_queue_signals": {
       "POT_EXACT_UNRESOLVED": 17,
-      "NORMALIZED_VARIANT_REVIEW": 69,
-      "LEXICAL_CONTEXT_CANDIDATE": 388,
-      "NO_NEW_CONTEXT": 1927
+      "NORMALIZED_VARIANT_REVIEW": 60,
+      "LEXICAL_CONTEXT_CANDIDATE": 309,
+      "NO_NEW_CONTEXT": 1913
     },
     "groups_not_decided": {
-      "natural_or_other_review": 291,
-      "single_word_review": 932,
+      "natural_or_other_review": 279,
+      "single_word_review": 852,
       "format_or_units_only": 7,
       "single_identifier_candidate": 194,
-      "format_text_review": 326,
+      "format_text_review": 316,
       "tagged_human_review": 300,
       "explicit_test_marker_review": 351
     }
@@ -216,15 +216,16 @@
     "cross_file_conflicts": 0,
     "primary_catalog_conflicts": 0,
     "exact_long_line_conflicts": 0,
-    "short_context_variants_remaining": 23,
+    "short_context_variants_remaining": 34,
     "godot_47_format": {
-      "primary_formatted": 7738,
+      "primary_formatted": 7740,
       "catalog_formatted": 1661,
       "primary_literal_percent": 56,
       "catalog_literal_percent": 44,
       "gd_mismatch": 0,
       "brace_mismatch": 0,
-      "raw_percent_mismatch": 0
+      "raw_percent_mismatch": 0,
+      "note": "Đếm theo format_signature trong bộ kiểm độc lập: printf riêng, cộng riêng 326 khóa brace và 68 dollar ở bản chính; catalog 229 brace, 0 dollar."
     },
     "bbcode_nesting": {
       "primary_tagged": 190,
@@ -253,22 +254,29 @@
       "misaligned": 0
     },
     "context_override_readback": {
-      "rows": 63,
-      "overrides": 107,
+      "rows": 65,
+      "overrides": 109,
       "matched_pot_errors": 0,
       "source_anchors_fixed": 2
     },
     "independent_delta_check": {
-      "exact_readback_14_output_14_source_5_catalog": 33,
-      "edited_distinct": 77,
-      "prior_broad_printf_flags": 37,
-      "current_broad_printf_flags": 37,
-      "broad_printf_flags_review": "37 unchanged flags are false positives from literal percent signs followed by space and ordinary word, e.g. 100% is. Keep literal percent as source; do not convert to placeholders. No new regression.",
-      "new_structure_regressions": 0,
-      "numeric_token_changes": 0,
-      "plural_template_refs_exact": 30,
-      "runtime_test": "NOT_TESTED"
-    }
+      "report": "context/V0275_INDEPENDENT_QA_198.json",
+      "verified_primary_catalog_and_anchor_blobs": 25,
+      "verified_source_pins": 14,
+      "unit_tests": 17,
+      "errors": 0,
+      "numeric_flags_primary": 116,
+      "numeric_flags_catalog": 95,
+      "actual_runtime": "NOT_TESTED"
+    },
+    "independent_data_qa": {
+      "report": "context/V0275_INDEPENDENT_QA_198.json",
+      "structure_errors": 0,
+      "numeric_review": 211,
+      "unit_tests_passed": 17,
+      "actual_game_runtime": false
+    },
+    "short_context_variants_metric": "Đếm độc lập các dòng English trim khớp exact trong toàn bộ 14 JSON đã điền, chỉ tách nếu số dòng EN=VI, bỏ khóa dài <3, đếm nếu có >1 bản VI trim khác nhau. 0 dài >=20; 34 ngắn cần xét ngữ cảnh, không coi đều là lỗi; phép đo trước khác thuật toán."
   },
   "references": {
     "progress_log": "context/V0275_PROGRESS.md",
@@ -297,7 +305,10 @@
     "joined_seam_qa": "context/V0275_JOINED_SEAM_QA_173.json",
     "plural_engine_qa": "context/V0275_PLURAL_ENGINE_QA.json",
     "context_divergence_qa": "context/V0275_CONTEXT_DIVERGENCE_QA_175.json",
-    "mission_polish_qa": "context/V0275_MISSION_POLISH_179.json"
+    "mission_polish_qa": "context/V0275_MISSION_POLISH_179.json",
+    "independent_qa": "context/V0275_INDEPENDENT_QA_198.json",
+    "independent_tool": "tools/qa_localization.py",
+    "screenshot_label_candidates": "context/V0277_SCREENSHOT_LABEL_CANDIDATES.json"
   },
   "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Thông báo .277 khớp PatchNotes delta, không chứng minh toàn bộ extraction .277. Nguồn pin giữ nguyên.",
   "dynamic_display_examples": {
@@ -310,9 +321,9 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 168,
+    "pending": 182,
     "passed": 0,
-    "exact_candidate_matches": 161,
+    "exact_candidate_matches": 175,
     "context_or_screenshot_font_targets": 7
   }
 }

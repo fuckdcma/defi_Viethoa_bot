@@ -1,7 +1,7 @@
 {
-  "parent": "0ab884391435fc5c92e6c15c12d55918767c5ce3",
-  "batch": 189,
-  "checked": "2026-12-27T02:31:31.167Z",
+  "parent": "755dea0791a5da37f9daaddb21b8ed256069d311",
+  "batch": 198,
+  "checked": "2026-12-27T03:01:40.025Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "a3bf799403e4cdad112357ad77456831a6621710",
+      "baseSha": "3fe40899816b5066b4a4afd3e095a8737d17e9d4",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -39,10 +39,10 @@
       "sourceRawkeys": 3701,
       "order": true,
       "matchingStore": true,
-      "filled": 2812,
-      "unfilled": 889,
+      "filled": 2815,
+      "unfilled": 886,
       "unchangedValues": 1,
-      "baseSha": "8e189a6957ab15a95b522875d0cf9a06749be625",
+      "baseSha": "646387839af925cb02f34af5c73d24640a12dfd5",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -95,10 +95,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8573,
-      "unfilled": 2043,
+      "filled": 8608,
+      "unfilled": 2008,
       "unchangedValues": 4,
-      "baseSha": "1b1ec8d8b8740f3b0a75bf2a0307c813174ff35d",
+      "baseSha": "c7390d052757fdc4a40fad3b3e27bf38f0e9bbcf",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -123,10 +123,10 @@
       "sourceRawkeys": 5819,
       "order": true,
       "matchingStore": true,
-      "filled": 3722,
-      "unfilled": 2097,
+      "filled": 3774,
+      "unfilled": 2045,
       "unchangedValues": 5,
-      "baseSha": "8a565893f5aca7d018607d0896b120f3e9b6043c",
+      "baseSha": "28395c6b4a09a6e33125a2410d4a9a98a34e863b",
       "sourceSha": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88"
     },
     {
@@ -202,8 +202,8 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24597,
-    "unfilled": 5425,
+    "filled": 24687,
+    "unfilled": 5335,
     "unchangedValues": 21
   },
   "structuralErrors": [],
@@ -219,25 +219,25 @@
         "path": "context/display_catalog/part_01.json",
         "keys": 3105,
         "rawkeys": 3105,
-        "sha": "b6aaec705204ae90d4fb4d42ccfef24efae1d694"
+        "sha": "fbb8c147125335e0e48352f3852cf1dd39120587"
       },
       {
         "path": "context/display_catalog/part_02.json",
         "keys": 3288,
         "rawkeys": 3288,
-        "sha": "0fc86bb7a5774f1a038e17bb294e3c914d3aa3b1"
+        "sha": "9afba095d245bf473452ae8ea290d17d09a7e140"
       },
       {
         "path": "context/display_catalog/part_03.json",
         "keys": 3233,
         "rawkeys": 3233,
-        "sha": "b80f2ab8069c9dbb2959f1377e7738c1d1e50573"
+        "sha": "4bad2bc879290948ec829689964a6444c3692b8b"
       },
       {
         "path": "context/display_catalog/part_04.json",
         "keys": 2288,
         "rawkeys": 2288,
-        "sha": "0584dfbed2da0461a17cd50028e2fc9fa83b050e"
+        "sha": "0c29839b747f66384b7daf1f106f1fa958024fda"
       },
       {
         "path": "context/display_catalog/part_05.json",
@@ -255,7 +255,7 @@
     "numericFlags": 95,
     "primaryOverlap": 10079,
     "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26551,
+    "combinedUniqueNonblank": 26641,
     "pot_exact_union": true
   },
   "crossFileExactDuplicates": {
@@ -263,13 +263,14 @@
     "conflicts": 0
   },
   "godot47Format": {
-    "primary_formatted": 7738,
+    "primary_formatted": 7740,
     "catalog_formatted": 1661,
     "primary_literal_percent": 56,
     "catalog_literal_percent": 44,
     "gd_mismatch": 0,
     "brace_mismatch": 0,
-    "raw_percent_mismatch": 0
+    "raw_percent_mismatch": 0,
+    "note": "Đếm theo format_signature trong bộ kiểm độc lập: printf riêng, cộng riêng 326 khóa brace và 68 dollar ở bản chính; catalog 229 brace, 0 dollar."
   },
   "BBCodeNesting": {
     "primary_tagged": 190,
@@ -280,8 +281,10 @@
   },
   "exactLineQA": {
     "long_20_or_more": 0,
-    "short_3_to_19": 23,
-    "note": "Giữ khác biệt do ngữ cảnh/kiểu chữ sau review; kiểm exact dòng đầy đủ."
+    "short_3_to_19": 34,
+    "note": "Giữ khác biệt do ngữ cảnh/kiểu chữ sau review; kiểm exact dòng đầy đủ.",
+    "prior_short_3_to_19": 23,
+    "method": "Đếm độc lập các dòng English trim khớp exact trong toàn bộ 14 JSON đã điền, chỉ tách nếu số dòng EN=VI, bỏ khóa dài <3, đếm nếu có >1 bản VI trim khác nhau. 0 dài >=20; 34 ngắn cần xét ngữ cảnh, không coi đều là lỗi; phép đo trước khác thuật toán."
   },
   "numericRows": [
     [
@@ -2277,17 +2280,17 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "Đọc lại 14 output/14 source pin và 5 catalog; không có cờ số mới, no runtime game. Kiểm Godot độc lập 13 template/26 mẫu số nhiều. Lô 189: 33 đọc lại chính xác; 37 cờ regex rộng đều là dấu phần trăm literal trước từ/cụm từ, không phải lỗi biến. 0 hồi quy cấu trúc, không đổi token số ở mục sửa; 1102 variant đúng, 113 đoạn ghép đúng, 38 dynamic refs, 30 plural refs. Không kiểm game.",
+  "notes": "Đọc lại blob SHA 25/25 của 14 bản chính + 5 phần catalog + 6 metadata anchor, 14 nguồn pin đã xác minh ở lô 190. Bộ kiểm dữ liệu độc lập Python chạy toàn bộ: 0 lỗi cấu trúc/partition/refs, 211 cờ số (116 chính/95 catalog, số lượng không đổi); 17 unit tests pass. Source-only 90 mới, 12 sửa, 12 quyết định dạng nguồn; 182 mục runtime chờ. 0 kiểm trong game.",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
     "conflicts": 0
   },
   "runtime_checklist": {
-    "pending": 168,
+    "pending": 182,
     "passed": 0,
-    "exact_candidate_matches": 161,
-    "intentional_context_candidate_TOW": 1,
+    "exact_candidates": 175,
+    "context_specific_unfilled": 1,
     "screenshot_or_font_targets": 6
   },
   "godot_independent": {
@@ -2318,43 +2321,42 @@
     "stale": 0
   },
   "context_override_readback": {
-    "rows": 63,
-    "overrides": 107,
+    "rows": 65,
+    "overrides": 109,
     "matched_pot_errors": 0,
     "source_anchors_fixed": 2
   },
   "queue": {
-    "count": 2401,
-    "signals": {
-      "POT_EXACT_UNRESOLVED": 17,
-      "NORMALIZED_VARIANT_REVIEW": 69,
-      "LEXICAL_CONTEXT_CANDIDATE": 388,
-      "NO_NEW_CONTEXT": 1927
-    },
+    "count": 2299,
     "groups": {
-      "natural_or_other_review": 291,
-      "single_word_review": 932,
+      "natural_or_other_review": 279,
+      "single_word_review": 852,
       "format_or_units_only": 7,
       "single_identifier_candidate": 194,
-      "format_text_review": 326,
+      "format_text_review": 316,
       "tagged_human_review": 300,
       "explicit_test_marker_review": 351
+    },
+    "signals": {
+      "POT_EXACT_UNRESOLVED": 17,
+      "NORMALIZED_VARIANT_REVIEW": 60,
+      "LEXICAL_CONTEXT_CANDIDATE": 309,
+      "NO_NEW_CONTEXT": 1913
     }
   },
   "remaining": {
-    "blank": 5425,
-    "source_form_decisions": 3024,
-    "undecided": 2401
+    "blank_keys": 5335,
+    "source_form_decisions": 3036,
+    "undecided": 2299
   },
   "independent_delta_check": {
-    "exact_readback_14_output_14_source_5_catalog": 33,
-    "edited_distinct": 77,
-    "prior_broad_printf_flags": 37,
-    "current_broad_printf_flags": 37,
-    "broad_printf_flags_review": "37 unchanged flags are false positives from literal percent signs followed by space and ordinary word, e.g. 100% is. Keep literal percent as source; do not convert to placeholders. No new regression.",
-    "new_structure_regressions": 0,
-    "numeric_token_changes": 0,
-    "plural_template_refs_exact": 30,
-    "runtime_test": "NOT_TESTED"
+    "report": "context/V0275_INDEPENDENT_QA_198.json",
+    "verified_primary_catalog_and_anchor_blobs": 25,
+    "verified_source_pins": 14,
+    "unit_tests": 17,
+    "errors": 0,
+    "numeric_flags_primary": 116,
+    "numeric_flags_catalog": 95,
+    "actual_runtime": "NOT_TESTED"
   }
 }
