@@ -1,0 +1,3929 @@
+{
+  "base": "3340a09dfaea1c8a844682d357e2e4f8da20d6c0",
+  "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
+  "references": [
+    {
+      "url": "https://github.com/P3LAYModding/DefiladeSE/blob/7162354f4eb18d95ccd958e7b9a6e42901ed5660/docs/MODDER_SDK_GUIDE.md#L148-L150",
+      "blob": "4764fce62f29703528212460b83df2cce3b46e7b",
+      "lines": [
+        148,
+        149,
+        150
+      ],
+      "finding": "SDK tác giả nêu API đọc/chuyển/nạp lại bảng ngôn ngữ game; bản .pck gắn sau lúc khởi động có thể cần nạp lại."
+    },
+    {
+      "url": "https://github.com/Minidoracat/Defilade_zh/blob/9d29fd585ec340767ff916536cfd3155f81bdbe0/README.md",
+      "finding": "Mod độc lập, có tùy chọn log_missing. Đếm 12.772 theo ngữ cảnh chứ không phải số câu, 6.827 mục zh_CN chính thức theo thống kê tác giả. Không cài hoặc dùng bản dịch của bên thứ ba."
+    },
+    {
+      "url": "https://docs.godotengine.org/en/4.7/classes/class_translation.html",
+      "finding": "Godot 4.7 phân biệt key/context, ngữ pháp số nhiều là API riêng."
+    },
+    {
+      "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_format_string.html",
+      "finding": "Phân biệt dịch mẫu trước format với tra chuỗi đã render; %*, %% và {} là cú pháp cần bảo toàn."
+    }
+  ],
+  "coverage": {
+    "source_keys": 30022,
+    "primary_nonblank_rows": 24445,
+    "primary_unique_nonblank": 24436,
+    "catalog_physical_entries": 12042,
+    "exact_overlap": 10079,
+    "catalog_only_populated": 1963,
+    "primary_only_populated": 14357,
+    "union": 26399,
+    "contextual_and_plural_candidates_separate": true,
+    "not_runtime_coverage": true
+  },
+  "checks": [
+    {
+      "route": "Bảng Language tích hợp hoặc tài nguyên zh_CN override",
+      "condition": "Chỉ nếu bản mod đang dùng cách này; đối chiếu version, số entry thực tế và log reload. Không ghi đè slot locale nếu chưa có xác nhận."
+    },
+    {
+      "route": "Godot TranslationServer",
+      "condition": "Kiểm tra locale hiện tại, số key thực tế, context khi lookup và fallback. Dữ liệu flat không thể tự phân biệt HELD/COMMAND/LIGHT nếu callsite không cung cấp context."
+    },
+    {
+      "route": "Dịch ở lúc vẽ hoặc sau format",
+      "condition": "Kiểm khóa render nguyên câu, dòng wiki, placeholder đã thay và suffix số nhiều. Đối chiếu catalog riêng, không tự ghép/dùng regex đại trà."
+    },
+    {
+      "route": "Font/độ rộng",
+      "condition": "Cần font thực tế đang nạp, screenshot nút và card. Danh sách codepoint không chứng minh font có glyph và tỷ lệ ký tự không phải pixel."
+    }
+  ],
+  "length_risk": {
+    "criteria": "Mục uppercase 2–29 ký tự English có POT exact, thuộc 01/02; VI >=18 ký tự và >1,7 lần English. Chỉ cờ ưu tiên, không phải lỗi hiển thị.",
+    "count": 162,
+    "rows": [
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 964,
+        "english": "ATGM",
+        "vi": "TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN",
+        "source_chars": 4,
+        "vi_chars": 32,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/aar_story.gd:1442 scripts/ui/ui_guide_words.gd:405"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/modes/royale_loot.gd:27"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 901,
+        "english": "APC",
+        "vi": "XE BỌC THÉP CHỞ QUÂN",
+        "source_chars": 3,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_arrivals.gd:159 scripts/ui/campaign_glass.gd:581",
+              "scripts/ui/campaign_glass.gd:588 scripts/ui/ui_guide_words.gd:340"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/force_menu.gd:79 scripts/ui/loadout_menu.gd:36"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1769,
+        "english": "IFV",
+        "vi": "XE CHIẾN ĐẤU BỘ BINH",
+        "source_chars": 3,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_arrivals.gd:159 scripts/ui/campaign_glass.gd:580"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2614,
+        "english": "SAM",
+        "vi": "TÊN LỬA PHÒNG KHÔNG",
+        "source_chars": 3,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_glass.gd:591 scripts/ui/ui_guide_words.gd:395"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2473,
+        "english": "HMG",
+        "vi": "SÚNG MÁY HẠNG NẶNG",
+        "source_chars": 3,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/modes/first_battle_steps.gd:304",
+              "scripts/modes/first_battle_steps.gd:306 scripts/ui/ui_guide_words.gd:358"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2712,
+        "english": "IED",
+        "vi": "THIẾT BỊ NỔ TỰ TẠO",
+        "source_chars": 3,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:297 scripts/ui/ied_marks.gd:246",
+              "scripts/ui/ui_guide_words.gd:324"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:170 scripts/ui/wiki/wiki_words.gd:74"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1530,
+        "english": "FOB",
+        "vi": "CĂN CỨ TIỀN PHƯƠNG",
+        "source_chars": 3,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/logistics/outpost_link.gd:219",
+              "scripts/modes/first_battle_steps.gd:275",
+              "scripts/modes/first_battle_steps.gd:277 scripts/ui/rts_radar.gd:2327",
+              "scripts/ui/ui_guide_words.gd:327"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/outpost_panel.gd:291"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2363,
+        "english": "PAN",
+        "vi": "DI CHUYỂN GÓC NHÌN",
+        "source_chars": 3,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide.gd:1082"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3577,
+        "english": "ODDS",
+        "vi": "TƯƠNG QUAN LỰC LƯỢNG",
+        "source_chars": 4,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_sandbox.gd:144"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1531,
+        "english": "FOBS",
+        "vi": "CĂN CỨ TIỀN PHƯƠNG",
+        "source_chars": 4,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_staff.gd:338"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5053,
+        "english": "THE ATGM",
+        "vi": "TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN",
+        "source_chars": 8,
+        "vi_chars": 32,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_stats.gd:76"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 968,
+        "english": "ATGM TEAM",
+        "vi": "TỔ TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN",
+        "source_chars": 9,
+        "vi_chars": 35,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/modes/hunt_shop.gd:31 scripts/ui/command.gd:254",
+              "scripts/ui/command.gd:285 scripts/ui/unit_figures.gd:38"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:184 scripts/ui/wiki/wiki_words.gd:84"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3122,
+        "english": "MANPADS",
+        "vi": "TÊN LỬA PHÒNG KHÔNG VÁC VAI",
+        "source_chars": 7,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/Campaign/book/units.json:air_defence scripts/ui/aar_story.gd:1442",
+              "scripts/ui/campaign_glass.gd:585 scripts/ui/command.gd:227",
+              "scripts/ui/ui_guide_words.gd:396 scripts/units/soldier_class.gd:57"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/modes/royale_loot.gd:27"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1078,
+        "english": "BIPOD",
+        "vi": "CHÂN CHỐNG HAI CÀNG",
+        "source_chars": 5,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/stats_sheet.gd:595"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1246,
+        "english": "CQB LAB",
+        "vi": "PHÒNG THÍ NGHIỆM CẬN CHIẾN",
+        "source_chars": 7,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/cqb_lab_panel.gd:57 scripts/ui/sim_lab_chooser.gd:16"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2001,
+        "english": "MAIN FOB",
+        "vi": "CĂN CỨ TIỀN PHƯƠNG CHỦ CHỐT",
+        "source_chars": 8,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_map.gd:1988"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4804,
+        "english": "STEPPE",
+        "vi": "THẢO NGUYÊN KHÔ HẠN",
+        "source_chars": 6,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/campaign_hq.gd:37"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 773,
+        "english": "AIRDROP",
+        "vi": "THẢ HÀNG TỪ TRÊN KHÔNG",
+        "source_chars": 7,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 967,
+        "english": "ATGM NO. 2",
+        "vi": "XẠ THỦ TÊN LỬA CHỐNG TĂNG SỐ 2",
+        "source_chars": 10,
+        "vi_chars": 30,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/royale_page.gd:386"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5783,
+        "english": "TRIGGERS",
+        "vi": "CÁC ĐIỀU KIỆN KÍCH HOẠT",
+        "source_chars": 8,
+        "vi_chars": 23,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1583,
+        "english": "FRONT FOBS",
+        "vi": "CĂN CỨ TIỀN PHƯƠNG SÁT TUYẾN",
+        "source_chars": 10,
+        "vi_chars": 28,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_base_panel.gd:1354",
+              "scripts/ui/campaign_base_panel.gd:1372"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2959,
+        "english": "TANKTRAP",
+        "vi": "CHƯỚNG NGẠI CHỐNG TĂNG",
+        "source_chars": 8,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_words.gd:356"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2327,
+        "english": "GUNSHIP",
+        "vi": "TRỰC THĂNG VŨ TRANG",
+        "source_chars": 7,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:907 scripts/ui/hull_readout.gd:70",
+              "scripts/ui/hull_readout.gd:72"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:99"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2848,
+        "english": "ITS MEN",
+        "vi": "THÀNH VIÊN TIỂU ĐỘI",
+        "source_chars": 7,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_words.gd:103 scripts/ui/ui_guide_words.gd:141",
+              "scripts/ui/ui_guide_words.gd:147"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3456,
+        "english": "NO TENT",
+        "vi": "KHÔNG CÓ LỀU QUÂN Y",
+        "source_chars": 7,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:5003 scripts/ui/command.gd:5030"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5782,
+        "english": "TRIGGER",
+        "vi": "ĐIỀU KIỆN KÍCH HOẠT",
+        "source_chars": 7,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2035,
+        "english": "MASSING",
+        "vi": "ĐANG TẬP TRUNG QUÂN",
+        "source_chars": 7,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_map.gd:2433"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1512,
+        "english": "CUT PAST IT",
+        "vi": "GIẢM CHI TIẾT KHI VƯỢT NGƯỠNG",
+        "source_chars": 11,
+        "vi_chars": 29,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/perf_zoom_page.gd:94"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1567,
+        "english": "DEPLOY ATGM",
+        "vi": "TRIỂN KHAI TÊN LỬA CHỐNG TĂNG",
+        "source_chars": 11,
+        "vi_chars": 29,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command_rows.gd:83"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1779,
+        "english": "END DIRECT",
+        "vi": "THOÁT ĐIỀU KHIỂN TRỰC TIẾP",
+        "source_chars": 10,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/stance_menu.gd:73"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 975,
+        "english": "ATTACKS",
+        "vi": "CÁC CUỘC TIẾN CÔNG",
+        "source_chars": 7,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_staff.gd:356"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1675,
+        "english": "DRILLED",
+        "vi": "ĐÃ ĐƯỢC HUẤN LUYỆN",
+        "source_chars": 7,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1743,
+        "english": "EAST XL",
+        "vi": "PHE PHƯƠNG ĐÔNG XL",
+        "source_chars": 7,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/royale_page.gd:638"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2407,
+        "english": "HELIPAD",
+        "vi": "BÃI ĐÁP TRỰC THĂNG",
+        "source_chars": 7,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/logistics/facility.gd:74 scripts/ui/command.gd:200",
+              "scripts/ui/ui_guide_words.gd:351"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_page.gd:107 scripts/ui/wiki/wiki_words.gd:164",
+              "scripts/ui/wiki/wiki_words.gd:210 scripts/ui/wiki/wiki_words.gd:211",
+              "scripts/ui/wiki/wiki_words.gd:212 scripts/ui/wiki/wiki_words.gd:213",
+              "scripts/ui/wiki/wiki_words.gd:214 scripts/ui/wiki/wiki_words.gd:221",
+              "scripts/ui/wiki/wiki_words.gd:222 scripts/ui/wiki/wiki_words.gd:223",
+              "scripts/ui/wiki/wiki_words.gd:69"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4159,
+        "english": "RECOVER",
+        "vi": "HỒI PHỤC LỰC LƯỢNG",
+        "source_chars": 7,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/campaign_mind_intent.gd:63"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2151,
+        "english": "NO ALLY",
+        "vi": "KHÔNG CÓ ĐỒNG MINH",
+        "source_chars": 7,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/royale_pact_panel.gd:140"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1660,
+        "english": "DRAGGING",
+        "vi": "ĐANG KÉO THƯƠNG BINH",
+        "source_chars": 8,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/soldier_brain.gd:20292"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1690,
+        "english": "DRONE OP",
+        "vi": "NGƯỜI ĐIỀU KHIỂN UAV",
+        "source_chars": 8,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:198 scripts/units/soldier_class.gd:56"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3124,
+        "english": "MANPADS TEAM",
+        "vi": "TỔ TÊN LỬA PHÒNG KHÔNG VÁC VAI",
+        "source_chars": 12,
+        "vi_chars": 30,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:280 scripts/ui/unit_figures.gd:37"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:185 scripts/ui/wiki/wiki_words.gd:84"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3165,
+        "english": "MEDEVACS",
+        "vi": "LỰC LƯỢNG TẢI THƯƠNG",
+        "source_chars": 8,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hover_plate.gd:689"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/outpost_panel.gd:86 scripts/ui/outpost_panel.gd:96"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5507,
+        "english": "THEIR BEST",
+        "vi": "BINH SĨ XUẤT SẮC CỦA ĐỊCH",
+        "source_chars": 10,
+        "vi_chars": 25,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/after_action.gd:926"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2482,
+        "english": "QUARTERS",
+        "vi": "DOANH TRẠI TRONG HẦM",
+        "source_chars": 8,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_words.gd:382"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3854,
+        "english": "PAN OR DRAG",
+        "vi": "DI CHUYỂN GÓC NHÌN HOẶC KÉO",
+        "source_chars": 11,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 786,
+        "english": "ALL IN ON",
+        "vi": "DỒN TOÀN LỰC TIẾN CÔNG",
+        "source_chars": 9,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/aar_general.gd:217"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 927,
+        "english": "ARMY FULL",
+        "vi": "ĐẠT GIỚI HẠN LỰC LƯỢNG",
+        "source_chars": 9,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_base_panel.gd:1013",
+              "scripts/ui/campaign_base_panel.gd:918 scripts/ui/campaign_top_bar.gd:172",
+              "scripts/ui/console_look.gd:520"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3414,
+        "english": "NO GROUND",
+        "vi": "ĐỊA HÌNH KHÔNG PHÙ HỢP",
+        "source_chars": 9,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/logistics/docks_visual.gd:302 scripts/ui/command.gd:22509",
+              "scripts/ui/command.gd:22559 scripts/vehicles/radar_truck.gd:509",
+              "scripts/world/bunker.gd:420 scripts/world/tank_pit.gd:703",
+              "scripts/world/tower.gd:184 scripts/world/tunnel_net.gd:858"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3029,
+        "english": "LOADING MAGS",
+        "vi": "ĐANG NẠP ĐẠN VÀO HỘP TIẾP ĐẠN",
+        "source_chars": 12,
+        "vi_chars": 29,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/speech_bubbles.gd:188"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3160,
+        "english": "MECH SQUAD",
+        "vi": "TIỂU ĐỘI BỘ BINH CƠ GIỚI",
+        "source_chars": 10,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:264"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1915,
+        "english": "LAST STAND",
+        "vi": "TRẬN PHÒNG THỦ CUỐI CÙNG",
+        "source_chars": 10,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/soldier_brain.gd:20291 scripts/ui/dossier.gd:2188"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 587,
+        "english": "A PRESET",
+        "vi": "MỘT CẤU HÌNH CÓ SẴN",
+        "source_chars": 8,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5835,
+        "english": "TWO AXES",
+        "vi": "HAI HƯỚNG TIẾN CÔNG",
+        "source_chars": 8,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1658,
+        "english": "GUNSHIPS",
+        "vi": "TRỰC THĂNG VŨ TRANG",
+        "source_chars": 8,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:907"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 767,
+        "english": "AIR WATCH",
+        "vi": "CANH GIỚI ĐƯỜNG KHÔNG",
+        "source_chars": 9,
+        "vi_chars": 21,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5749,
+        "english": "TRAIN MEDEVAC",
+        "vi": "HUẤN LUYỆN CHIẾN SĨ TẢI THƯƠNG",
+        "source_chars": 13,
+        "vi_chars": 30,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/tent_menu.gd:88"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3818,
+        "english": "OURS FREED",
+        "vi": "QUÂN TA ĐƯỢC GIẢI THOÁT",
+        "source_chars": 10,
+        "vi_chars": 23,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_prisoners_panel.gd:344"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 937,
+        "english": "AS IT COMES",
+        "vi": "KHÔNG GIỚI HẠN BINH CHỦNG",
+        "source_chars": 11,
+        "vi_chars": 25,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_staff.gd:43"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1172,
+        "english": "BUILDERS",
+        "vi": "LỰC LƯỢNG XÂY DỰNG",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hover_plate.gd:458 scripts/ui/hover_plate.gd:460"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1499,
+        "english": "CREW OUT",
+        "vi": "KÍP XE ĐÃ RA NGOÀI",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/workshop_page.gd:491"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2088,
+        "english": "FOUND AT",
+        "vi": "CỰ LY BỊ PHÁT HIỆN",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/workshop_page.gd:486"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2395,
+        "english": "HEAVY MG",
+        "vi": "SÚNG MÁY HẠNG NẶNG",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hull_readout.gd:587 scripts/ui/royale_page.gd:25",
+              "scripts/ui/unit_stats.gd:445"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3369,
+        "english": "NEW DICE",
+        "vi": "TẠO NGẪU NHIÊN LẠI",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/perf_map_page.gd:166 scripts/ui/perf_map_page.gd:168"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4258,
+        "english": "RIFLEMAN",
+        "vi": "XẠ THỦ SÚNG TRƯỜNG",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:198 scripts/ui/royale_page.gd:24",
+              "scripts/ui/ui_guide_words.gd:332 scripts/units/soldier_class.gd:55"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5241,
+        "english": "THE LINE",
+        "vi": "SĨ KHÍ CHIẾN TUYẾN",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:55"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5964,
+        "english": "WAR TAPE",
+        "vi": "BẢN GHI CHIẾN TRẬN",
+        "source_chars": 8,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2773,
+        "english": "SKIRMISH LAB",
+        "vi": "PHÒNG THÍ NGHIỆM GIAO TRANH",
+        "source_chars": 12,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/modes/skirmish_lab.gd:51 scripts/ui/sim_lab_chooser.gd:17"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2122,
+        "english": "FROM YOUR FOB",
+        "vi": "TỪ CĂN CỨ TIỀN PHƯƠNG CỦA BẠN",
+        "source_chars": 13,
+        "vi_chars": 29,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_page.gd:127 scripts/ui/campaign_page.gd:1337"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4975,
+        "english": "TANK TRAPS",
+        "vi": "CHƯỚNG NGẠI CHỐNG TĂNG",
+        "source_chars": 10,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:200"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:172 scripts/ui/wiki/wiki_words.gd:74"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1176,
+        "english": "CLICK OR P",
+        "vi": "NHẤP CHUỘT HOẶC NHẤN P",
+        "source_chars": 10,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:3394"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 782,
+        "english": "ALL FOR ALL",
+        "vi": "TRAO ĐỔI TOÀN BỘ TÙ BINH",
+        "source_chars": 11,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_prisoners_panel.gd:850"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1217,
+        "english": "CONFIRM KICK",
+        "vi": "XÁC NHẬN MỜI RA KHỎI PHÒNG",
+        "source_chars": 12,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/lobby_parts.gd:220"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2331,
+        "english": "OUR HQ FALLS",
+        "vi": "SỞ CHỈ HUY TA SẮP THẤT THỦ",
+        "source_chars": 12,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/defend_front_plate.gd:144 scripts/ui/front_line_bar.gd:265",
+              "scripts/ui/front_line_bar.gd:424"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4334,
+        "english": "ROUNDS A GUNSHIP",
+        "vi": "SỐ PHÁT ĐẠN HẠ TRỰC THĂNG VŨ TRANG",
+        "source_chars": 16,
+        "vi_chars": 34,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_stats.gd:96 scripts/ui/unit_stats.gd:331"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3285,
+        "english": "MOVE LEFT",
+        "vi": "DI CHUYỂN SANG TRÁI",
+        "source_chars": 9,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/Audio/radio/lines/lines.json scripts/core/hotkey_book.gd:111"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4994,
+        "english": "TECHNICAL",
+        "vi": "XE BÁN TẢI VŨ TRANG",
+        "source_chars": 9,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/aar_story.gd:43 scripts/ui/command.gd:199",
+              "scripts/ui/ui_guide_words.gd:344 scripts/units/veterancy.gd:662",
+              "scripts/vehicles/vehicle.gd:168"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/force_menu.gd:81 scripts/ui/loadout_menu.gd:38",
+              "scripts/ui/wiki/wiki_words.gd:201 scripts/ui/wiki/wiki_words.gd:91"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2097,
+        "english": "FPV DRONES",
+        "vi": "UAV GÓC NHÌN THỨ NHẤT",
+        "source_chars": 10,
+        "vi_chars": 21,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_stats.gd:91 scripts/ui/unit_stats.gd:298"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_before.gd:13 scripts/ui/wiki/wiki_words.gd:101"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3010,
+        "english": "LINE MOVES",
+        "vi": "CHIẾN TUYẾN DI CHUYỂN",
+        "source_chars": 10,
+        "vi_chars": 21,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hunt_hud.gd:240"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5520,
+        "english": "THEIR MIXES",
+        "vi": "CƠ CẤU LỰC LƯỢNG CỦA HỌ",
+        "source_chars": 11,
+        "vi_chars": 23,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4898,
+        "english": "TACTICAL NUKE",
+        "vi": "VŨ KHÍ HẠT NHÂN CHIẾN THUẬT",
+        "source_chars": 13,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:248 scripts/ui/command.gd:9888"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2886,
+        "english": "SUPPORTING FOBS",
+        "vi": "CÁC CĂN CỨ TIỀN PHƯƠNG CHI VIỆN",
+        "source_chars": 15,
+        "vi_chars": 31,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_base_panel.gd:1353",
+              "scripts/ui/campaign_base_panel.gd:1371"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3326,
+        "english": "MUZZLE FLASH AND HITS",
+        "vi": "CHỚP LỬA ĐẦU NÒNG VÀ TÁC ĐỘNG KHI TRÚNG ĐẠN",
+        "source_chars": 21,
+        "vi_chars": 43,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 476,
+        "english": "A DELIVERY",
+        "vi": "MỘT CHUYẾN GIAO HÀNG",
+        "source_chars": 10,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/base_worth.gd:226"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1005,
+        "english": "BACK UP AT",
+        "vi": "ĐỨNG DẬY LẠI KHI ĐẠT",
+        "source_chars": 10,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/stats_sheet.gd:284 scripts/ui/ui_guide_stats.gd:27"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1298,
+        "english": "CITY AND WORKS",
+        "vi": "THÀNH PHỐ VÀ KHU CÔNG NGHIỆP",
+        "source_chars": 14,
+        "vi_chars": 28,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/world/wild_flank.gd:37"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1447,
+        "english": "CONTESTED",
+        "vi": "ĐANG BỊ TRANH CHẤP",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/logistics/front_zones.gd:568 scripts/ui/campaign_descent.gd:553",
+              "scripts/ui/campaign_plate.gd:229 scripts/ui/campaign_supply_card.gd:474",
+              "scripts/ui/supply_drop_mark.gd:76 scripts/ui/town_banner.gd:251"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1803,
+        "english": "ENEMY KNOWN",
+        "vi": "ĐỊCH ĐÃ ĐƯỢC NHẬN BIẾT",
+        "source_chars": 11,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/sandbox_squads.gd:173 scripts/ui/ui_guide_sandbox.gd:166"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2048,
+        "english": "FOG OF WAR",
+        "vi": "SƯƠNG MÙ CHIẾN TRANH",
+        "source_chars": 10,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_page.gd:1557 scripts/ui/sandbox_mind.gd:98",
+              "scripts/ui/ui_guide_sandbox.gd:130"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2318,
+        "english": "GUN MISSILE",
+        "vi": "TÊN LỬA PHÓNG QUA NÒNG",
+        "source_chars": 11,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hull_readout.gd:606 scripts/ui/ui_guide_stats.gd:125",
+              "scripts/ui/unit_stats.gd:435"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2441,
+        "english": "HIND GUNSHIP",
+        "vi": "TRỰC THĂNG VŨ TRANG HIND",
+        "source_chars": 12,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:200"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/loadout_menu.gd:40 scripts/ui/wiki/wiki_words.gd:221"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3205,
+        "english": "MEN'S KIT",
+        "vi": "TRANG BỊ BINH LÍNH",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/perf_zoom.gd:46"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3384,
+        "english": "NEXT TRAIN",
+        "vi": "CHUYẾN TÀU TIẾP THEO",
+        "source_chars": 10,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_supply_card.gd:693",
+              "scripts/ui/campaign_supply_card.gd:699"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3460,
+        "english": "NO TRENCH",
+        "vi": "KHÔNG CÓ CHIẾN HÀO",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/outpost_panel.gd:282"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3845,
+        "english": "OVERWATCH",
+        "vi": "CẢNH GIỚI CHI VIỆN",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4662,
+        "english": "SOVIET CITY",
+        "vi": "THÀNH PHỐ KIỂU LIÊN XÔ",
+        "source_chars": 11,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/world/soviet_city.gd:41"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4872,
+        "english": "SUPPLY VIEW",
+        "vi": "HIỂN THỊ TUYẾN TIẾP TẾ",
+        "source_chars": 11,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_words.gd:274"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5668,
+        "english": "TIME EACH CUT",
+        "vi": "ĐO THỜI GIAN TỪNG HẠNG MỤC",
+        "source_chars": 13,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/perf_zoom_page.gd:171"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 108,
+        "english": "REAL LOOK",
+        "vi": "HÌNH ẢNH CHÂN THỰC",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/hotkey_book.gd:117"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/real_look_switch.gd:19"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2198,
+        "english": "NO WINNER",
+        "vi": "KHÔNG CÓ BÊN THẮNG",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/skirmish_lab_page.gd:497"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2212,
+        "english": "NONE HURT",
+        "vi": "KHÔNG AI BỊ THƯƠNG",
+        "source_chars": 9,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/sandbox_mind.gd:772"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3290,
+        "english": "THEIR HQ FALLS",
+        "vi": "SỞ CHỈ HUY ĐỊCH SẮP THẤT THỦ",
+        "source_chars": 14,
+        "vi_chars": 28,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/defend_front_plate.gd:144 scripts/ui/front_line_bar.gd:267",
+              "scripts/ui/front_line_bar.gd:426"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 886,
+        "english": "AH-64 GUNSHIP",
+        "vi": "TRỰC THĂNG VŨ TRANG AH-64",
+        "source_chars": 13,
+        "vi_chars": 25,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:221"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 749,
+        "english": "AIR ASSAULT",
+        "vi": "TIẾN CÔNG ĐƯỜNG KHÔNG",
+        "source_chars": 11,
+        "vi_chars": 21,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3206,
+        "english": "MEN'S MOVES",
+        "vi": "CHUYỂN ĐỘNG BINH LÍNH",
+        "source_chars": 11,
+        "vi_chars": 21,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/perf_zoom.gd:48"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1959,
+        "english": "FIELD NOTE",
+        "vi": "GHI CHÚ HIỆN TRƯỜNG",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_note.gd:639 scripts/ui/campaign_top_bar.gd:657",
+              "scripts/ui/ui_guide_words.gd:278"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3287,
+        "english": "MOVE RIGHT",
+        "vi": "DI CHUYỂN SANG PHẢI",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/Audio/radio/lines/lines.json scripts/core/hotkey_book.gd:112"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4206,
+        "english": "REPAIR KIT",
+        "vi": "BỘ DỤNG CỤ SỬA CHỮA",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/modes/royale_shop.gd:45"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/modes/royale_loot.gd:28"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4282,
+        "english": "RIGHT-DRAG",
+        "vi": "KÉO BẰNG CHUỘT PHẢI",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/hotkey_book.gd:232 scripts/ui/ui_guide_words.gd:164",
+              "scripts/ui/ui_guide_words.gd:187 scripts/ui/ui_guide_words.gd:529",
+              "scripts/ui/ui_guide_words.gd:543 scripts/ui/ui_guide_words.gd:544",
+              "scripts/ui/ui_guide_words.gd:545 scripts/ui/ui_guide_words.gd:554",
+              "scripts/ui/ui_guide_words.gd:88"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5156,
+        "english": "THE FALLEN",
+        "vi": "NHỮNG NGƯỜI TỬ TRẬN",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_diary_panel.gd:142 scripts/ui/dossier.gd:3316"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5660,
+        "english": "TILT SHIFT",
+        "vi": "HIỆU ỨNG TILT-SHIFT",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/hotkey_book.gd:118"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5661,
+        "english": "TILT-SHIFT",
+        "vi": "HIỆU ỨNG TILT-SHIFT",
+        "source_chars": 10,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/hotkey_book.gd:118"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2194,
+        "english": "NO TANKS. NOTHING ON TRACKS.",
+        "vi": "KHÔNG CÓ XE TĂNG. KHÔNG CÓ PHƯƠNG TIỆN BÁNH XÍCH NÀO.",
+        "source_chars": 28,
+        "vi_chars": 53,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:892"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3493,
+        "english": "NOBODY TO CROSS",
+        "vi": "KHÔNG CÓ TÙ BINH ĐỂ TRAO TRẢ",
+        "source_chars": 15,
+        "vi_chars": 28,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_prisoners_panel.gd:354"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1263,
+        "english": "CASUALTY POINT",
+        "vi": "ĐIỂM TẬP TRUNG THƯƠNG BINH",
+        "source_chars": 14,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:4363 scripts/ui/tent_menu.gd:105"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1954,
+        "english": "FEINT AND BLOW",
+        "vi": "NGHI BINH VÀ ĐÒN TIẾN CÔNG",
+        "source_chars": 14,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4532,
+        "english": "SHELL GOT HIM.",
+        "vi": "ANH TA TRÚNG ĐẠN PHÁO RỒI.",
+        "source_chars": 14,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:295"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1417,
+        "english": "COMMAND BLUE",
+        "vi": "CHỈ HUY PHE XANH DƯƠNG",
+        "source_chars": 12,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/sandbox_mind.gd:181"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2360,
+        "english": "HAZE AND FOG",
+        "vi": "SƯƠNG KHÓI VÀ SƯƠNG MÙ",
+        "source_chars": 12,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2701,
+        "english": "I'VE GOT HIM",
+        "vi": "TÔI ĐỠ ĐƯỢC ANH TA RỒI",
+        "source_chars": 12,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/speech_bubbles.gd:176"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2162,
+        "english": "NO FOBS LEFT",
+        "vi": "HẾT CĂN CỨ TIỀN PHƯƠNG",
+        "source_chars": 12,
+        "vi_chars": 22,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:4057"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1694,
+        "english": "DRONE PILOT",
+        "vi": "NGƯỜI ĐIỀU KHIỂN UAV",
+        "source_chars": 11,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/logistics/outpost_garrison.gd:72"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2723,
+        "english": "IMMOBILISED",
+        "vi": "KHÔNG DI CHUYỂN ĐƯỢC",
+        "source_chars": 11,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hull_readout.gd:679"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3011,
+        "english": "LINK COPIED",
+        "vi": "ĐÃ SAO CHÉP LIÊN KẾT",
+        "source_chars": 11,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/clip_share_panel.gd:393"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4634,
+        "english": "SNIPER PAIR",
+        "vi": "TỔ BẮN TỈA HAI NGƯỜI",
+        "source_chars": 11,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:281 scripts/ui/unit_figures.gd:37"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:190 scripts/ui/wiki/wiki_words.gd:85"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6436,
+        "english": "YOUR SUPPLY",
+        "vi": "ĐIỂM TIẾP TẾ CỦA BẠN",
+        "source_chars": 11,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/modes/first_battle_steps.gd:50"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2055,
+        "english": "MEN AN HOUR",
+        "vi": "QUÂN BỔ SUNG MỖI GIỜ",
+        "source_chars": 11,
+        "vi_chars": 20,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_supply_card.gd:820"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3582,
+        "english": "ODDS AS IT READS THEM",
+        "vi": "TƯƠNG QUAN LỰC LƯỢNG THEO NHẬN ĐỊNH AI",
+        "source_chars": 21,
+        "vi_chars": 38,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/sandbox_squads.gd:87"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 696,
+        "english": "ACCEPT LAG RISK",
+        "vi": "CHẤP NHẬN NGUY CƠ GIẬT, TRỄ",
+        "source_chars": 15,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1039,
+        "english": "BASE TAKEN",
+        "vi": "CĂN CỨ ĐÃ BỊ CHIẾM",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1083,
+        "english": "BLAST WALL",
+        "vi": "TƯỜNG CHẮN SÓNG NỔ",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:311"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:177 scripts/ui/wiki/wiki_words.gd:75"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1389,
+        "english": "COAXIAL MG",
+        "vi": "SÚNG MÁY ĐỒNG TRỤC",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hull_readout.gd:582 scripts/ui/hull_readout.gd:592",
+              "scripts/ui/unit_stats.gd:448"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2387,
+        "english": "HEAL FULLY",
+        "vi": "HỒI PHỤC HOÀN TOÀN",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/sandbox_mind.gd:1550 scripts/ui/sandbox_mind.gd:87",
+              "scripts/ui/ui_guide_sandbox.gd:112 scripts/ui/ui_guide_sandbox.gd:198"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3034,
+        "english": "LOCKING ON",
+        "vi": "ĐANG KHÓA MỤC TIÊU",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/hull_readout.gd:780 scripts/units/atgm_team.gd:484"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3462,
+        "english": "NO TUNNELS",
+        "vi": "KHÔNG CÓ ĐƯỜNG HẦM",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/logistics/quarters_room.gd:144",
+              "scripts/logistics/quarters_room.gd:188 scripts/ui/command.gd:22568"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6435,
+        "english": "YOUR STOCK",
+        "vi": "TÀI NGUYÊN CỦA BẠN",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_words.gd:40"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 828,
+        "english": "A PLAYER'S",
+        "vi": "CỦA MỘT NGƯỜI CHƠI",
+        "source_chars": 10,
+        "vi_chars": 18,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/sandbox_squads.gd:75 scripts/ui/ui_guide_sandbox.gd:277"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 889,
+        "english": "AI COVER SYSTEM",
+        "vi": "HỆ THỐNG TÌM CHỖ NẤP CỦA AI",
+        "source_chars": 15,
+        "vi_chars": 27,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/menu.gd:185"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2369,
+        "english": "HE WON'T NEED THESE",
+        "vi": "ANH TA KHÔNG CẦN NHỮNG THỨ NÀY NỮA",
+        "source_chars": 19,
+        "vi_chars": 34,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/speech_bubbles.gd:192"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1200,
+        "english": "BURNING WRECKS",
+        "vi": "XÁC PHƯƠNG TIỆN ĐANG CHÁY",
+        "source_chars": 14,
+        "vi_chars": 25,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/perf_loads.gd:60"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4574,
+        "english": "SIMULATION LAB",
+        "vi": "PHÒNG THÍ NGHIỆM MÔ PHỎNG",
+        "source_chars": 14,
+        "vi_chars": 25,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/auto_battler_page.gd:233 scripts/ui/sim_lab_chooser.gd:67"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1565,
+        "english": "DEMO SKIRMISH",
+        "vi": "GIAO TRANH BẢN CHƠI THỬ",
+        "source_chars": 13,
+        "vi_chars": 23,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/coach.gd:1315"
+            ]
+          },
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/core/demo_front.gd:125"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4612,
+        "english": "SMOKE ASSAULT",
+        "vi": "ĐỘT KÍCH TRONG MÀN KHÓI",
+        "source_chars": 13,
+        "vi_chars": 23,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/assault_play.gd:78"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5599,
+        "english": "THEY'RE FREE.",
+        "vi": "HỌ ĐƯỢC GIẢI THOÁT RỒI.",
+        "source_chars": 13,
+        "vi_chars": 23,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/squad_talk.gd:282"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3575,
+        "english": "WHEN SUPPLY STOPS",
+        "vi": "KHI NGUỒN TIẾP TẾ BỊ GIÁN ĐOẠN",
+        "source_chars": 17,
+        "vi_chars": 30,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:62"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2239,
+        "english": "NOTHING FLYING. NOT OURS.",
+        "vi": "KHÔNG THẤY GÌ TRÊN TRỜI. KHÔNG PHẢI QUÂN TA.",
+        "source_chars": 25,
+        "vi_chars": 44,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:902"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3515,
+        "english": "NOT IF YOU WALK.",
+        "vi": "KHÔNG, NẾU ANH CHỊU ĐI TIẾP.",
+        "source_chars": 16,
+        "vi_chars": 28,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:282"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 6294,
+        "english": "WITH THE HQ'S NEXT LORRY",
+        "vi": "VỚI CHUYẾN XE TẢI TIẾP THEO CỦA SỞ CHỈ HUY",
+        "source_chars": 24,
+        "vi_chars": 42,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_base_panel.gd:340 scripts/ui/campaign_map_pens.gd:94",
+              "scripts/ui/campaign_prisoners_panel.gd:315"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 29,
+        "english": "BUILD A FOB WITHIN 120 M",
+        "vi": "XÂY CĂN CỨ TIỀN PHƯƠNG TRONG PHẠM VI 120 M",
+        "source_chars": 24,
+        "vi_chars": 42,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1592,
+        "english": "FULL CONTROL",
+        "vi": "TOÀN QUYỀN ĐIỀU KHIỂN",
+        "source_chars": 12,
+        "vi_chars": 21,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_staff.gd:588"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2332,
+        "english": "OUR LINE BREAKS",
+        "vi": "CHIẾN TUYẾN QUÂN TA TAN VỠ",
+        "source_chars": 15,
+        "vi_chars": 26,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/front_line_bar.gd:270 scripts/ui/front_line_bar.gd:428"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1238,
+        "english": "CANCEL SITE",
+        "vi": "HỦY VỊ TRÍ XÂY DỰNG",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/hotkey_book.gd:202"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1693,
+        "english": "DRONE PANEL",
+        "vi": "BẢNG ĐIỀU KHIỂN UAV",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/ui_guide_words.gd:247"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2005,
+        "english": "FIRE TRENCH",
+        "vi": "CHIẾN HÀO CHIẾN ĐẤU",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/command.gd:19918"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2757,
+        "english": "IN THE RING",
+        "vi": "TRONG VÒNG GIỚI HẠN",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/defend_hud.gd:469"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3163,
+        "english": "MEDEVAC MAN",
+        "vi": "CHIẾN SĨ TẢI THƯƠNG",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/modes/royale_shop.gd:29"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3164,
+        "english": "MEDEVAC MEN",
+        "vi": "CHIẾN SĨ TẢI THƯƠNG",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/tent_menu.gd:62"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3216,
+        "english": "MIDDLE-DRAG",
+        "vi": "KÉO BẰNG CHUỘT GIỮA",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/core/hotkey_book.gd:242 scripts/ui/ui_guide_words.gd:521"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5733,
+        "english": "TOWN SUPPLY",
+        "vi": "TIẾP TẾ TỪ THỊ TRẤN",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/campaign_supply_card.gd:426"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 857,
+        "english": "A-10 STRIKE",
+        "vi": "ĐỢT KHÔNG KÍCH A-10",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:212"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3365,
+        "english": "TO CASUALTY",
+        "vi": "ĐẾN CHỖ THƯƠNG BINH",
+        "source_chars": 11,
+        "vi_chars": 19,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/soldier_brain.gd:20292"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2884,
+        "english": "SUPPLY IN SKIRMISH",
+        "vi": "TIẾP TẾ TRONG CHẾ ĐỘ GIAO TRANH",
+        "source_chars": 18,
+        "vi_chars": 31,
+        "ref": [
+          {
+            "ctx": "ui",
+            "refs": [
+              "scripts/ui/wiki/wiki_words.gd:19 scripts/ui/wiki/wiki_words.gd:60",
+              "scripts/ui/wiki/wiki_words.gd:61"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 748,
+        "english": "AIR AND ARMOUR",
+        "vi": "KHÔNG QUÂN VÀ THIẾT GIÁP",
+        "source_chars": 14,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "Assets/lang/zh_CN.json"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 750,
+        "english": "AIR ASSAULT ON",
+        "vi": "ĐỘT KÍCH ĐƯỜNG KHÔNG VÀO",
+        "source_chars": 14,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ui/aar_general.gd:217"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 2263,
+        "english": "GOT YOU. MOVE.",
+        "vi": "ĐỠ ĐƯỢC ANH RỒI. ĐI NÀO.",
+        "source_chars": 14,
+        "vi_chars": 24,
+        "ref": [
+          {
+            "ctx": "script",
+            "refs": [
+              "scripts/ai/interrogation.gd:305"
+            ]
+          }
+        ],
+        "status": "NOT_TESTED"
+      }
+    ]
+  },
+  "glyph_inventory": {
+    "unique_nonascii_nonspace": 157,
+    "combining_marks": 0,
+    "latin": 134,
+    "rows": [
+      {
+        "glyph": "©",
+        "codepoint": "U+00A9",
+        "count_in_dictionary_values": 3,
+        "script": "Other"
+      },
+      {
+        "glyph": "°",
+        "codepoint": "U+00B0",
+        "count_in_dictionary_values": 4,
+        "script": "Other"
+      },
+      {
+        "glyph": "±",
+        "codepoint": "U+00B1",
+        "count_in_dictionary_values": 2,
+        "script": "Other"
+      },
+      {
+        "glyph": "µ",
+        "codepoint": "U+00B5",
+        "count_in_dictionary_values": 2,
+        "script": "Other"
+      },
+      {
+        "glyph": "·",
+        "codepoint": "U+00B7",
+        "count_in_dictionary_values": 921,
+        "script": "Other"
+      },
+      {
+        "glyph": "À",
+        "codepoint": "U+00C0",
+        "count_in_dictionary_values": 2108,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Á",
+        "codepoint": "U+00C1",
+        "count_in_dictionary_values": 2114,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Â",
+        "codepoint": "U+00C2",
+        "count_in_dictionary_values": 1469,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ã",
+        "codepoint": "U+00C3",
+        "count_in_dictionary_values": 920,
+        "script": "Latin"
+      },
+      {
+        "glyph": "È",
+        "codepoint": "U+00C8",
+        "count_in_dictionary_values": 27,
+        "script": "Latin"
+      },
+      {
+        "glyph": "É",
+        "codepoint": "U+00C9",
+        "count_in_dictionary_values": 355,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ê",
+        "codepoint": "U+00CA",
+        "count_in_dictionary_values": 1228,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ì",
+        "codepoint": "U+00CC",
+        "count_in_dictionary_values": 747,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Í",
+        "codepoint": "U+00CD",
+        "count_in_dictionary_values": 1049,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ò",
+        "codepoint": "U+00D2",
+        "count_in_dictionary_values": 840,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ó",
+        "codepoint": "U+00D3",
+        "count_in_dictionary_values": 1275,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ô",
+        "codepoint": "U+00D4",
+        "count_in_dictionary_values": 2239,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Õ",
+        "codepoint": "U+00D5",
+        "count_in_dictionary_values": 41,
+        "script": "Latin"
+      },
+      {
+        "glyph": "×",
+        "codepoint": "U+00D7",
+        "count_in_dictionary_values": 15,
+        "script": "Other"
+      },
+      {
+        "glyph": "Ù",
+        "codepoint": "U+00D9",
+        "count_in_dictionary_values": 352,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ú",
+        "codepoint": "U+00DA",
+        "count_in_dictionary_values": 844,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ý",
+        "codepoint": "U+00DD",
+        "count_in_dictionary_values": 107,
+        "script": "Latin"
+      },
+      {
+        "glyph": "à",
+        "codepoint": "U+00E0",
+        "count_in_dictionary_values": 15295,
+        "script": "Latin"
+      },
+      {
+        "glyph": "á",
+        "codepoint": "U+00E1",
+        "count_in_dictionary_values": 13490,
+        "script": "Latin"
+      },
+      {
+        "glyph": "â",
+        "codepoint": "U+00E2",
+        "count_in_dictionary_values": 5419,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ã",
+        "codepoint": "U+00E3",
+        "count_in_dictionary_values": 3854,
+        "script": "Latin"
+      },
+      {
+        "glyph": "è",
+        "codepoint": "U+00E8",
+        "count_in_dictionary_values": 209,
+        "script": "Latin"
+      },
+      {
+        "glyph": "é",
+        "codepoint": "U+00E9",
+        "count_in_dictionary_values": 1478,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ê",
+        "codepoint": "U+00EA",
+        "count_in_dictionary_values": 8560,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ì",
+        "codepoint": "U+00EC",
+        "count_in_dictionary_values": 4493,
+        "script": "Latin"
+      },
+      {
+        "glyph": "í",
+        "codepoint": "U+00ED",
+        "count_in_dictionary_values": 4639,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ò",
+        "codepoint": "U+00F2",
+        "count_in_dictionary_values": 4276,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ó",
+        "codepoint": "U+00F3",
+        "count_in_dictionary_values": 9065,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ô",
+        "codepoint": "U+00F4",
+        "count_in_dictionary_values": 8765,
+        "script": "Latin"
+      },
+      {
+        "glyph": "õ",
+        "codepoint": "U+00F5",
+        "count_in_dictionary_values": 105,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ù",
+        "codepoint": "U+00F9",
+        "count_in_dictionary_values": 2059,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ú",
+        "codepoint": "U+00FA",
+        "count_in_dictionary_values": 2996,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ý",
+        "codepoint": "U+00FD",
+        "count_in_dictionary_values": 456,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ă",
+        "codepoint": "U+0102",
+        "count_in_dictionary_values": 707,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ă",
+        "codepoint": "U+0103",
+        "count_in_dictionary_values": 3240,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ć",
+        "codepoint": "U+0107",
+        "count_in_dictionary_values": 2,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Đ",
+        "codepoint": "U+0110",
+        "count_in_dictionary_values": 9331,
+        "script": "Latin"
+      },
+      {
+        "glyph": "đ",
+        "codepoint": "U+0111",
+        "count_in_dictionary_values": 35967,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ĩ",
+        "codepoint": "U+0128",
+        "count_in_dictionary_values": 229,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ĩ",
+        "codepoint": "U+0129",
+        "count_in_dictionary_values": 2553,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ł",
+        "codepoint": "U+0141",
+        "count_in_dictionary_values": 2,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ũ",
+        "codepoint": "U+0168",
+        "count_in_dictionary_values": 115,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ũ",
+        "codepoint": "U+0169",
+        "count_in_dictionary_values": 812,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ơ",
+        "codepoint": "U+01A0",
+        "count_in_dictionary_values": 1049,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ơ",
+        "codepoint": "U+01A1",
+        "count_in_dictionary_values": 6110,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ư",
+        "codepoint": "U+01AF",
+        "count_in_dictionary_values": 2549,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ư",
+        "codepoint": "U+01B0",
+        "count_in_dictionary_values": 17101,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ạ",
+        "codepoint": "U+1EA0",
+        "count_in_dictionary_values": 2085,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ạ",
+        "codepoint": "U+1EA1",
+        "count_in_dictionary_values": 12597,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ả",
+        "codepoint": "U+1EA2",
+        "count_in_dictionary_values": 1334,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ả",
+        "codepoint": "U+1EA3",
+        "count_in_dictionary_values": 7439,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ấ",
+        "codepoint": "U+1EA4",
+        "count_in_dictionary_values": 1436,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ấ",
+        "codepoint": "U+1EA5",
+        "count_in_dictionary_values": 8063,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ầ",
+        "codepoint": "U+1EA6",
+        "count_in_dictionary_values": 854,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ầ",
+        "codepoint": "U+1EA7",
+        "count_in_dictionary_values": 5258,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẩ",
+        "codepoint": "U+1EA8",
+        "count_in_dictionary_values": 220,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẩ",
+        "codepoint": "U+1EA9",
+        "count_in_dictionary_values": 590,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẫ",
+        "codepoint": "U+1EAA",
+        "count_in_dictionary_values": 113,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẫ",
+        "codepoint": "U+1EAB",
+        "count_in_dictionary_values": 942,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ậ",
+        "codepoint": "U+1EAC",
+        "count_in_dictionary_values": 1030,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ậ",
+        "codepoint": "U+1EAD",
+        "count_in_dictionary_values": 5021,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ắ",
+        "codepoint": "U+1EAE",
+        "count_in_dictionary_values": 962,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ắ",
+        "codepoint": "U+1EAF",
+        "count_in_dictionary_values": 2955,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ằ",
+        "codepoint": "U+1EB0",
+        "count_in_dictionary_values": 123,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ằ",
+        "codepoint": "U+1EB1",
+        "count_in_dictionary_values": 752,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẳ",
+        "codepoint": "U+1EB2",
+        "count_in_dictionary_values": 35,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẳ",
+        "codepoint": "U+1EB3",
+        "count_in_dictionary_values": 118,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẵ",
+        "codepoint": "U+1EB4",
+        "count_in_dictionary_values": 84,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẵ",
+        "codepoint": "U+1EB5",
+        "count_in_dictionary_values": 158,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ặ",
+        "codepoint": "U+1EB6",
+        "count_in_dictionary_values": 360,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ặ",
+        "codepoint": "U+1EB7",
+        "count_in_dictionary_values": 3525,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẹ",
+        "codepoint": "U+1EB8",
+        "count_in_dictionary_values": 67,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẹ",
+        "codepoint": "U+1EB9",
+        "count_in_dictionary_values": 192,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẻ",
+        "codepoint": "U+1EBA",
+        "count_in_dictionary_values": 37,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẻ",
+        "codepoint": "U+1EBB",
+        "count_in_dictionary_values": 428,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ẽ",
+        "codepoint": "U+1EBC",
+        "count_in_dictionary_values": 93,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ẽ",
+        "codepoint": "U+1EBD",
+        "count_in_dictionary_values": 1415,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ế",
+        "codepoint": "U+1EBE",
+        "count_in_dictionary_values": 3287,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ế",
+        "codepoint": "U+1EBF",
+        "count_in_dictionary_values": 10863,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ề",
+        "codepoint": "U+1EC0",
+        "count_in_dictionary_values": 672,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ề",
+        "codepoint": "U+1EC1",
+        "count_in_dictionary_values": 2847,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ể",
+        "codepoint": "U+1EC2",
+        "count_in_dictionary_values": 1321,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ể",
+        "codepoint": "U+1EC3",
+        "count_in_dictionary_values": 8013,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ễ",
+        "codepoint": "U+1EC4",
+        "count_in_dictionary_values": 14,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ễ",
+        "codepoint": "U+1EC5",
+        "count_in_dictionary_values": 228,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ệ",
+        "codepoint": "U+1EC6",
+        "count_in_dictionary_values": 947,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ệ",
+        "codepoint": "U+1EC7",
+        "count_in_dictionary_values": 5030,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỉ",
+        "codepoint": "U+1EC8",
+        "count_in_dictionary_values": 255,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỉ",
+        "codepoint": "U+1EC9",
+        "count_in_dictionary_values": 1572,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ị",
+        "codepoint": "U+1ECA",
+        "count_in_dictionary_values": 1283,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ị",
+        "codepoint": "U+1ECB",
+        "count_in_dictionary_values": 6861,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ọ",
+        "codepoint": "U+1ECC",
+        "count_in_dictionary_values": 395,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ọ",
+        "codepoint": "U+1ECD",
+        "count_in_dictionary_values": 4021,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỏ",
+        "codepoint": "U+1ECE",
+        "count_in_dictionary_values": 448,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỏ",
+        "codepoint": "U+1ECF",
+        "count_in_dictionary_values": 1322,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ố",
+        "codepoint": "U+1ED0",
+        "count_in_dictionary_values": 1314,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ố",
+        "codepoint": "U+1ED1",
+        "count_in_dictionary_values": 6403,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ồ",
+        "codepoint": "U+1ED2",
+        "count_in_dictionary_values": 840,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ồ",
+        "codepoint": "U+1ED3",
+        "count_in_dictionary_values": 3240,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ổ",
+        "codepoint": "U+1ED4",
+        "count_in_dictionary_values": 470,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ổ",
+        "codepoint": "U+1ED5",
+        "count_in_dictionary_values": 2063,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỗ",
+        "codepoint": "U+1ED6",
+        "count_in_dictionary_values": 295,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỗ",
+        "codepoint": "U+1ED7",
+        "count_in_dictionary_values": 2015,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ộ",
+        "codepoint": "U+1ED8",
+        "count_in_dictionary_values": 1474,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ộ",
+        "codepoint": "U+1ED9",
+        "count_in_dictionary_values": 8923,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ớ",
+        "codepoint": "U+1EDA",
+        "count_in_dictionary_values": 774,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ớ",
+        "codepoint": "U+1EDB",
+        "count_in_dictionary_values": 6265,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ờ",
+        "codepoint": "U+1EDC",
+        "count_in_dictionary_values": 1133,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ờ",
+        "codepoint": "U+1EDD",
+        "count_in_dictionary_values": 7115,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ở",
+        "codepoint": "U+1EDE",
+        "count_in_dictionary_values": 540,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ở",
+        "codepoint": "U+1EDF",
+        "count_in_dictionary_values": 3615,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỡ",
+        "codepoint": "U+1EE0",
+        "count_in_dictionary_values": 45,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỡ",
+        "codepoint": "U+1EE1",
+        "count_in_dictionary_values": 237,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ợ",
+        "codepoint": "U+1EE2",
+        "count_in_dictionary_values": 854,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ợ",
+        "codepoint": "U+1EE3",
+        "count_in_dictionary_values": 5513,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ụ",
+        "codepoint": "U+1EE4",
+        "count_in_dictionary_values": 446,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ụ",
+        "codepoint": "U+1EE5",
+        "count_in_dictionary_values": 2535,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ủ",
+        "codepoint": "U+1EE6",
+        "count_in_dictionary_values": 868,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ủ",
+        "codepoint": "U+1EE7",
+        "count_in_dictionary_values": 6311,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ứ",
+        "codepoint": "U+1EE8",
+        "count_in_dictionary_values": 643,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ứ",
+        "codepoint": "U+1EE9",
+        "count_in_dictionary_values": 3631,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ừ",
+        "codepoint": "U+1EEA",
+        "count_in_dictionary_values": 447,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ừ",
+        "codepoint": "U+1EEB",
+        "count_in_dictionary_values": 2514,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ử",
+        "codepoint": "U+1EEC",
+        "count_in_dictionary_values": 418,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ử",
+        "codepoint": "U+1EED",
+        "count_in_dictionary_values": 2194,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ữ",
+        "codepoint": "U+1EEE",
+        "count_in_dictionary_values": 481,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ữ",
+        "codepoint": "U+1EEF",
+        "count_in_dictionary_values": 2335,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ự",
+        "codepoint": "U+1EF0",
+        "count_in_dictionary_values": 933,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ự",
+        "codepoint": "U+1EF1",
+        "count_in_dictionary_values": 3387,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỳ",
+        "codepoint": "U+1EF2",
+        "count_in_dictionary_values": 27,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỳ",
+        "codepoint": "U+1EF3",
+        "count_in_dictionary_values": 98,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỷ",
+        "codepoint": "U+1EF6",
+        "count_in_dictionary_values": 5,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỷ",
+        "codepoint": "U+1EF7",
+        "count_in_dictionary_values": 72,
+        "script": "Latin"
+      },
+      {
+        "glyph": "Ỹ",
+        "codepoint": "U+1EF8",
+        "count_in_dictionary_values": 9,
+        "script": "Latin"
+      },
+      {
+        "glyph": "ỹ",
+        "codepoint": "U+1EF9",
+        "count_in_dictionary_values": 50,
+        "script": "Latin"
+      },
+      {
+        "glyph": "—",
+        "codepoint": "U+2014",
+        "count_in_dictionary_values": 28,
+        "script": "Other"
+      },
+      {
+        "glyph": "“",
+        "codepoint": "U+201C",
+        "count_in_dictionary_values": 4,
+        "script": "Other"
+      },
+      {
+        "glyph": "”",
+        "codepoint": "U+201D",
+        "count_in_dictionary_values": 4,
+        "script": "Other"
+      },
+      {
+        "glyph": "•",
+        "codepoint": "U+2022",
+        "count_in_dictionary_values": 3,
+        "script": "Other"
+      },
+      {
+        "glyph": "…",
+        "codepoint": "U+2026",
+        "count_in_dictionary_values": 4,
+        "script": "Other"
+      },
+      {
+        "glyph": "›",
+        "codepoint": "U+203A",
+        "count_in_dictionary_values": 8,
+        "script": "Other"
+      },
+      {
+        "glyph": "←",
+        "codepoint": "U+2190",
+        "count_in_dictionary_values": 29,
+        "script": "Other"
+      },
+      {
+        "glyph": "↑",
+        "codepoint": "U+2191",
+        "count_in_dictionary_values": 29,
+        "script": "Other"
+      },
+      {
+        "glyph": "→",
+        "codepoint": "U+2192",
+        "count_in_dictionary_values": 41,
+        "script": "Other"
+      },
+      {
+        "glyph": "↓",
+        "codepoint": "U+2193",
+        "count_in_dictionary_values": 29,
+        "script": "Other"
+      },
+      {
+        "glyph": "⇧",
+        "codepoint": "U+21E7",
+        "count_in_dictionary_values": 4,
+        "script": "Other"
+      },
+      {
+        "glyph": "⌘",
+        "codepoint": "U+2318",
+        "count_in_dictionary_values": 2,
+        "script": "Other"
+      },
+      {
+        "glyph": "⌫",
+        "codepoint": "U+232B",
+        "count_in_dictionary_values": 6,
+        "script": "Other"
+      },
+      {
+        "glyph": "⏱",
+        "codepoint": "U+23F1",
+        "count_in_dictionary_values": 2,
+        "script": "Other"
+      },
+      {
+        "glyph": "▴",
+        "codepoint": "U+25B4",
+        "count_in_dictionary_values": 2,
+        "script": "Other"
+      },
+      {
+        "glyph": "▶",
+        "codepoint": "U+25B6",
+        "count_in_dictionary_values": 1,
+        "script": "Other"
+      },
+      {
+        "glyph": "▾",
+        "codepoint": "U+25BE",
+        "count_in_dictionary_values": 2,
+        "script": "Other"
+      }
+    ],
+    "not_font_coverage": true
+  },
+  "runtime_checklist_count": 123
+}

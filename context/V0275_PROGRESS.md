@@ -332,3 +332,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 160 (27/12 VN): 10 nhãn nguồn-only, 44 sửa khóa, 5 dòng variant, 27 sửa catalog. Đối chiếu nhãn được nhắc rõ trong Cẩm nang/PatchNotes (AUTO RE-ARM, CHECK MY PC, TAKE SEAT, CONFIRM KICK, LOAD GAME, INTEL LEAKED, GET HIM), biệt hiệu GHOST/SHADOW theo callsite veterancy và thuật ngữ hiệp đồng binh chủng, quan sát viên, hướng chủ yếu. Không chạy game.
 
 - Batch 161 (27/12 VN): 39 từ đơn có nguồn đối chiếu trong Review cũ/delta, 9 sửa nguồn chính và 5 render variant (TYPE credits = PHÔNG CHỮ; không đổi Type/type chưa rõ ngữ cảnh), 11 cập nhật catalog. GHI CÔNG không chỉ là đội ngũ phát triển; tên PabloCZ giữ nguyên theo PatchNotes:21, bổ sung nguồn reasonloc/liltollie. Không khẳng định các từ đơn đều xuất hiện riêng trên màn hình.
+
+- Batch 162 (27/12 VN): 16 hiệu đính các nhãn thẻ binh sĩ/chỉ huy và DEFILADE LENS, 16 sửa catalog, 24 mục kiểm tra runtime. Đối chiếu tài liệu chính tác giả DefiladeSE/Godot 4.7; bảng riêng 1963 khóa catalog có bản Việt nhưng không nằm trong dictionary chính exact. 162 cờ độ dài và 157 ký tự ngoài ASCII cần đối chiếu font; không kiểm thực tế.
