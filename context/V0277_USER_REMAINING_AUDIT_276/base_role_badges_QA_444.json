@@ -1,0 +1,345 @@
+{
+  "build": "27690032",
+  "scope": "Exact fictional soldier-role labels and abbreviations, review-only; no technical or operational advice. Compact labels may need actual UI width checks.",
+  "new_base_proposals": [
+    {
+      "english": "SUP",
+      "base_vi": "SUP",
+      "proposed_vi": "CHI VIỆN",
+      "reason": "Exact soldier_class ordered role/code arrays: SUPPORT/SUP. Translate a role badge, not an equipment designation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 376617
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 4,
+        "role": "SUPPORT",
+        "code_constant": 22,
+        "code": "SUP"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "EVC",
+      "base_vi": "EVC",
+      "proposed_vi": "TẢI THƯƠNG",
+      "reason": "Exact soldier_class MEDEVAC/EVC role pair, use established game medical role naming.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 376637
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 9,
+        "role": "MEDEVAC",
+        "code_constant": 27,
+        "code": "EVC"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "ENG",
+      "base_vi": "ENG",
+      "proposed_vi": "CÔNG BINH",
+      "reason": "Exact soldier_class ENGINEER/ENG role pair; consistent with existing full role.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 376641
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 10,
+        "role": "ENGINEER",
+        "code_constant": 28,
+        "code": "ENG"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "CRW",
+      "base_vi": "CRW",
+      "proposed_vi": "KÍP XE",
+      "reason": "Exact soldier_class TANK CREW/CRW role pair, compact designation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 376645
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 11,
+        "role": "TANK CREW",
+        "code_constant": 29,
+        "code": "CRW"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "PTR",
+      "base_vi": "PTR",
+      "proposed_vi": "VẬN CHUYỂN",
+      "reason": "Exact soldier_class PORTER/PTR role pair, consistent with prior LÍNH VẬN CHUYỂN.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 376653
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 12,
+        "role": "PORTER",
+        "code_constant": 30,
+        "code": "PTR"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "SNP",
+      "base_vi": "SNP",
+      "proposed_vi": "BẮN TỈA",
+      "reason": "Exact soldier_class SNIPER/SNP role pair; compact role label only.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 376669
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 16,
+        "role": "SNIPER",
+        "code_constant": 34,
+        "code": "SNP"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "SPT",
+      "base_vi": "SPT",
+      "proposed_vi": "QUAN SÁT",
+      "reason": "Exact soldier_class SPOTTER/SPT role pair; compact role label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 376673
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "role_code_pair_evidence": {
+        "role_constant": 17,
+        "role": "SPOTTER",
+        "code_constant": 35,
+        "code": "SPT"
+      },
+      "width_and_render_status": "NEEDS_RUNTIME_BADGE_CHECK"
+    },
+    {
+      "english": "SPOTTER",
+      "base_vi": "Lính quan sát",
+      "proposed_vi": "Quan sát viên",
+      "reason": "Exact game full role name, match lower-case spotter in AAR and standard role terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 376585
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RIFLEMAN",
+      "base_vi": "Lính súng trường",
+      "proposed_vi": "Xạ thủ súng trường",
+      "reason": "Match source role and existing lower-case rifleman in campaign and AAR.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 34970
+        },
+        {
+          "script": "res://scripts/modes/campaign_book.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 249781
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 292790
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 328651
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "580",
+          "type": "String",
+          "line": 349277
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "0",
+          "type": "String",
+          "line": 376525
+        }
+      ],
+      "official_zh": "步枪兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "role_code_source_evidence": {
+    "source_blob": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "script": "res://scripts/units/soldier_class.gdc",
+    "parallel_constant_sequences": [
+      {
+        "role_constant": 0,
+        "role": "RIFLEMAN",
+        "code_constant": 18,
+        "code": "RFL"
+      },
+      {
+        "role_constant": 1,
+        "role": "GUNNER",
+        "code_constant": 19,
+        "code": "LMG"
+      },
+      {
+        "role_constant": 2,
+        "role": "MARKSMAN",
+        "code_constant": 20,
+        "code": "DMR"
+      },
+      {
+        "role_constant": 3,
+        "role": "MEDIC",
+        "code_constant": 21,
+        "code": "MED"
+      },
+      {
+        "role_constant": 4,
+        "role": "SUPPORT",
+        "code_constant": 22,
+        "code": "SUP"
+      },
+      {
+        "role_constant": 5,
+        "role": "ROCKET",
+        "code_constant": 23,
+        "code": "RPG"
+      },
+      {
+        "role_constant": 6,
+        "role": "DRONE OP",
+        "code_constant": 24,
+        "code": "FPV"
+      },
+      {
+        "role_constant": 7,
+        "role": "MORTAR NO.1",
+        "code_constant": 25,
+        "code": "MTR"
+      },
+      {
+        "role_constant": 8,
+        "role": "MORTAR NO.2",
+        "code_constant": 26,
+        "code": "AMM"
+      },
+      {
+        "role_constant": 9,
+        "role": "MEDEVAC",
+        "code_constant": 27,
+        "code": "EVC"
+      },
+      {
+        "role_constant": 10,
+        "role": "ENGINEER",
+        "code_constant": 28,
+        "code": "ENG"
+      },
+      {
+        "role_constant": 11,
+        "role": "TANK CREW",
+        "code_constant": 29,
+        "code": "CRW"
+      },
+      {
+        "role_constant": 12,
+        "role": "PORTER",
+        "code_constant": 30,
+        "code": "PTR"
+      },
+      {
+        "role_constant": 13,
+        "role": "MANPADS",
+        "code_constant": 31,
+        "code": "SAM"
+      },
+      {
+        "role_constant": 14,
+        "role": "ATGM GUNNER",
+        "code_constant": 32,
+        "code": "ATG"
+      },
+      {
+        "role_constant": 15,
+        "role": "ATGM NO.2",
+        "code_constant": 33,
+        "code": "AT2"
+      },
+      {
+        "role_constant": 16,
+        "role": "SNIPER",
+        "code_constant": 34,
+        "code": "SNP"
+      },
+      {
+        "role_constant": 17,
+        "role": "SPOTTER",
+        "code_constant": 35,
+        "code": "SPT"
+      }
+    ],
+    "scope": "Exact compiled String constants, paired by aligned ordered sequences. In-game badge placement not independently verified."
+  },
+  "runtime": "NOT_TESTED"
+}
