@@ -1,0 +1,6355 @@
+{
+  "changes": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5769,
+      "english": "MOBILE",
+      "old_vi": "CƠ ĐỘNG",
+      "new_vi": "ĐIỆN THOẠI",
+      "reason": "All two extracted exact occurrences are storefront signs in mall_market and prop_hit, not a mobile unit adjective. Both adjacent to VINYL/PARFUM store labels.",
+      "exact_context": [
+        [
+          "res://scripts/fx/prop_hit.gdc",
+          72,
+          153739
+        ],
+        [
+          "res://scripts/world/mall_market.gdc",
+          14,
+          421986
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9982,
+      "english": "VINYL",
+      "old_vi": "",
+      "new_vi": "ĐĨA THAN",
+      "reason": "Store sign: exact mall_market and prop_hit neighboring shop signs PARFUM, MOBILE, NOODLES, BAKERY. This is a signage localization candidate, not a demonstrated runtime render.",
+      "exact_context": [
+        {
+          "script": "res://scripts/fx/prop_hit.gdc",
+          "id": 65,
+          "line": 153711,
+          "total": 2,
+          "nearby": [
+            [
+              61,
+              "String",
+              "VAPE  •  PRESS"
+            ],
+            [
+              64,
+              "String",
+              "newsstand"
+            ],
+            [
+              66,
+              "String",
+              "BAKERY"
+            ],
+            [
+              67,
+              "String",
+              "ORCHARD"
+            ],
+            [
+              68,
+              "String",
+              "NOODLES"
+            ],
+            [
+              69,
+              "String",
+              "TACOS"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/mall_market.gdc",
+          "id": 13,
+          "line": 421982,
+          "total": 2,
+          "nearby": [
+            [
+              9,
+              "String",
+              "VAPE  •  PRESS"
+            ],
+            [
+              10,
+              "String",
+              "NOODLES"
+            ],
+            [
+              11,
+              "String",
+              "TACOS"
+            ],
+            [
+              12,
+              "String",
+              "PARFUM"
+            ],
+            [
+              14,
+              "String",
+              "MOBILE"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "source_form_decisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 72,
+      "english": "  upright       %s   # camera_pitch %.2f — false means shot down the iso pitch, drawn screen-parallel",
+      "decision": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Explosion preview profile export, exact fixed field name and comment adjacent seat_follow and camera_pitch.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/explosion_panel.gdc",
+          "id": 270,
+          "line": 303476,
+          "total": 1,
+          "nearby": [
+            [
+              266,
+              "String",
+              "base"
+            ],
+            [
+              267,
+              "String",
+              "  base rise     %.4f -> %.4f   (how far its ground line climbs)"
+            ],
+            [
+              268,
+              "String",
+              "  seat_follow   %s   # 0 for a fixed-camera grid bake; -1 uses ExplosionPreset.plate_seat_follow"
+            ],
+            [
+              269,
+              "String",
+              "preset (%.2f)"
+            ],
+            [
+              271,
+              "String",
+              "camera_pitch"
+            ],
+            [
+              272,
+              "String",
+              "late_color"
+            ],
+            [
+              273,
+              "String",
+              "  late_color    %.4f %.4f %.4f   # what the aftermath smoke column is tinted to"
+            ],
+            [
+              274,
+              "String",
+              "  source        %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 110,
+      "english": " c",
+      "decision": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Exact compact count/field suffix in gambit_roll and load_progress, adjacent short symbolic status fields.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/gambit_roll.gdc",
+          "id": 24,
+          "line": 204725,
+          "total": 2,
+          "nearby": [
+            [
+              20,
+              "String",
+              "(%s%s)"
+            ],
+            [
+              21,
+              "String",
+              "%dG"
+            ],
+            [
+              22,
+              "String",
+              "%dR"
+            ],
+            [
+              23,
+              "String",
+              "-"
+            ],
+            [
+              25,
+              "String",
+              "hull"
+            ],
+            [
+              26,
+              "String",
+              " op "
+            ],
+            [
+              27,
+              "String",
+              "note"
+            ],
+            [
+              28,
+              "String",
+              "hulls"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 167,
+          "line": 315079,
+          "total": 2,
+          "nearby": [
+            [
+              163,
+              "String",
+              "m%d s%d l%d z%d v%d r%d t%d"
+            ],
+            [
+              164,
+              "String",
+              " "
+            ],
+            [
+              165,
+              "String",
+              " g"
+            ],
+            [
+              168,
+              "String",
+              "--loadprogressfile="
+            ],
+            [
+              170,
+              "String",
+              "0%"
+            ],
+            [
+              171,
+              "String",
+              "font_size"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 113,
+      "english": " g",
+      "decision": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Exact compact progress field suffix in load_progress, adjacent compact m%d s%d l%d... status format.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/load_progress.gdc",
+          "id": 165,
+          "line": 315075,
+          "total": 1,
+          "nearby": [
+            [
+              163,
+              "String",
+              "m%d s%d l%d z%d v%d r%d t%d"
+            ],
+            [
+              164,
+              "String",
+              " "
+            ],
+            [
+              167,
+              "String",
+              " c"
+            ],
+            [
+              168,
+              "String",
+              "--loadprogressfile="
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 140,
+      "english": "#           (layered: xg_grenade / xg_rocket / xg_shell / xg_wreck / xg_bomb / xg_grad / xg_hind _sheet_paths)",
+      "decision": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Clipboard/stdout generated profile comment, exact resource names listed; preserve as structured technical output.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/explosion_panel.gdc",
+          "id": 254,
+          "line": 303404,
+          "total": 1,
+          "nearby": [
+            [
+              250,
+              "String",
+              "%d plate profiles copied to clipboard (and stdout)"
+            ],
+            [
+              251,
+              "String",
+              "# explosion plates — %s"
+            ],
+            [
+              252,
+              "String",
+              "# sidecars: Assets/Explosions/baked/<name>.json  (measured at bake time)"
+            ],
+            [
+              253,
+              "String",
+              "# bags:     scripts/fx/explosion_preset.gd  sheet_paths / vehicle_sheet_paths / bomb_sheet_paths"
+            ],
+            [
+              255,
+              "String",
+              "# to remove a plate: take its line out of EVERY bag listed below, then"
+            ],
+            [
+              256,
+              "String",
+              "#   delete <name>.png, <name>_data.png, <name>_flow.png, <name>.json and the three .import files"
+            ],
+            [
+              257,
+              "String",
+              "[%s]"
+            ],
+            [
+              258,
+              "String",
+              "  bags          %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 156,
+      "english": "# to remove a plate: take its line out of EVERY bag listed below, then",
+      "decision": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Generated profile clipboard/stdout documentation, adjacent specific generated image sidecar filenames; not an independent game control or player text.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/explosion_panel.gdc",
+          "id": 255,
+          "line": 303408,
+          "total": 1,
+          "nearby": [
+            [
+              251,
+              "String",
+              "# explosion plates — %s"
+            ],
+            [
+              252,
+              "String",
+              "# sidecars: Assets/Explosions/baked/<name>.json  (measured at bake time)"
+            ],
+            [
+              253,
+              "String",
+              "# bags:     scripts/fx/explosion_preset.gd  sheet_paths / vehicle_sheet_paths / bomb_sheet_paths"
+            ],
+            [
+              254,
+              "String",
+              "#           (layered: xg_grenade / xg_rocket / xg_shell / xg_wreck / xg_bomb / xg_grad / xg_hind _sheet_paths)"
+            ],
+            [
+              256,
+              "String",
+              "#   delete <name>.png, <name>_data.png, <name>_flow.png, <name>.json and the three .import files"
+            ],
+            [
+              257,
+              "String",
+              "[%s]"
+            ],
+            [
+              258,
+              "String",
+              "  bags          %s"
+            ],
+            [
+              259,
+              "String",
+              "  sheet         %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 268,
+      "english": "%d · stand-off m",
+      "decision": "KEEP_STRUCTURED_TEMPLATE_REVIEW",
+      "reason": "Exact explosion preview profile parameter attached to combo.offset%d and combo_offset. Preserve technical preview label pending broader renderer/runtime QA.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/explosion_panel.gdc",
+          "id": 123,
+          "line": 302916,
+          "total": 1,
+          "nearby": [
+            [
+              119,
+              "String",
+              "%d · size x"
+            ],
+            [
+              120,
+              "String",
+              "explosion_panel.gd  combo_scale"
+            ],
+            [
+              122,
+              "String",
+              "combo.offset%d"
+            ],
+            [
+              124,
+              "String",
+              "explosion_panel.gd  combo_offset"
+            ],
+            [
+              127,
+              "String",
+              "blast_smoke_count"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 860,
+      "english": "CLU",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/atgm_place.gdc",
+          "id": 64,
+          "line": 278647,
+          "total": 3,
+          "nearby": [
+            [
+              60,
+              "String",
+              "TripodHead"
+            ],
+            [
+              61,
+              "String",
+              "Leg0"
+            ],
+            [
+              62,
+              "String",
+              "Leg1"
+            ],
+            [
+              63,
+              "String",
+              "Leg2"
+            ],
+            [
+              65,
+              "String",
+              "Canister"
+            ],
+            [
+              66,
+              "String",
+              "Ghost"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/atgm_drill.gdc",
+          "id": 33,
+          "line": 357529,
+          "total": 3,
+          "nearby": [
+            [
+              32,
+              "String",
+              "Canister"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/atgm_launcher.gdc",
+          "id": 25,
+          "line": 357591,
+          "total": 3,
+          "nearby": [
+            [
+              26,
+              "String",
+              "Canister"
+            ],
+            [
+              27,
+              "String",
+              "TripodHead"
+            ],
+            [
+              28,
+              "String",
+              "Missile"
+            ],
+            [
+              29,
+              "String",
+              "Trunnion"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1892,
+      "english": "SF",
+      "decision": "KEEP_NAME_DESIGNATION",
+      "reason": "Uppercase abbreviation for Special Forces adjacent to separate SPECIAL FORCES display label and game event record; preserve acronym.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/para_drop.gdc",
+          "id": 49,
+          "line": 217722,
+          "total": 3,
+          "nearby": [
+            [
+              46,
+              "String",
+              "NO MEN TO SEND"
+            ],
+            [
+              47,
+              "String",
+              "squad"
+            ],
+            [
+              48,
+              "String",
+              "men"
+            ],
+            [
+              50,
+              "String",
+              "%s's special forces called on %.0f,%.0f (%d supply)"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/logistics/rts_special_forces.gdc",
+          "id": 29,
+          "line": 234071,
+          "total": 3,
+          "nearby": [
+            [
+              25,
+              "String",
+              "point"
+            ],
+            [
+              26,
+              "String",
+              "their base"
+            ],
+            [
+              27,
+              "String",
+              "name"
+            ],
+            [
+              28,
+              "String",
+              "_last_note"
+            ],
+            [
+              30,
+              "String",
+              "%s's general: %s"
+            ],
+            [
+              32,
+              "String",
+              "points"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 784,
+          "line": 294186,
+          "total": 3,
+          "nearby": [
+            [
+              780,
+              "String",
+              "_commit_jdam"
+            ],
+            [
+              781,
+              "String",
+              "JDAM  %s"
+            ],
+            [
+              782,
+              "String",
+              "SPECIAL FORCES  %s"
+            ],
+            [
+              783,
+              "String",
+              "_commit_sf"
+            ],
+            [
+              785,
+              "String",
+              "%s's call refused: %s"
+            ],
+            [
+              786,
+              "String",
+              "_commit_nuke"
+            ],
+            [
+              787,
+              "String",
+              "call_nuke"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2557,
+      "english": "AB",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact test shorthand adjacent A/B rope-descent test messages.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 859,
+          "line": 47893,
+          "total": 1,
+          "nearby": [
+            [
+              855,
+              "String",
+              "[hinddrop] no command layer -- skipped"
+            ],
+            [
+              856,
+              "String",
+              "[hinddrop] %d + %d aboard; the right-click on %s arms the drop: %s, %d aircraft waiting"
+            ],
+            [
+              857,
+              "String",
+              "[hinddrop] the second click at %v: taken=%s; A to %v, B to %v, %.1f m apart (DROP_SPACING %.0f)"
+            ],
+            [
+              858,
+              "String",
+              "[hinddrop] %.0fs  %s begins its rope descent %.1f m from its spot, %.0f m from the other"
+            ],
+            [
+              860,
+              "String",
+              "[hinddrop] %.0fs"
+            ],
+            [
+              861,
+              "String",
+              "  %s state=%d alt=%.1f to-spot=%.0f in=%d ropes=%d |"
+            ],
+            [
+              862,
+              "String",
+              "  apart %.0f m"
+            ],
+            [
+              863,
+              "String",
+              "[hinddrop] %s at %.0fs: %d of %d men on the ground; A roped=%s, its men %.1f m from its spot on average; B roped=%s, %.1f m; closest while roping %.0f m (SEP_R %.0f)"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2893,
+      "english": "Banks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/fob_house_dress.gdc",
+          "id": 170,
+          "line": 178991,
+          "total": 2,
+          "nearby": [
+            [
+              166,
+              "String",
+              "HouseFobRoofNet"
+            ],
+            [
+              167,
+              "StringName",
+              "ghost_shaders"
+            ],
+            [
+              168,
+              "String",
+              "[housefob] a net over the roof: %d cells of cloth off %d rays, the roof in %d pieces"
+            ],
+            [
+              169,
+              "String",
+              "skin"
+            ],
+            [
+              172,
+              "String",
+              "drift_hide"
+            ],
+            [
+              173,
+              "String",
+              "--oldloadbatches"
+            ],
+            [
+              174,
+              "String",
+              "node"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/ground_style.gdc",
+          "id": 648,
+          "line": 416114,
+          "total": 2,
+          "nearby": [
+            [
+              646,
+              "String",
+              "WallStones"
+            ],
+            [
+              647,
+              "String",
+              "WallHearts"
+            ],
+            [
+              649,
+              "StringName",
+              "skin_shrubs"
+            ],
+            [
+              650,
+              "StringName",
+              "skin_stones"
+            ],
+            [
+              651,
+              "String",
+              "dress"
+            ],
+            [
+              652,
+              "String",
+              "mud"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2936,
+      "english": "Bay",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/outpost.gdc",
+          "id": 276,
+          "line": 216013,
+          "total": 5,
+          "nearby": [
+            [
+              275,
+              "String",
+              "Crates"
+            ],
+            [
+              277,
+              "String",
+              "bay_0"
+            ],
+            [
+              278,
+              "String",
+              "Antenna"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/bomber_wreck.gdc",
+          "id": 206,
+          "line": 382366,
+          "total": 5,
+          "nearby": [
+            [
+              203,
+              "String",
+              "basis"
+            ],
+            [
+              204,
+              "String",
+              "Model"
+            ],
+            [
+              205,
+              "String",
+              "Body"
+            ],
+            [
+              207,
+              "String",
+              "%s_%s"
+            ],
+            [
+              208,
+              "String",
+              ""
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/deck_mount.gdc",
+          "id": 75,
+          "line": 383092,
+          "total": 5,
+          "nearby": [
+            [
+              71,
+              "String",
+              "mtlb"
+            ],
+            [
+              73,
+              "String",
+              "bridger"
+            ],
+            [
+              74,
+              "String",
+              "at"
+            ],
+            [
+              76,
+              "String",
+              "crew"
+            ],
+            [
+              77,
+              "String",
+              "body"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/troop_bay.gdc",
+          "id": 109,
+          "line": 389841,
+          "total": 5,
+          "nearby": [
+            [
+              105,
+              "String",
+              "--oldcarriercount"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "id": 599,
+          "line": 391003,
+          "total": 5,
+          "nearby": [
+            [
+              595,
+              "String",
+              ""
+            ],
+            [
+              596,
+              "String",
+              "--nohullstill"
+            ],
+            [
+              597,
+              "String",
+              "supply"
+            ],
+            [
+              600,
+              "String",
+              "Crates"
+            ],
+            [
+              601,
+              "String",
+              "Crew"
+            ],
+            [
+              603,
+              "String",
+              "pit_ride_y"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2989,
+      "english": "Blade",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/bridge_layer.gdc",
+          "id": 42,
+          "line": 382670,
+          "total": 2,
+          "nearby": [
+            [
+              40,
+              "String",
+              "BRIDGE TANK"
+            ],
+            [
+              41,
+              "String",
+              "Turret"
+            ],
+            [
+              43,
+              "String",
+              "Boom"
+            ],
+            [
+              44,
+              "String",
+              "BridgeHigh"
+            ],
+            [
+              45,
+              "String",
+              "BridgeLow"
+            ],
+            [
+              46,
+              "String",
+              "nose"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/helicopter.gdc",
+          "id": 159,
+          "line": 385003,
+          "total": 2,
+          "nearby": [
+            [
+              155,
+              "String",
+              "Pnvs"
+            ],
+            [
+              156,
+              "String",
+              "Hellfire%d"
+            ],
+            [
+              157,
+              "String",
+              "RocketsL"
+            ],
+            [
+              158,
+              "String",
+              "RocketsR"
+            ],
+            [
+              161,
+              "String",
+              "%s is missing its rotors -- re-run its bake"
+            ],
+            [
+              162,
+              "String",
+              "%s is missing a moving part -- re-run its bake"
+            ],
+            [
+              163,
+              "String",
+              "--nodoorguns"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3055,
+      "english": "Boom",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/bridge_layer.gdc",
+          "id": 43,
+          "line": 382674,
+          "total": 1,
+          "nearby": [
+            [
+              40,
+              "String",
+              "BRIDGE TANK"
+            ],
+            [
+              41,
+              "String",
+              "Turret"
+            ],
+            [
+              42,
+              "String",
+              "Blade"
+            ],
+            [
+              44,
+              "String",
+              "BridgeHigh"
+            ],
+            [
+              45,
+              "String",
+              "BridgeLow"
+            ],
+            [
+              46,
+              "String",
+              "nose"
+            ],
+            [
+              47,
+              "String",
+              "near"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3061,
+      "english": "Bore",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/mg_nest.gdc",
+          "id": 164,
+          "line": 367833,
+          "total": 1,
+          "nearby": [
+            [
+              160,
+              "String",
+              "lip"
+            ],
+            [
+              161,
+              "String",
+              "out"
+            ],
+            [
+              162,
+              "String",
+              "bay_pit"
+            ],
+            [
+              163,
+              "String",
+              "yaw"
+            ],
+            [
+              165,
+              "String",
+              "ok"
+            ],
+            [
+              166,
+              "String",
+              "Muzzle"
+            ],
+            [
+              167,
+              "String",
+              "Charge"
+            ],
+            [
+              168,
+              "String",
+              "Gun"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3312,
+      "english": "Butt",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "id": 456,
+          "line": 374891,
+          "total": 1,
+          "nearby": [
+            [
+              452,
+              "String",
+              "lmg_steel"
+            ],
+            [
+              453,
+              "String",
+              "lmg_dark"
+            ],
+            [
+              454,
+              "String",
+              "lmg_ammo_box"
+            ],
+            [
+              455,
+              "String",
+              "lmg_brass"
+            ],
+            [
+              458,
+              "String",
+              "Stock"
+            ],
+            [
+              459,
+              "String",
+              "Receiver"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3432,
+      "english": "CE",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact voice-family code in battle_shouts and test code in net_heard_test, not generic human label.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/net_heard_test.gdc",
+          "id": 53,
+          "line": 75525,
+          "total": 2,
+          "nearby": [
+            [
+              49,
+              "String",
+              "[nettest] heard: side %d's man by the joiner's first (side %d) at %s, %s; %d of the joiner's side's men within %.0f m stood still"
+            ],
+            [
+              50,
+              "String",
+              "its far man %.0f m off"
+            ],
+            [
+              51,
+              "String",
+              "no far man (that side's own all near)"
+            ],
+            [
+              54,
+              "String",
+              "%d|%s"
+            ],
+            [
+              55,
+              "String",
+              "who"
+            ],
+            [
+              56,
+              "String",
+              "heard_test"
+            ],
+            [
+              57,
+              "String",
+              "started"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "id": 360,
+          "line": 140601,
+          "total": 2,
+          "nearby": [
+            [
+              356,
+              "String",
+              "voices"
+            ],
+            [
+              357,
+              "String",
+              "side"
+            ],
+            [
+              358,
+              "String",
+              "takes"
+            ],
+            [
+              359,
+              "String",
+              "line"
+            ],
+            [
+              361,
+              "String",
+              "--oldeastvoices"
+            ],
+            [
+              362,
+              "String",
+              "RED"
+            ],
+            [
+              363,
+              "String",
+              "east_man1"
+            ],
+            [
+              364,
+              "String",
+              "files"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3563,
+      "english": "COMMIT",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Shader-bake export metadata field between hash and the engine-commit warning.",
+      "source_context": [
+        {
+          "script": "res://addons/defilade_shader_bake/shader_bake_export.gdc",
+          "id": 9,
+          "line": 67,
+          "total": 1,
+          "nearby": [
+            [
+              5,
+              "String",
+              "[shaderbake] off (DEFILADE_NO_SHADER_BAKE=1): no baked shaders in this pack"
+            ],
+            [
+              6,
+              "String",
+              "[shaderbake] no %s: no baked shaders in this pack"
+            ],
+            [
+              7,
+              "String",
+              "hash"
+            ],
+            [
+              8,
+              "String",
+              ""
+            ],
+            [
+              10,
+              "String",
+              "[shaderbake] the baked shaders are for engine commit '%s', this export's is '%s': none added"
+            ],
+            [
+              12,
+              "String",
+              ".cache"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3616,
+      "english": "Cord",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/weapons/ied.gdc",
+          "id": 23,
+          "line": 394423,
+          "total": 1,
+          "nearby": [
+            [
+              20,
+              "String",
+              "Ied_%d"
+            ],
+            [
+              21,
+              "String",
+              "arena"
+            ],
+            [
+              22,
+              "String",
+              "Look"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3749,
+      "english": "DECK",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact uppercase test label next to [tunneltest] war log record and fixed /DEAD and /order markers.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 1241,
+          "line": 39481,
+          "total": 1,
+          "nearby": [
+            [
+              1237,
+              "String",
+              "+duck"
+            ],
+            [
+              1238,
+              "String",
+              "[tunneltest] war t=%3d shots=%d fighting=%d alert=%d/%d peak=%d alert_secs=%d |%s"
+            ],
+            [
+              1239,
+              "String",
+              "%s_%d"
+            ],
+            [
+              1240,
+              "String",
+              " %s/%v/%s/c%d/%s%s%s"
+            ],
+            [
+              1242,
+              "String",
+              "tgt"
+            ],
+            [
+              1243,
+              "String",
+              "/DEAD"
+            ],
+            [
+              1244,
+              "String",
+              "/order"
+            ],
+            [
+              1245,
+              "String",
+              "/noorder"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3815,
+      "english": "DESERTMAP",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact CLI map-style value next to --style= and DESERTRIVER/DESERT.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 2646,
+          "line": 44849,
+          "total": 1,
+          "nearby": [
+            [
+              2642,
+              "String",
+              "--city"
+            ],
+            [
+              2643,
+              "String",
+              "--style="
+            ],
+            [
+              2644,
+              "String",
+              "AUTUMN"
+            ],
+            [
+              2645,
+              "String",
+              "GRASSLAND"
+            ],
+            [
+              2647,
+              "String",
+              "DESERTRIVER"
+            ],
+            [
+              2648,
+              "String",
+              "DESERT"
+            ],
+            [
+              2649,
+              "String",
+              "--scale="
+            ],
+            [
+              2650,
+              "String",
+              "--teams="
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3821,
+      "english": "DFL",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Join-code prefix adjacent DFL-%s-%s in net.gdc.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/net.gdc",
+          "id": 304,
+          "line": 55151,
+          "total": 1,
+          "nearby": [
+            [
+              300,
+              "String",
+              "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+            ],
+            [
+              301,
+              "String",
+              "DFL-%s-%s"
+            ],
+            [
+              303,
+              "String",
+              "-"
+            ],
+            [
+              306,
+              "String",
+              "RET-%s-%s"
+            ],
+            [
+              307,
+              "String",
+              "RET"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3823,
+      "english": "DFLR",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact replay-file signature constant at replay_file.gdc #0; preserve file signature.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/replay_file.gdc",
+          "id": 0,
+          "line": 102998,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3920,
+      "english": "Drape",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/red_hq_visual.gdc",
+          "id": 86,
+          "line": 221072,
+          "total": 1,
+          "nearby": [
+            [
+              82,
+              "String",
+              "camo_light"
+            ],
+            [
+              83,
+              "String",
+              "9a9279"
+            ],
+            [
+              84,
+              "String",
+              "scrim_col"
+            ],
+            [
+              85,
+              "String",
+              "786748"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3931,
+      "english": "Dress",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/kit_visual.gdc",
+          "id": 18,
+          "line": 214183,
+          "total": 1,
+          "nearby": [
+            [
+              14,
+              "String",
+              "Stumps"
+            ],
+            [
+              15,
+              "String",
+              "Stack"
+            ],
+            [
+              16,
+              "String",
+              "Dish"
+            ],
+            [
+              17,
+              "String",
+              "Flag"
+            ],
+            [
+              19,
+              "String",
+              "DressHigh"
+            ],
+            [
+              20,
+              "String",
+              "Net"
+            ],
+            [
+              21,
+              "String",
+              "Canopy"
+            ],
+            [
+              22,
+              "String",
+              "Scaffold"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4112,
+      "english": "Eye",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/zu_mount.gdc",
+          "id": 97,
+          "line": 392855,
+          "total": 1,
+          "nearby": [
+            [
+              93,
+              "String",
+              "Barrel"
+            ],
+            [
+              94,
+              "String",
+              "Muzzle"
+            ],
+            [
+              95,
+              "String",
+              "Eject"
+            ],
+            [
+              96,
+              "String",
+              "Seat"
+            ],
+            [
+              98,
+              "String",
+              "WheelNear"
+            ],
+            [
+              99,
+              "String",
+              "WheelFar"
+            ],
+            [
+              100,
+              "String",
+              "Grip"
+            ],
+            [
+              101,
+              "String",
+              "MuzzleMid"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4178,
+      "english": "Fall",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "id": 361,
+          "line": 374599,
+          "total": 1,
+          "nearby": [
+            [
+              358,
+              "String",
+              "res://scripts/units/grounded_gait.gd"
+            ],
+            [
+              362,
+              "String",
+              "Skeleton3D"
+            ],
+            [
+              363,
+              "String",
+              "AnimationPlayer"
+            ],
+            [
+              364,
+              "String",
+              "Pose"
+            ],
+            [
+              365,
+              "String",
+              "carry_out"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4282,
+      "english": "Fold",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/radar_truck.gdc",
+          "id": 34,
+          "line": 387983,
+          "total": 1,
+          "nearby": [
+            [
+              30,
+              "String",
+              "JackFL"
+            ],
+            [
+              31,
+              "String",
+              "JackFR"
+            ],
+            [
+              32,
+              "String",
+              "JackRL"
+            ],
+            [
+              33,
+              "String",
+              "JackRR"
+            ],
+            [
+              35,
+              "String",
+              "Turn"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4296,
+      "english": "FORT",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact network works operation code paired with FORT_OFF/BAGS_OFF.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "id": 249,
+          "line": 94272,
+          "total": 1,
+          "nearby": [
+            [
+              245,
+              "String",
+              "PIT_OP"
+            ],
+            [
+              246,
+              "String",
+              "wall on %s refused here"
+            ],
+            [
+              247,
+              "String",
+              "on_crossings_changed"
+            ],
+            [
+              248,
+              "String",
+              "lay_tank_bridge"
+            ],
+            [
+              251,
+              "String",
+              "BAGS"
+            ],
+            [
+              252,
+              "String",
+              "BAGS_OFF"
+            ],
+            [
+              253,
+              "String",
+              "FORT_OFF"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4369,
+      "english": "FX",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 1404,
+          "line": 40081,
+          "total": 2,
+          "nearby": [
+            [
+              1400,
+              "String",
+              "SunShare%d"
+            ],
+            [
+              1401,
+              "StringName",
+              "sg_launch"
+            ],
+            [
+              1405,
+              "String",
+              "fx_pools"
+            ],
+            [
+              1406,
+              "String",
+              "PuffsBelow"
+            ],
+            [
+              1407,
+              "String",
+              "fx_puffs"
+            ],
+            [
+              1408,
+              "String",
+              "Explosions"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/fx/fight_warm.gdc",
+          "id": 72,
+          "line": 148262,
+          "total": 2,
+          "nearby": [
+            [
+              68,
+              "StringName",
+              "fightwarm_blast"
+            ],
+            [
+              69,
+              "String",
+              "--fightwarm-nowalk"
+            ],
+            [
+              70,
+              "StringName",
+              "fightwarm_walk"
+            ],
+            [
+              71,
+              "StringName",
+              "count"
+            ],
+            [
+              73,
+              "StringName",
+              "BloodMist"
+            ],
+            [
+              74,
+              "StringName",
+              "CannonHitFX"
+            ],
+            [
+              76,
+              "String",
+              "callable"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4391,
+      "english": "GATOR",
+      "decision": "KEEP_NAME_DESIGNATION",
+      "reason": "Exact named equipment designation in mine_field and test source; same name appears in full named GATOR label. Preserve original designation.",
+      "source_context": [
+        {
+          "script": "res://scripts/modes/mine_drop_test.gdc",
+          "id": 47,
+          "line": 265792,
+          "total": 2,
+          "nearby": [
+            [
+              44,
+              "String",
+              "nearest_free_vehicle"
+            ],
+            [
+              45,
+              "String",
+              "staged: side %d (%s, the %s load) calls the lane %v -> %v across side %d's way out, %.0f m from its home; %d men and %d hulls of theirs %.0f m short of it"
+            ],
+            [
+              46,
+              "String",
+              "KMGU"
+            ],
+            [
+              51,
+              "String",
+              "_begin_mine_drop"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/weapons/mine_field.gdc",
+          "id": 49,
+          "line": 395305,
+          "total": 2,
+          "nearby": [
+            [
+              45,
+              "String",
+              "GATOR (BLU-91/B, BLU-92/B)"
+            ],
+            [
+              46,
+              "String",
+              "MINES"
+            ],
+            [
+              47,
+              "String",
+              "a %s mine drop for side %d down %.0f,%.0f -> %.0f,%.0f"
+            ],
+            [
+              48,
+              "String",
+              "KMGU"
+            ],
+            [
+              50,
+              "String",
+              "camera"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4399,
+      "english": "Gear",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/hull_far.gdc",
+          "id": 26,
+          "line": 386229,
+          "total": 2,
+          "nearby": [
+            [
+              24,
+              "String",
+              "*"
+            ],
+            [
+              25,
+              "String",
+              "MeshInstance3D"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "id": 619,
+          "line": 391083,
+          "total": 2,
+          "nearby": [
+            [
+              615,
+              "String",
+              "tools/blender/bake_m1a2.py, then tools/bake_armour.gd -- --only=m1a2"
+            ],
+            [
+              616,
+              "String",
+              "tools/blender/bake_radar_truck.py"
+            ],
+            [
+              617,
+              "String",
+              "%s missing -- run %s"
+            ],
+            [
+              618,
+              "String",
+              "Model"
+            ],
+            [
+              620,
+              "String",
+              "Body"
+            ],
+            [
+              621,
+              "String",
+              "Sprung"
+            ],
+            [
+              622,
+              "String",
+              "Turret"
+            ],
+            [
+              623,
+              "String",
+              "Muzzle"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4482,
+      "english": "Grit",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/hull_damage_fx.gdc",
+          "id": 208,
+          "line": 386067,
+          "total": 1,
+          "nearby": [
+            [
+              204,
+              "StringName",
+              "seed"
+            ],
+            [
+              205,
+              "StringName",
+              "snow"
+            ],
+            [
+              206,
+              "String",
+              "Hole"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4520,
+      "english": "H-",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact map-object ID prefix in kept_map.gdc.",
+      "source_context": [
+        {
+          "script": "res://scripts/mission/kept_map.gdc",
+          "id": 113,
+          "line": 241805,
+          "total": 1,
+          "nearby": [
+            [
+              110,
+              "String",
+              "at %.1f, %.1f, %.1f size %.2f x %.2f x %.2f [%s]"
+            ],
+            [
+              111,
+              "String",
+              ","
+            ],
+            [
+              112,
+              "String",
+              "%d,%d"
+            ],
+            [
+              115,
+              "String",
+              "at %.1f, %.1f"
+            ],
+            [
+              116,
+              "String",
+              "ok"
+            ],
+            [
+              117,
+              "String",
+              "moved"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5036,
+      "english": "Idlecombat",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 259,
+          "line": 44601,
+          "total": 2,
+          "nearby": [
+            [
+              260,
+              "String",
+              "walking_gun"
+            ],
+            [
+              261,
+              "String",
+              "walking_nogun"
+            ],
+            [
+              262,
+              "String",
+              "running_gun"
+            ],
+            [
+              263,
+              "String",
+              "running_nogun"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "id": 105,
+          "line": 373607,
+          "total": 2,
+          "nearby": [
+            [
+              101,
+              "String",
+              "escort_crouch"
+            ],
+            [
+              102,
+              "String",
+              "walk_guard"
+            ],
+            [
+              103,
+              "String",
+              "idle_guard"
+            ],
+            [
+              104,
+              "String",
+              "idle_easy"
+            ],
+            [
+              108,
+              "String",
+              "--norankkit"
+            ],
+            [
+              109,
+              "String",
+              "res://scripts/units/helmet_off.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5320,
+      "english": "Jaw",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "id": 21,
+          "line": 358267,
+          "total": 1,
+          "nearby": [
+            [
+              17,
+              "String",
+              "Chest"
+            ],
+            [
+              18,
+              "String",
+              "UpperChest"
+            ],
+            [
+              19,
+              "String",
+              "Neck"
+            ],
+            [
+              20,
+              "String",
+              "Head"
+            ],
+            [
+              22,
+              "String",
+              "LeftEye"
+            ],
+            [
+              23,
+              "String",
+              "RightEye"
+            ],
+            [
+              24,
+              "String",
+              "LeftShoulder"
+            ],
+            [
+              25,
+              "String",
+              "RightShoulder"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5530,
+      "english": "Liner",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/world/tunnel_entrance.gdc",
+          "id": 128,
+          "line": 437560,
+          "total": 1,
+          "nearby": [
+            [
+              124,
+              "String",
+              "Above"
+            ],
+            [
+              132,
+              "String",
+              "Hole"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5543,
+      "english": "Little",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/blind_body.gdc",
+          "id": 36,
+          "line": 358327,
+          "total": 2,
+          "nearby": [
+            [
+              32,
+              "String",
+              "Thumb"
+            ],
+            [
+              33,
+              "String",
+              "Index"
+            ],
+            [
+              34,
+              "String",
+              "Middle"
+            ],
+            [
+              35,
+              "String",
+              "Ring"
+            ],
+            [
+              40,
+              "StringName",
+              ""
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/carry_body.gdc",
+          "id": 44,
+          "line": 359561,
+          "total": 2,
+          "nearby": [
+            [
+              40,
+              "String",
+              "Thumb"
+            ],
+            [
+              41,
+              "String",
+              "Index"
+            ],
+            [
+              42,
+              "String",
+              "Middle"
+            ],
+            [
+              43,
+              "String",
+              "Ring"
+            ],
+            [
+              46,
+              "String",
+              "UpperLeg"
+            ],
+            [
+              47,
+              "String",
+              "LowerLeg"
+            ],
+            [
+              48,
+              "String",
+              "Foot"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5602,
+      "english": "Lump",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/block_debris.gdc",
+          "id": 44,
+          "line": 142987,
+          "total": 1,
+          "nearby": [
+            [
+              40,
+              "String",
+              "--oldblockhits"
+            ],
+            [
+              41,
+              "String",
+              "blockkit"
+            ],
+            [
+              42,
+              "String",
+              "Panel"
+            ],
+            [
+              43,
+              "String",
+              "Strip"
+            ],
+            [
+              45,
+              "String",
+              "Gravel"
+            ],
+            [
+              46,
+              "String",
+              "Board"
+            ],
+            [
+              47,
+              "String",
+              "Frame"
+            ],
+            [
+              48,
+              "String",
+              "Rebar"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5603,
+      "english": "Lumps",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/strike_mix.gdc",
+          "id": 36,
+          "line": 158819,
+          "total": 1,
+          "nearby": [
+            [
+              37,
+              "String",
+              "PropBursts"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5608,
+      "english": "M-",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact map-object ID prefix in kept_map.gdc.",
+      "source_context": [
+        {
+          "script": "res://scripts/mission/kept_map.gdc",
+          "id": 50,
+          "line": 242085,
+          "total": 1,
+          "nearby": [
+            [
+              46,
+              "String",
+              "%s#%d"
+            ],
+            [
+              47,
+              "String",
+              "H"
+            ],
+            [
+              48,
+              "String",
+              "B"
+            ],
+            [
+              49,
+              "String",
+              "W"
+            ],
+            [
+              51,
+              "String",
+              "__skip"
+            ],
+            [
+              52,
+              "String",
+              "wreck"
+            ],
+            [
+              54,
+              "String",
+              "%s: a building the kept map has not (built as today's dresser asked)"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5816,
+      "english": "Muzzles",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 1413,
+          "line": 40117,
+          "total": 1,
+          "nearby": [
+            [
+              1409,
+              "String",
+              "fx_explosions"
+            ],
+            [
+              1410,
+              "String",
+              "Impacts"
+            ],
+            [
+              1411,
+              "String",
+              "Strikes"
+            ],
+            [
+              1412,
+              "String",
+              "fx_impacts"
+            ],
+            [
+              1414,
+              "String",
+              "fx_muzzles"
+            ],
+            [
+              1415,
+              "String",
+              "TurretPlumes"
+            ],
+            [
+              1416,
+              "String",
+              "MuzzleBlasts"
+            ],
+            [
+              1417,
+              "String",
+              "--muzzleatlas="
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5856,
+      "english": "NETCMD",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact network command record tag adjacent structured log message; preserve tag.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "id": 338,
+          "line": 61273,
+          "total": 1,
+          "nearby": [
+            [
+              334,
+              "String",
+              "hulls"
+            ],
+            [
+              335,
+              "String",
+              "squad"
+            ],
+            [
+              336,
+              "String",
+              "ms"
+            ],
+            [
+              337,
+              "String",
+              "_op_"
+            ],
+            [
+              339,
+              "String",
+              "player %d (%s) %s%s, %d men held -> %s"
+            ],
+            [
+              340,
+              "String",
+              "cancel_"
+            ],
+            [
+              341,
+              "String",
+              "team"
+            ],
+            [
+              342,
+              "String",
+              "ret"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6463,
+      "english": "Noses",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/tos_launcher.gdc",
+          "id": 72,
+          "line": 389734,
+          "total": 1,
+          "nearby": [
+            [
+              68,
+              "String",
+              "Round"
+            ],
+            [
+              69,
+              "String",
+              "Mesh"
+            ],
+            [
+              73,
+              "String",
+              "--oldloadbatches"
+            ],
+            [
+              74,
+              "String",
+              ""
+            ],
+            [
+              75,
+              "String",
+              "at"
+            ],
+            [
+              76,
+              "String",
+              "n"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6653,
+      "english": "Nozzle",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/scud_launcher.gdc",
+          "id": 45,
+          "line": 388790,
+          "total": 1,
+          "nearby": [
+            [
+              41,
+              "String",
+              "Canister"
+            ],
+            [
+              42,
+              "String",
+              "Ram"
+            ],
+            [
+              43,
+              "String",
+              "Cap"
+            ],
+            [
+              44,
+              "String",
+              "Mouth"
+            ],
+            [
+              46,
+              "String",
+              "Base"
+            ],
+            [
+              47,
+              "String",
+              "RamTop"
+            ],
+            [
+              49,
+              "StringName",
+              "tilt_deg"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7025,
+      "english": "Pinky",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/soldier_pose.gdc",
+          "id": 414,
+          "line": 377215,
+          "total": 1,
+          "nearby": [
+            [
+              410,
+              "String",
+              "Thumb"
+            ],
+            [
+              411,
+              "String",
+              "Index"
+            ],
+            [
+              412,
+              "String",
+              "Middle"
+            ],
+            [
+              413,
+              "String",
+              "Ring"
+            ],
+            [
+              415,
+              "String",
+              "mixamorig_"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7028,
+      "english": "Pintle",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/mg_nest.gdc",
+          "id": 116,
+          "line": 367773,
+          "total": 1,
+          "nearby": [
+            [
+              112,
+              "String",
+              "--nogunstep"
+            ],
+            [
+              115,
+              "String",
+              "split"
+            ],
+            [
+              117,
+              "String",
+              "GripL"
+            ],
+            [
+              118,
+              "String",
+              "GripR"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7072,
+      "english": "Pnvs",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/helicopter.gdc",
+          "id": 155,
+          "line": 384987,
+          "total": 1,
+          "nearby": [
+            [
+              151,
+              "String",
+              "/Elev"
+            ],
+            [
+              152,
+              "String",
+              "Muzzle"
+            ],
+            [
+              153,
+              "String",
+              "Tube"
+            ],
+            [
+              154,
+              "String",
+              "Sensor"
+            ],
+            [
+              156,
+              "String",
+              "Hellfire%d"
+            ],
+            [
+              157,
+              "String",
+              "RocketsL"
+            ],
+            [
+              158,
+              "String",
+              "RocketsR"
+            ],
+            [
+              159,
+              "String",
+              "Blade"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7210,
+      "english": "Radome",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/weapons/cram.gdc",
+          "id": 110,
+          "line": 393037,
+          "total": 1,
+          "nearby": [
+            [
+              106,
+              "String",
+              "yoke"
+            ],
+            [
+              107,
+              "String",
+              "cradle"
+            ],
+            [
+              108,
+              "String",
+              "barrels"
+            ],
+            [
+              109,
+              "String",
+              "Muzzle"
+            ],
+            [
+              111,
+              "String",
+              "*"
+            ],
+            [
+              112,
+              "String",
+              "MeshInstance3D"
+            ],
+            [
+              113,
+              "String",
+              ""
+            ],
+            [
+              114,
+              "String",
+              "cram_m"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7247,
+      "english": "Rats",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 582,
+          "line": 47097,
+          "total": 2,
+          "nearby": [
+            [
+              578,
+              "String",
+              "Tunnels"
+            ],
+            [
+              579,
+              "StringName",
+              "nets"
+            ],
+            [
+              580,
+              "StringName",
+              "defences"
+            ],
+            [
+              581,
+              "StringName",
+              "works"
+            ],
+            [
+              583,
+              "StringName",
+              "rats"
+            ],
+            [
+              585,
+              "StringName",
+              "view"
+            ],
+            [
+              586,
+              "String",
+              "RoofView"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/trench_rats.gdc",
+          "id": 57,
+          "line": 436548,
+          "total": 2,
+          "nearby": [
+            [
+              58,
+              "StringName",
+              "is_hole"
+            ],
+            [
+              59,
+              "String",
+              "RatHoles"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7281,
+      "english": "Receiver",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "id": 459,
+          "line": 374899,
+          "total": 1,
+          "nearby": [
+            [
+              455,
+              "String",
+              "lmg_brass"
+            ],
+            [
+              456,
+              "String",
+              "Butt"
+            ],
+            [
+              458,
+              "String",
+              "Stock"
+            ],
+            [
+              461,
+              "String",
+              "TopCover"
+            ],
+            [
+              463,
+              "String",
+              "PistolGrip"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7343,
+      "english": "RET",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Return-code prefix adjacent RET-%s-%s in net.gdc.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/net.gdc",
+          "id": 307,
+          "line": 55159,
+          "total": 1,
+          "nearby": [
+            [
+              303,
+              "String",
+              "-"
+            ],
+            [
+              304,
+              "String",
+              "DFL"
+            ],
+            [
+              306,
+              "String",
+              "RET-%s-%s"
+            ],
+            [
+              310,
+              "String",
+              "%d.%d.%d.%d:%d"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7346,
+      "english": "RF",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact flame FX type code next to fire_roof.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/building_fire_fx.gdc",
+          "id": 5,
+          "line": 144409,
+          "total": 1,
+          "nearby": [
+            [
+              1,
+              "String",
+              "res://Assets/FX half/Explosions/fire/"
+            ],
+            [
+              2,
+              "String",
+              "res://shaders/building_fire.gdshader"
+            ],
+            [
+              3,
+              "String",
+              "WN"
+            ],
+            [
+              4,
+              "String",
+              "fire_window"
+            ],
+            [
+              6,
+              "String",
+              "fire_roof"
+            ],
+            [
+              7,
+              "String",
+              "BN"
+            ],
+            [
+              8,
+              "String",
+              "fire_barn"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7354,
+      "english": "Ricochets",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 1431,
+          "line": 40185,
+          "total": 1,
+          "nearby": [
+            [
+              1427,
+              "StringName",
+              "mortar"
+            ],
+            [
+              1428,
+              "String",
+              "ReactiveArmour"
+            ],
+            [
+              1429,
+              "String",
+              "BarrelSmokeBelow"
+            ],
+            [
+              1430,
+              "String",
+              "CookoffJets"
+            ],
+            [
+              1432,
+              "String",
+              "fx_plume_cook_ric"
+            ],
+            [
+              1433,
+              "String",
+              "Shrapnel"
+            ],
+            [
+              1434,
+              "String",
+              "MuzzleLights"
+            ],
+            [
+              1435,
+              "String",
+              "fx_lights"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7391,
+      "english": "Risers",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/cargo_chute.gdc",
+          "id": 50,
+          "line": 144673,
+          "total": 1,
+          "nearby": [
+            [
+              46,
+              "String",
+              "Canopy"
+            ],
+            [
+              47,
+              "String",
+              "res://shaders/cargo_chute.gdshader"
+            ],
+            [
+              48,
+              "StringName",
+              "phase"
+            ],
+            [
+              49,
+              "StringName",
+              "hem_floor"
+            ],
+            [
+              51,
+              "String",
+              "Crate"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7638,
+      "english": "RWS",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/ammo_truck.gdc",
+          "id": 61,
+          "line": 381414,
+          "total": 1,
+          "nearby": [
+            [
+              57,
+              "String",
+              "door"
+            ],
+            [
+              58,
+              "String",
+              "DoorRear"
+            ],
+            [
+              59,
+              "String",
+              "Hold"
+            ],
+            [
+              60,
+              "String",
+              "rws"
+            ],
+            [
+              62,
+              "String",
+              "door_lean"
+            ],
+            [
+              63,
+              "String",
+              "gun_sag"
+            ],
+            [
+              64,
+              "String",
+              "Gun"
+            ],
+            [
+              65,
+              "String",
+              "Muzzle"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7887,
+      "english": "Skirt",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/world/tank_bridge.gdc",
+          "id": 89,
+          "line": 431078,
+          "total": 1,
+          "nearby": [
+            [
+              86,
+              "String",
+              "DeckSkirts"
+            ],
+            [
+              87,
+              "String",
+              "Kerb"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7959,
+      "english": "Spills",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/fob_dress.gdc",
+          "id": 51,
+          "line": 178331,
+          "total": 1,
+          "nearby": [
+            [
+              47,
+              "String",
+              "Bags"
+            ],
+            [
+              48,
+              "String",
+              "SnowLumps"
+            ],
+            [
+              49,
+              "String",
+              "lumps"
+            ],
+            [
+              52,
+              "String",
+              "spills"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7966,
+      "english": "Spray",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/bridge_break_fx.gdc",
+          "id": 210,
+          "line": 144247,
+          "total": 1,
+          "nearby": [
+            [
+              211,
+              "String",
+              "arena"
+            ],
+            [
+              212,
+              "String",
+              "bridge fx: %d pieces, %d splashes, %d quads, %d plumes, %d swung; live %d clouds, %d due, %d movers"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7986,
+      "english": "Sprung",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/ammo_truck.gdc",
+          "id": 53,
+          "line": 381382,
+          "total": 3,
+          "nearby": [
+            [
+              49,
+              "String",
+              "cookoff"
+            ],
+            [
+              50,
+              "String",
+              "rws_droop"
+            ],
+            [
+              51,
+              "String",
+              "crate_run"
+            ],
+            [
+              52,
+              "String",
+              "aps"
+            ],
+            [
+              54,
+              "String",
+              "Wheel"
+            ],
+            [
+              55,
+              "String",
+              "parts"
+            ],
+            [
+              56,
+              "String",
+              "Body"
+            ],
+            [
+              57,
+              "String",
+              "door"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/radar_truck.gdc",
+          "id": 27,
+          "line": 387951,
+          "total": 3,
+          "nearby": [
+            [
+              28,
+              "String",
+              "Wheel"
+            ],
+            [
+              29,
+              "String",
+              "Antenna"
+            ],
+            [
+              30,
+              "String",
+              "JackFL"
+            ],
+            [
+              31,
+              "String",
+              "JackFR"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "id": 621,
+          "line": 391091,
+          "total": 3,
+          "nearby": [
+            [
+              617,
+              "String",
+              "%s missing -- run %s"
+            ],
+            [
+              618,
+              "String",
+              "Model"
+            ],
+            [
+              619,
+              "String",
+              "Gear"
+            ],
+            [
+              620,
+              "String",
+              "Body"
+            ],
+            [
+              622,
+              "String",
+              "Turret"
+            ],
+            [
+              623,
+              "String",
+              "Muzzle"
+            ],
+            [
+              624,
+              "String",
+              "guns"
+            ],
+            [
+              625,
+              "String",
+              "AirDefence"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8095,
+      "english": "Steer",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/jeep_hull.gdc",
+          "id": 74,
+          "line": 386695,
+          "total": 1,
+          "nearby": [
+            [
+              70,
+              "String",
+              "_push_driver"
+            ],
+            [
+              71,
+              "String",
+              "SeatL"
+            ],
+            [
+              72,
+              "String",
+              "Exhaust"
+            ],
+            [
+              73,
+              "String",
+              "SteeringWheel"
+            ],
+            [
+              75,
+              "String",
+              "GripL"
+            ],
+            [
+              76,
+              "String",
+              "GripR"
+            ],
+            [
+              77,
+              "String",
+              "Axis"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8148,
+      "english": "Strikes",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "id": 1411,
+          "line": 40109,
+          "total": 2,
+          "nearby": [
+            [
+              1407,
+              "String",
+              "fx_puffs"
+            ],
+            [
+              1408,
+              "String",
+              "Explosions"
+            ],
+            [
+              1409,
+              "String",
+              "fx_explosions"
+            ],
+            [
+              1410,
+              "String",
+              "Impacts"
+            ],
+            [
+              1412,
+              "String",
+              "fx_impacts"
+            ],
+            [
+              1413,
+              "String",
+              "Muzzles"
+            ],
+            [
+              1414,
+              "String",
+              "fx_muzzles"
+            ],
+            [
+              1415,
+              "String",
+              "TurretPlumes"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/fx/strike_fx.gdc",
+          "id": 45,
+          "line": 158413,
+          "total": 2,
+          "nearby": [
+            [
+              42,
+              "String",
+              "StrikeFX: no %s -- the old strikes play"
+            ],
+            [
+              43,
+              "String",
+              "dim"
+            ],
+            [
+              46,
+              "String",
+              "StrikesBelow"
+            ],
+            [
+              47,
+              "String",
+              "Fragments"
+            ],
+            [
+              48,
+              "String",
+              "StrikeShadows"
+            ],
+            [
+              49,
+              "String",
+              "FragmentShadows"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8198,
+      "english": "Swing",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/cargo_chute.gdc",
+          "id": 45,
+          "line": 144653,
+          "total": 1,
+          "nearby": [
+            [
+              46,
+              "String",
+              "Canopy"
+            ],
+            [
+              47,
+              "String",
+              "res://shaders/cargo_chute.gdshader"
+            ],
+            [
+              48,
+              "StringName",
+              "phase"
+            ],
+            [
+              49,
+              "StringName",
+              "hem_floor"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9748,
+      "english": "Tracker",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/vehicles/air_defence.gdc",
+          "id": 40,
+          "line": 380768,
+          "total": 2,
+          "nearby": [
+            [
+              36,
+              "String",
+              "elevator"
+            ],
+            [
+              37,
+              "String",
+              "Radar"
+            ],
+            [
+              38,
+              "String",
+              "tubes"
+            ],
+            [
+              39,
+              "String",
+              "rails"
+            ],
+            [
+              43,
+              "String",
+              "lock"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/vehicles/flak_guns.gdc",
+          "id": 57,
+          "line": 383985,
+          "total": 2,
+          "nearby": [
+            [
+              53,
+              "String",
+              "Eject"
+            ],
+            [
+              56,
+              "String",
+              "Radar"
+            ],
+            [
+              58,
+              "String",
+              "TrackerEye"
+            ],
+            [
+              61,
+              "String",
+              "rpm"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9755,
+      "english": "Traverse",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/mg_nest.gdc",
+          "id": 172,
+          "line": 367865,
+          "total": 1,
+          "nearby": [
+            [
+              168,
+              "String",
+              "Gun"
+            ],
+            [
+              169,
+              "String",
+              "TrailL"
+            ],
+            [
+              170,
+              "String",
+              "Leg"
+            ],
+            [
+              171,
+              "String",
+              "TrailR"
+            ],
+            [
+              173,
+              "String",
+              "Elevation"
+            ],
+            [
+              175,
+              "String",
+              "Mount"
+            ],
+            [
+              176,
+              "StringName",
+              "Gun"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9787,
+      "english": "Tripwires",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/weapons/mine_drop.gdc",
+          "id": 120,
+          "line": 395035,
+          "total": 1,
+          "nearby": [
+            [
+              116,
+              "StringName",
+              "drop_now"
+            ],
+            [
+              118,
+              "String",
+              "Dispensers"
+            ],
+            [
+              119,
+              "String",
+              "Halves"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9790,
+      "english": "Trunnion",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/atgm_launcher.gdc",
+          "id": 29,
+          "line": 357607,
+          "total": 1,
+          "nearby": [
+            [
+              25,
+              "String",
+              "CLU"
+            ],
+            [
+              26,
+              "String",
+              "Canister"
+            ],
+            [
+              27,
+              "String",
+              "TripodHead"
+            ],
+            [
+              28,
+              "String",
+              "Missile"
+            ],
+            [
+              30,
+              "String",
+              "Eyepiece"
+            ],
+            [
+              31,
+              "String",
+              "[atgm] %s lacks a part: %s"
+            ],
+            [
+              32,
+              "String",
+              "Atgm"
+            ],
+            [
+              33,
+              "String",
+              "Tripod"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9949,
+      "english": "Veil",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/red_hq_visual.gdc",
+          "id": 27,
+          "line": 220872,
+          "total": 1,
+          "nearby": [
+            [
+              23,
+              "String",
+              "MeshInstance3D"
+            ],
+            [
+              25,
+              "String",
+              "CommandTent"
+            ],
+            [
+              26,
+              "String",
+              "Office"
+            ],
+            [
+              28,
+              "String",
+              "desert"
+            ],
+            [
+              29,
+              "String",
+              "albedo_array"
+            ],
+            [
+              30,
+              "String",
+              "normal_array"
+            ],
+            [
+              31,
+              "String",
+              "layer_param"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9955,
+      "english": "Venturi",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/atgm_launcher.gdc",
+          "id": 41,
+          "line": 357643,
+          "total": 1,
+          "nearby": [
+            [
+              39,
+              "String",
+              "CanisterSeat"
+            ],
+            [
+              40,
+              "String",
+              "Muzzle"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9957,
+      "english": "Verba",
+      "decision": "KEEP_NAME_DESIGNATION",
+      "reason": "Exact named equipment designation in rebel_raiders group summary; retain proper designation.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/rebel_raiders.gdc",
+          "id": 157,
+          "line": 218994,
+          "total": 1,
+          "nearby": [
+            [
+              153,
+              "String",
+              "out of reach or a man aboard"
+            ],
+            [
+              154,
+              "String",
+              "%d %s"
+            ],
+            [
+              155,
+              "String",
+              "%s %d%s"
+            ],
+            [
+              156,
+              "String",
+              "AT"
+            ],
+            [
+              158,
+              "String",
+              ": "
+            ],
+            [
+              159,
+              "String",
+              ", "
+            ],
+            [
+              160,
+              "String",
+              "; "
+            ],
+            [
+              161,
+              "String",
+              " (places: %d wings, %d seats)"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9998,
+      "english": "W-",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact map-edit object ID prefix in mission_problems.gdc.",
+      "source_context": [
+        {
+          "script": "res://scripts/mission/mission_problems.gdc",
+          "id": 66,
+          "line": 243617,
+          "total": 1,
+          "nearby": [
+            [
+              62,
+              "String",
+              "fog"
+            ],
+            [
+              63,
+              "String",
+              "remove"
+            ],
+            [
+              64,
+              "String",
+              "ruin"
+            ],
+            [
+              65,
+              "String",
+              "the map edit %s %s: the kept map has no such building"
+            ],
+            [
+              67,
+              "String",
+              "the map edit %s %s: a works' hall stands as kept (a house can be removed, a block ruined)"
+            ],
+            [
+              68,
+              "String",
+              "add"
+            ],
+            [
+              69,
+              "String",
+              "the map edit add %s has no place"
+            ],
+            [
+              70,
+              "String",
+              "on"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10050,
+      "english": "Warhead",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact node/model/animation/FX name in extracted source constant list. Neighboring constants are part, scene, animation or FX identifiers; preserve original identifier, not a claim of invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "id": 592,
+          "line": 375187,
+          "total": 2,
+          "nearby": [
+            [
+              588,
+              "String",
+              "rpg_wood"
+            ],
+            [
+              593,
+              "String",
+              "res://Assets/models/rpg7.glb"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/weapons/nuke_missile.gdc",
+          "id": 158,
+          "line": 395563,
+          "total": 2,
+          "nearby": [
+            [
+              155,
+              "String",
+              "mid_col"
+            ],
+            [
+              156,
+              "String",
+              "tail_col"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10203,
+      "english": "WN",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact flame FX type code next to fire_window.",
+      "source_context": [
+        {
+          "script": "res://scripts/fx/building_fire_fx.gdc",
+          "id": 3,
+          "line": 144369,
+          "total": 1,
+          "nearby": [
+            [
+              0,
+              "String",
+              "res://Assets/Explosions/fire/"
+            ],
+            [
+              1,
+              "String",
+              "res://Assets/FX half/Explosions/fire/"
+            ],
+            [
+              2,
+              "String",
+              "res://shaders/building_fire.gdshader"
+            ],
+            [
+              4,
+              "String",
+              "fire_window"
+            ],
+            [
+              5,
+              "String",
+              "RF"
+            ],
+            [
+              6,
+              "String",
+              "fire_roof"
+            ],
+            [
+              7,
+              "String",
+              "BN"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 256,
+      "english": "aarmap",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "id": 13,
+          "line": 275351,
+          "total": 1,
+          "nearby": [
+            [
+              15,
+              "String",
+              "Print"
+            ],
+            [
+              16,
+              "String",
+              "res://scripts/ui/aar_ground.gd"
+            ],
+            [
+              17,
+              "StringName",
+              "Base"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 257,
+      "english": "aarworld",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "id": 49,
+          "line": 277813,
+          "total": 1,
+          "nearby": [
+            [
+              45,
+              "String",
+              "deaths"
+            ],
+            [
+              50,
+              "String",
+              "player_team"
+            ],
+            [
+              51,
+              "String",
+              "_verdict_secs"
+            ],
+            [
+              53,
+              "String",
+              "_round_t"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 267,
+      "english": "breach|%d",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact squad_deck compound key formatting, adjacent %s|%d|%d|%d record.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/squad_deck.gdc",
+          "id": 25,
+          "line": 337023,
+          "total": 1,
+          "nearby": [
+            [
+              21,
+              "StringName",
+              "support"
+            ],
+            [
+              26,
+              "String",
+              ""
+            ],
+            [
+              27,
+              "String",
+              "%s|%d|%d|%d"
+            ],
+            [
+              29,
+              "String",
+              "pips"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 270,
+      "english": "cardground",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/pull_down.gdc",
+          "id": 6,
+          "line": 326816,
+          "total": 1,
+          "nearby": [
+            [
+              2,
+              "String",
+              "res://scripts/ui/take_down_sign.gd"
+            ],
+            [
+              3,
+              "String",
+              "res://scripts/ui/world_words.gd"
+            ],
+            [
+              4,
+              "String",
+              "Your soldiers take it down for half of what it cost. Press it twice, then select some and right click it"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 272,
+      "english": "defendink",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/defend_front_warning.gdc",
+          "id": 133,
+          "line": 298282,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 274,
+      "english": "diggerword",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/digger_word.gdc",
+          "id": 3,
+          "line": 301214,
+          "total": 1,
+          "nearby": [
+            [
+              0,
+              "String",
+              "SOLDIERS LAY MINES"
+            ],
+            [
+              1,
+              "String",
+              "SOLDIERS DIG TUNNELS"
+            ],
+            [
+              2,
+              "String",
+              "SOLDIERS REPAIR THIS"
+            ],
+            [
+              5,
+              "String",
+              ""
+            ],
+            [
+              6,
+              "String",
+              "meta"
+            ],
+            [
+              7,
+              "String",
+              "tunnel"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 276,
+      "english": "droneseen",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/net_vehicles.gdc",
+          "id": 224,
+          "line": 92526,
+          "total": 2,
+          "nearby": [
+            [
+              220,
+              "String",
+              "Vehicle"
+            ],
+            [
+              221,
+              "String",
+              "res://scripts/vehicles/kit_hull.gd"
+            ],
+            [
+              222,
+              "String",
+              "still"
+            ],
+            [
+              226,
+              "String",
+              "manpads_net_launched"
+            ],
+            [
+              227,
+              "String",
+              "Strike"
+            ],
+            [
+              228,
+              "String",
+              "phantom"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 1246,
+          "line": 291890,
+          "total": 2,
+          "nearby": [
+            [
+              1242,
+              "String",
+              "%d:%d:%d:%d:%d"
+            ],
+            [
+              1243,
+              "String",
+              "res://scripts/ui/chain_line.gd"
+            ],
+            [
+              1244,
+              "String",
+              "to"
+            ],
+            [
+              1245,
+              "String",
+              "roads"
+            ],
+            [
+              1250,
+              "String",
+              "offer"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 278,
+      "english": "endhands",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/end_hands.gdc",
+          "id": 0,
+          "line": 302806,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 279,
+      "english": "endwords",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "id": 24,
+          "line": 319735,
+          "total": 1,
+          "nearby": [
+            [
+              20,
+              "String",
+              ""
+            ],
+            [
+              25,
+              "String",
+              "MatchEnd"
+            ],
+            [
+              28,
+              "String",
+              "panel"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 283,
+      "english": "flaglabel",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/world_tags.gdc",
+          "id": 34,
+          "line": 356691,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 284,
+      "english": "floorpick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/floor_view.gdc",
+          "id": 147,
+          "line": 304044,
+          "total": 1,
+          "nearby": [
+            [
+              143,
+              "StringName",
+              "floors"
+            ],
+            [
+              144,
+              "String",
+              "--nofloorwheel"
+            ],
+            [
+              145,
+              "String",
+              "focus_floor"
+            ],
+            [
+              146,
+              "String",
+              "--oldroofclick"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 285,
+      "english": "fogmen",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/fog_of_war.gdc",
+          "id": 71,
+          "line": 304876,
+          "total": 1,
+          "nearby": [
+            [
+              70,
+              "String",
+              "fogtick"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 286,
+      "english": "fogtick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/fog_of_war.gdc",
+          "id": 70,
+          "line": 304872,
+          "total": 1,
+          "nearby": [
+            [
+              66,
+              "String",
+              "--nofireeyes"
+            ],
+            [
+              71,
+              "String",
+              "fogmen"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 287,
+      "english": "forwardshed",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/rally_words.gdc",
+          "id": 0,
+          "line": 327096,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 289,
+      "english": "heldlines",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 1299,
+          "line": 292002,
+          "total": 1,
+          "nearby": [
+            [
+              1295,
+              "String",
+              "digclick"
+            ],
+            [
+              1297,
+              "String",
+              "mendhold"
+            ],
+            [
+              1298,
+              "String",
+              "tunnelmove"
+            ],
+            [
+              1301,
+              "String",
+              "res://scripts/ai/crowd_order.gd"
+            ],
+            [
+              1302,
+              "String",
+              "res://scripts/ai/strike_stay.gd"
+            ],
+            [
+              1303,
+              "String",
+              "res://scripts/modes/base_gone.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 290,
+      "english": "housebase",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/house_base.gdc",
+          "id": 0,
+          "line": 310381,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 291,
+      "english": "hoverpick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/structure_damage.gdc",
+          "id": 39,
+          "line": 237405,
+          "total": 2,
+          "nearby": [],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "id": 184,
+          "line": 310735,
+          "total": 2,
+          "nearby": [
+            [
+              180,
+              "String",
+              "BEING TREATED"
+            ],
+            [
+              181,
+              "String",
+              "res://scripts/ui/rally_words.gd"
+            ],
+            [
+              182,
+              "String",
+              "ORDERS GO TO THE ONE WITH A RALLY POINT"
+            ],
+            [
+              183,
+              "String",
+              "SELECT THIS ONE TO TRAIN HERE"
+            ],
+            [
+              185,
+              "String",
+              "res://scripts/ui/whose_base.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 293,
+      "english": "italianclick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/borgo_click.gdc",
+          "id": 0,
+          "line": 279545,
+          "total": 1,
+          "nearby": [
+            [
+              4,
+              "StringName",
+              "floor_by_hand"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 294,
+      "english": "keeppost",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/keep_post.gdc",
+          "id": 0,
+          "line": 313895,
+          "total": 1,
+          "nearby": [
+            [
+              2,
+              "String",
+              "cp"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 295,
+      "english": "keptface",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "id": 115,
+          "line": 323501,
+          "total": 1,
+          "nearby": [
+            [
+              111,
+              "String",
+              "%d M"
+            ],
+            [
+              112,
+              "String",
+              "LINKED  %d M"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 296,
+      "english": "labplate",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/high_command_alerts.gdc",
+          "id": 163,
+          "line": 308745,
+          "total": 1,
+          "nearby": [
+            [
+              164,
+              "String",
+              "_body"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 297,
+      "english": "lenswhole",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/lens_whole.gdc",
+          "id": 0,
+          "line": 314525,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 300,
+      "english": "limbpick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/body_pick.gdc",
+          "id": 19,
+          "line": 279539,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 301,
+      "english": "lineclick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/line_click.gdc",
+          "id": 0,
+          "line": 314821,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 302,
+      "english": "longwords",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/report_words.gdc",
+          "id": 0,
+          "line": 327777,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 303,
+      "english": "manfirst",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/man_first.gdc",
+          "id": 0,
+          "line": 318621,
+          "total": 1,
+          "nearby": [
+            [
+              1,
+              "String",
+              "res://scripts/ui/world_words.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 306,
+      "english": "markmen",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/unit_marks.gdc",
+          "id": 75,
+          "line": 351789,
+          "total": 1,
+          "nearby": [
+            [
+              73,
+              "String",
+              "--oldheldmen"
+            ],
+            [
+              74,
+              "String",
+              "--oldmarkmean"
+            ],
+            [
+              77,
+              "String",
+              "at"
+            ],
+            [
+              78,
+              "String",
+              "men"
+            ],
+            [
+              79,
+              "String",
+              "last"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 307,
+      "english": "markwords",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/mark_words.gdc",
+          "id": 0,
+          "line": 319413,
+          "total": 1,
+          "nearby": [
+            [
+              2,
+              "String",
+              "OFF (UNIT UI)"
+            ],
+            [
+              3,
+              "String",
+              "UNIT UI IS OFF.  %s BRINGS IT BACK"
+            ],
+            [
+              4,
+              "String",
+              ""
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 308,
+      "english": "maskwarm",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/build_mask.gdc",
+          "id": 25,
+          "line": 279739,
+          "total": 1,
+          "nearby": [
+            [
+              28,
+              "String",
+              "res://shaders/build_mask.gdshader"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 309,
+      "english": "mendhold",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 1297,
+          "line": 291994,
+          "total": 1,
+          "nearby": [
+            [
+              1293,
+              "String",
+              "ridersbadge"
+            ],
+            [
+              1294,
+              "String",
+              "res://scripts/ui/digger_word.gd"
+            ],
+            [
+              1295,
+              "String",
+              "digclick"
+            ],
+            [
+              1298,
+              "String",
+              "tunnelmove"
+            ],
+            [
+              1299,
+              "String",
+              "heldlines"
+            ],
+            [
+              1301,
+              "String",
+              "res://scripts/ai/crowd_order.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 310,
+      "english": "menupage",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/menu_page.gdc",
+          "id": 0,
+          "line": 321985,
+          "total": 1,
+          "nearby": [
+            [
+              2,
+              "StringName",
+              "budget"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 311,
+      "english": "menuquiet",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/menu_quiet.gdc",
+          "id": 0,
+          "line": 322057,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 315,
+      "english": "pausetick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/base_coming.gdc",
+          "id": 76,
+          "line": 279029,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 316,
+      "english": "planmine",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/assault_plan_ink.gdc",
+          "id": 94,
+          "line": 278489,
+          "total": 1,
+          "nearby": [
+            [
+              91,
+              "String",
+              "loa"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 317,
+      "english": "postsaid",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/logistics/outpost_link.gdc",
+          "id": 48,
+          "line": 217023,
+          "total": 2,
+          "nearby": [
+            [
+              44,
+              "String",
+              "TOO FAR FROM THE %s  %d M, %d AT MOST"
+            ],
+            [
+              45,
+              "String",
+              "TOO CLOSE TO THE %s  %d M, %d AT LEAST"
+            ],
+            [
+              46,
+              "String",
+              "THAT FOB FEEDS %d OUTPOSTS"
+            ],
+            [
+              47,
+              "String",
+              "THAT OUTPOST FEEDS ONE ALREADY"
+            ],
+            [
+              49,
+              "String",
+              "supply"
+            ],
+            [
+              50,
+              "String",
+              "NEEDS A FORWARD BASE"
+            ],
+            [
+              51,
+              "String",
+              "--oldlinksites"
+            ],
+            [
+              52,
+              "String",
+              "--oldlinkthin"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "id": 28,
+          "line": 323517,
+          "total": 2,
+          "nearby": [
+            [
+              29,
+              "String",
+              "NOT TAKEN: TRY ANOTHER SPOT"
+            ],
+            [
+              31,
+              "String",
+              "REFUSED"
+            ],
+            [
+              32,
+              "String",
+              "OUTPOST at %.0f,%.0f  %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 321,
+      "english": "quickrows",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/step_way.gdc",
+          "id": 1,
+          "line": 338533,
+          "total": 1,
+          "nearby": [
+            [
+              0,
+              "String",
+              "rowarrows"
+            ],
+            [
+              3,
+              "StringName",
+              "step_arrows"
+            ],
+            [
+              4,
+              "String",
+              ""
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 322,
+      "english": "quietmen",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "id": 366,
+          "line": 336393,
+          "total": 1,
+          "nearby": [
+            [
+              364,
+              "String",
+              "edge"
+            ],
+            [
+              365,
+              "String",
+              "arc"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 323,
+      "english": "radarcells",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "id": 297,
+          "line": 329445,
+          "total": 1,
+          "nearby": [
+            [
+              294,
+              "String",
+              "look_at_ground"
+            ],
+            [
+              295,
+              "String",
+              "radarscan"
+            ],
+            [
+              296,
+              "String",
+              "radarroutes"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 324,
+      "english": "radarroutes",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "id": 296,
+          "line": 329441,
+          "total": 1,
+          "nearby": [
+            [
+              292,
+              "String",
+              "LAST SEEN %dm"
+            ],
+            [
+              294,
+              "String",
+              "look_at_ground"
+            ],
+            [
+              295,
+              "String",
+              "radarscan"
+            ],
+            [
+              297,
+              "String",
+              "radarcells"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 325,
+      "english": "radarscan",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "id": 295,
+          "line": 329437,
+          "total": 1,
+          "nearby": [
+            [
+              291,
+              "String",
+              "LAST SEEN %ds"
+            ],
+            [
+              292,
+              "String",
+              "LAST SEEN %dm"
+            ],
+            [
+              294,
+              "String",
+              "look_at_ground"
+            ],
+            [
+              296,
+              "String",
+              "radarroutes"
+            ],
+            [
+              297,
+              "String",
+              "radarcells"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 326,
+      "english": "radiochip",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/radio_chip.gdc",
+          "id": 8,
+          "line": 327086,
+          "total": 1,
+          "nearby": [
+            [
+              9,
+              "String",
+              "normal"
+            ],
+            [
+              10,
+              "String",
+              "hover"
+            ],
+            [
+              11,
+              "String",
+              "pressed"
+            ],
+            [
+              12,
+              "String",
+              "hover_pressed"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 327,
+      "english": "rankmarks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "id": 473,
+          "line": 302472,
+          "total": 1,
+          "nearby": [
+            [
+              469,
+              "String",
+              "IN HULLS"
+            ],
+            [
+              472,
+              "String",
+              "--oldflashclock"
+            ],
+            [
+              476,
+              "String",
+              "soldier_ui"
+            ],
+            [
+              477,
+              "String",
+              "view_camera"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 331,
+      "english": "rideslip",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 857,
+          "line": 294462,
+          "total": 1,
+          "nearby": [
+            [
+              854,
+              "String",
+              "res://scripts/ai/hull_walk.gd"
+            ],
+            [
+              855,
+              "String",
+              "--noridecoveroffer"
+            ],
+            [
+              856,
+              "String",
+              "--oldridemenu"
+            ],
+            [
+              860,
+              "String",
+              "MOUNT  %s: %s"
+            ],
+            [
+              861,
+              "String",
+              "FULL"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 332,
+      "english": "roomclick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/quarters_tag.gdc",
+          "id": 44,
+          "line": 326878,
+          "total": 1,
+          "nearby": [
+            [
+              45,
+              "String",
+              "res://scripts/ui/shed_tab.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 333,
+      "english": "rowarrows",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/step_way.gdc",
+          "id": 0,
+          "line": 338529,
+          "total": 1,
+          "nearby": [
+            [
+              1,
+              "String",
+              "quickrows"
+            ],
+            [
+              3,
+              "StringName",
+              "step_arrows"
+            ],
+            [
+              4,
+              "String",
+              ""
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 334,
+      "english": "savemapwords",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "id": 249,
+          "line": 107744,
+          "total": 2,
+          "nearby": [
+            [
+              245,
+              "StringName",
+              "soldier_px"
+            ],
+            [
+              246,
+              "StringName",
+              "soldiers"
+            ],
+            [
+              247,
+              "StringName",
+              "_update_range_lod"
+            ],
+            [
+              248,
+              "StringName",
+              "retired"
+            ],
+            [
+              250,
+              "String",
+              " · "
+            ],
+            [
+              252,
+              "String",
+              "%d:%02d"
+            ],
+            [
+              253,
+              "String",
+              "res://scripts/core/save_watch.gd"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "id": 89,
+          "line": 332859,
+          "total": 2,
+          "nearby": [
+            [
+              85,
+              "String",
+              "state"
+            ],
+            [
+              86,
+              "String",
+              "DAMAGED · CANNOT BE OPENED"
+            ],
+            [
+              87,
+              "String",
+              "newer"
+            ],
+            [
+              88,
+              "String",
+              "MADE BY A NEWER VERSION"
+            ],
+            [
+              90,
+              "String",
+              "map"
+            ],
+            [
+              91,
+              "String",
+              "progress"
+            ],
+            [
+              92,
+              "String",
+              "unix"
+            ],
+            [
+              93,
+              "String",
+              " · "
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 335,
+      "english": "scopeend",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/match_end.gdc",
+          "id": 165,
+          "line": 319711,
+          "total": 2,
+          "nearby": [
+            [
+              162,
+              "String",
+              "_round_t"
+            ],
+            [
+              163,
+              "String",
+              "army_menu"
+            ],
+            [
+              164,
+              "String",
+              "force_menu"
+            ],
+            [
+              166,
+              "String",
+              "res://scripts/weapons/scope_view.gd"
+            ],
+            [
+              167,
+              "String",
+              "res://scripts/weapons/fpv_pilot.gd"
+            ],
+            [
+              168,
+              "String",
+              "_view"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "id": 210,
+          "line": 396635,
+          "total": 2,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 336,
+      "english": "shownagain",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/shown_again.gdc",
+          "id": 0,
+          "line": 333333,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 338,
+      "english": "sitesight",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/fog_shroud.gdc",
+          "id": 99,
+          "line": 305122,
+          "total": 1,
+          "nearby": [
+            [
+              98,
+              "String",
+              "team"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 341,
+      "english": "startbar",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/trench_bar.gdc",
+          "id": 127,
+          "line": 341329,
+          "total": 1,
+          "nearby": [
+            [
+              128,
+              "String",
+              "_bar"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 342,
+      "english": "stillroads",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/radar_batch.gdc",
+          "id": 6,
+          "line": 327042,
+          "total": 1,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 343,
+      "english": "T05b",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Tutorial step ID, matching first_battle_lines and first_battle_steps; sentence after it is a separate source key.",
+      "source_context": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "id": 8,
+          "line": 259998,
+          "total": 2,
+          "nearby": [
+            [
+              4,
+              "String",
+              "T04"
+            ],
+            [
+              5,
+              "String",
+              "Now left click one of your men."
+            ],
+            [
+              6,
+              "String",
+              "T05"
+            ],
+            [
+              7,
+              "String",
+              "That selects only him. Your squads are listed up here in the corner, click one to select the whole squad."
+            ],
+            [
+              9,
+              "String",
+              "The card at the bottom left shows every man in the squad, his wounds and his ammo."
+            ],
+            [
+              10,
+              "String",
+              "F01"
+            ],
+            [
+              11,
+              "String",
+              "Enemy infantry is coming this way from past that house. Select your squad and right click the trench to get them into it."
+            ],
+            [
+              12,
+              "String",
+              "F02"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "id": 53,
+          "line": 261346,
+          "total": 2,
+          "nearby": [
+            [
+              49,
+              "String",
+              "Click your squad in the list at the top left"
+            ],
+            [
+              50,
+              "String",
+              "flow"
+            ],
+            [
+              51,
+              "String",
+              "then"
+            ],
+            [
+              52,
+              "String",
+              "squad_card"
+            ],
+            [
+              54,
+              "String",
+              "trench"
+            ],
+            [
+              56,
+              "String",
+              "Get your men into the trench"
+            ],
+            [
+              57,
+              "String",
+              "ready"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 344,
+      "english": "tabcards",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "id": 319,
+          "line": 330343,
+          "total": 1,
+          "nearby": [
+            [
+              315,
+              "String",
+              "fob:%d"
+            ],
+            [
+              316,
+              "String",
+              "tool_hull"
+            ],
+            [
+              317,
+              "String",
+              ","
+            ],
+            [
+              318,
+              "String",
+              "-"
+            ],
+            [
+              320,
+              "String",
+              "ring_item"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 352,
+      "english": "tunnelclicks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/tunnel_clicks.gdc",
+          "id": 0,
+          "line": 341561,
+          "total": 1,
+          "nearby": [
+            [
+              1,
+              "String",
+              "BACK TO THE SURFACE (ESC)"
+            ],
+            [
+              2,
+              "String",
+              "YOU ARE LOOKING AT THE TUNNELS UNDER THE MAP"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 353,
+      "english": "tunnelmove",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 1298,
+          "line": 291998,
+          "total": 1,
+          "nearby": [
+            [
+              1294,
+              "String",
+              "res://scripts/ui/digger_word.gd"
+            ],
+            [
+              1295,
+              "String",
+              "digclick"
+            ],
+            [
+              1297,
+              "String",
+              "mendhold"
+            ],
+            [
+              1299,
+              "String",
+              "heldlines"
+            ],
+            [
+              1301,
+              "String",
+              "res://scripts/ai/crowd_order.gd"
+            ],
+            [
+              1302,
+              "String",
+              "res://scripts/ai/strike_stay.gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 354,
+      "english": "turnslip",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "id": 1289,
+          "line": 291970,
+          "total": 1,
+          "nearby": [
+            [
+              1288,
+              "String",
+              "is_up"
+            ],
+            [
+              1291,
+              "String",
+              "bunkerturn"
+            ],
+            [
+              1292,
+              "String",
+              "below"
+            ],
+            [
+              1293,
+              "String",
+              "ridersbadge"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 355,
+      "english": "wallplan",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/long_plan.gdc",
+          "id": 0,
+          "line": 318611,
+          "total": 3,
+          "nearby": [],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/hesco_line.gdc",
+          "id": 3,
+          "line": 417283,
+          "total": 3,
+          "nearby": [
+            [
+              0,
+              "String",
+              "res://scripts/core/batch_rows.gd"
+            ],
+            [
+              1,
+              "String",
+              "res://scripts/core/kept_tween.gd"
+            ],
+            [
+              2,
+              "String",
+              "--nohescoline"
+            ],
+            [
+              7,
+              "String",
+              "hesco"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/trap_line.gdc",
+          "id": 9,
+          "line": 435068,
+          "total": 3,
+          "nearby": [],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 357,
+      "english": "whosebase",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/whose_base.gdc",
+          "id": 0,
+          "line": 353735,
+          "total": 1,
+          "nearby": [
+            [
+              1,
+              "String",
+              "YOUR PARTNER'S BASE"
+            ],
+            [
+              2,
+              "String",
+              "YOUR PARTNER'S BUILDING"
+            ],
+            [
+              3,
+              "String",
+              "YOUR PARTNER'S OUTPOST"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "ordinal": 359,
+      "english": "zhcaption",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact compact subsystem/lookup/trace identifier in matching script; nearby constants separate display phrases from concatenated identifier. Preserve source spelling without asserting invisibility.",
+      "source_context": [
+        {
+          "script": "res://scripts/ui/coach.gdc",
+          "id": 300,
+          "line": 290452,
+          "total": 1,
+          "nearby": [
+            [
+              297,
+              "String",
+              "choice"
+            ],
+            [
+              299,
+              "String",
+              "res://scripts/core/zoom_keys.gd"
+            ],
+            [
+              302,
+              "String",
+              "，、；：。！？,;:"
+            ],
+            [
+              303,
+              "String",
+              "。！？!?"
+            ],
+            [
+              304,
+              "String",
+              "chunks"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "decisions": {
+    "KEEP_STRUCTURED_TEMPLATE_REVIEW": 6,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 122,
+    "KEEP_NAME_DESIGNATION": 3,
+    "TRANSLATED": 1
+  },
+  "note": "Source references establish identifier and diagnostic format; no runtime visibility claim."
+}
