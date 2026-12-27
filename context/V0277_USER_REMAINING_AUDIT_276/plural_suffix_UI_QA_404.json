@@ -1,0 +1,287 @@
+{
+  "build": "27690032",
+  "scope": "Generic display labels, not gameplay logic or weapon diagnostics. No loader or dictionary changes.",
+  "source_blob": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "unique_keys": 11,
+  "exact_refs": 12,
+  "global_literal_reference_counts": {
+    "s": 94,
+    "S": 26,
+    "Y": 3,
+    "IES": 1,
+    "ES": 1
+  },
+  "records": [
+    {
+      "english": "%d WAYPOINT%s",
+      "current_vi": "%d ĐIỂM HÀNH TRÌNH%s",
+      "source_refs": [
+        {
+          "file": "res://scripts/modes/sandbox_goals.gdc",
+          "constant": "15",
+          "english": "%d WAYPOINT%s",
+          "suffix_neighbors": [
+            {
+              "constant": "17",
+              "literal": "S"
+            }
+          ]
+        },
+        {
+          "file": "res://scripts/ui/sandbox_tray.gdc",
+          "constant": "85",
+          "english": "%d WAYPOINT%s",
+          "suffix_neighbors": [
+            {
+              "constant": "86",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "2 ĐIỂM HÀNH TRÌNHS",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "+%s FROM %d SECTOR%s",
+      "current_vi": "+%s TỪ %d KHU VỰC%s",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "174",
+          "english": "+%s FROM %d SECTOR%s",
+          "suffix_neighbors": [
+            {
+              "constant": "175",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "+100 TỪ 2 KHU VỰCS",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "%d hour%s ago",
+      "current_vi": "%d giờ%s trước",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "43",
+          "english": "%d hour%s ago",
+          "suffix_neighbors": [
+            {
+              "constant": "44",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "s"
+      ],
+      "illustrative_format_preview": "2 giờs trước",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "%d day%s ago",
+      "current_vi": "%d ngày%s trước",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "45",
+          "english": "%d day%s ago",
+          "suffix_neighbors": [
+            {
+              "constant": "44",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "s"
+      ],
+      "illustrative_format_preview": "2 ngàys trước",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "%d BASE%s CUT OFF",
+      "current_vi": "%d căn cứ%s bị cắt tiếp tế",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/console_look.gdc",
+          "constant": "56",
+          "english": "%d BASE%s CUT OFF",
+          "suffix_neighbors": [
+            {
+              "constant": "57",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "2 căn cứS bị cắt tiếp tế",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "%d BASE%s SUPPLIED",
+      "current_vi": "%d CĂN CỨ%s ĐƯỢC TIẾP TẾ",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/console_look.gdc",
+          "constant": "58",
+          "english": "%d BASE%s SUPPLIED",
+          "suffix_neighbors": [
+            {
+              "constant": "57",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "2 CĂN CỨS ĐƯỢC TIẾP TẾ",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "A MINUTE, %d LORR%s",
+      "current_vi": "mỗi phút, %d xe tiếp tế%s",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/fob_menu.gdc",
+          "constant": "90",
+          "english": "A MINUTE, %d LORR%s",
+          "suffix_neighbors": [
+            {
+              "constant": "91",
+              "literal": "Y"
+            },
+            {
+              "constant": "92",
+              "literal": "IES"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "IES",
+        "Y"
+      ],
+      "illustrative_format_preview": "mỗi phút, 2 xe tiếp tếY",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "%d COMMAND%s WITH NO KEY",
+      "current_vi": "%d LỆNH%s CHƯA GÁN PHÍM",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "151",
+          "english": "%d COMMAND%s WITH NO KEY",
+          "suffix_neighbors": [
+            {
+              "constant": "152",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "2 LỆNHS CHƯA GÁN PHÍM",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "HELD %d WAVE%s",
+      "current_vi": "Đã trụ qua %d đợt tấn công%s",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/match_end.gdc",
+          "constant": "109",
+          "english": "HELD %d WAVE%s",
+          "suffix_neighbors": [
+            {
+              "constant": "110",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "Đã trụ qua 2 đợt tấn côngS",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "   ·   %d ROUND%s SINCE THE GAME OPENED",
+      "current_vi": "   ·   %d VÁN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "212",
+          "english": "   ·   %d ROUND%s SINCE THE GAME OPENED",
+          "suffix_neighbors": [
+            {
+              "constant": "213",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "S"
+      ],
+      "illustrative_format_preview": "   ·   2 VÁNS KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    },
+    {
+      "english": "%d MATCH%s SINCE THE GAME OPENED",
+      "current_vi": "%d TRẬN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "source_refs": [
+        {
+          "file": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "155",
+          "english": "%d MATCH%s SINCE THE GAME OPENED",
+          "suffix_neighbors": [
+            {
+              "constant": "156",
+              "literal": "ES"
+            }
+          ]
+        }
+      ],
+      "adjacent_suffix_candidates": [
+        "ES"
+      ],
+      "illustrative_format_preview": "2 TRẬNES KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values."
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "sample_note": "Illustrative string formatting only, not game rendering; adjacent constants do not prove actual argument values."
+}

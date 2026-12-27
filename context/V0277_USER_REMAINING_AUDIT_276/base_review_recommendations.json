@@ -10638,6 +10638,188 @@
         }
       ],
       "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "%d WAYPOINT%s",
+      "current_vi": "%d ĐIỂM HÀNH TRÌNH%s",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/modes/sandbox_goals.gdc",
+          "constant": "15",
+          "english": "%d WAYPOINT%s",
+          "suffix_neighbors": [
+            {
+              "constant": "17",
+              "literal": "S"
+            }
+          ]
+        },
+        {
+          "file": "res://scripts/ui/sandbox_tray.gdc",
+          "constant": "85",
+          "english": "%d WAYPOINT%s",
+          "suffix_neighbors": [
+            {
+              "constant": "86",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "+%s FROM %d SECTOR%s",
+      "current_vi": "+%s TỪ %d KHU VỰC%s",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "174",
+          "english": "+%s FROM %d SECTOR%s",
+          "suffix_neighbors": [
+            {
+              "constant": "175",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "%d hour%s ago",
+      "current_vi": "%d giờ%s trước",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "43",
+          "english": "%d hour%s ago",
+          "suffix_neighbors": [
+            {
+              "constant": "44",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "%d day%s ago",
+      "current_vi": "%d ngày%s trước",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/clip_share_panel.gdc",
+          "constant": "45",
+          "english": "%d day%s ago",
+          "suffix_neighbors": [
+            {
+              "constant": "44",
+              "literal": "s"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "%d BASE%s CUT OFF",
+      "current_vi": "%d căn cứ%s bị cắt tiếp tế",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/console_look.gdc",
+          "constant": "56",
+          "english": "%d BASE%s CUT OFF",
+          "suffix_neighbors": [
+            {
+              "constant": "57",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "%d BASE%s SUPPLIED",
+      "current_vi": "%d CĂN CỨ%s ĐƯỢC TIẾP TẾ",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/console_look.gdc",
+          "constant": "58",
+          "english": "%d BASE%s SUPPLIED",
+          "suffix_neighbors": [
+            {
+              "constant": "57",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "%d COMMAND%s WITH NO KEY",
+      "current_vi": "%d LỆNH%s CHƯA GÁN PHÍM",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "151",
+          "english": "%d COMMAND%s WITH NO KEY",
+          "suffix_neighbors": [
+            {
+              "constant": "152",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "HELD %d WAVE%s",
+      "current_vi": "Đã trụ qua %d đợt tấn công%s",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/match_end.gdc",
+          "constant": "109",
+          "english": "HELD %d WAVE%s",
+          "suffix_neighbors": [
+            {
+              "constant": "110",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
+    },
+    {
+      "key": "   ·   %d ROUND%s SINCE THE GAME OPENED",
+      "current_vi": "   ·   %d VÁN%s KỂ TỪ KHI MỞ TRÒ CHƠI",
+      "reason": "Adjacent literal plural candidate is present in extracted constants. The suffix argument may be English; no native runtime proof. Do not remove or repurpose %s, and do not globally change literal suffix values.",
+      "references": [
+        {
+          "file": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "212",
+          "english": "   ·   %d ROUND%s SINCE THE GAME OPENED",
+          "suffix_neighbors": [
+            {
+              "constant": "213",
+              "literal": "S"
+            }
+          ]
+        }
+      ],
+      "status": "PENDING_RUNTIME_SUFFIX_CONFIRMATION"
     }
   ],
   "superseded_proposals": [
