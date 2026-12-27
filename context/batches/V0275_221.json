@@ -1,0 +1,32 @@
+{
+  "batch": 221,
+  "base": "d2f3091f6ea1059b32598f831ba269eae4228904",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 2,
+  "notes": "Sửa câu AAR tù binh và hệ số mỗi đồng đội; phát hiện catalog tham chiếu Nhật v1.1.3 cập nhật .277. Không sao chép bản dịch khác.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5715,
+      "key": "Took %d %s",
+      "before": "Đã chiếm %d %s",
+      "after": "Đã bắt %d %s",
+      "reason": "POT aar_story.gd:1637 same callsite prisoner/prisoners; capture persons, not territory. Japanese 1.1.3 also has rendered men/man variants; no copying Japanese translation."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6313,
+      "key": "x%s A BUDDY",
+      "before": "x%s MỘT ĐỒNG ĐỘI",
+      "after": "x%s MỖI ĐỒNG ĐỘI",
+      "reason": "Exact source 01_Game:1387 co-op waves multiplier for each friend, Review:1434 x%.1f a buddy. Per teammate, not one teammate."
+    }
+  ]
+}
