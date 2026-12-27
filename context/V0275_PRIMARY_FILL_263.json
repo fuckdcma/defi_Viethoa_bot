@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "checked_main": "6d170de98baf04b786484353efb135e2b87a0229",
+  "scope": "Three exact user source keys with corresponding vocabulary or matchup template, no guessed proper name or weapon-specific mechanics.",
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1351,
+      "key": "%s v %s",
+      "before": "",
+      "after": "%s đấu %s",
+      "reason": "Exact analogous user templates 02_UI:226/364 use v between matchup operands, and 04_Extra:2961 uses v with game opponent counts."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1654,
+      "key": ", a hull",
+      "before": "",
+      "after": ", một thân xe",
+      "reason": "Exact 04_Extra:2289 'a hull' already translated as 'một thân xe'; retain source comma and embedded spacing. No claim about actual runtime composition."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8155,
+      "key": "SNIPER,",
+      "before": "",
+      "after": "XẠ THỦ BẮN TỈA,",
+      "reason": "Exact same uppercase class term 04_Extra:8152 with trailing comma, soldier_class.gd:57. Preserve comma."
+    }
+  ],
+  "counts": {
+    "new": 3,
+    "modified": 0,
+    "primary_filled": 24789,
+    "primary_blank": 5233,
+    "undecided": 2161
+  },
+  "runtime": "NOT_TESTED"
+}
