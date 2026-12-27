@@ -1,0 +1,39 @@
+{
+  "scope": "Verify exact user-supplied tutorial timing evidence available in repository; do not alter source assets or replace individual timed words.",
+  "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+  "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+  "source_asset_lines": [
+    24573,
+    25180
+  ],
+  "exact_field_counts": {
+    "cues/*/target": 45,
+    "file": 10,
+    "words/*/w": 484
+  },
+  "numeric_word_times_present": false,
+  "cue_times_present": false,
+  "clip_durations_present": false,
+  "repo_source_folders": [
+    "Evidence",
+    "Fonts",
+    "Text"
+  ],
+  "raw_tutorial_json_or_ogg_in_source_directory": false,
+  "existing_transcript_reference": "tutorial_caption_QA_289.json",
+  "existing_full_clip_proposals": 10,
+  "pending_word_collisions": 22,
+  "gets_context": {
+    "key": "gets",
+    "hotkeys_page_constant": "212",
+    "hotkeys_context": "Prior constants 208 TAKE IT, 209 LEAVE BOTH, 210 %s %s %s., 211 get, 212 gets, 213 Nothing to swap: %s has no key here to give.",
+    "tutorial_asset_refs": [
+      "/clips/6/words/20/w",
+      "/clips/9/words/12/w"
+    ],
+    "decision": "No global fill because the timed tutorial word and hotkey composition use shared literal; correct Vietnamese sentence grammar cannot be recovered by per-word substitution."
+  },
+  "minimum_missing_evidence": "Original tutorial.json with numeric word/cue time fields and clip durations (or an exact timed subtitle export). No original game PCK is necessary for this evidence if user can extract independently.",
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

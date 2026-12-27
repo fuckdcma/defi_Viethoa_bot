@@ -2260,5 +2260,45 @@
     "metadata_credit_artifact_possible": 22,
     "V02_frozen": true,
     "runtime": "NOT_TESTED"
+  },
+  "tutorial_timing_evidence_QA_464": {
+    "scope": "Verify exact user-supplied tutorial timing evidence available in repository; do not alter source assets or replace individual timed words.",
+    "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "source_asset_lines": [
+      24573,
+      25180
+    ],
+    "exact_field_counts": {
+      "cues/*/target": 45,
+      "file": 10,
+      "words/*/w": 484
+    },
+    "numeric_word_times_present": false,
+    "cue_times_present": false,
+    "clip_durations_present": false,
+    "repo_source_folders": [
+      "Evidence",
+      "Fonts",
+      "Text"
+    ],
+    "raw_tutorial_json_or_ogg_in_source_directory": false,
+    "existing_transcript_reference": "tutorial_caption_QA_289.json",
+    "existing_full_clip_proposals": 10,
+    "pending_word_collisions": 22,
+    "minimum_missing_evidence": "Original tutorial.json with numeric word/cue time fields and clip durations (or an exact timed subtitle export). No original game PCK is necessary for this evidence if user can extract independently.",
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "campaign_asset_QA_465": {
+    "scope": "All missing exact POT Campaign/book name/resource keys and official reference POT-only apparent gaps. Source asset IDs and names corroborate exact keys. Proposed supplement only, no canonical/source/release change.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "new_supplement": 8,
+    "preserved_names": 3,
+    "format_only": 12,
+    "definition_variant": 1,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
