@@ -1,0 +1,36 @@
+{
+  "batch": 250,
+  "base": "09972ed8bb1e6d3037803925cc74589328191345",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 2,
+  "notes": "Current .277 concrete render variants show noun and approximation already in argument, prevent duplicated Vietnamese words before actual rendering.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 429,
+      "key": "%s OF US.",
+      "before": "%s NGƯỜI BÊN TÔI.",
+      "after": "%s BÊN TÔI.",
+      "reason": "Current .277 exact ABOUT %d MEN OF US. demonstrates the %s argument already carries the noun men; avoid duplicate NGƯỜI on render."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2047,
+      "key": "MAYBE %s. WE'VE LOST A LOT.",
+      "before": "CHẮC KHOẢNG %s. CHÚNG TÔI THIỆT HẠI NẶNG LẮM.",
+      "after": "CÓ LẼ %s. CHÚNG TÔI THIỆT HẠI NẶNG LẮM.",
+      "reason": "Current .277 exact MAYBE ABOUT %d MEN. WE'VE LOST A LOT. demonstrates argument already includes ABOUT; avoid doubling khoảng."
+    }
+  ]
+}

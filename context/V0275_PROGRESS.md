@@ -515,3 +515,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 248: xử lý 145 exact .277 render fragments: 95 source suffix, 49 source substring, 1 older .261 cross-reference + parallel user status. 0 lỗi định dạng/số, tất cả có anchor user-source. Tổng 1.638 .277 candidates, 1.321 novel chưa đối chiếu +7 aligned pending +8 preserve. Không cộng primary, chưa runtime.
 
 - 249: 13 sửa primary theo exact POT interrogation + current .277 compass variants. FROM THE TOP → NÓI LẠI TỪ ĐẦU; where you took me → chỗ tôi bị bắt; hướng địa lý không phải tên phe.
+
+- 250: sửa 2 template primary theo exact .277 count render, bỏ lặp từ NGƯỜI/KHOẢNG trong phần tĩnh (không bỏ placeholder).
