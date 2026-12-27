@@ -2,23 +2,23 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "7151111fd583de94ad505c23c682e368ad899dc8",
-  "updated_at": "2026-12-27T05:01:12.876Z",
+  "base_commit": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
+  "updated_at": "2026-12-27T05:31:37.705Z",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
   "model_verified": false,
   "summary": {
     "total_keys": 30022,
-    "filled_keys": 24785,
-    "changed_from_english": 24767,
+    "filled_keys": 24786,
+    "changed_from_english": 24768,
     "verbatim_nonblank": 18,
-    "blank_keys": 5237,
+    "blank_keys": 5236,
     "filled_percent": 82.56,
     "original": {
       "total": 27634,
-      "filled": 22698,
-      "blank": 4936
+      "filled": 22699,
+      "blank": 4935
     },
     "delta": {
       "total": 2388,
@@ -84,11 +84,11 @@
     {
       "file": "Translated/04_Extra.json",
       "total": 10616,
-      "filled": 8648,
-      "blank": 1968,
+      "filled": 8649,
+      "blank": 1967,
       "verbatim_nonblank": 2,
       "source_blob": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf",
-      "output_blob": "e0799eaddecbee209e9768ede7228adbf871e7a7"
+      "output_blob": "822025a4ebe97a86833bc0d90be62dd047b68366"
     },
     {
       "file": "v0.1.275/04_Extra.json",
@@ -155,17 +155,17 @@
     }
   ],
   "latest_translation_run": {
-    "batches": "231–239",
-    "new": 14,
-    "modified": 9,
-    "distinct_modified_keys": 9,
+    "batches": "241–245",
+    "new": 1,
+    "modified": 0,
+    "distinct_modified_keys": 0,
     "catalog_only_revisions": 0,
-    "source_form_decisions_added": 2,
+    "source_form_decisions_added": 0,
     "source_form_decisions_removed": 0,
-    "verified_translation_commit": "7151111fd583de94ad505c23c682e368ad899dc8",
-    "run_ended_vn": "2026-12-27T12:01:12.876+07:00",
-    "review_scope": "Lô 231–236: đối chiếu nhãn nguồn và mẫu giao diện bằng dữ liệu .256 độc lập, xác nhận 14 khóa chính mới, 6 lượt sửa, 2 quyết định dạng nguồn. Riêng 174 ứng viên tương thích .256 (86 native, 88 alias), không tính vào bản chính hoặc 195 ứng viên render .275/.277. Không cài mod hay kiểm thử game. Rà soát 3 tiêu đề chữ thường theo chính xác dòng nguồn: `generals`, `seats`, `training`. Giữ nhãn SEATS chữ hoa vì còn dùng cho số chỗ ngồi phương tiện; không thay mặc định khi chưa rõ loader.",
-    "notes": "Model yêu cầu chưa xác minh. Chưa có loader thật, chưa thử runtime."
+    "verified_translation_commit": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
+    "run_ended_vn": "2026-12-27T12:31:37.754+07:00",
+    "review_scope": "Phát hiện tham chiếu .277 v0.4.11 (13.981 keys). +1 primary OWN có exact SQ context; 695 source-anchored +482 dynamic +316 UI/status .277 và 12 exact Babel .275 cross-check Nga .261. Tổng 1.505 ứng viên render mới, trong đó 45 đã có trong 174 alias .256 và được đối chiếu thành viên .277. Không cộng vào primary; 1.466 novel .277 chưa khớp, 7 aligned chờ, 8 dạng nguồn. 122/125 novel thêm trong diff .277 của tác giả đã xử lý.",
+    "notes": "Không chép bản dịch ngoại; không cài mod, chưa thử game/loader. Model yêu cầu chưa xác minh."
   },
   "display_catalog": {
     "reference": "v0.1.275 build 27672840; third-party extracted POT",
@@ -178,7 +178,7 @@
     "context_overrides": 77,
     "primary_exact_overlap": 10079,
     "primary_catalog_conflicts": 0,
-    "combined_unique_nonblank_dictionary_candidates": 26739,
+    "combined_unique_nonblank_dictionary_candidates": 26740,
     "catalog_only_populated": 1963,
     "catalog_only_ui_context": 1352,
     "catalog_only_provenance": {
@@ -194,22 +194,22 @@
     "catalog_only_warning": "Exact keys ngoài primary gồm line variants/fragment/joined đã có nghĩa trong nguồn, radio/UI supplements. Không phải số câu chưa dịch."
   },
   "remaining": {
-    "blank_keys": 5237,
+    "blank_keys": 5236,
     "with_source_form_evidence": 3054,
-    "not_decided": 2183,
+    "not_decided": 2182,
     "explicit_test_markers_in_pending": 351,
     "field_format_candidates": 59,
     "field_context_candidates": 49,
-    "note": "3054 quyết định dạng nguồn theo khóa, 2183 chưa quyết định; không chứng minh mục nào không hiển thị. Chưa thử game .277.",
+    "note": "3054 quyết định dạng nguồn theo từng khóa; 2182 chưa quyết định. Tham chiếu .277 mới có thêm 168 blank exact, 120 dạng nguồn và 48 chưa quyết định; không suy không hiển thị. Chưa thử game.",
     "source_only_queue_signals": {
       "POT_EXACT_UNRESOLVED": 17,
-      "NORMALIZED_VARIANT_REVIEW": 58,
+      "NORMALIZED_VARIANT_REVIEW": 57,
       "LEXICAL_CONTEXT_CANDIDATE": 245,
       "NO_NEW_CONTEXT": 1863
     },
     "groups_not_decided": {
       "natural_or_other_review": 274,
-      "single_word_review": 753,
+      "single_word_review": 752,
       "format_or_units_only": 7,
       "single_identifier_candidate": 182,
       "format_text_review": 316,
@@ -278,8 +278,8 @@
       "source_only_reference_groups": 7
     },
     "independent_delta_check": {
-      "report": "context/V0275_INDEPENDENT_QA_240.json",
-      "verified_primary_catalog_and_anchor_blobs": 38,
+      "report": "context/V0275_INDEPENDENT_QA_246.json",
+      "verified_primary_catalog_and_anchor_blobs": 46,
       "verified_source_pins": 14,
       "unit_tests": 22,
       "errors": 0,
@@ -288,11 +288,12 @@
       "actual_runtime": "NOT_TESTED",
       "pot_exact_union_missing": 0,
       "pot_exact_union_extra": 0,
-      "render_supplement_entries": 195,
+      "render_supplement_entries": 1700,
       "render_supplement_errors": 0,
-      "render_supplement_numeric_flags": 0,
+      "render_supplement_numeric_reviewed": 19,
       "older_compatibility_entries": 174,
-      "older_compatibility_errors": 0
+      "older_overlap_current": 45,
+      "verified_reference_blobs": 6
     },
     "independent_data_qa": {
       "report": "context/V0275_INDEPENDENT_QA_230.json",
@@ -338,7 +339,7 @@
     "plural_engine_qa": "context/V0275_PLURAL_ENGINE_QA.json",
     "context_divergence_qa": "context/V0275_CONTEXT_DIVERGENCE_QA_175.json",
     "mission_polish_qa": "context/V0275_MISSION_POLISH_179.json",
-    "independent_qa": "context/V0275_INDEPENDENT_QA_230.json",
+    "independent_qa": "context/V0275_INDEPENDENT_QA_246.json",
     "independent_tool": "tools/qa_localization.py",
     "screenshot_label_candidates": "context/V0277_SCREENSHOT_LABEL_CANDIDATES.json",
     "pot_exact_reconciliation": "context/V0275_POT_EXACT_RECONCILIATION_220.json",
@@ -351,7 +352,10 @@
     "render_supplement_manifest": "context/render_supplement/V0275_V0277_COMPOSED_UI_MANIFEST.json",
     "babel_fingerprint_evidence": "context/V0275_BABEL_FINGERPRINT_EVIDENCE.json",
     "older_compatibility_render": "context/render_supplement/V0256_SOURCE_ANCHORED_MANIFEST.json",
-    "role_width_review": "context/V0275_ROLE_LABEL_WIDTH_REVIEW.json"
+    "role_width_review": "context/V0275_ROLE_LABEL_WIDTH_REVIEW.json",
+    "current_render_manifest": "context/V0277_CURRENT_RENDER_MANIFEST.json",
+    "current_render_residual": "context/V0277_MACO_RESIDUAL_INDEX.json",
+    "current_render_width": "context/V0277_CURRENT_RENDER_WIDTH_REVIEW.json"
   },
   "note": "Khóa chính được thống kê riêng từ catalog render, chưa xác nhận độ phủ trong game. Thông báo .277 khớp PatchNotes delta, không chứng minh toàn bộ extraction .277. Nguồn pin giữ nguyên.",
   "dynamic_display_examples": {
@@ -364,14 +368,15 @@
     "not_runtime_coverage": true
   },
   "runtime_checklist": {
-    "pending": 328,
+    "pending": 449,
     "passed": 0,
-    "exact_candidate_matches": 201,
+    "exact_candidate_matches": 202,
     "context_specific_unfilled": 1,
     "context_or_screenshot_font_targets": 19,
     "catalog_only_priority": 32,
     "external_render_priority": 67,
-    "older_render_priority": 8
+    "older_render_priority": 8,
+    "current_new_render_priority": 120
   },
   "render_supplement": {
     "file": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
@@ -381,14 +386,18 @@
     "ja_external_pending": 15,
     "primary_overlap": 0,
     "pot_overlap": 0,
-    "optional_combined_unique_dictionary_candidates": 26934,
+    "optional_combined_unique_dictionary_candidates": 26935,
     "not_runtime_coverage": true,
     "reference": [
       "context/V0277_JA_RENDER_CANDIDATES.json",
       "context/V0275_BABEL_COMPOSED_RENDER.json",
       "context/V0275_BABEL_WIKI_CASE_RENDER.json"
     ],
-    "notes": "Separate optional dictionary; 192 includes composed/heading variants, not new primary sentences. Do not automatically merge or install."
+    "notes": "195 ban đầu được giữ nguyên riêng; 12 exact .275 và 1.493 exact .277 thêm, tổng 1.700 ứng viên render riêng, không phải số primary hoặc runtime PASS.",
+    "current_all_manifest": "context/V0277_CURRENT_RENDER_MANIFEST.json",
+    "current_all_candidates": 1700,
+    "current_all_optional_unique_union": 28440,
+    "additional_current": 1505
   },
   "older_compatibility_render": {
     "native": 86,
@@ -398,6 +407,9 @@
     "pending_or_old_only": 349,
     "reference": "context/V0256_RU_RENDER_REFERENCE.json",
     "manifest": "context/render_supplement/V0256_SOURCE_ANCHORED_MANIFEST.json",
-    "not_current_runtime": true
+    "not_current_runtime": true,
+    "current_reference_overlap": 45,
+    "exclusive_older": 129,
+    "note": "45/174 có exact membership trong tham chiếu .277 mới và được tính một lần trong 1.700 current candidates. 129 còn lại giữ riêng tương thích cũ, không phải hiện hành."
   }
 }

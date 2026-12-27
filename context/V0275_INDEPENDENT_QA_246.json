@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "checked_head": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
+  "scope": "Static data only, actual game runtime and user's loader NOT_TESTED.",
+  "verification": {
+    "actual_github_blob_hashes": 46,
+    "pinned_source_blob_hashes": 14,
+    "verified_reference_blobs": 6,
+    "unit_tests_passed": 22
+  },
+  "summary": {
+    "total_keys": 30022,
+    "filled_keys": 24786,
+    "changed_from_english": 24768,
+    "verbatim_nonblank": 18,
+    "blank_keys": 5236,
+    "filled_percent": 82.56,
+    "original": {
+      "total": 27634,
+      "filled": 22699,
+      "blank": 4935
+    },
+    "delta": {
+      "total": 2388,
+      "filled": 2087,
+      "blank": 301
+    }
+  },
+  "static": {
+    "errors": 0,
+    "numeric_warnings": 211,
+    "numeric_primary": 116,
+    "numeric_catalog": 95,
+    "numeric_new": 0,
+    "numeric_removed": 0,
+    "source_order_files": 14,
+    "source_form_decisions": 3054,
+    "undecided": 2182,
+    "remaining_audit_rows": 5236,
+    "catalog_parts": 5,
+    "catalog_entries": 12042,
+    "joined_filled": 113,
+    "joined_pending": 2,
+    "aligned_variants": 1102,
+    "context_keys": 77,
+    "context_overrides": 122,
+    "exact_long_line_conflicts": 0,
+    "short_3_to_19": 28,
+    "short_distinct": 20,
+    "runtime_pending": 449,
+    "runtime_passed": 0,
+    "runtime_exact_filled": 202,
+    "runtime_exact_blank": 1,
+    "other": 246
+  },
+  "current_render": {
+    "current_current_supplement_total": 1700,
+    "baseline_195": 195,
+    "ru_babel": 12,
+    "maco_source": 695,
+    "maco_dynamic": 482,
+    "maco_status": 316,
+    "maco_total": 1493,
+    "maco_novel_total": 2974,
+    "maco_preserve": 8,
+    "maco_aligned_pending": 7,
+    "maco_unmatched": 1466,
+    "maco_added_novel": 125,
+    "maco_added_render": 122,
+    "old_compatibility_overlap": 45,
+    "old_compatibility_exclusive": 129,
+    "source_anchor_rows": 1197,
+    "direct_translation_rows": 308,
+    "unexplained_errors": [],
+    "numeric_reviewed": [
+      [
+        "maco_source",
+        "A bug report now has room for 1,500 characters of your own words.",
+        "thousands separator"
+      ],
+      [
+        "maco_dynamic",
+        "2LT %s TAKEN",
+        "rank abbreviation"
+      ],
+      [
+        "maco_dynamic",
+        "1LT %s TAKEN",
+        "rank abbreviation"
+      ],
+      [
+        "maco_dynamic",
+        "%d JAN %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d FEB %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d MAR %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d APR %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d MAY %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d JUN %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d JUL %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d AUG %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d SEP %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d OCT %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d NOV %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "%d DEC %d:%02d",
+        "month ordinal"
+      ],
+      [
+        "maco_dynamic",
+        "2LT %s   PILOT",
+        "rank abbreviation"
+      ],
+      [
+        "maco_dynamic",
+        "1LT %s   PILOT",
+        "rank abbreviation"
+      ],
+      [
+        "maco_dynamic",
+        "2LT %s HOME",
+        "rank abbreviation"
+      ],
+      [
+        "maco_dynamic",
+        "1LT %s HOME",
+        "rank abbreviation"
+      ]
+    ],
+    "reference_width_flags": 61,
+    "primary_nonblank_unique": 24777,
+    "primary_catalog_union": 26740,
+    "combined_unique_with_current": 28440,
+    "actual_runtime": "NOT_TESTED"
+  },
+  "catalog": {
+    "exact_pot_unique": 12436,
+    "exact_pot_missing": 0,
+    "exact_pot_extra": 0,
+    "overlap": 10079,
+    "primary_catalog_conflicts": 0,
+    "union": 26740,
+    "catalog_only": 1963
+  },
+  "width": {
+    "reference_font": "Inter Regular 18px",
+    "primary_fixed_labels": 2688,
+    "primary_flags": 271,
+    "current_render_flags": 61,
+    "not_game_fit_test": true
+  },
+  "older_compatibility": {
+    "total": 174,
+    "current_reference_overlap": 45,
+    "exclusive": 129
+  },
+  "notes": "One new primary key OWN with exact user source status context. 1,505 additional exact current render candidates in separate data files; 1,700 total now. 45 older .256 aliases cross-confirm .277 source membership, not new duplicate. All 4 new public source reference blobs checked independently; no external translations used, no installation or runtime claim."
+}

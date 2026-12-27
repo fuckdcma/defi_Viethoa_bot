@@ -1,7 +1,7 @@
 {
-  "parent": "7151111fd583de94ad505c23c682e368ad899dc8",
-  "batch": 240,
-  "checked": "2026-12-27T05:01:12.876Z",
+  "parent": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
+  "batch": 246,
+  "checked": "2026-12-27T05:31:37.705Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -95,10 +95,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8648,
-      "unfilled": 1968,
+      "filled": 8649,
+      "unfilled": 1967,
       "unchangedValues": 2,
-      "baseSha": "e0799eaddecbee209e9768ede7228adbf871e7a7",
+      "baseSha": "822025a4ebe97a86833bc0d90be62dd047b68366",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -202,8 +202,8 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24785,
-    "unfilled": 5237,
+    "filled": 24786,
+    "unfilled": 5236,
     "unchangedValues": 18
   },
   "structuralErrors": [],
@@ -255,7 +255,7 @@
     "numericFlags": 95,
     "primaryOverlap": 10079,
     "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26739,
+    "combinedUniqueNonblank": 26740,
     "pot_exact_union": true
   },
   "crossFileExactDuplicates": {
@@ -2282,21 +2282,22 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "Độc lập Python: 38 blob chính/catalog/anchor, 14 pin nguồn + 2 pin tham chiếu, 22/22 test; 0 lỗi cấu trúc/metadata; 211 cờ số cũ (116+95), không tăng/giảm. 5.237 audit rows, 14 thống kê file, 113 dòng ghép, 1.102 biến thể, 38 dynamic, 30 plural, 77/122 context. 325 runtime PENDING, 198 khớp exact có giá trị. 195 render hiện hành và 174 tương thích cũ .256 riêng; cả hai không lỗi định dạng hoặc số. Không thử game. Lô 238–239 giải quyết 6 lượt lệch tiêu đề ngắn, giữ SEATS chữ hoa đa ngữ cảnh.",
+  "notes": "QA .277 current supplement: 1.700 exact candidates, 0 overlap/format/source error, 19 reviewed numeric (months, rank abbreviations, locale thousands). 1.197 source-anchored +308 direct current extra candidates. Primary +1 OWN; no runtime test. Độc lập 46 blob chính/catalog/anchor khớp GitHub, 14 pin nguồn +6 pin tham chiếu, 22/22 unit tests, 211 cờ số cũ không tăng/giảm; 0 lỗi primary/POT; 449 runtime PENDING (202 exact filled, 1 exact blank, 246 other).",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
     "conflicts": 0
   },
   "runtime_checklist": {
-    "pending": 328,
+    "pending": 449,
     "passed": 0,
-    "exact_candidates": 201,
+    "exact_candidates": 202,
     "context_specific_unfilled": 1,
     "screenshot_or_font_targets": 19,
     "catalog_only_priority": 32,
     "external_render_priority": 67,
-    "older_render_priority": 8
+    "older_render_priority": 8,
+    "current_new_render_priority": 120
   },
   "godot_independent": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -2335,10 +2336,10 @@
     "source_only_reference_groups": 7
   },
   "queue": {
-    "count": 2183,
+    "count": 2182,
     "groups": {
       "natural_or_other_review": 274,
-      "single_word_review": 753,
+      "single_word_review": 752,
       "format_or_units_only": 7,
       "single_identifier_candidate": 182,
       "format_text_review": 316,
@@ -2347,19 +2348,19 @@
     },
     "signals": {
       "POT_EXACT_UNRESOLVED": 17,
-      "NORMALIZED_VARIANT_REVIEW": 58,
+      "NORMALIZED_VARIANT_REVIEW": 57,
       "LEXICAL_CONTEXT_CANDIDATE": 245,
       "NO_NEW_CONTEXT": 1863
     }
   },
   "remaining": {
-    "blank_keys": 5237,
+    "blank_keys": 5236,
     "source_form_decisions": 3054,
-    "undecided": 2183
+    "undecided": 2182
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_240.json",
-    "verified_primary_catalog_and_anchor_blobs": 38,
+    "report": "context/V0275_INDEPENDENT_QA_246.json",
+    "verified_primary_catalog_and_anchor_blobs": 46,
     "verified_source_pins": 14,
     "unit_tests": 22,
     "errors": 0,
@@ -2368,11 +2369,12 @@
     "actual_runtime": "NOT_TESTED",
     "pot_exact_union_missing": 0,
     "pot_exact_union_extra": 0,
-    "render_supplement_entries": 195,
+    "render_supplement_entries": 1700,
     "render_supplement_errors": 0,
-    "render_supplement_numeric_flags": 0,
+    "render_supplement_numeric_reviewed": 19,
     "older_compatibility_entries": 174,
-    "older_compatibility_errors": 0
+    "older_overlap_current": 45,
+    "verified_reference_blobs": 6
   },
   "render_supplement": {
     "distinct_candidates": 195,
@@ -2380,7 +2382,13 @@
     "pot_overlap": 0,
     "ja_pending": 15,
     "source_form_preserve": 7,
-    "not_runtime": true
+    "not_runtime": true,
+    "current_total": 1700,
+    "current_additional": 1505,
+    "numeric_reviewed": 19,
+    "unexplained_errors": 0,
+    "older_overlap": 45,
+    "older_exclusive": 129
   },
   "older_compatibility_render": {
     "distinct_candidates": 174,

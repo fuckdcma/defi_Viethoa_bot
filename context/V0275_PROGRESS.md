@@ -507,3 +507,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 244: +1 primary OWN → TỰ CHIẾN ĐẤU, exact .277 SQ status và hướng dẫn user-source. Không áp cho own chữ thường.
 
 - 245: +316 exact .277 UI/render (kết quả trận, tọa danh bản đồ, vị trí lobby, nhãn tiểu đội, phím tắt, thẻ đơn vị); 3 mẫu chỉ đơn vị/placeholder giữ nguồn, không đếm dịch. Tổng 1.493 ứng viên tham chiếu .277 mới, còn 1.466 novel chưa khớp +7 pending +8 giữ; chưa thử runtime.
+
+- 246: QA độc lập tổng 24.786/30.022 primary (82,56%), 5.236 trống = 3.054 quyết định dạng nguồn +2.182 chưa quyết định. 1.505 ứng viên render mới (12 .275, 1.493 .277), tổng 1.700 hiện hành, 45 trùng alias cũ .256 được tính một lần. 26.740 core+POT, 28.440 optional distinct dictionary keys nếu ghép current render, không phải runtime coverage. 46 blob và 14+6 pin, 22/22 test, 0 lỗi primary/POT/render, 19 số dạng tháng/quân hàm/locale đã giải thích. 449 PENDING, chưa chạy game.

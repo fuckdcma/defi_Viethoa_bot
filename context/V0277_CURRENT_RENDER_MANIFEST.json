@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "checked_main": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
+  "scope": "5 file dữ liệu render tùy chọn theo bằng chứng .275/.277; tuyệt đối không tự merge vào source/Translated hoặc tự cài loader. Khóa chính 30.022 giữ nguyên. Chưa test runtime.",
+  "files": [
+    {
+      "path": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
+      "keys": 195,
+      "blob": "3a3c8679b8e9b8f97ffda92aa05ca4160a053cd7"
+    },
+    {
+      "path": "context/render_supplement/V0275_BABEL_RU261_EXACT_RENDER.json",
+      "keys": 12,
+      "blob": "b35aebd080d171bd205939d421e8e01c85f4d1fc"
+    },
+    {
+      "path": "context/render_supplement/V0277_MACO_SOURCE_ANCHORED_ALIASES.json",
+      "keys": 695,
+      "blob": "86ba4981bdbb7ac63cd75f393db2b8098c6bbe2f"
+    },
+    {
+      "path": "context/render_supplement/V0277_MACO_DYNAMIC_UI.json",
+      "keys": 482,
+      "blob": "10e4ff71b5182e97b2d7c113fc6fd44f6419f730"
+    },
+    {
+      "path": "context/render_supplement/V0277_MACO_UI_STATUS.json",
+      "keys": 316,
+      "blob": "c0fb76ff494ceb39ec09c30638d1b37718318546"
+    }
+  ],
+  "counts": {
+    "current_distinct": 1700,
+    "added_this_run": 1505,
+    "primary_overlap": 0,
+    "pot_overlap": 0,
+    "mutual_overlap": 0,
+    "primary_catalog_union": 26740,
+    "optional_combined_unique": 28440,
+    "older_256_overlap": 45,
+    "older_256_exclusive": 129,
+    "optional_with_older_exclusive": 28569,
+    "not_runtime": true
+  },
+  "references": [
+    "context/V0277_JA_RENDER_CANDIDATES.json",
+    "context/V0275_BABEL_RU261_CROSS_REFERENCE.json",
+    "context/V0277_MACO_SOURCE_ANCHORED_REFERENCE.json",
+    "context/V0277_MACO_DYNAMIC_REFERENCE.json",
+    "context/V0277_MACO_UI_STATUS_REFERENCE.json"
+  ],
+  "qa": {
+    "source_anchors": 1197,
+    "direct_exact_translation": 308,
+    "numeric_reviewed": 19,
+    "unexplained": 0,
+    "width_flags": 61,
+    "runtime": "NOT_TESTED"
+  }
+}

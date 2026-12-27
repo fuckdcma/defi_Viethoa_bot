@@ -1,5 +1,5 @@
 {
-  "base": "7151111fd583de94ad505c23c682e368ad899dc8",
+  "base": "db6a620d7d4cf8f719f0f593a13f2d10eb847240",
   "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
   "references": [
     {
@@ -23,17 +23,22 @@
     {
       "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_format_string.html",
       "finding": "Phân biệt dịch mẫu trước format với tra chuỗi đã render; %*, %% và {} là cú pháp cần bảo toàn."
+    },
+    {
+      "url": "https://github.com/P3LAYModding/DefiladeSE/blob/7162354f4eb18d95ccd958e7b9a6e42901ed5660/mods/DefiladeSE/core/DefiladeSE.gd#L618-L700",
+      "blob": "b28d79ae26aeff2ed35602d0f5a44ea20fae7242",
+      "finding": "Đọc source DefiladeSE v1.3.0: gọi Language.use, gửi translation-changed notification; mount pack kiểm MD5 của res://Assets/lang/zh_CN.json và reload bảng nếu thay đổi. Chỉ là khả năng bộ nạp công khai, chưa xác định loader của anh; không tự ghi đè slot zh_CN hay cài mod."
     }
   ],
   "coverage": {
     "source_keys": 30022,
-    "primary_nonblank_rows": 24785,
-    "primary_unique_nonblank": 24776,
+    "primary_nonblank_rows": 24786,
+    "primary_unique_nonblank": 24777,
     "catalog_physical_entries": 12042,
     "exact_overlap": 10079,
     "catalog_only_populated": 1963,
-    "primary_only_populated": 14697,
-    "union": 26739,
+    "primary_only_populated": 14698,
+    "union": 26740,
     "blank_primary_keys_with_catalog_value": 0,
     "blank_primary_keys_shadowed_by_other_primary_values": 0,
     "contextual_and_plural_candidates_separate": true,
@@ -3928,7 +3933,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 328,
+  "runtime_checklist_count": 449,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3960,13 +3965,14 @@
     "actual_game_runtime_tested": 0
   },
   "runtime_checklist_reconciled": {
-    "exact_candidates": 201,
+    "exact_candidates": 202,
     "context_specific_unfilled": 1,
     "screenshot_or_font_targets": 19,
     "game_pass": 0,
     "catalog_only_priority": 32,
     "external_render_priority": 67,
-    "older_render_priority": 8
+    "older_render_priority": 8,
+    "current_new_render_priority": 120
   },
   "plural_engine_qa": {
     "report": "context/V0275_PLURAL_ENGINE_QA.json",
@@ -3977,8 +3983,8 @@
     "raw_suffix_visible": 14,
     "not_real_loader": true
   },
-  "pending_dependency": "Đã đề nghị người dùng cung cấp repo hoặc file bộ nạp đang dùng (không cần game) để xác minh lookup trước/sau format; QA nguồn vẫn tiếp tục.",
-  "latest_checked": "2026-12-27T05:01:12.876Z",
+  "pending_dependency": "Cần file/repo bộ nạp thực tế để xác minh flat lookup, context, render suffix và font, chưa có game PC kết nối. Đã tìm source public của DefiladeSE và tham chiếu .277, tiếp tục QA dữ liệu riêng.",
+  "latest_checked": "2026-12-27T05:31:37.705Z",
   "catalog_only_exact_index": {
     "report": "context/V0275_CATALOG_ONLY_INDEX_211.json",
     "total": 1963,
@@ -4059,5 +4065,14 @@
     "reference": "context/V0256_RU_RENDER_REFERENCE.json",
     "manifest": "context/render_supplement/V0256_SOURCE_ANCHORED_MANIFEST.json",
     "not_current_runtime": true
+  },
+  "current_render_candidates": {
+    "manifest": "context/V0277_CURRENT_RENDER_MANIFEST.json",
+    "total": 1700,
+    "additional": 1505,
+    "primary_pot_union": 26740,
+    "combined_optional_data_union": 28440,
+    "older_overlap": 45,
+    "not_runtime_coverage": true
   }
 }
