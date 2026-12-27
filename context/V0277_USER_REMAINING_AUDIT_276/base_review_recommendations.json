@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 512,
+  "proposed_count": 515,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -10190,6 +10190,84 @@
       ],
       "official_zh": "集结部队",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO ROAD HOME",
+      "base_vi": "Không có đường về",
+      "proposed_vi": "Không có đường về hậu phương",
+      "reason": "Campaign logistics label, official 无路通往后方; home is connection to rear, not dwelling.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "107",
+          "type": "String",
+          "line": 285903
+        },
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "147",
+          "type": "String",
+          "line": 287738
+        }
+      ],
+      "official_zh": "无路通往后方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "UNDO",
+      "base_vi": "Hủy bước",
+      "proposed_vi": "Hoàn tác",
+      "reason": "Generic undo action in keyboard configuration, mission editor and trench drawing interface; standard Vietnamese UI term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 241439
+        },
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 309983
+        },
+        {
+          "script": "res://scripts/ui/trench_bar.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 341325
+        }
+      ],
+      "official_zh": "撤销",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRY",
+      "base_vi": "Hết đạn",
+      "proposed_vi": "Cạn",
+      "reason": "Shared status in ammo_readout and campaign_map_roads next to fuel; neutral Cạn fits resource exhaustion without incorrectly treating fuel as ammunition.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 24309
+        },
+        {
+          "script": "res://scripts/ui/ammo_readout.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 278053
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_roads.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 284247
+        }
+      ],
+      "official_zh": "耗尽",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -11363,8 +11441,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 410,
-    "new": 6,
+    "seq": 412,
+    "new": 3,
     "V02_frozen": true
   }
 }
