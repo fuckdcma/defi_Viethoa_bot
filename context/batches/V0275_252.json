@@ -1,0 +1,44 @@
+{
+  "batch": 252,
+  "base": "119d28ab887f33cca657a4e35da420be6190c6c6",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 3,
+  "notes": "Exact source contexts and current .277 compositions clarify map in use and dynamic army cap. No technical weapon changes.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3671,
+      "key": "ON: ",
+      "before": "BẬT: ",
+      "after": "ĐANG DÙNG: ",
+      "reason": "Exact POT perf_map_page.gd:285/287 and current .277 ON: map names; denotes loaded map, not toggle."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3672,
+      "key": "ON: %s · BUILT IN %.0f S",
+      "before": "BẬT: %s · XÂY XONG SAU %.0f GIÂY",
+      "after": "ĐANG DÙNG: %s · TẠO TRONG %.0f GIÂY",
+      "reason": "Exact POT perf_map_page.gd:280 and current game performance map status; BUILT IN is elapsed creation duration, not future completion."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4819,
+      "key": "HELD FROM %d: %s",
+      "before": "GIỮ TỪ %d: %s",
+      "after": "ĐÃ HẠ GIỚI HẠN TỪ %d: %s",
+      "reason": "Exact POT host_room.gd:144 paired with YOUR PC/HOST'S PC and source PatchNotes about performance-held army cap; current .277 composed labels identify reason and previous cap."
+    }
+  ]
+}
