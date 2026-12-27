@@ -374,3 +374,5 @@ Lô 182: sửa 19 mục quân hàm, quân y/tải thương và tên cài đặt 
 Lô 185: rút gọn ĐÃ THĂNG HÀM và QUẦNG SÁNG theo phép đo chữ Inter 18 px; chưa xác minh kích thước nút trong game. Chi tiết context/batches/V0275_185.json.
 
 Lô 186: sửa 7 khóa ROAD CUT/LINE CUT và đoạn Cẩm nang exact; xác minh context LOST, bổ sung RECORD và ứng viên MEN. Chi tiết context/batches/V0275_186.json.
+
+Lô 187: đồng nhất 9 giá trị ngắn còn lệch cách gọi TIỂU ĐỘI BỘ BINH/PHÂN ĐỘI BỘ BINH; giữ nguyên tài liệu cấu trúc dài 04_Extra:3864 chờ kiểm riêng. Chi tiết context/batches/V0275_187.json.

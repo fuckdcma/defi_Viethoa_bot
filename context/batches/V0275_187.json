@@ -1,0 +1,88 @@
+{
+  "batch": 187,
+  "base": "b462f47e527faf12700a917dda4731a1ff5ff631",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 9,
+  "notes": "Đồng bộ tên RIFLE SQUAD/RIFLE SECTION với đúng nhãn gốc trong Game và giữa Mission/Extra/Review; giữ khác biệt tiểu đội/phân đội. 04_Extra:3864 là tài liệu cấu trúc dữ liệu dài có cú pháp JSON trong nội dung, giữ nguyên khi audit đơn giản không phân biệt trường JSON với placeholder; không làm đổi định dạng.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/03_Missions.json",
+      "ordinal": 104,
+      "key": "First light. A rifle section, the special forces, a drone team, an ATGM team and two carriers against their forward trench, then the town, then their railhead. About two to three hours.",
+      "before": "Bình minh. Một phân đội súng trường, lực lượng đặc nhiệm, một tổ UAV, một tổ tên lửa chống tăng có điều khiển và hai xe chở quân đối đầu tuyến chiến hào tiền phương của địch, sau đó là thị trấn và ga tiếp vận. Khoảng hai đến ba giờ.",
+      "after": "Bình minh. Một phân đội bộ binh, lực lượng đặc nhiệm, một tổ UAV, một tổ tên lửa chống tăng có điều khiển và hai xe chở quân đối đầu tuyến chiến hào tiền phương của địch, sau đó là thị trấn và ga tiếp vận. Khoảng hai đến ba giờ.",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4411,
+      "key": "Four full rifle squads a side, with their rockets, medics and marksmen.",
+      "before": "Mỗi phe có bốn tiểu đội súng trường đủ quân, cùng rốc-két, quân y và xạ thủ thiện xạ.",
+      "after": "Mỗi phe có bốn tiểu đội bộ binh đủ quân, cùng rốc-két, quân y và xạ thủ thiện xạ.",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7476,
+      "key": "READY-MADE SQUADS: the joiner's RIFLE SQUAD put down through the host, a made squad of %d (%s), its figure on the joiner's screen (%d)",
+      "before": "TIỂU ĐỘI CÓ SẴN: TIỂU ĐỘI SÚNG TRƯỜNG của người tham gia được đặt qua chủ phòng, tiểu đội gồm %d (%s), con số trên màn hình người tham gia (%d)",
+      "after": "TIỂU ĐỘI CÓ SẴN: TIỂU ĐỘI BỘ BINH của người tham gia được đặt qua chủ phòng, tiểu đội gồm %d (%s), con số trên màn hình người tham gia (%d)",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 10457,
+      "key": "whether he saves for the rifle squad he wants, or takes the cheapest team the bank covers",
+      "before": "AI dành điểm để mua tiểu đội súng trường mong muốn hay mua tổ rẻ nhất mà ngân sách đáp ứng",
+      "after": "AI dành điểm để mua tiểu đội bộ binh mong muốn hay mua tổ rẻ nhất mà ngân sách đáp ứng",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "v0.1.275/04_Extra.json",
+      "ordinal": 352,
+      "key": "a rifle squad",
+      "before": "một tiểu đội súng trường",
+      "after": "một tiểu đội bộ binh",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1573,
+      "key": "[nettest] %s  THE FORCES IN THE RTS: the RIFLE SQUAD trained for the joiner's force came out as force %d's of team %d (squads out by force: %s)",
+      "before": "[nettest] %s  LỰC LƯỢNG TRONG RTS: TIỂU ĐỘI SÚNG TRƯỜNG huấn luyện cho lực lượng máy khách xuất hiện thuộc lực lượng %d của phe %d (tiểu đội ra theo lực lượng: %s)",
+      "after": "[nettest] %s  LỰC LƯỢNG TRONG RTS: TIỂU ĐỘI BỘ BINH huấn luyện cho lực lượng máy khách xuất hiện thuộc lực lượng %d của phe %d (tiểu đội ra theo lực lượng: %s)",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 1756,
+      "key": "[nettest] child: a rifle squad bought at the tunnel barracks at %s",
+      "before": "[nettest] child: mua tiểu đội súng trường ở doanh trại trong hầm tại %s",
+      "after": "[nettest] child: mua tiểu đội bộ binh ở doanh trại trong hầm tại %s",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2024,
+      "key": "[nettest] host: %d tunnel barracks staged for team %d (first at %s), a rifle squad on the first's book",
+      "before": "[nettest] máy chủ: %d doanh trại trong hầm được tạo mẫu cho phe %d (đầu tiên tại %s), có một tiểu đội súng trường trong danh sách của doanh trại đầu tiên",
+      "after": "[nettest] máy chủ: %d doanh trại trong hầm được tạo mẫu cho phe %d (đầu tiên tại %s), có một tiểu đội bộ binh trong danh sách của doanh trại đầu tiên",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 2299,
+      "key": "[nettest] host: THE QUIET UNITS: %d rifle squads put down at each railhead",
+      "before": "[nettest] máy chủ: CÁC ĐƠN VỊ YÊN LẶNG: %d tiểu đội súng trường được đặt tại mỗi ga tiếp vận",
+      "after": "[nettest] máy chủ: CÁC ĐƠN VỊ YÊN LẶNG: %d tiểu đội bộ binh được đặt tại mỗi ga tiếp vận",
+      "reason": "RIFLE SQUAD = TIỂU ĐỘI BỘ BINH theo 01_Game:4257 và :679 (đơn vị gồm các vai trò khác nhau); RIFLE SECTION = PHÂN ĐỘI BỘ BINH :4256, không suy cùng cấp. Đồng bộ tên đơn vị; không thay cơ chế/số liệu."
+    }
+  ]
+}
