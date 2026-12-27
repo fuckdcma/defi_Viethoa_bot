@@ -1,0 +1,104 @@
+{
+  "build": "27690032",
+  "scope": "Post-match narrative and keyboard labels, exact source and official language reference, not game mechanics.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 91,
+      "english": "%d MIN %02d",
+      "old_vi": "%d PHÚT %02d",
+      "new_vi": "%d PHÚT %02d GIÂY",
+      "reason": "Report duration, official Chinese explicitly labels seconds; preserve zero-padded second value.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 277469
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 509,
+      "english": "Brought %d %s back",
+      "old_vi": "Đã đưa %d %s trở về",
+      "new_vi": "Đã cứu %d %s",
+      "reason": "Capitalized AAR medic stat alias, align lowercase QA405 and official Chinese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "467",
+          "type": "String",
+          "line": 277079
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 832,
+      "english": "for bringing %s back",
+      "old_vi": "vì đã đưa %s trở về",
+      "new_vi": "vì đã cứu %s",
+      "reason": "Same medical revival event as adjacent bringing a man back; official 救起.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "441",
+          "type": "String",
+          "line": 276971
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 833,
+      "english": "for his %s man down",
+      "old_vi": "vì đã hạ gục binh sĩ địch %s",
+      "new_vi": "vì hạ gục lính địch thứ %s",
+      "reason": "Award reason ordinal, official 第%s名敌人. Preserve placeholder exactly; actual ordinal suffix rendering still untested.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "438",
+          "type": "String",
+          "line": 276955
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1550,
+      "english": "Put down %d",
+      "old_vi": "Đặt %d đơn vị",
+      "new_vi": "Hạ gục %d người",
+      "reason": "Capitalized AAR stat alias, same meaning as QA405 lowercase and official Chinese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "463",
+          "type": "String",
+          "line": 277063
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1110,
+      "english": "for a share in %s destroyed",
+      "old_vi": "vì có phần trong việc phá hủy %s",
+      "new_vi": "vì góp phần phá hủy %s",
+      "reason": "Award reason fragment, preserve collaborative rather than sole attribution.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "180",
+          "type": "String",
+          "line": 275987
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
