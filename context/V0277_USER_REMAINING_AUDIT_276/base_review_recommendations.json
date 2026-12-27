@@ -15033,6 +15033,142 @@
         }
       ],
       "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "SET",
+      "current_vi": "THIẾT LẬP",
+      "reason": "battle_shouts #437 is a status caption after COVERING YOU and before BOUNDING, while multiple setup/arrangement UI/script contexts share exact uppercase key. Current THIẾT LẬP does not convey combat readiness; exact SET! is already ĐÃ VÀO VỊ TRÍ!; keep global key pending sink-specific resolution.",
+      "references": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "437",
+          "type": "String",
+          "line": 140909
+        },
+        {
+          "script": "res://scripts/logistics/gambit_anvil.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 183941
+        },
+        {
+          "script": "res://scripts/logistics/gambit_base_gun.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 185379
+        },
+        {
+          "script": "res://scripts/logistics/gambit_battle.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 186625
+        },
+        {
+          "script": "res://scripts/logistics/gambit_led_off.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 195955
+        },
+        {
+          "script": "res://scripts/logistics/gambit_pincer.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 200719
+        },
+        {
+          "script": "res://scripts/logistics/gambit_stay.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 206635
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 217374
+        },
+        {
+          "script": "res://scripts/ui/cqb_lab_panel.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 296052
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 310539
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 325279
+        },
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 339547
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "UP",
+      "current_vi": "Lên",
+      "reason": "hotkey_board #19 and core/hotkeys #24 key-name/direction, level_tab #90 paired DOWN, play_log #153 state context and other game contexts. Current Lên not a universal state label. Existing DOWN collision supports caution; preserve until display sink is known.",
+      "references": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1158",
+          "type": "String",
+          "line": 39157
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 50665
+        },
+        {
+          "script": "res://scripts/core/net_ride_click_test.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 85580
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 100734
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 239197
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 309045
+        },
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 314695
+        },
+        {
+          "script": "res://scripts/vehicles/hatch_gunner.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 384405
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
     }
   ],
   "superseded_proposals": [

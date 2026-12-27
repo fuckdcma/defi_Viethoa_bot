@@ -1,0 +1,166 @@
+{
+  "scope": "Reassess all 119 prior P1 context-pending keys using exact source refs, current scratch lookup, source official/Chinese and recorded POT presence, case aliases and source script context. No blanket source exclusion or automatic global substitution; preserve existing per-key pending statuses.",
+  "P1_keys_reviewed": 119,
+  "scratch_exact_present": 0,
+  "case_alias_present": 23,
+  "same_script_case_alias": 10,
+  "official_exact": 0,
+  "Chinese_exact": 0,
+  "POT_exact_recorded": 1,
+  "status_counts": {
+    "SINGLE_CONTEXT_NO_VISIBLE_SINK": 1,
+    "TAGGED_LOG_NO_DISPLAY_SINK": 2,
+    "SHARED_FRAGMENT_NEEDS_DISPLAY_CONTEXT": 82,
+    "OTHER_SOURCE_CONTEXT_NO_DISPLAY_PROOF": 8,
+    "SAME_SCRIPT_CASE_ALIAS_UNVERIFIED": 5,
+    "CASE_DISTINCT_ACTION_ID_AND_DISPLAY_LABEL": 1,
+    "CASE_DISTINCT_EVENT_ID_AND_DISPLAY_LABEL": 2,
+    "ASSET_AND_SCRIPT_SHARED_FRAGMENT": 3,
+    "ACTION_IDENTIFIER_CANDIDATE": 1,
+    "CASE_DISTINCT_DATA_AND_DISPLAY_LABEL": 2,
+    "DIAGNOSTIC_OR_COMPOSED_CONTEXT_PENDING": 11,
+    "SHARED_ARTICLE_UNRESOLVED": 1
+  },
+  "new_shared_key_collisions": [
+    {
+      "key": "SET",
+      "current_vi": "THIẾT LẬP",
+      "reason": "battle_shouts #437 is a status caption after COVERING YOU and before BOUNDING, while multiple setup/arrangement UI/script contexts share exact uppercase key. Current THIẾT LẬP does not convey combat readiness; exact SET! is already ĐÃ VÀO VỊ TRÍ!; keep global key pending sink-specific resolution.",
+      "references": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "437",
+          "type": "String",
+          "line": 140909
+        },
+        {
+          "script": "res://scripts/logistics/gambit_anvil.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 183941
+        },
+        {
+          "script": "res://scripts/logistics/gambit_base_gun.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 185379
+        },
+        {
+          "script": "res://scripts/logistics/gambit_battle.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 186625
+        },
+        {
+          "script": "res://scripts/logistics/gambit_led_off.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 195955
+        },
+        {
+          "script": "res://scripts/logistics/gambit_pincer.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 200719
+        },
+        {
+          "script": "res://scripts/logistics/gambit_stay.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 206635
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 217374
+        },
+        {
+          "script": "res://scripts/ui/cqb_lab_panel.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 296052
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 310539
+        },
+        {
+          "script": "res://scripts/ui/perf_loads_page.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 325279
+        },
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 339547
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "UP",
+      "current_vi": "Lên",
+      "reason": "hotkey_board #19 and core/hotkeys #24 key-name/direction, level_tab #90 paired DOWN, play_log #153 state context and other game contexts. Current Lên not a universal state label. Existing DOWN collision supports caution; preserve until display sink is known.",
+      "references": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1158",
+          "type": "String",
+          "line": 39157
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 50665
+        },
+        {
+          "script": "res://scripts/core/net_ride_click_test.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 85580
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 100734
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 239197
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 309045
+        },
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 314695
+        },
+        {
+          "script": "res://scripts/vehicles/hatch_gunner.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 384405
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    }
+  ],
+  "total_shared_key_collisions": 41,
+  "new_canonical_fills": 0,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
