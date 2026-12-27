@@ -437,3 +437,8 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 210 — sửa hồi quy hai dòng ghép PatchNotes
 - 2 khóa đã có được đồng bộ với bản dòng riêng sau lô 208; không phát sinh nội dung mới.
+
+### Lô 211 — QA độc lập, kiểm POT và catalog-only
+- 24.734/30.022 khóa điền (82.39%); 24.716 khác nguồn, 18 nguyên văn. +47 mới, 59 chỉnh sửa cũ; 12 quyết định dạng nguồn bổ sung, 1 rút. Cũ 22.647/27.634, delta 2.087/2.388. 5.288 trống: 3.047 quyết định dạng nguồn, 2.241 chưa quyết định.
+- Exact POT .275: 12.772 bản ghi, 12.436 khóa; 0 thiếu/thừa, 0 chồng nhóm. 1.963 khóa chỉ có giá trị riêng ở catalog; 1.352 exact ui context, 1.084 dòng đã có trong văn bản dài +110 joined +96 context conflicts đã rà +5 fragment +57 UI supplement. Tổng catalog 12.042, union 26.688 key ứng viên, không phải runtime. Issue .277 báo 35 chuỗi ngoài 119 patch note và 45 ứng viên ở 7 tệp mới, chưa có nguyên văn để đối chiếu đầy đủ; không khẳng định tất cả thiếu trong repo.
+- Independent Python: 26/26 blob trước hai repair metadata/catalog, 14 pin nguồn; 22/22 tests, 0 errors, 116+95 cờ rà số. Sửa 2 dòng patch note ghép và 1 variant; 0 long-line conflicts, 34 short context variants. 67 khóa/111 context overrides, 65 exact POT context, 46 ứng viên riêng; 0 ref mismatch. 2.688 nhãn font tham chiếu: 278→271 cờ, 193 mục game chưa thử, 0 runtime pass.

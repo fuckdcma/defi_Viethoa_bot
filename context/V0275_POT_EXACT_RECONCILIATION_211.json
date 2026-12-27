@@ -1,0 +1,78 @@
+{
+  "pot_blob_sha1": "1ec942b11cc5ca266bf0b7581ef67dd8ebf8a2e2",
+  "pot_commit": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+  "pot_records": 12772,
+  "pot_exact_unique": 12436,
+  "manifest_unique": 12436,
+  "missing_exact": 0,
+  "extra_exact": 0,
+  "partition_overlap": 0,
+  "context_status_counts": {
+    "catalog": 12351,
+    "preserve": 393,
+    "pending": 28
+  },
+  "source_exact_pot_rows": 10454,
+  "source_exact_pot_populated_rows": 10095,
+  "source_exact_pot_blank_rows": 359,
+  "multi_context_keys": 316,
+  "context_overrides_matched_exact": 65,
+  "context_candidates_only": 46,
+  "source_only_reference_groups": 2,
+  "override_context_errors": [],
+  "reference_not_exact": [],
+  "catalog_only_total": 1963,
+  "catalog_only_group_counts": {
+    "POT_UI_CONTEXT": 1352,
+    "POT_RADIO_ONLY": 487,
+    "POT_OTHER_SCRIPT": 110,
+    "POT_UI_SCRIPT": 13,
+    "POT_LEGACY_LANG": 1
+  },
+  "runtime_test": "NOT_TESTED",
+  "checked_head": "761ffd9d717ed0e2b8180fc1206aba9a9e737956",
+  "checked": "2026-12-27T03:34:48.898Z",
+  "method": "Python độc lập đọc blob POT pin exact SHA, so key+context, refs, manifest union. Recheck context IN/WHOLE/HELD sau lô 207. Các chỉnh sửa 209–211 không đổi tập khóa POT hoặc reference; catalog-only index kiểm lại exact 1963/1963 sau lô 210.",
+  "catalog_only_provenance": {
+    "joined_primary": 113,
+    "ui_supplement": 146,
+    "render_variant:aligned_existing_line": 1086,
+    "radio_supplement": 478,
+    "render_variant:aligned_existing_line; numeric_locale_or_zero_verified": 16,
+    "render_variant:reviewed_conflict": 102,
+    "render_variant:reviewed_conflict; numeric_locale_or_zero_verified": 3,
+    "render_variant:reviewed_fragment": 19
+  },
+  "catalog_only_context_by_provenance": {
+    "POT_UI_CONTEXT": {
+      "joined_primary": 110,
+      "ui_supplement": 57,
+      "render_variant:aligned_existing_line": 1068,
+      "render_variant:aligned_existing_line; numeric_locale_or_zero_verified": 16,
+      "render_variant:reviewed_conflict": 93,
+      "render_variant:reviewed_conflict; numeric_locale_or_zero_verified": 3,
+      "render_variant:reviewed_fragment": 5
+    },
+    "POT_OTHER_SCRIPT": {
+      "ui_supplement": 83,
+      "render_variant:aligned_existing_line": 8,
+      "render_variant:reviewed_conflict": 9,
+      "render_variant:reviewed_fragment": 10
+    },
+    "POT_LEGACY_LANG": {
+      "render_variant:aligned_existing_line": 1
+    },
+    "POT_RADIO_ONLY": {
+      "radio_supplement": 478,
+      "render_variant:aligned_existing_line": 6,
+      "render_variant:reviewed_fragment": 3
+    },
+    "POT_UI_SCRIPT": {
+      "ui_supplement": 6,
+      "render_variant:aligned_existing_line": 3,
+      "joined_primary": 3,
+      "render_variant:reviewed_fragment": 1
+    }
+  },
+  "limitations": "POT là bản trích thứ ba .275, không xác nhận runtime .277 hoặc loader của người dùng."
+}
