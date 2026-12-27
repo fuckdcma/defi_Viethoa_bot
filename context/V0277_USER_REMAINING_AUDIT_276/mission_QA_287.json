@@ -1,0 +1,269 @@
+{
+  "build": "27690032",
+  "changes": [
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 42,
+      "english": "A battery of guns is setting up behind you on the road south. Call fire where you need it.",
+      "old_vi": "Một khẩu đội pháo đang triển khai phía sau, trên con đường phía nam. Gọi chi viện hỏa lực khi cần.",
+      "new_vi": "Một đại đội pháo đang triển khai phía sau, trên con đường phía nam. Gọi chi viện hỏa lực khi cần.",
+      "reason": "Battery is not an individual gun crew. Align exact THE BATTERY=ĐẠI ĐỘI PHÁO within same mission.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/18/then/1/radio",
+          36923
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 69,
+      "english": "Breach the wire in front of $PLACE, then clear it.",
+      "old_vi": "Vượt hàng rào thép gai trước $PLACE rồi quét địch bên trong.",
+      "new_vi": "Phá hàng rào thép gai trước $PLACE rồi quét địch bên trong.",
+      "reason": "Breach here explicitly means open/break through the obstacle, not merely cross.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/_presets/breach_and_clear.json",
+          "/say",
+          35128
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 104,
+      "english": "First light. A rifle section, the special forces, a drone team, an ATGM team and two carriers against their forward trench, then the town, then their railhead. About two to three hours.",
+      "old_vi": "Bình minh. Một phân đội bộ binh, lực lượng đặc nhiệm, một tổ UAV, một tổ tên lửa chống tăng có điều khiển và hai xe chở quân đối đầu tuyến chiến hào tiền phương của địch, sau đó là thị trấn và ga tiếp vận. Khoảng hai đến ba giờ.",
+      "new_vi": "Rạng đông. Một phân đội bộ binh, lực lượng đặc nhiệm, một tổ UAV, một tổ tên lửa chống tăng có điều khiển và hai xe chở quân đối đầu tuyến chiến hào tiền phương của địch, sau đó là thị trấn và ga tiếp vận. Khoảng hai đến ba giờ.",
+      "reason": "Align FIRST LIGHT heading with synopsis.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/blurb",
+          36507
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 118,
+      "english": "HEADS DOWN",
+      "old_vi": "CÚI ĐẦU XUỐNG!",
+      "new_vi": "NẤP XUỐNG!",
+      "reason": "Incoming-fire warning; natural spoken Vietnamese instead of literal posture.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/9/name",
+          37021
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 132,
+      "english": "Incoming! Their mortars have the trench. Keep your heads down.",
+      "old_vi": "Đạn tới! Địch đang nã cối vào chiến hào. Cúi đầu xuống!",
+      "new_vi": "Đạn tới! Địch đang nã cối vào chiến hào. Mau nấp xuống!",
+      "reason": "Incoming-fire radio; align HEADS DOWN warning in same mission.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/1/then/1/radio",
+          36853
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 161,
+      "english": "Our drone has found their rockets, north-west of Bilanka. They're yours.",
+      "old_vi": "UAV của ta đã phát hiện pháo phản lực địch ở phía tây bắc Bilanka. Giao mục tiêu cho các cậu.",
+      "new_vi": "UAV của ta đã phát hiện pháo phản lực địch ở phía tây bắc Bilanka. Giao mục tiêu này cho các cậu.",
+      "reason": "Keep source assignment idiom and existing register.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/16/then/4/radio",
+          36910
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 170,
+      "english": "Overwatch on $PLACE. Nobody gets through for six minutes.",
+      "old_vi": "Cảnh giới chi viện tại $PLACE. Không để ai vượt qua trong sáu phút.",
+      "new_vi": "Cảnh giới và yểm trợ tại $PLACE. Không để ai vượt qua trong sáu phút.",
+      "reason": "Idiomatic role description, preserve original fictional mission objective.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/_presets/sniper_overwatch.json",
+          "/briefing/0/note",
+          35583
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 173,
+      "english": "Raid $PLACE: destroy what is there, then get back to $OUR_SIDE.",
+      "old_vi": "Đột kích $PLACE: tiêu diệt lực lượng tại đó rồi trở về $OUR_SIDE.",
+      "new_vi": "Đột kích $PLACE: phá hủy các mục tiêu tại đó rồi trở về $OUR_SIDE.",
+      "reason": "Source says what is there, not specifically personnel; preserve scope.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/_presets/raid.json",
+          "/say",
+          35479
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 189,
+      "english": "School's ours. Now get your heads down. They'll put their rockets on it any minute.",
+      "old_vi": "Trường học thuộc về ta. Bây giờ cúi đầu xuống. Địch sẽ bắn rốc-két vào đây bất cứ lúc nào.",
+      "new_vi": "Ta đã chiếm được trường học. Mau nấp xuống. Địch sẽ bắn rốc-két vào đây bất cứ lúc nào.",
+      "reason": "Radio phrasing naturally conveys possession and warning.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/9/then/0/radio",
+          37022
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 207,
+      "english": "Take the crossing at $PLACE and hold it until the armour is over.",
+      "old_vi": "Chiếm điểm vượt qua tại $PLACE và giữ cho đến khi thiết giáp qua hết.",
+      "new_vi": "Chiếm điểm vượt tại $PLACE và giữ vững cho đến khi thiết giáp qua hết.",
+      "reason": "Remove redundancy điểm vượt qua; align TAKE THE CROSSING.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/_presets/the_bridge.json",
+          "/say",
+          35709
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 228,
+      "english": "THE DRONE FINDS THEM",
+      "old_vi": "UAV ĐÃ TÌM THẤY HỌ",
+      "new_vi": "UAV ĐÃ PHÁT HIỆN MỤC TIÊU",
+      "reason": "Mission trigger refers to detected target, not conversational pronoun.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/16/name",
+          36902
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 257,
+      "english": "THE PATROL COMES OUT",
+      "old_vi": "ĐỘI TUẦN TRA ĐÃ RA NGOÀI",
+      "new_vi": "ĐỘI TUẦN TRA ĐÃ RÚT RA",
+      "reason": "Mission trigger evacuation context; not generic stepping outdoors.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/8/name",
+          37014
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 270,
+      "english": "THE SCHOOL. Half a section inside, a gun in the corner house watching the field.",
+      "old_vi": "TRƯỜNG HỌC. Nửa phân đội bên trong, một khẩu súng trong ngôi nhà góc phố đang quan sát cánh đồng.",
+      "new_vi": "TRƯỜNG HỌC. Nửa phân đội bên trong, một khẩu súng trong ngôi nhà góc phố đang khống chế cánh đồng.",
+      "reason": "Exact mission note: gun watching the field; military idiom, not personified observation.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/6/then/3/note",
+          36999
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 291,
+      "english": "THEIR GRADS. The prisoner drew it for us: north-west of Bilanka, by their airstrip.",
+      "old_vi": "PHÁO PHẢN LỰC GRAD ĐỊCH. Tù binh đã vẽ vị trí cho ta: phía tây bắc Bilanka, cạnh sân bay.",
+      "new_vi": "PHÁO PHẢN LỰC GRAD ĐỊCH. Tù binh đã vẽ vị trí cho ta: phía tây bắc Bilanka, cạnh đường băng.",
+      "reason": "Airstrip is runway/landing strip, not necessarily an airport.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/14/then/3/note",
+          36892
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 317,
+      "english": "This is the recon team. We see you. Coming out now, heading for the trench.",
+      "old_vi": "Tổ trinh sát đây. Chúng tôi thấy các anh rồi. Đang ra ngoài, hướng về chiến hào.",
+      "new_vi": "Tổ trinh sát đây. Chúng tôi thấy các anh rồi. Đang rời khỏi vị trí, tiến về chiến hào.",
+      "reason": "Radio voice, coming out from hiding position; preserve first-person speakers.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/8/then/1/radio",
+          37018
+        ]
+      ],
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 321,
+      "english": "Two tanks and an M2A3 are on their way to you. Hold the school until they get there.",
+      "old_vi": "Hai xe tăng và một M2A3 đang đến chỗ các cậu. Giữ trường học cho tới khi chúng đến.",
+      "new_vi": "Hai xe tăng và một M2A3 đang đến chỗ các cậu. Giữ vững trường học đến khi lực lượng này tới.",
+      "reason": "Avoid unnatural pronoun chúng for friendly vehicle crews; no added instructions.",
+      "asset_refs": [
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/triggers/12/then/2/radio",
+          36873
+        ]
+      ],
+      "script_refs": []
+    }
+  ],
+  "counts": {
+    "file": "mission_QA_287.json",
+    "entries_reviewed": 331,
+    "populated_reviewed": 306,
+    "remaining_blank_reviewed": 25,
+    "revisions": 16
+  },
+  "note": "Reviewed all mission source pairs and each blank status. Exact asset references on each change. No changes to mission assets, gameplay mechanics, source keys or Release."
+}
