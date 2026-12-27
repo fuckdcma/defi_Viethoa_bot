@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 491,
+  "proposed_count": 492,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -9764,6 +9764,22 @@
       ],
       "official_zh": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ATGM NO.2",
+      "base_vi": "Phụ xạ thủ tên lửa chống tăng",
+      "proposed_vi": "Xạ thủ ATGM số 2",
+      "reason": "soldier_class #15 exact fictional unit role title, mirror MORTAR NO. 2 ordinal convention. Preserve ATGM designation and literal 2, without adding technical weapon information.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 376569
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -10281,8 +10297,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 391,
-    "new": 3,
+    "seq": 393,
+    "new": 1,
     "V02_frozen": true
   }
 }
