@@ -1,0 +1,4726 @@
+{
+  "schema": 1,
+  "checked_main": "4944fbdf2d9f880016cca3e741701025995593c9",
+  "scope": "Exact .277 rendered UI, result panel, map positions, game status and numbered unit labels; derived from user source or translated independently from exact English .277 key, not from foreign values. Primary data stays separate. No game or loader changes.",
+  "reference": {
+    "repo": "maco27/defilade-translation-performance",
+    "commit": "225c45d9e0eb5f9c6545f03af8c422762b06ce5d",
+    "path": "mods/plus/lang/ja.json",
+    "blob": "f1b0800dce9ffd5901c100ab4286aea170957f57",
+    "schema": "messages",
+    "reported_build": "v0.1.277; v0.4.11",
+    "readme": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/README.md#L77",
+    "changelog": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/CHANGELOG.md#L4",
+    "license": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/LICENSE.txt; author notes game English belongs to RBGames and translations noncommercial; only source key membership and source-derived Vietnamese used."
+  },
+  "prior_checks": [
+    "context/V0277_MACO_SOURCE_ANCHORED_REFERENCE.json",
+    "context/V0277_MACO_DYNAMIC_REFERENCE.json"
+  ],
+  "counts": {
+    "new": 316,
+    "source_form_preserve": 3,
+    "maco_current_total": 1493,
+    "maco_preserve_total": 8,
+    "aligned_pending": 7,
+    "remaining_unmatched": 1466,
+    "primary_overlap": 0,
+    "pot_overlap": 0,
+    "other_render_overlap": 0,
+    "methods": {
+      "exact_current_ui_translation": 94,
+      "result_panel_composition": 32,
+      "result_status": 8,
+      "map_description_template": 27,
+      "map_location_label": 40,
+      "squad_status_template": 31,
+      "game_status_template": 10,
+      "graphics_or_map_label": 2,
+      "lobby_seat_template": 27,
+      "performance_map_objects": 11,
+      "numbered_unit_label": 33,
+      "exact_plural_render_template": 1
+    }
+  },
+  "qa": {
+    "format_errors": 0,
+    "numeric_flags": 0,
+    "source_anchors_verified": true,
+    "runtime": "NOT_TESTED"
+  },
+  "candidates": [
+    {
+      "english": "ON TOP %d  %d / %d PLACES",
+      "vi": "TRÊN NÓC %d  %d / %d CHỖ",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10843,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Wipe your own lines off the map (%s: your last one)",
+      "vi": "Xóa các tuyến do bạn vẽ khỏi bản đồ (%s: tuyến cuối cùng của bạn)",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10852,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO DRIVER -- MAN COMING",
+      "vi": "THIẾU NGƯỜI LÁI -- CÓ BINH SĨ ĐANG ĐẾN",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10985,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO GUNNER -- MAN COMING",
+      "vi": "KHÔNG CÓ XẠ THỦ -- CÓ BINH SĨ ĐANG ĐẾN",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10986,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO DRIVER / NO GUNNER",
+      "vi": "THIẾU NGƯỜI LÁI / KHÔNG CÓ XẠ THỦ",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10987,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO DRIVER -- MAN COMING / NO GUNNER",
+      "vi": "THIẾU NGƯỜI LÁI -- CÓ BINH SĨ ĐANG ĐẾN / KHÔNG CÓ XẠ THỦ",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10988,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO DRIVER / NO GUNNER -- MAN COMING",
+      "vi": "THIẾU NGƯỜI LÁI / KHÔNG CÓ XẠ THỦ -- CÓ BINH SĨ ĐANG ĐẾN",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10989,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO DRIVER -- MAN COMING / NO GUNNER -- MAN COMING",
+      "vi": "THIẾU NGƯỜI LÁI -- CÓ BINH SĨ ĐANG ĐẾN / KHÔNG CÓ XẠ THỦ -- CÓ BINH SĨ ĐANG ĐẾN",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10990,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%d MEN  (FULL)",
+      "vi": "%d BINH SĨ  (ĐẦY)",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10998,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "SLOWED",
+      "vi": "BỊ CHẬM LẠI",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 10999,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s, %d DOWN, %d REVIVED",
+      "vi": "%s, %d đã gục, %d được cứu",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11000,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "\"%s\", %s, %d DOWN",
+      "vi": "\"%s\", %s, %d đã gục",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11001,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "\"%s\", %s, %d DOWN, %d REVIVED",
+      "vi": "\"%s\", %s, %d đã gục, %d được cứu",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11002,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "1 MAN GOES TO THE MEDIC TENT",
+      "vi": "1 BINH SĨ ĐẾN LỀU QUÂN Y",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11003,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%d MEN GO TO THE MEDIC TENT",
+      "vi": "%d BINH SĨ ĐẾN LỀU QUÂN Y",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11004,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "day %d  ·  %02d:%02d      towns %d / %d\nkilled %d / %d      hulls lost %d / %d      prisoners taken %d / %d",
+      "vi": "ngày %d  ·  %02d:%02d      thị trấn %d / %d\nquân địch bị tiêu diệt %d / %d      xe tổn thất %d / %d      tù binh bắt được %d / %d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1520,
+          "line": 0,
+          "english": "DAY %d",
+          "vi": "NGÀY %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 41,
+          "line": 0,
+          "english": "\nkilled %d / %d      hulls lost %d / %d      prisoners taken %d / %d",
+          "vi": "\nquân địch bị tiêu diệt %d / %d      xe tổn thất %d / %d      tù binh bắt được %d / %d"
+        }
+      ],
+      "external_ordinal": 11005,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "day %d  ·  %02d:%02d      flags %d / %d\nkilled %d / %d      hulls lost %d / %d      prisoners taken %d / %d",
+      "vi": "ngày %d  ·  %02d:%02d      cờ %d / %d\nquân địch bị tiêu diệt %d / %d      xe tổn thất %d / %d      tù binh bắt được %d / %d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1520,
+          "line": 0,
+          "english": "DAY %d",
+          "vi": "NGÀY %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 41,
+          "line": 0,
+          "english": "\nkilled %d / %d      hulls lost %d / %d      prisoners taken %d / %d",
+          "vi": "\nquân địch bị tiêu diệt %d / %d      xe tổn thất %d / %d      tù binh bắt được %d / %d"
+        }
+      ],
+      "external_ordinal": 11006,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "day %d  ·  %02d:%02d\nkilled %d / %d      hulls lost %d / %d      prisoners taken %d / %d",
+      "vi": "ngày %d  ·  %02d:%02d\nquân địch bị tiêu diệt %d / %d      xe tổn thất %d / %d      tù binh bắt được %d / %d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1520,
+          "line": 0,
+          "english": "DAY %d",
+          "vi": "NGÀY %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 41,
+          "line": 0,
+          "english": "\nkilled %d / %d      hulls lost %d / %d      prisoners taken %d / %d",
+          "vi": "\nquân địch bị tiêu diệt %d / %d      xe tổn thất %d / %d      tù binh bắt được %d / %d"
+        }
+      ],
+      "external_ordinal": 11007,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11017,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11018,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11019,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11020,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11021,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11022,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\n%s",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\n%s",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11023,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\n%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\n%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11024,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\n%s\n%s",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\n%s\n%s",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11025,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\n%s\n%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\n%s\n%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11026,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\n%s\n%s\n%s",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\n%s\n%s\n%s",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11027,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d put down    %d turned    %d:%02d\n%s\n%s\n%s\n%s\n%s\n%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%d đã gục    %d đã đổi phe    %d:%02d\n%s\n%s\n%s\n%s\n%s\n%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 197,
+          "line": 0,
+          "english": "%d put down    %d turned    %d:%02d",
+          "vi": "%d đã gục    %d đã đổi phe    %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11028,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s %s  %s   %d of %d men, %d of %d hulls  ·  OUT",
+      "vi": "%s %s  %s   %d trên %d lính, %d trên %d xe  ·  BỊ LOẠI",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11029,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "TEAM %d %s  %s   %d of %d men, %d of %d hulls  ·  OUT",
+      "vi": "ĐỘI %d %s  %s   %d trên %d lính, %d trên %d xe  ·  BỊ LOẠI",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11030,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "TEAM %d %s  %s   %d of %d men, %d of %d hulls",
+      "vi": "ĐỘI %d %s  %s   %d trên %d lính, %d trên %d xe",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11031,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s  %d of %d left       %s  %d of %d left",
+      "vi": "%s  còn %d trên %d       %s  còn %d trên %d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 238,
+          "line": 0,
+          "english": "%s  %d of %d left",
+          "vi": "%s  còn %d trên %d"
+        }
+      ],
+      "external_ordinal": 11052,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  %d of %d left       %s  %d of %d left       %s  %d of %d left",
+      "vi": "%s  còn %d trên %d       %s  còn %d trên %d       %s  còn %d trên %d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 238,
+          "line": 0,
+          "english": "%s  %d of %d left",
+          "vi": "%s  còn %d trên %d"
+        }
+      ],
+      "external_ordinal": 11053,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  %d of %d left       %s  %d of %d left       %s  %d of %d left       %s  %d of %d left",
+      "vi": "%s  còn %d trên %d       %s  còn %d trên %d       %s  còn %d trên %d       %s  còn %d trên %d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 238,
+          "line": 0,
+          "english": "%s  %d of %d left",
+          "vi": "%s  còn %d trên %d"
+        }
+      ],
+      "external_ordinal": 11054,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s\nbattle time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 233,
+          "line": 0,
+          "english": "%s\nbattle time  %d:%02d",
+          "vi": "%s\nthời gian trận đấu  %d:%02d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11055,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11056,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d",
+      "vi": "%s  ·  %s\nđợt %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11057,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s  ·  %s\nđợt %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11058,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d",
+      "vi": "%s  ·  %s\nđợt %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11059,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s  ·  %s\nđợt %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11060,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\ntheir reserves  %d of %d left\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d",
+      "vi": "%s  ·  %s\nquân dự bị của họ  còn %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11061,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\ntheir reserves  %d of %d left\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s  ·  %s\nquân dự bị của họ  còn %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11062,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d\npoints held  %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d",
+      "vi": "%s  ·  %s\nđợt %d\nđiểm kiểm soát đang giữ  %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11063,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d\npoints held  %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s  ·  %s\nđợt %d\nđiểm kiểm soát đang giữ  %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11064,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d of %d\npoints held  %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d",
+      "vi": "%s  ·  %s\nđợt %d trên %d\nđiểm kiểm soát đang giữ  %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11065,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\nwave %d of %d\npoints held  %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s  ·  %s\nđợt %d trên %d\nđiểm kiểm soát đang giữ  %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11066,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\ntheir reserves  %d of %d left\npoints held  %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d",
+      "vi": "%s  ·  %s\nquân dự bị của họ  còn %d trên %d\nđiểm kiểm soát đang giữ  %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11067,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  ·  %s\ntheir reserves  %d of %d left\npoints held  %d of %d\nmen killed  %d   lost  %d\nvehicles knocked out  %d   lost  %d\nmatch time  %d:%02d\nwaiting for %s to restart or go back to the menu",
+      "vi": "%s  ·  %s\nquân dự bị của họ  còn %d trên %d\nđiểm kiểm soát đang giữ  %d trên %d\nđã tiêu diệt  %d   tổn thất  %d\nPhương tiện địch bị vô hiệu hóa  %d   ta mất  %d\nthời gian trận đấu  %d:%02d\nđang chờ %s chơi lại hoặc trở về menu",
+      "method": "result_panel_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5991,
+          "line": 0,
+          "english": "WAVE %d",
+          "vi": "ĐỢT %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9718,
+          "line": 0,
+          "english": "their reserves  %d of %d left",
+          "vi": "quân dự bị của họ  còn %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7290,
+          "line": 0,
+          "english": "points held  %d of %d",
+          "vi": "điểm kiểm soát đang giữ  %d trên %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5860,
+          "line": 0,
+          "english": "men killed  %d   lost  %d",
+          "vi": "đã tiêu diệt  %d   tổn thất  %d"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 10243,
+          "line": 0,
+          "english": "vehicles knocked out  %d   lost  %d",
+          "vi": "Phương tiện địch bị vô hiệu hóa  %d   ta mất  %d"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 43,
+          "line": 0,
+          "english": "\nwaiting for %s to restart or go back to the menu",
+          "vi": "\nđang chờ %s chơi lại hoặc trở về menu"
+        }
+      ],
+      "external_ordinal": 11068,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "BLUE  OUT",
+      "vi": "XANH DƯƠNG  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1095,
+          "line": 0,
+          "english": "BLUE",
+          "vi": "XANH DƯƠNG"
+        }
+      ],
+      "external_ordinal": 11078,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RED  OUT",
+      "vi": "ĐỎ  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4161,
+          "line": 0,
+          "english": "RED",
+          "vi": "ĐỎ"
+        }
+      ],
+      "external_ordinal": 11079,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "REBELS  OUT",
+      "vi": "PHE NỔI DẬY  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4129,
+          "line": 0,
+          "english": "REBELS",
+          "vi": "PHE NỔI DẬY"
+        }
+      ],
+      "external_ordinal": 11080,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "GREEN  OUT",
+      "vi": "XANH LÁ  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2283,
+          "line": 0,
+          "english": "GREEN",
+          "vi": "XANH LÁ"
+        }
+      ],
+      "external_ordinal": 11081,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "AMBER  OUT",
+      "vi": "HỔ PHÁCH  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "AMBER",
+          "vi": "HỔ PHÁCH"
+        }
+      ],
+      "external_ordinal": 11082,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "BLUE II  OUT",
+      "vi": "PHE XANH II  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1097,
+          "line": 0,
+          "english": "BLUE II",
+          "vi": "PHE XANH II"
+        }
+      ],
+      "external_ordinal": 11083,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RED II  OUT",
+      "vi": "PHE ĐỎ II  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4163,
+          "line": 0,
+          "english": "RED II",
+          "vi": "PHE ĐỎ II"
+        }
+      ],
+      "external_ordinal": 11084,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MILITIA  OUT",
+      "vi": "DÂN QUÂN  BỊ LOẠI",
+      "method": "result_status",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3217,
+          "line": 0,
+          "english": "MILITIA",
+          "vi": "DÂN QUÂN"
+        }
+      ],
+      "external_ordinal": 11085,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "building a medium mission -- this takes longer ...",
+      "vi": "đang tạo nhiệm vụ cỡ vừa -- mất thêm thời gian ...",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11089,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "building a large mission -- this takes longer ...",
+      "vi": "đang tạo nhiệm vụ cỡ lớn -- mất thêm thời gian ...",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11090,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "building an extra large mission -- this takes longer ...",
+      "vi": "đang tạo nhiệm vụ cỡ rất lớn -- mất thêm thời gian ...",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11091,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "setting up the battle: %s on %s ...",
+      "vi": "đang thiết lập trận đánh: %s trên %s ...",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11093,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "on your desktop: %s\nsend it to RBGames on Discord",
+      "vi": "trên màn hình nền của bạn: %s\ngửi tới RBGames trên Discord",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11098,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s; older PCs mode, chosen below",
+      "vi": "%s; chế độ máy cấu hình cũ, được chọn bên dưới",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11102,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "vi": "%s; chế độ máy cấu hình cũ, chip đồ họa này không chạy được chế độ tiêu chuẩn; TRÌNH KẾT XUẤT bên dưới cho phép chuyển lại",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11103,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "vi": "%s; chế độ máy cấu hình cũ, card đồ họa đã ngừng phản hồi ở chế độ tiêu chuẩn; TRÌNH KẾT XUẤT bên dưới cho phép chuyển lại",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11104,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s; one level down after the graphics card stopped answering",
+      "vi": "%s; giảm một mức sau khi card đồ họa ngừng phản hồi",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11105,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s; the graphics card stopped answering last time; RENDERER below has the older PCs picture",
+      "vi": "%s; lần trước card đồ họa đã ngừng phản hồi; TRÌNH KẾT XUẤT bên dưới có chế độ đồ họa dành cho máy cấu hình cũ",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11106,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s. A city %.1f km across: malls and towers in the middle, %s, %s, %s.",
+      "vi": "%s. Thành phố rộng %.1f km: có trung tâm thương mại và tòa tháp ở giữa, %s, %s, %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11108,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "A river runs down one side of it. Medium is all city and may lag on slower computers.",
+      "vi": "Có sông chảy dọc một bên. Bản đồ cỡ vừa toàn là thành phố, có thể gây giật trên máy cấu hình thấp.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11123,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "A river runs down each side of it. Medium is all city and may lag on slower computers.",
+      "vi": "Có sông chảy dọc hai bên. Bản đồ cỡ vừa toàn là thành phố, có thể gây giật trên máy cấu hình thấp.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11124,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "The sea all round it. Medium is all city and may lag on slower computers.",
+      "vi": "Bao quanh là biển. Bản đồ cỡ vừa toàn là thành phố, có thể gây giật trên máy cấu hình thấp.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11125,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Cliffs all round it. Medium is all city and may lag on slower computers.",
+      "vi": "Bao quanh là vách đá. Bản đồ cỡ vừa toàn là thành phố, có thể gây giật trên máy cấu hình thấp.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11126,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s · %.1f km · infantry city · %s",
+      "vi": "%s · %.1f km · đô thị bộ binh · %s",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11127,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%d river · dusk",
+      "vi": "%d sông · hoàng hôn",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11138,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d rivers · dusk",
+      "vi": "%d sông · hoàng hôn",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11139,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d river · dusk.",
+      "vi": "%d sông · hoàng hôn.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11140,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d rivers · dusk.",
+      "vi": "%d sông · hoàng hôn.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11141,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d river. Code %s.",
+      "vi": "%d sông. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11142,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d river · dusk. Code %s.",
+      "vi": "%d sông · hoàng hôn. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11143,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d rivers. Code %s.",
+      "vi": "%d sông. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11144,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d rivers · dusk. Code %s.",
+      "vi": "%d sông · hoàng hôn. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11145,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "no river. Code %s.",
+      "vi": "không có sông. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11146,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "no river · dusk. Code %s.",
+      "vi": "không có sông · hoàng hôn. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11147,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "wild hills and a river on its west. Code %s.",
+      "vi": "đồi hoang và một con sông ở phía Tây. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11148,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "wild hills and a river on its west · dusk. Code %s.",
+      "vi": "đồi hoang và một con sông ở phía Tây · hoàng hôn. Mã %s.",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11149,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s · %s KM · %s · %s INDUSTRIAL TOWN · %s · %s RIVER",
+      "vi": "%s · %s KM · %s · %s THỊ TRẤN CÔNG NGHIỆP · %s · %s SÔNG",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2776,
+          "line": 0,
+          "english": "INDUSTRIAL TOWN",
+          "vi": "THỊ TRẤN CÔNG NGHIỆP"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11153,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s · %s KM · %s · %s INDUSTRIAL TOWN · %s · %s RIVERS",
+      "vi": "%s · %s KM · %s · %s THỊ TRẤN CÔNG NGHIỆP · %s · %s SÔNG",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2776,
+          "line": 0,
+          "english": "INDUSTRIAL TOWN",
+          "vi": "THỊ TRẤN CÔNG NGHIỆP"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11154,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s · %s KM · %s · %s INDUSTRIAL TOWNS · %s · %s RIVER",
+      "vi": "%s · %s KM · %s · %s THỊ TRẤN CÔNG NGHIỆP · %s · %s SÔNG",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2776,
+          "line": 0,
+          "english": "INDUSTRIAL TOWN",
+          "vi": "THỊ TRẤN CÔNG NGHIỆP"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11155,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s · %s KM · %s · %s INDUSTRIAL TOWNS · %s · %s RIVERS",
+      "vi": "%s · %s KM · %s · %s THỊ TRẤN CÔNG NGHIỆP · %s · %s SÔNG",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2776,
+          "line": 0,
+          "english": "INDUSTRIAL TOWN",
+          "vi": "THỊ TRẤN CÔNG NGHIỆP"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "line": 0,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "external_ordinal": 11156,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s INDUSTRIAL TOWN",
+      "vi": "%s THỊ TRẤN CÔNG NGHIỆP",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2776,
+          "line": 0,
+          "english": "INDUSTRIAL TOWN",
+          "vi": "THỊ TRẤN CÔNG NGHIỆP"
+        }
+      ],
+      "external_ordinal": 11157,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s INDUSTRIAL TOWNS",
+      "vi": "%s THỊ TRẤN CÔNG NGHIỆP",
+      "method": "map_description_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2776,
+          "line": 0,
+          "english": "INDUSTRIAL TOWN",
+          "vi": "THỊ TRẤN CÔNG NGHIỆP"
+        }
+      ],
+      "external_ordinal": 11158,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s  %s  LOST",
+      "vi": "%s  %s  ĐÃ MẤT",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11165,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s  %s  NEUTRALISED",
+      "vi": "%s  %s  ĐÃ VÔ HIỆU HÓA",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11166,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s  %s  TAKEN BY THE ENEMY",
+      "vi": "%s  %s  BỊ ĐỊCH CHIẾM",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11167,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s  %s  TAKEN BY %s",
+      "vi": "%s  %s  BỊ %s CHIẾM",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11168,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s  BASE LOST  -%d",
+      "vi": "%s  MẤT CĂN CỨ  -%d",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11170,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "CITY NORTH",
+      "vi": "PHÍA BẮC THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11183,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY SOUTH",
+      "vi": "PHÍA NAM THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11184,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY EAST",
+      "vi": "PHÍA ĐÔNG THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11185,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY WEST",
+      "vi": "PHÍA TÂY THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11186,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY NORTHWEST",
+      "vi": "PHÍA TÂY BẮC THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11187,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY NORTHEAST",
+      "vi": "PHÍA ĐÔNG BẮC THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11188,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY SOUTHWEST",
+      "vi": "PHÍA TÂY NAM THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11189,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "CITY SOUTHEAST",
+      "vi": "PHÍA ĐÔNG NAM THÀNH PHỐ",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "line": 0,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        }
+      ],
+      "external_ordinal": 11190,
+      "manual_review": "Geographic direction, not faction name."
+    },
+    {
+      "english": "NORTH BRIDGE",
+      "vi": "CẦU PHÍA BẮC",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11191,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTH BRIDGE",
+      "vi": "CẦU PHÍA NAM",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11192,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "EAST BRIDGE",
+      "vi": "CẦU PHÍA ĐÔNG",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11193,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "WEST BRIDGE",
+      "vi": "CẦU PHÍA TÂY",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11194,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTHWEST BRIDGE",
+      "vi": "CẦU PHÍA TÂY BẮC",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11195,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTHEAST BRIDGE",
+      "vi": "CẦU PHÍA ĐÔNG BẮC",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11196,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTHWEST BRIDGE",
+      "vi": "CẦU PHÍA TÂY NAM",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11197,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTHEAST BRIDGE",
+      "vi": "CẦU PHÍA ĐÔNG NAM",
+      "method": "map_location_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1139,
+          "line": 0,
+          "english": "BRIDGE",
+          "vi": "CẦU"
+        }
+      ],
+      "external_ordinal": 11198,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTH PASS",
+      "vi": "ĐÈO PHÍA BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11199,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "SOUTH PASS",
+      "vi": "ĐÈO PHÍA NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11200,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "EAST PASS",
+      "vi": "ĐÈO PHÍA ĐÔNG",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11201,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "WEST PASS",
+      "vi": "ĐÈO PHÍA TÂY",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11202,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "NORTHWEST PASS",
+      "vi": "ĐÈO PHÍA TÂY BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11203,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "NORTHEAST PASS",
+      "vi": "ĐÈO PHÍA ĐÔNG BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11204,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "SOUTHWEST PASS",
+      "vi": "ĐÈO PHÍA TÂY NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11205,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "SOUTHEAST PASS",
+      "vi": "ĐÈO PHÍA ĐÔNG NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11206,
+      "manual_review": "Geographic pass from exact .277 map label, not PASS/FAIL test result in primary data."
+    },
+    {
+      "english": "NORTH HILL",
+      "vi": "ĐỒI PHÍA BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11207,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTH HILL",
+      "vi": "ĐỒI PHÍA NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11208,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "EAST HILL",
+      "vi": "ĐỒI PHÍA ĐÔNG",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11209,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "WEST HILL",
+      "vi": "ĐỒI PHÍA TÂY",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11210,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTHWEST HILL",
+      "vi": "ĐỒI PHÍA TÂY BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11211,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTHEAST HILL",
+      "vi": "ĐỒI PHÍA ĐÔNG BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11212,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTHWEST HILL",
+      "vi": "ĐỒI PHÍA TÂY NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11213,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTHEAST HILL",
+      "vi": "ĐỒI PHÍA ĐÔNG NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11214,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTH HAMLET",
+      "vi": "THÔN PHÍA BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11215,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTH HAMLET",
+      "vi": "THÔN PHÍA NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11216,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "EAST HAMLET",
+      "vi": "THÔN PHÍA ĐÔNG",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11217,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "WEST HAMLET",
+      "vi": "THÔN PHÍA TÂY",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11218,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTHWEST HAMLET",
+      "vi": "THÔN PHÍA TÂY BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11219,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "NORTHEAST HAMLET",
+      "vi": "THÔN PHÍA ĐÔNG BẮC",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11220,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTHWEST HAMLET",
+      "vi": "THÔN PHÍA TÂY NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11221,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SOUTHEAST HAMLET",
+      "vi": "THÔN PHÍA ĐÔNG NAM",
+      "method": "map_location_label",
+      "source": [],
+      "external_ordinal": 11222,
+      "manual_review": "Generic game-map geographic label."
+    },
+    {
+      "english": "SQ %d  IN YOUR HAND",
+      "vi": "TIỂU ĐỘI %d  DO BẠN ĐIỀU KHIỂN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2768,
+          "line": 0,
+          "english": "IN YOUR HAND",
+          "vi": "DO BẠN ĐIỀU KHIỂN"
+        }
+      ],
+      "external_ordinal": 11246,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  BOUND",
+      "vi": "TIỂU ĐỘI %d  TIẾN LUÂN PHIÊN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1119,
+          "line": 0,
+          "english": "BOUND",
+          "vi": "TIẾN LUÂN PHIÊN"
+        }
+      ],
+      "external_ordinal": 11247,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  WATCH",
+      "vi": "TIỂU ĐỘI %d  THEO DÕI",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5971,
+          "line": 0,
+          "english": "WATCH",
+          "vi": "THEO DÕI"
+        }
+      ],
+      "external_ordinal": 11248,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  FIREBASE",
+      "vi": "TIỂU ĐỘI %d  HỎA LỰC CHI VIỆN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2006,
+          "line": 0,
+          "english": "FIREBASE",
+          "vi": "HỎA LỰC CHI VIỆN"
+        }
+      ],
+      "external_ordinal": 11249,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  FLANK",
+      "vi": "TIỂU ĐỘI %d  VU HỒI",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2028,
+          "line": 0,
+          "english": "FLANK",
+          "vi": "VU HỒI"
+        }
+      ],
+      "external_ordinal": 11250,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  ASSAULT",
+      "vi": "TIỂU ĐỘI %d  XUNG PHONG",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 943,
+          "line": 0,
+          "english": "ASSAULT",
+          "vi": "XUNG PHONG"
+        }
+      ],
+      "external_ordinal": 11251,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  RESERVE",
+      "vi": "TIỂU ĐỘI %d  DỰ BỊ",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4232,
+          "line": 0,
+          "english": "RESERVE",
+          "vi": "DỰ BỊ"
+        }
+      ],
+      "external_ordinal": 11252,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  HOLD",
+      "vi": "TIỂU ĐỘI %d  GIỮ VỊ TRÍ",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2475,
+          "line": 0,
+          "english": "HOLD",
+          "vi": "GIỮ VỊ TRÍ"
+        }
+      ],
+      "external_ordinal": 11253,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  OWN",
+      "vi": "TIỂU ĐỘI %d  TỰ CHIẾN ĐẤU",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7140,
+          "line": 0,
+          "english": "OWN",
+          "vi": "TỰ CHIẾN ĐẤU"
+        }
+      ],
+      "external_ordinal": 11254,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  MOVE",
+      "vi": "TIỂU ĐỘI %d  DI CHUYỂN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3281,
+          "line": 0,
+          "english": "MOVE",
+          "vi": "DI CHUYỂN"
+        }
+      ],
+      "external_ordinal": 11255,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  SUPPRESS",
+      "vi": "TIỂU ĐỘI %d  ÁP CHẾ",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4877,
+          "line": 0,
+          "english": "SUPPRESS",
+          "vi": "ÁP CHẾ"
+        }
+      ],
+      "external_ordinal": 11256,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  FLANK L",
+      "vi": "TIỂU ĐỘI %d  VU HỒI TRÁI",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2029,
+          "line": 0,
+          "english": "FLANK L",
+          "vi": "VU HỒI TRÁI"
+        }
+      ],
+      "external_ordinal": 11257,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  FLANK R",
+      "vi": "TIỂU ĐỘI %d  VU HỒI PHẢI",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2030,
+          "line": 0,
+          "english": "FLANK R",
+          "vi": "VU HỒI PHẢI"
+        }
+      ],
+      "external_ordinal": 11258,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  CAPTURE",
+      "vi": "TIỂU ĐỘI %d  CHIẾM",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3457,
+          "line": 0,
+          "english": "CAPTURE",
+          "vi": "CHIẾM"
+        }
+      ],
+      "external_ordinal": 11259,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  WITHDRAW",
+      "vi": "TIỂU ĐỘI %d  RÚT LUI",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6295,
+          "line": 0,
+          "english": "WITHDRAW",
+          "vi": "RÚT LUI"
+        }
+      ],
+      "external_ordinal": 11260,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  ADVANCE",
+      "vi": "TIỂU ĐỘI %d  TIẾN LÊN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 714,
+          "line": 0,
+          "english": "ADVANCE",
+          "vi": "TIẾN LÊN"
+        }
+      ],
+      "external_ordinal": 11261,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  FIX",
+      "vi": "TIỂU ĐỘI %d  GHÌM CHÂN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2025,
+          "line": 0,
+          "english": "FIX",
+          "vi": "GHÌM CHÂN"
+        }
+      ],
+      "external_ordinal": 11262,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d  RECOVER",
+      "vi": "TIỂU ĐỘI %d  HỒI PHỤC LỰC LƯỢNG",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4688,
+          "line": 0,
+          "english": "SQ %d  %s",
+          "vi": "TIỂU ĐỘI %d  %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4159,
+          "line": 0,
+          "english": "RECOVER",
+          "vi": "HỒI PHỤC LỰC LƯỢNG"
+        }
+      ],
+      "external_ordinal": 11263,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   MOVE   %s",
+      "vi": "TĐ %d   DI CHUYỂN   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3281,
+          "line": 0,
+          "english": "MOVE",
+          "vi": "DI CHUYỂN"
+        }
+      ],
+      "external_ordinal": 11264,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   HOLD   %s",
+      "vi": "TĐ %d   GIỮ VỊ TRÍ   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2475,
+          "line": 0,
+          "english": "HOLD",
+          "vi": "GIỮ VỊ TRÍ"
+        }
+      ],
+      "external_ordinal": 11265,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   SUPPRESS   %s",
+      "vi": "TĐ %d   ÁP CHẾ   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4877,
+          "line": 0,
+          "english": "SUPPRESS",
+          "vi": "ÁP CHẾ"
+        }
+      ],
+      "external_ordinal": 11266,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   FLANK L   %s",
+      "vi": "TĐ %d   VU HỒI TRÁI   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2029,
+          "line": 0,
+          "english": "FLANK L",
+          "vi": "VU HỒI TRÁI"
+        }
+      ],
+      "external_ordinal": 11267,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   FLANK R   %s",
+      "vi": "TĐ %d   VU HỒI PHẢI   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2030,
+          "line": 0,
+          "english": "FLANK R",
+          "vi": "VU HỒI PHẢI"
+        }
+      ],
+      "external_ordinal": 11268,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   ASSAULT   %s",
+      "vi": "TĐ %d   XUNG PHONG   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 943,
+          "line": 0,
+          "english": "ASSAULT",
+          "vi": "XUNG PHONG"
+        }
+      ],
+      "external_ordinal": 11269,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   CAPTURE   %s",
+      "vi": "TĐ %d   CHIẾM   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3457,
+          "line": 0,
+          "english": "CAPTURE",
+          "vi": "CHIẾM"
+        }
+      ],
+      "external_ordinal": 11270,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   WITHDRAW   %s",
+      "vi": "TĐ %d   RÚT LUI   %s",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6295,
+          "line": 0,
+          "english": "WITHDRAW",
+          "vi": "RÚT LUI"
+        }
+      ],
+      "external_ordinal": 11271,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   --   ADVANCE",
+      "vi": "TĐ %d   --   TIẾN LÊN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 714,
+          "line": 0,
+          "english": "ADVANCE",
+          "vi": "TIẾN LÊN"
+        }
+      ],
+      "external_ordinal": 11272,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   --   FIX",
+      "vi": "TĐ %d   --   GHÌM CHÂN",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2025,
+          "line": 0,
+          "english": "FIX",
+          "vi": "GHÌM CHÂN"
+        }
+      ],
+      "external_ordinal": 11273,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   --   FLANK",
+      "vi": "TĐ %d   --   VU HỒI",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2028,
+          "line": 0,
+          "english": "FLANK",
+          "vi": "VU HỒI"
+        }
+      ],
+      "external_ordinal": 11274,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   --   ASSAULT",
+      "vi": "TĐ %d   --   XUNG PHONG",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 943,
+          "line": 0,
+          "english": "ASSAULT",
+          "vi": "XUNG PHONG"
+        }
+      ],
+      "external_ordinal": 11275,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "SQ %d   --   RECOVER",
+      "vi": "TĐ %d   --   HỒI PHỤC LỰC LƯỢNG",
+      "method": "squad_status_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2814,
+          "line": 0,
+          "english": "SQ %d   %s   %s",
+          "vi": "TĐ %d   %s   %s"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4159,
+          "line": 0,
+          "english": "RECOVER",
+          "vi": "HỒI PHỤC LỰC LƯỢNG"
+        }
+      ],
+      "external_ordinal": 11276,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "HELD  (THE FIRST OF %d)",
+      "vi": "ĐÃ CHỌN  (MỤC ĐẦU TIÊN TRONG %d)",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11295,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%d%%   PINNED",
+      "vi": "%d%%   BỊ GHÌM CHÂN",
+      "method": "game_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3935,
+          "line": 0,
+          "english": "PINNED",
+          "vi": "BỊ GHÌM CHÂN"
+        }
+      ],
+      "external_ordinal": 11299,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d%%   LIMPING",
+      "vi": "%d%%   ĐI KHẬP KHIỄNG",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11300,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d%%   INVINCIBLE",
+      "vi": "%d%%   BẤT TỬ",
+      "method": "game_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2803,
+          "line": 0,
+          "english": "INVINCIBLE",
+          "vi": "BẤT TỬ"
+        }
+      ],
+      "external_ordinal": 11301,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d%%   LIMPING   INVINCIBLE",
+      "vi": "%d%%   ĐI KHẬP KHIỄNG   BẤT TỬ",
+      "method": "game_status_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2803,
+          "line": 0,
+          "english": "INVINCIBLE",
+          "vi": "BẤT TỬ"
+        }
+      ],
+      "external_ordinal": 11302,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ON  HOST",
+      "vi": "BẬT  CHỦ PHÒNG",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11306,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "OFF  HOST",
+      "vi": "TẮT  CHỦ PHÒNG",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11307,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "FOG OF WAR   ·   on",
+      "vi": "SƯƠNG MÙ CHIẾN TRANH   ·   bật",
+      "method": "graphics_or_map_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2048,
+          "line": 0,
+          "english": "FOG OF WAR",
+          "vi": "SƯƠNG MÙ CHIẾN TRANH"
+        }
+      ],
+      "external_ordinal": 11309,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "FOG OF WAR   ·   off",
+      "vi": "SƯƠNG MÙ CHIẾN TRANH   ·   tắt",
+      "method": "graphics_or_map_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2048,
+          "line": 0,
+          "english": "FOG OF WAR",
+          "vi": "SƯƠNG MÙ CHIẾN TRANH"
+        }
+      ],
+      "external_ordinal": 11310,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "YOUR SEAT   ·   %s  ·  %s      another seat  ›",
+      "vi": "VỊ TRÍ CỦA BẠN   ·   %s  ·  %s      vị trí chơi khác  ›",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3660,
+          "line": 0,
+          "english": "YOUR SEAT   ·   %s%s",
+          "vi": "VỊ TRÍ CỦA BẠN   ·   %s%s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 32,
+          "line": 0,
+          "english": "      another seat  ›",
+          "vi": "      vị trí chơi khác  ›"
+        }
+      ],
+      "external_ordinal": 11312,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "YOUR SEAT   ·   %s  ·  %s",
+      "vi": "VỊ TRÍ CỦA BẠN   ·   %s  ·  %s",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3660,
+          "line": 0,
+          "english": "YOUR SEAT   ·   %s%s",
+          "vi": "VỊ TRÍ CỦA BẠN   ·   %s%s"
+        }
+      ],
+      "external_ordinal": 11313,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "BLUE  AI  %d",
+      "vi": "XANH DƯƠNG  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1095,
+          "line": 0,
+          "english": "BLUE",
+          "vi": "XANH DƯƠNG"
+        }
+      ],
+      "external_ordinal": 11320,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "YELLOW  AI  %d",
+      "vi": "VÀNG  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6317,
+          "line": 0,
+          "english": "YELLOW",
+          "vi": "VÀNG"
+        }
+      ],
+      "external_ordinal": 11321,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "GREEN  AI  %d",
+      "vi": "XANH LÁ  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2283,
+          "line": 0,
+          "english": "GREEN",
+          "vi": "XANH LÁ"
+        }
+      ],
+      "external_ordinal": 11322,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "CYAN  AI  %d",
+      "vi": "XANH LƠ  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1513,
+          "line": 0,
+          "english": "CYAN",
+          "vi": "XANH LƠ"
+        }
+      ],
+      "external_ordinal": 11323,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "PURPLE  AI  %d",
+      "vi": "TÍM  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4027,
+          "line": 0,
+          "english": "PURPLE",
+          "vi": "TÍM"
+        }
+      ],
+      "external_ordinal": 11324,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RED  AI  %d",
+      "vi": "ĐỎ  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4161,
+          "line": 0,
+          "english": "RED",
+          "vi": "ĐỎ"
+        }
+      ],
+      "external_ordinal": 11325,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "WHITE  AI  %d",
+      "vi": "TRẮNG  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6235,
+          "line": 0,
+          "english": "WHITE",
+          "vi": "TRẮNG"
+        }
+      ],
+      "external_ordinal": 11326,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ORANGE  AI  %d",
+      "vi": "CAM  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3790,
+          "line": 0,
+          "english": "ORANGE",
+          "vi": "CAM"
+        }
+      ],
+      "external_ordinal": 11327,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MAGENTA  AI  %d",
+      "vi": "HỒNG TÍM  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3089,
+          "line": 0,
+          "english": "MAGENTA",
+          "vi": "HỒNG TÍM"
+        }
+      ],
+      "external_ordinal": 11328,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "GREY  AI  %d",
+      "vi": "XÁM  AI  %d",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2296,
+          "line": 0,
+          "english": "GREY",
+          "vi": "XÁM"
+        }
+      ],
+      "external_ordinal": 11329,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "BLUE  empty",
+      "vi": "XANH DƯƠNG  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1095,
+          "line": 0,
+          "english": "BLUE",
+          "vi": "XANH DƯƠNG"
+        }
+      ],
+      "external_ordinal": 11330,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "YELLOW  empty",
+      "vi": "VÀNG  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6317,
+          "line": 0,
+          "english": "YELLOW",
+          "vi": "VÀNG"
+        }
+      ],
+      "external_ordinal": 11331,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "GREEN  empty",
+      "vi": "XANH LÁ  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2283,
+          "line": 0,
+          "english": "GREEN",
+          "vi": "XANH LÁ"
+        }
+      ],
+      "external_ordinal": 11332,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "CYAN  empty",
+      "vi": "XANH LƠ  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1513,
+          "line": 0,
+          "english": "CYAN",
+          "vi": "XANH LƠ"
+        }
+      ],
+      "external_ordinal": 11333,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "PURPLE  empty",
+      "vi": "TÍM  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4027,
+          "line": 0,
+          "english": "PURPLE",
+          "vi": "TÍM"
+        }
+      ],
+      "external_ordinal": 11334,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RED  empty",
+      "vi": "ĐỎ  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4161,
+          "line": 0,
+          "english": "RED",
+          "vi": "ĐỎ"
+        }
+      ],
+      "external_ordinal": 11335,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "WHITE  empty",
+      "vi": "TRẮNG  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6235,
+          "line": 0,
+          "english": "WHITE",
+          "vi": "TRẮNG"
+        }
+      ],
+      "external_ordinal": 11336,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ORANGE  empty",
+      "vi": "CAM  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3790,
+          "line": 0,
+          "english": "ORANGE",
+          "vi": "CAM"
+        }
+      ],
+      "external_ordinal": 11337,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MAGENTA  empty",
+      "vi": "HỒNG TÍM  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3089,
+          "line": 0,
+          "english": "MAGENTA",
+          "vi": "HỒNG TÍM"
+        }
+      ],
+      "external_ordinal": 11338,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "GREY  empty",
+      "vi": "XÁM  trống",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2296,
+          "line": 0,
+          "english": "GREY",
+          "vi": "XÁM"
+        }
+      ],
+      "external_ordinal": 11339,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "WEST %s (%s)",
+      "vi": "PHE PHƯƠNG TÂY %s (%s)",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6084,
+          "line": 0,
+          "english": "WEST",
+          "vi": "PHE PHƯƠNG TÂY"
+        }
+      ],
+      "external_ordinal": 11340,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "EAST %s (%s)",
+      "vi": "PHE PHƯƠNG ĐÔNG %s (%s)",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1742,
+          "line": 0,
+          "english": "EAST",
+          "vi": "PHE PHƯƠNG ĐÔNG"
+        }
+      ],
+      "external_ordinal": 11341,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "TEAM %d %s (%s)",
+      "vi": "ĐỘI %d %s (%s)",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4989,
+          "line": 0,
+          "english": "TEAM %d",
+          "vi": "ĐỘI %d"
+        }
+      ],
+      "external_ordinal": 11342,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "DEFENDERS %s (%s)",
+      "vi": "BÊN PHÒNG THỦ %s (%s)",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1549,
+          "line": 0,
+          "english": "DEFENDERS",
+          "vi": "BÊN PHÒNG THỦ"
+        }
+      ],
+      "external_ordinal": 11343,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ATTACKERS %s (%s)",
+      "vi": "BÊN TIẾN CÔNG %s (%s)",
+      "method": "lobby_seat_template",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 973,
+          "line": 0,
+          "english": "ATTACKERS",
+          "vi": "BÊN TIẾN CÔNG"
+        }
+      ],
+      "external_ordinal": 11344,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%s GETS %s.",
+      "vi": "%s được gán %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11359,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s GET %s.",
+      "vi": "%s được gán %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11360,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s AND %s GET %s.",
+      "vi": "%s và %s được gán %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11361,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "NO SWAP: %s AND %s CANNOT HAVE %s.",
+      "vi": "Không thể hoán đổi: %s và %s không thể có %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11363,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s AND %s ARE LEFT WITH NO KEY.",
+      "vi": "%s và %s không còn phím được gán.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11369,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s AND %s KEEP THEIR OTHER KEYS.",
+      "vi": "%s và %s giữ nguyên các phím khác.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11370,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is the key of %s and %s. Put %s on it?",
+      "vi": "%s là phím của %s và %s. Gán %s vào phím này?",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11372,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is on %s.  %s has no key now.",
+      "vi": "%s được gán vào %s.  %s hiện chưa có phím.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11373,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is on %s.  %s is on %s.",
+      "vi": "%s được gán vào %s.  %s được gán vào %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11374,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is on %s.  %s has no key now.  %s has no key now.",
+      "vi": "%s được gán vào %s.  %s hiện chưa có phím.  %s hiện chưa có phím.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11375,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is on %s.  %s has no key now.  %s is on %s.",
+      "vi": "%s được gán vào %s.  %s hiện chưa có phím.  %s được gán vào %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11376,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is on %s.  %s is on %s.  %s has no key now.",
+      "vi": "%s được gán vào %s.  %s được gán vào %s.  %s hiện chưa có phím.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11377,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is on %s.  %s is on %s.  %s is on %s.",
+      "vi": "%s được gán vào %s.  %s được gán vào %s.  %s được gán vào %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11378,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is back on %s.  %s has no key now.",
+      "vi": "%s được gán trở lại vào %s.  %s hiện chưa có phím.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11379,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is back on %s.  %s has no key now.  %s has no key now.",
+      "vi": "%s được gán trở lại vào %s.  %s hiện chưa có phím.  %s hiện chưa có phím.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11380,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s: that key is empty now.",
+      "vi": "%s: phím đó hiện chưa được gán.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11381,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s is %s and %s. Click another command to put it there.",
+      "vi": "%s là %s và %s. Nhấp vào lệnh khác để gán vào phím đó.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11382,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "On it now: %s and %s.",
+      "vi": "Hiện đang gán: %s và %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11383,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Press %s and %s to turn the camera, you can look at the battle from all four sides.",
+      "vi": "Nhấn %s và %s để xoay góc nhìn, bạn có thể quan sát trận đánh từ cả bốn phía.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11391,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "moves the camera",
+      "vi": "di chuyển góc nhìn",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11395,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "moves the map",
+      "vi": "di chuyển bản đồ",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11396,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "records a clip: %s again stops it, and it goes to Defilade Clips",
+      "vi": "ghi clip: nhấn %s lần nữa để dừng, clip được gửi tới Defilade Clips",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11399,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s to carry on",
+      "vi": "%s để tiếp tục",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11400,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "press %s in the match to send a note about a moment",
+      "vi": "nhấn %s trong trận để gửi ghi chú về một thời điểm",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11401,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "press %s in a match to mark a moment for it",
+      "vi": "nhấn %s trong trận để đánh dấu một thời điểm",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11402,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "FOUND A BUG? PRESS %s",
+      "vi": "GẶP LỖI? NHẤN %s",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11403,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "If something breaks, gets stuck or looks wrong, press %s right then.",
+      "vi": "Nếu có gì bị lỗi, bị kẹt hoặc bất thường, hãy nhấn %s ngay lúc đó.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11404,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Press %s in a match to record, and %s again to stop. The clip goes up by itself, under the map's name.",
+      "vi": "Nhấn %s trong trận để ghi hình, nhấn %s lần nữa để dừng. Clip tự được đăng theo tên bản đồ.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11405,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s uses Steam's recorder. Switch it on once: Steam, Settings, Game Recording, Record in Background.",
+      "vi": "%s dùng trình ghi hình của Steam. Bật một lần trong Steam, Settings, Game Recording, Record in Background.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11406,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "MAKE RALLY POINT  (%s)",
+      "vi": "TẠO ĐIỂM TẬP KẾT  (%s)",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11407,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "↑↓ choose      ENTER select      %s fullscreen      %s frame time",
+      "vi": "↑↓ chọn mục      ENTER xác nhận      %s toàn màn hình      %s thời gian khung hình",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11408,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "↑↓ choose      ENTER select      ESC back      %s fullscreen",
+      "vi": "↑↓ chọn mục      ENTER xác nhận      ESC quay lại      %s toàn màn hình",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11409,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "cleared · %s",
+      "vi": "đã xóa · %s",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11461,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s 1 piece.",
+      "vi": "%s 1 đối tượng.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11476,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s %d pieces.",
+      "vi": "%s %d đối tượng.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11477,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s %d,%03d pieces.",
+      "vi": "%s %d,%03d đối tượng.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11478,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s %d in %d batches.",
+      "vi": "%s %d trong %d lô.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11479,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s %d,%03d in %d batches.",
+      "vi": "%s %d,%03d trong %d lô.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11480,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s %d,%03d in %d,%03d batches.",
+      "vi": "%s %d,%03d trong %d,%03d lô.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11481,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s On this map: %s.",
+      "vi": "%s Trên bản đồ này: %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11482,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s On this map: %s · %s planks.",
+      "vi": "%s Trên bản đồ này: %s · %s tấm ván.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11483,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s · %s planks",
+      "vi": "%s · %s tấm ván",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11484,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "1 piece",
+      "vi": "1 đối tượng",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11485,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%d pieces",
+      "vi": "%d đối tượng",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11486,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "roads, streets",
+      "vi": "đường lớn, đường phố",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11492,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "roads, walkways",
+      "vi": "đường lớn, lối đi bộ",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11493,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "roads, footpaths",
+      "vi": "đường lớn, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11494,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "streets, walkways",
+      "vi": "đường phố, lối đi bộ",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11495,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "streets, footpaths",
+      "vi": "đường phố, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11496,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "walkways, footpaths",
+      "vi": "lối đi bộ, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11497,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "roads, streets, walkways",
+      "vi": "đường lớn, đường phố, lối đi bộ",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11498,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "roads, streets, footpaths",
+      "vi": "đường lớn, đường phố, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11499,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "roads, walkways, footpaths",
+      "vi": "đường lớn, lối đi bộ, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11500,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "streets, walkways, footpaths",
+      "vi": "đường phố, lối đi bộ, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11501,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "roads, streets, walkways, footpaths",
+      "vi": "đường lớn, đường phố, lối đi bộ, đường mòn",
+      "method": "performance_map_objects",
+      "source": [],
+      "external_ordinal": 11502,
+      "manual_review": "Exact map-performance category combination; no new mechanics."
+    },
+    {
+      "english": "Every part back in the picture, one reading for the lot. Last time: %s.",
+      "vi": "Mọi hạng mục đã hiện lại; đo chung một lần. Lần trước: %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11516,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Size: small, medium, large. A click steps it round.",
+      "vi": "Kích thước: nhỏ, vừa, lớn. Mỗi lần nhấp sẽ chuyển sang lựa chọn tiếp theo.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11521,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Size: medium, large, huge. A click steps it round.",
+      "vi": "Kích thước: vừa, lớn, rất lớn. Mỗi lần nhấp sẽ chuyển sang lựa chọn tiếp theo.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11522,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Size: smallest, small, medium, large, extra large. A click steps it round.",
+      "vi": "Kích thước: nhỏ nhất, nhỏ, vừa, lớn, cực lớn. Mỗi lần nhấp sẽ chuyển sang lựa chọn tiếp theo.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11523,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s LOAD leaves this battle, as QUIT TO MAIN MENU does.",
+      "vi": "%s TẢI sẽ rời trận này, giống như THOÁT VỀ MENU CHÍNH.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11526,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "small winter",
+      "vi": "mùa đông cỡ nhỏ",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11547,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "small autumn",
+      "vi": "mùa thu cỡ nhỏ",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11548,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "small desert",
+      "vi": "sa mạc cỡ nhỏ",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11549,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "medium winter",
+      "vi": "mùa đông cỡ vừa",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11550,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "medium autumn",
+      "vi": "mùa thu cỡ vừa",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11551,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "medium desert",
+      "vi": "sa mạc cỡ vừa",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11552,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "large winter",
+      "vi": "mùa đông cỡ lớn",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11553,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "large autumn",
+      "vi": "mùa thu cỡ lớn",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11554,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "large desert",
+      "vi": "sa mạc cỡ lớn",
+      "method": "map_description_template",
+      "source": [],
+      "external_ordinal": 11555,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "1 IN %d",
+      "vi": "1 TRÊN %d",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11590,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "%s Now: %s.",
+      "vi": "%s Hiện tại: %s.",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11596,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "SWITCHED OFF: %s · +%d MORE",
+      "vi": "ĐÃ TẮT: %s · THÊM %d MỤC",
+      "method": "exact_current_ui_translation",
+      "source": [],
+      "external_ordinal": 11623,
+      "manual_review": "Direct localization of current game UI/status key; placeholders and literal count preserved."
+    },
+    {
+      "english": "Rifle squad %d",
+      "vi": "Tiểu đội bộ binh %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4257,
+          "line": 0,
+          "english": "RIFLE SQUAD",
+          "vi": "TIỂU ĐỘI BỘ BINH"
+        }
+      ],
+      "external_ordinal": 11624,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RIFLE SQUAD %d",
+      "vi": "TIỂU ĐỘI BỘ BINH %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4257,
+          "line": 0,
+          "english": "RIFLE SQUAD",
+          "vi": "TIỂU ĐỘI BỘ BINH"
+        }
+      ],
+      "external_ordinal": 11625,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MG team %d",
+      "vi": "Khẩu đội súng máy %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3214,
+          "line": 0,
+          "english": "MG TEAM",
+          "vi": "KHẨU ĐỘI SÚNG MÁY"
+        }
+      ],
+      "external_ordinal": 11626,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MG TEAM %d",
+      "vi": "KHẨU ĐỘI SÚNG MÁY %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3214,
+          "line": 0,
+          "english": "MG TEAM",
+          "vi": "KHẨU ĐỘI SÚNG MÁY"
+        }
+      ],
+      "external_ordinal": 11627,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "AT team %d",
+      "vi": "Tổ chống tăng %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 953,
+          "line": 0,
+          "english": "AT TEAM",
+          "vi": "TỔ CHỐNG TĂNG"
+        }
+      ],
+      "external_ordinal": 11628,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "AT TEAM %d",
+      "vi": "TỔ CHỐNG TĂNG %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 953,
+          "line": 0,
+          "english": "AT TEAM",
+          "vi": "TỔ CHỐNG TĂNG"
+        }
+      ],
+      "external_ordinal": 11629,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ATGM team %d",
+      "vi": "Tổ tên lửa chống tăng có điều khiển %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 968,
+          "line": 0,
+          "english": "ATGM TEAM",
+          "vi": "TỔ TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN"
+        }
+      ],
+      "external_ordinal": 11630,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ATGM TEAM %d",
+      "vi": "TỔ TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 968,
+          "line": 0,
+          "english": "ATGM TEAM",
+          "vi": "TỔ TÊN LỬA CHỐNG TĂNG CÓ ĐIỀU KHIỂN"
+        }
+      ],
+      "external_ordinal": 11631,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MANPADS team %d",
+      "vi": "Tổ tên lửa phòng không vác vai %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3124,
+          "line": 0,
+          "english": "MANPADS TEAM",
+          "vi": "TỔ TÊN LỬA PHÒNG KHÔNG VÁC VAI"
+        }
+      ],
+      "external_ordinal": 11632,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MANPADS TEAM %d",
+      "vi": "TỔ TÊN LỬA PHÒNG KHÔNG VÁC VAI %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3124,
+          "line": 0,
+          "english": "MANPADS TEAM",
+          "vi": "TỔ TÊN LỬA PHÒNG KHÔNG VÁC VAI"
+        }
+      ],
+      "external_ordinal": 11633,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Recon team %d",
+      "vi": "Tổ trinh sát %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4145,
+          "line": 0,
+          "english": "RECON TEAM",
+          "vi": "TỔ TRINH SÁT"
+        }
+      ],
+      "external_ordinal": 11634,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RECON TEAM %d",
+      "vi": "TỔ TRINH SÁT %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4145,
+          "line": 0,
+          "english": "RECON TEAM",
+          "vi": "TỔ TRINH SÁT"
+        }
+      ],
+      "external_ordinal": 11635,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Mortars %d",
+      "vi": "Súng cối %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3264,
+          "line": 0,
+          "english": "MORTARS",
+          "vi": "SÚNG CỐI"
+        }
+      ],
+      "external_ordinal": 11636,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "MORTARS %d",
+      "vi": "SÚNG CỐI %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3264,
+          "line": 0,
+          "english": "MORTARS",
+          "vi": "SÚNG CỐI"
+        }
+      ],
+      "external_ordinal": 11637,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Engineers %d",
+      "vi": "Công binh %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1823,
+          "line": 0,
+          "english": "ENGINEERS",
+          "vi": "CÔNG BINH"
+        }
+      ],
+      "external_ordinal": 11638,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ENGINEERS %d",
+      "vi": "CÔNG BINH %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1823,
+          "line": 0,
+          "english": "ENGINEERS",
+          "vi": "CÔNG BINH"
+        }
+      ],
+      "external_ordinal": 11639,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Carrier %d",
+      "vi": "Xe chở quân %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 11641,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "CARRIER %d",
+      "vi": "XE CHỞ QUÂN %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 11642,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "IFV %d",
+      "vi": "XE CHIẾN ĐẤU BỘ BINH %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1769,
+          "line": 0,
+          "english": "IFV",
+          "vi": "XE CHIẾN ĐẤU BỘ BINH"
+        }
+      ],
+      "external_ordinal": 11643,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Artillery %d",
+      "vi": "Pháo binh %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 932,
+          "line": 0,
+          "english": "ARTILLERY",
+          "vi": "PHÁO BINH"
+        }
+      ],
+      "external_ordinal": 11644,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "ARTILLERY %d",
+      "vi": "PHÁO BINH %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 932,
+          "line": 0,
+          "english": "ARTILLERY",
+          "vi": "PHÁO BINH"
+        }
+      ],
+      "external_ordinal": 11645,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Air defence %d",
+      "vi": "Phòng không %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 751,
+          "line": 0,
+          "english": "AIR DEFENCE",
+          "vi": "PHÒNG KHÔNG"
+        }
+      ],
+      "external_ordinal": 11646,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "AIR DEFENCE %d",
+      "vi": "PHÒNG KHÔNG %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 751,
+          "line": 0,
+          "english": "AIR DEFENCE",
+          "vi": "PHÒNG KHÔNG"
+        }
+      ],
+      "external_ordinal": 11647,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Gunship %d",
+      "vi": "Trực thăng vũ trang %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2327,
+          "line": 0,
+          "english": "GUNSHIP",
+          "vi": "TRỰC THĂNG VŨ TRANG"
+        }
+      ],
+      "external_ordinal": 11648,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "GUNSHIP %d",
+      "vi": "TRỰC THĂNG VŨ TRANG %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2327,
+          "line": 0,
+          "english": "GUNSHIP",
+          "vi": "TRỰC THĂNG VŨ TRANG"
+        }
+      ],
+      "external_ordinal": 11649,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "HQ guard %d",
+      "vi": "Bảo vệ sở chỉ huy %d",
+      "method": "numbered_unit_label",
+      "source": [],
+      "external_ordinal": 11650,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "HQ GUARD %d",
+      "vi": "BẢO VỆ SỞ CHỈ HUY %d",
+      "method": "numbered_unit_label",
+      "source": [],
+      "external_ordinal": 11651,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Ammo truck %d",
+      "vi": "Xe chở đạn %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 818,
+          "line": 0,
+          "english": "AMMO TRUCK",
+          "vi": "XE CHỞ ĐẠN"
+        }
+      ],
+      "external_ordinal": 11652,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "AMMO TRUCK %d",
+      "vi": "XE CHỞ ĐẠN %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 818,
+          "line": 0,
+          "english": "AMMO TRUCK",
+          "vi": "XE CHỞ ĐẠN"
+        }
+      ],
+      "external_ordinal": 11653,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Fuel truck %d",
+      "vi": "Xe tải chở nhiên liệu %d",
+      "method": "numbered_unit_label",
+      "source": [],
+      "external_ordinal": 11654,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "FUEL TRUCK %d",
+      "vi": "XE TẢI CHỞ NHIÊN LIỆU %d",
+      "method": "numbered_unit_label",
+      "source": [],
+      "external_ordinal": 11655,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "Radar truck %d",
+      "vi": "Xe ra-đa %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4081,
+          "line": 0,
+          "english": "RADAR TRUCK",
+          "vi": "XE RA-ĐA"
+        }
+      ],
+      "external_ordinal": 11656,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "RADAR TRUCK %d",
+      "vi": "XE RA-ĐA %d",
+      "method": "numbered_unit_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4081,
+          "line": 0,
+          "english": "RADAR TRUCK",
+          "vi": "XE RA-ĐA"
+        }
+      ],
+      "external_ordinal": 11657,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "IN %d:%02d",
+      "vi": "SAU %d:%02d",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11680,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "IN %d MIN",
+      "vi": "SAU %d PHÚT",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11681,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "IN %d H %02d",
+      "vi": "SAU %d GIỜ %02d PHÚT",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11682,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "%d UNIT",
+      "vi": "%d ĐƠN VỊ",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 330,
+          "line": 0,
+          "english": "%d UNIT%s",
+          "vi": "%d ĐƠN VỊ%s"
+        }
+      ],
+      "source_suffix_indices": [
+        1
+      ],
+      "english_suffixes": [
+        ""
+      ],
+      "old_plural_review": true,
+      "method": "exact_plural_render_template",
+      "external_ordinal": 11683,
+      "manual_review": "Exact external render template with literal singular/plural suffix; corresponding Vietnamese suffix argument removed only in separate render candidate, primary source untouched."
+    },
+    {
+      "english": "%d HULL",
+      "vi": "%d XE",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11684,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "AIRFIELD LOST",
+      "vi": "MẤT SÂN BAY",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11686,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    },
+    {
+      "english": "STRIP LOST",
+      "vi": "MẤT ĐƯỜNG BĂNG",
+      "method": "game_status_template",
+      "source": [],
+      "external_ordinal": 11687,
+      "manual_review": "Exact current .277 display key; source terminology and placeholder order preserved."
+    }
+  ],
+  "preserve": [
+    {
+      "english": "%s · %s KM · %s · %s · %s",
+      "external_ordinal": 11150,
+      "reason": "Literal placeholders/unit-only format; case-only km change is not a translation, preserve source form."
+    },
+    {
+      "english": "%s · %s KM · %s · %s · %s · %s",
+      "external_ordinal": 11151,
+      "reason": "Literal placeholders/unit-only format; case-only km change is not a translation, preserve source form."
+    },
+    {
+      "english": "%s · %s KM · %s · %s · %s · %s · %s",
+      "external_ordinal": 11152,
+      "reason": "Literal placeholders/unit-only format; case-only km change is not a translation, preserve source form."
+    }
+  ],
+  "export": "context/render_supplement/V0277_MACO_UI_STATUS.json"
+}

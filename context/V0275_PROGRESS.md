@@ -505,3 +505,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 243: thêm 482 exact dynamic render key .277 (đếm số lượng trong game, quân hàm, ngày tháng, phòng chơi, lưu game, hiệu năng và UI). Tổng 1.177 ứng viên từ tham chiếu .277 mới, 18 cờ số đã giải thích: tháng và viết tắt quân hàm. Còn 1.785 key tham chiếu novel chưa khớp +7 pending +5 giữ nguyên. Không cộng row chính, chưa thử game.
 
 - 244: +1 primary OWN → TỰ CHIẾN ĐẤU, exact .277 SQ status và hướng dẫn user-source. Không áp cho own chữ thường.
+
+- 245: +316 exact .277 UI/render (kết quả trận, tọa danh bản đồ, vị trí lobby, nhãn tiểu đội, phím tắt, thẻ đơn vị); 3 mẫu chỉ đơn vị/placeholder giữ nguồn, không đếm dịch. Tổng 1.493 ứng viên tham chiếu .277 mới, còn 1.466 novel chưa khớp +7 pending +8 giữ; chưa thử runtime.
