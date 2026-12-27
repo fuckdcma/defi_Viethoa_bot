@@ -471,3 +471,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 226: đồng bộ tiêu đề Wiki chữ thường/chữ hoa theo nguồn Babel fingerprint exact: xe tải bị phá hủy, đợt tiến công, công sự, hàng tiếp tế, dây kéo thương binh, không kích, tác dụng cấp bậc.
 
 - Lô 227: thêm 49 biến thể tiêu đề Cẩm nang chữ thường khớp fingerprint Babel và nguồn user, 6 tên giữ nguyên. JSON render bổ sung hiện có 192 khóa khác nguồn, độc lập với 30.022 primary và 12.042 catalog. Không phải 192 câu mới hay độ phủ runtime.
+
+- Lô 228: thêm 3 biến thể chữ hoa đầu từ Effort, Good, Retreat, exact fingerprint. JSON render bổ sung 195 khóa. Đối chiếu Nhật v1.1.3 so với commit trước: 214 key mới; 196 khớp primary đều đã điền (183 thuộc delta), không phải full .277 extraction.

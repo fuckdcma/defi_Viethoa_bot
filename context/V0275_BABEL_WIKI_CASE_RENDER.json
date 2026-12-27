@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "checked_main": "cf564f6e76788ff1a09745fb64d578cb5fd1eba5",
-  "scope": "Independent hash-selected lowercase wiki lines extracted from user-provided multiline source, not translations copied from Babel, not new sentences. Exact lowercase keys distinct from existing uppercase catalog and primary; no loader/runtime test.",
+  "scope": "Independent hash-selected lowercase wiki lines extracted from user-provided multiline source, not translations copied from Babel, not new sentences. Exact lowercase keys distinct from existing uppercase catalog and primary; no loader/runtime test. Also three direct initial-capital source variants, independently fingerprint verified.",
   "reference": {
     "repo": "https://github.com/devjoi2018/defilade-babel",
     "commit": "80deac40dd2c5a65b4b59962624e0b2acb1d28e5",
@@ -15,7 +15,9 @@
     "primary_overlap": 0,
     "pot_overlap": 0,
     "runtime_pass": 0,
-    "runtime_priority": 11
+    "runtime_priority": 11,
+    "standalone_case_translated": 3,
+    "total_translated": 52
   },
   "candidates": [
     {
@@ -1039,5 +1041,55 @@
       "reason": "Dạng tên trang bị/định danh chuẩn không dịch, giữ nguyên chữ thường trong nguồn; engine có thể đổi chữ hoa."
     }
   ],
-  "flat_export": "context/render_supplement/V0275_V0277_COMPOSED_UI.json"
+  "flat_export": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
+  "standalone_case_candidates": [
+    {
+      "english": "Effort",
+      "vi": "Hướng chủ yếu",
+      "fingerprint": "035b9ae578574cdf",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4094,
+          "english": "effort",
+          "vi": "hướng chủ yếu",
+          "method": "initial_upper"
+        }
+      ],
+      "note": "Exact fingerprint independently selected; direct initial-capital variant of user source label, referent not verified (AI general effort in source).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "Good",
+      "vi": "Tốt",
+      "fingerprint": "0c6ad70beb3a7e76",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4314,
+          "english": "good",
+          "vi": "tốt",
+          "method": "initial_upper"
+        }
+      ],
+      "note": "Exact fingerprint independently selected; direct initial-capital variant of user source label, referent not verified (quality/status).",
+      "runtime": "PENDING"
+    },
+    {
+      "english": "Retreat",
+      "vi": "Rút lui",
+      "fingerprint": "008bec353de180da",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5104,
+          "english": "retreat",
+          "vi": "rút lui",
+          "method": "initial_upper"
+        }
+      ],
+      "note": "Exact fingerprint independently selected; direct initial-capital variant of user source label, referent not verified (retreat status).",
+      "runtime": "PENDING"
+    }
+  ]
 }
