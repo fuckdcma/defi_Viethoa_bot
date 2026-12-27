@@ -1,0 +1,55 @@
+{
+  "build": "27690032",
+  "scope": "Graphics-only animation sampling labels, retain exact ratio meaning. Review-only.",
+  "new_base_proposals": [
+    {
+      "english": "1 IN 2",
+      "base_vi": "Mỗi 2 nhịp",
+      "proposed_vi": "1 lần/2 nhịp",
+      "reason": "perf_zoom #23 render animation sampling rate, explicit one update in two ticks. Preserve both numeric source tokens.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_zoom.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 100258
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "1 IN 3",
+      "base_vi": "Mỗi 3 nhịp",
+      "proposed_vi": "1 lần/3 nhịp",
+      "reason": "perf_zoom #24 render animation sampling rate, explicit one update in three ticks.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_zoom.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 100262
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "1 IN 4",
+      "base_vi": "Mỗi 4 nhịp",
+      "proposed_vi": "1 lần/4 nhịp",
+      "reason": "perf_zoom #25 render animation sampling rate, explicit one update in four ticks.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_zoom.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 100266
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
