@@ -469,3 +469,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 225: xuất riêng JSON phẳng 143 ứng viên render mới duy nhất từ 61 nhóm Nhật + 84 nhóm Babel − 2 trùng. Không trộn primary/POT, không coi đã kiểm thử game; giữ FPS nguyên dạng riêng.
 
 - Lô 226: đồng bộ tiêu đề Wiki chữ thường/chữ hoa theo nguồn Babel fingerprint exact: xe tải bị phá hủy, đợt tiến công, công sự, hàng tiếp tế, dây kéo thương binh, không kích, tác dụng cấp bậc.
+
+- Lô 227: thêm 49 biến thể tiêu đề Cẩm nang chữ thường khớp fingerprint Babel và nguồn user, 6 tên giữ nguyên. JSON render bổ sung hiện có 192 khóa khác nguồn, độc lập với 30.022 primary và 12.042 catalog. Không phải 192 câu mới hay độ phủ runtime.
