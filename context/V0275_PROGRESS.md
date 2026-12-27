@@ -390,3 +390,6 @@ Lô 193: thêm 12 quyết định dạng nguồn có bằng chứng (tên bản 
 Lô 194: thêm 18 nhãn/cụm nguồn-only theo nghĩa cụ thể của vật thể, UI và quân y, kèm refs/ghi rõ chưa xác nhận callsite. Chi tiết context/batches/V0275_194.json.
 
 Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu tiên UI, quân hàm, âm thanh và đồ họa. Chưa xác nhận hiển thị thực tế. Chi tiết context/batches/V0275_195.json.
+
+### Lô 196 — phân biệt preset đồ họa và nhãn đối chiếu
+- 5 khóa mới, 3 chỉnh sửa. POTATO = TỐI THIỂU; ULTRA LOW = SIÊU THẤP; EXTREME = CỰC HẠN. BATTLES ở Performance Lab = TRẬN THỬ.

@@ -1,0 +1,91 @@
+{
+  "batch": 196,
+  "base": "28754a668b8bf13208901430816fa04b567caaae",
+  "mode": "translation_review",
+  "new": 5,
+  "revised": 3,
+  "notes": [
+    "Hướng dẫn cộng đồng https://allthings.how/defilade-graphics-settings/ với ảnh menu và thứ tự preset; không phải kiểm thử trực tiếp.",
+    "5 khóa viết tắt chỉ đối chiếu nguồn, chưa runtime."
+  ],
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3978,
+      "key": "POTATO",
+      "before": "SIÊU THẤP",
+      "after": "TỐI THIỂU",
+      "reason": "POT quality.gd:65 and guide graphics-settings distinguish lowest from ULTRA LOW."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4204,
+      "key": "EXTREME",
+      "before": "CỰC CAO",
+      "after": "CỰC HẠN",
+      "reason": "POT quality.gd:66 and guide distinguish last preset from ULTRA MAX."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1047,
+      "key": "BATTLES",
+      "before": "CÁC TRẬN ĐẤU",
+      "after": "TRẬN THỬ",
+      "reason": "POT perf_lab_panel.gd:39; Performance Lab preset selection, not match history."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4119,
+      "key": "eta",
+      "before": "",
+      "after": "dự kiến đến",
+      "reason": "Match ETA exact UI; lowercase source only."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4820,
+      "key": "obj",
+      "before": "",
+      "after": "mục tiêu",
+      "reason": "Source occurrence obj:KEEP ALIVE; lowercase abbreviated label, provisional."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5374,
+      "key": "sq",
+      "before": "",
+      "after": "tiểu đội",
+      "reason": "Match SQ exact Game; lowercase source only."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5633,
+      "key": "ugv",
+      "before": "",
+      "after": "robot mặt đất",
+      "reason": "Match UGV exact UI label; lowercase source only."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5675,
+      "key": "veh",
+      "before": "",
+      "after": "xe",
+      "reason": "Match source veh in count labels; lowercase source only."
+    }
+  ]
+}
