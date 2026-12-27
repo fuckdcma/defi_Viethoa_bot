@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "base": "ad1c00c4e1f4c7eb2339a3f1b87bebe0a5aa87bc",
+  "base": "20bbdba929f4ac737ab707df64fadf0aa667fb09",
   "note": "Quyết định từng khóa có bằng chứng cụ thể về dạng nguyên văn/định danh chuẩn/tên riêng/record, không khẳng định các mục này không hiển thị. Đối chiếu bổ sung 109 tên ghép với basename script của POT cùng build, giữ định danh; khi có context hiển thị khác phải rà lại. Bổ sung 36 quyết định exact theo shader/số La Mã/tên địa danh/kỹ thuật xương và trường log; không coi nhóm là chứng minh không hiển thị. Bổ sung 43 quyết định từ tên nhóm mô hình exact, danh xưng/viết tắt và trường kỹ thuật; không tự đánh dấu không hiển thị. Bổ sung 48 mục dạng mẫu compact/prefix/đường dẫn có literal, không khẳng định không hiển thị.",
   "counts": {
     "keep_source_form_pot": 342,
@@ -38,15 +38,15 @@
     "keep_source_form_format_unit": 7,
     "keep_source_form_generated_identifier": 51,
     "keep_source_form_script_identifier": 109,
-    "keep_source_form_field_name": 11,
+    "keep_source_form_field_name": 19,
     "keep_source_form_compound_label": 109,
     "designation": 1,
     "accepted_loanword": 1,
     "keep_source_form_stylized_name": 31,
     "keep_source_form_roman_numeral": 9
   },
-  "total": 2978,
-  "remaining_pending": 2536,
+  "total": 2986,
+  "remaining_pending": 2503,
   "row_fields": [
     "path",
     "ordinal",
@@ -17921,6 +17921,54 @@
       586,
       "keep_source_form_compact_format",
       "GAMBIT là tên chỉ huy AI (delta 06_PatchNotes), F%d %s là mẫu mã; giữ danh xưng và format."
+    ],
+    [
+      "Translated/05_Review.json",
+      4156,
+      "keep_source_form_field_name",
+      "JSON/GDScript boolean false; dạng từ khóa literal, không phải câu; giữ nguyên nếu dùng làm token, chưa xác định callsite hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5612,
+      "keep_source_form_field_name",
+      "JSON/GDScript boolean true; dạng từ khóa literal, giữ nguyên nếu làm token, chưa xác định callsite hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      4932,
+      "keep_source_form_field_name",
+      "Review:2237 dùng pid để ghi ID tiến trình máy khách; giữ tên trường PID."
+    ],
+    [
+      "Translated/05_Review.json",
+      5160,
+      "keep_source_form_field_name",
+      "01_Game:4344 dạng viết tắt RTS giữ nguyên và 01_Game:4593 GIAO TRANH RTS; Review:3050–3053 dùng tiền tố [rts]. Giữ mã."
+    ],
+    [
+      "Translated/05_Review.json",
+      4980,
+      "keep_source_form_field_name",
+      "Review:384–385 dùng tiền tố [campaign-pows]; POWs là viết tắt, giữ token trường, không chứng minh không hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5109,
+      "keep_source_form_field_name",
+      "Ký hiệu chuẩn kênh màu red/green/blue/alpha; không phải từ tự nhiên, giữ literal kỹ thuật."
+    ],
+    [
+      "Translated/05_Review.json",
+      5382,
+      "keep_source_form_field_name",
+      "Viết tắt Super-Sampling Anti-Aliasing đồ họa; dùng nguyên dạng ký hiệu, không suy vị trí hiển thị."
+    ],
+    [
+      "Translated/05_Review.json",
+      5473,
+      "keep_source_form_field_name",
+      "02_UI:2931 TAA là viết tắt Temporal Anti-Aliasing; giữ dạng token chữ thường, không tự đổi mã."
     ]
   ]
 }
