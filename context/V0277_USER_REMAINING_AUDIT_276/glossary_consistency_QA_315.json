@@ -1,0 +1,512 @@
+{
+  "build": "27690032",
+  "blocked_candidate_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2310,
+      "english": "what it is\n- you hold your HQ against waves that never stop. every wave is bigger than the last and comes at you a different way\n- it is a FRONTLINES war on a new map every time, with the same supply, units, bases and reserve. the other side is the waves\n- the war only ends when your HQ falls, so it is all about how long you can hold\n\nwhere you stand\n- your HQ is at your end of the map and what you buy comes in there, the same as in FRONTLINES\n- you start with a FOB out towards them, with a digger and some infantry behind it for each player\n- their ground runs along their edge. your units cant go in there and they build nothing there either\n\nthe quiet\n- before the first wave you get time to dig in, 5:00 unless you change it\n- the bar at the top of the screen shows THE QUIET and its clock\n- START NOW on that bar ends the wait and the first wave comes 10 seconds later. in co-op only the host has it\n\nthe waves\n- before every wave the warning goes up with WAVE and its number, 30 seconds before they come on unless you change it\n- red marker arrows on the map show where each group of the wave is coming from\n- wave one is 2 IFVs full of men. every wave after it is 70% bigger\n- tanks come from wave 3, mortars from wave 3, the TOS from wave 5 and helicopters from wave 7\n- the next wave comes when 70% of the last one is out of the fight or when the wave timer runs out, whichever is first. the timer is 2:00 for the first wave and 20 seconds longer every wave\n- a wave the timer moved on from keeps fighting. what is left of a beaten one joins the next wave, or pulls back off the map when the next one needs the room\n- when a wave is too big for the map the rest of it waits off the map and comes on as the first ones fall. past that its guys get harder, they push harder and break later\n- while a wave is on, the bar shows its number, how strong it is next to the first one, how much of it is destroyed and where the next one gets called\n\nhow they attack\n- every wave picks a plan and a mix of units, so no two waves play out the same\n- the plans are FRONTAL, ONE FLANK ONLY, WIDE HOOK A LITTLE IN THE MIDDLE, PINCER, EVERYTHING, GRAND PINCER, THE PUNCH, THE BYPASS, FEINT AND BLOW, ECHELON, HAMMER AND ANVIL, SIEGE, INFILTRATION, RECON PULL, TWO AXES, BARRAGE AND STORM and AIR ASSAULT\n- the first four can come from wave one. the bigger plans wait until the waves are big enough for them\n- the mixes are MOTOR RIFLES, TANK FIST, LIGHT INFANTRY, RECON IN FORCE, FIRE FIRST, AIR AND ARMOUR and COMBINED ARMS\n- they dont sit back. they throw smoke, bring their vehicles up in front of the men as cover and keep coming\n\nthe waves on the page\n- PREP TIME is how long the quiet lasts, from 1:00 to 20:00. it starts at 5:00\n- NEXT WAVE AT is how much of a wave has to be out of the fight before the next one is called, from 60% to 95%. it starts at 70%\n- THE CALL is how long the warning stands before they come on, from none up to 2:00. it starts at 0:30\n- WAVE TIMER is the longest a wave fights before the next one comes anyway, beaten or not. it goes from 1:30 to 8:00 or OFF and starts at 2:00\n- TIMER GROWS is how much longer the timer gets every wave, from +0:10 up to +1:00, or THE SAME. it starts at +0:20\n- FIRST WAVE is 1 to 4 IFVs full of men. it starts at 2\n- GROWTH is how much bigger every wave is than the last, from +30% to +100%. it starts at +70%\n- CO-OP is how much stronger every friend on your side makes the waves, x1.5, x2 or x3 for each friend. it starts at x2\n- ARMOUR FROM is the first wave that can bring tanks, from wave 2 to wave 8. it starts at wave 3\n- AIR FROM is the first wave that can bring helicopters, from wave 4 to wave 12, or NEVER. it starts at wave 7\n- ON THE MAP AT ONCE is the most men of a wave that can be on the map, 60, 90 or 120. it starts at 90\n- HQ FALLS AFTER is how long they have to hold your HQ to take it, from 0:30 to 3:00. it starts at 1:00\n\ntheir plan on the page\n- TACTICS lists every plan they can use. turn off the ones you dont want, the last one always stays on\n- MIXES lists every mix of units they can bring, and you turn those on and off the same way\n- WARNING is what you see of their plan before they come on. it can be WHERE THEY COME ON, THE WHOLE PLAN with the way in to what each group is going for, or THEIR EDGE ONLY with just the clock and the edge of their ground\n\nyour side on the page\n- YOUR SIDE is the West or the East, and the waves are the other one\n- SUPPLY and MANPOWER are what you start with and what you earn, from 50% to 300% of what FRONTLINES gives. they start at 100%\n- WAVE PAY can be OFF, LOW, NORMAL or HIGH\n- FOB is how close to their ground your first FOB stands, NEAR, MID or FAR. it starts at MID\n- FOG OF WAR is ON or OFF\n\nthe map on the page\n- the map has the map generators own rows, BIOME, SIZE, CITIES, TOWNS, RIVERS, HILLS, WOODS and STARTS\n- NEW MAP rolls another one and the picture next to the rows shows it\n- the page keeps everything you set for the next time you play\n\nlosing\n- their men on foot on your HQ with none of yours there, for 1:00, and the HQ falls. the war is over\n- while they hold it the bar shows OUR HQ FALLS with its clock\n\nwith friends\n- in a MULTIPLAYER lobby pick DEFEND on the GAME row. its dials are on the WAVES card next to MATCH\n- everyone plays the West together against the waves\n- only the host changes the setup\n- every friend makes the waves stronger. at x2 two of you get waves twice the size, three get four times and four get eight times",
+      "old_candidate_sha256": "cb9ef849eb08aeb91a1d41527273a5c3d3619f26ba8914e1223ce77dea4ce669",
+      "new_candidate_sha256": "76725669e71a96884d897f5e75042e640c6cb203018177f2c4f2be5d766bbae8",
+      "reason": "Match exact MOTOR RIFLES and COMBINED ARMS force-mix labels. Old-loader percent blocker unchanged."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1659,
+      "english": "overview\n- you defend your HQ against waves that do not stop. every wave is larger than the last and uses a different plan\n- it is a FRONTLINES war on a new map every time, with the same supply, units, bases and reserve. the enemy side is the waves\n- the war ends only when your HQ falls\n\nstarting position\n- your HQ is at your end of the map, and what you buy arrives there, as in FRONTLINES\n- each player starts with a FOB out towards the enemy, with a digger and some infantry behind it\n- their ground runs along their edge of the map. your units cannot go there or build there\n\nthe quiet\n- before the first wave you have time to dig in, 5:00 unless you change it\n- the bar at the top of the screen shows THE QUIET and its clock\n- START NOW on that bar ends the wait, and the first wave comes 10 seconds later\n\nthe waves\n- before every wave a warning goes up with WAVE and its number, 30 seconds before they arrive unless you change it\n- red arrows on the map show where each group of the wave is coming from\n- wave one is 2 IFVs full of soldiers. every wave after it is 70% larger\n- tanks and mortars come from wave 3, the TOS from wave 5 and helicopters from wave 7\n- the next wave comes when 70% of the last one is out of the fight or when the wave timer runs out, whichever is first. the timer is 2:00 for the first wave and 20 seconds longer for every wave after it\n- a wave the timer moved on from keeps fighting. what is left of a beaten wave joins the next one, or pulls back off the map when the next one needs the room\n- when a wave is too large for the map, the rest of it waits off the map and comes on as the first groups fall. beyond that, the extra strength goes into its soldiers, who attack harder and hold out longer before they break\n- while a wave is on, the bar shows its number, its strength compared with the first wave, how much of it is destroyed and the point at which the next one is called\n\nhow they attack\n- every wave picks one plan and one mix of units\n- the plans are FRONTAL, ONE FLANK ONLY, WIDE HOOK A LITTLE IN THE MIDDLE, PINCER, EVERYTHING, GRAND PINCER, THE PUNCH, THE BYPASS, FEINT AND BLOW, ECHELON, HAMMER AND ANVIL, SIEGE, INFILTRATION, RECON PULL, TWO AXES, BARRAGE AND STORM and AIR ASSAULT\n- the first four can come from wave one. the larger plans wait until the waves are large enough for them\n- the mixes are MOTOR RIFLES, TANK FIST, LIGHT INFANTRY, RECON IN FORCE, FIRE FIRST, AIR AND ARMOUR and COMBINED ARMS\n- they use smoke and bring their vehicles up in front of their infantry as cover\n\nwave settings\n- PREP TIME is how long the quiet lasts, from 1:00 to 20:00. it starts at 5:00\n- NEXT WAVE AT is how much of a wave has to be out of the fight before the next one is called, from 60% to 95%. it starts at 70%\n- THE CALL is how long the warning stands before they arrive, from none up to 2:00. it starts at 0:30\n- WAVE TIMER is the longest a wave fights before the next one comes anyway, beaten or not. it goes from 1:30 to 8:00 or OFF and starts at 2:00\n- TIMER GROWS is how much longer the timer gets every wave, from +0:10 up to +1:00, or THE SAME. it starts at +0:20\n- FIRST WAVE is 1 to 4 IFVs full of soldiers. it starts at 2\n- GROWTH is how much larger every wave is than the last, from +30% to +100%. it starts at +70%\n- CO-OP is how much stronger every friend on your side makes the waves, x1.5, x2 or x3 for each friend. it starts at x2\n- ARMOUR FROM is the first wave that can bring tanks, from wave 2 to wave 8. it starts at wave 3\n- AIR FROM is the first wave that can bring helicopters, from wave 4 to wave 12, or NEVER. it starts at wave 7\n- ON THE MAP AT ONCE is the most soldiers of a wave that can be on the map, 60, 90 or 120. it starts at 90\n- HQ FALLS AFTER is how long they have to hold your HQ to take it, from 0:30 to 3:00. it starts at 1:00\n\ntactics settings\n- TACTICS lists every plan they can use. turn off the ones you do not want. the last one always stays on\n- MIXES lists every mix of units they can bring, turned on and off the same way\n- WARNING is what you see of their plan before they arrive. it can be WHERE THEY COME ON, THE WHOLE PLAN with the route of each group and what it is going for, or THEIR EDGE ONLY with just the clock and the edge of their ground\n\nside settings\n- YOUR SIDE is the West or the East, and the waves are the other side\n- SUPPLY and MANPOWER are what you start with and what you earn, from 50% to 300% of what FRONTLINES gives. they start at 100%\n- WAVE PAY is the supply you get for every wave you beat, OFF, LOW, NORMAL or HIGH\n- FOB is how close to their ground your first FOB stands, NEAR, MID or FAR. it starts at MID\n- FOG OF WAR is ON or OFF\n\nmap settings\n- the map has the rows of the map generator, BIOME, SIZE, CITIES, TOWNS, RIVERS, HILLS, WOODS and STARTS\n- NEW MAP makes another one, and the picture next to the rows shows it\n- the page keeps everything you set for the next time you play\n\nlosing\n- your HQ falls when their soldiers on foot hold it with none of yours there for 1:00. the war is over\n- while they hold it the bar shows OUR HQ FALLS with its clock",
+      "old_candidate_sha256": "371908ce72504f0d450eb9b28141ca35030e244cf74578bc465f6cb59d15b49c",
+      "new_candidate_sha256": "5799571e1e1d6d0353f33bd3a92dc3487748ad23fb1c25aa680279eca0354394",
+      "reason": "Match exact MOTOR RIFLES and COMBINED ARMS force-mix labels. Old-loader percent blocker unchanged."
+    }
+  ],
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 323,
+      "english": "a route takes %d waypoints at most",
+      "old_vi": "một tuyến đường có tối đa %d mốc lộ trình",
+      "new_vi": "một tuyến đường có tối đa %d điểm hành trình",
+      "reason": "Align exact WAYPOINTS title and proposed base lower-case alias; route nodes are not transit stops.",
+      "official_zh": "一条路线最多 %d 个路径点",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 269306
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 344,
+      "english": "adds a waypoint (ALT does too)",
+      "old_vi": "thêm một mốc lộ trình (ALT cũng có tác dụng)",
+      "new_vi": "thêm một điểm hành trình (ALT cũng có tác dụng)",
+      "reason": "Align exact WAYPOINTS title and proposed base lower-case alias; route nodes are not transit stops.",
+      "official_zh": "添加路径点（ALT 也可以）",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "453",
+          "type": "String",
+          "line": 50315
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 567,
+      "english": "Click the ground to add a waypoint for %s. Right-click takes the last one off.",
+      "old_vi": "Nhấp vào mặt đất để thêm mốc lộ trình cho %s. Nhấp chuột phải để bỏ mốc cuối cùng.",
+      "new_vi": "Nhấp vào mặt đất để thêm điểm hành trình cho %s. Nhấp chuột phải để bỏ điểm cuối cùng.",
+      "reason": "Align exact WAYPOINTS title and proposed base lower-case alias; route nodes are not transit stops.",
+      "official_zh": "点击地面，为%s添加路径点。右键点击撤掉最后一个。",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/sandbox.gdc",
+          "constant": "144",
+          "type": "String",
+          "line": 269062
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1235,
+      "english": "marksman",
+      "old_vi": "xạ thủ thiện xạ",
+      "new_vi": "lính thiện xạ",
+      "reason": "Exact existing MARKSMAN label Lính thiện xạ, distinguish SNIPER and remove tautology.",
+      "official_zh": "精确射手",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 276851
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 277485
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 302532
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 328551
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "213",
+          "type": "String",
+          "line": 329919
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1281,
+      "english": "MOTOR RIFLES",
+      "old_vi": "BỘ BINH CƠ GIỚI",
+      "new_vi": "BỘ BINH CƠ ĐỘNG",
+      "reason": "Official Chinese 摩托化步兵; distinguish game Motor group from mechanized IFV group.",
+      "official_zh": "摩托化步兵",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1988,
+      "english": "the mixes are MOTOR RIFLES, TANK FIST, LIGHT INFANTRY, RECON IN FORCE, FIRE FIRST, AIR AND ARMOUR and COMBINED ARMS",
+      "old_vi": "các tổ hợp là BỘ BINH CƠ GIỚI, MŨI THIẾT GIÁP, BỘ BINH NHẸ, TRINH SÁT CHIẾN ĐẤU, KHAI HỎA TRƯỚC, KHÔNG QUÂN VÀ THIẾT GIÁP, và HIỆP ĐỒNG BINH CHỦNG",
+      "new_vi": "các tổ hợp là BỘ BINH CƠ ĐỘNG, MŨI THIẾT GIÁP, BỘ BINH NHẸ, TRINH SÁT CHIẾN ĐẤU, KHAI HỎA TRƯỚC, KHÔNG QUÂN VÀ THIẾT GIÁP, và HIỆP ĐỒNG BINH CHỦNG",
+      "reason": "Align listed force-mix label with MOTOR RIFLES.",
+      "official_zh": "兵力组合有【摩托化步兵】、【坦克突击部队】、【轻步兵】、【武装侦察】、【火力先行】、【空与装甲部队】和【联合兵种】",
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1507,
+      "english": "move\n- right click the ground to send the selected soldiers and vehicles there\n- a squad selected whole marches there in its shape. other soldiers take cover if there is free cover within 4 m of the click, and stand in the open if there is none\n- on a move soldiers do not stop to fight. under fire they drop and get up again within a few seconds, and an enemy seen within 18 m gets a short burst before they run on\n- once there, a soldier holds the spot. he looks for cover within 11 m only when he is in danger\n- vehicles park in a ring around the click\n\nwaypoints\n- SHIFT or ALT and a right click adds a waypoint. a soldier, a vehicle or a squad can have up to 8\n- a plain right click clears the route\n\nattack move\n- on ATTACK MOVE a squad fights what it meets on the way, and covers the last 55 m in bounds\n- a base or a flag is taken when it changes hands. a house is taken when a soldier is inside and no enemy is left in or near it, and open ground when it has been quiet for a few seconds\n- every squad starts on DEFAULT ASSAULT, where a right click is a plain move. pick another assault play and a right click becomes an ATTACK MOVE. the plays are on the bar at the foot of the screen while one squad is selected\n\nsecure area\n- SECURE on the card, then a click, gives the squad an area to hold. the mouse wheel makes the circle larger or smaller, and a click on a house makes the house the area\n- the soldiers clear the area, then hold it from posts. with three or more, two of them walk to the far side of it every 40 seconds\n- it lasts until the next order. press SECURE again to end it\n\nstop\n- STOP has the selected soldiers and vehicles hold where they are. a soldier who is treating the wounded, manning a gun, digging or fetching ammunition carries on with it. its key is on the ORDERS page of CONTROLS",
+      "old_vi": "di chuyển\n- nhấp chuột phải vào mặt đất để đưa binh sĩ và phương tiện được chọn tới đó\n- khi chọn cả tiểu đội, họ hành quân theo đội hình. Binh sĩ khác tự tìm chỗ nấp nếu có chỗ trống trong phạm vi 4 m từ điểm nhấp, nếu không thì đứng ở ngoài trống\n- với lệnh di chuyển, binh sĩ không dừng lại giao chiến. Khi bị bắn, họ nằm xuống rồi đứng dậy trong vài giây; trong game bắn một loạt ngắn vào địch phát hiện trong phạm vi 18 m rồi chạy tiếp\n- khi đến nơi, binh sĩ giữ vị trí. Chỉ tìm chỗ nấp trong phạm vi 11 m khi gặp nguy hiểm\n- phương tiện đỗ thành vòng quanh điểm nhấp\n\nmốc lộ trình\n- giữ SHIFT hoặc ALT và nhấp chuột phải thêm mốc lộ trình. Một binh sĩ, một phương tiện hoặc một tiểu đội có tối đa 8 điểm\n- nhấp chuột phải thông thường xóa tuyến đã đặt\n\nvừa tiến vừa đánh\n- khi VỪA TIẾN VỪA ĐÁNH, tiểu đội giao chiến với địch gặp trên đường và tiến luân phiên 55 m cuối trong game\n- căn cứ hoặc cờ được chiếm khi đổi quyền kiểm soát. Nhà được chiếm khi một binh sĩ ở bên trong và không còn địch trong hoặc gần nhà; đất trống được chiếm khi yên tĩnh vài giây\n- tiểu đội bắt đầu với ĐỘT KÍCH MẶC ĐỊNH, khi đó nhấp chuột phải là lệnh di chuyển thường. Chọn phương án đột kích khác khiến nhấp chuột phải trở thành VỪA TIẾN VỪA ĐÁNH. Các phương án nằm trên thanh dưới màn hình khi chọn một tiểu đội\n\nkiểm soát khu vực\n- chọn KIỂM SOÁT trên thẻ rồi nhấp để giao khu vực cho tiểu đội giữ. Cuộn chuột để tăng giảm vòng tròn, nhấp nhà để chọn nhà làm khu vực\n- trong game, binh sĩ quét địch rồi giữ khu vực từ các vị trí. Khi có từ ba người, hai người đi tới phía xa của khu vực mỗi 40 giây\n- kéo dài tới khi nhận lệnh kế. Nhấn KIỂM SOÁT lần nữa để kết thúc\n\ndừng lại\n- DỪNG cho binh sĩ và phương tiện được chọn giữ vị trí. Binh sĩ đang điều trị thương binh, vận hành súng, đào hoặc lấy đạn vẫn tiếp tục nhiệm vụ. Phím tắt nằm trên trang MỆNH LỆNH của ĐIỀU KHIỂN",
+      "new_vi": "di chuyển\n- nhấp chuột phải vào mặt đất để đưa binh sĩ và phương tiện được chọn tới đó\n- khi chọn cả tiểu đội, họ hành quân theo đội hình. Binh sĩ khác tự tìm chỗ nấp nếu có chỗ trống trong phạm vi 4 m từ điểm nhấp, nếu không thì đứng ở ngoài trống\n- với lệnh di chuyển, binh sĩ không dừng lại giao chiến. Khi bị bắn, họ nằm xuống rồi đứng dậy trong vài giây; trong game bắn một loạt ngắn vào địch phát hiện trong phạm vi 18 m rồi chạy tiếp\n- khi đến nơi, binh sĩ giữ vị trí. Chỉ tìm chỗ nấp trong phạm vi 11 m khi gặp nguy hiểm\n- phương tiện đỗ thành vòng quanh điểm nhấp\n\nđiểm hành trình\n- giữ SHIFT hoặc ALT và nhấp chuột phải thêm điểm hành trình. Một binh sĩ, một phương tiện hoặc một tiểu đội có tối đa 8 điểm\n- nhấp chuột phải thông thường xóa tuyến đã đặt\n\nvừa tiến vừa đánh\n- khi VỪA TIẾN VỪA ĐÁNH, tiểu đội giao chiến với địch gặp trên đường và tiến luân phiên 55 m cuối trong game\n- căn cứ hoặc cờ được chiếm khi đổi quyền kiểm soát. Nhà được chiếm khi một binh sĩ ở bên trong và không còn địch trong hoặc gần nhà; đất trống được chiếm khi yên tĩnh vài giây\n- tiểu đội bắt đầu với ĐỘT KÍCH MẶC ĐỊNH, khi đó nhấp chuột phải là lệnh di chuyển thường. Chọn phương án đột kích khác khiến nhấp chuột phải trở thành VỪA TIẾN VỪA ĐÁNH. Các phương án nằm trên thanh dưới màn hình khi chọn một tiểu đội\n\nkiểm soát khu vực\n- chọn KIỂM SOÁT trên thẻ rồi nhấp để giao khu vực cho tiểu đội giữ. Cuộn chuột để tăng giảm vòng tròn, nhấp nhà để chọn nhà làm khu vực\n- trong game, binh sĩ quét địch rồi giữ khu vực từ các vị trí. Khi có từ ba người, hai người đi tới phía xa của khu vực mỗi 40 giây\n- kéo dài tới khi nhận lệnh kế. Nhấn KIỂM SOÁT lần nữa để kết thúc\n\ndừng lại\n- DỪNG cho binh sĩ và phương tiện được chọn giữ vị trí. Binh sĩ đang điều trị thương binh, vận hành súng, đào hoặc lấy đạn vẫn tiếp tục nhiệm vụ. Phím tắt nằm trên trang MỆNH LỆNH của ĐIỀU KHIỂN",
+      "reason": "Align exact WAYPOINTS title and proposed base lower-case alias; route nodes are not transit stops.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 354485
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1780,
+      "english": "recon team\n- the team has four soldiers. they are a marksman, a drone operator and two riflemen\n- the operator carries 4 FPV drones. select him and right click the ground to send his drones to that area. they go for vehicles first, and a battery lasts 82 seconds\n- select the operator and press FLY IT YOURSELF to fly a drone by hand. one drone flies at a time, and he does not fight while it is up. the keys are on the FLYING A DRONE page of CONTROLS\n- in FRONTLINES it costs 350 supply and 4 MEN\n\nsniper pair\n- the pair is a sniper with a bolt action magnum rifle and a spotter with a suppressed rifle. both wear ghillie suits\n- STEALTH keeps them hidden and OPEN FIRE lets them shoot\n- SCOPE puts you behind the thermal sight. the mouse aims and a click fires. the range is set 25 m at a time, and the laser reads it for you. the keys are on the THROUGH THE SCOPE page of CONTROLS\n- DRONE and a click sends the scout drone there, 35 m up, seeing 100 m around it for 180 seconds. the sniper fires at what it finds out to 196 m. RECALL brings it back\n- the West and the East can train it only while they have a RESEARCH building standing\n- in FRONTLINES it is the RECON SQUAD and costs 300 supply and 2 MEN\n\nspecial forces\n- the team has five soldiers at the top rank. they are a leader, a machine gunner, a sniper, an RPG gunner and a drone operator\n- each carries 10 magazines, 4 grenades and 2 smoke grenades. they never surrender and never break\n- click the card, then click a spot within 400 m of one of your bases. they come down by parachute. right click or ESC cancels\n- the West and the East can have one team at a time\n- DEFEND does not sell them. in FRONTLINES they cost 900 and land on your own ground, up to 150 m behind your front line",
+      "old_vi": "tổ trinh sát\n- tổ có bốn binh sĩ: một xạ thủ thiện xạ, một người điều khiển UAV và hai lính súng trường\n- người điều khiển mang 4 UAV FPV. Chọn nhân vật và nhấp chuột phải mặt đất để gửi UAV tới khu vực. Trong game, phương tiện được ưu tiên và pin có thời lượng 82 giây\n- chọn người điều khiển và nhấn TỰ ĐIỀU KHIỂN để tự lái UAV trong game. Mỗi lần một chiếc bay, nhân vật không giao chiến khi UAV đang bay. Phím tắt nằm trên trang ĐIỀU KHIỂN UAV của ĐIỀU KHIỂN\n- trong CHIẾN TUYẾN giá 350 điểm tiếp tế và 4 QUÂN SỐ\n\ncặp bắn tỉa\n- gồm lính bắn tỉa với súng trường magnum lên đạn bằng tay và người quan sát với súng giảm thanh. Cả hai mặc đồ ngụy trang ghillie\n- TÀNG HÌNH giữ họ ẩn nấp, KHAI HỎA cho phép bắn\n- ỐNG NGẮM đưa người chơi vào chế độ nhìn qua ống ngắm ảnh nhiệt trong game. Chuột ngắm và nhấp để bắn. Cự ly trong game đổi từng 25 m, laser đọc cự ly. Phím tắt ở trang QUA ỐNG NGẮM của ĐIỀU KHIỂN\n- chọn UAV rồi nhấp để gửi UAV trinh sát tới đó. Trong game, UAV ở độ cao 35 m, quan sát phạm vi 100 m xung quanh trong 180 giây. Lính bắn tỉa bắn mục tiêu phát hiện tới 196 m. THU HỒI gọi UAV về\n- phe Phương Tây và Phương Đông chỉ huấn luyện được khi công trình NGHIÊN CỨU hoạt động\n- trong CHIẾN TUYẾN là TIỂU ĐỘI TRINH SÁT, giá 300 điểm tiếp tế và 2 QUÂN SỐ\n\nlực lượng đặc nhiệm\n- tổ có năm binh sĩ quân hàm cao nhất: tổ trưởng, xạ thủ súng máy, lính bắn tỉa, xạ thủ RPG và người điều khiển UAV\n- mỗi binh sĩ mang 10 băng đạn, 4 lựu đạn và 2 lựu đạn khói. Họ không đầu hàng và không suy sụp sĩ khí trong game\n- nhấp thẻ rồi nhấp vị trí trong phạm vi 400 m của căn cứ. Họ nhảy dù xuống. Nhấp chuột phải hoặc ESC để hủy\n- phe Phương Tây và Phương Đông mỗi lần có một tổ\n- PHÒNG THỦ không bán tổ này. Trong CHIẾN TUYẾN giá 900 và đổ quân trên địa bàn của bạn, tới 150 m phía sau chiến tuyến",
+      "new_vi": "tổ trinh sát\n- tổ có bốn binh sĩ: một lính thiện xạ, một người điều khiển UAV và hai lính súng trường\n- người điều khiển mang 4 UAV FPV. Chọn nhân vật và nhấp chuột phải mặt đất để gửi UAV tới khu vực. Trong game, phương tiện được ưu tiên và pin có thời lượng 82 giây\n- chọn người điều khiển và nhấn TỰ ĐIỀU KHIỂN để tự lái UAV trong game. Mỗi lần một chiếc bay, nhân vật không giao chiến khi UAV đang bay. Phím tắt nằm trên trang ĐIỀU KHIỂN UAV của ĐIỀU KHIỂN\n- trong CHIẾN TUYẾN giá 350 điểm tiếp tế và 4 QUÂN SỐ\n\ncặp bắn tỉa\n- gồm lính bắn tỉa với súng trường magnum lên đạn bằng tay và người quan sát với súng giảm thanh. Cả hai mặc đồ ngụy trang ghillie\n- TÀNG HÌNH giữ họ ẩn nấp, KHAI HỎA cho phép bắn\n- ỐNG NGẮM đưa người chơi vào chế độ nhìn qua ống ngắm ảnh nhiệt trong game. Chuột ngắm và nhấp để bắn. Cự ly trong game đổi từng 25 m, laser đọc cự ly. Phím tắt ở trang QUA ỐNG NGẮM của ĐIỀU KHIỂN\n- chọn UAV rồi nhấp để gửi UAV trinh sát tới đó. Trong game, UAV ở độ cao 35 m, quan sát phạm vi 100 m xung quanh trong 180 giây. Lính bắn tỉa bắn mục tiêu phát hiện tới 196 m. THU HỒI gọi UAV về\n- phe Phương Tây và Phương Đông chỉ huấn luyện được khi công trình NGHIÊN CỨU hoạt động\n- trong CHIẾN TUYẾN là TIỂU ĐỘI TRINH SÁT, giá 300 điểm tiếp tế và 2 QUÂN SỐ\n\nlực lượng đặc nhiệm\n- tổ có năm binh sĩ quân hàm cao nhất: tổ trưởng, xạ thủ súng máy, lính bắn tỉa, xạ thủ RPG và người điều khiển UAV\n- mỗi binh sĩ mang 10 băng đạn, 4 lựu đạn và 2 lựu đạn khói. Họ không đầu hàng và không suy sụp sĩ khí trong game\n- nhấp thẻ rồi nhấp vị trí trong phạm vi 400 m của căn cứ. Họ nhảy dù xuống. Nhấp chuột phải hoặc ESC để hủy\n- phe Phương Tây và Phương Đông mỗi lần có một tổ\n- PHÒNG THỦ không bán tổ này. Trong CHIẾN TUYẾN giá 900 và đổ quân trên địa bàn của bạn, tới 150 m phía sau chiến tuyến",
+      "reason": "Exact existing MARKSMAN label Lính thiện xạ, distinguish SNIPER and remove tautology.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 354377
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1805,
+      "english": "rifle squad\n- the squad has nine soldiers. five are riflemen, and the others are an RPG gunner, a medic, a marksman and a support soldier who carries an ammunition crate\n- the West carries M4 rifles. the East and the REBELS carry AK rifles\n- the medic treats a wounded soldier in about 6 seconds, half the time anyone else takes\n- in a skirmish it trains in about 40 seconds at one barracks\n- in FRONTLINES it costs 450 supply and 9 MEN\n\nmg team\n- the team has five soldiers. two are machine gunners, one is a rifleman and two are support soldiers who carry ammunition crates\n- each gunner has a PKM with a 100 round belt and takes 6.2 seconds to reload\n- machine gunners also fire at helicopters\n- in FRONTLINES it costs 375 supply and 5 MEN\n\nsupport squad\n- the squad has three soldiers, an engineer and two riflemen with 3 magazines each. it is the cheapest squad\n- they break under fire sooner than other squads\n- they build defences and tunnels 10% quicker, and the engineer mends the tracks of a vehicle\n- in FRONTLINES it costs 150 supply and 3 MEN",
+      "old_vi": "tiểu đội bộ binh\n- tiểu đội có chín binh sĩ. Năm lính súng trường, những người còn lại gồm xạ thủ RPG, quân y, xạ thủ thiện xạ và binh sĩ chi viện mang hòm đạn\n- phe Phương Tây mang súng trường M4. Phương Đông và NỔI DẬY mang súng trường AK\n- quân y điều trị thương binh trong khoảng 6 giây, bằng một nửa thời gian của người khác\n- trong Giao tranh, huấn luyện khoảng 40 giây tại một doanh trại\n- trong CHIẾN TUYẾN giá 450 điểm tiếp tế và 9 QUÂN SỐ\n\nkhẩu đội súng máy\n- tổ có năm binh sĩ. Hai xạ thủ súng máy, một lính súng trường và hai binh sĩ chi viện mang hòm đạn\n- mỗi xạ thủ có PKM với dây đạn 100 viên, thay đạn trong 6,2 giây trong game\n- xạ thủ súng máy cũng bắn trực thăng\n- trong CHIẾN TUYẾN giá 375 điểm tiếp tế và 5 QUÂN SỐ\n\ntiểu đội chi viện\n- tiểu đội có ba binh sĩ: một công binh và hai lính súng trường với 3 băng đạn mỗi người. Đây là tiểu đội rẻ nhất\n- mất tinh thần dưới hỏa lực sớm hơn tiểu đội khác\n- họ xây công trình phòng thủ và đào đường hầm nhanh hơn 10%, công binh sửa bánh xích phương tiện\n- trong CHIẾN TUYẾN giá 150 điểm tiếp tế và 3 QUÂN SỐ",
+      "new_vi": "tiểu đội bộ binh\n- tiểu đội có chín binh sĩ. Năm lính súng trường, những người còn lại gồm xạ thủ RPG, quân y, lính thiện xạ và binh sĩ chi viện mang hòm đạn\n- phe Phương Tây mang súng trường M4. Phương Đông và NỔI DẬY mang súng trường AK\n- quân y điều trị thương binh trong khoảng 6 giây, bằng một nửa thời gian của người khác\n- trong Giao tranh, huấn luyện khoảng 40 giây tại một doanh trại\n- trong CHIẾN TUYẾN giá 450 điểm tiếp tế và 9 QUÂN SỐ\n\nkhẩu đội súng máy\n- tổ có năm binh sĩ. Hai xạ thủ súng máy, một lính súng trường và hai binh sĩ chi viện mang hòm đạn\n- mỗi xạ thủ có PKM với dây đạn 100 viên, thay đạn trong 6,2 giây trong game\n- xạ thủ súng máy cũng bắn trực thăng\n- trong CHIẾN TUYẾN giá 375 điểm tiếp tế và 5 QUÂN SỐ\n\ntiểu đội chi viện\n- tiểu đội có ba binh sĩ: một công binh và hai lính súng trường với 3 băng đạn mỗi người. Đây là tiểu đội rẻ nhất\n- mất tinh thần dưới hỏa lực sớm hơn tiểu đội khác\n- họ xây công trình phòng thủ và đào đường hầm nhanh hơn 10%, công binh sửa bánh xích phương tiện\n- trong CHIẾN TUYẾN giá 150 điểm tiếp tế và 3 QUÂN SỐ",
+      "reason": "Exact existing MARKSMAN label Lính thiện xạ, distinguish SNIPER and remove tautology.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 354361
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2544,
+      "english": "wheeled carrier\n- the West has the M1130 Stryker and the East the BTR-80\n- each has a crew of three, carries ten inside and has six riding on the roof. the soldiers get out at the back of the Stryker and at the sides of the BTR\n- the Stryker has a remote 12.7 mm machine gun that reaches 92 m and hurts light vehicles\n- the BTR has a 14.5 mm gun that reaches 98 m and a machine gun beside it. its gun also hurts carriers, fighting vehicles and air defence\n- neither gun can hurt a tank. three rockets on the front destroy either one, two on the side or one from behind\n- in FRONTLINES the MOTOR SQUAD is a carrier with its soldiers. it costs 1400 supply and 17 MEN\n\ninfantry fighting vehicle\n- the West has the M2A3 Bradley and the East the BMP-3\n- each has a crew of three and carries ten inside. four ride on the roof of the Bradley and six on the BMP\n- the cannon reaches 115 m and fires 30 rounds before a 9 second reload. against armour it does half damage, so it takes 24 rounds into the front of a tank\n- it carries 4 missiles that reach 18 to 216 m. it fires them only when it has stopped, and it stands still while it guides one\n- the BMP-3 also has a 100 mm gun that reaches 150 m\n- in a skirmish the missile reaches 194 m and one in four goes wide\n- a tank shell that hits a BMP-3 destroys it. a Bradley takes two, or one from behind\n- in FRONTLINES the MECH SQUAD is a fighting vehicle with its soldiers. it costs 1700 supply and 17 MEN, and there the cannon reaches 184 m and the missile 345 m",
+      "old_vi": "xe chở quân bánh lốp\n- phe Phương Tây có M1130 Stryker, Phương Đông có BTR-80\n- mỗi xe có kíp ba người, chở mười người bên trong và sáu trên nóc. Binh sĩ xuống phía sau Stryker và hai bên BTR\n- Stryker có súng máy điều khiển từ xa 12,7 mm, tầm 92 m và gây sát thương cho xe nhẹ trong game\n- BTR có súng 14,5 mm tầm 98 m và súng máy đồng trục. Súng chính cũng gây sát thương xe chở quân, xe chiến đấu bộ binh và xe phòng không\n- cả hai không gây sát thương cho xe tăng. Trong game, ba quả rốc-két chính diện, hai quả sườn hoặc một quả từ phía sau phá hủy một trong hai xe\n- trong CHIẾN TUYẾN, TIỂU ĐỘI CƠ GIỚI gồm xe chở quân cùng binh sĩ, giá 1400 điểm tiếp tế và 17 QUÂN SỐ\n\nxe chiến đấu bộ binh\n- phe Phương Tây có M2A3 Bradley, Phương Đông có BMP-3\n- mỗi xe có kíp ba người và chở mười người trong xe. Bốn người ngồi trên nóc Bradley, sáu trên BMP\n- pháo tự động tầm 115 m, bắn 30 viên trước khi nạp lại 9 giây. Trong game, đối với giáp chỉ gây nửa sát thương, cần 24 phát trúng chính diện xe tăng\n- mang 4 tên lửa tầm 18 đến 216 m. Trong game, chỉ bắn khi xe đã dừng và xe đứng yên khi điều khiển đường bay\n- BMP-3 còn có pháo 100 mm, tầm 150 m\n- trong Giao tranh, tên lửa tầm 194 m, một trong bốn quả bắn trượt\n- trong game, một viên đạn xe tăng trúng BMP-3 phá hủy xe. Bradley chịu hai viên, hoặc một viên từ phía sau\n- trong CHIẾN TUYẾN, TIỂU ĐỘI BỘ BINH CƠ GIỚI gồm xe chiến đấu bộ binh cùng binh sĩ, giá 1700 điểm tiếp tế và 17 QUÂN SỐ; tầm pháo 184 m, tên lửa 345 m",
+      "new_vi": "xe chở quân bánh lốp\n- phe Phương Tây có M1130 Stryker, Phương Đông có BTR-80\n- mỗi xe có kíp ba người, chở mười người bên trong và sáu trên nóc. Binh sĩ xuống phía sau Stryker và hai bên BTR\n- Stryker có súng máy điều khiển từ xa 12,7 mm, tầm 92 m và gây sát thương cho xe nhẹ trong game\n- BTR có súng 14,5 mm tầm 98 m và súng máy đồng trục. Súng chính cũng gây sát thương xe chở quân, xe chiến đấu bộ binh và xe phòng không\n- cả hai không gây sát thương cho xe tăng. Trong game, ba quả rốc-két chính diện, hai quả sườn hoặc một quả từ phía sau phá hủy một trong hai xe\n- trong CHIẾN TUYẾN, TIỂU ĐỘI BỘ BINH CƠ ĐỘNG gồm xe chở quân cùng binh sĩ, giá 1400 điểm tiếp tế và 17 QUÂN SỐ\n\nxe chiến đấu bộ binh\n- phe Phương Tây có M2A3 Bradley, Phương Đông có BMP-3\n- mỗi xe có kíp ba người và chở mười người trong xe. Bốn người ngồi trên nóc Bradley, sáu trên BMP\n- pháo tự động tầm 115 m, bắn 30 viên trước khi nạp lại 9 giây. Trong game, đối với giáp chỉ gây nửa sát thương, cần 24 phát trúng chính diện xe tăng\n- mang 4 tên lửa tầm 18 đến 216 m. Trong game, chỉ bắn khi xe đã dừng và xe đứng yên khi điều khiển đường bay\n- BMP-3 còn có pháo 100 mm, tầm 150 m\n- trong Giao tranh, tên lửa tầm 194 m, một trong bốn quả bắn trượt\n- trong game, một viên đạn xe tăng trúng BMP-3 phá hủy xe. Bradley chịu hai viên, hoặc một viên từ phía sau\n- trong CHIẾN TUYẾN, TIỂU ĐỘI BỘ BINH CƠ GIỚI gồm xe chiến đấu bộ binh cùng binh sĩ, giá 1700 điểm tiếp tế và 17 QUÂN SỐ; tầm pháo 184 m, tên lửa 345 m",
+      "reason": "Exact wiki source calls the wheeled carrier group MOTOR SQUAD, distinct from MECH SQUAD in same body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 354417
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "ordinal": 148,
+      "english": "Motor squad",
+      "old_vi": "Tiểu đội bộ binh cơ động bằng ô tô",
+      "new_vi": "Tiểu đội bộ binh cơ động",
+      "reason": "Wiki MOTOR SQUAD is APC with soldiers, not ordinary car transport; distinct from IFV MECH SQUAD.",
+      "official_zh": null,
+      "script_refs": []
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 805,
+      "english": "%d mech squad(s) held for an operation's flank let go: %s",
+      "old_vi": "%d tiểu đội cơ giới được giữ cho sườn của chiến dịch đã được thả: %s",
+      "new_vi": "%d tiểu đội bộ binh cơ giới được giữ cho sườn của chiến dịch đã được thả: %s",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_thrust.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 9848
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 806,
+      "english": "%d mech squad(s) of %d wanted%s; the echelon %d first, %d second, %d in pairs; %d on foot",
+      "old_vi": "%d tiểu đội cơ giới trong %d cần thiết%s; bậc thang %d trước, %d sau, %d theo cặp; %d đi bộ",
+      "new_vi": "%d tiểu đội bộ binh cơ giới trong %d cần thiết%s; bậc thang %d trước, %d sau, %d theo cặp; %d đi bộ",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_thrust.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 9524
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2310,
+      "english": "a marksman was seen",
+      "old_vi": "đã thấy một xạ thủ thiện xạ",
+      "new_vi": "đã thấy một lính thiện xạ",
+      "reason": "Exact existing MARKSMAN label Lính thiện xạ, distinguish SNIPER and remove tautology.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/rts_picture.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 232755
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4311,
+      "english": "Four full rifle squads a side, with their rockets, medics and marksmen.",
+      "old_vi": "Mỗi phe có bốn tiểu đội bộ binh đủ quân, cùng rốc-két, quân y và xạ thủ thiện xạ.",
+      "new_vi": "Mỗi phe có bốn tiểu đội bộ binh đủ quân, cùng rốc-két, quân y và lính thiện xạ.",
+      "reason": "Exact existing MARKSMAN label Lính thiện xạ, distinguish SNIPER and remove tautology.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/bench_battles.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 248069
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5245,
+      "english": "its mech squads",
+      "old_vi": "các tiểu đội cơ giới của bên đó",
+      "new_vi": "các tiểu đội bộ binh cơ giới của bên đó",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_thrust.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 9520
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5778,
+      "english": "motor squad",
+      "old_vi": "tiểu đội bộ binh cơ động bằng ô tô",
+      "new_vi": "tiểu đội bộ binh cơ động",
+      "reason": "Wiki MOTOR SQUAD is APC with soldiers, not ordinary car transport; distinct from IFV MECH SQUAD.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_economy.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 4818
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6144,
+      "english": "no mechanised squad could be put down",
+      "old_vi": "không đặt được tiểu đội cơ giới",
+      "new_vi": "không đặt được tiểu đội bộ binh cơ giới",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_mech_test.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 80579
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8299,
+      "english": "that is enough waypoints",
+      "old_vi": "đã đạt giới hạn mốc lộ trình",
+      "new_vi": "đã đạt giới hạn điểm hành trình",
+      "reason": "Align exact WAYPOINTS title and proposed base lower-case alias; route nodes are not transit stops.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_waypoints.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 173425
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 1623,
+      "english": "[nettest] %s  the mechanised squad's fourteen aboard on the joiner as on the host (host %d, joiner %d)",
+      "old_vi": "[nettest] %s  mười bốn lính tiểu đội cơ giới trên xe ở máy khách như máy chủ (máy chủ %d, máy khách %d)",
+      "new_vi": "[nettest] %s  mười bốn lính tiểu đội bộ binh cơ giới trên xe ở máy khách như máy chủ (máy chủ %d, máy khách %d)",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_mech_test.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 80615
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 1873,
+      "english": "[nettest] child: two MOVE waypoints for %d men",
+      "old_vi": "[nettest] child: hai mốc lộ trình DI CHUYỂN cho %d binh sĩ",
+      "new_vi": "[nettest] child: hai điểm hành trình DI CHUYỂN cho %d binh sĩ",
+      "reason": "Align exact WAYPOINTS title and proposed base lower-case alias; route nodes are not transit stops.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "constant": "566",
+          "type": "String",
+          "line": 61985
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 1935,
+      "english": "[nettest] FAIL  mech squad: %s",
+      "old_vi": "[nettest] FAIL  tiểu đội cơ giới: %s",
+      "new_vi": "[nettest] FAIL  tiểu đội bộ binh cơ giới: %s",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_mech_test.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 80607
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 2147,
+      "english": "[nettest] host: mech squad staged: %d aboard, %d on the roof, %d rockets off the roof, takes %s",
+      "old_vi": "[nettest] máy chủ: tạo mẫu tiểu đội cơ giới: %d trong xe, %d trên nóc, %d rốc-két bắn từ nóc, hoạt ảnh %s",
+      "new_vi": "[nettest] máy chủ: tạo mẫu tiểu đội bộ binh cơ giới: %d trong xe, %d trên nóc, %d rốc-két bắn từ nóc, hoạt ảnh %s",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_mech_test.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 80587
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 2511,
+      "english": "[nettest] SKIP  mech squad: the stage did not finish (step %d) -- a longer --nettest=",
+      "old_vi": "[nettest] SKIP  tiểu đội cơ giới: bước thử chưa hoàn tất (bước %d) -- --nettest= dài hơn",
+      "new_vi": "[nettest] SKIP  tiểu đội bộ binh cơ giới: bước thử chưa hoàn tất (bước %d) -- --nettest= dài hơn",
+      "reason": "Established MECH SQUAD term; distinguish MOTOR SQUAD using APC and MECH SQUAD using IFV in exact wiki body.",
+      "official_zh": null,
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_mech_test.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 80611
+        }
+      ]
+    }
+  ],
+  "new_base_proposals": [
+    "1 DRONE",
+    "A camo net keeps drones off whatever is under it, and a tank pit lets a tank, an APC or a gun fight with only the turret showing.",
+    "A camouflage net that keeps drones off what is under it.",
+    "A camouflage net. It keeps drones off what is under it.",
+    "A cheap drone called in on a tank, a building (even a chosen floor) or the ground. It flies in low and slow and crashes into what you aim it at, then goes off like the heavy artillery. Machine guns can bring it down.",
+    "A drone operator. Double-click or right-click him to send his drones at a patch of ground.",
+    "A drone operator. Right-click him to send his drones at a patch of ground. Select him and press FLY IT YOURSELF to fly one in yourself.",
+    "A land drone with two bombs strapped on its back and nobody aboard. Drive it up to them and press DETONATE.",
+    "A marksman, a drone operator and two riflemen. Sees first.",
+    "A marksman, a drone operator and two riflemen: eyes out ahead of everyone else.",
+    "A roof over a dug trench. Drag to face it. Mortars and drones can't get in. Five tank rounds bring it down.",
+    "A scouting team of a marksman, a drone operator and two riflemen.",
+    "A special forces team: five men at the top rank, a team leader, a machine gunner, a sniper, an RPG gunner and a drone operator. They come down by parachute where you click.",
+    "Back to the spotter, a new battery in",
+    "Build an observation post out in front of a FOB and a trench back to it gets dug by itself, runners carry ammo up two crates at a time, and you can train gunners, an observer, a mortar crew and a drone pilot right there at the post.",
+    "DRONE",
+    "DRONE  CLICK WHERE IT LOOKS",
+    "DRONE OP",
+    "DRONE OVERHEAD!",
+    "DRONE PANEL",
+    "DRONE PILOT",
+    "DRONE! GET DOWN!",
+    "DRONES IN THE AIR",
+    "Drone pilot in position.",
+    "Drones he flies into his target: what one does to the men round where it hits, and how many it takes to kill a tank from the front, the flank and the rear.",
+    "FLYING A DRONE",
+    "Five men at the top rank, parachuted in: a leader, a machine gunner, a sniper, an RPG man and a drone operator. Within 400 m of your bases. One team at a time.",
+    "Flies FPV drones at what you point at, or you fly them yourself. Out of the fight while he flies.",
+    "He is off the line while he flies. Stand him down to get him back.",
+    "He will take the nearest cover, sit down and fly one in. Scroll while placing to size the area.",
+    "How many FPV drones it takes to kill it: into the front, the flank, the rear.",
+    "NO DRONES",
+    "Out of aircraft. He is a rifleman again.",
+    "RECALL DRONE",
+    "Select a drone operator and press FLY IT YOURSELF, you get his goggles and the feed and you fly the drone all the way into the target yourself.",
+    "Stops one drone strike on the dug bay under it.",
+    "The job the side's general has given the squad. BOUND moves up while others watch over it, WATCH covers them, FIREBASE pins the enemy down with fire, FLANK goes round the side, ASSAULT goes in, RESERVE waits behind, SUPPORT is the mortars and drones kept back.",
+    "Up off the spotter's back, over the ground you click",
+    "Where your operator sends his drones: you pick the ground, and how much of it.",
+    "You take the operator's goggles and fly one of his drones yourself.",
+    "drone operator",
+    "sets the drone off",
+    "you take his goggles and fly one in",
+    "Unlocks the marksman and the tank while it stands.",
+    "frontlines",
+    "its whole crew. It refills by itself, slowly, whatever your supply; bases do "
+  ],
+  "base_active_proposals": 150,
+  "alias_candidate_revisions": [
+    {
+      "key": "the squad has nine soldiers. five are riflemen, and the others are an RPG gunner, a medic, a marksman and a support soldier who carries an ammunition crate",
+      "old_vi": "tiểu đội có chín binh sĩ. Năm lính súng trường, những người còn lại gồm xạ thủ RPG, quân y, xạ thủ thiện xạ và binh sĩ chi viện mang hòm đạn",
+      "new_vi": "tiểu đội có chín binh sĩ. Năm lính súng trường, những người còn lại gồm xạ thủ RPG, quân y, lính thiện xạ và binh sĩ chi viện mang hòm đạn"
+    },
+    {
+      "key": "the team has four soldiers. they are a marksman, a drone operator and two riflemen",
+      "old_vi": "tổ có bốn binh sĩ: một xạ thủ thiện xạ, một người điều khiển UAV và hai lính súng trường",
+      "new_vi": "tổ có bốn binh sĩ: một lính thiện xạ, một người điều khiển UAV và hai lính súng trường"
+    },
+    {
+      "key": "in FRONTLINES the MOTOR SQUAD is a carrier with its soldiers. it costs 1400 supply and 17 MEN",
+      "old_vi": "trong CHIẾN TUYẾN, TIỂU ĐỘI CƠ GIỚI gồm xe chở quân cùng binh sĩ, giá 1400 điểm tiếp tế và 17 QUÂN SỐ",
+      "new_vi": "trong CHIẾN TUYẾN, TIỂU ĐỘI BỘ BINH CƠ ĐỘNG gồm xe chở quân cùng binh sĩ, giá 1400 điểm tiếp tế và 17 QUÂN SỐ"
+    },
+    {
+      "key": "SHIFT or ALT and a right click adds a waypoint. a soldier, a vehicle or a squad can have up to 8",
+      "old_vi": "giữ SHIFT hoặc ALT và nhấp chuột phải thêm mốc lộ trình. Một binh sĩ, một phương tiện hoặc một tiểu đội có tối đa 8 điểm",
+      "new_vi": "giữ SHIFT hoặc ALT và nhấp chuột phải thêm điểm hành trình. Một binh sĩ, một phương tiện hoặc một tiểu đội có tối đa 8 điểm"
+    }
+  ],
+  "motor_squad_standalone_candidate": {
+    "key": "MOTOR SQUAD",
+    "proposed_vi": "TIỂU ĐỘI BỘ BINH CƠ ĐỘNG",
+    "status": "PROPOSED_ONLY_IF_EXACT_RUNTIME_LOOKUP",
+    "reason": "Exact uppercase label embedded in wiki description for APC group; no standalone key in user Source/V02. Mixed-case Motor squad and lowercase motor squad are canonical and corrected."
+  },
+  "scope": "Exact user-supplied game terms only, no source/gameplay/loader/original release/frozen V02 modifications."
+}

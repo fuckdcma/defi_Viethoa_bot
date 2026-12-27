@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 104,
+  "proposed_count": 150,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -1198,8 +1198,8 @@
     {
       "english": "A whole rifle squad, trained as one: riflemen, two machine gunners, an RPG gunner, a medic, a marksman and an ammunition carrier.",
       "base_vi": "Tiểu đội súng trường được huấn luyện cùng nhau, gồm lính súng trường, hai xạ thủ súng máy, một xạ thủ RPG, một quân y, một lính thiện xạ và một lính tải đạn.",
-      "proposed_vi": "Cả một tiểu đội bộ binh được huấn luyện cùng lúc, gồm lính súng trường, hai xạ thủ súng máy, một xạ thủ RPG, một quân y, một xạ thủ thiện xạ và một lính tải đạn.",
-      "reason": "Align RIFLE SQUAD proposal with official Chinese 步兵班; preserving source roster, no extra mechanics.",
+      "proposed_vi": "Cả một tiểu đội bộ binh được huấn luyện cùng lúc, gồm lính súng trường, hai xạ thủ súng máy, một xạ thủ RPG, một quân y, một lính thiện xạ và một lính tải đạn.",
+      "reason": "Align RIFLE SQUAD proposal with official Chinese 步兵班; preserving source roster, no extra mechanics. Match MARKSMAN exactly: lính thiện xạ.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide_words.gdc",
@@ -2042,6 +2042,749 @@
       ],
       "official_zh": "行。先多压一阵！",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "1 DRONE",
+      "base_vi": "1 drone",
+      "proposed_vi": "1 UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "651",
+          "type": "String",
+          "line": 293686
+        }
+      ],
+      "official_zh": "1 架无人机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A camo net keeps drones off whatever is under it, and a tank pit lets a tank, an APC or a gun fight with only the turret showing.",
+      "base_vi": "Lưới ngụy trang che đơn vị bên dưới khỏi drone. Hố xe tăng cho phép xe tăng, xe bọc thép chở quân hoặc pháo khai hỏa mà chỉ để lộ tháp pháo.",
+      "proposed_vi": "Lưới ngụy trang che đơn vị bên dưới khỏi UAV. Hố xe tăng cho phép xe tăng, xe bọc thép chở quân hoặc pháo khai hỏa mà chỉ để lộ tháp pháo.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 316339
+        }
+      ],
+      "official_zh": "伪装网能让下面的东西躲过无人机，坦克掩体能让坦克、装甲运兵车或火炮只露出炮塔作战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A camouflage net that keeps drones off what is under it.",
+      "base_vi": "Lưới ngụy trang bảo vệ những gì bên dưới khỏi drone.",
+      "proposed_vi": "Lưới ngụy trang bảo vệ những gì bên dưới khỏi UAV.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "567",
+          "type": "String",
+          "line": 349217
+        }
+      ],
+      "official_zh": "伪装网，能让下面的东西躲过无人机。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A camouflage net. It keeps drones off what is under it.",
+      "base_vi": "Lưới ngụy trang bảo vệ những gì bên dưới khỏi drone.",
+      "proposed_vi": "Lưới ngụy trang bảo vệ những gì bên dưới khỏi UAV.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [],
+      "official_zh": "伪装网。能让下面的东西躲过无人机。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A cheap drone called in on a tank, a building (even a chosen floor) or the ground. It flies in low and slow and crashes into what you aim it at, then goes off like the heavy artillery. Machine guns can bring it down.",
+      "base_vi": "Drone giá rẻ có thể nhắm vào xe tăng, công trình, một tầng nhà hoặc mặt đất. Nó bay thấp và chậm, lao vào mục tiêu rồi nổ mạnh như đạn pháo hạng nặng. Súng máy có thể bắn hạ nó.",
+      "proposed_vi": "UAV giá rẻ có thể nhắm vào xe tăng, công trình, một tầng nhà hoặc mặt đất. Nó bay thấp và chậm, lao vào mục tiêu rồi nổ mạnh như đạn pháo hạng nặng. Súng máy có thể bắn hạ nó.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "284",
+          "type": "String",
+          "line": 292390
+        }
+      ],
+      "official_zh": "一种廉价无人机，可呼叫攻击坦克、建筑（甚至指定楼层）或地面。它低空慢速飞来，撞向你瞄准的目标，威力堪比重炮。机枪能把它打下来。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A drone operator. Double-click or right-click him to send his drones at a patch of ground.",
+      "base_vi": "Lính điều khiển drone. Nhấp đúp hoặc nhấp chuột phải vào lính này để điều drone đến một khu vực trên bản đồ.",
+      "proposed_vi": "Lính điều khiển UAV. Nhấp đúp hoặc nhấp chuột phải vào lính này để điều UAV đến một khu vực trên bản đồ.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [],
+      "official_zh": "无人机操作员。双击或右键点击他，派他的无人机飞往一片区域。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A drone operator. Right-click him to send his drones at a patch of ground. Select him and press FLY IT YOURSELF to fly one in yourself.",
+      "base_vi": "Lính điều khiển drone. Nhấp chuột phải vào lính này để điều drone đến một khu vực. Muốn tự lái một chiếc, hãy chọn lính rồi nhấn Tự điều khiển.",
+      "proposed_vi": "Lính điều khiển UAV. Nhấp chuột phải vào lính này để điều UAV đến một khu vực. Muốn tự lái một chiếc, hãy chọn lính rồi nhấn Tự điều khiển.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "589",
+          "type": "String",
+          "line": 349313
+        }
+      ],
+      "official_zh": "无人机操作员。右键点击他，派他的无人机飞往一片区域。选中他并按【操控FPV】，可以亲手操控一架飞过去。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A land drone with two bombs strapped on its back and nobody aboard. Drive it up to them and press DETONATE.",
+      "base_vi": "Drone mặt đất không người lái, mang hai quả bom. Điều khiển xe trên bản đồ rồi nhấn Kích nổ.",
+      "proposed_vi": "Robot mặt đất không người lái, mang hai quả bom. Điều khiển xe trên bản đồ rồi nhấn Kích nổ.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "716",
+          "type": "String",
+          "line": 349881
+        }
+      ],
+      "official_zh": "无人驾驶的地面无人车，背上绑着两枚炸弹。把它开到敌人跟前，然后按【引爆】。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A marksman, a drone operator and two riflemen. Sees first.",
+      "base_vi": "Một lính thiện xạ, một lính điều khiển drone và hai lính súng trường. Có ưu thế phát hiện địch trước.",
+      "proposed_vi": "Một lính thiện xạ, một lính điều khiển UAV và hai lính súng trường. Có ưu thế phát hiện địch trước.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "262",
+          "type": "String",
+          "line": 292302
+        }
+      ],
+      "official_zh": "一名精确射手、一名无人机操作员和两名步枪兵。总能先敌发现。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A marksman, a drone operator and two riflemen: eyes out ahead of everyone else.",
+      "base_vi": "Một lính thiện xạ, một người điều khiển drone và hai lính súng trường, làm nhiệm vụ trinh sát phía trước đội hình.",
+      "proposed_vi": "Một lính thiện xạ, một người điều khiển UAV và hai lính súng trường, làm nhiệm vụ trinh sát phía trước đội hình.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [],
+      "official_zh": "一名精确射手、一名无人机操作员和两名步枪兵：走在所有人前面的眼睛。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A roof over a dug trench. Drag to face it. Mortars and drones can't get in. Five tank rounds bring it down.",
+      "base_vi": "Mái che cho đoạn hào đã đào. Kéo để chọn hướng. Mái chắn được đạn cối và drone, chịu được đến phát đạn tăng thứ năm.",
+      "proposed_vi": "Mái che cho đoạn hào đã đào. Kéo để chọn hướng. Mái chắn được đạn cối và UAV, chịu được đến phát đạn tăng thứ năm.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "245",
+          "type": "String",
+          "line": 292234
+        }
+      ],
+      "official_zh": "盖在已挖好战壕上的顶棚。拖动以设定朝向。迫击炮弹和无人机都钻不进去。要五发坦克炮弹才能摧毁。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A scouting team of a marksman, a drone operator and two riflemen.",
+      "base_vi": "Tổ trinh sát gồm một lính thiện xạ, một lính điều khiển drone và hai lính súng trường.",
+      "proposed_vi": "Tổ trinh sát gồm một lính thiện xạ, một lính điều khiển UAV và hai lính súng trường.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "728",
+          "type": "String",
+          "line": 349933
+        }
+      ],
+      "official_zh": "侦察小组，由一名精确射手、一名无人机操作员和两名步枪兵组成。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A special forces team: five men at the top rank, a team leader, a machine gunner, a sniper, an RPG gunner and a drone operator. They come down by parachute where you click.",
+      "base_vi": "Tổ đặc nhiệm gồm năm lính cấp bậc cao nhất, có tổ trưởng, xạ thủ súng máy, lính bắn tỉa, xạ thủ RPG và lính điều khiển drone. Họ nhảy dù xuống nơi bạn chọn.",
+      "proposed_vi": "Tổ đặc nhiệm gồm năm lính cấp bậc cao nhất, có tổ trưởng, xạ thủ súng máy, lính bắn tỉa, xạ thủ RPG và lính điều khiển UAV. Họ nhảy dù xuống nơi bạn chọn.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "741",
+          "type": "String",
+          "line": 349993
+        }
+      ],
+      "official_zh": "特种部队小组：五人都是最高军衔，包括组长、机枪手、狙击手、RPG 射手和无人机操作员。他们会伞降到你点击的地方。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Back to the spotter, a new battery in",
+      "base_vi": "Drone về chỗ lính quan sát thay pin",
+      "proposed_vi": "UAV về chỗ lính quan sát thay pin",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 337857
+        }
+      ],
+      "official_zh": "飞回观察手身边，换上新电池",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Build an observation post out in front of a FOB and a trench back to it gets dug by itself, runners carry ammo up two crates at a time, and you can train gunners, an observer, a mortar crew and a drone pilot right there at the post.",
+      "base_vi": "Xây đài quan sát phía trước căn cứ tiền phương, hào nối hai nơi sẽ tự được đào. Lính vận chuyển mang hai hòm đạn mỗi chuyến. Bạn có thể huấn luyện xạ thủ, lính quan sát, tổ súng cối và lính điều khiển drone ngay tại đó.",
+      "proposed_vi": "Xây đài quan sát phía trước căn cứ tiền phương, hào nối hai nơi sẽ tự được đào. Lính vận chuyển mang hai hòm đạn mỗi chuyến. Bạn có thể huấn luyện xạ thủ, lính quan sát, tổ súng cối và lính điều khiển UAV ngay tại đó.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 316343
+        }
+      ],
+      "official_zh": "在前线作战基地前方建一座前哨，会自动挖一条战壕连回基地，运弹兵每次扛两箱弹药上去。你还可以直接在前哨训练机枪手、观察员、迫击炮组和无人机操作员。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE",
+      "base_vi": "Drone",
+      "proposed_vi": "UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 34390
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "483",
+          "type": "String",
+          "line": 141113
+        },
+        {
+          "script": "res://scripts/ui/command_rows.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 295190
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 337709
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "588",
+          "type": "String",
+          "line": 349309
+        }
+      ],
+      "official_zh": "无人机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE  CLICK WHERE IT LOOKS",
+      "base_vi": "Drone  Chọn hướng quan sát",
+      "proposed_vi": "UAV  Chọn hướng quan sát",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "998",
+          "type": "String",
+          "line": 295014
+        }
+      ],
+      "official_zh": "无人机  点击要侦察的位置",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE OP",
+      "base_vi": "Lính điều khiển drone",
+      "proposed_vi": "Lính điều khiển UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 292966
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": "6",
+          "type": "String",
+          "line": 376761
+        }
+      ],
+      "official_zh": "无人机操作员",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE OVERHEAD!",
+      "base_vi": "Drone trên đầu!",
+      "proposed_vi": "UAV trên đầu!",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "756",
+          "type": "String",
+          "line": 30527
+        }
+      ],
+      "official_zh": "头顶有无人机！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE PANEL",
+      "base_vi": "Bảng điều khiển drone",
+      "proposed_vi": "Bảng điều khiển UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "433",
+          "type": "String",
+          "line": 348625
+        }
+      ],
+      "official_zh": "无人机面板",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE PILOT",
+      "base_vi": "Lính điều khiển drone",
+      "proposed_vi": "Lính điều khiển UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/outpost_garrison.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 216689
+        }
+      ],
+      "official_zh": "无人机操作员",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONE! GET DOWN!",
+      "base_vi": "Drone! Nằm xuống!",
+      "proposed_vi": "UAV! Nằm xuống!",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "755",
+          "type": "String",
+          "line": 30523
+        }
+      ],
+      "official_zh": "无人机！趴下！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DRONES IN THE AIR",
+      "base_vi": "Drone đang bay",
+      "proposed_vi": "UAV đang bay",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/shahed_strike.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 235789
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "590",
+          "type": "String",
+          "line": 293426
+        }
+      ],
+      "official_zh": "无人机已在空中",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Drone pilot in position.",
+      "base_vi": "Lính điều khiển drone đã vào vị trí.",
+      "proposed_vi": "Lính điều khiển UAV đã vào vị trí.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/hq_voice.gdc",
+          "constant": "197",
+          "type": "String",
+          "line": 150350
+        }
+      ],
+      "official_zh": "无人机操作员已就位。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Drones he flies into his target: what one does to the men round where it hits, and how many it takes to kill a tank from the front, the flank and the rear.",
+      "base_vi": "Thông số drone của lính này, gồm sát thương tại điểm va chạm và số drone cần để hạ xe tăng trong trận theo ba hướng trước, sườn và sau.",
+      "proposed_vi": "Thông số UAV của lính này, gồm sát thương tại điểm va chạm và số UAV cần để hạ xe tăng trong trận theo ba hướng trước, sườn và sau.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 346447
+        }
+      ],
+      "official_zh": "他操控撞向目标的无人机：一架对命中点周围人员的杀伤，以及打正面、侧面和后方各要几架才能摧毁一辆坦克。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FLYING A DRONE",
+      "base_vi": "Điều khiển drone",
+      "proposed_vi": "Điều khiển UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 49055
+        }
+      ],
+      "official_zh": "操控无人机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Five men at the top rank, parachuted in: a leader, a machine gunner, a sniper, an RPG man and a drone operator. Within 400 m of your bases. One team at a time.",
+      "base_vi": "Năm lính cấp cao nhất nhảy dù xuống trong phạm vi 400 m tính từ căn cứ, gồm một chỉ huy, một xạ thủ súng máy, một lính bắn tỉa, một xạ thủ RPG và một lính điều khiển drone. Mỗi lần chỉ triển khai được một tổ.",
+      "proposed_vi": "Năm lính cấp cao nhất nhảy dù xuống trong phạm vi 400 m tính từ căn cứ, gồm một chỉ huy, một xạ thủ súng máy, một lính bắn tỉa, một xạ thủ RPG và một lính điều khiển UAV. Mỗi lần chỉ triển khai được một tổ.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "275",
+          "type": "String",
+          "line": 292354
+        }
+      ],
+      "official_zh": "五名最高军衔的士兵，伞降投入：一名队长、一名机枪手、一名狙击手、一名 RPG 射手和一名无人机操作员。只能投放在距你任一基地 400 米以内。同一时间只能有一个小组。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Flies FPV drones at what you point at, or you fly them yourself. Out of the fight while he flies.",
+      "base_vi": "Điều khiển drone FPV đến mục tiêu bạn chỉ định hoặc để bạn tự lái. Lính điều khiển không thể giao chiến khi đang lái.",
+      "proposed_vi": "Điều khiển UAV FPV đến mục tiêu bạn chỉ định hoặc để bạn tự lái. Lính điều khiển không thể giao chiến khi đang lái.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 292086
+        }
+      ],
+      "official_zh": "操控 FPV 无人机攻击你指定的目标，你也可以亲自操控。操控期间他本人退出战斗。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "He is off the line while he flies. Stand him down to get him back.",
+      "base_vi": "Khi điều khiển drone, lính này tạm rời đội hình. Cho thôi điều khiển để gọi anh ta về.",
+      "proposed_vi": "Khi điều khiển UAV, lính này tạm rời đội hình. Cho thôi điều khiển để gọi anh ta về.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [],
+      "official_zh": "他操控无人机时不在战线上。点【撤下】让他回来。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "He will take the nearest cover, sit down and fly one in. Scroll while placing to size the area.",
+      "base_vi": "Lính điều khiển sẽ tìm chỗ nấp gần nhất, ngồi xuống rồi cho drone bay vào. Lăn chuột khi đặt để chỉnh kích thước khu vực.",
+      "proposed_vi": "Lính điều khiển sẽ tìm chỗ nấp gần nhất, ngồi xuống rồi cho UAV bay vào. Lăn chuột khi đặt để chỉnh kích thước khu vực.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [],
+      "official_zh": "他会就近找掩体坐下，放飞一架无人机。放置时滚动滚轮可调整区域大小。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "How many FPV drones it takes to kill it: into the front, the flank, the rear.",
+      "base_vi": "Số drone FPV cần để phá hủy xe này trong trận, theo hướng trúng: trước, sườn và sau xe.",
+      "proposed_vi": "Số UAV FPV cần để phá hủy xe này trong trận, theo hướng trúng: trước, sườn và sau xe.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "170",
+          "type": "String",
+          "line": 346651
+        }
+      ],
+      "official_zh": "要几架 FPV 无人机才能摧毁它：分别打正面、侧面、后方。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO DRONES",
+      "base_vi": "Không có drone",
+      "proposed_vi": "Không có UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "650",
+          "type": "String",
+          "line": 293682
+        }
+      ],
+      "official_zh": "没有无人机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Out of aircraft. He is a rifleman again.",
+      "base_vi": "Đã hết drone. Lính điều khiển chuyển về dùng súng trường.",
+      "proposed_vi": "Đã hết UAV. Lính điều khiển chuyển về dùng súng trường.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/drone_panel.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 302674
+        }
+      ],
+      "official_zh": "无人机已用完。他又变回步枪兵了。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RECALL DRONE",
+      "base_vi": "Gọi drone về",
+      "proposed_vi": "Gọi UAV về",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 337713
+        }
+      ],
+      "official_zh": "召回无人机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Select a drone operator and press FLY IT YOURSELF, you get his goggles and the feed and you fly the drone all the way into the target yourself.",
+      "base_vi": "Chọn lính điều khiển drone rồi bấm Tự điều khiển. Bạn sẽ nhìn qua camera của drone và tự lái tới mục tiêu.",
+      "proposed_vi": "Chọn lính điều khiển UAV rồi bấm Tự điều khiển. Bạn sẽ nhìn qua camera của UAV và tự lái tới mục tiêu.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 316307
+        }
+      ],
+      "official_zh": "选中无人机操作员，按【操控FPV】，你就能戴上他的护目镜，看到实时画面，亲手把无人机一路飞进目标。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Stops one drone strike on the dug bay under it.",
+      "base_vi": "Che cho đoạn hào bên dưới khỏi một đợt tấn công bằng drone.",
+      "proposed_vi": "Che cho đoạn hào bên dưới khỏi một đợt tấn công bằng UAV.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 292046
+        }
+      ],
+      "official_zh": "能替下方已挖好的战壕段挡住一次无人机攻击。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The job the side's general has given the squad. BOUND moves up while others watch over it, WATCH covers them, FIREBASE pins the enemy down with fire, FLANK goes round the side, ASSAULT goes in, RESERVE waits behind, SUPPORT is the mortars and drones kept back.",
+      "base_vi": "Nhiệm vụ chỉ huy giao cho tiểu đội. Tiến từng chặng có đồng đội yểm trợ. Cảnh giới bảo vệ đội đang tiến. Hỏa lực ghìm chân địch. Đánh sườn vòng sang bên. Xung kích trực tiếp tiến công. Dự bị chờ phía sau. Hỗ trợ gồm súng cối và drone ở tuyến sau.",
+      "proposed_vi": "Nhiệm vụ chỉ huy giao cho tiểu đội. Tiến từng chặng có đồng đội yểm trợ. Cảnh giới bảo vệ đội đang tiến. Hỏa lực ghìm chân địch. Đánh sườn vòng sang bên. Xung kích trực tiếp tiến công. Dự bị chờ phía sau. Hỗ trợ gồm súng cối và UAV ở tuyến sau.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "249",
+          "type": "String",
+          "line": 343647
+        }
+      ],
+      "official_zh": "这一方的将领分配给该小队的任务。【跃进】在其他小队掩护下向前推进，【观察】负责掩护他们，【火力压制】用火力压制敌人，【包抄】从侧面绕过去，【突击】冲上去，【预备队】在后方待命，【支援】是留在后面的迫击炮和无人机。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Up off the spotter's back, over the ground you click",
+      "base_vi": "Thả drone tới điểm bạn nhấp",
+      "proposed_vi": "Thả UAV tới điểm bạn nhấp",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 337853
+        }
+      ],
+      "official_zh": "从观察手背上起飞，飞到你点击的区域上空",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Where your operator sends his drones: you pick the ground, and how much of it.",
+      "base_vi": "Chọn vị trí và kích thước khu vực mà lính điều khiển sẽ đưa drone đến.",
+      "proposed_vi": "Chọn vị trí và kích thước khu vực mà lính điều khiển sẽ đưa UAV đến.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "434",
+          "type": "String",
+          "line": 348629
+        }
+      ],
+      "official_zh": "你的操作员派出无人机的地方：由你选择区域和范围大小。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "You take the operator's goggles and fly one of his drones yourself.",
+      "base_vi": "Bạn đeo kính của lính điều khiển drone để tự lái một chiếc.",
+      "proposed_vi": "Bạn đeo kính của lính điều khiển UAV để tự lái một chiếc.",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "439",
+          "type": "String",
+          "line": 348649
+        }
+      ],
+      "official_zh": "你戴上操作员的护目镜，亲手操控他的一架无人机。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "drone operator",
+      "base_vi": "lính điều khiển drone",
+      "proposed_vi": "lính điều khiển UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 277007
+        }
+      ],
+      "official_zh": "无人机操作员",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "sets the drone off",
+      "base_vi": "cho drone cất cánh",
+      "proposed_vi": "cho UAV cất cánh",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "440",
+          "type": "String",
+          "line": 348657
+        }
+      ],
+      "official_zh": "放飞无人机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "you take his goggles and fly one in",
+      "base_vi": "đeo kính của lính điều khiển và tự lái một drone",
+      "proposed_vi": "đeo kính của lính điều khiển và tự lái một UAV",
+      "reason": "Use project established UAV term for flying unmanned aircraft, consistent with Drones/UAV labels. Ground robot context is distinguished and not called UAV. Term replacement only, preserve original game-description details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "437",
+          "type": "String",
+          "line": 348641
+        }
+      ],
+      "official_zh": "你戴上他的护目镜，操控一架飞过去",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Unlocks the marksman and the tank while it stands.",
+      "base_vi": "Cho phép triển khai xạ thủ và xe tăng chừng nào công trình còn đứng vững.",
+      "proposed_vi": "Cho phép triển khai lính thiện xạ và xe tăng khi công trình còn nguyên vẹn.",
+      "reason": "Same MARKSMAN role as exact class label; preserve condition while structure stands.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "203",
+          "type": "String",
+          "line": 292066
+        }
+      ],
+      "official_zh": "只要它还在，就能解锁精确射手和坦克。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "frontlines",
+      "base_vi": "Tiền tuyến",
+      "proposed_vi": "Chiến tuyến",
+      "reason": "Exact lowercase title variant of FRONTLINES, distinct from physical front line.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_ordered_test.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 82791
+        },
+        {
+          "script": "res://scripts/core/save_session.gdc",
+          "constant": "4",
+          "type": "StringName",
+          "line": 131670
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "its whole crew. It refills by itself, slowly, whatever your supply; bases do ",
+      "base_vi": "đủ quân số cho cả kíp xe. Quân số tự hồi chậm, bất kể bạn có bao nhiêu vật tư. Căn cứ ",
+      "proposed_vi": "đủ quân số cho cả kíp xe. Quân số tự bổ sung chậm, bất kể bạn còn bao nhiêu điểm tiếp tế. Căn cứ ",
+      "reason": "Exact game-resource point distinction in adjacent UI text; preserve fragment boundary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 308409
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -2394,8 +3137,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 314,
-    "new": 8,
+    "seq": 315,
+    "new": 46,
     "V02_frozen": true
   }
 }
