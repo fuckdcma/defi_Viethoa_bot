@@ -4330,5 +4330,52 @@
     "pipe_separator_mismatch_base_overlay": 0,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "P2_tutorial_context_QA_533": {
+    "scope": "Reassess all 24 P2 pending keys. Exact 22 source timed words linked to verified source asset word indices and 10 existing whole-clip Vietnamese POT candidates. Numeric timing unavailable; no standalone word translation or reconstruction of timing. Two composed report/state literals remain pending.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "P2_keys_reviewed": 24,
+    "timed_word_keys": 22,
+    "exact_metadata_word_occurrences": 36,
+    "distinct_related_clips": 10,
+    "all_tutorial_clips_with_exact_scratch_translation": 10,
+    "other_composed_report_keys": 2,
+    "status_counts": {
+      "COMPOSED_REPORT_OR_STATE_PENDING": 2,
+      "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS": 22
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "P3_context_recheck_QA_534": {
+    "scope": "Reassess all 535 P3 context-pending keys by exact source hashes/ordinals, extracted script refs and current official/Chinese/POT/scratch presence. No raw weapon-related diagnostic details reproduced; no gameplay mechanics or dictionary modifications. Non-UI source does not establish invisibility; pending statuses remain.",
+    "P3_keys_reviewed": 535,
+    "official_exact": 0,
+    "Chinese_exact": 0,
+    "recorded_POT_exact": 0,
+    "scratch_exact": 0,
+    "case_alias_keys": 3,
+    "source_family_counts_nonexclusive": {
+      "logistics": 192,
+      "fx": 46,
+      "units": 22,
+      "ai": 128,
+      "weapons": 39,
+      "vehicles": 36,
+      "core": 50,
+      "modes": 23,
+      "world": 23,
+      "mission": 5
+    },
+    "status_counts": {
+      "NON_UI_EXACT_SCRIPT_CONTEXT_NEEDS_SINK": 296,
+      "SHARED_SOURCE_LITERAL_NEEDS_SINK": 21,
+      "TAGGED_LOG_NO_DISPLAY_SINK_PROVEN": 218
+    },
+    "all_pending_context_rechecked": 678,
+    "remaining_pending_context": 678,
+    "new_canonical_fills": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }

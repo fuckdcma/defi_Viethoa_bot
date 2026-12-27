@@ -1,0 +1,1130 @@
+{
+  "summary": {
+    "scope": "Reassess all 24 P2 pending keys. Exact 22 source timed words linked to verified source asset word indices and 10 existing whole-clip Vietnamese POT candidates. Numeric timing unavailable; no standalone word translation or reconstruction of timing. Two composed report/state literals remain pending.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "P2_keys_reviewed": 24,
+    "timed_word_keys": 22,
+    "exact_metadata_word_occurrences": 36,
+    "distinct_related_clips": 10,
+    "all_tutorial_clips_with_exact_scratch_translation": 10,
+    "other_composed_report_keys": 2,
+    "status_counts": {
+      "COMPOSED_REPORT_OR_STATE_PENDING": 2,
+      "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS": 22
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "records": [
+    {
+      "english": "R at m%s",
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7189,
+      "priority": "P2_POSSIBLE_RENDERED_FRAGMENT_OR_REPORT",
+      "source_sha256": "5aefb8300651a881343f5dfa9534deb793ceed6314671e1d644605fba434a8e5",
+      "existing_audit_reason": "Exact script refs captured; identify a visible sink or semantic role before translation/retention.",
+      "source_ref_count": 1,
+      "asset_refs": [],
+      "source_refs": [
+        [
+          "res://scripts/core/play_log.gdc",
+          "274",
+          "String",
+          101222
+        ]
+      ],
+      "status": "COMPOSED_REPORT_OR_STATE_PENDING",
+      "reason": "R at m%s is an exact play_log #274 shorthand near REC and campaign; not a natural sentence or confirmed UI display.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "RIDE",
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7355,
+      "priority": "P2_POSSIBLE_RENDERED_FRAGMENT_OR_REPORT",
+      "source_sha256": "82ed10ccdfedb00eeb1d6da84f287fec2ea2920f440a682e4488c23bef931f8f",
+      "existing_audit_reason": "Short exact key occurs in multiple source contexts; flat dictionary may have collisions. Review actual rendering.",
+      "source_ref_count": 4,
+      "asset_refs": [],
+      "source_refs": [
+        [
+          "res://scripts/ai/out_where.gdc",
+          "11",
+          "String",
+          21325
+        ],
+        [
+          "res://scripts/ai/squad_drill.gdc",
+          "139",
+          "String",
+          26489
+        ],
+        [
+          "res://scripts/ai/surrender.gdc",
+          "85",
+          "String",
+          32228
+        ],
+        [
+          "res://scripts/core/report_facts.gdc",
+          "7",
+          "String",
+          104222
+        ]
+      ],
+      "status": "COMPOSED_REPORT_OR_STATE_PENDING",
+      "reason": "RIDE is one of exact report_facts event labels with SQUAD, CREW, BUY, BUILD and appears in unrelated contexts; source does not establish a single displayed noun/action.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "See",
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7748,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "6863067eb0a2c7499425c6c189b2c88bac55ca754285a6ab1ef37b75b4cfad4d",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 1,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/8/words/0/w",
+          25004
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/8/words/0/w",
+          "line": 25004,
+          "clip_id": 8,
+          "word_index": 0,
+          "file_name": "tut_09.ogg",
+          "whole_clip_english_sha256": "b324be142f21e3d2083afc2575e53fb6a720d9c22945f5eb76fcc8db516d8120",
+          "whole_clip_vietnamese_sha256": "43395c764ea63d2722cb40ab68376a39e3f83bbba132160c599e9e7702f52e07",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "aim",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3578,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "a27f98238d2c1c02f2a131d894d29410f0915d9f930bff80389e5fe0b55e243c",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 22,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/0/words/23/w",
+          24599
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/0/words/23/w",
+          "line": 24599,
+          "clip_id": 0,
+          "word_index": 23,
+          "file_name": "tut_01.ogg",
+          "whole_clip_english_sha256": "f02ff16b495a3abc1781bebbba4fe0fcb4538b961dfa5e66874540e1248eaed3",
+          "whole_clip_vietnamese_sha256": "e6ded46a58736f0e8b88bcca21be712fab6a275ac52e492e98cef9988f4c4328",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "at",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3632,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "b1d6b91b67c2afa5e322988d9462638d354ddf8a1ef79dba987f815c22b4baee",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 431,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/5/words/18/w",
+          24847
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/7/words/17/w",
+          24952
+        ],
+        [
+          "res://Assets/Campaign/book/defend.json",
+          "/rules/defend/kinds/at/0",
+          30783
+        ],
+        [
+          "res://Assets/Campaign/book/units.json",
+          "/defs/2/id",
+          31249
+        ],
+        [
+          "res://Assets/Missions/_presets/defend_the_line.json",
+          "/groups/1/units/2",
+          35247
+        ],
+        [
+          "res://Assets/Missions/_presets/escort_the_convoy.json",
+          "/groups/1/units/1",
+          35296
+        ],
+        [
+          "res://Assets/Missions/_presets/rescue_the_crew.json",
+          "/groups/0/units/0",
+          35530
+        ],
+        [
+          "res://Assets/Missions/_presets/take_and_hold.json",
+          "/groups/1/units/2",
+          35651
+        ],
+        [
+          "res://Assets/Missions/_presets/the_bridge.json",
+          "/groups/0/units/2",
+          35688
+        ],
+        [
+          "res://Assets/Missions/m01_long_morning/mission.json",
+          "/groups/12/units/1",
+          36577
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/5/words/18/w",
+          "line": 24847,
+          "clip_id": 5,
+          "word_index": 18,
+          "file_name": "tut_06.ogg",
+          "whole_clip_english_sha256": "09dc48768b79be4d91c08c2304e80be8a297d7dce7621f33186f77dd654682ed",
+          "whole_clip_vietnamese_sha256": "22bd489f22ca5e62e542d4566d52ed1bcd5d0a98207b05a3f79c814820b63091",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/7/words/17/w",
+          "line": 24952,
+          "clip_id": 7,
+          "word_index": 17,
+          "file_name": "tut_08.ogg",
+          "whole_clip_english_sha256": "612e7c370b1ed83bec2650354e7126dc461e93b6136ae49fbc4ad121595f3ddf",
+          "whole_clip_vietnamese_sha256": "951c031c942f1813f17073bab88d973aa43ee35f2b4eccff5d9dc808b34fa100",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing. Eight additional exact asset occurrences include unit/category IDs, so a global preposition/weapon-role translation would collide.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "by",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3756,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "a7e2d26e8d15814dd9c6a1bdc90585c8d0a3170dfffeb21fc42986683113041b",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 54,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/40/w",
+          24692
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/40/w",
+          "line": 24692,
+          "clip_id": 2,
+          "word_index": 40,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "can",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3783,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "9f584196e7fe6de85d3898bc0b11c78b1d0a1d49530ee5eaf7c26c3939cf043d",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 1,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/4/words/17/w",
+          24784
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/7/words/34/w",
+          24971
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/4/words/17/w",
+          "line": 24784,
+          "clip_id": 4,
+          "word_index": 17,
+          "file_name": "tut_05.ogg",
+          "whole_clip_english_sha256": "5ee637532f27d5a4983278483107b9275714091686ba659ba380ed688fe61c0e",
+          "whole_clip_vietnamese_sha256": "f838fc5d189b3d59a3d2bc41754b8e3994422044d4de0763abbba90609101fc5",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/7/words/34/w",
+          "line": 24971,
+          "clip_id": 7,
+          "word_index": 34,
+          "file_name": "tut_08.ogg",
+          "whole_clip_english_sha256": "612e7c370b1ed83bec2650354e7126dc461e93b6136ae49fbc4ad121595f3ddf",
+          "whole_clip_vietnamese_sha256": "951c031c942f1813f17073bab88d973aa43ee35f2b4eccff5d9dc808b34fa100",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "down",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4025,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "908aec4512d80ff4fefb1970899091e9de8e734b36b8fdb7678e77dc092f6959",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 72,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/27/w",
+          24677
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/27/w",
+          "line": 24677,
+          "clip_id": 2,
+          "word_index": 27,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "free",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4205,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "ad95d5fa651ba86d8923fe1238d24a4f1988a752acfe426ac72ac7c04471bc17",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 21,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/3/words/19/w",
+          24731
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/3/words/19/w",
+          "line": 24731,
+          "clip_id": 3,
+          "word_index": 19,
+          "file_name": "tut_04.ogg",
+          "whole_clip_english_sha256": "cc44cf2dbd08dbbd40d01f0f71f2fcae64745039e5640e85b20504fff010dea9",
+          "whole_clip_vietnamese_sha256": "7ad72e86f3c000fca393967cce561ae0bf33ce277350f1929935b5083d8c1e32",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "get",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4243,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "2998b3232d29e8dc5a78d97a32ce83f556f3ed31b057077503df05641dd79158",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 4,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/3/words/5/w",
+          24762
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/3/words/5/w",
+          "line": 24762,
+          "clip_id": 3,
+          "word_index": 5,
+          "file_name": "tut_04.ogg",
+          "whole_clip_english_sha256": "cc44cf2dbd08dbbd40d01f0f71f2fcae64745039e5640e85b20504fff010dea9",
+          "whole_clip_vietnamese_sha256": "7ad72e86f3c000fca393967cce561ae0bf33ce277350f1929935b5083d8c1e32",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "gets",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4244,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "d3fb7168cbef420e2983318149aa69abe932a4295d44c7196a6eeabd241ed574",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 1,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/6/words/20/w",
+          24909
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/9/words/12/w",
+          25067
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/6/words/20/w",
+          "line": 24909,
+          "clip_id": 6,
+          "word_index": 20,
+          "file_name": "tut_07.ogg",
+          "whole_clip_english_sha256": "8e6aa8d2add32bd1fb689102b7f3b634361ce7066853329ea4259558b7890d46",
+          "whole_clip_vietnamese_sha256": "ce015188828005476ae3432e846fe1b606addb834a1e5236359988582db84319",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/9/words/12/w",
+          "line": 25067,
+          "clip_id": 9,
+          "word_index": 12,
+          "file_name": "tut_10.ogg",
+          "whole_clip_english_sha256": "e2fe6bcdd898aa0288b5737e54d2d5dc33933f4db14073c8a1ce22ef8bb8caad",
+          "whole_clip_vietnamese_sha256": "83a1e45b8d36d8c9642de7e0b65c62792dc04d9fad9268a7afb4e5558793d5a2",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "goes",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4267,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "f1537d8de0bbe107268e2b4263ae6753d2de8a56cb6463b92d7df109079aad51",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 4,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/4/words/42/w",
+          24812
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/4/words/42/w",
+          "line": 24812,
+          "clip_id": 4,
+          "word_index": 42,
+          "file_name": "tut_05.ogg",
+          "whole_clip_english_sha256": "5ee637532f27d5a4983278483107b9275714091686ba659ba380ed688fe61c0e",
+          "whole_clip_vietnamese_sha256": "f838fc5d189b3d59a3d2bc41754b8e3994422044d4de0763abbba90609101fc5",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "has",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4307,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "9150c74c5f92d51a92857f4b9678105ba5a676d308339a353b20bd38cd669ce7",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 3,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/8/words/34/w",
+          25032
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/8/words/34/w",
+          "line": 25032,
+          "clip_id": 8,
+          "word_index": 34,
+          "file_name": "tut_09.ogg",
+          "whole_clip_english_sha256": "b324be142f21e3d2083afc2575e53fb6a720d9c22945f5eb76fcc8db516d8120",
+          "whole_clip_vietnamese_sha256": "43395c764ea63d2722cb40ab68376a39e3f83bbba132160c599e9e7702f52e07",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "have",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4309,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "193c45b5281908d2d9c814ba73be696dd3f252052c230f925d797f373f318d03",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 10,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/34/w",
+          24685
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/7/words/29/w",
+          24965
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/34/w",
+          "line": 24685,
+          "clip_id": 2,
+          "word_index": 34,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/7/words/29/w",
+          "line": 24965,
+          "clip_id": 7,
+          "word_index": 29,
+          "file_name": "tut_08.ogg",
+          "whole_clip_english_sha256": "612e7c370b1ed83bec2650354e7126dc461e93b6136ae49fbc4ad121595f3ddf",
+          "whole_clip_vietnamese_sha256": "951c031c942f1813f17073bab88d973aa43ee35f2b4eccff5d9dc808b34fa100",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "heads",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4317,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "5c0bc2423c1af18cd0172a4d1f84c01af25a3ee3c5ccd217e8e8a48924fe414e",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 2,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/3/words/34/w",
+          24748
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/3/words/34/w",
+          "line": 24748,
+          "clip_id": 3,
+          "word_index": 34,
+          "file_name": "tut_04.ogg",
+          "whole_clip_english_sha256": "cc44cf2dbd08dbbd40d01f0f71f2fcae64745039e5640e85b20504fff010dea9",
+          "whole_clip_vietnamese_sha256": "7ad72e86f3c000fca393967cce561ae0bf33ce277350f1929935b5083d8c1e32",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "if",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4397,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "935f68319d4f227e02bfd54a0ddf85b8a242e42a4277aa5ef5eaab691710924e",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 3,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/4/words/29/w",
+          24797
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/4/words/29/w",
+          "line": 24797,
+          "clip_id": 4,
+          "word_index": 29,
+          "file_name": "tut_05.ogg",
+          "whole_clip_english_sha256": "5ee637532f27d5a4983278483107b9275714091686ba659ba380ed688fe61c0e",
+          "whole_clip_vietnamese_sha256": "f838fc5d189b3d59a3d2bc41754b8e3994422044d4de0763abbba90609101fc5",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "machine",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4572,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "bc020a35b7f9cb1382e7b534c68e3c531d849b119bf14f75ddead6cc45c3ccc1",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 7,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/8/words/39/w",
+          25037
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/8/words/39/w",
+          "line": 25037,
+          "clip_id": 8,
+          "word_index": 39,
+          "file_name": "tut_09.ogg",
+          "whole_clip_english_sha256": "b324be142f21e3d2083afc2575e53fb6a720d9c22945f5eb76fcc8db516d8120",
+          "whole_clip_vietnamese_sha256": "43395c764ea63d2722cb40ab68376a39e3f83bbba132160c599e9e7702f52e07",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "of",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4763,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "28391d3bc64ec15cbb090426b04aa6b7649c3cc85f11230bb0105e02d15e3624",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 13,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/0/words/15/w",
+          24590
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/22/w",
+          24672
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/3/words/14/w",
+          24726
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/0/words/15/w",
+          "line": 24590,
+          "clip_id": 0,
+          "word_index": 15,
+          "file_name": "tut_01.ogg",
+          "whole_clip_english_sha256": "f02ff16b495a3abc1781bebbba4fe0fcb4538b961dfa5e66874540e1248eaed3",
+          "whole_clip_vietnamese_sha256": "e6ded46a58736f0e8b88bcca21be712fab6a275ac52e492e98cef9988f4c4328",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/22/w",
+          "line": 24672,
+          "clip_id": 2,
+          "word_index": 22,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/3/words/14/w",
+          "line": 24726,
+          "clip_id": 3,
+          "word_index": 14,
+          "file_name": "tut_04.ogg",
+          "whole_clip_english_sha256": "cc44cf2dbd08dbbd40d01f0f71f2fcae64745039e5640e85b20504fff010dea9",
+          "whole_clip_vietnamese_sha256": "7ad72e86f3c000fca393967cce561ae0bf33ce277350f1929935b5083d8c1e32",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "out",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4797,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "762069bc07a6e1b5df123a5ae7bd91c10daa04694fbaa17fba0cd6a8dcce8f22",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 82,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/0/words/14/w",
+          24589
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/0/words/6/w",
+          24620
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/1/words/16/w",
+          24634
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/21/w",
+          24671
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/6/words/7/w",
+          24935
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/0/words/14/w",
+          "line": 24589,
+          "clip_id": 0,
+          "word_index": 14,
+          "file_name": "tut_01.ogg",
+          "whole_clip_english_sha256": "f02ff16b495a3abc1781bebbba4fe0fcb4538b961dfa5e66874540e1248eaed3",
+          "whole_clip_vietnamese_sha256": "e6ded46a58736f0e8b88bcca21be712fab6a275ac52e492e98cef9988f4c4328",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/0/words/6/w",
+          "line": 24620,
+          "clip_id": 0,
+          "word_index": 6,
+          "file_name": "tut_01.ogg",
+          "whole_clip_english_sha256": "f02ff16b495a3abc1781bebbba4fe0fcb4538b961dfa5e66874540e1248eaed3",
+          "whole_clip_vietnamese_sha256": "e6ded46a58736f0e8b88bcca21be712fab6a275ac52e492e98cef9988f4c4328",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/1/words/16/w",
+          "line": 24634,
+          "clip_id": 1,
+          "word_index": 16,
+          "file_name": "tut_02.ogg",
+          "whole_clip_english_sha256": "bc1f0e370c0f3a5650a62c94300404dc0c0078bcfe2c40273ce72483cf3cd0e5",
+          "whole_clip_vietnamese_sha256": "27d0630e6394f65fcbecebc8cba848d403ee67d28064d3353422324e65758601",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/21/w",
+          "line": 24671,
+          "clip_id": 2,
+          "word_index": 21,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/6/words/7/w",
+          "line": 24935,
+          "clip_id": 6,
+          "word_index": 7,
+          "file_name": "tut_07.ogg",
+          "whole_clip_english_sha256": "8e6aa8d2add32bd1fb689102b7f3b634361ce7066853329ea4259558b7890d46",
+          "whole_clip_vietnamese_sha256": "ce015188828005476ae3432e846fe1b606addb834a1e5236359988582db84319",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "over",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4801,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "5fb6a47e368e12e5d8b19280796e6a3d146fe391ed2e967d5f95c55bfb0f9c2f",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 32,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/37/w",
+          24688
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/37/w",
+          "line": 24688,
+          "clip_id": 2,
+          "word_index": 37,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "rolls",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5057,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "d5080414aac6fdf6ecc7d4001cdaac487682a7af6b8ab86341669d50f94d3316",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 4,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/6/words/6/w",
+          24934
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/6/words/6/w",
+          "line": 24934,
+          "clip_id": 6,
+          "word_index": 6,
+          "file_name": "tut_07.ogg",
+          "whole_clip_english_sha256": "8e6aa8d2add32bd1fb689102b7f3b634361ce7066853329ea4259558b7890d46",
+          "whole_clip_vietnamese_sha256": "ce015188828005476ae3432e846fe1b606addb834a1e5236359988582db84319",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "takes",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5393,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "4e2b5722651bde0038babd2fa2dc3619546255fcdd551ce534af3c06b450a7ff",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 23,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/4/words/36/w",
+          24805
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/4/words/36/w",
+          "line": 24805,
+          "clip_id": 4,
+          "word_index": 36,
+          "file_name": "tut_05.ogg",
+          "whole_clip_english_sha256": "5ee637532f27d5a4983278483107b9275714091686ba659ba380ed688fe61c0e",
+          "whole_clip_vietnamese_sha256": "f838fc5d189b3d59a3d2bc41754b8e3994422044d4de0763abbba90609101fc5",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "to",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5464,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 83,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/2/words/35/w",
+          24686
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/3/words/11/w",
+          24723
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/4/words/11/w",
+          24778
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/7/words/37/w",
+          24974
+        ],
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/7/words/54/w",
+          24993
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/2/words/35/w",
+          "line": 24686,
+          "clip_id": 2,
+          "word_index": 35,
+          "file_name": "tut_03.ogg",
+          "whole_clip_english_sha256": "125ab15dd8a3028737f2fa920f2657af9b8ca7c18f074c4fd66bdd870d4ec81b",
+          "whole_clip_vietnamese_sha256": "490588feb5aeb43bcbfe739a4ab2a7593f54f38d94c044b522fdd33d6e132bde",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/3/words/11/w",
+          "line": 24723,
+          "clip_id": 3,
+          "word_index": 11,
+          "file_name": "tut_04.ogg",
+          "whole_clip_english_sha256": "cc44cf2dbd08dbbd40d01f0f71f2fcae64745039e5640e85b20504fff010dea9",
+          "whole_clip_vietnamese_sha256": "7ad72e86f3c000fca393967cce561ae0bf33ce277350f1929935b5083d8c1e32",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/4/words/11/w",
+          "line": 24778,
+          "clip_id": 4,
+          "word_index": 11,
+          "file_name": "tut_05.ogg",
+          "whole_clip_english_sha256": "5ee637532f27d5a4983278483107b9275714091686ba659ba380ed688fe61c0e",
+          "whole_clip_vietnamese_sha256": "f838fc5d189b3d59a3d2bc41754b8e3994422044d4de0763abbba90609101fc5",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/7/words/37/w",
+          "line": 24974,
+          "clip_id": 7,
+          "word_index": 37,
+          "file_name": "tut_08.ogg",
+          "whole_clip_english_sha256": "612e7c370b1ed83bec2650354e7126dc461e93b6136ae49fbc4ad121595f3ddf",
+          "whole_clip_vietnamese_sha256": "951c031c942f1813f17073bab88d973aa43ee35f2b4eccff5d9dc808b34fa100",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        },
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/7/words/54/w",
+          "line": 24993,
+          "clip_id": 7,
+          "word_index": 54,
+          "file_name": "tut_08.ogg",
+          "whole_clip_english_sha256": "612e7c370b1ed83bec2650354e7126dc461e93b6136ae49fbc4ad121595f3ddf",
+          "whole_clip_vietnamese_sha256": "951c031c942f1813f17073bab88d973aa43ee35f2b4eccff5d9dc808b34fa100",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    },
+    {
+      "english": "will",
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5646,
+      "priority": "P2_TIMED_TUTORIAL_RENDER",
+      "source_sha256": "bc16f5825a9dafc8c245dc7cd93f4e671a9885035a73e6ef29c04f2d3863bfab",
+      "existing_audit_reason": "Exact timed word in tutorial audio asset; not a standalone translation. Need clip/sentence-level rendering and timing context; preserve raw word for now.",
+      "source_ref_count": 15,
+      "asset_refs": [
+        [
+          "res://Assets/Audio/tutorial/tutorial.json",
+          "/clips/7/words/43/w",
+          24981
+        ]
+      ],
+      "source_refs": [],
+      "word_occurrences": [
+        {
+          "source_asset_path": "res://Assets/Audio/tutorial/tutorial.json",
+          "pointer": "/clips/7/words/43/w",
+          "line": 24981,
+          "clip_id": 7,
+          "word_index": 43,
+          "file_name": "tut_08.ogg",
+          "whole_clip_english_sha256": "612e7c370b1ed83bec2650354e7126dc461e93b6136ae49fbc4ad121595f3ddf",
+          "whole_clip_vietnamese_sha256": "951c031c942f1813f17073bab88d973aa43ee35f2b4eccff5d9dc808b34fa100",
+          "whole_clip_exact_lookup_present_in_scratch": true,
+          "numeric_timing_available": false
+        }
+      ],
+      "status": "TIMED_WORD_SOURCE_FORM_WHOLE_CLIP_REFERENCE_EXISTS",
+      "reason": "Exact source word belongs to supplied tutorial transcript; whole-clip Vietnamese is already in scratch from direct POT. Word-level timing/segmentation unavailable, no proof of standalone lookup and no invented timing.",
+      "runtime": "NOT_TESTED",
+      "canonical_changed": false
+    }
+  ]
+}
