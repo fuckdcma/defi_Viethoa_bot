@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "base": "ee641fc45be4d12a06484f08ea64439a5811ccfc",
+  "scope": "Width of newly translated compact role labels in reference Inter Regular 18px only. Actual game font, cell width, callsite and rendering NOT_TESTED. Do not shorten solely by ratio, actual UI may use different font/size.",
+  "references": [
+    {
+      "source": "https://github.com/neoru-droid/defilade-ru/blob/667da9af0e8b95e6e79ffd542044099b01287dad/translations/ru_RU.json",
+      "evidence": "Independent exact abbreviated role keys in author .256 data; not current runtime proof."
+    },
+    {
+      "source": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/truong-trung-cap-ky-thuat-cong-binh-thi-tot-nghiep-dao-tao-ha-si-quan-chi-huy-nam-2020-639894",
+      "evidence": "Vietnamese terminology công binh."
+    },
+    {
+      "source": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/xa-thu-ban-tia-tu-phim-anh-den-thuc-te-phan-ii-439958",
+      "evidence": "Vietnamese role terms xạ thủ bắn tỉa and quan sát viên; only nomenclature used."
+    },
+    {
+      "source": "https://sknc.qdnd.vn/nhan-vat/chuyen-chien-truong-cua-ong-phu-ninh-phong-500563",
+      "evidence": "Vietnamese term xạ thủ trung liên; no other details used."
+    }
+  ],
+  "rows": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2699,
+      "key": "AMM",
+      "vi": "NẠP ĐẠN",
+      "english_px": 44.95,
+      "vi_px": 81.77,
+      "ratio": 1.82,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2873,
+      "key": "ATG",
+      "vi": "CHỐNG TĂNG",
+      "english_px": 35.42,
+      "vi_px": 121.88,
+      "ratio": 3.44,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 3785,
+      "key": "CRW",
+      "vi": "KÍP VẬN HÀNH",
+      "english_px": 42.47,
+      "vi_px": 128.45,
+      "ratio": 3.02,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4117,
+      "key": "ENG",
+      "vi": "CÔNG BINH",
+      "english_px": 37.81,
+      "vi_px": 102.53,
+      "ratio": 2.71,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 4148,
+      "key": "EVC",
+      "vi": "TẢI THƯƠNG",
+      "english_px": 35.78,
+      "vi_px": 111.47,
+      "ratio": 3.12,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5836,
+      "key": "MED",
+      "vi": "QUÂN Y",
+      "english_px": 40.06,
+      "vi_px": 70.08,
+      "ratio": 1.75,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5947,
+      "key": "MTR",
+      "vi": "SÚNG CỐI",
+      "english_px": 39.47,
+      "vi_px": 88.75,
+      "ratio": 2.25,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7563,
+      "key": "RFL",
+      "vi": "SÚNG TRƯỜNG",
+      "english_px": 32.38,
+      "vi_px": 134.27,
+      "ratio": 4.15,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8159,
+      "key": "SNP",
+      "vi": "BẮN TỈA",
+      "english_px": 36.61,
+      "vi_px": 71.7,
+      "ratio": 1.96,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8224,
+      "key": "SPT",
+      "vi": "QUAN SÁT",
+      "english_px": 34.67,
+      "vi_px": 91.92,
+      "ratio": 2.65,
+      "actual_game_fit": "NOT_TESTED"
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8408,
+      "key": "SUP",
+      "vi": "CHI VIỆN",
+      "english_px": 36.44,
+      "vi_px": 78.05,
+      "ratio": 2.14,
+      "actual_game_fit": "NOT_TESTED"
+    }
+  ],
+  "priority": [
+    "ATG",
+    "CRW",
+    "ENG",
+    "EVC",
+    "RFL",
+    "SPT"
+  ],
+  "note": "If a compact role card cannot fit the full current Vietnamese, test the actual UI and then pick a disambiguated abbreviation rather than inventing one blindly. MED QUÂN Y and EVC TẢI THƯƠNG deliberately distinct."
+}

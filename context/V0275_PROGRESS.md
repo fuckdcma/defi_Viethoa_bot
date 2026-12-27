@@ -485,3 +485,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 233: đối chiếu thêm tài nguyên Nga .256 (8.643 khóa unique). 533 key ngoài primary/POT/195 render; 174 ứng viên tương thích riêng (86 native, 88 alias), 10 dạng nguồn giữ, 349 chưa đủ căn cứ hoặc chỉ thuộc bản cũ. Không nhập chung file .275/.277, không chép bản dịch hiện có, không tính 174 câu chính mới.
 
 - Lô 234: sửa 3 nhãn radio/chỉ huy; 3 ứng viên context OVER, STATUS, SPECIALIST. Không thay nghĩa chung của UI ngoài phạm vi.
+
+- Lô 235: đo 11 nhãn role bằng Inter tham chiếu 18 px (6 tỷ lệ ≥2,5×, chưa biết font/cột game); thêm 24 ứng viên runtime, phân biệt primary/context/alias .256. 102 khóa primary còn trống trong exact reference Nga (15 chưa quyết định).
