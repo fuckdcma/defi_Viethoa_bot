@@ -1,0 +1,1782 @@
+{
+  "schema": 1,
+  "checked_main": "d94dff17e3efd29c5cd06302126ce34fc2d53267",
+  "scope": "Data-only, separate from user's 14 JSON and .275 POT. Not imported, no game runtime. Candidate English keys from independent Japanese project; Vietnamese independently derived from exact user source/labels, not Japanese translations.",
+  "reference": {
+    "repo": "https://github.com/mesopie/defilade-ja",
+    "commit": "852876b4a4ab672f3282979a69f5abdf6f047280",
+    "version": "v1.1.3",
+    "reported_game_build": "v0.1.277 per CHANGELOG",
+    "dictionary_blob": "102fd363b0f253101126b2d306d1e610b1d4f110",
+    "extra_blob": "a61ee9b2476ecd593f3ccc92f61875a0b6157afd",
+    "wiki_blob": "05e6af3bc63e7ae331803726a39ceb143e707d03",
+    "limitations": "Author states use of in-game Chinese source and observed/constructed extra labels and wiki lines. Not official full extraction, not proof every key renders in current game; do not install or mix loader."
+  },
+  "counts": {
+    "external_dictionary_keys": 7688,
+    "exact_primary_rows": 6950,
+    "blank_primary_rows": 57,
+    "undecided_primary_rows": 14,
+    "non_pot_unique": 199,
+    "exact_primary_non_pot": 123,
+    "external_only": 76,
+    "candidates": 61,
+    "pending": 15,
+    "source_aligned_lines": 12,
+    "exact_source_joins": 3
+  },
+  "candidates": [
+    {
+      "external_ordinal": 1,
+      "english": "OTHER VERSIONS",
+      "vi": "CÁC PHIÊN BẢN KHÁC",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2329,
+          "english": "Other versions",
+          "vi": "Các phiên bản khác"
+        }
+      ],
+      "kind": "case_variant",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 8
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 2,
+      "english": "They are on a newer version (%s). You are on %s. You need to restart your game to update.",
+      "vi": "Họ đang dùng bản mới hơn (%s), còn bạn dùng bản %s. Bạn cần khởi động lại game để cập nhật.",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 9748,
+          "english": "They are on an older version (%s). You are on %s. They need to restart their game to update.",
+          "vi": "Họ đang dùng bản cũ (%s), còn bạn dùng bản %s. Họ cần khởi động lại game để cập nhật."
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 2358,
+          "english": "A newer version is out: %s. You are on %s. Quit Defilade and open it again from Steam to update.",
+          "vi": "Đã có phiên bản mới: %s. Bạn đang dùng bản %s. Hãy thoát Defilade rồi mở lại từ Steam để cập nhật."
+        }
+      ],
+      "kind": "parallel_user_source",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 18
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 3,
+      "english": "CO-OP   ·   %d of %d in   ·   password",
+      "vi": "PHỐI HỢP   ·   %d/%d người chơi   ·   mật khẩu",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1384,
+          "english": "CO-OP",
+          "vi": "PHỐI HỢP"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "english": "PvP",
+          "vi": ""
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2374,
+          "english": "PASSWORD",
+          "vi": "MẬT KHẨU"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3597,
+          "english": "CO-OP · %d WITH YOU",
+          "vi": "PHỐI HỢP · %d NGƯỜI CHƠI CÙNG BẠN"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. PvP is UI context, not global abbreviation replacement.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 19
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 4,
+      "english": "CO-OP   ·   %d of %d in",
+      "vi": "PHỐI HỢP   ·   %d/%d người chơi",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1384,
+          "english": "CO-OP",
+          "vi": "PHỐI HỢP"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "english": "PvP",
+          "vi": ""
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2374,
+          "english": "PASSWORD",
+          "vi": "MẬT KHẨU"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3597,
+          "english": "CO-OP · %d WITH YOU",
+          "vi": "PHỐI HỢP · %d NGƯỜI CHƠI CÙNG BẠN"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. PvP is UI context, not global abbreviation replacement.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 20
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 5,
+      "english": "PvP   ·   %d of %d in   ·   password",
+      "vi": "ĐỐI KHÁNG   ·   %d/%d người chơi   ·   mật khẩu",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1384,
+          "english": "CO-OP",
+          "vi": "PHỐI HỢP"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "english": "PvP",
+          "vi": ""
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2374,
+          "english": "PASSWORD",
+          "vi": "MẬT KHẨU"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3597,
+          "english": "CO-OP · %d WITH YOU",
+          "vi": "PHỐI HỢP · %d NGƯỜI CHƠI CÙNG BẠN"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. PvP is UI context, not global abbreviation replacement.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 21
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 6,
+      "english": "PvP   ·   %d of %d in",
+      "vi": "ĐỐI KHÁNG   ·   %d/%d người chơi",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1384,
+          "english": "CO-OP",
+          "vi": "PHỐI HỢP"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "english": "PvP",
+          "vi": ""
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2374,
+          "english": "PASSWORD",
+          "vi": "MẬT KHẨU"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3597,
+          "english": "CO-OP · %d WITH YOU",
+          "vi": "PHỐI HỢP · %d NGƯỜI CHƠI CÙNG BẠN"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. PvP is UI context, not global abbreviation replacement.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 22
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 7,
+      "english": "CO-OP   ·   %d in",
+      "vi": "PHỐI HỢP   ·   %d người chơi",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1384,
+          "english": "CO-OP",
+          "vi": "PHỐI HỢP"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "english": "PvP",
+          "vi": ""
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2374,
+          "english": "PASSWORD",
+          "vi": "MẬT KHẨU"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3597,
+          "english": "CO-OP · %d WITH YOU",
+          "vi": "PHỐI HỢP · %d NGƯỜI CHƠI CÙNG BẠN"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. PvP is UI context, not global abbreviation replacement.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 23
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 8,
+      "english": "PvP   ·   %d in",
+      "vi": "ĐỐI KHÁNG   ·   %d người chơi",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1384,
+          "english": "CO-OP",
+          "vi": "PHỐI HỢP"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "english": "PvP",
+          "vi": ""
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2374,
+          "english": "PASSWORD",
+          "vi": "MẬT KHẨU"
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 3597,
+          "english": "CO-OP · %d WITH YOU",
+          "vi": "PHỐI HỢP · %d NGƯỜI CHƠI CÙNG BẠN"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. PvP is UI context, not global abbreviation replacement.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 24
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 9,
+      "english": "Took %d men",
+      "vi": "Đã bắt %d binh sĩ",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5715,
+          "english": "Took %d %s",
+          "vi": "Đã bắt %d %s"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4993,
+          "english": "prisoner",
+          "vi": "tù binh"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4996,
+          "english": "prisoners",
+          "vi": "tù binh"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. POT aar_story.gd:1637 refers to prisoner(s); rendered man/men use one Vietnamese noun.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 37
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 10,
+      "english": "Took %d man",
+      "vi": "Đã bắt %d binh sĩ",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5715,
+          "english": "Took %d %s",
+          "vi": "Đã bắt %d %s"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4993,
+          "english": "prisoner",
+          "vi": "tù binh"
+        },
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 4996,
+          "english": "prisoners",
+          "vi": "tù binh"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. POT aar_story.gd:1637 refers to prisoner(s); rendered man/men use one Vietnamese noun.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 38
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 11,
+      "english": "THIS SAVE CANNOT BE LOADED: TRUNCATED.",
+      "vi": "KHÔNG THỂ TẢI BẢN LƯU NÀY: TỆP BỊ THIẾU DỮ LIỆU.",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3344,
+          "english": "THIS SAVE CANNOT BE LOADED: %s.",
+          "vi": "KHÔNG THỂ TẢI BẢN LƯU NÀY: %s."
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1267,
+          "english": "damaged: no copy of it can be read",
+          "vi": "bị hỏng: không đọc được bất kỳ bản sao nào"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 68
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 12,
+      "english": "NEWEST DAMAGED · %s · %s · %s · %s · TODAY %s",
+      "vi": "BẢN MỚI NHẤT BỊ HỎNG · %s · %s · %s · %s · HÔM NAY %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2135,
+          "english": "NEWEST DAMAGED · ",
+          "vi": "BẢN MỚI NHẤT BỊ HỎNG · "
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5701,
+          "english": "TODAY ",
+          "vi": "HÔM NAY "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 70
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 13,
+      "english": "NEWEST DAMAGED · %s · %s · %s · %s · YESTERDAY %s",
+      "vi": "BẢN MỚI NHẤT BỊ HỎNG · %s · %s · %s · %s · HÔM QUA %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2135,
+          "english": "NEWEST DAMAGED · ",
+          "vi": "BẢN MỚI NHẤT BỊ HỎNG · "
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6318,
+          "english": "YESTERDAY ",
+          "vi": "HÔM QUA "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 71
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 14,
+      "english": "NEWEST DAMAGED · %s · %s · %s · TODAY %s",
+      "vi": "BẢN MỚI NHẤT BỊ HỎNG · %s · %s · %s · HÔM NAY %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2135,
+          "english": "NEWEST DAMAGED · ",
+          "vi": "BẢN MỚI NHẤT BỊ HỎNG · "
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5701,
+          "english": "TODAY ",
+          "vi": "HÔM NAY "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 72
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 15,
+      "english": "NEWEST DAMAGED · %s · %s · %s · YESTERDAY %s",
+      "vi": "BẢN MỚI NHẤT BỊ HỎNG · %s · %s · %s · HÔM QUA %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2135,
+          "english": "NEWEST DAMAGED · ",
+          "vi": "BẢN MỚI NHẤT BỊ HỎNG · "
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6318,
+          "english": "YESTERDAY ",
+          "vi": "HÔM QUA "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 73
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 16,
+      "english": "NEWEST DAMAGED · %s",
+      "vi": "BẢN MỚI NHẤT BỊ HỎNG · %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2135,
+          "english": "NEWEST DAMAGED · ",
+          "vi": "BẢN MỚI NHẤT BỊ HỎNG · "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 74
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 17,
+      "english": "%s · %s · %s · %s · TODAY %s",
+      "vi": "%s · %s · %s · %s · HÔM NAY %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5701,
+          "english": "TODAY ",
+          "vi": "HÔM NAY "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 75
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 18,
+      "english": "%s · %s · %s · %s · YESTERDAY %s",
+      "vi": "%s · %s · %s · %s · HÔM QUA %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6318,
+          "english": "YESTERDAY ",
+          "vi": "HÔM QUA "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 76
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 19,
+      "english": "%s · %s · %s · TODAY %s",
+      "vi": "%s · %s · %s · HÔM NAY %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5701,
+          "english": "TODAY ",
+          "vi": "HÔM NAY "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 77
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 20,
+      "english": "%s · %s · %s · YESTERDAY %s",
+      "vi": "%s · %s · %s · HÔM QUA %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6318,
+          "english": "YESTERDAY ",
+          "vi": "HÔM QUA "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 78
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 21,
+      "english": "%s · %s · TODAY %s",
+      "vi": "%s · %s · HÔM NAY %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5701,
+          "english": "TODAY ",
+          "vi": "HÔM NAY "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 79
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 22,
+      "english": "%s · %s · YESTERDAY %s",
+      "vi": "%s · %s · HÔM QUA %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6318,
+          "english": "YESTERDAY ",
+          "vi": "HÔM QUA "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 80
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 23,
+      "english": "%s · %s · %s · played %s",
+      "vi": "%s · %s · %s · đã chơi %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 81
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 24,
+      "english": "%s · %s · played %s",
+      "vi": "%s · %s · đã chơi %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 82
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 25,
+      "english": "%s · played %s",
+      "vi": "%s · đã chơi %s",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 83
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 26,
+      "english": "%s · %s · %s · played %s · damaged: no copy of it can be read",
+      "vi": "%s · %s · %s · đã chơi %s · bị hỏng: không đọc được bất kỳ bản sao nào",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1267,
+          "english": "damaged: no copy of it can be read",
+          "vi": "bị hỏng: không đọc được bất kỳ bản sao nào"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 84
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 27,
+      "english": "%s · %s · played %s · damaged: no copy of it can be read",
+      "vi": "%s · %s · đã chơi %s · bị hỏng: không đọc được bất kỳ bản sao nào",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1267,
+          "english": "damaged: no copy of it can be read",
+          "vi": "bị hỏng: không đọc được bất kỳ bản sao nào"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 85
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 28,
+      "english": "%s · played %s · damaged: no copy of it can be read",
+      "vi": "%s · đã chơi %s · bị hỏng: không đọc được bất kỳ bản sao nào",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1267,
+          "english": "damaged: no copy of it can be read",
+          "vi": "bị hỏng: không đọc được bất kỳ bản sao nào"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 86
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 29,
+      "english": "%s · %s · %s · played %s · its newest copy is damaged; the one before it can be brought back",
+      "vi": "%s · %s · %s · đã chơi %s · bản sao mới nhất đã hỏng; có thể khôi phục bản trước đó",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1828,
+          "english": "its newest copy is damaged; the one before it can be brought back",
+          "vi": "bản sao mới nhất đã hỏng; có thể khôi phục bản trước đó"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 87
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 30,
+      "english": "%s · %s · played %s · its newest copy is damaged; the one before it can be brought back",
+      "vi": "%s · %s · đã chơi %s · bản sao mới nhất đã hỏng; có thể khôi phục bản trước đó",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1828,
+          "english": "its newest copy is damaged; the one before it can be brought back",
+          "vi": "bản sao mới nhất đã hỏng; có thể khôi phục bản trước đó"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 88
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 31,
+      "english": "%s · played %s · its newest copy is damaged; the one before it can be brought back",
+      "vi": "%s · đã chơi %s · bản sao mới nhất đã hỏng; có thể khôi phục bản trước đó",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2420,
+          "english": "played %s",
+          "vi": "đã chơi %s"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1828,
+          "english": "its newest copy is damaged; the one before it can be brought back",
+          "vi": "bản sao mới nhất đã hỏng; có thể khôi phục bản trước đó"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 89
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 32,
+      "english": "%s IS OURS",
+      "vi": "%s THUỘC VỀ TA",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1230,
+          "english": "%s is ours: our FOB stands in it.",
+          "vi": "%s thuộc về ta: căn cứ tiền phương của ta ở đó."
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 101
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 33,
+      "english": "OUR FOB STANDS IN IT",
+      "vi": "CĂN CỨ TIỀN PHƯƠNG CỦA TA Ở ĐÓ",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1230,
+          "english": "%s is ours: our FOB stands in it.",
+          "vi": "%s thuộc về ta: căn cứ tiền phương của ta ở đó."
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 102
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 34,
+      "english": "x2 A BUDDY",
+      "vi": "x2 MỖI ĐỒNG ĐỘI",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6313,
+          "english": "x%s A BUDDY",
+          "vi": "x%s MỖI ĐỒNG ĐỘI"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1387,
+          "english": "CO-OP is how much stronger every friend on your side makes the waves, x1.5, x2 or x3 for each friend. it starts at x2",
+          "vi": "PHỐI HỢP điều chỉnh sức mạnh các đợt tấn công theo số bạn bè cùng phe, x1,5, x2 hoặc x3 cho mỗi người. Mặc định là x2"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 105
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 35,
+      "english": "%s · %s KM · %s CITY · %s TOWN · %s RIVER",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5730,
+          "english": "TOWN",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 106
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 36,
+      "english": "%s · %s KM · %s CITY · %s TOWN · %s RIVERS",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5730,
+          "english": "TOWN",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4288,
+          "english": "RIVERS",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 107
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 37,
+      "english": "%s · %s KM · %s CITY · %s TOWNS · %s RIVER",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5736,
+          "english": "TOWNS",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 108
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 38,
+      "english": "%s · %s KM · %s CITY · %s TOWNS · %s RIVERS",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1297,
+          "english": "CITY",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5736,
+          "english": "TOWNS",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4288,
+          "english": "RIVERS",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 109
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 39,
+      "english": "%s · %s KM · %s CITIES · %s TOWN · %s RIVER",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1295,
+          "english": "CITIES",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5730,
+          "english": "TOWN",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 110
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 40,
+      "english": "%s · %s KM · %s CITIES · %s TOWN · %s RIVERS",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1295,
+          "english": "CITIES",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5730,
+          "english": "TOWN",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4288,
+          "english": "RIVERS",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 111
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 41,
+      "english": "%s · %s KM · %s CITIES · %s TOWNS · %s RIVER",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1295,
+          "english": "CITIES",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5736,
+          "english": "TOWNS",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4285,
+          "english": "RIVER",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 112
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 42,
+      "english": "%s · %s KM · %s CITIES · %s TOWNS · %s RIVERS",
+      "vi": "%s · %s KM · %s THÀNH PHỐ · %s THỊ TRẤN · %s SÔNG",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1376,
+          "english": "%s · %.1f km · %d %s%s · %d %s · %s%s",
+          "vi": ""
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1295,
+          "english": "CITIES",
+          "vi": "THÀNH PHỐ"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5736,
+          "english": "TOWNS",
+          "vi": "THỊ TRẤN"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4288,
+          "english": "RIVERS",
+          "vi": "SÔNG"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277. Rendered plural variants normalized in Vietnamese; original flat template not changed.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 113
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 43,
+      "english": "CODE  %s",
+      "vi": "MÃ  %s",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1390,
+          "english": "CODE  ",
+          "vi": "MÃ  "
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 114
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 45,
+      "english": "BEFORE LOADING",
+      "vi": "TRƯỚC KHI TẢI",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1012,
+          "english": "Before loading",
+          "vi": "Trước khi tải"
+        }
+      ],
+      "kind": "case_variant",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 118
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 46,
+      "english": "Takes back the trench marker under the pointer, the last point of a fire plan, your last line with the map pencil. In the sandbox it hands the squads you hold back to their general.",
+      "vi": "Hoàn tác dấu chiến hào dưới con trỏ, điểm cuối cùng trong kế hoạch hỏa lực hoặc đường cuối vừa vẽ bằng bút bản đồ. Trong chế độ Tự do, trả quyền điều khiển các tiểu đội đang giữ về cho tướng tương ứng.",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4937,
+          "english": "Takes back the trench marker under the pointer, the last point of a fire plan, your last line with the map pencil.",
+          "vi": "Hoàn tác dấu chiến hào dưới con trỏ, điểm cuối cùng trong kế hoạch hỏa lực hoặc đường cuối vừa vẽ bằng bút bản đồ."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2758,
+          "english": "In the sandbox it hands the squads you hold back to their general.",
+          "vi": "Trong chế độ Tự do, trả quyền điều khiển các tiểu đội đang giữ về cho tướng tương ứng."
+        }
+      ],
+      "kind": "exact_join_user_source",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 35
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 47,
+      "english": "The build wheel under the pointer. In the sandbox, the build panel.",
+      "vi": "Menu tròn xây dựng dưới con trỏ. Trong chế độ Tự do, bảng xây dựng.",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5078,
+          "english": "The build wheel under the pointer.",
+          "vi": "Menu tròn xây dựng dưới con trỏ."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2760,
+          "english": "In the sandbox, the build panel.",
+          "vi": "Trong chế độ Tự do, bảng xây dựng."
+        }
+      ],
+      "kind": "exact_join_user_source",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 36
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 48,
+      "english": "Pauses the battle; you can still give orders. Online it pauses for everyone.",
+      "vi": "Tạm dừng trận đấu; bạn vẫn có thể ra lệnh. Khi chơi trực tuyến, trận đấu sẽ tạm dừng với tất cả người chơi.",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3882,
+          "english": "Pauses the battle; you can still give orders.",
+          "vi": "Tạm dừng trận đấu; bạn vẫn có thể ra lệnh."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3748,
+          "english": "Online it pauses for everyone.",
+          "vi": "Khi chơi trực tuyến, trận đấu sẽ tạm dừng với tất cả người chơi."
+        }
+      ],
+      "kind": "exact_join_user_source",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 37
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 49,
+      "english": "ARMY CAP, on the seats page, is the largest army each player can have. it reads like 150 EACH · 300 TOTAL. left alone it splits 300 between the seats, and its last step is UNLIMITED. in a lobby every player has to agree before it goes past 300 in all",
+      "vi": "GIỚI HẠN LỰC LƯỢNG trên trang vị trí người chơi xác định quy mô lực lượng tối đa của mỗi người. ví dụ 150 MỖI VỊ TRÍ · 300 TỔNG CỘNG. mặc định sẽ chia 300 cho các vị trí, còn mức cuối là KHÔNG GIỚI HẠN. trong phòng chờ, tất cả người chơi phải đồng ý mới có thể nâng tổng số lên trên 300",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2353,
+          "line": 13
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 67
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 50,
+      "english": "ARMY CAP on the seats page sets the cap. left alone it gives the whole map 300, so each player has 150 in a 1v1",
+      "vi": "GIỚI HẠN LỰC LƯỢNG tại trang vị trí người chơi đặt mức trần. mặc định cho cả bản đồ 300, nên mỗi người có 150 trong 1v1",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2054,
+          "line": 13
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 212
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 51,
+      "english": "ARMY on the top bar counts your army against its cap. each soldier counts 1 and each vehicle 2",
+      "vi": "LỰC LƯỢNG ở thanh trên hiển thị mức sử dụng lực lượng so với giới hạn. mỗi binh sĩ tính 1 và mỗi phương tiện tính 2",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2054,
+          "line": 12
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 213
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 52,
+      "english": "right drag over your own work to take it back. you get the full price back while it is only staked out, and up to half once it stands",
+      "vi": "kéo chuột phải qua công trình của chính mình để thu hồi. bạn được hoàn toàn bộ giá nếu mới chỉ đánh dấu vị trí, và tối đa một nửa nếu đã xây xong",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1075,
+          "line": 5
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 230
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 53,
+      "english": "right drag over your own work to take it back",
+      "vi": "kéo chuột phải qua công trình của chính mình để thu hồi",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2411,
+          "line": 4
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 264
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 68,
+      "english": "double click a soldier or a vehicle to select every unit of the same kind on the screen",
+      "vi": "nhấp đúp vào binh sĩ hoặc phương tiện để chọn mọi đơn vị cùng loại trên màn hình",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2669,
+          "line": 6
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 539
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 69,
+      "english": "CTRL and a click adds a squad or takes it out. SHIFT and a click adds one soldier or takes him out",
+      "vi": "giữ CTRL và nhấp để thêm hoặc bỏ một tiểu đội. giữ SHIFT và nhấp để thêm hoặc bỏ một binh sĩ",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2669,
+          "line": 5
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 540
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 70,
+      "english": "drag a box to select every squad it touches and the vehicles inside it. with ALT the box takes only the soldiers inside it",
+      "vi": "kéo khung chọn để chọn mọi tiểu đội chạm vào khung và mọi phương tiện nằm bên trong. giữ ALT thì khung chỉ chọn binh sĩ bên trong",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2669,
+          "line": 4
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 541
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 71,
+      "english": "click one of your vehicles to select it. a vehicle that belongs to a squad brings its squad with it",
+      "vi": "nhấp một phương tiện để chọn. nếu phương tiện thuộc một tiểu đội, tiểu đội đó cũng được chọn",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2669,
+          "line": 3
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 542
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 72,
+      "english": "click a soldier to select his whole squad. ALT and a click selects that soldier alone",
+      "vi": "nhấp một binh sĩ để chọn cả tiểu đội của người đó. giữ ALT và nhấp để chỉ chọn người lính đó",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2669,
+          "line": 2
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 543
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 73,
+      "english": "-  /  KEYPAD -",
+      "vi": "-  /  PHÍM - BÀN PHÍM SỐ",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5504,
+          "english": "KEYPAD -",
+          "vi": "PHÍM - BÀN PHÍM SỐ"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 733
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 74,
+      "english": "+  /  KEYPAD +",
+      "vi": "+  /  PHÍM + BÀN PHÍM SỐ",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 5503,
+          "english": "KEYPAD +",
+          "vi": "PHÍM + BÀN PHÍM SỐ"
+        }
+      ],
+      "kind": "source_anchored_render_candidate",
+      "notes": "Exact third-party render key with user source template/labels; not confirmed in game .277.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 734
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 75,
+      "english": "an enemy general with next to nobody left gives the match up. it holds no flag and one base at most then, and has a handful of soldiers against your army for three minutes",
+      "vi": "chỉ huy AI địch sẽ bỏ trận khi gần như không còn ai, không giữ cờ nào và còn tối đa một căn cứ, chỉ có vài binh sĩ chống lại lực lượng của bạn trong ba phút",
+      "source": [
+        {
+          "path": "v0.1.275/02_UI.json",
+          "ordinal": 34,
+          "line": 28
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 735
+      },
+      "runtime": "PENDING"
+    },
+    {
+      "external_ordinal": 76,
+      "english": "to repair a building, right click it with an engineer held. on a damaged vehicle, hold the right mouse button. the whole squad goes",
+      "vi": "để sửa công trình, chọn công binh rồi nhấp chuột phải vào công trình. Với phương tiện hư hỏng, giữ nút chuột phải. Cả tiểu đội sẽ đến",
+      "source": [
+        {
+          "path": "v0.1.275/02_UI.json",
+          "ordinal": 19,
+          "line": 5
+        }
+      ],
+      "kind": "aligned_user_source_line",
+      "notes": "Exact after removing bullet prefix; Vietnamese from user source, not Japanese.",
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 736
+      },
+      "runtime": "PENDING"
+    }
+  ],
+  "pending": [
+    {
+      "external_ordinal": 44,
+      "reference": {
+        "file": "tools/extra_ja.tsv",
+        "line": 117
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "Unclear meaning of AIR and format argument; user source only supports AIRFIELD, no callsite."
+    },
+    {
+      "external_ordinal": 54,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 352
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "No exact user-source line, unclear antecedent of it, new guide context needed."
+    },
+    {
+      "external_ordinal": 55,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 383
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 56,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 409
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 57,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 436
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 58,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 437
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 59,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 438
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 60,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 439
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 61,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 440
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 62,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 454
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 63,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 457
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 64,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 458
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 65,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 459
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 66,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 470
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    },
+    {
+      "external_ordinal": 67,
+      "reference": {
+        "file": "tools/wiki_ja.tsv",
+        "line": 529
+      },
+      "status": "PENDING_SOURCE_CONTEXT",
+      "reason": "External-only gameplay/weapon-specific detail; no exact source alignment, not incorporated into user export."
+    }
+  ],
+  "qa": {
+    "token_errors": 0,
+    "primary_keys_changed": 0,
+    "existing_pot_keys_changed": 0,
+    "runtime_passed": 0,
+    "runtime_priority_rows": 26,
+    "runtime_priority_ids": [
+      1,
+      2,
+      3,
+      5,
+      9,
+      11,
+      12,
+      17,
+      23,
+      26,
+      29,
+      32,
+      33,
+      34,
+      35,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      68,
+      73,
+      75,
+      76
+    ]
+  }
+}

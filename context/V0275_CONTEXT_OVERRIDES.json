@@ -653,7 +653,7 @@
           "status": "draft_contextual"
         }
       ],
-      "notes": "Road map towing/rescue vs model TOW missile in game stats; default proper designation and file-specific candidate."
+      "notes": "Road map towing/rescue vs model TOW missile in game stats; default proper designation and file-specific candidate. Independent reference mesopie/defilade-ja v1.1.3 uses single flat Japanese towing term for TOW, which confirms flat dictionaries can collapse ambiguity, not authority for missile label. Keep both exact POT contexts, no flat change."
     },
     {
       "english": "LOST",
@@ -2628,6 +2628,42 @@
         }
       ],
       "notes": "Hướng dẫn Map Generator ngày 21/12 ghi tên bản đồ NOVYCHI: https://allthings.how/defilade-map-generator/. Nov có thể là phần đầu tên, không chứng minh khóa này tham gia ghép tên; POT chỉ có NOV chỉ tháng, không có exact Nov. Giữ flat Tháng 11 cho đến khi xác nhận callsite."
+    },
+    {
+      "english": "PvP",
+      "source": [
+        {
+          "path": "Translated/05_Review.json",
+          "ordinal": 5020,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/net_game.gd:3420",
+            "scripts/core/net_game.gd:3470"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/lobby_page.gd:1105",
+            "scripts/ui/lobby_page.gd:1130",
+            "scripts/ui/lobby_page.gd:1142"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "ĐỐI KHÁNG",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT lobby_page:1105,1130,1142 is lobby mode, while script net_game logs use the acronym. Keep source-form PvP for technical context; separate UI candidate. Japanese v1.1.3 extra file confirms assembled lobby rows with PvP. Do not assume flat-loader context support."
     }
   ],
   "rendered_example_candidates": [
@@ -2664,5 +2700,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "5c8be1018e7f54be25338b5a7653598875acea03"
+  "checked_main": "d94dff17e3efd29c5cd06302126ce34fc2d53267"
 }
