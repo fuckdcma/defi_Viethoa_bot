@@ -493,3 +493,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 237: QA độc lập 24.785/30.022 (82,56%), 5.237 trống = 3.054 quyết định dạng nguồn + 2.183 chưa quyết định; +14 khóa chính, 6 sửa, 2 quyết định. 174 ứng viên .256 tách riêng khỏi 195 ứng viên render hiện hành; 22/22 test, 0 lỗi cấu trúc; 325 runtime PENDING, chưa game fit.
 
 - 238: 4 sửa thuật ngữ UI, không thêm key: seats, generals, training, SEATS. Đối chiếu tiêu đề guide và POT .275.
+
+- 239: rà chéo SEATS xác nhận dùng cả thống kê chỗ ngồi phương tiện và vị trí người chơi; giữ flat CHỖ, context đã tách chính xác.

@@ -1,0 +1,24 @@
+{
+  "batch": 239,
+  "base": "4c39b6b06f89e6d48fab8ff581e9327692f0edb0",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 1,
+  "notes": "Retain neutral uppercase SEATS because the same key is used by vehicle statistics and player selection. Lowercase source guide revision retained.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4401,
+      "key": "SEATS",
+      "before": "VỊ TRÍ",
+      "after": "CHỖ",
+      "reason": "Existing exact POT context review confirms script stats_sheet/ui_guide_stats refers to vehicle passenger seating, while ui seats_page/wiki is player slot. Restore neutral flat label before loader supports contexts; exact lowercase guide heading remains VỊ TRÍ NGƯỜI CHƠI."
+    }
+  ]
+}
