@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "checked_main": "e37857b52b3d55914bd72020ff9a9512bb99ce7d",
+  "source_pot": "9d29fd585ec340767ff916536cfd3155f81bdbe0",
+  "terminology_reference": "https://www.qdnd.vn/phong-su-dieu-tra/dieu-tra/nho-chiec-coi-dong-nam-ay-479079 (denotes mortar crew personnel as pháo thủ số 1/2; no operational detail)",
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3256,
+      "key": "MORTAR NO. 2",
+      "before": "SÚNG CỐI SỐ 2",
+      "after": "PHÁO THỦ CỐI SỐ 2",
+      "reason": "POT royale_page.gd:384 role; compare soldier_class.gd:56 and QĐND uses pháo thủ số 1/2 for personnel in khẩu đội súng cối, not a numbered weapon."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3257,
+      "key": "MORTAR NO.1",
+      "before": "SÚNG CỐI SỐ 1",
+      "after": "PHÁO THỦ CỐI SỐ 1",
+      "reason": "POT soldier_class.gd:56 names a soldier class; QĐND terminology."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3258,
+      "key": "MORTAR NO.2",
+      "before": "SÚNG CỐI SỐ 2",
+      "after": "PHÁO THỦ CỐI SỐ 2",
+      "reason": "POT soldier_class.gd:56 names a soldier class; QĐND terminology."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2877,
+      "key": "ATGM NO.2",
+      "before": "SỐ 2 TỔ TÊN LỬA CHỐNG TĂNG",
+      "after": "XẠ THỦ TÊN LỬA CHỐNG TĂNG SỐ 2",
+      "reason": "POT soldier_class.gd:57 and equivalent spaced role 01_Game:967 in royale_page.gd:386."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8510,
+      "key": "TANK CREW",
+      "before": "KÍP XE TĂNG",
+      "after": "THÀNH VIÊN KÍP XE TĂNG",
+      "reason": "POT soldier_class.gd:56 only, individual role rather than entire vehicle crew; collective kíp xe stays elsewhere."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7296,
+      "key": "PORTER",
+      "before": "NGƯỜI VẬN CHUYỂN",
+      "after": "LÍNH VẬN CHUYỂN",
+      "reason": "POT soldier_class.gd:57; primary 01_Game:825 describes porters replenishing crates. Use role, not an unspecified worker."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 959,
+      "key": "AT THE MEN'S PACE",
+      "before": "THEO NHỊP ĐỘ BINH LÍNH",
+      "after": "THEO TỐC ĐỘ BỘ BINH",
+      "reason": "POT hull_readout.gd:822/827 on vehicle movement pace, not tempo of soldiers' actions."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1304,
+      "key": "CLEAR FIELD",
+      "before": "XÓA XẠ GIỚI",
+      "after": "BỎ GIỚI HẠN XẠ GIỚI",
+      "reason": "POT stance_menu.gd:53 plus line65 'Back to watching everything' (01_Game:1004) vs 'Watches the arc you draw first' (01_Game:5983); clearing a direction restriction in game UI, not deleting a field."
+    }
+  ],
+  "matched_catalog_revisions": 8,
+  "current_render_revisions": 1,
+  "context_candidates_added": 4,
+  "runtime_checklist_anchors_updated": 1,
+  "negative_fragment_review": [
+    {
+      "primary": "Translated/01_Game.json:344",
+      "fragments": [
+        "Translated/02_UI.json:450",
+        "Translated/02_UI.json:3441"
+      ],
+      "result": "Negation translated in second fragment; preserved across join."
+    },
+    {
+      "primary": "Translated/01_Game.json:1860",
+      "fragments": [
+        "Translated/02_UI.json:1836",
+        "Translated/02_UI.json:2229"
+      ],
+      "result": "Negation translated in preceding fragment; preserved across join."
+    },
+    {
+      "primary": "Translated/01_Game.json:6325",
+      "fragments": [
+        "Translated/02_UI.json:2288",
+        "Translated/02_UI.json:2176"
+      ],
+      "result": "Negation translated in preceding fragment; preserved across join."
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}

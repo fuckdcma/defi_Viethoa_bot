@@ -2834,6 +2834,128 @@
         }
       ],
       "notes": "POT radio plus campaign_staff.gd:42. Campaign staff exact grouped 02_UI:975 uses CHUYÊN BIỆT; radio role could be binh sĩ chuyên môn, not civilian chuyên viên. Context unverified."
+    },
+    {
+      "english": "ROCKET",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4296,
+          "vi": "RỐC-KÉT"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/core/hotkey_book.gd:138",
+            "scripts/ui/command_rows.gd:80",
+            "scripts/ui/ui_guide_words.gd:157",
+            "scripts/ui/ui_guide_words.gd:360",
+            "scripts/units/soldier_class.gd:55"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/units/soldier_class.gd",
+          "vi": "XẠ THỦ RỐC-KÉT",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Weapon label vs soldier role; keep equipment flat translation; class-specific candidate. POT provides exact source and soldier_class callsite, but does not register a separate file-scoped context; loader support NOT_TESTED."
+    },
+    {
+      "english": "MANPADS",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3122,
+          "vi": "TÊN LỬA PHÒNG KHÔNG VÁC VAI"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Campaign/book/units.json:air_defence",
+            "scripts/ui/aar_story.gd:1442",
+            "scripts/ui/campaign_glass.gd:585",
+            "scripts/ui/command.gd:227",
+            "scripts/ui/ui_guide_words.gd:396",
+            "scripts/units/soldier_class.gd:57"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/units/soldier_class.gd",
+          "vi": "XẠ THỦ TÊN LỬA PHÒNG KHÔNG VÁC VAI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Equipment and soldier-class label differ. POT provides exact source and soldier_class callsite, but does not register a separate file-scoped context; loader support NOT_TESTED."
+    },
+    {
+      "english": "SUPPORT",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4873,
+          "vi": "CHI VIỆN"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_base_panel.gd:711",
+            "scripts/ui/sandbox_squads.gd:127",
+            "scripts/units/soldier_class.gd:55"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/units/soldier_class.gd",
+          "vi": "XẠ THỦ CHI VIỆN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Generic support function vs role in roster. Exact role label candidate. POT provides exact source and soldier_class callsite, but does not register a separate file-scoped context; loader support NOT_TESTED."
+    },
+    {
+      "english": "MEDEVAC",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3161,
+          "vi": "TẢI THƯƠNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/command.gd:201",
+            "scripts/ui/hover_plate.gd:782",
+            "scripts/ui/ui_guide_words.gd:362",
+            "scripts/units/soldier_class.gd:56"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:scripts/units/soldier_class.gd",
+          "vi": "NHÂN VIÊN TẢI THƯƠNG",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Evacuation function/equipment vs individual role; no change to generic label. POT provides exact source and soldier_class callsite, but does not register a separate file-scoped context; loader support NOT_TESTED."
     }
   ],
   "rendered_example_candidates": [
@@ -2906,5 +3028,5 @@
       "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
     }
   ],
-  "checked_main": "ab2dac011c65c30e58042d13713e782f56500042"
+  "checked_main": "e37857b52b3d55914bd72020ff9a9512bb99ce7d"
 }
