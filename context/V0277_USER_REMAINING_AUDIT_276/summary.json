@@ -3205,5 +3205,72 @@
     "remaining_total_after_supplement": 385,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "overlay_regression_QA_490": {
+    "build": "27690032",
+    "scope": "Independent canonical and existing supplementary dictionary readback, plus exact source corroborated UI, patch-note, tutorial and status aliases. Standalone scratch only; actual game lookup/time/render not tested.",
+    "entries": 26970,
+    "source_sha256": "bc20010a2401a2e68379e5e1d30f50f1c234b46a22f12cc7417e9c3b55368b79",
+    "base_proposals": 598,
+    "canonical_revisions": 25,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 915,
+    "prior_radio_campaign_UI_case_supplements_unchanged": 525,
+    "new_supplement": 758,
+    "new_supplement_groups": {
+      "UI_join": 92,
+      "UI_forms": 20,
+      "patch_note": 617,
+      "tutorial": 10,
+      "residual": 19
+    },
+    "numeric_alias_equivalence_count": 17,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "scratch_overlay_QA_491": {
+    "report": "scratch_overlay_QA_491_compact.json",
+    "entries": 26970,
+    "actual_messages_accepted": 26970,
+    "loader_errors": 0,
+    "base_overlay_candidates": 598,
+    "short_labels_measured": 575,
+    "relative_width_warnings": 125,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "new_QA490_width_measurements": 758,
+    "new_QA490_short_width_warnings": 23,
+    "new_QA490_width_by_group": {
+      "UI_join": {
+        "measured": 92,
+        "relative_150pct": 1
+      },
+      "UI_forms": {
+        "measured": 20,
+        "relative_150pct": 1
+      },
+      "patch_note": {
+        "measured": 617,
+        "relative_150pct": 29
+      },
+      "tutorial": {
+        "measured": 10,
+        "relative_150pct": 0
+      },
+      "residual": {
+        "measured": 19,
+        "relative_150pct": 6
+      }
+    },
+    "ui_case_supplement": 29,
+    "ui_case_supplement_150pct_warnings": 5,
+    "campaign_pot_supplement": 8,
+    "new_campaign_source_labels_measured": 8,
+    "new_campaign_source_150pct_expansion_warnings": 3,
+    "radio_pot_supplement": 488,
+    "new_radio_source_labels_measured": 488,
+    "new_radio_source_150pct_expansion_warnings": 29
   }
 }
