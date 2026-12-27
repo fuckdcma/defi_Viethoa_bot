@@ -1,0 +1,88 @@
+{
+  "build": "27690032",
+  "scope": "Lobby participation and save dialog generic UI, exact source and official reference.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 16,
+      "english": "Autumn towns, Italian fields, lakes and ridges.",
+      "old_vi": "Thị trấn mùa thu, cánh đồng Ý, hồ và dãy đồi.",
+      "new_vi": "Các thị trấn mùa thu, đồng ruộng kiểu Ý, hồ và dãy đồi.",
+      "reason": "Map environment preview, Italian-style landscape, official reference confirms scenic context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "262",
+          "type": "String",
+          "line": 340131
+        }
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 7,
+      "english": "A LONG BATTLE TAKES LONGER, IT IS STILL SAVING",
+      "old_vi": "TRẬN ĐẤU DÀI CẦN NHIỀU THỜI GIAN HƠN, VẪN ĐANG LƯU",
+      "new_vi": "TRẬN DÀI CẦN THÊM THỜI GIAN LƯU, VẪN ĐANG LƯU",
+      "reason": "Ongoing save message; it is the saving process that takes longer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "constant": "128",
+          "type": "String",
+          "line": 332567
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 74,
+      "english": "%d in",
+      "old_vi": "%d bên trong",
+      "new_vi": "%d người đã vào",
+      "reason": "Lobby participant count, Chinese 人已加入.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 317539
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 133,
+      "english": "%dv%d co-op against two AI generals. Every player has his own supply.",
+      "old_vi": "Phối hợp %d đấu %d với hai chỉ huy AI. Mỗi người chơi có điểm tiếp tế riêng.",
+      "new_vi": "Chơi hợp tác %d đấu %d, đối thủ là hai chỉ huy AI. Mỗi người chơi có điểm tiếp tế riêng.",
+      "reason": "Explicitly opponents are two AI generals; preserve numeric argument order.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "210",
+          "type": "String",
+          "line": 317887
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2597,
+      "english": "Your game: %s",
+      "old_vi": "Trò chơi của bạn: %s",
+      "new_vi": "Phòng của bạn: %s",
+      "reason": "Open games list, your lobby rather than game title.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 317531
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
