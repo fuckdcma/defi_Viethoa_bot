@@ -1,0 +1,394 @@
+{
+  "build": "27690032",
+  "frozen_V01": "26de49002a978d3cface0d0e6b00fb4f79cbc106",
+  "user_screenshot_count": 12,
+  "duplicate_screenshot_count": 1,
+  "distinct_wiki_pages": 7,
+  "visible_runtime_findings": "Whole wiki bodies exist and are localized; source extractor exports one multiline string per page; screenshot shows line-level partial translations. 77 full-page bullet lines have no equivalent standalone key, including case-folded and stripped leading article tests. Renderer split/lookup is inferred from screenshot and extracted wiki_page/wiki_words constants, not runtime instrumentation.",
+  "source_pinned": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+  "wiki_pages": [
+    {
+      "page": "Quân hàm và lính kỳ cựu",
+      "source_ordinal": 2527,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 1767,
+      "v01_vi_json_line": 9442,
+      "wiki_constant": 152,
+      "script_evidence_line": 354561,
+      "bullets": 12,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "ranks",
+          "exact": null,
+          "caseVariants": [
+            {
+              "k": "Ranks",
+              "src": "02_UI.json:2526",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "english": "experience",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "what a rank gives",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "squads",
+          "exact": {
+            "key": "squads",
+            "file": "05_Review.json",
+            "ordinal": 5710,
+            "tgt": "BASE_OR_OTHER"
+          },
+          "caseVariants": [
+            {
+              "k": "SQUADS",
+              "src": "01_Game.json:4868"
+            },
+            {
+              "k": "Squads",
+              "src": "01_Game.json:4869"
+            }
+          ]
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    },
+    {
+      "page": "Tù binh và đầu hàng",
+      "source_ordinal": 3606,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 2546,
+      "v01_vi_json_line": 10035,
+      "wiki_constant": 149,
+      "script_evidence_line": 354545,
+      "bullets": 8,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "when a soldier surrenders",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "who never surrenders",
+          "exact": null,
+          "caseVariants": []
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    },
+    {
+      "page": "Lều quân y",
+      "source_ordinal": 2888,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 2016,
+      "v01_vi_json_line": 9608,
+      "wiki_constant": 148,
+      "script_evidence_line": 354541,
+      "bullets": 12,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "stretcher bearers",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "in the tent",
+          "exact": null,
+          "caseVariants": [
+            {
+              "k": "IN THE TENT",
+              "src": "01_Game.json:2821"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "english": "the ambulance",
+          "exact": {
+            "key": "the ambulance",
+            "file": "06_PatchNotes.json",
+            "ordinal": 623,
+            "tgt": "BASE_OR_OTHER"
+          },
+          "caseVariants": []
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    },
+    {
+      "page": "Giải cứu",
+      "source_ordinal": 3256,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 2287,
+      "v01_vi_json_line": 9821,
+      "wiki_constant": 146,
+      "script_evidence_line": 354533,
+      "bullets": 9,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "the squad",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "the rope",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "your part",
+          "exact": null,
+          "caseVariants": []
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    },
+    {
+      "page": "Lựu đạn và cận chiến",
+      "source_ordinal": 1658,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 1182,
+      "v01_vi_json_line": 9039,
+      "wiki_constant": 143,
+      "script_evidence_line": 354521,
+      "bullets": 10,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "grenades",
+          "exact": {
+            "key": "grenades",
+            "file": "05_Review.json",
+            "ordinal": 4605,
+            "tgt": "BASE_OR_OTHER"
+          },
+          "caseVariants": [
+            {
+              "k": "GRENADES",
+              "src": "01_Game.json:2345"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "english": "close quarters",
+          "exact": null,
+          "caseVariants": []
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    },
+    {
+      "page": "Đang bị bắn",
+      "source_ordinal": 2911,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 2033,
+      "v01_vi_json_line": 9620,
+      "wiki_constant": 141,
+      "script_evidence_line": 354513,
+      "bullets": 11,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "suppression",
+          "exact": null,
+          "caseVariants": [
+            {
+              "k": "SUPPRESSION",
+              "src": "01_Game.json:5039"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "english": "nerve",
+          "exact": {
+            "key": "nerve",
+            "file": "05_Review.json",
+            "ordinal": 5082,
+            "tgt": "BASE_OR_OTHER"
+          },
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "who never breaks",
+          "exact": null,
+          "caseVariants": []
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    },
+    {
+      "page": "Lên và xuống xe",
+      "source_ordinal": 1098,
+      "source_file": "02_UI.json",
+      "target_file": "Dich/ConLai/02_UI.json",
+      "target_ordinal": 792,
+      "v01_vi_json_line": 8786,
+      "wiki_constant": 138,
+      "script_evidence_line": 354501,
+      "bullets": 15,
+      "exact_bullet_keys": 0,
+      "heading_checks": [
+        {
+          "type": "heading",
+          "english": "buildings",
+          "exact": {
+            "key": "buildings",
+            "file": "05_Review.json",
+            "ordinal": 4023,
+            "tgt": "BASE_OR_OTHER"
+          },
+          "caseVariants": [
+            {
+              "k": "BUILDINGS",
+              "src": "01_Game.json:1214",
+              "value": "CÔNG TRÌNH"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "english": "trenches and guns",
+          "exact": null,
+          "caseVariants": []
+        },
+        {
+          "type": "heading",
+          "english": "vehicles",
+          "exact": {
+            "key": "vehicles",
+            "file": "05_Review.json",
+            "ordinal": 6023,
+            "tgt": "Phương tiện"
+          },
+          "caseVariants": [
+            {
+              "k": "VEHICLES",
+              "src": "01_Game.json:6091",
+              "value": "PHƯƠNG TIỆN"
+            },
+            {
+              "k": "Vehicles",
+              "src": "06_PatchNotes.json:665",
+              "value": "Phương tiện"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "english": "the classic orders",
+          "exact": {
+            "key": "the classic orders",
+            "file": "01_Game.json",
+            "ordinal": 5266,
+            "tgt": "BASE_OR_OTHER"
+          },
+          "caseVariants": []
+        }
+      ],
+      "status": "FULL_BODY_TRANSLATED_V01_BUT_RUNTIME_LINE_LOOKUP_NOT_MATCHING"
+    }
+  ],
+  "other_runtime_findings": [
+    {
+      "observed": "or hold down the middle mouse button and drag to move it a lot faster.",
+      "source": "Move the camera with W, A, S and D, or hold down the middle mouse button and drag to move it a lot faster. Scroll to zoom and press Q and E to turn it, try all three now.",
+      "source_ordinal": 3375,
+      "v01_vi_json_line": 2336,
+      "script": "res://scripts/modes/first_battle_lines.gdc",
+      "script_line": 259778,
+      "exact_fragment_in_source": false,
+      "proposed_alias": "hoặc giữ nút chuột giữa rồi kéo để di chuyển góc nhìn nhanh hơn."
+    },
+    {
+      "observed": "press SKIP up here and we move on to the next point.",
+      "source": "If you get stuck, press SKIP up here and we move on to the next point.",
+      "source_ordinal": 2780,
+      "v01_vi_json_line": 1973,
+      "script": "res://scripts/modes/first_battle_lines.gdc",
+      "script_line": 259538,
+      "exact_fragment_in_source": false,
+      "proposed_alias": "nhấn BỎ QUA ở phía trên để chuyển sang bước tiếp theo."
+    },
+    {
+      "observed": "1 · YOUR MEN",
+      "source": "YOUR MEN",
+      "source_ordinal": 6587,
+      "v01_vi_json_line": 4448,
+      "v01_value": "Quân của bạn",
+      "script": "res://scripts/modes/first_battle_steps.gdc",
+      "script_line": 260262,
+      "format_script": "res://scripts/ui/coach.gdc",
+      "format_line": 290296,
+      "format_constant": "%d  ·  %s",
+      "exact_composite_in_source": false,
+      "proposed_aliases": [
+        {
+          "1  ·  YOUR MEN": "1  ·  BINH SĨ"
+        },
+        {
+          "1 · YOUR MEN": "1 · BINH SĨ"
+        }
+      ],
+      "status": "COMPOSITE_HEADER_CANDIDATE_RUNTIME_TEST_REQUIRED"
+    }
+  ],
+  "definition_leak": {
+    "key": "{net}=SQUADS",
+    "source_file": "01_Game.json",
+    "source_ordinal": 6765,
+    "v01_vi_json_line": 8196,
+    "observed": "{net}=CÁC TIỂU ĐỘI",
+    "proposed": "CÁC TIỂU ĐỘI",
+    "official_zh": "各小队",
+    "status": "VARIABLE_DEFINITION_PREFIX_LEAK_CONFIRMED"
+  },
+  "definition_totals": {
+    "keys": 100,
+    "filled_V01_wrong_prefix": 96,
+    "unfilled_source_form_callsigns": 4,
+    "official_zh_rhs_only": 100,
+    "proper_rhs_old_loader_marker_pass": 0,
+    "proper_rhs_rhs_marker_pass": 100
+  },
+  "all_wiki_source_block_count": 50,
+  "v01_translated_blocks": 41,
+  "existing_reviewed_percent_blocked_blocks": 8,
+  "pending_untranslated_block": 1,
+  "derived_alias_proposal": "V0277_V01_WIKI_DERIVED_ALIASES_292.json",
+  "definition_proposal": "V0277_V01_DEFINITION_RHS_QA_292.json",
+  "runtime_status": "USER_SCREENSHOTS_CONFIRMED_FAILURE_NOT_FIXED_OR_RETESTED",
+  "note": "User need not upload original PCK to recover exact text shown in these screenshots. Source display fragments derived from pinned data, not added to official key totals. Actual rendering/loader fix requires an intentionally separate test; no original data, loader or ZIP changed."
+}
