@@ -1,0 +1,837 @@
+{
+  "build": "27690032",
+  "decisions": [
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3624,
+      "english": "ask",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact field/action dispatch: campaign_mind_works #84 near edge/seal, interrogation #107 id/ask/separate uppercase spoken question, top_row #22 ask/lay. Preserve token; dialogue uses separate text.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_mind_works.gdc",
+          "84",
+          "String",
+          10812
+        ],
+        [
+          "res://scripts/ai/interrogation.gdc",
+          "107",
+          "String",
+          18734
+        ],
+        [
+          "res://scripts/ui/top_row.gdc",
+          "22",
+          "String",
+          341047
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3715,
+      "english": "born",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact creation-time/status record field repeated in alerts (code/secs/born), coach (command/r/born), prisoner_intel (who/fig/born) and renderer state fields/StringName. Not natural past-tense text.",
+      "script_refs": [
+        [
+          "res://scripts/core/net_alerts.gdc",
+          "23",
+          "String",
+          55741
+        ],
+        [
+          "res://scripts/fx/napalm_fire.gdc",
+          "163",
+          "String",
+          152541
+        ],
+        [
+          "res://scripts/logistics/gambit_battle.gdc",
+          "251",
+          "String",
+          186153
+        ],
+        [
+          "res://scripts/logistics/high_command.gdc",
+          "30",
+          "String",
+          213353
+        ],
+        [
+          "res://scripts/ui/coach.gdc",
+          "57",
+          "String",
+          290532
+        ],
+        [
+          "res://scripts/ui/coach_arrow.gdc",
+          "63",
+          "String",
+          290750
+        ],
+        [
+          "res://scripts/ui/high_command_alerts.gdc",
+          "49",
+          "String",
+          308809
+        ],
+        [
+          "res://scripts/ui/prisoner_intel.gdc",
+          "47",
+          "String",
+          326650
+        ],
+        [
+          "res://scripts/vehicles/bomber_wreck.gdc",
+          "140",
+          "StringName",
+          382150
+        ],
+        [
+          "res://scripts/vehicles/bomber_wreck.gdc",
+          "159",
+          "String",
+          382206
+        ],
+        [
+          "res://scripts/vehicles/hull_damage_fx.gdc",
+          "125",
+          "StringName",
+          385831
+        ],
+        [
+          "res://scripts/vehicles/hull_damage_fx.gdc",
+          "182",
+          "String",
+          385987
+        ],
+        [
+          "res://scripts/vehicles/vehicle.gdc",
+          "967",
+          "StringName",
+          391891
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3728,
+      "english": "brass",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact material/component category: war_table #168 adjacent compass_brass, soldier #520 alongside wood/olive/Cover_steel, other component refs. Keep material family identifier, not ordinary display noun.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/outpost.gdc",
+          "83",
+          "String",
+          216365
+        ],
+        [
+          "res://scripts/ui/war_table.gdc",
+          "168",
+          "String",
+          353051
+        ],
+        [
+          "res://scripts/units/soldier.gdc",
+          "520",
+          "String",
+          375031
+        ],
+        [
+          "res://scripts/vehicles/door_gun.gdc",
+          "72",
+          "String",
+          383694
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3914,
+      "english": "counts",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact record field in ten contexts, including general_league_board #145–149 names/score/counts/BEATS, speech_bubbles #328–331 _unit_marks/rects/counts/lasts, save_world #28–32 rows_unread/rows_bare/counts/stimers/sframes. Distinguish separate count values.",
+      "script_refs": [
+        [
+          "res://scripts/ai/mind_dials.gdc",
+          "39",
+          "String",
+          20857
+        ],
+        [
+          "res://scripts/core/net_hesco_test.gdc",
+          "7",
+          "String",
+          75887
+        ],
+        [
+          "res://scripts/core/net_industry.gdc",
+          "44",
+          "String",
+          77607
+        ],
+        [
+          "res://scripts/core/save_rules.gdc",
+          "634",
+          "String",
+          111808
+        ],
+        [
+          "res://scripts/core/save_world.gdc",
+          "30",
+          "String",
+          132672
+        ],
+        [
+          "res://scripts/modes/general_league.gdc",
+          "83",
+          "String",
+          263818
+        ],
+        [
+          "res://scripts/modes/general_learn.gdc",
+          "97",
+          "String",
+          264352
+        ],
+        [
+          "res://scripts/modes/studio.gdc",
+          "67",
+          "String",
+          272782
+        ],
+        [
+          "res://scripts/ui/general_league_board.gdc",
+          "147",
+          "String",
+          306725
+        ],
+        [
+          "res://scripts/ui/speech_bubbles.gdc",
+          "330",
+          "String",
+          336341
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3946,
+      "english": "dash",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact state/render key in five refs. campaign_map #387–391 adjacent formatted count/teeth/dash/ops, campaign_supply_card #143–147 kind/depot/dash then separate CUT OFF and NO ROAD HOME. Other scenario records pair it with until/legs. Keep field token.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/gambit_bare.gdc",
+          "65",
+          "String",
+          185173
+        ],
+        [
+          "res://scripts/logistics/gambit_hour.gdc",
+          "46",
+          "String",
+          194337
+        ],
+        [
+          "res://scripts/logistics/gambit_rear.gdc",
+          "85",
+          "String",
+          203525
+        ],
+        [
+          "res://scripts/ui/campaign_map.gdc",
+          "389",
+          "String",
+          282667
+        ],
+        [
+          "res://scripts/ui/campaign_supply_card.gdc",
+          "145",
+          "String",
+          287730
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4011,
+      "english": "dispatch",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Seven exact action and record identifiers. campaign_base_panel #103–106 wait/dispatch/unit/row, campaign_dispatch #3–5 dispatch/trained/raised, campaign_generals #157–160 c0/c1/dispatch/stretches. Stored action dispatch not standalone display heading.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_expand.gdc",
+          "10",
+          "String",
+          2938
+        ],
+        [
+          "res://scripts/ai/campaign_mind_reinforce.gdc",
+          "80",
+          "String",
+          7672
+        ],
+        [
+          "res://scripts/ai/campaign_mind_thrust.gdc",
+          "150",
+          "String",
+          9500
+        ],
+        [
+          "res://scripts/ai/city_assault_ai.gdc",
+          "36",
+          "String",
+          11056
+        ],
+        [
+          "res://scripts/logistics/campaign_dispatch.gdc",
+          "3",
+          "String",
+          165549
+        ],
+        [
+          "res://scripts/logistics/campaign_generals.gdc",
+          "159",
+          "String",
+          166809
+        ],
+        [
+          "res://scripts/ui/campaign_base_panel.gdc",
+          "104",
+          "String",
+          280253
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4034,
+      "english": "drift",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Nine exact numeric/render/state fields. perf_map_parts #134–138 gates/mud/drift/drifts/car, commander_personality #117–121 title/archetype/drift/temperature/wants_, campaign_descent #123–127 wall_m/wall_d/drift/drift_v/card_a. Keep field literal.",
+      "script_refs": [
+        [
+          "res://scripts/core/net_defend_warn.gdc",
+          "29",
+          "String",
+          64745
+        ],
+        [
+          "res://scripts/core/perf_map_parts.gdc",
+          "136",
+          "String",
+          98686
+        ],
+        [
+          "res://scripts/fx/house_hit_shadow.gdc",
+          "84",
+          "String",
+          149920
+        ],
+        [
+          "res://scripts/fx/muzzle_blast_fx.gdc",
+          "100",
+          "String",
+          151973
+        ],
+        [
+          "res://scripts/fx/rotor_wash.gdc",
+          "23",
+          "String",
+          157297
+        ],
+        [
+          "res://scripts/fx/strike_mix.gdc",
+          "150",
+          "String",
+          158771
+        ],
+        [
+          "res://scripts/logistics/commander_personality.gdc",
+          "119",
+          "String",
+          173995
+        ],
+        [
+          "res://scripts/ui/campaign_descent.gdc",
+          "125",
+          "String",
+          281379
+        ],
+        [
+          "res://scripts/world/hill_ruins.gdc",
+          "252",
+          "String",
+          417554
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4086,
+      "english": "ex",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Three compact exact field/action tokens: campaign_prisoners_panel #45–49 send/send_home/ex/agree/decline; collapse_dust_fx #11–13 hi/ho/ex; third compact data record. No justified natural expansion.",
+      "script_refs": [
+        [
+          "res://scripts/fx/collapse_dust_fx.gdc",
+          "13",
+          "String",
+          144881
+        ],
+        [
+          "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "47",
+          "String",
+          286521
+        ],
+        [
+          "res://scripts/weapons/sniper_ballistics.gdc",
+          "43",
+          "String",
+          397167
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4104,
+      "english": "faces",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Three exact data fields in campaign_mind_works #186–190 tag/kit2/faces/ev/label, dig_party #49–53 left/done/faces/hands/key, dig_tag #36–38 faces/at. Preserve geometry/data key.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_mind_works.gdc",
+          "188",
+          "String",
+          10248
+        ],
+        [
+          "res://scripts/ai/dig_party.gdc",
+          "51",
+          "String",
+          14212
+        ],
+        [
+          "res://scripts/ui/dig_tag.gdc",
+          "36",
+          "String",
+          301160
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4181,
+      "english": "fold",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Seven exact animation/phase/control tokens, including StringName in campaign_build, save_scan_gen #35 saved field, perf_lab_panel #111–115 zm:s:/close/fold/ld:/zm:, fall_carry #2–6 trip/pitch/fold/reel/slump and stone_walls #1–5 front/kirk/fold/ruin/cairn. No independent displayed heading established.",
+      "script_refs": [
+        [
+          "res://scripts/core/save_scan_gen.gdc",
+          "35",
+          "String",
+          124538
+        ],
+        [
+          "res://scripts/modes/campaign_build.gdc",
+          "35",
+          "StringName",
+          250085
+        ],
+        [
+          "res://scripts/ui/perf_lab_panel.gdc",
+          "113",
+          "String",
+          324405
+        ],
+        [
+          "res://scripts/units/atgm_drill.gdc",
+          "93",
+          "String",
+          357549
+        ],
+        [
+          "res://scripts/units/fall_carry.gdc",
+          "4",
+          "String",
+          362716
+        ],
+        [
+          "res://scripts/units/howitzer_drill.gdc",
+          "53",
+          "String",
+          364441
+        ],
+        [
+          "res://scripts/world/stone_walls.gdc",
+          "3",
+          "String",
+          430304
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4275,
+      "english": "grade",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Thirteen exact personnel metadata keys, e.g. campaign_diary_panel #54–58 rec/id/grade/faction/rank, net_after_action #44–45 grade/promos, aar_story #118–122 last/nick/grade/trade/role, dossier #186 etc. Different visible military grade labels remain separately translated.",
+      "script_refs": [
+        [
+          "res://scripts/core/net_after_action.gdc",
+          "44",
+          "String",
+          55573
+        ],
+        [
+          "res://scripts/ui/aar_portrait.gdc",
+          "31",
+          "String",
+          275641
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "120",
+          "String",
+          275767
+        ],
+        [
+          "res://scripts/ui/after_action.gdc",
+          "256",
+          "String",
+          277573
+        ],
+        [
+          "res://scripts/ui/campaign_diary_panel.gdc",
+          "56",
+          "String",
+          281641
+        ],
+        [
+          "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "114",
+          "String",
+          286201
+        ],
+        [
+          "res://scripts/ui/campaign_unit_card.gdc",
+          "45",
+          "String",
+          289044
+        ],
+        [
+          "res://scripts/ui/dossier.gdc",
+          "186",
+          "String",
+          301652
+        ],
+        [
+          "res://scripts/ui/hull_card.gdc",
+          "63",
+          "String",
+          312273
+        ],
+        [
+          "res://scripts/ui/hull_readout.gdc",
+          "201",
+          "String",
+          312837
+        ],
+        [
+          "res://scripts/ui/squad_bar.gdc",
+          "40",
+          "String",
+          336651
+        ],
+        [
+          "res://scripts/ui/stats_sheet.gdc",
+          "20",
+          "String",
+          338207
+        ],
+        [
+          "res://scripts/ui/unit_stats.gdc",
+          "30",
+          "String",
+          352377
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4335,
+      "english": "hinds",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact stored vehicle category: army #3–7 technicals/artillery/hinds/leopards/bmps, loadout_menu #14–15 separate HIND GUNSHIP and hinds category key, interrogation #357–361 schema field with hull_list/drones. Preserve key.",
+      "script_refs": [
+        [
+          "res://scripts/ai/interrogation.gdc",
+          "359",
+          "String",
+          19670
+        ],
+        [
+          "res://scripts/core/army.gdc",
+          "5",
+          "String",
+          33383
+        ],
+        [
+          "res://scripts/ui/loadout_menu.gdc",
+          "15",
+          "String",
+          316681
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4551,
+      "english": "lock",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Nine exact stored status/field tokens, including lobby_door #2–4 lock/in/nope, net_lobby #119–123 config/slots/lock/game/filters, save_store #1–4 .dsav/.tmp-/lock/deleted, lobby_page #94–98 seated/n/lock/host away/out. Shared data field, no single natural meaning across all contexts.",
+      "script_refs": [
+        [
+          "res://scripts/core/lobby_door.gdc",
+          "2",
+          "String",
+          51469
+        ],
+        [
+          "res://scripts/core/net_lobby.gdc",
+          "121",
+          "String",
+          78817
+        ],
+        [
+          "res://scripts/core/save_store.gdc",
+          "3",
+          "String",
+          131764
+        ],
+        [
+          "res://scripts/modes/sam_stage.gdc",
+          "38",
+          "String",
+          268904
+        ],
+        [
+          "res://scripts/ui/lobby_page.gdc",
+          "96",
+          "String",
+          318455
+        ],
+        [
+          "res://scripts/vehicles/air_defence.gdc",
+          "43",
+          "String",
+          380772
+        ],
+        [
+          "res://scripts/vehicles/flak_guns.gdc",
+          "95",
+          "String",
+          384049
+        ],
+        [
+          "res://scripts/vehicles/sam_hull.gdc",
+          "18",
+          "String",
+          388450
+        ],
+        [
+          "res://scripts/weapons/fpv_pilot.gdc",
+          "191",
+          "String",
+          393959
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4713,
+      "english": "nav",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Six exact abbreviated record/phase fields, including StringName game #593, load_progress #79–83 nets/rats/nav/mapping the routes/w_nav, docks_visual #186–189 solids/nav/size/phantom. Keep abbreviation; actual loading message separately translated.",
+      "script_refs": [
+        [
+          "res://scripts/core/game.gdc",
+          "1119",
+          "String",
+          39017
+        ],
+        [
+          "res://scripts/core/game.gdc",
+          "593",
+          "StringName",
+          47137
+        ],
+        [
+          "res://scripts/logistics/docks_visual.gdc",
+          "187",
+          "String",
+          175129
+        ],
+        [
+          "res://scripts/logistics/facility.gdc",
+          "299",
+          "String",
+          176651
+        ],
+        [
+          "res://scripts/ui/load_progress.gdc",
+          "81",
+          "String",
+          315415
+        ],
+        [
+          "res://scripts/weapons/sam_missile.gdc",
+          "23",
+          "String",
+          396329
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4964,
+      "english": "rail",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Eight exact data/component keys. campaign_supply_card #78–82 men/last/rail/ground/sides, campaign_top_bar #86–90 road/fwd/rail/rear/time, front_line_bar #46–50 his_left/grace/rail/his_rail/rail_run. Exact category field rather than standalone railway display label.",
+      "script_refs": [
+        [
+          "res://scripts/ai/front_dig.gdc",
+          "49",
+          "String",
+          16266
+        ],
+        [
+          "res://scripts/ai/front_offensive.gdc",
+          "140",
+          "String",
+          17148
+        ],
+        [
+          "res://scripts/logistics/campaign_victory.gdc",
+          "69",
+          "String",
+          172741
+        ],
+        [
+          "res://scripts/logistics/front_morale.gdc",
+          "102",
+          "String",
+          180075
+        ],
+        [
+          "res://scripts/ui/campaign_supply_card.gdc",
+          "80",
+          "String",
+          288082
+        ],
+        [
+          "res://scripts/ui/campaign_top_bar.gdc",
+          "88",
+          "String",
+          288714
+        ],
+        [
+          "res://scripts/ui/front_line_bar.gdc",
+          "48",
+          "String",
+          306197
+        ],
+        [
+          "res://scripts/world/market_square.gdc",
+          "198",
+          "String",
+          423728
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5037,
+      "english": "rid",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Five exact compact record/resource identifiers, e.g. save_graph #142–145 signal/rid/callable/own id:, aar_story #237–240 fell/rid/point, house_deal #83–84 level/rid. Preserve opaque identifier.",
+      "script_refs": [
+        [
+          "res://scripts/core/save_graph.gdc",
+          "143",
+          "String",
+          108214
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          "239",
+          "String",
+          276147
+        ],
+        [
+          "res://scripts/weapons/rocket.gdc",
+          "80",
+          "String",
+          396103
+        ],
+        [
+          "res://scripts/weapons/shell.gdc",
+          "53",
+          "String",
+          397083
+        ],
+        [
+          "res://scripts/world/house_deal.gdc",
+          "84",
+          "String",
+          418210
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5642,
+      "english": "wick",
+      "prior": "PENDING_CONTEXT_REVIEW",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Two exact unrelated context tokens: campaign_commander #54–58 Shev/Yar/wick/ton/ley name components; war_table #233–236 MeshInstance3D/wick/lit/ink scene component. No universal natural label; preserve.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_commander.gdc",
+          "56",
+          "String",
+          2524
+        ],
+        [
+          "res://scripts/ui/war_table.gdc",
+          "234",
+          "String",
+          353179
+        ]
+      ]
+    }
+  ],
+  "source_string_occurrences_exactly_verified": 110,
+  "note": "Exact source code/data field review, not blanket exclusion or proof of runtime invisibility. UI references and labels distinguished. No canonical values, release or V02 changed."
+}
