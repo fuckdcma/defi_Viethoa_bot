@@ -4,7 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from qa_localization import (NAMES, DuplicateKey, audit, differences,
-                             format_signature, numeric_tokens, parse, validate_screenshot_supplement)
+                             format_signature, numeric_tokens, parse, validate_screenshot_supplement,
+                             validate_remaining_audit, validate_progress_files)
 
 class FormatTests(unittest.TestCase):
     def test_duplicate_key(self):
@@ -50,6 +51,34 @@ class ScreenshotSupplementTests(unittest.TestCase):
         self.assertEqual(validate_screenshot_supplement(self.data,self.index,{"PLAY":"CHƠI"})[0]["type"],"screenshot_overlap")
     def test_stale_anchor_detected(self):
         self.assertEqual(validate_screenshot_supplement(self.data,{},{} )[0]["type"],"screenshot_anchor_stale")
+
+class ResidualAuditTests(unittest.TestCase):
+    def setUp(self):
+        self.index={('a.json',1):('Blank',''),('a.json',2):('Hello','Chào')}
+        self.data={'total':1,'groups':{'single':1},'files':{'a.json':{'count':1,
+                   'groups':{'single':1},'rows':[[1,'single','Blank']]}}}
+        self.queue={'rows':[{'path':'a.json','ordinal':1,'group':'single'}]}
+    def test_exact_residual(self):
+        self.assertFalse(validate_remaining_audit(self.data,self.index,self.queue))
+    def test_stale_residual_key(self):
+        self.data['files']['a.json']['rows'][0][2]='Other'
+        self.assertIn('audit_key_or_value_stale', {e['type'] for e in
+                     validate_remaining_audit(self.data,self.index,self.queue)})
+    def test_residual_duplicate(self):
+        self.data['files']['a.json']['rows'].append([1,'single','Blank'])
+        self.assertIn('audit_duplicate_row', {e['type'] for e in
+                     validate_remaining_audit(self.data,self.index,self.queue)})
+    def test_residual_group_mismatch(self):
+        self.queue['rows'][0]['group']='other'
+        self.assertIn('audit_queue_group_stale', {e['type'] for e in
+                     validate_remaining_audit(self.data,self.index,self.queue)})
+    def test_progress_per_file_counts(self):
+        actual=[{'path':'a.json','total':2,'filled':1,'blank':1,'verbatim':0}]
+        declared={'files':[{'file':'a.json','total':2,'filled':1,'blank':1,'verbatim_nonblank':0}]}
+        self.assertFalse(validate_progress_files(declared,actual))
+        declared['files'][0]['filled']=0
+        self.assertIn('progress_file_count_stale', {e['type'] for e in
+                     validate_progress_files(declared,actual)})
 
 class SnapshotTests(unittest.TestCase):
     def setUp(self):

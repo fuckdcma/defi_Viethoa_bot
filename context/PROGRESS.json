@@ -2,8 +2,8 @@
   "schema_version": 2,
   "source_commit": "dfc28a04bafe1feef28fb1a3cd4eb4897f728272",
   "delta_source_commit": "34a302106f23f2479962ac802586ffb6253555e1",
-  "base_commit": "755dea0791a5da37f9daaddb21b8ed256069d311",
-  "updated_at": "2026-12-27T03:01:40.025Z",
+  "base_commit": "c560fc2f3eaf71688cdff201575ef5cbddbb3868",
+  "updated_at": "2026-12-27T03:03:17.007Z",
   "status": "in_progress",
   "runtime_test": "NOT_TESTED",
   "model_requested": "GPT-6.2 Astra Max",
@@ -260,20 +260,23 @@
       "source_anchors_fixed": 2
     },
     "independent_delta_check": {
-      "report": "context/V0275_INDEPENDENT_QA_198.json",
+      "report": "context/V0275_INDEPENDENT_QA_199.json",
       "verified_primary_catalog_and_anchor_blobs": 25,
       "verified_source_pins": 14,
-      "unit_tests": 17,
+      "final_metadata_blobs_exact": 6,
+      "unit_tests": 22,
       "errors": 0,
       "numeric_flags_primary": 116,
       "numeric_flags_catalog": 95,
       "actual_runtime": "NOT_TESTED"
     },
     "independent_data_qa": {
-      "report": "context/V0275_INDEPENDENT_QA_198.json",
+      "report": "context/V0275_INDEPENDENT_QA_199.json",
       "structure_errors": 0,
       "numeric_review": 211,
-      "unit_tests_passed": 17,
+      "unit_tests_passed": 22,
+      "remaining_audit_exact_rows": 5335,
+      "progress_file_counts": 14,
       "actual_game_runtime": false
     },
     "short_context_variants_metric": "Đếm độc lập các dòng English trim khớp exact trong toàn bộ 14 JSON đã điền, chỉ tách nếu số dòng EN=VI, bỏ khóa dài <3, đếm nếu có >1 bản VI trim khác nhau. 0 dài >=20; 34 ngắn cần xét ngữ cảnh, không coi đều là lỗi; phép đo trước khác thuật toán."
@@ -306,7 +309,7 @@
     "plural_engine_qa": "context/V0275_PLURAL_ENGINE_QA.json",
     "context_divergence_qa": "context/V0275_CONTEXT_DIVERGENCE_QA_175.json",
     "mission_polish_qa": "context/V0275_MISSION_POLISH_179.json",
-    "independent_qa": "context/V0275_INDEPENDENT_QA_198.json",
+    "independent_qa": "context/V0275_INDEPENDENT_QA_199.json",
     "independent_tool": "tools/qa_localization.py",
     "screenshot_label_candidates": "context/V0277_SCREENSHOT_LABEL_CANDIDATES.json"
   },

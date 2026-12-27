@@ -125,6 +125,50 @@ def validate_screenshot_supplement(data, index, catalog):
             errors.append({"type":"screenshot_anchor_stale", "key":key})
     return errors
 
+def validate_remaining_audit(data, index, queue):
+    """Prove each residual key and group agrees with the actual blank rows."""
+    errors, locations, groups = [], {}, Counter()
+    for path, file in data["files"].items():
+        local = Counter()
+        for ordinal, group, key in file["rows"]:
+            loc = (path, ordinal)
+            if loc in locations:
+                errors.append({"type":"audit_duplicate_row", "path":path, "ordinal":ordinal})
+            locations[loc] = group
+            local[group] += 1
+            if index.get(loc) != (key, ""):
+                errors.append({"type":"audit_key_or_value_stale", "path":path, "ordinal":ordinal})
+        groups.update(local)
+        if file["count"] != len(file["rows"]) or local != file["groups"]:
+            errors.append({"type":"audit_file_count_stale", "path":path})
+    blank = {loc for loc, (_, val) in index.items() if not val}
+    if set(locations) != blank:
+        errors.append({"type":"audit_blank_coverage", "missing":len(blank-set(locations)),
+                       "stale":len(set(locations)-blank)})
+    if data["total"] != len(locations) or groups != data["groups"]:
+        errors.append({"type":"audit_total_or_groups_stale"})
+    for row in queue["rows"]:
+        if locations.get((row["path"],row["ordinal"])) != row["group"]:
+            errors.append({"type":"audit_queue_group_stale", "path":row["path"],
+                           "ordinal":row["ordinal"]})
+    return errors
+
+
+def validate_progress_files(progress, files):
+    """Check all reported per-file counts, not just the aggregate."""
+    actual = {row["path"]: (row["total"],row["filled"],row["blank"],row["verbatim"])
+              for row in files}
+    declared = {row["file"]: (row["total"],row["filled"],row["blank"],row["verbatim_nonblank"])
+                for row in progress["files"]}
+    errors = []
+    if len(declared) != len(progress["files"]) or actual.keys() != declared.keys():
+        errors.append({"type":"progress_file_set_stale"})
+    for path in actual.keys() & declared.keys():
+        if actual[path] != declared[path]:
+            errors.append({"type":"progress_file_count_stale", "path":path})
+    return errors
+
+
 def audit(root, pinned=None, check_metadata=True):
     errors, warnings, files, index, primary, duplicates = [], [], [], {}, {}, set()
     catalog, catalog_parts = {}, []
@@ -236,6 +280,13 @@ def audit(root, pinned=None, check_metadata=True):
                        ("verbatim_nonblank","verbatim")):
             if ps.get(pk) != summary[sk]:
                 issue("progress_count_stale", field=pk, expected=summary[sk], observed=ps.get(pk))
+        errors.extend(validate_progress_files(progress, files))
+        metadata["progress_file_counts"] = len(files)
+        audit_path = context / "V0275_REMAINING_AUDIT.json"
+        if audit_path.is_file():
+            residual = read_json(audit_path)
+            errors.extend(validate_remaining_audit(residual,index,queue))
+            metadata["remaining_audit_rows"] = residual["total"]
         manifest = read_json(context / "V0275_DISPLAY_CATALOG_MANIFEST.json")
         preserve = [x["key"] for x in manifest["preserve"]]
         pending = [x["key"] for x in manifest["unresolved"]]

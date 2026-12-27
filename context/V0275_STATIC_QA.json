@@ -1,7 +1,7 @@
 {
-  "parent": "755dea0791a5da37f9daaddb21b8ed256069d311",
-  "batch": 198,
-  "checked": "2026-12-27T03:01:40.025Z",
+  "parent": "c560fc2f3eaf71688cdff201575ef5cbddbb3868",
+  "batch": 199,
+  "checked": "2026-12-27T03:03:17.007Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -2280,7 +2280,7 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "Đọc lại blob SHA 25/25 của 14 bản chính + 5 phần catalog + 6 metadata anchor, 14 nguồn pin đã xác minh ở lô 190. Bộ kiểm dữ liệu độc lập Python chạy toàn bộ: 0 lỗi cấu trúc/partition/refs, 211 cờ số (116 chính/95 catalog, số lượng không đổi); 17 unit tests pass. Source-only 90 mới, 12 sửa, 12 quyết định dạng nguồn; 182 mục runtime chờ. 0 kiểm trong game.",
+  "notes": "Đọc lại blob SHA 25/25 của 14 bản chính + 5 phần catalog + 6 metadata anchor, 14 nguồn pin đã xác minh ở lô 190. Bộ kiểm dữ liệu độc lập Python chạy toàn bộ: 0 lỗi cấu trúc/partition/refs, 211 cờ số (116 chính/95 catalog, số lượng không đổi); 17 unit tests pass. Source-only 90 mới, 12 sửa, 12 quyết định dạng nguồn; 182 mục runtime chờ. 0 kiểm trong game. Bổ sung kiểm exact 5.335 dòng audit theo source key, nhóm hàng đợi, 14 thống kê file; 22/22 unit test, không lỗi.",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
@@ -2350,10 +2350,11 @@
     "undecided": 2299
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_198.json",
+    "report": "context/V0275_INDEPENDENT_QA_199.json",
     "verified_primary_catalog_and_anchor_blobs": 25,
     "verified_source_pins": 14,
-    "unit_tests": 17,
+    "final_metadata_blobs_exact": 6,
+    "unit_tests": 22,
     "errors": 0,
     "numeric_flags_primary": 116,
     "numeric_flags_catalog": 95,
