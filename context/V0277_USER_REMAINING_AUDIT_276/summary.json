@@ -4941,5 +4941,122 @@
     "pipe_separator_mismatch_base_overlay": 0,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "overlay_regression_QA_557": {
+    "build": "27690032",
+    "scope": "Independent canonical readback and 13 mode HUD and matchmaking wording edits; all take-specific reference alternatives separate. Standalone scratch only, no actual game runtime tested.",
+    "entries": 27005,
+    "source_sha256": "7bb0d2d02a814f5e962678191aeaf53aca7897e030c4326aad5394f439994053",
+    "base_proposals": 673,
+    "canonical_revisions": 11,
+    "new_base_review_proposals_applied": 2,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 2233,
+    "prior_total_values_unchanged": 26992,
+    "per_take_imported": 0,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "scratch_overlay_QA_558": {
+    "report": "scratch_overlay_QA_558.json",
+    "entries": 27005,
+    "actual_messages_accepted": 27005,
+    "loader_errors": 0,
+    "base_overlay_candidates": 673,
+    "short_labels_measured": 679,
+    "relative_width_warnings": 135,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "new_QA490_width_measurements": 792,
+    "new_QA490_short_width_warnings": 32,
+    "new_QA490_width_by_group": {
+      "UI_join": {
+        "measured": 92,
+        "relative_150pct": 1
+      },
+      "UI_forms": {
+        "measured": 20,
+        "relative_150pct": 1
+      },
+      "patch_note": {
+        "measured": 617,
+        "relative_150pct": 29
+      },
+      "tutorial": {
+        "measured": 10,
+        "relative_150pct": 0
+      },
+      "residual": {
+        "measured": 19,
+        "relative_150pct": 6
+      },
+      "dynamic": {
+        "measured": 34,
+        "relative_150pct": 9
+      }
+    },
+    "ui_case_supplement": 29,
+    "ui_case_supplement_150pct_warnings": 5,
+    "campaign_pot_supplement": 8,
+    "new_campaign_source_labels_measured": 8,
+    "new_campaign_source_150pct_expansion_warnings": 3,
+    "radio_pot_supplement": 488,
+    "new_radio_source_labels_measured": 488,
+    "new_radio_source_150pct_expansion_warnings": 29
+  },
+  "scratch_overlay_retest_559": {
+    "entries": 27005,
+    "actual_Godot_messages_accepted": 27005,
+    "loader_errors": 0,
+    "source_sha256": "7bb0d2d02a814f5e962678191aeaf53aca7897e030c4326aad5394f439994053",
+    "short_labels_measured": 679,
+    "relative_width_warnings": 135,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_559": {
+    "file": "static_QA_559.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
+  },
+  "numeric_ledger_QA_560": {
+    "checked_keys": 24772,
+    "base_proposals": 673,
+    "mismatch_candidates": 156,
+    "status_counts": {
+      "VERIFIED_EXACT_SEMANTIC_EQUIVALENCE": 57,
+      "NUMERIC_PUNCTUATION_EQUIVALENCE": 45,
+      "VERIFIED_RANK_DESIGNATION": 6,
+      "VERIFIED_MONTH_LABEL": 24,
+      "VERIFIED_EXACT_ORDINAL_ALIAS": 23,
+      "PENDING_NUMERIC_SEMANTIC_REVIEW": 1
+    },
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "report": "numeric_ledger_QA_560.json"
+  },
+  "latest_UI_QA_561": {
+    "reviewed_distinct_existing_keys": 1616,
+    "exact_source_constant_hits": 2001,
+    "script_scope_count": 44,
+    "canonical_revised_distinct": 57,
+    "new_base_proposals_distinct": 14,
+    "compact_refinement_within_same_keys": 2,
+    "scratch_distinct_value_differences": 71,
+    "base_proposals_active": 673,
+    "total_context_collision_rows": 50,
+    "new_short_label_width_estimates": 31,
+    "new_short_label_relative_150pct": 0,
+    "remote_canonical_exact_blob_matches": 14,
+    "native_game_runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
