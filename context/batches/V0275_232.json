@@ -1,0 +1,40 @@
+{
+  "batch": 232,
+  "base": "ce2fee22eccb8ed0a815a57a0ba2fbac02280643",
+  "mode": "translation_review",
+  "new": 1,
+  "revised": 2,
+  "notes": "Sửa 2 nhãn/chuỗi trạng thái UI có đối chiếu exact POT và 2 biến thể ghép nguồn Nga. Thêm 1 từ viết tắt nades có nghĩa rõ. Không sao bản dịch bên ngoài.",
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 63,
+      "key": "   ·   over, cut to fit",
+      "before": "   ·   vượt giới hạn, cắt cho vừa",
+      "after": "   ·   vượt giới hạn, sẽ cắt giảm",
+      "reason": "POT hunt_page:93 near YOUR ARMY strength limit, exact 01_Game:405 explains cut to fit at start; automatic game cap, not literally cutting to size."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 284,
+      "key": "%d IN   %d MAGS   %d NADES%s",
+      "before": "%d BÊN TRONG   %d HỘP TIẾP ĐẠN   %d LỰU ĐẠN%s",
+      "after": "%d ĐẠN TRONG SÚNG   %d HỘP TIẾP ĐẠN   %d LỰU ĐẠN%s",
+      "reason": "POT sandbox_squads.gd:175 unit ammunition HUD; IN is loaded ammo count, not generic inside location. Russian .256 rendered variants corroborate ammo count context. Generic game display only."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4768,
+      "key": "nades",
+      "before": "",
+      "after": "lựu đạn",
+      "reason": "Exact user source 02_UI:284 NADES with MAGS; independent Russian .256 same rendered template explicitly labels generic grenade count; lowercase shorthand, source-only provisional."
+    }
+  ]
+}
