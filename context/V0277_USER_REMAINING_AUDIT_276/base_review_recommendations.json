@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 67,
+  "proposed_count": 84,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -1395,6 +1395,271 @@
       ],
       "official_zh": "你可以花的资源：补给、兵员和据点。",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A person commands this side: every section follows its own leader until it is given an order.",
+      "base_vi": "Phe này do người chơi chỉ huy. Mỗi tổ theo tổ trưởng cho đến khi nhận lệnh.",
+      "proposed_vi": "Phe này do người chơi chỉ huy. Mỗi phân đội theo người chỉ huy của mình cho đến khi nhận lệnh.",
+      "reason": "Keep SECTION distinct from SQUAD; do not imply an exact rank/scale for its leader.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "476",
+          "type": "String",
+          "line": 344655
+        }
+      ],
+      "official_zh": "这一方由真人指挥：在收到命令之前，每个小队都听从自己的队长。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "EVERY SECTION FIGHTS WHERE IT STANDS",
+      "base_vi": "Mỗi tổ chiến đấu tại chỗ",
+      "proposed_vi": "MỖI PHÂN ĐỘI CHIẾN ĐẤU TẠI CHỖ",
+      "reason": "Match established SECTION translation and common mode label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_tray.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 332271
+        }
+      ],
+      "official_zh": "各小队就地作战",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HOLD: no general. Every section fights where it stands.",
+      "base_vi": "Giữ vị trí. Không có chỉ huy, mỗi tổ chiến đấu tại chỗ.",
+      "proposed_vi": "GIỮ VỊ TRÍ: không có chỉ huy. Mỗi phân đội chiến đấu tại chỗ.",
+      "reason": "Same game mode status with SECTION and HOLD labels.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "474",
+          "type": "String",
+          "line": 344647
+        }
+      ],
+      "official_zh": "坚守：没有将领。每个小队就地作战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No general: each section fights on its own.",
+      "base_vi": "Không có chỉ huy, mỗi tổ tự chiến đấu.",
+      "proposed_vi": "Không có chỉ huy: mỗi phân đội tự chiến đấu.",
+      "reason": "Section is established phân đội.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "479",
+          "type": "String",
+          "line": 344667
+        }
+      ],
+      "official_zh": "没有将领：每个小队各自为战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "No general: every section stays where you put it down and fights from there.",
+      "base_vi": "Không có chỉ huy. Mỗi tổ giữ vị trí bạn đã đặt và chiến đấu tại chỗ.",
+      "proposed_vi": "Không có chỉ huy: mỗi phân đội giữ vị trí bạn đã bố trí và chiến đấu tại đó.",
+      "reason": "Same section terminology, source placement not literal put down.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "425",
+          "type": "String",
+          "line": 344431
+        }
+      ],
+      "official_zh": "没有将领：每个小队都留在你放下的位置，就地作战。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One rifleman. He joins the section that is short.",
+      "base_vi": "Một lính súng trường, bổ sung cho tổ còn thiếu người.",
+      "proposed_vi": "Một lính súng trường. Người lính này bổ sung cho phân đội còn thiếu quân số.",
+      "reason": "Section is distinct from squad and fire team.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "204",
+          "type": "String",
+          "line": 292070
+        }
+      ],
+      "official_zh": "一名步枪兵。他会补进缺人的小队。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SECTIONS",
+      "base_vi": "Tổ",
+      "proposed_vi": "PHÂN ĐỘI",
+      "reason": "Exact plural label; Vietnamese noun does not need an English plural suffix.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/army_menu.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 278227
+        }
+      ],
+      "official_zh": "班数",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "every section fights where it stands",
+      "base_vi": "mỗi tổ chiến đấu tại chỗ",
+      "proposed_vi": "mỗi phân đội chiến đấu tại chỗ",
+      "reason": "Lowercase variant of established UI mode status.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 331845
+        }
+      ],
+      "official_zh": "各小队就地作战",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "every section to its own plan until it is told",
+      "base_vi": "mỗi tổ theo kế hoạch riêng đến khi có lệnh",
+      "proposed_vi": "mỗi phân đội làm theo kế hoạch riêng cho đến khi nhận lệnh",
+      "reason": "Consistent SECTION term.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/sandbox_squads.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 331861
+        }
+      ],
+      "official_zh": "各小队按自己的计划行动，直到收到命令",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FPV SECTION",
+      "base_vi": "Tổ drone FPV",
+      "proposed_vi": "PHÂN ĐỘI UAV FPV",
+      "reason": "The source unit label is a section and not the same as FPV TEAM. Keep abbreviation consistent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/drone_panel.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 302614
+        }
+      ],
+      "official_zh": "FPV 小组",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "How the money works: supply, lorries, towns, manpower, bases and ammunition.",
+      "base_vi": "Cách vận hành kinh tế trong trận, gồm vật tư, xe tiếp tế, thị trấn, quân số, căn cứ và đạn dược.",
+      "proposed_vi": "Cách vận hành kinh tế trong trận: điểm tiếp tế, xe tải tiếp tế, thị trấn, quân số, căn cứ và đạn dược.",
+      "reason": "Game money versus physical ammunition. Existing resource terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "374",
+          "type": "String",
+          "line": 348361
+        }
+      ],
+      "official_zh": "经济怎么运作：补给、卡车、城镇、人力、基地和弹药。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Men are a resource too, every unit costs supply and men, the pool refills slowly and every flag you hold adds more, so keep your guys alive.",
+      "base_vi": "Mỗi đơn vị tốn cả vật tư và quân số. Quân số hồi chậm và mỗi cờ bạn giữ giúp bổ sung thêm. Giữ lính sống để khỏi phải tuyển lại.",
+      "proposed_vi": "Quân số cũng là một nguồn lực. Mỗi đơn vị tiêu tốn cả điểm tiếp tế và quân số; nguồn quân số bổ sung chậm, mỗi cờ bạn giữ sẽ tăng tốc độ bổ sung, vì vậy hãy giữ binh sĩ sống sót.",
+      "reason": "Preserve separate gameplay currencies and the slow refill rate.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 316367
+        }
+      ],
+      "official_zh": "兵员也是一种资源。每个单位的部署都需要消耗补给和兵员；兵员储备会缓慢恢复，而你所占领的每一面旗帜都能增加兵员获取速度，因此，请务必让你的士兵活下来。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The hour and the day, the weather, the war's speed, and what you have: supply, men, the next train and your army's morale.",
+      "base_vi": "Xem giờ, ngày, thời tiết, tốc độ trận đấu, lượng vật tư, quân số, chuyến tàu tiếp theo và tinh thần quân ta.",
+      "proposed_vi": "Giờ và ngày, thời tiết, tốc độ cuộc chiến, cùng các chỉ số hiện có: điểm tiếp tế, quân số, chuyến tàu tiếp theo và sĩ khí của lực lượng.",
+      "reason": "Campaign HUD resource and morale labels; preserve all listed indicators.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "465",
+          "type": "String",
+          "line": 348765
+        }
+      ],
+      "official_zh": "时间和日期、天气、战争速度，以及你拥有的：补给、兵员、下一班列车和你军队的士气。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Top left is its price in supply and the men it takes. A ring is one training, x3 is three waiting. Greyed out, the reason shows under the pointer.",
+      "base_vi": "Góc trên bên trái ghi số vật tư và quân số cần dùng. Vòng tròn cho biết có một đơn vị đang huấn luyện. ×3 nghĩa là có ba đơn vị đang chờ. Nếu thẻ bị mờ, rê chuột lên để xem lý do.",
+      "proposed_vi": "Góc trên bên trái ghi số điểm tiếp tế và quân số cần dùng. Vòng tròn cho biết có một đơn vị đang huấn luyện. x3 nghĩa là có ba đơn vị đang chờ. Nếu thẻ bị mờ, rê chuột lên để xem lý do.",
+      "reason": "Resource distinction and exact x3 marker rather than multiplication-sign variant.",
+      "script_refs": [],
+      "official_zh": "左上角是它的补给价格和所需兵员。圆环表示正在训练一个，x3 表示有三个在排队。变灰时，把指针移上去会显示原因。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Supply is your money for bases, buildings, men and vehicles. Lorries bring it in, and every town you hold adds {town}% to each load.",
+      "base_vi": "Dùng vật tư để xây căn cứ, dựng công trình, tuyển lính và mua xe. Mỗi thị trấn bạn giữ giúp xe tiếp tế chở thêm {town}% vật tư mỗi chuyến.",
+      "proposed_vi": "Điểm tiếp tế là nguồn tiền dùng để xây căn cứ, công trình, tuyển binh sĩ và mua xe. Xe tải tiếp tế mang điểm này về; mỗi thị trấn bạn kiểm soát sẽ tăng {town}% trên mỗi chuyến.",
+      "reason": "Explicit in-game resource money, not literal physical supply; preserve {town}% exactly.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 348965
+        }
+      ],
+      "official_zh": "补给就是你的资金，用来建造基地和建筑、招募士兵、购买载具。补给由卡车运来，你每占领一座城镇，每车补给就增加 {town}%。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Where your supply comes from, an hour at a time: the railhead, the cities, towns and fields you hold with a road home, and what is cut off.",
+      "base_vi": "Xem vật tư nhận được mỗi giờ từ ga tiếp vận và từ các thành phố, thị trấn, đồng ruộng còn đường nối về hậu phương. Bảng cũng cho biết nơi nào đã bị cắt tiếp tế.",
+      "proposed_vi": "Xem nguồn điểm tiếp tế nhận được mỗi giờ: ga tiếp vận, các thành phố, thị trấn và cánh đồng bạn kiểm soát còn đường nối về hậu phương, cùng những nơi bị cắt tiếp tế.",
+      "reason": "Campaign resource rate; preserve connected/cut-off distinction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "549",
+          "type": "String",
+          "line": 349137
+        }
+      ],
+      "official_zh": "你的补给从哪里来，按每小时计算：铁路终点站，你占领且有道路连回后方的城市、城镇和田野，以及被切断的地方。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the war diary, with both sides' morale",
+      "base_vi": "nhật ký chiến tranh và tinh thần chiến đấu của hai phe",
+      "proposed_vi": "nhật ký tác chiến, cùng sĩ khí của hai phe",
+      "reason": "Consistent morale term and compact military UI label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "481",
+          "type": "String",
+          "line": 348837
+        }
+      ],
+      "official_zh": "作战日志，含双方士气",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -1747,9 +2012,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 300,
-    "new": 23,
-    "superseded": 1,
+    "seq": 310,
+    "new": 17,
     "V02_frozen": true
   }
 }

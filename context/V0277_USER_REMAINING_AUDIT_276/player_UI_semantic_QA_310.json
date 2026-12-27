@@ -1,0 +1,586 @@
+{
+  "build": "27690032",
+  "canonical_edits": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 127,
+      "english": "%d WAYPOINT%s",
+      "old_vi": "%d MỐC LỘ TRÌNH%s",
+      "new_vi": "%d ĐIỂM HÀNH TRÌNH%s",
+      "official_zh": "%d 个路径点%s",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/sandbox_goals.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 269522
+        },
+        {
+          "script": "res://scripts/ui/sandbox_tray.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 332255
+        }
+      ],
+      "reason": "Align with WAYPOINTS/NO WAYPOINTS. Preserve exact second argument, English plural suffix remains separate runtime-context issue."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 320,
+      "english": "A rocket: then click the spot. With the classic orders it is the first go code with orders waiting.",
+      "old_vi": "Rốc-két: sau đó nhấp vào vị trí. Với hệ thống lệnh cổ điển, đây là mật lệnh đầu tiên khi có lệnh đang chờ.",
+      "new_vi": "Rốc-két: sau đó nhấp vào vị trí. Với hệ thống lệnh cổ điển, đây là hiệu lệnh đầu tiên có lệnh đang chờ.",
+      "official_zh": "火箭弹：按下后点击目标位置。使用经典指令时，此键会执行第一个有待命指令的行动代码。",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 49091
+        }
+      ],
+      "reason": "Same exact in-game UI term as GO CODE; no added gameplay instruction."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 542,
+      "english": "CAPTURE POINTS",
+      "old_vi": "ĐIỂM KIỂM SOÁT",
+      "new_vi": "CỨ ĐIỂM",
+      "official_zh": "据点",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 295514
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 349365
+        }
+      ],
+      "reason": "console_look #108 followed by %d HELD and +%d MEN A MINUTE EACH; count of controlled objectives, not score."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 591,
+      "english": "COMING THROUGH!",
+      "old_vi": "ĐI QUA ĐÂY MỘT CHÚT!",
+      "new_vi": "NHƯỜNG ĐƯỜNG!",
+      "official_zh": "让开！",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "237",
+          "type": "String",
+          "line": 336097
+        }
+      ],
+      "reason": "speech_bubbles #237 spoken exclamation; official Chinese 让开！, not a polite announcement of going somewhere."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 706,
+      "english": "DUMP",
+      "old_vi": "KHO",
+      "new_vi": "KHO TIẾP TẾ",
+      "official_zh": "补给点",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 314683
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "652",
+          "type": "String",
+          "line": 349597
+        }
+      ],
+      "reason": "ui_guide_words #652 followed by explicit A supply dump #653; level_tab #83 also shows this type of storage."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 887,
+      "english": "GO CODE",
+      "old_vi": "MẬT LỆNH",
+      "new_vi": "HIỆU LỆNH",
+      "official_zh": "行动代码",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/direct_strip.gdc",
+          "constant": "98",
+          "type": "String",
+          "line": 301482
+        },
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 309379
+        },
+        {
+          "script": "res://scripts/ui/key_tips.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 313947
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 337685
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "255",
+          "type": "String",
+          "line": 347833
+        }
+      ],
+      "reason": "ui_guide_words #255–256 defines a named game control, and release base already translates the first go code as hiệu lệnh. This is not secrecy or a password."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 988,
+      "english": "HIS OWN HAVE HIM",
+      "old_vi": "QUÂN BÊN HẮN ĐÃ ĐƯA HẮN VỀ",
+      "new_vi": "ĐỒNG ĐỘI ĐANG CỨU ANH TA",
+      "official_zh": "他的战友正在救他",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/royale_wounded.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 268222
+        }
+      ],
+      "reason": "royale_wounded #13, official Chinese 他的战友正在救他. Current text incorrectly states successful return completed."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1150,
+      "english": "KIT",
+      "old_vi": "TRANG BỊ",
+      "new_vi": "BỘ SỬA CHỮA",
+      "official_zh": "维修包",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/royale_loot.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 267392
+        }
+      ],
+      "reason": "royale_loot.gdc #12 item label, official Chinese 维修包, identical to REPAIR KIT translation. Not generic gear."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1314,
+      "english": "NEEDS A TENT",
+      "old_vi": "CẦN LỀU",
+      "new_vi": "CẦN LỀU QUÂN Y",
+      "official_zh": "需要医疗帐篷",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/royale_shop.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 268186
+        }
+      ],
+      "reason": "royale_shop #99 purchase constraint, Chinese 需要医疗帐篷 and existing MEDIC TENT label Lều quân y."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1333,
+      "english": "NO MEN TO DROP TO",
+      "old_vi": "KHÔNG CÓ QUÂN ĐỂ THẢ TIẾP TẾ",
+      "new_vi": "KHÔNG CÓ BINH SĨ NHẬN TIẾP TẾ",
+      "official_zh": "没有士兵接应空投",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/hunt_shop.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 264824
+        }
+      ],
+      "reason": "hunt_shop #43, purchase/airdrop restriction. Exact official Chinese 没有士兵接应空投."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1350,
+      "english": "NO WAYPOINTS",
+      "old_vi": "CHƯA CÓ MỐC LỘ TRÌNH",
+      "new_vi": "CHƯA CÓ ĐIỂM HÀNH TRÌNH",
+      "official_zh": "无路径点",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/sandbox_goals.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 269534
+        }
+      ],
+      "reason": "sandbox_goals #18 adjacent WAYPOINTS, existing base exact title Điểm hành trình."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1428,
+      "english": "ONE A SQUAD",
+      "old_vi": "MỖI TIỂU ĐỘI MỘT",
+      "new_vi": "MỖI TIỂU ĐỘI TỐI ĐA MỘT",
+      "official_zh": "每队限一辆",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/royale_shop.gdc",
+          "constant": "97",
+          "type": "String",
+          "line": 268178
+        }
+      ],
+      "reason": "royale_shop #97, adjacent TWO AT MOST, YOU HAVE ONE; official Chinese 每队限一辆, a limit not an incomplete count."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1439,
+      "english": "ONE OF YOURS",
+      "old_vi": "MỘT ĐƠN VỊ CỦA BẠN",
+      "new_vi": "BINH SĨ CỦA BẠN",
+      "official_zh": "是你的人",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/royale_wounded.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 268210
+        }
+      ],
+      "reason": "royale_wounded #10, adjacent AN ALLY’S MAN. Wounded individual, not entire squad/unit."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1474,
+      "english": "OVER YOUR MEN",
+      "old_vi": "PHÍA TRÊN BINH LÍNH",
+      "new_vi": "VƯỢT QUÂN SỐ CHO PHÉP",
+      "official_zh": "超出你的兵员份额",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/hunt_shop.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 264816
+        }
+      ],
+      "reason": "hunt_shop #41 adjacent NEEDS SUPPLY, NOT FOR SALE, NO MEN TO DROP TO; Chinese 超出你的兵员份额, a purchase quota, not physical position above soldiers. Distinct from weighted army cap."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1972,
+      "english": "THE LINE",
+      "old_vi": "SĨ KHÍ CHIẾN TUYẾN",
+      "new_vi": "TUYẾN PHÒNG THỦ",
+      "official_zh": "战线",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/defend.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 255028
+        }
+      ],
+      "reason": "defend.gdc #2, mode context adjacent ENCIRCLED and defender/attacker labels; Chinese 战线, no morale in source. Keep distinct from FRONTLINES mode title."
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2017,
+      "english": "THE SAME",
+      "old_vi": "GIỐNG NHAU",
+      "new_vi": "GIỮ NGUYÊN",
+      "official_zh": "不变",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/front_defend_setup.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 262592
+        }
+      ],
+      "reason": "front_defend_setup #111 adjacent NONE/SOME/MANY and +%s A WAVE, Chinese 不变 indicates no change rather than identical objects."
+    }
+  ],
+  "base_additional_proposals": 17,
+  "shared_key_collisions": [
+    {
+      "english": "FREE",
+      "current_vi": "TỰ DO",
+      "official_zh": "免费",
+      "reason": "build_ring FREE price label versus stance_menu FREE engagement option (free to fire). Current TỰ DO correct for stance, wrong as price. Requires distinct render context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 279909
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 295606
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 311799
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 337505
+        }
+      ]
+    },
+    {
+      "english": "DOWN",
+      "current_vi": "XUỐNG",
+      "official_zh": "倒地",
+      "reason": "hotkeys/level_tab DOWN direction vs soldier_brain/dossier DOWN wounded status. Do not replace global key.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 2056
+        },
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 13014
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "561",
+          "type": "String",
+          "line": 24877
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "817",
+          "type": "String",
+          "line": 47729
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 50673
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 100738
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 217378
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 239181
+        },
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "constant": "184",
+          "type": "String",
+          "line": 258338
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 288772
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "374",
+          "type": "String",
+          "line": 302096
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 309049
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 310835
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 312817
+        },
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 314691
+        },
+        {
+          "script": "res://scripts/weapons/airburst_harm.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 392965
+        },
+        {
+          "script": "res://scripts/weapons/scout_drone.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 396931
+        }
+      ]
+    },
+    {
+      "english": "LAYING",
+      "current_vi": "ĐANG ĐẶT",
+      "official_zh": "瞄准中",
+      "reason": "command.gdc gun state versus bridge_layer LAYING bridge placement. Existing ĐANG ĐẶT works bridge, not gun state; use context-specific wording only.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 2004
+        },
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 13034
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "715",
+          "type": "String",
+          "line": 293946
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "161",
+          "type": "String",
+          "line": 312661
+        },
+        {
+          "script": "res://scripts/vehicles/bridge_layer.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 382718
+        }
+      ]
+    },
+    {
+      "english": "SCREEN",
+      "current_vi": "MÀN HÌNH",
+      "official_zh": "警戒",
+      "reason": "rts_commander military screen versus dev_panel display screen. Do not switch globally.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "0",
+          "type": "String",
+          "line": 224169
+        },
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "217",
+          "type": "String",
+          "line": 299290
+        }
+      ]
+    },
+    {
+      "english": "LIVE",
+      "current_vi": "TỨC THỜI",
+      "official_zh": "运行中",
+      "reason": "studio/fob/performance/wiki separate live status or real-time contexts. Current TỨC THỜI under review, do not rewrite without exact sink.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 272754
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "78",
+          "type": "String",
+          "line": 304406
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "160",
+          "type": "String",
+          "line": 310643
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 324377
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 329317
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "297",
+          "type": "String",
+          "line": 331181
+        },
+        {
+          "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 335339
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 343027
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 354255
+        }
+      ]
+    }
+  ],
+  "qa": "Exact source and target ordinals; both loaders MARK, numeric tokens, tag/newline/whitespace and NFC pass. Base proposals not imported into canonical data or V02.",
+  "runtime": "NOT_TESTED"
+}
