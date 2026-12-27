@@ -1,0 +1,536 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "source_line_scan": [
+    273600,
+    357300
+  ],
+  "complete_UI_source_range": [
+    273874,
+    356817
+  ],
+  "ui_scripts": 358,
+  "ui_string_occurrences": 19907,
+  "ui_unique_strings": 12313,
+  "absent_unique_strings_all_types": 3072,
+  "absent_natural_like_with_spaces": 16,
+  "absent_simple_alphabetic_word": 0,
+  "source_gap_observed_count": 3,
+  "decisions": [
+    {
+      "script": "res://scripts/ui/aar_general.gdc",
+      "constant": 44,
+      "line": 274863,
+      "key": " -- ([0-9]+) sections?, ([0-9]+) rockets?$",
+      "status": "KEEP_REGEX_LITERAL",
+      "reason": "Exact compiled regular expression pattern; preserve syntax and language matching behavior."
+    },
+    {
+      "script": "res://scripts/ui/credits_roll.gdc",
+      "constant": 298,
+      "line": 297646,
+      "key": "Sentry (https://sentry.io) and individual contributors",
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "script": "res://scripts/ui/credits_roll.gdc",
+      "constant": 309,
+      "line": 297698,
+      "key": "2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "script": "res://scripts/ui/credits_roll.gdc",
+      "constant": 312,
+      "line": 297714,
+      "key": "2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "script": "res://scripts/ui/credits_roll.gdc",
+      "constant": 314,
+      "line": 297722,
+      "key": "2010 Font Diner, Inc. (https://github.com/google/fonts/tree/main/apache/permanentmarker)",
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "script": "res://scripts/ui/credits_roll.gdc",
+      "constant": 316,
+      "line": 297730,
+      "key": "2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "script": "res://scripts/ui/force_menu.gdc",
+      "constant": 37,
+      "line": 305569,
+      "key": "-- and drop rounds on the standoff and on the forming-up ground ",
+      "status": "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE",
+      "proposed_vi": "-- rồi bắn vào khu vực quân địch dừng ở xa và khu tập kết đội hình ",
+      "reason": "Exact compiled display-description fragment, adjacent to translated menu tooltip fragments, absent from all user Source JSON and canonical targets and frozen V02. Initial -- followed by space resembles extractor flag filter; hypothesis only."
+    },
+    {
+      "script": "res://scripts/ui/force_menu.gdc",
+      "constant": 42,
+      "line": 305593,
+      "key": "-- and while he is flying he is not holding a bay.",
+      "status": "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE",
+      "proposed_vi": "-- và khi đang điều khiển UAV, người lính không giữ đoạn hào.",
+      "reason": "Exact compiled display-description fragment, adjacent to translated menu tooltip fragments, absent from all user Source JSON and canonical targets and frozen V02. Initial -- followed by space resembles extractor flag filter; hypothesis only."
+    },
+    {
+      "script": "res://scripts/ui/high_command_alerts.gdc",
+      "constant": 62,
+      "line": 308837,
+      "key": "ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789·%:-",
+      "status": "KEEP_CHARSET_LITERAL",
+      "reason": "Exact permitted character alphabet, digits and punctuation; not prose."
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant": 377,
+      "line": 321515,
+      "key": "-- and the blood on the ground: pools, spatter, drops and the smear ",
+      "status": "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE",
+      "proposed_vi": "-- và máu trên mặt đất: vũng máu, vết bắn tóe, giọt máu và vệt kéo lê ",
+      "reason": "Exact compiled display-description fragment, adjacent to translated menu tooltip fragments, absent from all user Source JSON and canonical targets and frozen V02. Initial -- followed by space resembles extractor flag filter; hypothesis only."
+    },
+    {
+      "script": "res://scripts/ui/rts_sidebar.gdc",
+      "constant": 13,
+      "line": 329659,
+      "key": "res://Assets/units UI/Infantry.png",
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "script": "res://scripts/ui/rts_sidebar.gdc",
+      "constant": 15,
+      "line": 329739,
+      "key": "res://Assets/units UI/RPG.png",
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "script": "res://scripts/ui/rts_sidebar.gdc",
+      "constant": 20,
+      "line": 329863,
+      "key": "res://Assets/units UI/APC.png",
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "script": "res://scripts/ui/rts_sidebar.gdc",
+      "constant": 22,
+      "line": 329947,
+      "key": "res://Assets/units UI/TANK.png",
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "script": "res://scripts/ui/rts_sidebar.gdc",
+      "constant": 26,
+      "line": 330115,
+      "key": "res://Assets/units UI/TECHNICAL.png",
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "script": "res://scripts/ui/ui_panel.gdc",
+      "constant": 174,
+      "line": 350879,
+      "key": "(?m)^(?:const|var|static var)\\s+(\\w+)\\s*(?::\\s*\\w+\\s*)?:?=\\s*preload\\(\"(res://scripts/ui/[\\w/]+\\.gd)\"\\)",
+      "status": "KEEP_REGEX_LITERAL",
+      "reason": "Exact compiled regular expression pattern; preserve syntax and language matching behavior."
+    }
+  ],
+  "joined_alias_proposals": [
+    {
+      "script": "res://scripts/ui/force_menu.gdc",
+      "constant_range": [
+        34,
+        39
+      ],
+      "english": "two men and a 60 mm tube, and the one weapon a fixed line owns that shoots over its own parapet. They come into action behind the position -- in a bay if there is one, which is what they will pick -- and drop rounds on the standoff and on the forming-up ground before the wave has committed. Bought as a pair; while they are serving it neither of them is holding a bay.",
+      "proposed_vi": "hai binh sĩ và một khẩu súng cối 60 mm, vũ khí duy nhất của vị trí phòng thủ cố định có thể bắn vượt qua bờ công sự của mình. Họ triển khai phía sau vị trí phòng thủ -- nếu có đoạn hào thì họ sẽ chọn đó -- rồi bắn vào khu vực quân địch dừng ở xa và khu tập kết đội hình trước khi đợt tiến công quyết định tiến vào. Mua theo cặp; khi vận hành súng cối, cả hai không giữ chỗ trong đoạn hào.",
+      "constituent_count": 6,
+      "missing_constituents": [
+        "-- and drop rounds on the standoff and on the forming-up ground "
+      ],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/force_menu.gdc",
+      "constant_range": [
+        40,
+        42
+      ],
+      "english": "four aircraft that reach the standoff. He is the only thing a fixed position has that touches the enemy before the enemy has committed -- and while he is flying he is not holding a bay.",
+      "proposed_vi": "bốn máy bay không người lái vươn tới vùng đối đầu. Đây là đơn vị duy nhất của một vị trí phòng thủ cố định có thể tiếp cận địch trước khi chúng quyết định tiến công -- và khi đang điều khiển UAV, người lính không giữ đoạn hào.",
+      "constituent_count": 3,
+      "missing_constituents": [
+        "-- and while he is flying he is not holding a bay."
+      ],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/force_menu.gdc",
+      "constant_range": [
+        67,
+        69
+      ],
+      "english": "flies one into the floor of a bay, where every metre of earth you dug is behind the warhead. Camouflage netting over a bay is the only answer there is -- see the build phase.",
+      "proposed_vi": "điều khiển một chiếc lao xuống đáy đoạn hào, nơi từng mét đất đã đào đều nằm phía sau đầu đạn. Lưới ngụy trang phủ trên đoạn hào là cách duy nhất để đối phó -- xem giai đoạn xây dựng.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/loadout_menu.gdc",
+      "constant_range": [
+        78,
+        82
+      ],
+      "english": "four FPV aircraft, one in the air at a time. Right-click him and draw the ground you want worked: he sits down behind the nearest wall and flies one into whoever is standing on it -- through a window, down a trench, anywhere you can see. Roughly half of them arrive, and half of those kill. While he is flying he is not a rifleman.",
+      "proposed_vi": "bốn UAV FPV, mỗi lần chỉ một chiếc bay trên không. Nhấp chuột phải vào người lính này rồi vẽ khu vực cần tác động: người lính ngồi xuống sau bức tường gần nhất rồi điều khiển một chiếc lao vào bất kỳ ai đứng tại đó -- qua cửa sổ, xuống chiến hào, bất cứ đâu trong tầm nhìn. Khoảng một nửa số chiếc đến được nơi, và một nửa trong số đó hạ được mục tiêu. Khi đang điều khiển UAV, người lính không làm nhiệm vụ lính súng trường.",
+      "constituent_count": 5,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        284,
+        285
+      ],
+      "english": "three villages on a ring with open country and a highway between them.",
+      "proposed_vi": "ba làng xếp thành vòng tròn với đất trống và đường cao tốc ở giữa các làng.",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        310,
+        315
+      ],
+      "english": "the biggest single thing you can do about how hot this gets. The panel here takes 120 and the game will give it 120, which is twice the work per second for smoothness you cannot see in an isometric game. 60 costs nothing visually. 30 halves it again. 144, 165 and 240 are for panels that refresh that fast; on a slower one they change nothing while vertical sync is on. Remembered.",
+      "proposed_vi": "điều có tác động lớn nhất tới nhiệt độ của máy. Màn hình này hỗ trợ 120 và trò chơi sẽ xuất 120, tức tăng gấp đôi khối lượng xử lý mỗi giây để có độ mượt khó nhận ra trong trò chơi góc nhìn đẳng cự. Mức 60 không làm thay đổi hình ảnh đáng kể. Mức 30 tiếp tục giảm một nửa. 144, 165 và 240 dành cho màn hình có tần số làm tươi tương ứng; trên màn hình chậm hơn, các thay đổi không có tác dụng khi bật đồng bộ dọc. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 6,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        316,
+        319
+      ],
+      "english": "ON never draws faster than the panel refreshes and never tears, so the frame rate above is a ceiling under the panel's own. OFF lets the cap alone decide -- the only way to 144 or 240 on a slower panel, and what a measurement needs. Remembered.",
+      "proposed_vi": "Khi BẬT, số khung hình không bao giờ vượt quá tần số làm tươi của màn hình và không bị xé hình, nên tốc độ khung hình trên là mức trần thấp hơn mức của màn hình. Chọn TẮT chỉ để giới hạn FPS quyết định -- đây là cách duy nhất để đạt 144 hoặc 240 trên màn hình có tần số làm tươi thấp hơn, phù hợp với yêu cầu đo hiệu năng. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 4,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        320,
+        323
+      ],
+      "english": "for a machine that can run nothing else. No sun shadows (a contact shadow still grounds every man), no MSAA, under half a million pixels stretched to fill, the fewest effects. It looks like a potato, and it is what OpenGL starts on.",
+      "proposed_vi": "cho máy không chạy nổi các mức khác. Không có bóng đổ từ mặt trời (bóng tiếp xúc vẫn tạo bóng chân cho mọi binh sĩ), không MSAA, dưới nửa triệu điểm ảnh được kéo giãn toàn màn hình, với ít hiệu ứng nhất. Đồ họa rất thô, và đây là mức OpenGL khởi động mặc định.",
+      "constituent_count": 4,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        328,
+        330
+      ],
+      "english": "no SSAO, no bloom, no grade, a million pixels upscaled, kit and IK dropped early. At battle zoom a man is a few pixels and almost none of that is visible on him.",
+      "proposed_vi": "không SSAO, tắt quầng sáng, không chỉnh màu, một triệu điểm ảnh được nâng độ phân giải, trang bị và động học nghịch được cắt giảm từ sớm. Ở độ thu phóng trong trận, binh sĩ chỉ có vài điểm ảnh và hầu như không thấy được những chi tiết đó trên người lính.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        334,
+        336
+      ],
+      "english": "2 M pixels upscaled with FSR, sharper shadows, the full effects budget. Comfortable up to about eighty a side here and the right default on a desktop GPU.",
+      "proposed_vi": "2 triệu điểm ảnh được nâng độ phân giải bằng FSR, bóng đổ nét hơn, dành đầy đủ tài nguyên cho hiệu ứng. Mức này có thể xử lý khá thoải mái khoảng tám mươi quân mỗi bên và là thiết lập mặc định phù hợp cho GPU máy bàn.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        337,
+        339
+      ],
+      "english": "native resolution, 8192 shadows, 4x MSAA, SSAO, the expensive PCF kernel, every LOD band off. Correct for a patrol on a small map and ruinous for anything larger.",
+      "proposed_vi": "độ phân giải gốc, bóng đổ 8192, MSAA 4x, SSAO, bộ lọc PCF tốn tài nguyên, tắt mọi mức LOD. Phù hợp với tuần tra trên bản đồ nhỏ nhưng quá nặng với bất kỳ bản đồ nào lớn hơn.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        340,
+        342
+      ],
+      "english": "native with 8x MSAA instead of FXAA's smear, and 16x texture filtering. Nothing suggests this one; it is here for machines with room.",
+      "proposed_vi": "độ phân giải gốc với MSAA 8x thay cho độ mờ của FXAA, và 16x lọc kết cấu. Mức này không được đề xuất tự động; chỉ dành cho máy còn dư hiệu năng.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        343,
+        346
+      ],
+      "english": "the window rendered twice over on each axis and box-filtered down -- four times the pixels. The sharpest picture the game can make, zoomed out above all, and a desktop GPU's job.",
+      "proposed_vi": "cửa sổ được dựng hình ở độ phân giải gấp đôi theo mỗi chiều và hạ độ phân giải bằng bộ lọc hộp -- số điểm ảnh gấp bốn lần. Hình ảnh sắc nét nhất mà trò chơi có thể tạo ra, đặc biệt khi thu nhỏ góc nhìn; cần GPU máy bàn để xử lý.",
+      "constituent_count": 4,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        363,
+        366
+      ],
+      "english": "OFF draws nothing over any unit: no marks over the squads and vehicles, no badge, no rank, no status word, no speech bubble, no gauge. The rings under what you hold, the list top left and the radar stay. F4 in a match, in every build. Remembered.",
+      "proposed_vi": "Chọn TẮT để không hiện gì trên đầu bất kỳ đơn vị nào: không ký hiệu trên các tiểu đội và phương tiện, không huy hiệu, không quân hàm, không chữ trạng thái, không ô lời thoại, không chỉ báo. Các vòng dưới đơn vị đang chọn, danh sách góc trên bên trái và ra-đa giữ nguyên. Nhấn F4 trong trận, ở mọi phiên bản. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 4,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        367,
+        369
+      ],
+      "english": "the marks over your squads and vehicles: ALL adds the enemy's while you can see them, OURS only yours, OFF none. The list top left stays. Remembered.",
+      "proposed_vi": "ký hiệu trên đầu các tiểu đội và phương tiện: TẤT CẢ hiển thị cả địch trong khi bạn có thể nhìn thấy họ, QUÂN TA chỉ hiện của bạn, TẮT không hiện. Danh sách góc trên bên trái vẫn còn. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        370,
+        371
+      ],
+      "english": "how solid the marks are over the battle; one you hold is always whole. Remembered.",
+      "proposed_vi": "độ đục của các ký hiệu trong trận; ký hiệu đơn vị đang chọn luôn hiện rõ hoàn toàn. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        372,
+        375
+      ],
+      "english": "the men's comic-book bubbles -- what each one shouts, says and thinks, and the prisoners' talk -- on their own, so the badges can stay. They fade out past the fighting zooms either way. Also `\\` in a match. Remembered.",
+      "proposed_vi": "ô lời thoại kiểu truyện tranh của binh sĩ -- những gì mỗi người hô, nói và nghĩ, và lời tù binh nói -- đều tách riêng, để các huy hiệu có thể giữ nguyên. Chúng mờ dần khi thu phóng ra khỏi tầm nhìn trận đấu. Cũng có phím `\\` trong trận đấu. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 4,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        376,
+        378
+      ],
+      "english": "the wounds on the men -- where each round went in, soaking the cloth -- and the blood on the ground: pools, spatter, drops and the smear of a man dragged or crawling. OFF draws none of it and costs nothing. ",
+      "proposed_vi": "các vết thương trên binh sĩ -- vị trí từng phát đạn trúng, làm ướt vải -- và máu trên mặt đất: vũng máu, vết bắn tóe, giọt máu và vệt kéo lê khi một người bị kéo đi hoặc bò. Chọn TẮT để không hiển thị, không tốn hiệu năng. ",
+      "constituent_count": 3,
+      "missing_constituents": [
+        "-- and the blood on the ground: pools, spatter, drops and the smear "
+      ],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        379,
+        380
+      ],
+      "english": "how loud the whole game is: the battle, the music, the radio. 0% is silence. Remembered.",
+      "proposed_vi": "âm lượng chung của trò chơi: trận đánh, âm nhạc, vô tuyến. 0% là im lặng. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": false,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        381,
+        382
+      ],
+      "english": "how loud the battle is: every shot, blast and engine, the men, the wind. Remembered.",
+      "proposed_vi": "âm lượng trận đánh: mỗi tiếng súng, vụ nổ và động cơ, tiếng binh sĩ, gió. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        383,
+        384
+      ],
+      "english": "how loud the men's own shouts are in the fight, heard when you zoom in close. Each step plays a shout at the new level. Remembered.",
+      "proposed_vi": "âm lượng tiếng hô của binh sĩ trong trận, nghe được khi phóng to đến gần. Mỗi nấc sẽ phát một tiếng hô ở mức mới. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        386,
+        388
+      ],
+      "english": "how loud the radio is: your squads answering you, talking to each other and to HQ, the fight behind them. Each step plays a line at the new level. Remembered.",
+      "proposed_vi": "âm lượng vô tuyến: các tiểu đội trả lời bạn, nói chuyện với nhau và với sở chỉ huy, tiếng trận đánh ở phía sau. Mỗi nấc phát một câu thoại ở mức âm lượng mới. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        389,
+        390
+      ],
+      "english": "how loud high command is when it calls about your bases, on the radio or from the command post. Each step plays a line at the new level. ",
+      "proposed_vi": "âm lượng của bộ tư lệnh khi thông báo về các căn cứ của bạn qua vô tuyến hoặc từ sở chỉ huy. Mỗi nấc phát một câu thoại ở mức âm lượng mới. ",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        391,
+        393
+      ],
+      "english": "the rivers' mirror image of the bridges and of the trees along the banks. Costs some frame time on the water; OFF draws none of it. Until set, it follows the graphics preset (on from MEDIUM up). ",
+      "proposed_vi": "hình phản chiếu trên sông của cầu và cây dọc bờ. Gây giảm nhẹ hiệu năng ở mặt nước; chọn TẮT sẽ không hiển thị. Nếu chưa chỉnh, sẽ dùng thiết lập đồ họa (bật từ TRUNG BÌNH trở lên). ",
+      "constituent_count": 3,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    },
+    {
+      "script": "res://scripts/ui/menu.gdc",
+      "constant_range": [
+        394,
+        395
+      ],
+      "english": "every single-player match kept as a replay you can watch again, from the next match on. The newest 20 are kept. Remembered.",
+      "proposed_vi": "Lưu mọi trận chơi đơn thành bản phát lại để bạn có thể xem lại, áp dụng từ trận sau. Giữ lại 20 bản gần nhất. Trò chơi sẽ ghi nhớ.",
+      "constituent_count": 2,
+      "missing_constituents": [],
+      "status": "PROPOSED_ONLY_IF_RUNTIME_USES_JOINED_LOOKUP",
+      "old_loader_MARK_pass": true,
+      "source_present": false,
+      "V02_present": false
+    }
+  ],
+  "scope": "Exact user-supplied Evidence/scripts.json UI String constants only; no game PCK or runtime sink verified. Credit and syntax strings retained. Missing natural fragments and joined aliases are separate proposals, not canonical-source translations or changes to V02."
+}
