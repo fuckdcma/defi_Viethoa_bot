@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_main": "ee641fc45be4d12a06484f08ea64439a5811ccfc",
+  "checked_main": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
   "scope": "Exact source membership in older Russian .256 references, no external Vietnamese/Russian text copied. Source keys may be older or alias-only; no display proof.",
   "reference": {
     "repo": "https://github.com/neoru-droid/defilade-ru",
@@ -13,12 +13,12 @@
     "unique_reference_keys": 8643,
     "primary_exact_rows": 7220,
     "blank_before": 114,
-    "blank_after": 102,
+    "blank_after": 101,
     "undecided_before": 27,
-    "undecided_after": 15,
-    "blank_not_pot_not_ja_after": 10,
-    "new_primary": 13,
-    "exact_new_primary": 12,
+    "undecided_after": 14,
+    "blank_not_pot_not_ja_after": 9,
+    "new_primary": 14,
+    "exact_new_primary": 13,
     "lexical_new_primary": 1,
     "older_optional_render_candidates": 174
   },
@@ -104,8 +104,8 @@
       "path": "Translated/05_Review.json",
       "ordinal": 3763,
       "source": "building",
-      "vi": "đang xây",
-      "evidence": "Russian .256 exact lower-case word interpreted as construction, user source BUILDING status 01_Game:1173; Building title-case noun separate. Source-only provisional."
+      "vi": "xây dựng",
+      "evidence": "Exact lowercase multiline source 02_UI:1075 and delta 02_UI:15; older .256 noun, separate uppercase status."
     },
     {
       "path": "Translated/05_Review.json",
@@ -113,6 +113,13 @@
       "source": "nades",
       "vi": "lựu đạn",
       "evidence": "Exact user source 02_UI:284 NADES with MAGS; independent Russian .256 same rendered template explicitly labels generic grenade count; lowercase shorthand, source-only provisional."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4186,
+      "source": "fire",
+      "vi": "khai hỏa",
+      "evidence": "Exact 02_UI:1509 line 1; generic UI label, older membership if listed."
     }
   ],
   "remaining_blank": [
@@ -979,15 +986,6 @@
       "exact_pot": false,
       "exact_ja": false,
       "undecided": false
-    },
-    {
-      "path": "Translated/05_Review.json",
-      "ordinal": 4186,
-      "exact_ru_native": true,
-      "exact_ru_dict": true,
-      "exact_pot": false,
-      "exact_ja": false,
-      "undecided": true
     },
     {
       "path": "Translated/05_Review.json",

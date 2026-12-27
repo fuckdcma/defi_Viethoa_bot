@@ -1,7 +1,7 @@
 {
-  "parent": "381dcc509060ceade06464ce65c627c23b7242aa",
-  "batch": 230,
-  "checked": "2026-12-27T04:28:56.972Z",
+  "parent": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
+  "batch": 237,
+  "checked": "2026-12-27T04:57:03.530Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "6066387c0e6813c2e026d25ca784986e8e9a174c",
+      "baseSha": "00db9b58c98e920eaecb08bf0844896d2dc19daf",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -42,7 +42,7 @@
       "filled": 2815,
       "unfilled": 886,
       "unchangedValues": 1,
-      "baseSha": "02ed110e5c1126e83a407e2fd5a342257a177f7d",
+      "baseSha": "d55a851c25b0015fc47a1517a9e32a8d7509ed02",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -95,10 +95,10 @@
       "sourceRawkeys": 10616,
       "order": true,
       "matchingStore": true,
-      "filled": 8637,
-      "unfilled": 1979,
+      "filled": 8648,
+      "unfilled": 1968,
       "unchangedValues": 2,
-      "baseSha": "eb7e470a404de8512b08708846da9b35fd50addc",
+      "baseSha": "e0799eaddecbee209e9768ede7228adbf871e7a7",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -123,10 +123,10 @@
       "sourceRawkeys": 5819,
       "order": true,
       "matchingStore": true,
-      "filled": 3826,
-      "unfilled": 1993,
+      "filled": 3829,
+      "unfilled": 1990,
       "unchangedValues": 5,
-      "baseSha": "54e42d5fbb5f7282d005c8035d72d60bbfa8013c",
+      "baseSha": "6a399dae675a3b2724577c80cbe40820e9b24135",
       "sourceSha": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88"
     },
     {
@@ -202,8 +202,8 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24771,
-    "unfilled": 5251,
+    "filled": 24785,
+    "unfilled": 5237,
     "unchangedValues": 18
   },
   "structuralErrors": [],
@@ -255,7 +255,7 @@
     "numericFlags": 95,
     "primaryOverlap": 10079,
     "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26725,
+    "combinedUniqueNonblank": 26739,
     "pot_exact_union": true
   },
   "crossFileExactDuplicates": {
@@ -281,8 +281,12 @@
   },
   "exactLineQA": {
     "long_20_or_more": 0,
-    "short_3_to_19": 33,
-    "note": "Exact trimmed line conflicts; short differences require context; no automatic merges."
+    "short_3_to_19": 34,
+    "distinct_short_semantic_triples": 23,
+    "previous_baseline_same_method": 34,
+    "new": 0,
+    "removed": 0,
+    "note": "Exact trimmed line conflicts in primary plus catalog; same method on prior checkpoint. Short differences require context; no automatic merges."
   },
   "numericRows": [
     [
@@ -2278,20 +2282,21 @@
     "zero_explicit_from_source_none_or_timer": 2,
     "combined_equal_wave_number_verified": 1
   },
-  "notes": "Độc lập Python: 26/26 blob đọc lại + 14 source pins, 22/22 unit tests, 0 lỗi kiểm cấu trúc/metadata. 116+95 cờ số cũ, không tăng. Kiểm 5.288 audit rows, 14 stats, 113 joined, 1.102 aligned variants, 38 dynamic, 30 plural, 67/111 context overrides. POT .275 exact 12.436 union, 0 thiếu/thừa, 65 exact context, 46 ứng viên, 0 sai ref (2 source-only refs riêng). 193 runtime PENDING. 2 dòng ghép và 1 variant hồi quy đã sửa. Không game runtime.",
+  "notes": "Độc lập Python: 38 blob chính/catalog/anchor, 14 pin nguồn + 2 pin tham chiếu, 22/22 test; 0 lỗi cấu trúc/metadata; 211 cờ số cũ (116+95), không tăng/giảm. 5.237 audit rows, 14 thống kê file, 113 dòng ghép, 1.102 biến thể, 38 dynamic, 30 plural, 77/122 context. 325 runtime PENDING, 198 khớp exact có giá trị. 195 render hiện hành và 174 tương thích cũ .256 riêng; cả hai không lỗi định dạng hoặc số. Không thử game.",
   "official_patchnotes_277": {
     "rows": 119,
     "filled": 119,
     "conflicts": 0
   },
   "runtime_checklist": {
-    "pending": 300,
+    "pending": 325,
     "passed": 0,
-    "exact_candidates": 184,
+    "exact_candidates": 198,
     "context_specific_unfilled": 1,
-    "screenshot_or_font_targets": 16,
+    "screenshot_or_font_targets": 19,
     "catalog_only_priority": 32,
-    "external_render_priority": 67
+    "external_render_priority": 67,
+    "older_render_priority": 8
   },
   "godot_independent": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -2321,19 +2326,19 @@
     "stale": 0
   },
   "context_override_readback": {
-    "rows": 75,
-    "overrides": 119,
+    "rows": 77,
+    "overrides": 122,
     "matched_pot_errors": 0,
     "matched_exact_contexts": 67,
-    "context_only_candidates": 52,
+    "context_only_candidates": 55,
     "reference_not_exact": 0,
     "source_only_reference_groups": 7
   },
   "queue": {
-    "count": 2199,
+    "count": 2183,
     "groups": {
-      "natural_or_other_review": 275,
-      "single_word_review": 768,
+      "natural_or_other_review": 274,
+      "single_word_review": 753,
       "format_or_units_only": 7,
       "single_identifier_candidate": 182,
       "format_text_review": 316,
@@ -2342,19 +2347,19 @@
     },
     "signals": {
       "POT_EXACT_UNRESOLVED": 17,
-      "NORMALIZED_VARIANT_REVIEW": 60,
-      "LEXICAL_CONTEXT_CANDIDATE": 251,
-      "NO_NEW_CONTEXT": 1871
+      "NORMALIZED_VARIANT_REVIEW": 58,
+      "LEXICAL_CONTEXT_CANDIDATE": 245,
+      "NO_NEW_CONTEXT": 1863
     }
   },
   "remaining": {
-    "blank_keys": 5251,
-    "source_form_decisions": 3052,
-    "undecided": 2199
+    "blank_keys": 5237,
+    "source_form_decisions": 3054,
+    "undecided": 2183
   },
   "independent_delta_check": {
-    "report": "context/V0275_INDEPENDENT_QA_230.json",
-    "verified_primary_catalog_and_anchor_blobs": 34,
+    "report": "context/V0275_INDEPENDENT_QA_237.json",
+    "verified_primary_catalog_and_anchor_blobs": 38,
     "verified_source_pins": 14,
     "unit_tests": 22,
     "errors": 0,
@@ -2365,7 +2370,9 @@
     "pot_exact_union_extra": 0,
     "render_supplement_entries": 195,
     "render_supplement_errors": 0,
-    "render_supplement_numeric_flags": 0
+    "render_supplement_numeric_flags": 0,
+    "older_compatibility_entries": 174,
+    "older_compatibility_errors": 0
   },
   "render_supplement": {
     "distinct_candidates": 195,
@@ -2374,5 +2381,14 @@
     "ja_pending": 15,
     "source_form_preserve": 7,
     "not_runtime": true
+  },
+  "older_compatibility_render": {
+    "distinct_candidates": 174,
+    "native": 86,
+    "aliases": 88,
+    "reference_ordinals": 533,
+    "errors": 0,
+    "numeric_flags": 0,
+    "not_current_runtime": true
   }
 }

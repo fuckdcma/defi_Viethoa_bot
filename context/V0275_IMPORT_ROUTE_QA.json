@@ -1,5 +1,5 @@
 {
-  "base": "381dcc509060ceade06464ce65c627c23b7242aa",
+  "base": "7fbb7b5ce9d03741e7be1a045034a02ec773263f",
   "scope": "Rà đường nạp và hiển thị dữ liệu. Chỉ dữ liệu, không tạo/đổi/bật loader, không kiểm thử game hoặc tính năng vũ khí. Máy game không kết nối; ảnh người dùng build .277 có Mods (2), chưa xác định mod nào.",
   "references": [
     {
@@ -27,13 +27,13 @@
   ],
   "coverage": {
     "source_keys": 30022,
-    "primary_nonblank_rows": 24771,
-    "primary_unique_nonblank": 24762,
+    "primary_nonblank_rows": 24785,
+    "primary_unique_nonblank": 24776,
     "catalog_physical_entries": 12042,
     "exact_overlap": 10079,
     "catalog_only_populated": 1963,
-    "primary_only_populated": 14683,
-    "union": 26725,
+    "primary_only_populated": 14697,
+    "union": 26739,
     "blank_primary_keys_with_catalog_value": 0,
     "blank_primary_keys_shadowed_by_other_primary_values": 0,
     "contextual_and_plural_candidates_separate": true,
@@ -3928,7 +3928,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 300,
+  "runtime_checklist_count": 325,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3946,7 +3946,7 @@
     "flags_before": 271,
     "flags_after": 271,
     "not_game_pixel_budget": true,
-    "examples": "AS IT COMES 273,12→235,19 px; BROWSE FOR A FILE 137,81→92,86; STOP HOSTING 173,09→124,70. Cờ tham chiếu 271, không phải game fit."
+    "examples": "SPECIALIST 123,20→120,62 px; STAY LOW 143,73→85,36 px. 271 cờ tham chiếu, không phải kiểm thử fit trong game."
   },
   "godot_text_qa": {
     "report": "context/V0275_GODOT_TEXT_QA.json",
@@ -3960,12 +3960,13 @@
     "actual_game_runtime_tested": 0
   },
   "runtime_checklist_reconciled": {
-    "exact_candidates": 184,
+    "exact_candidates": 198,
     "context_specific_unfilled": 1,
-    "screenshot_or_font_targets": 16,
+    "screenshot_or_font_targets": 19,
     "game_pass": 0,
     "catalog_only_priority": 32,
-    "external_render_priority": 67
+    "external_render_priority": 67,
+    "older_render_priority": 8
   },
   "plural_engine_qa": {
     "report": "context/V0275_PLURAL_ENGINE_QA.json",
@@ -3977,7 +3978,7 @@
     "not_real_loader": true
   },
   "pending_dependency": "Đã đề nghị người dùng cung cấp repo hoặc file bộ nạp đang dùng (không cần game) để xác minh lookup trước/sau format; QA nguồn vẫn tiếp tục.",
-  "latest_checked": "2026-12-27T04:28:56.972Z",
+  "latest_checked": "2026-12-27T04:57:03.530Z",
   "catalog_only_exact_index": {
     "report": "context/V0275_CATALOG_ONLY_INDEX_211.json",
     "total": 1963,
@@ -4042,5 +4043,21 @@
     "distinct_candidates": 195,
     "not_imported": true,
     "actual_runtime": "NOT_TESTED"
+  },
+  "role_width_review": {
+    "report": "context/V0275_ROLE_LABEL_WIDTH_REVIEW.json",
+    "labels": 11,
+    "ratio_ge_2_5": 6,
+    "not_game_fit_test": true
+  },
+  "older_compatibility_reference": {
+    "native": 86,
+    "aliases": 88,
+    "distinct": 174,
+    "source_preserve": 10,
+    "pending_or_old_only": 349,
+    "reference": "context/V0256_RU_RENDER_REFERENCE.json",
+    "manifest": "context/render_supplement/V0256_SOURCE_ANCHORED_MANIFEST.json",
+    "not_current_runtime": true
   }
 }
