@@ -434,3 +434,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 209 — điền nhãn danh từ nguồn rõ nghĩa
 - 15 khóa mới, từ chỉ địa hình, hình học, vật thể và thành phần trung tính; chưa xác nhận hiển thị.
+
+### Lô 210 — sửa hồi quy hai dòng ghép PatchNotes
+- 2 khóa đã có được đồng bộ với bản dòng riêng sau lô 208; không phát sinh nội dung mới.
