@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 187,
+  "proposed_count": 199,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -3460,6 +3460,648 @@
       ],
       "official_zh": "无法播放此回放：%s",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "west",
+      "base_vi": "Phe Tây",
+      "proposed_vi": "tây",
+      "reason": "aar_general #300 and aar_story #403 occur in cardinal direction list, also in generated location phrases. Current Phe Tây wrongly turns direction into faction; lowercase state keys are not rewritten.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 6140
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_works.gdc",
+          "constant": "184",
+          "type": "String",
+          "line": 10232
+        },
+        {
+          "script": "res://scripts/ai/campaign_trench_adapt.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 10914
+        },
+        {
+          "script": "res://scripts/logistics/campaign_trench_war.gdc",
+          "constant": "133",
+          "type": "String",
+          "line": 172051
+        },
+        {
+          "script": "res://scripts/logistics/gambit_coup.gdc",
+          "constant": "209",
+          "type": "String",
+          "line": 188193
+        },
+        {
+          "script": "res://scripts/logistics/gambit_own_start.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 200111
+        },
+        {
+          "script": "res://scripts/modes/mine_drop_test.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 265720
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "300",
+          "type": "String",
+          "line": 274791
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "403",
+          "type": "String",
+          "line": 276823
+        },
+        {
+          "script": "res://scripts/units/ghillie_suit.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 363476
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "east",
+      "base_vi": "Phe Đông",
+      "proposed_vi": "đông",
+      "reason": "aar_general #296 and aar_story directional list, paired with west/north-east/south-east. Current Phe Đông wrongly turns direction into faction; lowercase state keys are not rewritten.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "209",
+          "type": "String",
+          "line": 6144
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_works.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 10236
+        },
+        {
+          "script": "res://scripts/ai/campaign_trench_adapt.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 10918
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "2581",
+          "type": "String",
+          "line": 44565
+        },
+        {
+          "script": "res://scripts/core/net_map_gen_test.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 79817
+        },
+        {
+          "script": "res://scripts/core/net_mine_drop.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 81071
+        },
+        {
+          "script": "res://scripts/logistics/campaign_trench_war.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 172055
+        },
+        {
+          "script": "res://scripts/logistics/gambit_coup.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 188189
+        },
+        {
+          "script": "res://scripts/logistics/gambit_own_start.gdc",
+          "constant": "158",
+          "type": "String",
+          "line": 200107
+        },
+        {
+          "script": "res://scripts/modes/mine_drop_test.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 265716
+        },
+        {
+          "script": "res://scripts/modes/napalm_strike_test.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 265922
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "296",
+          "type": "String",
+          "line": 274767
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "399",
+          "type": "String",
+          "line": 276803
+        },
+        {
+          "script": "res://scripts/units/ghillie_suit.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 363500
+        },
+        {
+          "script": "res://scripts/world/east_towns.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 411395
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WEST",
+      "base_vi": "Phe Tây",
+      "proposed_vi": "PHƯƠNG TÂY",
+      "reason": "Shared exact flat key: lobby_games #74 and net_lobby #108 faction label; fob_doors #5, interrogation #280, defend_arrive #59 compass direction. Neutral common wording removes incorrect faction-only prefix Phe from directional use while retaining faction name. Explicit long faction strings use Phe Phương Tây. Width/render context not tested.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": "280",
+          "type": "String",
+          "line": 19430
+        },
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 51853
+        },
+        {
+          "script": "res://scripts/core/net_lobby.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 78761
+        },
+        {
+          "script": "res://scripts/logistics/fob_doors.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 178277
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 240301
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "127",
+          "type": "String",
+          "line": 240443
+        },
+        {
+          "script": "res://scripts/mission/mission_file.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 243073
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 244295
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "260",
+          "type": "String",
+          "line": 246043
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 247017
+        },
+        {
+          "script": "res://scripts/modes/defend_arrive.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 255362
+        },
+        {
+          "script": "res://scripts/modes/hunt_slots.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 264962
+        },
+        {
+          "script": "res://scripts/modes/royale.gdc",
+          "constant": "183",
+          "type": "String",
+          "line": 266888
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 268590
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 273112
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 277693
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 285729
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 313211
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "158",
+          "type": "String",
+          "line": 317695
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 323577
+        },
+        {
+          "script": "res://scripts/ui/quick_match_card.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 326984
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 328491
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 339331
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "226",
+          "type": "String",
+          "line": 354693
+        },
+        {
+          "script": "res://scripts/world/conquest_sites.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 408965
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": "169",
+          "type": "String",
+          "line": 420084
+        }
+      ],
+      "official_zh": "西方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "EAST",
+      "base_vi": "Phe Đông",
+      "proposed_vi": "PHƯƠNG ĐÔNG",
+      "reason": "Shared exact flat key: lobby_games #75 and net_lobby #109 faction label; fob_doors #3, interrogation #276, defend_arrive #55 compass direction. Neutral common wording removes incorrect faction-only prefix Phe from directions while retaining faction name. Explicit long faction strings use Phe Phương Đông. Width/render context not tested.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/interrogation.gdc",
+          "constant": "276",
+          "type": "String",
+          "line": 19414
+        },
+        {
+          "script": "res://scripts/core/lobby_games.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 51857
+        },
+        {
+          "script": "res://scripts/core/net_lobby.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 78765
+        },
+        {
+          "script": "res://scripts/logistics/fob_doors.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 178269
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 239745
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "277",
+          "type": "String",
+          "line": 240827
+        },
+        {
+          "script": "res://scripts/mission/mission_file.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 243089
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 244299
+        },
+        {
+          "script": "res://scripts/mission/missions.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 244753
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_library.gdc",
+          "constant": "261",
+          "type": "String",
+          "line": 246047
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 247021
+        },
+        {
+          "script": "res://scripts/modes/defend_arrive.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 255346
+        },
+        {
+          "script": "res://scripts/modes/hunt_slots.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 264958
+        },
+        {
+          "script": "res://scripts/modes/royale.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 266872
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 268594
+        },
+        {
+          "script": "res://scripts/modes/survival.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 273096
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 277737
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 285733
+        },
+        {
+          "script": "res://scripts/ui/hunt_army_view.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 313215
+        },
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 317699
+        },
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 323561
+        },
+        {
+          "script": "res://scripts/ui/quick_match_card.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 326988
+        },
+        {
+          "script": "res://scripts/ui/royale_page.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 328495
+        },
+        {
+          "script": "res://scripts/ui/team_roster.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 339335
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "229",
+          "type": "String",
+          "line": 354705
+        },
+        {
+          "script": "res://scripts/vehicles/kit_book.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 387073
+        },
+        {
+          "script": "res://scripts/world/conquest_sites.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 408969
+        },
+        {
+          "script": "res://scripts/world/mall_arcade.gdc",
+          "constant": "170",
+          "type": "String",
+          "line": 420092
+        }
+      ],
+      "official_zh": "东方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Defend your HQ together. Everyone takes a seat on West.",
+      "base_vi": "Cùng bảo vệ sở chỉ huy. Tất cả chọn phe Tây.",
+      "proposed_vi": "Cùng bảo vệ sở chỉ huy. Tất cả người chơi chọn Phe Phương Tây.",
+      "reason": "lobby_page #213 exact faction assignment, not compass.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/lobby_page.gdc",
+          "constant": "213",
+          "type": "String",
+          "line": 317899
+        }
+      ],
+      "official_zh": "一起守住指挥部。所有人都坐在西方。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Off: the West against the East alone, each sitting first in turn. On: the rebels take their turn as well.",
+      "base_vi": "Khi tắt, phe Tây và phe Đông lần lượt đổi vị trí xuất phát. Khi bật, quân nổi dậy cũng luân phiên tham chiến.",
+      "proposed_vi": "Tắt: chỉ Phe Phương Tây đấu với Phe Phương Đông, mỗi phe lần lượt ngồi vị trí đầu tiên. Bật: Phe Nổi dậy cũng luân phiên tham gia.",
+      "reason": "Exact option description names three factions; preserve on/off and alternating first seat.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 334515
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SKIRMISH RTS, build bases, bring up supply and take the map, as the West, the East or the rebels against the general you pick.",
+      "base_vi": "Trong Giao tranh RTS, bạn xây căn cứ, tổ chức tiếp tế và chiếm bản đồ. Chọn phe Tây, phe Đông hoặc phe nổi dậy rồi chọn vị chỉ huy đối phương.",
+      "proposed_vi": "Trong GIAO TRANH RTS, bạn xây căn cứ, tổ chức tiếp tế và giành quyền kiểm soát bản đồ. Chọn Phe Phương Tây, Phe Phương Đông hoặc Phe Nổi dậy để đấu với vị chỉ huy bạn chọn.",
+      "reason": "Exact mode description, three faction names, no assumption about real-world nations.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 316431
+        }
+      ],
+      "official_zh": "在【RTS 遭遇战】中，你可以选择西方、东方或叛军阵营，并挑选一名将领作为对手。建造基地、运送补给，夺取整张地图的控制权！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The demo is the West against the East.",
+      "base_vi": "Trong bản chơi thử, phe Tây giao chiến với phe Đông.",
+      "proposed_vi": "Trong bản chơi thử, Phe Phương Tây giao chiến với Phe Phương Đông.",
+      "reason": "Exact faction matchup, not direction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/demo_front.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 37026
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the West's high command",
+      "base_vi": "Bộ chỉ huy phe Tây",
+      "proposed_vi": "bộ chỉ huy Phe Phương Tây",
+      "reason": "Exact faction possessive in full label, not direction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 297434
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "the West's soldiers in battle",
+      "base_vi": "Binh sĩ phe Tây trong trận",
+      "proposed_vi": "binh sĩ Phe Phương Tây trong trận",
+      "reason": "Exact faction possessive, preserve soldiers and battle context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 297346
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "RTS, BATTLE SANDBOX, THUMBNAIL STUDIO and SEARCH AND DESTROY",
+      "base_vi": "RTS, Tự do, Tạo ảnh và Tìm diệt",
+      "proposed_vi": "RTS, TỰ DO, TẠO ẢNH và TÌM VÀ DIỆT",
+      "reason": "map_pick #14 game mode enumeration; match exact established SEARCH AND DESTROY label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/map_pick.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 319069
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Conquest. Forward bases pay more. Flags pay no men.",
+      "base_vi": "Chiếm cứ điểm. Căn cứ tiền phương cho nhiều tiếp tế hơn. Giữ cờ không tăng quân số.",
+      "proposed_vi": "Chiếm cứ điểm. Căn cứ tiền phương cho nhiều điểm tiếp tế hơn. Giữ cờ không bổ sung quân số.",
+      "reason": "tester_menu #390 economy and manpower game resource description, exact Conquest label and glossary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": "390",
+          "type": "String",
+          "line": 340635
+        }
+      ],
+      "official_zh": "征服。前线作战基地收益更高，据点不提供兵员。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -3812,8 +4454,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 323,
-    "new": 3,
+    "seq": 326,
+    "new": 12,
     "V02_frozen": true
   }
 }
