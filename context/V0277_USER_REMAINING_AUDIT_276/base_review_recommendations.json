@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 199,
+  "proposed_count": 198,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -2901,8 +2901,8 @@
     {
       "english": "YOUR STOCK",
       "base_vi": "Vật tư dự trữ",
-      "proposed_vi": "NGUỒN LỰC HIỆN CÓ",
-      "reason": "ui_guide_words #47–48 defines stock as supply, men, capture points, not solely material stores.",
+      "proposed_vi": "NGUỒN LỰC",
+      "reason": "ui_guide_words #47–48 defines stock as supply, men, capture points, not solely material stores. Width review refinement: Exact guide heading for spendable stock, encompasses supply, men and capture points; omits redundant hiện có in this heading.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide_words.gdc",
@@ -3143,40 +3143,6 @@
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     },
     {
-      "english": "HELIPAD",
-      "base_vi": "Bãi đáp",
-      "proposed_vi": "BÃI ĐÁP TRỰC THĂNG",
-      "reason": "ui_guide_words #614 and wiki_words #251 named production/landing site; distinguish generic landing site.",
-      "script_refs": [
-        {
-          "script": "res://scripts/ui/command.gdc",
-          "constant": "55",
-          "type": "String",
-          "line": 293326
-        },
-        {
-          "script": "res://scripts/ui/ui_guide_words.gdc",
-          "constant": "614",
-          "type": "String",
-          "line": 349429
-        },
-        {
-          "script": "res://scripts/ui/wiki/wiki_page.gdc",
-          "constant": "39",
-          "type": "String",
-          "line": 354167
-        },
-        {
-          "script": "res://scripts/ui/wiki/wiki_words.gdc",
-          "constant": "251",
-          "type": "String",
-          "line": 354793
-        }
-      ],
-      "official_zh": "直升机停机坪",
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
-    },
-    {
       "english": "NO GROUND",
       "base_vi": "Không có mặt đất",
       "proposed_vi": "KHÔNG CÓ CHỖ ĐẶT",
@@ -3311,8 +3277,8 @@
     {
       "english": "MEN AN HOUR",
       "base_vi": "Lính mỗi giờ",
-      "proposed_vi": "QUÂN SỐ MỖI GIỜ",
-      "reason": "campaign_supply_card #226, rate of replenishment, not physical workers.",
+      "proposed_vi": "QUÂN SỐ/GIỜ",
+      "reason": "campaign_supply_card #226, rate of replenishment, not physical workers. Width review refinement: Exact per-hour game manpower rate; compact count label.",
       "script_refs": [
         {
           "script": "res://scripts/ui/campaign_supply_card.gdc",
@@ -3375,8 +3341,8 @@
     {
       "english": "PEEK",
       "base_vi": "Nhìn qua",
-      "proposed_vi": "NHÔ RA QUAN SÁT",
-      "reason": "Source label and Chinese 探头, physically peek out, not look through a window by default.",
+      "proposed_vi": "NHÔ ĐẦU",
+      "reason": "Source label and Chinese 探头, physically peek out, not look through a window by default. Width review refinement: Exact Chinese 探头; concise game action label, captures the head movement and glance without the long NHÔ RA QUAN SÁT.",
       "script_refs": [],
       "official_zh": "探头",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
@@ -4454,8 +4420,10 @@
     }
   ],
   "latest_batch": {
-    "seq": 326,
-    "new": 12,
+    "seq": 329,
+    "new": 0,
+    "revised_existing": 3,
+    "retired_existing": 1,
     "V02_frozen": true
   }
 }

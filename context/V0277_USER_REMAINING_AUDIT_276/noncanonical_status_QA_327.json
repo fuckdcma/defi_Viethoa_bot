@@ -1,0 +1,51 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "candidates": [
+    {
+      "key": "unanswered",
+      "proposed_vi": "chưa phản hồi",
+      "status": "PROPOSED_NONCANONICAL_STATUS_POTENTIALLY_VISIBLE",
+      "reason": "Exact status constant between link summaries, YOU, AUTO and Processor speed: measuring…; potentially rendered in host selection.",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/lobby_host.gdc",
+          "constant": 43,
+          "line": 52067
+        }
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "unreadable",
+      "proposed_vi": "không đọc được",
+      "status": "PROPOSED_NONCANONICAL_STATUS_POTENTIALLY_VISIBLE",
+      "reason": "Exact error reason next to no such save, made by a newer game and missing part. Source context suggests saved-game error returned to UI.",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 103,
+          "line": 107120
+        }
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "key": "restored",
+      "proposed_vi": "đã khôi phục",
+      "status": "PROPOSED_NONCANONICAL_STATUS_POTENTIALLY_VISIBLE",
+      "reason": "Exact state fragment between loading the saved battle…, its setup, and failure status. Potential progress/status text, actual lookup not established.",
+      "source_refs": [
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": 149,
+          "line": 107312
+        }
+      ],
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "noncanonical_singleword_proposals_including_anonymous": 4,
+  "unresolved_singleword_excluding_proposals": 3603,
+  "note": "Three exact source constants absent from user source/targets/V02; proposed conditional candidate only, no native game render proof. No canonical count increase for these."
+}
