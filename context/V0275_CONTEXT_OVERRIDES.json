@@ -2664,6 +2664,114 @@
         }
       ],
       "notes": "POT lobby_page:1105,1130,1142 is lobby mode, while script net_game logs use the acronym. Keep source-form PvP for technical context; separate UI candidate. Japanese v1.1.3 extra file confirms assembled lobby rows with PvP. Do not assume flat-loader context support."
+    },
+    {
+      "english": " SET",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 539,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "candidate:independent Babel fingerprint",
+          "refs": [
+            "https://github.com/devjoi2018/defilade-babel/blob/80deac40dd2c5a65b4b59962624e0b2acb1d28e5/babel/languages/vi.json#e63c90c886e5b14b"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:status suffix rally point",
+          "vi": " ĐÃ ĐẶT",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Exact fingerprint selected in Babel .275; POT separate SET in hover_plate.gd:628,785 is status, but this whitespace variant has no file-specific match."
+    },
+    {
+      "english": "'S DOWN",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1601,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "candidate:independent Babel fingerprint",
+          "refs": [
+            "https://github.com/devjoi2018/defilade-babel/blob/80deac40dd2c5a65b4b59962624e0b2acb1d28e5/babel/languages/vi.json#2f2f4e0c092607bc"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:radio subject suffix",
+          "vi": " GỤC RỒI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Exact Babel source fragment; user source 01_Game:6558 {NAME}'S DOWN! and 2371 HE'S DOWN!. If appended after name, Vietnamese requires a space, cannot change primary whitespace/assembly blindly."
+    },
+    {
+      "english": "'S GONE",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1603,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "candidate:independent Babel fingerprint",
+          "refs": [
+            "https://github.com/devjoi2018/defilade-babel/blob/80deac40dd2c5a65b4b59962624e0b2acb1d28e5/babel/languages/vi.json#ea67b97b50eed670"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:radio subject suffix",
+          "vi": " MẤT RỒI",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Exact Babel source fragment; 04_Extra:4796 HE'S GONE and 01_Game:6559 {NAME}'S GONE!; only when referring to soldier loss. Other subject contexts possible."
+    },
+    {
+      "english": "'S HIT",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 1604,
+          "vi": ""
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "candidate:independent Babel fingerprint",
+          "refs": [
+            "https://github.com/devjoi2018/defilade-babel/blob/80deac40dd2c5a65b4b59962624e0b2acb1d28e5/babel/languages/vi.json#7f5def10d8b0ba78"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:radio subject suffix",
+          "vi": " TRÚNG ĐẠN",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Exact Babel source fragment; user source 01_Game:6560 {NAME}'S HIT! and 04_Extra:4797 HE'S HIT. Need space in Vietnamese if concatenated after name, not a flat source change."
     }
   ],
   "rendered_example_candidates": [
@@ -2698,7 +2806,43 @@
         }
       ],
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
+    },
+    {
+      "source_template": "<NAME>'S DOWN",
+      "suffix": "'S DOWN",
+      "reference": "Translated/04_Extra.json:1601; independent source fingerprint 2f2f4e0c092607bc",
+      "samples": [
+        {
+          "en": "A'S DOWN",
+          "vi": "A GỤC RỒI"
+        }
+      ],
+      "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
+    },
+    {
+      "source_template": "<NAME>'S GONE",
+      "suffix": "'S GONE",
+      "reference": "Translated/04_Extra.json:1603; independent source fingerprint ea67b97b50eed670",
+      "samples": [
+        {
+          "en": "A'S GONE",
+          "vi": "A MẤT RỒI"
+        }
+      ],
+      "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
+    },
+    {
+      "source_template": "<NAME>'S HIT",
+      "suffix": "'S HIT",
+      "reference": "Translated/04_Extra.json:1604; independent source fingerprint 7f5def10d8b0ba78",
+      "samples": [
+        {
+          "en": "A'S HIT",
+          "vi": "A TRÚNG ĐẠN"
+        }
+      ],
+      "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
     }
   ],
-  "checked_main": "d94dff17e3efd29c5cd06302126ce34fc2d53267"
+  "checked_main": "1fb237934b7e5d95631cb3e48b205a7a6a0a0e7c"
 }

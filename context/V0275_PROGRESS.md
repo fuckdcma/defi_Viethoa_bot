@@ -463,3 +463,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - Lô 222: nguồn tham chiếu Nhật v1.1.3 báo hỗ trợ .277; 76 key exact không có primary/POT, 61 ứng viên Việt dựa vào nguồn anh cung cấp và nhãn đã dịch, 15 cần thêm nguồn/ngữ cảnh. Không nhập vào JSON chính hoặc catalog POT. 26 mục ưu tiên runtime, cộng PvP context UI. Không tính vào 30.022 khóa.
 
 - Lô 223: thêm 2 nhãn CONVERGE, Trap theo đối chiếu fingerprint exact, không tuyên bố ngữ cảnh game đã thử.
+
+- Lô 224: kiểm fingerprint nguồn Babel .275 (10.725), 7.947 row exact, 59 blank trước lô 223; 2 đã điền. Tái dựng 85 khóa ghép, hash exact 85/85; 84 ứng viên Việt, 1 giữ FPS, 2 trùng nhóm Nhật, thêm 82 distinct. Bổ sung ví dụ 4 fragment ghép ngữ cảnh; chưa bộ nạp/runtime.
