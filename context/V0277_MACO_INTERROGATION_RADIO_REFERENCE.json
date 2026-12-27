@@ -1,0 +1,4545 @@
+{
+  "schema": 1,
+  "checked_main": "f169db9870aae7b78bb46b900c1879c551f19596",
+  "scope": "Exact current .277 game interrogation/radio display and template variations; preserve source placeholders/terms, compass directions distinguished from faction names. Fictional in-game strings only; no runtime test or changes to loader.",
+  "reference": {
+    "repo": "maco27/defilade-translation-performance",
+    "commit": "225c45d9e0eb5f9c6545f03af8c422762b06ce5d",
+    "path": "mods/plus/lang/ja.json",
+    "blob": "f1b0800dce9ffd5901c100ab4286aea170957f57",
+    "schema": "messages",
+    "reported_build": "v0.1.277; v0.4.11",
+    "readme": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/README.md#L77",
+    "changelog": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/CHANGELOG.md#L4",
+    "license": "https://github.com/maco27/defilade-translation-performance/blob/225c45d9e0eb5f9c6545f03af8c422762b06ce5d/LICENSE.txt; author notes game English belongs to RBGames and translations noncommercial; only source key membership and source-derived Vietnamese used."
+  },
+  "counts": {
+    "new": 258,
+    "source_form_preserve": 8,
+    "prior_dynamic_revisions": 26,
+    "maco_current_total": 1896,
+    "remaining_unmatched": 1055,
+    "maco_source_preserve_total": 16,
+    "maco_aligned_pending": 7,
+    "methods": {
+      "exact_ui_prefix_variant": 6,
+      "interrogation_prompt_composition": 11,
+      "exact_user_template_render": 149,
+      "exact_game_count_composition": 46,
+      "fictional_radio_direction_label": 43,
+      "game_objective_label": 3
+    }
+  },
+  "qa": {
+    "format_errors": 0,
+    "numeric_flags": 0,
+    "source_anchors_verified": true,
+    "runtime": "NOT_TESTED"
+  },
+  "candidates": [
+    {
+      "english": "Processor speed:  , ",
+      "vi": "Tốc độ bộ xử lý:  , ",
+      "method": "exact_ui_prefix_variant",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 7320,
+          "line": 0,
+          "english": "Processor speed:  ",
+          "vi": "Tốc độ bộ xử lý:  "
+        }
+      ],
+      "external_ordinal": 8196,
+      "manual_review": "Clear exact game label with literal spacing and punctuation; no inferred hidden value."
+    },
+    {
+      "english": "The crossing through the Neutral -- , ",
+      "vi": "Bàn giao thông qua bên trung lập -- , ",
+      "method": "exact_ui_prefix_variant",
+      "source": [
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 8752,
+          "line": 0,
+          "english": "The crossing through the Neutral -- ",
+          "vi": "Bàn giao thông qua bên trung lập -- "
+        }
+      ],
+      "external_ordinal": 8396,
+      "manual_review": "Clear exact game label with literal spacing and punctuation; no inferred hidden value."
+    },
+    {
+      "english": "Your preset:  · ",
+      "vi": "Thiết lập sẵn của bạn:  · ",
+      "method": "exact_ui_prefix_variant",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3659,
+          "line": 0,
+          "english": "Your preset: ",
+          "vi": "Thiết lập sẵn của bạn: "
+        }
+      ],
+      "external_ordinal": 9326,
+      "manual_review": "Clear exact game label with literal spacing and punctuation; no inferred hidden value."
+    },
+    {
+      "english": "Zoomed out:  · ",
+      "vi": "Đã thu nhỏ:  · ",
+      "method": "exact_ui_prefix_variant",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6458,
+          "line": 0,
+          "english": "Zoomed out: %s",
+          "vi": "Đã thu nhỏ: %s"
+        }
+      ],
+      "external_ordinal": 9327,
+      "manual_review": "Clear exact game label with literal spacing and punctuation; no inferred hidden value."
+    },
+    {
+      "english": "SWITCHED OFF:  · ",
+      "vi": "ĐÃ TẮT:  · ",
+      "method": "exact_ui_prefix_variant",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4890,
+          "line": 0,
+          "english": "SWITCHED OFF: %s",
+          "vi": "ĐÃ TẮT: %s"
+        }
+      ],
+      "external_ordinal": 9334,
+      "manual_review": "Clear exact game label with literal spacing and punctuation; no inferred hidden value."
+    },
+    {
+      "english": "AIRFIELD  AIR %s",
+      "vi": "SÂN BAY  KHÔNG QUÂN %s",
+      "method": "exact_ui_prefix_variant",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 897,
+          "line": 0,
+          "english": "AIRFIELD",
+          "vi": "SÂN BAY"
+        }
+      ],
+      "external_ordinal": 9657,
+      "manual_review": "Clear exact game label with literal spacing and punctuation; no inferred hidden value."
+    },
+    {
+      "english": "AGAIN. %s",
+      "vi": "NÓI LẠI. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 722,
+          "line": 0,
+          "english": "AGAIN.",
+          "vi": "NÓI LẠI."
+        }
+      ],
+      "external_ordinal": 9805,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "ONE MORE TIME. %s",
+      "vi": "MỘT LẦN NỮA. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3705,
+          "line": 0,
+          "english": "ONE MORE TIME.",
+          "vi": "MỘT LẦN NỮA."
+        }
+      ],
+      "external_ordinal": 9806,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "THINK HARDER. %s",
+      "vi": "NGHĨ KỸ HƠN. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5614,
+          "line": 0,
+          "english": "THINK HARDER.",
+          "vi": "NGHĨ KỸ HƠN."
+        }
+      ],
+      "external_ordinal": 9807,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "SAME QUESTION. %s",
+      "vi": "VẪN CÂU HỎI ĐÓ. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4359,
+          "line": 0,
+          "english": "SAME QUESTION.",
+          "vi": "VẪN CÂU HỎI ĐÓ."
+        }
+      ],
+      "external_ordinal": 9808,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "TALK. %s",
+      "vi": "NÓI ĐI. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4966,
+          "line": 0,
+          "english": "TALK.",
+          "vi": "NÓI ĐI."
+        }
+      ],
+      "external_ordinal": 9809,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "WE'VE GOT ALL DAY. %s",
+      "vi": "TA CÓ CẢ NGÀY MÀ. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6073,
+          "line": 0,
+          "english": "WE'VE GOT ALL DAY.",
+          "vi": "TA CÓ CẢ NGÀY MÀ."
+        }
+      ],
+      "external_ordinal": 9810,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "YOU'RE NOT GOING ANYWHERE. %s",
+      "vi": "ANH KHÔNG ĐƯỢC ĐI ĐÂU CẢ. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 6365,
+          "line": 0,
+          "english": "YOU'RE NOT GOING ANYWHERE.",
+          "vi": "ANH KHÔNG ĐƯỢC ĐI ĐÂU CẢ."
+        }
+      ],
+      "external_ordinal": 9811,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "FROM THE TOP. %s",
+      "vi": "NÓI LẠI TỪ ĐẦU. %s",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2121,
+          "line": 0,
+          "english": "FROM THE TOP.",
+          "vi": "NÓI LẠI TỪ ĐẦU."
+        }
+      ],
+      "external_ordinal": 9812,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "ABOUT %d MEN... MAYBE LESS NOW.",
+      "vi": "KHOẢNG %d NGƯỜI... GIỜ CÓ LẼ CÒN ÍT HƠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 479,
+          "line": 0,
+          "english": "%s... MAYBE LESS NOW.",
+          "vi": "%s... GIỜ CÓ LẼ CÒN ÍT HƠN."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3179,
+          "line": 0,
+          "english": "MEN",
+          "vi": "QUÂN SỐ"
+        }
+      ],
+      "external_ordinal": 9977,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d MEN OF US.",
+      "vi": "KHOẢNG %d NGƯỜI BÊN TÔI.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 429,
+          "line": 0,
+          "english": "%s OF US.",
+          "vi": "%s BÊN TÔI."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3179,
+          "line": 0,
+          "english": "MEN",
+          "vi": "QUÂN SỐ"
+        }
+      ],
+      "external_ordinal": 9978,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d MEN, LAST I COUNTED.",
+      "vi": "LẦN CUỐI TÔI ĐẾM ĐƯỢC KHOẢNG %d NGƯỜI.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 465,
+          "line": 0,
+          "english": "%s, LAST I COUNTED.",
+          "vi": "%s, LẦN CUỐI TÔI ĐẾM LÀ VẬY."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3179,
+          "line": 0,
+          "english": "MEN",
+          "vi": "QUÂN SỐ"
+        }
+      ],
+      "external_ordinal": 9979,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders. Thai/English radio count order adapted naturally, same %d."
+    },
+    {
+      "english": "MAYBE ABOUT %d MEN. WE'VE LOST A LOT.",
+      "vi": "CÓ LẼ KHOẢNG %d NGƯỜI. CHÚNG TÔI THIỆT HẠI NẶNG LẮM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2047,
+          "line": 0,
+          "english": "MAYBE %s. WE'VE LOST A LOT.",
+          "vi": "CÓ LẼ %s. CHÚNG TÔI THIỆT HẠI NẶNG LẮM."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3179,
+          "line": 0,
+          "english": "MEN",
+          "vi": "QUÂN SỐ"
+        }
+      ],
+      "external_ordinal": 9980,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s AND ONE CARRIER.",
+      "vi": "%s VÀ MỘT XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9984,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TWO CARRIERS.",
+      "vi": "%s VÀ HAI XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9985,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND THREE CARRIERS.",
+      "vi": "%s VÀ BA XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9986,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND FOUR CARRIERS.",
+      "vi": "%s VÀ BỐN XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9987,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND FIVE CARRIERS.",
+      "vi": "%s VÀ NĂM XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9988,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND SIX CARRIERS.",
+      "vi": "%s VÀ SÁU XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9989,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND SEVEN CARRIERS.",
+      "vi": "%s VÀ BẢY XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9990,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND EIGHT CARRIERS.",
+      "vi": "%s VÀ TÁM XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9991,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND NINE CARRIERS.",
+      "vi": "%s VÀ CHÍN XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9992,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TEN CARRIERS.",
+      "vi": "%s VÀ MƯỜI XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9993,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ELEVEN CARRIERS.",
+      "vi": "%s VÀ MƯỜI MỘT XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9994,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TWELVE CARRIERS.",
+      "vi": "%s VÀ MƯỜI HAI XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9995,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ABOUT %d CARRIERS.",
+      "vi": "%s VÀ KHOẢNG %d XE CHỞ QUÂN.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1140,
+          "line": 0,
+          "english": "CARRIER",
+          "vi": "XE CHỞ QUÂN"
+        }
+      ],
+      "external_ordinal": 9996,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ONE ROCKET LAUNCHER.",
+      "vi": "%s VÀ MỘT BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 9997,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TWO ROCKET LAUNCHERS.",
+      "vi": "%s VÀ HAI BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 9998,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND THREE ROCKET LAUNCHERS.",
+      "vi": "%s VÀ BA BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 9999,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND FOUR ROCKET LAUNCHERS.",
+      "vi": "%s VÀ BỐN BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 10000,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND FIVE ROCKET LAUNCHERS.",
+      "vi": "%s VÀ NĂM BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 10001,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND SIX ROCKET LAUNCHERS.",
+      "vi": "%s VÀ SÁU BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 10002,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ABOUT %d ROCKET LAUNCHERS.",
+      "vi": "%s VÀ KHOẢNG %d BỆ PHÓNG RỐC-KÉT.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2585,
+          "line": 0,
+          "english": "ROCKET LAUNCHER",
+          "vi": "BỆ PHÓNG RỐC-KÉT"
+        }
+      ],
+      "external_ordinal": 10003,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ONE GUN.",
+      "vi": "%s VÀ MỘT KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10004,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND TWO GUNS.",
+      "vi": "%s VÀ HAI KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10005,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND THREE GUNS.",
+      "vi": "%s VÀ BA KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10006,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND FOUR GUNS.",
+      "vi": "%s VÀ BỐN KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10007,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND FIVE GUNS.",
+      "vi": "%s VÀ NĂM KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10008,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND SIX GUNS.",
+      "vi": "%s VÀ SÁU KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10009,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND SEVEN GUNS.",
+      "vi": "%s VÀ BẢY KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10010,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND EIGHT GUNS.",
+      "vi": "%s VÀ TÁM KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10011,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND NINE GUNS.",
+      "vi": "%s VÀ CHÍN KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10012,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND TEN GUNS.",
+      "vi": "%s VÀ MƯỜI KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10013,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND ELEVEN GUNS.",
+      "vi": "%s VÀ MƯỜI MỘT KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10014,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND TWELVE GUNS.",
+      "vi": "%s VÀ MƯỜI HAI KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10015,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND ABOUT %d GUNS.",
+      "vi": "%s VÀ KHOẢNG %d KHẨU SÚNG.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1653,
+          "line": 0,
+          "english": "GUN",
+          "vi": "SÚNG"
+        }
+      ],
+      "external_ordinal": 10016,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved. Vietnamese classifier KHẨU for a count of guns, retaining generic GUN term."
+    },
+    {
+      "english": "%s AND ONE DRONE TEAM.",
+      "vi": "%s VÀ MỘT TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10017,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TWO DRONE TEAMS.",
+      "vi": "%s VÀ HAI TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10018,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND THREE DRONE TEAMS.",
+      "vi": "%s VÀ BA TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10019,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND FOUR DRONE TEAMS.",
+      "vi": "%s VÀ BỐN TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10020,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND FIVE DRONE TEAMS.",
+      "vi": "%s VÀ NĂM TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10021,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND SIX DRONE TEAMS.",
+      "vi": "%s VÀ SÁU TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10022,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND SEVEN DRONE TEAMS.",
+      "vi": "%s VÀ BẢY TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10023,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND EIGHT DRONE TEAMS.",
+      "vi": "%s VÀ TÁM TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10024,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND NINE DRONE TEAMS.",
+      "vi": "%s VÀ CHÍN TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10025,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TEN DRONE TEAMS.",
+      "vi": "%s VÀ MƯỜI TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10026,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ELEVEN DRONE TEAMS.",
+      "vi": "%s VÀ MƯỜI MỘT TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10027,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND TWELVE DRONE TEAMS.",
+      "vi": "%s VÀ MƯỜI HAI TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10028,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND ABOUT %d DRONE TEAMS.",
+      "vi": "%s VÀ KHOẢNG %d TỔ UAV.",
+      "method": "exact_game_count_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1358,
+          "line": 0,
+          "english": "DRONE TEAM",
+          "vi": "TỔ UAV"
+        }
+      ],
+      "external_ordinal": 10029,
+      "manual_review": "Exact game count phrase and existing unit-name anchor; remaining %s preserved."
+    },
+    {
+      "english": "%s AND %s. THAT I KNOW OF.",
+      "vi": "%s VÀ %s. THEO TÔI BIẾT LÀ VẬY.",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 475,
+          "line": 0,
+          "english": "%s. THAT I KNOW OF.",
+          "vi": "%s. THEO TÔI BIẾT LÀ VẬY."
+        }
+      ],
+      "external_ordinal": 10030,
+      "manual_review": "Exact current game radio phrase, preserve both placeholders and established sentence tail."
+    },
+    {
+      "english": "%s AND %s. SOMEWHERE BACK THERE.",
+      "vi": "%s VÀ %s. ĐÂU ĐÓ PHÍA SAU.",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 474,
+          "line": 0,
+          "english": "%s. SOMEWHERE BACK THERE.",
+          "vi": "%s. ĐÂU ĐÓ PHÍA SAU."
+        }
+      ],
+      "external_ordinal": 10031,
+      "manual_review": "Exact current game radio phrase, preserve both placeholders and established sentence tail."
+    },
+    {
+      "english": "%s AND %s. KEEP YOUR HEADS DOWN.",
+      "vi": "%s VÀ %s. MỌI NGƯỜI CÚI ĐẦU XUỐNG!",
+      "method": "interrogation_prompt_composition",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 473,
+          "line": 0,
+          "english": "%s. KEEP YOUR HEADS DOWN.",
+          "vi": "%s. MỌI NGƯỜI CÚI ĐẦU XUỐNG!"
+        }
+      ],
+      "external_ordinal": 10032,
+      "manual_review": "Exact current game radio phrase, preserve both placeholders and established sentence tail."
+    },
+    {
+      "english": "ONE MAN STILL LYING OUT THERE.",
+      "vi": "MỘT NGƯỜI VẪN NẰM NGOÀI ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 437,
+          "line": 0,
+          "english": "%s STILL LYING OUT THERE.",
+          "vi": "%s VẪN NẰM NGOÀI ĐÓ."
+        },
+        {
+          "path": "Translated/04_Extra.json",
+          "ordinal": 6986,
+          "line": 0,
+          "english": "one man",
+          "vi": "một người"
+        }
+      ],
+      "external_ordinal": 10038,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE TWO.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ HAI.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10041,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE THREE.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ BA.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10042,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE FOUR.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ BỐN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10043,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE FIVE.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ NĂM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10044,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE SIX.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ SÁU.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10045,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE SEVEN.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ BẢY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10046,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THAT'S THE NEAREST. THERE ARE EIGHT.",
+      "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ TÁM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2990,
+          "line": 0,
+          "english": "THAT'S THE NEAREST. THERE ARE %s.",
+          "vi": "ĐÓ LÀ ĐIỂM GẦN NHẤT. CÓ %s."
+        }
+      ],
+      "external_ordinal": 10047,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S TWO OF THEM.",
+      "vi": "BÊN HỌ CÓ HAI.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10049,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S THREE OF THEM.",
+      "vi": "BÊN HỌ CÓ BA.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10050,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S FOUR OF THEM.",
+      "vi": "BÊN HỌ CÓ BỐN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10051,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S FIVE OF THEM.",
+      "vi": "BÊN HỌ CÓ NĂM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10052,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S SIX OF THEM.",
+      "vi": "BÊN HỌ CÓ SÁU.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10053,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S SEVEN OF THEM.",
+      "vi": "BÊN HỌ CÓ BẢY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10054,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S EIGHT OF THEM.",
+      "vi": "BÊN HỌ CÓ TÁM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3301,
+          "line": 0,
+          "english": "THERE'S %s OF THEM.",
+          "vi": "BÊN HỌ CÓ %s."
+        }
+      ],
+      "external_ordinal": 10055,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES NORTH OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10057,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES NORTH-EAST OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10058,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES EAST OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10059,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES SOUTH-EAST OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10060,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES SOUTH OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10061,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES SOUTH-WEST OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10062,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES WEST OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10063,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "ABOUT %d METRES NORTH-WEST OF HERE.",
+      "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 865,
+          "line": 0,
+          "english": "ABOUT %d METRES %s OF HERE.",
+          "vi": "CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10064,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE NORTH.",
+      "vi": "%d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10065,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE NORTH-EAST.",
+      "vi": "%d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10066,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE EAST.",
+      "vi": "%d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10067,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE SOUTH-EAST.",
+      "vi": "%d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10068,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE SOUTH.",
+      "vi": "%d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10069,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE SOUTH-WEST.",
+      "vi": "%d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10070,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE WEST.",
+      "vi": "%d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10071,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%d METRES TO THE NORTH-WEST.",
+      "vi": "%d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 298,
+          "line": 0,
+          "english": "%d METRES TO THE %s.",
+          "vi": "%d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10072,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE NORTH OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA BẮC SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10073,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE NORTH-EAST OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA ĐÔNG BẮC SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10074,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE EAST OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA ĐÔNG SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10075,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE SOUTH-EAST OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA ĐÔNG NAM SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10076,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE SOUTH OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA NAM SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10077,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE SOUTH-WEST OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA TÂY NAM SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10078,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE WEST OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA TÂY SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10079,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM ARE NORTH-WEST OF HERE.",
+      "vi": "PHẦN LỚN CHÚNG Ở PHÍA TÂY BẮC SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2097,
+          "line": 0,
+          "english": "MOST OF THEM ARE %s OF HERE.",
+          "vi": "PHẦN LỚN CHÚNG Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10080,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE NORTH.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10081,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE NORTH-EAST.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10082,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE EAST.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10083,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE SOUTH-EAST.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10084,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE SOUTH.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10085,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE SOUTH-WEST.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10086,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE WEST.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10087,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE HOLDING THE GROUND TO THE NORTH-WEST.",
+      "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3317,
+          "line": 0,
+          "english": "THEY'RE HOLDING THE GROUND TO THE %s.",
+          "vi": "CHÚNG ĐANG GIỮ ĐỊA BÀN VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10088,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE NORTH.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10089,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE NORTH-EAST.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10090,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE EAST.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10091,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE SOUTH-EAST.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10092,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE SOUTH.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10093,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE SOUTH-WEST.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10094,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE WEST.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10095,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "NO BASE. THE REST ARE NORTH-WEST.",
+      "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2154,
+          "line": 0,
+          "english": "NO BASE. THE REST ARE %s.",
+          "vi": "KHÔNG CÓ CĂN CỨ. SỐ CÒN LẠI Ở PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10096,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING NORTH OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA BẮC CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10097,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING NORTH-EAST OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA ĐÔNG BẮC CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10098,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING EAST OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA ĐÔNG CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10099,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING SOUTH-EAST OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA ĐÔNG NAM CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10100,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING SOUTH OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA NAM CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10101,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING SOUTH-WEST OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA TÂY NAM CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10102,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING WEST OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA TÂY CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10103,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE MASSING NORTH-WEST OF YOUR BASE.",
+      "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA TÂY BẮC CĂN CỨ CỦA BẠN.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3318,
+          "line": 0,
+          "english": "THEY'RE MASSING %s OF YOUR BASE.",
+          "vi": "CHÚNG ĐANG TẬP TRUNG QUÂN Ở PHÍA %s CĂN CỨ CỦA BẠN."
+        }
+      ],
+      "external_ordinal": 10104,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES NORTH OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10105,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES NORTH-EAST OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10106,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES EAST OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10107,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES SOUTH-EAST OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10108,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES SOUTH OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10109,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES SOUTH-WEST OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10110,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES WEST OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10111,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, ABOUT %d METRES NORTH-WEST OF HERE.",
+      "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 462,
+          "line": 0,
+          "english": "%s, ABOUT %d METRES %s OF HERE.",
+          "vi": "%s, CÁCH ĐÂY KHOẢNG %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10112,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE NORTH. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA BẮC. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10113,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE NORTH-EAST. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA ĐÔNG BẮC. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10114,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE EAST. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA ĐÔNG. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10115,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE SOUTH-EAST. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA ĐÔNG NAM. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10116,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE SOUTH. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA NAM. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10117,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE SOUTH-WEST. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA TÂY NAM. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10118,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE WEST. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA TÂY. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10119,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MOST OF THEM %d METRES TO THE NORTH-WEST. %s.",
+      "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA TÂY BẮC. %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2096,
+          "line": 0,
+          "english": "MOST OF THEM %d METRES TO THE %s. %s.",
+          "vi": "PHẦN LỚN CHÚNG CÁCH %d MÉT VỀ PHÍA %s. %s."
+        }
+      ],
+      "external_ordinal": 10120,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES NORTH OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10121,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES NORTH-EAST OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10122,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES EAST OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10123,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES SOUTH-EAST OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10124,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES SOUTH OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10125,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES SOUTH-WEST OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10126,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES WEST OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10127,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES NORTH-WEST OF HERE.",
+      "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 466,
+          "line": 0,
+          "english": "%s. %d METRES %s OF HERE.",
+          "vi": "%s. CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10128,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP NORTH OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA BẮC SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10129,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP NORTH-EAST OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA ĐÔNG BẮC SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10130,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP EAST OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA ĐÔNG SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10131,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP SOUTH-EAST OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA ĐÔNG NAM SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10132,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP SOUTH OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA NAM SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10133,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP SOUTH-WEST OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA TÂY NAM SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10134,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP WEST OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA TÂY SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10135,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s, GOING UP NORTH-WEST OF HERE.",
+      "vi": "%s, ĐANG XÂY Ở PHÍA TÂY BẮC SO VỚI ĐÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 464,
+          "line": 0,
+          "english": "%s, GOING UP %s OF HERE.",
+          "vi": "%s, ĐANG XÂY Ở PHÍA %s SO VỚI ĐÂY."
+        }
+      ],
+      "external_ordinal": 10136,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES NORTH OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10137,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES NORTH-EAST OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10138,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES EAST OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10139,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES SOUTH-EAST OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10140,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES SOUTH OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10141,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES SOUTH-WEST OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10142,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES WEST OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10143,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THERE'S A HOLE %d METRES NORTH-WEST OF HERE.",
+      "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3302,
+          "line": 0,
+          "english": "THERE'S A HOLE %d METRES %s OF HERE.",
+          "vi": "CÓ MỘT CÁI HỐ CÁCH ĐÂY %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10144,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE NORTH. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA BẮC. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10145,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE NORTH-EAST. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA ĐÔNG BẮC. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10146,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE EAST. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA ĐÔNG. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10147,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE SOUTH-EAST. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA ĐÔNG NAM. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10148,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE SOUTH. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA NAM. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10149,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE SOUTH-WEST. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA TÂY NAM. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10150,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE WEST. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA TÂY. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10151,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "A HATCH, %d METRES TO THE NORTH-WEST. DON'T GO DOWN IT.",
+      "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA TÂY BẮC. ĐỪNG XUỐNG ĐÓ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 805,
+          "line": 0,
+          "english": "A HATCH, %d METRES TO THE %s. DON'T GO DOWN IT.",
+          "vi": "MỘT CỬA HẦM, CÁCH %d MÉT VỀ PHÍA %s. ĐỪNG XUỐNG ĐÓ."
+        }
+      ],
+      "external_ordinal": 10152,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES NORTH.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10153,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES NORTH-EAST.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10154,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES EAST.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10155,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES SOUTH-EAST.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10156,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES SOUTH.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10157,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES SOUTH-WEST.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10158,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES WEST.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10159,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "MY SECTION. %s, %d METRES NORTH-WEST.",
+      "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2108,
+          "line": 0,
+          "english": "MY SECTION. %s, %d METRES %s.",
+          "vi": "PHÂN ĐỘI CỦA TÔI. %s, %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10160,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES NORTH.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10161,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES NORTH-EAST.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10162,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES EAST.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10163,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES SOUTH-EAST.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10164,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES SOUTH.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10165,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES SOUTH-WEST.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10166,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES WEST.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10167,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ROUND WHERE YOU TOOK ME. %d METRES NORTH-WEST.",
+      "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 434,
+          "line": 0,
+          "english": "%s ROUND WHERE YOU TOOK ME. %d METRES %s.",
+          "vi": "%s QUANH CHỖ TÔI BỊ BẮT. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10168,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES NORTH.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10169,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES NORTH-EAST.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA ĐÔNG BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10170,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES EAST.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA ĐÔNG.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10171,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES SOUTH-EAST.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA ĐÔNG NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10172,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES SOUTH.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10173,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES SOUTH-WEST.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA TÂY NAM.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10174,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES WEST.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA TÂY.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10175,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s ALONG THE LINE THERE. %d METRES NORTH-WEST.",
+      "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA TÂY BẮC.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 402,
+          "line": 0,
+          "english": "%s ALONG THE LINE THERE. %d METRES %s.",
+          "vi": "%s DỌC TUYẾN ĐÓ. %d MÉT VỀ PHÍA %s."
+        }
+      ],
+      "external_ordinal": 10176,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES. UNDER A HOUSE.",
+      "vi": "%s. %d MÉT. DƯỚI MỘT NGÔI NHÀ.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 467,
+          "line": 0,
+          "english": "%s. %d METRES. UNDER %s.",
+          "vi": "%s. %d MÉT. DƯỚI %s."
+        }
+      ],
+      "external_ordinal": 10180,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "%s. %d METRES. UNDER A LID IN THE GROUND.",
+      "vi": "%s. %d MÉT. DƯỚI MỘT NẮP ĐẬY Ở MẶT ĐẤT.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 467,
+          "line": 0,
+          "english": "%s. %d METRES. UNDER %s.",
+          "vi": "%s. %d MÉT. DƯỚI %s."
+        }
+      ],
+      "external_ordinal": 10181,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A NEW BASE, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT CĂN CỨ MỚI, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1022,
+          "line": 0,
+          "english": "BASE",
+          "vi": "CĂN CỨ"
+        }
+      ],
+      "external_ordinal": 10185,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A BARRACKS, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT DOANH TRẠI, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1015,
+          "line": 0,
+          "english": "BARRACKS",
+          "vi": "DOANH TRẠI"
+        }
+      ],
+      "external_ordinal": 10187,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A FACTORY, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT NHÀ MÁY, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1934,
+          "line": 0,
+          "english": "FACTORY",
+          "vi": "NHÀ MÁY"
+        }
+      ],
+      "external_ordinal": 10189,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A RESEARCH, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT TRUNG TÂM NGHIÊN CỨU, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4228,
+          "line": 0,
+          "english": "RESEARCH",
+          "vi": "NGHIÊN CỨU"
+        }
+      ],
+      "external_ordinal": 10191,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A HELIPAD, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT BÃI ĐÁP TRỰC THĂNG, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2407,
+          "line": 0,
+          "english": "HELIPAD",
+          "vi": "BÃI ĐÁP TRỰC THĂNG"
+        }
+      ],
+      "external_ordinal": 10193,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A MEDIC TENT, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT LỀU QUÂN Y, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3170,
+          "line": 0,
+          "english": "MEDIC TENT",
+          "vi": "LỀU QUÂN Y"
+        }
+      ],
+      "external_ordinal": 10195,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A DOCKS, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT BẾN TÀU, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1622,
+          "line": 0,
+          "english": "DOCKS",
+          "vi": "BẾN TÀU"
+        }
+      ],
+      "external_ordinal": 10197,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "THEY'RE PUTTING UP A MISSILE SILO, %d METRES TO THE %s.",
+      "vi": "CHÚNG ĐANG DỰNG MỘT GIẾNG PHÓNG TÊN LỬA, CÁCH %d MÉT VỀ PHÍA %s.",
+      "method": "exact_user_template_render",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 3320,
+          "line": 0,
+          "english": "THEY'RE PUTTING UP %s, %d METRES TO THE %s.",
+          "vi": "CHÚNG ĐANG DỰNG %s, CÁCH %d MÉT VỀ PHÍA %s."
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3230,
+          "line": 0,
+          "english": "MISSILE SILO",
+          "vi": "GIẾNG PHÓNG TÊN LỬA"
+        }
+      ],
+      "external_ordinal": 10199,
+      "manual_review": "Exact current .277 render variant; substitute only the known text argument in user English/Vietnamese template; preserve remaining placeholders."
+    },
+    {
+      "english": "FRONT! {PLACE}!",
+      "vi": "PHÍA TRƯỚC! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10200,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "FRONT LEFT! {PLACE}!",
+      "vi": "PHÍA TRƯỚC BÊN TRÁI! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10201,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "FRONT RIGHT! {PLACE}!",
+      "vi": "PHÍA TRƯỚC BÊN PHẢI! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10202,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "LEFT! {PLACE}!",
+      "vi": "BÊN TRÁI! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10203,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "RIGHT! {PLACE}!",
+      "vi": "BÊN PHẢI! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10204,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "REAR! {PLACE}!",
+      "vi": "PHÍA SAU! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10205,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "REAR LEFT! {PLACE}!",
+      "vi": "PHÍA SAU BÊN TRÁI! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10206,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "REAR RIGHT! {PLACE}!",
+      "vi": "PHÍA SAU BÊN PHẢI! {PLACE}!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1439,
+          "line": 0,
+          "english": "CONTACT {DIR}! {RANGE} METRES, {PLACE}!",
+          "vi": "CHẠM ĐỊCH {DIR}! {RANGE} MÉT, {PLACE}!"
+        },
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5554,
+          "line": 0,
+          "english": "THERE! {PLACE}!",
+          "vi": "KIA KÌA! {PLACE}!"
+        }
+      ],
+      "external_ordinal": 10207,
+      "manual_review": "Exact game callout with named place placeholder; no location data."
+    },
+    {
+      "english": "GO LEFT! ROUND THE HOUSES!",
+      "vi": "SANG TRÁI! VÒNG QUA CÁC NGÔI NHÀ!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10208,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, LEFT! ROUND THE HOUSES!",
+      "vi": "{LEADER}, SANG TRÁI! VÒNG QUA CÁC NGÔI NHÀ!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10209,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO LEFT! ROUND THE HOUSES!",
+      "vi": "{NAME}, SANG TRÁI! VÒNG QUA CÁC NGÔI NHÀ!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10210,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO LEFT! DOWN THE TRENCH!",
+      "vi": "SANG TRÁI! MEN THEO CHIẾN HÀO!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10211,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, LEFT! DOWN THE TRENCH!",
+      "vi": "{LEADER}, SANG TRÁI! MEN THEO CHIẾN HÀO!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10212,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO LEFT! DOWN THE TRENCH!",
+      "vi": "{NAME}, SANG TRÁI! MEN THEO CHIẾN HÀO!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10213,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO LEFT! ACROSS THE OPEN!",
+      "vi": "SANG TRÁI! BĂNG QUA ĐỊA HÌNH TRỐNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10214,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, LEFT! ACROSS THE OPEN!",
+      "vi": "{LEADER}, SANG TRÁI! BĂNG QUA ĐỊA HÌNH TRỐNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10215,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO LEFT! ACROSS THE OPEN!",
+      "vi": "{NAME}, SANG TRÁI! BĂNG QUA ĐỊA HÌNH TRỐNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10216,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO LEFT! USE THE WALLS!",
+      "vi": "SANG TRÁI! TẬN DỤNG TƯỜNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10217,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, LEFT! USE THE WALLS!",
+      "vi": "{LEADER}, SANG TRÁI! TẬN DỤNG TƯỜNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10218,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO LEFT! USE THE WALLS!",
+      "vi": "{NAME}, SANG TRÁI! TẬN DỤNG TƯỜNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10219,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO LEFT! STAY LOW!",
+      "vi": "SANG TRÁI! CÚI THẤP!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10220,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, LEFT! STAY LOW!",
+      "vi": "{LEADER}, SANG TRÁI! CÚI THẤP!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10221,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO LEFT! STAY LOW!",
+      "vi": "{NAME}, SANG TRÁI! CÚI THẤP!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10222,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "LEFT! GO LEFT!",
+      "vi": "TRÁI! SANG TRÁI!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        }
+      ],
+      "external_ordinal": 10223,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "LEFT! LEFT! GO!",
+      "vi": "TRÁI! TRÁI! ĐI!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        }
+      ],
+      "external_ordinal": 10224,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO RIGHT! ROUND THE HOUSES!",
+      "vi": "SANG PHẢI! VÒNG QUA CÁC NGÔI NHÀ!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10225,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, RIGHT! ROUND THE HOUSES!",
+      "vi": "{LEADER}, SANG PHẢI! VÒNG QUA CÁC NGÔI NHÀ!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10226,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO RIGHT! ROUND THE HOUSES!",
+      "vi": "{NAME}, SANG PHẢI! VÒNG QUA CÁC NGÔI NHÀ!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10227,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO RIGHT! DOWN THE TRENCH!",
+      "vi": "SANG PHẢI! MEN THEO CHIẾN HÀO!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10228,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, RIGHT! DOWN THE TRENCH!",
+      "vi": "{LEADER}, SANG PHẢI! MEN THEO CHIẾN HÀO!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10229,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO RIGHT! DOWN THE TRENCH!",
+      "vi": "{NAME}, SANG PHẢI! MEN THEO CHIẾN HÀO!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10230,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO RIGHT! ACROSS THE OPEN!",
+      "vi": "SANG PHẢI! BĂNG QUA ĐỊA HÌNH TRỐNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10231,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, RIGHT! ACROSS THE OPEN!",
+      "vi": "{LEADER}, SANG PHẢI! BĂNG QUA ĐỊA HÌNH TRỐNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10232,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO RIGHT! ACROSS THE OPEN!",
+      "vi": "{NAME}, SANG PHẢI! BĂNG QUA ĐỊA HÌNH TRỐNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10233,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO RIGHT! USE THE WALLS!",
+      "vi": "SANG PHẢI! TẬN DỤNG TƯỜNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10234,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, RIGHT! USE THE WALLS!",
+      "vi": "{LEADER}, SANG PHẢI! TẬN DỤNG TƯỜNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10235,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO RIGHT! USE THE WALLS!",
+      "vi": "{NAME}, SANG PHẢI! TẬN DỤNG TƯỜNG!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10236,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO RIGHT! STAY LOW!",
+      "vi": "SANG PHẢI! CÚI THẤP!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10237,
+      "manual_review": "Exact game radio movement command, no weapon technical procedure added."
+    },
+    {
+      "english": "{LEADER}, RIGHT! STAY LOW!",
+      "vi": "{LEADER}, SANG PHẢI! CÚI THẤP!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 5868,
+          "line": 0,
+          "english": "UNDERSTOOD, {LEADER}!",
+          "vi": "ĐÃ RÕ, {LEADER}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10238,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}, GO RIGHT! STAY LOW!",
+      "vi": "{NAME}, SANG PHẢI! CÚI THẤP!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        },
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 2836,
+          "line": 0,
+          "english": "STAY LOW",
+          "vi": "CÚI THẤP"
+        }
+      ],
+      "external_ordinal": 10239,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "RIGHT! GO RIGHT!",
+      "vi": "PHẢI! SANG PHẢI!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        }
+      ],
+      "external_ordinal": 10240,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "RIGHT! RIGHT! GO!",
+      "vi": "PHẢI! PHẢI! ĐI!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 1628,
+          "line": 0,
+          "english": "DON'T ARGUE! GO {SIDE}!",
+          "vi": "ĐỪNG CÃI! ĐI {SIDE}!"
+        }
+      ],
+      "external_ordinal": 10241,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "{NAME}! {SIDE}! NOW!",
+      "vi": "{NAME}! {SIDE}! NGAY!",
+      "method": "fictional_radio_direction_label",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3469,
+          "line": 0,
+          "english": "NO! {SIDE}! NOW!",
+          "vi": "KHÔNG! {SIDE}! NGAY!"
+        }
+      ],
+      "external_ordinal": 10242,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO A",
+      "vi": "TỚI A",
+      "method": "game_objective_label",
+      "source": [],
+      "external_ordinal": 10250,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO B",
+      "vi": "TỚI B",
+      "method": "game_objective_label",
+      "source": [],
+      "external_ordinal": 10251,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    },
+    {
+      "english": "GO C",
+      "vi": "TỚI C",
+      "method": "game_objective_label",
+      "source": [],
+      "external_ordinal": 10252,
+      "manual_review": "Exact current game display key; source template and terminology preserved."
+    }
+  ],
+  "preserve": [
+    {
+      "english": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+      "external_ordinal": 8968,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 ·",
+      "external_ordinal": 8969,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,:;'!?",
+      "external_ordinal": 9002,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789·%:-",
+      "external_ordinal": 9223,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "%s KM",
+      "external_ordinal": 9629,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "%s km",
+      "external_ordinal": 9630,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "%s, %s, %s",
+      "external_ordinal": 10033,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    },
+    {
+      "english": "%d CM",
+      "external_ordinal": 11591,
+      "reason": "Literal character sequence, units or punctuation/placeholder-only layout; source form retained. Does not imply non-display."
+    }
+  ],
+  "export": "context/render_supplement/V0277_MACO_INTERROGATION_RADIO.json"
+}

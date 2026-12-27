@@ -517,3 +517,5 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 - 249: 13 sửa primary theo exact POT interrogation + current .277 compass variants. FROM THE TOP → NÓI LẠI TỪ ĐẦU; where you took me → chỗ tôi bị bắt; hướng địa lý không phải tên phe.
 
 - 250: sửa 2 template primary theo exact .277 count render, bỏ lặp từ NGƯỜI/KHOẢNG trong phần tĩnh (không bỏ placeholder).
+
+- 251: +258 exact .277 render câu thẩm vấn/radio, 149 thay đối số từ primary có ngữ cảnh, số lượng, hướng địa lý, nhãn UI. Giữ 8 mẫu literal; sửa 26 label GUN count có loại từ KHẨU. Tổng 1.896 .277 render, còn 1.055 novel chưa khớp +7 aligned pending +16 giữ. 15 primary chỉnh ở 249–250, không đổi số primary fill.
