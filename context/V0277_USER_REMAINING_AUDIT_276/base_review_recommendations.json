@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 561,
+  "proposed_count": 587,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -11195,6 +11195,440 @@
       ],
       "official_zh": "地面无人车",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AH! I'M SHOT!",
+      "base_vi": "Tôi bị bắn rồi!",
+      "proposed_vi": "Á! Tôi trúng đạn rồi!",
+      "reason": "Restore pain interjection and natural spoken Vietnamese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "13",
+          "type": "String",
+          "line": 335653
+        }
+      ],
+      "official_zh": "啊！我中枪了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "I'M BLEEDING!",
+      "base_vi": "Tôi đang chảy máu!",
+      "proposed_vi": "Tôi chảy máu rồi!",
+      "reason": "Short urgent spoken status, not stiff ongoing construction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 335733
+        }
+      ],
+      "official_zh": "我在流血！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GAH! THAT'S BLOOD!",
+      "base_vi": "Đó là máu!",
+      "proposed_vi": "Á! Máu kìa!",
+      "reason": "Restore shocked exclamation, natural reaction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 335989
+        }
+      ],
+      "official_zh": "呃！是血！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GET OFF ME!",
+      "base_vi": "Bỏ tôi ra!",
+      "proposed_vi": "Buông tôi ra!",
+      "reason": "Urgent physical rejection, direct spoken Vietnamese without adding profanity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 336421
+        }
+      ],
+      "official_zh": "滚开！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "AARGH!",
+      "base_vi": "A!",
+      "proposed_vi": "Ááá!",
+      "reason": "Retain prolonged pain cry rather than single neutral A.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 336429
+        }
+      ],
+      "official_zh": "啊啊啊！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HE'S ON ME!",
+      "base_vi": "Hắn đang bám sát tôi!",
+      "proposed_vi": "Nó lao vào tôi rồi!",
+      "reason": "Same immediate distress in close contact, official Chinese 扑上来了, natural short soldier shout.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 336433
+        }
+      ],
+      "official_zh": "他扑上来了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SOMEBODY!",
+      "base_vi": "Có ai không!",
+      "proposed_vi": "Ai đó cứu tôi!",
+      "reason": "Adjacent casualty cries and official 来人啊, explicit plea for help.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 336509
+        }
+      ],
+      "official_zh": "来人啊！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "DON'T LEAVE ME!",
+      "base_vi": "Đừng bỏ tôi!",
+      "proposed_vi": "Đừng bỏ tôi lại!",
+      "reason": "Preserve fear of abandonment, concise.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 336513
+        }
+      ],
+      "official_zh": "别丢下我！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "EMPTY! I'M EMPTY!",
+      "base_vi": "Hết đạn rồi!",
+      "proposed_vi": "Hết rồi! Hết đạn rồi!",
+      "reason": "Restore repeated urgent source call without adding details.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 335597
+        }
+      ],
+      "official_zh": "空了！我打空了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CAN'T GET THERE!",
+      "base_vi": "Không thể đến đó được!",
+      "proposed_vi": "Không tới được!",
+      "reason": "Short blocked movement complaint.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "120",
+          "type": "String",
+          "line": 335617
+        }
+      ],
+      "official_zh": "过不去！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NO WAY THROUGH!",
+      "base_vi": "Không thể nào qua được!",
+      "proposed_vi": "Không có lối qua!",
+      "reason": "Natural path blocked shout.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 335621
+        }
+      ],
+      "official_zh": "此路不通！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IT'S BLOCKED!",
+      "base_vi": "Nó bị chặn rồi!",
+      "proposed_vi": "Đường bị chặn rồi!",
+      "reason": "Source next to no path and official 路堵住了, identify what is blocked.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 335625
+        }
+      ],
+      "official_zh": "路堵住了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HOW DO I GET THERE?",
+      "base_vi": "Làm sao tôi tới đó được?",
+      "proposed_vi": "Qua đó kiểu gì đây?",
+      "reason": "Preserve question and frustration in spoken context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "123",
+          "type": "String",
+          "line": 335629
+        }
+      ],
+      "official_zh": "怎么过去？",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAN DOWN!",
+      "base_vi": "Có người gục!",
+      "proposed_vi": "Có người gục rồi!",
+      "reason": "Urgent status call, retain uncertainty about identity.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "127",
+          "type": "String",
+          "line": 335641
+        }
+      ],
+      "official_zh": "有人倒下！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HOLD ON, I'M COMING!",
+      "base_vi": "Chờ chút, tôi tới đây!",
+      "proposed_vi": "Cố lên, tôi tới đây!",
+      "reason": "Casualty reassurance, hold on is endure rather than a request to wait.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "132",
+          "type": "String",
+          "line": 335665
+        }
+      ],
+      "official_zh": "坚持住，我来了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GOT YOU, HOLD ON!",
+      "base_vi": "Tôi giữ được anh rồi! Bám chắc!",
+      "proposed_vi": "Đỡ được rồi! Cố lên!",
+      "reason": "Casualty recovery context, retain reassurance rather than unrelated instruction to grip.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "135",
+          "type": "String",
+          "line": 335673
+        }
+      ],
+      "official_zh": "抓住你了，坚持住！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "I'VE GOT YOU!",
+      "base_vi": "Tôi giữ được anh rồi!",
+      "proposed_vi": "Tôi đỡ được rồi!",
+      "reason": "Short rescue reassurance, natural spoken Vietnamese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 335677
+        }
+      ],
+      "official_zh": "我抓住你了！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TALK TO ME!",
+      "base_vi": "Nói đi!",
+      "proposed_vi": "Nói chuyện với tôi đi!",
+      "reason": "Medical reassurance, not a generic order to talk.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 335721
+        }
+      ],
+      "official_zh": "跟我说话！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "I'VE GOT HIM",
+      "base_vi": "Tôi giữ được anh ấy rồi",
+      "proposed_vi": "Đỡ được anh ấy rồi",
+      "reason": "Report to others that casualty is supported, official 我扶住他了; no final punctuation in original.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 335729
+        }
+      ],
+      "official_zh": "我扶住他了",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WE'RE GETTING YOU OUT",
+      "base_vi": "Chúng tôi sẽ đưa anh ra.",
+      "proposed_vi": "Chúng tôi sẽ đưa anh ra khỏi đây",
+      "reason": "Rescue reassurance, preserve destination implication and lack of ending punctuation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 335749
+        }
+      ],
+      "official_zh": "我们带你出去",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PULLING BACK!",
+      "base_vi": "Rút lui!",
+      "proposed_vi": "Đang rút lui!",
+      "reason": "Status call distinct from imperative FALL BACK.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 335757
+        }
+      ],
+      "official_zh": "后撤！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GO! GO! GO!",
+      "base_vi": "Tiến lên!",
+      "proposed_vi": "Đi! Đi! Đi!",
+      "reason": "Preserve repeated cadence and urgency.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "596",
+          "type": "String",
+          "line": 29827
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "270",
+          "type": "String",
+          "line": 140297
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "159",
+          "type": "String",
+          "line": 335773
+        }
+      ],
+      "official_zh": "快！快！快！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WE HOLD HERE!",
+      "base_vi": "Giữ vị trí này!",
+      "proposed_vi": "Ta giữ chỗ này!",
+      "reason": "First person plural declaration of intent, not bare imperative.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "824",
+          "type": "String",
+          "line": 30827
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "166",
+          "type": "String",
+          "line": 335801
+        }
+      ],
+      "official_zh": "我们守在这儿！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HE WON'T NEED THESE",
+      "base_vi": "Anh ấy không cần cái này đâu.",
+      "proposed_vi": "Anh ấy không cần mấy thứ này nữa",
+      "reason": "Plural objects and future absence, no inserted insulting language.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 335885
+        }
+      ],
+      "official_zh": "他用不着这些了",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GETTING IN",
+      "base_vi": "Vào trong",
+      "proposed_vi": "Đang lên xe",
+      "reason": "Source between MOUNTING UP and CLIMBING ABOARD, official 上车.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "203",
+          "type": "String",
+          "line": 335961
+        }
+      ],
+      "official_zh": "上车",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NEEDS A WRENCH",
+      "base_vi": "Cần một cái mỏ lết.",
+      "proposed_vi": "Cần cờ lê",
+      "reason": "Generic tool rather than specifically adjustable wrench, matches Chinese 扳手.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 335981
+        }
+      ],
+      "official_zh": "得用扳手",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -12438,8 +12872,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 446,
-    "new": 7,
+    "seq": 447,
+    "new": 26,
     "V02_frozen": true
   }
 }
