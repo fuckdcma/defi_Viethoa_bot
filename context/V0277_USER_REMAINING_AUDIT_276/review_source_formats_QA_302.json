@@ -1,0 +1,5143 @@
+{
+  "build": "27690032",
+  "decisions": [
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 105,
+      "english": "'s",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 80,
+          "line": 279701,
+          "total": 1,
+          "nearby": [
+            [
+              76,
+              "String",
+              "."
+            ],
+            [
+              78,
+              "String",
+              "0"
+            ],
+            [
+              79,
+              "String",
+              "9"
+            ],
+            [
+              82,
+              "String",
+              "a"
+            ],
+            [
+              83,
+              "String",
+              "g_t"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 117,
+      "english": "-s",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "language.gdc # language CLI processing next to --script, --headless and template; exact command-line switch. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/language.gdc",
+          "id": 22,
+          "line": 314249,
+          "total": 1,
+          "nearby": [
+            [
+              18,
+              "String",
+              "earlyaccess"
+            ],
+            [
+              19,
+              "String",
+              "template"
+            ],
+            [
+              20,
+              "String",
+              "headless"
+            ],
+            [
+              21,
+              "String",
+              "--script"
+            ],
+            [
+              23,
+              "String",
+              "--headless"
+            ],
+            [
+              24,
+              "String",
+              "--quit-after"
+            ],
+            [
+              25,
+              "String",
+              "--quit="
+            ],
+            [
+              26,
+              "String",
+              "--shots="
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 155,
+      "english": ":men",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc marker/action suffix near click_tank, tile:default, mark:back, rclick_trench0; colon-prefixed tutorial lookup component, not independent caption. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 289,
+          "line": 257304,
+          "total": 1,
+          "nearby": [
+            [
+              285,
+              "String",
+              "ui:orders_rocket"
+            ],
+            [
+              286,
+              "String",
+              "tank"
+            ],
+            [
+              287,
+              "String",
+              "click_tank"
+            ],
+            [
+              288,
+              "String",
+              "back"
+            ],
+            [
+              290,
+              "String",
+              "mark:back"
+            ],
+            [
+              291,
+              "String",
+              ":one"
+            ],
+            [
+              292,
+              "String",
+              "tile:default"
+            ],
+            [
+              293,
+              "String",
+              ":tile"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 156,
+      "english": ":one",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc marker/action suffix near click_tank, tile:default, mark:back, rclick_trench0; colon-prefixed tutorial lookup component, not independent caption. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 291,
+          "line": 257312,
+          "total": 1,
+          "nearby": [
+            [
+              287,
+              "String",
+              "click_tank"
+            ],
+            [
+              288,
+              "String",
+              "back"
+            ],
+            [
+              289,
+              "String",
+              ":men"
+            ],
+            [
+              290,
+              "String",
+              "mark:back"
+            ],
+            [
+              292,
+              "String",
+              "tile:default"
+            ],
+            [
+              293,
+              "String",
+              ":tile"
+            ],
+            [
+              294,
+              "String",
+              "hook"
+            ],
+            [
+              295,
+              "String",
+              "trench0"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 157,
+      "english": ":site",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc marker/action suffix near click_tank, tile:default, mark:back, rclick_trench0; colon-prefixed tutorial lookup component, not independent caption. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 300,
+          "line": 257352,
+          "total": 1,
+          "nearby": [
+            [
+              296,
+              "String",
+              "rclick_trench0"
+            ],
+            [
+              297,
+              "String",
+              ":trench"
+            ],
+            [
+              298,
+              "String",
+              "crew"
+            ],
+            [
+              299,
+              "String",
+              "rclick_fob"
+            ],
+            [
+              301,
+              "String",
+              "then"
+            ],
+            [
+              302,
+              "String",
+              "tile:2"
+            ],
+            [
+              303,
+              "String",
+              "rclick_enemy"
+            ],
+            [
+              304,
+              "String",
+              "roof_button"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 158,
+      "english": ":tile",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc marker/action suffix near click_tank, tile:default, mark:back, rclick_trench0; colon-prefixed tutorial lookup component, not independent caption. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 293,
+          "line": 257320,
+          "total": 1,
+          "nearby": [
+            [
+              289,
+              "String",
+              ":men"
+            ],
+            [
+              290,
+              "String",
+              "mark:back"
+            ],
+            [
+              291,
+              "String",
+              ":one"
+            ],
+            [
+              292,
+              "String",
+              "tile:default"
+            ],
+            [
+              294,
+              "String",
+              "hook"
+            ],
+            [
+              295,
+              "String",
+              "trench0"
+            ],
+            [
+              296,
+              "String",
+              "rclick_trench0"
+            ],
+            [
+              297,
+              "String",
+              ":trench"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 159,
+      "english": ":trench",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc marker/action suffix near click_tank, tile:default, mark:back, rclick_trench0; colon-prefixed tutorial lookup component, not independent caption. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 297,
+          "line": 257336,
+          "total": 1,
+          "nearby": [
+            [
+              293,
+              "String",
+              ":tile"
+            ],
+            [
+              294,
+              "String",
+              "hook"
+            ],
+            [
+              295,
+              "String",
+              "trench0"
+            ],
+            [
+              296,
+              "String",
+              "rclick_trench0"
+            ],
+            [
+              298,
+              "String",
+              "crew"
+            ],
+            [
+              299,
+              "String",
+              "rclick_fob"
+            ],
+            [
+              300,
+              "String",
+              ":site"
+            ],
+            [
+              301,
+              "String",
+              "then"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3555,
+      "english": "aad",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "sandbox_mind.gdc short configuration/ammunition field alongside hull_ammo, _mg_cap, launcher. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "id": 158,
+          "line": 330749,
+          "total": 1,
+          "nearby": [
+            [
+              154,
+              "String",
+              "--oldendlessguns"
+            ],
+            [
+              155,
+              "String",
+              "hull_ammo"
+            ],
+            [
+              156,
+              "String",
+              "_mg_cap"
+            ],
+            [
+              157,
+              "String",
+              "launcher"
+            ],
+            [
+              159,
+              "String",
+              "-"
+            ],
+            [
+              160,
+              "String",
+              "SOME"
+            ],
+            [
+              161,
+              "String",
+              "%d HURT"
+            ],
+            [
+              162,
+              "String",
+              "NONE HURT"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3558,
+      "english": "abrams",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "army.gdc and loadout_menu.gdc matching inventory field keys alongside jeeps/diggers/t90ms; neighboring separate display names (M1A2/UH-60/Kozak/LAND DRONE). No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "id": 20,
+          "line": 33271,
+          "total": 2,
+          "nearby": [
+            [
+              16,
+              "String",
+              "jeeps"
+            ],
+            [
+              17,
+              "String",
+              "diggers"
+            ],
+            [
+              18,
+              "String",
+              "ugvs"
+            ],
+            [
+              19,
+              "String",
+              "t90ms"
+            ],
+            [
+              21,
+              "String",
+              "ka52s"
+            ],
+            [
+              22,
+              "String",
+              "TANK"
+            ],
+            [
+              23,
+              "String",
+              "APC"
+            ],
+            [
+              24,
+              "String",
+              "GRAD"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "id": 44,
+          "line": 317057,
+          "total": 2,
+          "nearby": [
+            [
+              40,
+              "String",
+              "ugvs"
+            ],
+            [
+              41,
+              "String",
+              "T-90M"
+            ],
+            [
+              42,
+              "String",
+              "t90ms"
+            ],
+            [
+              43,
+              "String",
+              "M1A2"
+            ],
+            [
+              45,
+              "String",
+              "KA-52"
+            ],
+            [
+              46,
+              "String",
+              "ka52s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3650,
+      "english": "azim",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "war_table_photo.gdc and night_light.gdc abbreviated lighting parameter paired with elev/fill_rot/sun_e; preserve key. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/war_table_photo.gdc",
+          "id": 54,
+          "line": 353573,
+          "total": 2,
+          "nearby": [
+            [
+              50,
+              "String",
+              "elev"
+            ],
+            [
+              52,
+              "String",
+              "fill_rot"
+            ],
+            [
+              53,
+              "String",
+              "_set_light_angles"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/night_light.gdc",
+          "id": 47,
+          "line": 424275,
+          "total": 2,
+          "nearby": [
+            [
+              43,
+              "String",
+              "sun_e"
+            ],
+            [
+              44,
+              "String",
+              "sun_spec"
+            ],
+            [
+              45,
+              "String",
+              "sun_ind"
+            ],
+            [
+              46,
+              "String",
+              "elev"
+            ],
+            [
+              48,
+              "String",
+              "fill_c"
+            ],
+            [
+              49,
+              "String",
+              "fill_e"
+            ],
+            [
+              50,
+              "String",
+              "fill_rot"
+            ],
+            [
+              51,
+              "String",
+              "amb_c"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3669,
+      "english": "battle+map",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hotkey_book.gdc context selector next to Hotkey group/key data; preserve combined scope literal. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "id": 129,
+          "line": 48875,
+          "total": 1,
+          "nearby": [
+            [
+              125,
+              "String",
+              "Breaks up the squad you have selected. Vehicles on a number leave their group."
+            ],
+            [
+              126,
+              "String",
+              "group_1"
+            ],
+            [
+              127,
+              "String",
+              "SQUAD OR GROUP 1"
+            ],
+            [
+              128,
+              "String",
+              "GROUP 1"
+            ],
+            [
+              130,
+              "String",
+              "pass"
+            ],
+            [
+              131,
+              "String",
+              "ui/campaign_map.gd"
+            ],
+            [
+              132,
+              "String",
+              "group_2"
+            ],
+            [
+              133,
+              "String",
+              "SQUAD OR GROUP 2"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3691,
+      "english": "blackhawks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "army.gdc and loadout_menu.gdc matching inventory field keys alongside jeeps/diggers/t90ms; neighboring separate display names (M1A2/UH-60/Kozak/LAND DRONE). No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "id": 11,
+          "line": 33231,
+          "total": 2,
+          "nearby": [
+            [
+              7,
+              "String",
+              "bmps"
+            ],
+            [
+              8,
+              "String",
+              "bradleys"
+            ],
+            [
+              9,
+              "String",
+              "t90s"
+            ],
+            [
+              10,
+              "String",
+              "sams"
+            ],
+            [
+              12,
+              "String",
+              "tos"
+            ],
+            [
+              13,
+              "String",
+              "kozaks"
+            ],
+            [
+              14,
+              "String",
+              "maxxpros"
+            ],
+            [
+              15,
+              "String",
+              "utilities"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "id": 27,
+          "line": 316985,
+          "total": 2,
+          "nearby": [
+            [
+              23,
+              "String",
+              "t90s"
+            ],
+            [
+              24,
+              "String",
+              "AIR DEFENCE"
+            ],
+            [
+              25,
+              "String",
+              "sams"
+            ],
+            [
+              26,
+              "String",
+              "UH-60"
+            ],
+            [
+              28,
+              "String",
+              "TOS-1A"
+            ],
+            [
+              29,
+              "String",
+              "tos"
+            ],
+            [
+              30,
+              "String",
+              "MRAP"
+            ],
+            [
+              31,
+              "String",
+              "kozaks"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3722,
+      "english": "bow",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "coach_arrow.gdc abbreviated animation parameter with h/r/dur/leave/first; only this extracted reference, not independent prose. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/coach_arrow.gdc",
+          "id": 72,
+          "line": 290786,
+          "total": 1,
+          "nearby": [
+            [
+              68,
+              "String",
+              "h"
+            ],
+            [
+              69,
+              "String",
+              "r"
+            ],
+            [
+              70,
+              "String",
+              "dur"
+            ],
+            [
+              71,
+              "String",
+              "leave"
+            ],
+            [
+              74,
+              "String",
+              "first"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3737,
+      "english": "btn",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc and coach.gdc event dictionary field beside rclick_fence, rclick_point, right and g; not actual button label. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 394,
+          "line": 257720,
+          "total": 2,
+          "nearby": [
+            [
+              390,
+              "String",
+              "rclick_fence"
+            ],
+            [
+              391,
+              "String",
+              "rclick_point"
+            ],
+            [
+              393,
+              "String",
+              "rclick"
+            ],
+            [
+              395,
+              "String",
+              "right"
+            ],
+            [
+              396,
+              "String",
+              "box_squads"
+            ],
+            [
+              398,
+              "String",
+              "ghost:box"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/coach.gdc",
+          "id": 179,
+          "line": 290168,
+          "total": 2,
+          "nearby": [
+            [
+              176,
+              "String",
+              "a"
+            ],
+            [
+              177,
+              "String",
+              "b"
+            ],
+            [
+              178,
+              "String",
+              "g"
+            ],
+            [
+              182,
+              "String",
+              "rclick"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3789,
+      "english": "canvas:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "dev_panel and structure_mat exact material selector prefix next to sand_/moss_/wet_ and canvas() material reference. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "id": 390,
+          "line": 299986,
+          "total": 2,
+          "nearby": [
+            [
+              386,
+              "String",
+              "sand_"
+            ],
+            [
+              387,
+              "String",
+              "moss_"
+            ],
+            [
+              388,
+              "String",
+              "wet_"
+            ],
+            [
+              389,
+              "String",
+              "structure_mat.gd  mat(\"%s\")"
+            ],
+            [
+              391,
+              "String",
+              "structure_mat.gd  canvas(\"%s\")"
+            ],
+            [
+              392,
+              "String",
+              "flag:"
+            ],
+            [
+              393,
+              "String",
+              "structure_mat.gd  flag() · Game.TEAM_ACCENT[%s]"
+            ],
+            [
+              394,
+              "String",
+              "paint:"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/structure_mat.gdc",
+          "id": 235,
+          "line": 430704,
+          "total": 2,
+          "nearby": [
+            [
+              231,
+              "String",
+              "canvas_flat"
+            ],
+            [
+              232,
+              "String",
+              "[structure] unknown material '%s' -- using concrete"
+            ],
+            [
+              233,
+              "String",
+              "no_tangents"
+            ],
+            [
+              236,
+              "String",
+              "sand"
+            ],
+            [
+              237,
+              "String",
+              "albedo"
+            ],
+            [
+              238,
+              "String",
+              "albedo_2"
+            ],
+            [
+              239,
+              "String",
+              "olive_2"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3806,
+      "english": "cc",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story/service_record or after_action matching serialized record fields beside nick/grade/trade/role/downs or end/txt/gstart; preserve key literal. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 123,
+          "line": 275779,
+          "total": 2,
+          "nearby": [
+            [
+              119,
+              "String",
+              "nick"
+            ],
+            [
+              120,
+              "String",
+              "grade"
+            ],
+            [
+              121,
+              "String",
+              "trade"
+            ],
+            [
+              122,
+              "String",
+              "role"
+            ],
+            [
+              124,
+              "String",
+              "downs"
+            ],
+            [
+              125,
+              "String",
+              "hulls"
+            ],
+            [
+              126,
+              "String",
+              "revives"
+            ],
+            [
+              127,
+              "String",
+              "captures"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/units/service_record.gdc",
+          "id": 43,
+          "line": 372993,
+          "total": 2,
+          "nearby": [
+            [
+              39,
+              "String",
+              "la"
+            ],
+            [
+              40,
+              "String",
+              "ni"
+            ],
+            [
+              41,
+              "String",
+              "tr"
+            ],
+            [
+              42,
+              "String",
+              "ro"
+            ],
+            [
+              44,
+              "String",
+              "g"
+            ],
+            [
+              45,
+              "String",
+              "x"
+            ],
+            [
+              46,
+              "String",
+              "d"
+            ],
+            [
+              47,
+              "String",
+              "t"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3932,
+      "english": "ctx",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hotkey_book and hotkeys.gdc configuration context field near name/group/key/id, not visible action string. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "id": 61,
+          "line": 50431,
+          "total": 2,
+          "nearby": [
+            [
+              57,
+              "String",
+              "cam_up"
+            ],
+            [
+              58,
+              "String",
+              "name"
+            ],
+            [
+              59,
+              "String",
+              "MOVE UP"
+            ],
+            [
+              60,
+              "String",
+              "group"
+            ],
+            [
+              62,
+              "String",
+              "key"
+            ],
+            [
+              63,
+              "String",
+              "alt"
+            ],
+            [
+              64,
+              "String",
+              "hold"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "id": 85,
+          "line": 50873,
+          "total": 2,
+          "nearby": [
+            [
+              81,
+              "String",
+              "--lock"
+            ],
+            [
+              82,
+              "String",
+              "DEFILADE_PLAY"
+            ],
+            [
+              83,
+              "String",
+              "part"
+            ],
+            [
+              84,
+              "String",
+              "id"
+            ],
+            [
+              86,
+              "String",
+              "+"
+            ],
+            [
+              87,
+              "String",
+              "live"
+            ],
+            [
+              88,
+              "String",
+              "tabs"
+            ],
+            [
+              89,
+              "String",
+              "key"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3933,
+      "english": "cues",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "tutorial.gdc record field beside log, match_over, t, target; no separately localized label. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/tutorial.gdc",
+          "id": 85,
+          "line": 341987,
+          "total": 1,
+          "nearby": [
+            [
+              81,
+              "String",
+              "--log"
+            ],
+            [
+              82,
+              "String",
+              "match_over"
+            ],
+            [
+              86,
+              "String",
+              "t"
+            ],
+            [
+              87,
+              "String",
+              "target"
+            ],
+            [
+              88,
+              "String",
+              ":"
+            ],
+            [
+              89,
+              "String",
+              "ui"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3984,
+      "english": "deps",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "ui_panel.gdc diagnostics field beside id/script/path and structural formatting. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "id": 117,
+          "line": 350675,
+          "total": 1,
+          "nearby": [
+            [
+              113,
+              "String",
+              "%s.%s"
+            ],
+            [
+              114,
+              "String",
+              "[%s]"
+            ],
+            [
+              115,
+              "String",
+              "id"
+            ],
+            [
+              116,
+              "String",
+              "script"
+            ],
+            [
+              118,
+              "String",
+              "path"
+            ],
+            [
+              119,
+              "String",
+              " · "
+            ],
+            [
+              120,
+              "String",
+              "."
+            ],
+            [
+              121,
+              "String",
+              "%s:%d  %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4077,
+      "english": "env.",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "dev_panel.gdc environment property prefix alongside _env, environment, background_color; retain literal. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "id": 161,
+          "line": 299086,
+          "total": 1,
+          "nearby": [
+            [
+              157,
+              "String",
+              "."
+            ],
+            [
+              158,
+              "String",
+              "_env"
+            ],
+            [
+              159,
+              "String",
+              "environment"
+            ],
+            [
+              160,
+              "String",
+              "game.gd  _setup_environment() / _apply_style_light()"
+            ],
+            [
+              162,
+              "String",
+              "background_color"
+            ],
+            [
+              163,
+              "String",
+              "background_energy_multiplier"
+            ],
+            [
+              164,
+              "String",
+              "ambient_light_color"
+            ],
+            [
+              165,
+              "String",
+              "ambient_light_energy"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4083,
+      "english": "eu",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story.gdc English article/ordinal/plural transformation fragments next to aeiou, MANPADS/ATGM, y/ies, th, %d%s. Preserve parser/source format; not standalone display phrase. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 423,
+          "line": 276911,
+          "total": 1,
+          "nearby": [
+            [
+              419,
+              "String",
+              "ATGM"
+            ],
+            [
+              420,
+              "String",
+              "uti"
+            ],
+            [
+              421,
+              "String",
+              "uni"
+            ],
+            [
+              422,
+              "String",
+              "use"
+            ],
+            [
+              424,
+              "String",
+              "one"
+            ],
+            [
+              425,
+              "String",
+              "fhlmnrsx"
+            ],
+            [
+              426,
+              "String",
+              "0"
+            ],
+            [
+              427,
+              "String",
+              "9"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4097,
+      "english": "ey",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story.gdc English article/ordinal/plural transformation fragments next to aeiou, MANPADS/ATGM, y/ies, th, %d%s. Preserve parser/source format; not standalone display phrase. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 387,
+          "line": 276763,
+          "total": 1,
+          "nearby": [
+            [
+              383,
+              "String",
+              "BMP-3"
+            ],
+            [
+              384,
+              "String",
+              "%d vehicles%s"
+            ],
+            [
+              385,
+              "String",
+              " among them"
+            ],
+            [
+              386,
+              "String",
+              "y"
+            ],
+            [
+              388,
+              "String",
+              "ies"
+            ],
+            [
+              389,
+              "String",
+              "s"
+            ],
+            [
+              390,
+              "String",
+              "at our base"
+            ],
+            [
+              391,
+              "String",
+              "at their base"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4101,
+      "english": "F04x",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle_lines and first_battle_steps/acts matching tutorial event/caption IDs beside actual full translated text. Preserve identifier. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "id": 18,
+          "line": 259674,
+          "total": 2,
+          "nearby": [
+            [
+              14,
+              "String",
+              "F03"
+            ],
+            [
+              15,
+              "String",
+              "The enemy has opened fire. Your men shoot back without an order, so keep them in the trench."
+            ],
+            [
+              16,
+              "String",
+              "F04"
+            ],
+            [
+              17,
+              "String",
+              "Watch how the enemy attacks. One group stays back and keeps shooting to hold your men down, while the other group moves round the side to get behind them."
+            ],
+            [
+              19,
+              "String",
+              "The enemy attacks in two groups. One keeps shooting to hold your men down while the other moves round the side to get behind them."
+            ],
+            [
+              20,
+              "String",
+              "F07"
+            ],
+            [
+              21,
+              "String",
+              "The attack is over, and some of the enemy have run into that house."
+            ],
+            [
+              22,
+              "String",
+              "T23"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "id": 92,
+          "line": 261486,
+          "total": 2,
+          "nearby": [
+            [
+              88,
+              "String",
+              "if"
+            ],
+            [
+              89,
+              "String",
+              "enemy_fire"
+            ],
+            [
+              91,
+              "String",
+              "enemy_move"
+            ],
+            [
+              93,
+              "String",
+              "said_F04|attack_over"
+            ],
+            [
+              94,
+              "String",
+              "house"
+            ],
+            [
+              96,
+              "String",
+              "Take the house"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4129,
+      "english": "fig:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "stats_sheet.gdc selector prefixes alongside hrank:next/note: and actual descriptive strings. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "id": 177,
+          "line": 338127,
+          "total": 1,
+          "nearby": [
+            [
+              173,
+              "String",
+              "hrank:next"
+            ],
+            [
+              174,
+              "String",
+              "note:"
+            ],
+            [
+              176,
+              "String",
+              "sec:"
+            ],
+            [
+              181,
+              "String",
+              "Settled after %.1f s, %.1f s lying"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4133,
+      "english": "figs",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "net_unit_marks and campaign_prisoners_panel dictionary field among sq/n/team/rows or freed/TO THE REAR; retain literal. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_unit_marks.gdc",
+          "id": 47,
+          "line": 91408,
+          "total": 2,
+          "nearby": [
+            [
+              43,
+              "String",
+              "off_shown"
+            ],
+            [
+              44,
+              "String",
+              "done"
+            ],
+            [
+              45,
+              "String",
+              "sq"
+            ],
+            [
+              46,
+              "String",
+              "n"
+            ],
+            [
+              48,
+              "String",
+              "team"
+            ],
+            [
+              49,
+              "String",
+              "list"
+            ],
+            [
+              50,
+              "String",
+              "gap"
+            ],
+            [
+              51,
+              "String",
+              "gap_n"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "id": 82,
+          "line": 286669,
+          "total": 2,
+          "nearby": [
+            [
+              78,
+              "String",
+              "freed"
+            ],
+            [
+              79,
+              "String",
+              "TO THE REAR"
+            ],
+            [
+              80,
+              "String",
+              "THEIRS GOT AWAY"
+            ],
+            [
+              81,
+              "String",
+              "OURS FREED"
+            ],
+            [
+              83,
+              "String",
+              "rows"
+            ],
+            [
+              84,
+              "String",
+              "NOBODY TO CROSS"
+            ],
+            [
+              85,
+              "String",
+              "%d OF THEIRS FOR %d OF OURS"
+            ],
+            [
+              86,
+              "String",
+              "WORTH %s FOR %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4170,
+      "english": "fn",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "net_command and go_codes dictionary key beside args, men, hulls, at; not prose. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "id": 279,
+          "line": 61081,
+          "total": 2,
+          "nearby": [
+            [
+              277,
+              "String",
+              "@"
+            ],
+            [
+              278,
+              "String",
+              "%s_Squad%d"
+            ],
+            [
+              280,
+              "String",
+              "args"
+            ],
+            [
+              281,
+              "String",
+              "st"
+            ],
+            [
+              282,
+              "String",
+              "n"
+            ],
+            [
+              283,
+              "String",
+              "[net] no such order: %s"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/go_codes.gdc",
+          "id": 29,
+          "line": 307871,
+          "total": 2,
+          "nearby": [
+            [
+              30,
+              "String",
+              "args"
+            ],
+            [
+              31,
+              "String",
+              "men"
+            ],
+            [
+              32,
+              "String",
+              "hulls"
+            ],
+            [
+              33,
+              "String",
+              "at"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4234,
+      "english": "gen:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_page.gdc control-selector prefix adjacent ECHELON and CLASSIC labels plus texture/image/card. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "id": 156,
+          "line": 285321,
+          "total": 1,
+          "nearby": [
+            [
+              153,
+              "String",
+              "ECHELON"
+            ],
+            [
+              154,
+              "String",
+              "CLASSIC"
+            ],
+            [
+              157,
+              "String",
+              "texture"
+            ],
+            [
+              158,
+              "String",
+              "image"
+            ],
+            [
+              159,
+              "String",
+              "card"
+            ],
+            [
+              160,
+              "String",
+              "sides"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4242,
+      "english": "gest",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hotkeys_page.gdc compact field alongside group/head/text/a/b; preserve action-record key. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "id": 119,
+          "line": 309827,
+          "total": 1,
+          "nearby": [
+            [
+              116,
+              "String",
+              "group"
+            ],
+            [
+              117,
+              "String",
+              "head"
+            ],
+            [
+              118,
+              "String",
+              "text"
+            ],
+            [
+              120,
+              "String",
+              "a"
+            ],
+            [
+              121,
+              "String",
+              "b"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4246,
+      "english": "ghost:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc tutorial action/marker namespace prefixes, adjacent attack:way/attack:pin or tile:%s/man:%d. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 389,
+          "line": 257700,
+          "total": 1,
+          "nearby": [
+            [
+              385,
+              "String",
+              "attack:way"
+            ],
+            [
+              386,
+              "String",
+              "attack:pin"
+            ],
+            [
+              387,
+              "String",
+              "ENEMY"
+            ],
+            [
+              388,
+              "String",
+              "haul_path"
+            ],
+            [
+              390,
+              "String",
+              "rclick_fence"
+            ],
+            [
+              391,
+              "String",
+              "rclick_point"
+            ],
+            [
+              393,
+              "String",
+              "rclick"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4255,
+      "english": "gid",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_general.gdc data field adjacent from/via/arrow/w; exact ID token. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "id": 105,
+          "line": 273999,
+          "total": 1,
+          "nearby": [
+            [
+              101,
+              "String",
+              ", the pin straight at them first"
+            ],
+            [
+              102,
+              "String",
+              "from"
+            ],
+            [
+              103,
+              "String",
+              "via"
+            ],
+            [
+              104,
+              "String",
+              "arrow"
+            ],
+            [
+              106,
+              "String",
+              "w"
+            ],
+            [
+              107,
+              "String",
+              "THE PIN"
+            ],
+            [
+              108,
+              "String",
+              "THE MAIN EFFORT, ITS SECOND GROUP"
+            ],
+            [
+              109,
+              "String",
+              "%s to their line, then in first: to draw the fire."
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4296,
+      "english": "H05f",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle_lines and first_battle_steps/acts matching tutorial event/caption IDs beside actual full translated text. Preserve identifier. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "id": 153,
+          "line": 258222,
+          "total": 2,
+          "nearby": [
+            [
+              149,
+              "String",
+              "r"
+            ],
+            [
+              150,
+              "String",
+              "until"
+            ],
+            [
+              152,
+              "String",
+              "forts"
+            ],
+            [
+              154,
+              "String",
+              "the house: he fortifies it"
+            ],
+            [
+              155,
+              "String",
+              "the house: his assault ordered (%s, picked %s); %d of his men standing; %d of theirs in the house, %d within %.0f m of it, %d inside in his sight"
+            ],
+            [
+              156,
+              "String",
+              "a play running"
+            ],
+            [
+              157,
+              "String",
+              "the order given"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "id": 34,
+          "line": 259798,
+          "total": 2,
+          "nearby": [
+            [
+              30,
+              "String",
+              "H04"
+            ],
+            [
+              31,
+              "String",
+              "The house is yours."
+            ],
+            [
+              32,
+              "String",
+              "H05"
+            ],
+            [
+              33,
+              "String",
+              "The enemy will try to take it back. Select your squad, right click the house and pick GARRISON, they take the windows and doors and hold it."
+            ],
+            [
+              35,
+              "String",
+              "FORTIFY holds the house too, with sandbags in every window."
+            ],
+            [
+              36,
+              "String",
+              "H07"
+            ],
+            [
+              37,
+              "String",
+              "The enemy is attacking the house, keep your men inside it."
+            ],
+            [
+              38,
+              "String",
+              "H08"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4311,
+      "english": "hd",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story/service_record or after_action matching serialized record fields beside nick/grade/trade/role/downs or end/txt/gstart; preserve key literal. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 258,
+          "line": 276199,
+          "total": 2,
+          "nearby": [
+            [
+              254,
+              "String",
+              "strike"
+            ],
+            [
+              256,
+              "String",
+              "end"
+            ],
+            [
+              257,
+              "String",
+              "txt"
+            ],
+            [
+              259,
+              "String",
+              " %s %s %s for it."
+            ],
+            [
+              260,
+              "String",
+              "He"
+            ],
+            [
+              261,
+              "String",
+              "rose to"
+            ],
+            [
+              262,
+              "String",
+              "was made"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/after_action.gdc",
+          "id": 107,
+          "line": 277329,
+          "total": 2,
+          "nearby": [
+            [
+              103,
+              "String",
+              "The generals' plans"
+            ],
+            [
+              104,
+              "String",
+              "t"
+            ],
+            [
+              105,
+              "String",
+              "k"
+            ],
+            [
+              106,
+              "String",
+              "gstart"
+            ],
+            [
+              108,
+              "String",
+              "txt"
+            ],
+            [
+              109,
+              "String",
+              "note"
+            ],
+            [
+              110,
+              "String",
+              "team"
+            ],
+            [
+              111,
+              "String",
+              "“%s”"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4341,
+      "english": "ho",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "collapse_dust_fx material abbreviation and hull_readout data field near bc/rc/wb/hi/ex or human_team/stuck_why; mixed internal references. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/fx/collapse_dust_fx.gdc",
+          "id": 12,
+          "line": 144877,
+          "total": 2,
+          "nearby": [
+            [
+              8,
+              "String",
+              "bc"
+            ],
+            [
+              9,
+              "String",
+              "rc"
+            ],
+            [
+              10,
+              "String",
+              "wb"
+            ],
+            [
+              11,
+              "String",
+              "hi"
+            ],
+            [
+              13,
+              "String",
+              "ex"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "id": 217,
+          "line": 312901,
+          "total": 2,
+          "nearby": [
+            [
+              213,
+              "String",
+              "human_team"
+            ],
+            [
+              215,
+              "StringName",
+              "stuck_why"
+            ],
+            [
+              216,
+              "String",
+              "stow"
+            ],
+            [
+              218,
+              "String",
+              "net_stuck"
+            ],
+            [
+              219,
+              "String",
+              "dd"
+            ],
+            [
+              220,
+              "String",
+              "c"
+            ],
+            [
+              221,
+              "String",
+              "d"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4382,
+      "english": "I'd",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 56,
+          "line": 279641,
+          "total": 1,
+          "nearby": [
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ],
+            [
+              54,
+              "String",
+              "I'll"
+            ],
+            [
+              55,
+              "String",
+              "i'd"
+            ],
+            [
+              57,
+              "String",
+              "rpg"
+            ],
+            [
+              58,
+              "String",
+              "RPG"
+            ],
+            [
+              59,
+              "String",
+              "rpgs"
+            ],
+            [
+              60,
+              "String",
+              "RPGs"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4383,
+      "english": "i'd",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 55,
+          "line": 279637,
+          "total": 1,
+          "nearby": [
+            [
+              51,
+              "String",
+              "i've"
+            ],
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ],
+            [
+              54,
+              "String",
+              "I'll"
+            ],
+            [
+              56,
+              "String",
+              "I'd"
+            ],
+            [
+              57,
+              "String",
+              "rpg"
+            ],
+            [
+              58,
+              "String",
+              "RPG"
+            ],
+            [
+              59,
+              "String",
+              "rpgs"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4384,
+      "english": "I'll",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 54,
+          "line": 279633,
+          "total": 1,
+          "nearby": [
+            [
+              50,
+              "String",
+              "I'm"
+            ],
+            [
+              51,
+              "String",
+              "i've"
+            ],
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ],
+            [
+              55,
+              "String",
+              "i'd"
+            ],
+            [
+              56,
+              "String",
+              "I'd"
+            ],
+            [
+              57,
+              "String",
+              "rpg"
+            ],
+            [
+              58,
+              "String",
+              "RPG"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4385,
+      "english": "i'll",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 53,
+          "line": 279629,
+          "total": 1,
+          "nearby": [
+            [
+              49,
+              "String",
+              "i'm"
+            ],
+            [
+              50,
+              "String",
+              "I'm"
+            ],
+            [
+              51,
+              "String",
+              "i've"
+            ],
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              54,
+              "String",
+              "I'll"
+            ],
+            [
+              55,
+              "String",
+              "i'd"
+            ],
+            [
+              56,
+              "String",
+              "I'd"
+            ],
+            [
+              57,
+              "String",
+              "rpg"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4386,
+      "english": "I'm",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 50,
+          "line": 279617,
+          "total": 1,
+          "nearby": [
+            [
+              47,
+              "String",
+              "i"
+            ],
+            [
+              48,
+              "String",
+              "I"
+            ],
+            [
+              49,
+              "String",
+              "i'm"
+            ],
+            [
+              51,
+              "String",
+              "i've"
+            ],
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ],
+            [
+              54,
+              "String",
+              "I'll"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4387,
+      "english": "i'm",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 49,
+          "line": 279613,
+          "total": 1,
+          "nearby": [
+            [
+              47,
+              "String",
+              "i"
+            ],
+            [
+              48,
+              "String",
+              "I"
+            ],
+            [
+              50,
+              "String",
+              "I'm"
+            ],
+            [
+              51,
+              "String",
+              "i've"
+            ],
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4388,
+      "english": "I've",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 52,
+          "line": 279625,
+          "total": 1,
+          "nearby": [
+            [
+              48,
+              "String",
+              "I"
+            ],
+            [
+              49,
+              "String",
+              "i'm"
+            ],
+            [
+              50,
+              "String",
+              "I'm"
+            ],
+            [
+              51,
+              "String",
+              "i've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ],
+            [
+              54,
+              "String",
+              "I'll"
+            ],
+            [
+              55,
+              "String",
+              "i'd"
+            ],
+            [
+              56,
+              "String",
+              "I'd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4389,
+      "english": "i've",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "bubble_glass.gdc exact case-sensitive suffix/contraction token list near apostrophe/word boundaries and paired upper/lower forms; preserve parsing tokens. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "id": 51,
+          "line": 279621,
+          "total": 1,
+          "nearby": [
+            [
+              47,
+              "String",
+              "i"
+            ],
+            [
+              48,
+              "String",
+              "I"
+            ],
+            [
+              49,
+              "String",
+              "i'm"
+            ],
+            [
+              50,
+              "String",
+              "I'm"
+            ],
+            [
+              52,
+              "String",
+              "I've"
+            ],
+            [
+              53,
+              "String",
+              "i'll"
+            ],
+            [
+              54,
+              "String",
+              "I'll"
+            ],
+            [
+              55,
+              "String",
+              "i'd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4399,
+      "english": "img",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "campaign_map.gdc image field adjacent crowns/count/tracks/trenches. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/campaign_map.gdc",
+          "id": 172,
+          "line": 282223,
+          "total": 1,
+          "nearby": [
+            [
+              173,
+              "String",
+              "crowns"
+            ],
+            [
+              174,
+              "String",
+              "count"
+            ],
+            [
+              175,
+              "String",
+              "tracks"
+            ],
+            [
+              176,
+              "String",
+              "trenches"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4406,
+      "english": "init",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "sentry_report and ui_panel record lifecycle field alongside report configuration/name/line/end; preserve literal. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/sentry_report.gdc",
+          "id": 84,
+          "line": 134300,
+          "total": 2,
+          "nearby": [
+            [
+              80,
+              "String",
+              "reports"
+            ],
+            [
+              81,
+              "String",
+              "on"
+            ],
+            [
+              82,
+              "String",
+              "name"
+            ],
+            [
+              83,
+              "String",
+              "[report] off by the tester's choice (OPTIONS)"
+            ],
+            [
+              85,
+              "String",
+              "_configure"
+            ],
+            [
+              86,
+              "String",
+              "sentry/options/dsn"
+            ],
+            [
+              87,
+              "String",
+              "_hooks"
+            ],
+            [
+              88,
+              "String",
+              "[report] Sentry did not start with the DSN given"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "id": 74,
+          "line": 351195,
+          "total": 2,
+          "nearby": [
+            [
+              70,
+              "String",
+              "_"
+            ],
+            [
+              72,
+              "String",
+              "##"
+            ],
+            [
+              73,
+              "String",
+              "name"
+            ],
+            [
+              75,
+              "String",
+              "line"
+            ],
+            [
+              76,
+              "String",
+              "end"
+            ],
+            [
+              77,
+              "String",
+              "doc"
+            ],
+            [
+              78,
+              "String",
+              " "
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4409,
+      "english": "ins",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "block_cutaway.gdc data field alongside block/floor_view; abbreviated selector. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/block_cutaway.gdc",
+          "id": 28,
+          "line": 279507,
+          "total": 1,
+          "nearby": [
+            [
+              26,
+              "String",
+              "block"
+            ],
+            [
+              27,
+              "String",
+              "floor_view"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4435,
+      "english": "K01d",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle_lines and first_battle_steps/acts matching tutorial event/caption IDs beside actual full translated text. Preserve identifier. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "id": 42,
+          "line": 259834,
+          "total": 2,
+          "nearby": [
+            [
+              38,
+              "String",
+              "H08"
+            ],
+            [
+              39,
+              "String",
+              "You held the house."
+            ],
+            [
+              40,
+              "String",
+              "K01"
+            ],
+            [
+              41,
+              "String",
+              "An enemy tank is coming and it will bring that house down. Get your men out, select the squad and right click the trench."
+            ],
+            [
+              43,
+              "String",
+              "On AUTO every right click is an attack, so pick the default formation first, the first picture on the row, and then right click the trench."
+            ],
+            [
+              44,
+              "String",
+              "K01x"
+            ],
+            [
+              45,
+              "String",
+              "An enemy tank is coming and it will bring that house down. Keep your men away from it."
+            ],
+            [
+              46,
+              "String",
+              "K02"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "id": 167,
+          "line": 260518,
+          "total": 2,
+          "nearby": [
+            [
+              164,
+              "String",
+              "house_danger"
+            ],
+            [
+              165,
+              "String",
+              "K01x"
+            ],
+            [
+              166,
+              "String",
+              "said_K01|house_down"
+            ],
+            [
+              168,
+              "String",
+              "on_play"
+            ],
+            [
+              169,
+              "String",
+              "out_of_house"
+            ],
+            [
+              170,
+              "String",
+              "back"
+            ],
+            [
+              171,
+              "String",
+              "tell"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4460,
+      "english": "kozaks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "army.gdc and loadout_menu.gdc matching inventory field keys alongside jeeps/diggers/t90ms; neighboring separate display names (M1A2/UH-60/Kozak/LAND DRONE). No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "id": 13,
+          "line": 33239,
+          "total": 2,
+          "nearby": [
+            [
+              9,
+              "String",
+              "t90s"
+            ],
+            [
+              10,
+              "String",
+              "sams"
+            ],
+            [
+              11,
+              "String",
+              "blackhawks"
+            ],
+            [
+              12,
+              "String",
+              "tos"
+            ],
+            [
+              14,
+              "String",
+              "maxxpros"
+            ],
+            [
+              15,
+              "String",
+              "utilities"
+            ],
+            [
+              16,
+              "String",
+              "jeeps"
+            ],
+            [
+              17,
+              "String",
+              "diggers"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "id": 31,
+          "line": 317001,
+          "total": 2,
+          "nearby": [
+            [
+              27,
+              "String",
+              "blackhawks"
+            ],
+            [
+              28,
+              "String",
+              "TOS-1A"
+            ],
+            [
+              29,
+              "String",
+              "tos"
+            ],
+            [
+              30,
+              "String",
+              "MRAP"
+            ],
+            [
+              32,
+              "String",
+              "maxxpros"
+            ],
+            [
+              33,
+              "String",
+              "UTILITY VEHICLE"
+            ],
+            [
+              34,
+              "String",
+              "utilities"
+            ],
+            [
+              35,
+              "String",
+              "4X4"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4461,
+      "english": "ks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "floor_view.gdc lookup field adjacent block, rects, floors and focus_floor. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/floor_view.gdc",
+          "id": 142,
+          "line": 304024,
+          "total": 1,
+          "nearby": [
+            [
+              140,
+              "String",
+              "block"
+            ],
+            [
+              141,
+              "String",
+              "rects"
+            ],
+            [
+              143,
+              "StringName",
+              "floors"
+            ],
+            [
+              144,
+              "String",
+              "--nofloorwheel"
+            ],
+            [
+              145,
+              "String",
+              "focus_floor"
+            ],
+            [
+              146,
+              "String",
+              "--oldroofclick"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4567,
+      "english": "ls",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hull_readout.gdc paired compact state fields before actual UI text RE-ARMING and time format. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "id": 59,
+          "line": 313037,
+          "total": 1,
+          "nearby": [
+            [
+              57,
+              "String",
+              "rp"
+            ],
+            [
+              61,
+              "String",
+              "RE-ARMING"
+            ],
+            [
+              62,
+              "String",
+              "%d:%02d"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4569,
+      "english": "lv",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "coach_screen.gdc data field near line, edge, voiced, t, words. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/coach_screen.gdc",
+          "id": 57,
+          "line": 290916,
+          "total": 1,
+          "nearby": [
+            [
+              56,
+              "String",
+              "line"
+            ],
+            [
+              58,
+              "String",
+              "edge"
+            ],
+            [
+              59,
+              "String",
+              "voiced"
+            ],
+            [
+              60,
+              "String",
+              "t"
+            ],
+            [
+              61,
+              "String",
+              "words"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4714,
+      "english": "nd",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story.gdc English article/ordinal/plural transformation fragments next to aeiou, MANPADS/ATGM, y/ies, th, %d%s. Preserve parser/source format; not standalone display phrase. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 456,
+          "line": 277031,
+          "total": 1,
+          "nearby": [
+            [
+              452,
+              "String",
+              "ninth"
+            ],
+            [
+              453,
+              "String",
+              "tenth"
+            ],
+            [
+              455,
+              "String",
+              "th"
+            ],
+            [
+              457,
+              "String",
+              "rd"
+            ],
+            [
+              458,
+              "String",
+              "%d%s"
+            ],
+            [
+              459,
+              "String",
+              "in square "
+            ],
+            [
+              460,
+              "String",
+              "%s %s at %s%s%s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4786,
+      "english": "opts",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "dev_panel and explosion_panel option field in enum/group/label records; preserve key. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "id": 155,
+          "line": 299058,
+          "total": 2,
+          "nearby": [
+            [
+              151,
+              "String",
+              "▸  "
+            ],
+            [
+              152,
+              "String",
+              "group"
+            ],
+            [
+              153,
+              "String",
+              "label"
+            ],
+            [
+              154,
+              "String",
+              "where"
+            ],
+            [
+              156,
+              "String",
+              "color"
+            ],
+            [
+              157,
+              "String",
+              "."
+            ],
+            [
+              158,
+              "String",
+              "_env"
+            ],
+            [
+              159,
+              "String",
+              "environment"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/explosion_panel.gdc",
+          "id": 65,
+          "line": 303588,
+          "total": 2,
+          "nearby": [
+            [
+              61,
+              "String",
+              "tier"
+            ],
+            [
+              62,
+              "String",
+              "FIRE kind"
+            ],
+            [
+              63,
+              "String",
+              "explosion_panel.gd  TIERS"
+            ],
+            [
+              64,
+              "String",
+              "enum"
+            ],
+            [
+              66,
+              "String",
+              "loop_every"
+            ],
+            [
+              67,
+              "String",
+              "loop seconds"
+            ],
+            [
+              68,
+              "String",
+              "explosion_panel.gd  loop_every"
+            ],
+            [
+              69,
+              "String",
+              "float"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4864,
+      "english": "picks",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "general_learn and general_league_pane same record key near champion_picks/pairs and accompanying explanatory text. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/general_learn.gdc",
+          "id": 159,
+          "line": 264088,
+          "total": 2,
+          "nearby": [
+            [
+              155,
+              "String",
+              "promoted"
+            ],
+            [
+              156,
+              "String",
+              "dropped"
+            ],
+            [
+              157,
+              "String",
+              "not shown better"
+            ],
+            [
+              158,
+              "String",
+              "what"
+            ],
+            [
+              160,
+              "String",
+              "champion_picks"
+            ],
+            [
+              161,
+              "String",
+              "promote"
+            ],
+            [
+              162,
+              "String",
+              "challenger"
+            ],
+            [
+              163,
+              "String",
+              "champion-%d"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/general_league_pane.gdc",
+          "id": 71,
+          "line": 307379,
+          "total": 2,
+          "nearby": [
+            [
+              68,
+              "String",
+              "The champion is %s%s."
+            ],
+            [
+              69,
+              "String",
+              ": nothing has beaten him yet"
+            ],
+            [
+              70,
+              "String",
+              "challenge"
+            ],
+            [
+              72,
+              "String",
+              "No challenger yet: one is made once the trials lean somewhere, and he must then beat the champion in pairs of his own."
+            ],
+            [
+              73,
+              "String",
+              "pairs"
+            ],
+            [
+              74,
+              "String",
+              "The challenger is the champion with the steps below. His challenge so far: %d whole pairs, %+.2f a pair, %s."
+            ],
+            [
+              75,
+              "String",
+              "mean"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4915,
+      "english": "presses",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc state field next to t/n0/n/best/ours; no exact separate label. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 150,
+          "line": 256776,
+          "total": 1,
+          "nearby": [
+            [
+              146,
+              "String",
+              "t"
+            ],
+            [
+              147,
+              "String",
+              "n0"
+            ],
+            [
+              148,
+              "String",
+              "n"
+            ],
+            [
+              149,
+              "String",
+              "best"
+            ],
+            [
+              151,
+              "String",
+              "ours"
+            ],
+            [
+              153,
+              "String",
+              "counterattack: %d sections from %s on %s, %.0f m out, %s, his eyes on its way in to %.0f m"
+            ],
+            [
+              154,
+              "String",
+              "target_lost"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4979,
+      "english": "rclick",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc and coach.gdc event dictionary field beside rclick_fence, rclick_point, right and g; not actual button label. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 393,
+          "line": 257716,
+          "total": 2,
+          "nearby": [
+            [
+              389,
+              "String",
+              "ghost:"
+            ],
+            [
+              390,
+              "String",
+              "rclick_fence"
+            ],
+            [
+              391,
+              "String",
+              "rclick_point"
+            ],
+            [
+              394,
+              "String",
+              "btn"
+            ],
+            [
+              395,
+              "String",
+              "right"
+            ],
+            [
+              396,
+              "String",
+              "box_squads"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/coach.gdc",
+          "id": 182,
+          "line": 290172,
+          "total": 2,
+          "nearby": [
+            [
+              178,
+              "String",
+              "g"
+            ],
+            [
+              179,
+              "String",
+              "btn"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4980,
+      "english": "rd",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story.gdc English article/ordinal/plural transformation fragments next to aeiou, MANPADS/ATGM, y/ies, th, %d%s. Preserve parser/source format; not standalone display phrase. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 457,
+          "line": 277035,
+          "total": 1,
+          "nearby": [
+            [
+              453,
+              "String",
+              "tenth"
+            ],
+            [
+              455,
+              "String",
+              "th"
+            ],
+            [
+              456,
+              "String",
+              "nd"
+            ],
+            [
+              458,
+              "String",
+              "%d%s"
+            ],
+            [
+              459,
+              "String",
+              "in square "
+            ],
+            [
+              460,
+              "String",
+              "%s %s at %s%s%s"
+            ],
+            [
+              461,
+              "String",
+              "Rose to"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4992,
+      "english": "recs",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "replay_file and aar_story.gdc serialized replay/debrief record key with header/bytes or looks/log/fallen. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/replay_file.gdc",
+          "id": 17,
+          "line": 103022,
+          "total": 2,
+          "nearby": [
+            [
+              13,
+              "String",
+              "a replay of version %d; this build reads %d"
+            ],
+            [
+              15,
+              "String",
+              "its header is cut short"
+            ],
+            [
+              16,
+              "String",
+              "head"
+            ],
+            [
+              18,
+              "String",
+              "bytes"
+            ],
+            [
+              20,
+              "String",
+              "cannot open it"
+            ],
+            [
+              21,
+              "String",
+              "too short to be a replay"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 97,
+          "line": 277279,
+          "total": 2,
+          "nearby": [
+            [
+              95,
+              "String",
+              "looks"
+            ],
+            [
+              96,
+              "String",
+              "log"
+            ],
+            [
+              98,
+              "String",
+              "fallen"
+            ],
+            [
+              99,
+              "String",
+              ""
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5054,
+      "english": "rof",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "sandbox_mind.gdc property identifier directly paired with FIRE RATE display label and next speed/MOVE SPEED. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "id": 91,
+          "line": 331517,
+          "total": 1,
+          "nearby": [
+            [
+              89,
+              "String",
+              "accuracy"
+            ],
+            [
+              90,
+              "String",
+              "ACCURACY"
+            ],
+            [
+              92,
+              "String",
+              "FIRE RATE"
+            ],
+            [
+              94,
+              "String",
+              "speed"
+            ],
+            [
+              95,
+              "String",
+              "MOVE SPEED"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5078,
+      "english": "rp",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hull_readout.gdc paired compact state fields before actual UI text RE-ARMING and time format. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "id": 57,
+          "line": 313033,
+          "total": 1,
+          "nearby": [
+            [
+              53,
+              "String",
+              "--oldfobammo"
+            ],
+            [
+              54,
+              "String",
+              "flags"
+            ],
+            [
+              59,
+              "String",
+              "ls"
+            ],
+            [
+              61,
+              "String",
+              "RE-ARMING"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5128,
+      "english": "se",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "general_learn and general_league_pane compact statistic field adjacent n/mean/t/call/score/level. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/general_learn.gdc",
+          "id": 81,
+          "line": 264296,
+          "total": 2,
+          "nearby": [
+            [
+              78,
+              "String",
+              "n"
+            ],
+            [
+              79,
+              "String",
+              "mean"
+            ],
+            [
+              82,
+              "String",
+              "t"
+            ],
+            [
+              83,
+              "String",
+              "call"
+            ],
+            [
+              84,
+              "String",
+              "too early"
+            ],
+            [
+              85,
+              "String",
+              "level so far"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/general_league_pane.gdc",
+          "id": 82,
+          "line": 307411,
+          "total": 2,
+          "nearby": [
+            [
+              79,
+              "String",
+              "score"
+            ],
+            [
+              84,
+              "String",
+              "AHEAD OF THE FIELD"
+            ],
+            [
+              85,
+              "String",
+              "leaning behind"
+            ],
+            [
+              86,
+              "String",
+              "level"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5135,
+      "english": "sec:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "stats_sheet.gdc selector prefixes alongside hrank:next/note: and actual descriptive strings. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "id": 176,
+          "line": 338123,
+          "total": 1,
+          "nearby": [
+            [
+              172,
+              "String",
+              "xp"
+            ],
+            [
+              173,
+              "String",
+              "hrank:next"
+            ],
+            [
+              174,
+              "String",
+              "note:"
+            ],
+            [
+              177,
+              "String",
+              "fig:"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5141,
+      "english": "segs",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "outpost_place.gdc geometry data key by pit/back. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/outpost_place.gdc",
+          "id": 52,
+          "line": 323537,
+          "total": 1,
+          "nearby": [
+            [
+              50,
+              "String",
+              "pit"
+            ],
+            [
+              53,
+              "String",
+              "back"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5142,
+      "english": "sel",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hotkey_board and hotkeys_page selection state field beside layer/armed/hover. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "id": 63,
+          "line": 309105,
+          "total": 2,
+          "nearby": [
+            [
+              60,
+              "String",
+              "layer"
+            ],
+            [
+              61,
+              "String",
+              "armed"
+            ],
+            [
+              62,
+              "String",
+              "hover"
+            ],
+            [
+              64,
+              "StringName",
+              ""
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "id": 185,
+          "line": 309963,
+          "total": 2,
+          "nearby": [
+            [
+              181,
+              "String",
+              "WITH"
+            ],
+            [
+              182,
+              "String",
+              "the keyboard's pages reach the WITH keys"
+            ],
+            [
+              183,
+              "String",
+              "hover"
+            ],
+            [
+              184,
+              "String",
+              "armed"
+            ],
+            [
+              186,
+              "String",
+              "layer"
+            ],
+            [
+              187,
+              "String",
+              "a command's word is cut short on its key: %s"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5152,
+      "english": "set:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "lobby_parts.gdc action namespace prefix in UI control formatting; paired set:mode, set:frontai elsewhere. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/lobby_parts.gdc",
+          "id": 72,
+          "line": 318549,
+          "total": 1,
+          "nearby": [
+            [
+              73,
+              "String",
+              "font"
+            ],
+            [
+              74,
+              "String",
+              "font_size"
+            ],
+            [
+              75,
+              "String",
+              "font_color"
+            ],
+            [
+              76,
+              "String",
+              "font_hover_color"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5239,
+      "english": "slivers",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "net_command and build_mask debug comparison record field next to judged/wrong/green; preserve field name. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "id": 756,
+          "line": 62717,
+          "total": 2,
+          "nearby": [
+            [
+              752,
+              "String",
+              "cmd_st_hid"
+            ],
+            [
+              753,
+              "String",
+              "cmd_mask"
+            ],
+            [
+              754,
+              "String",
+              "judged"
+            ],
+            [
+              755,
+              "String",
+              "wrong"
+            ],
+            [
+              757,
+              "String",
+              "green"
+            ],
+            [
+              758,
+              "String",
+              "cmd_squads"
+            ],
+            [
+              759,
+              "String",
+              "cmd_bodies"
+            ],
+            [
+              760,
+              "String",
+              "cmd_stubs"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/build_mask.gdc",
+          "id": 73,
+          "line": 279867,
+          "total": 2,
+          "nearby": [
+            [
+              69,
+              "String",
+              "glow_alpha"
+            ],
+            [
+              70,
+              "String",
+              "BuildMaskPass"
+            ],
+            [
+              71,
+              "String",
+              "judged"
+            ],
+            [
+              72,
+              "String",
+              "wrong"
+            ],
+            [
+              74,
+              "String",
+              "green"
+            ],
+            [
+              75,
+              "String",
+              "edge"
+            ],
+            [
+              77,
+              "String",
+              "NOT ENOUGH SUPPLY"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5272,
+      "english": "spec",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "dev_panel and water.gdc material parameter near earth_/rough/earth_grit; not visible prose. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "id": 377,
+          "line": 299926,
+          "total": 2,
+          "nearby": [
+            [
+              373,
+              "String",
+              "scripts/world/water.gd  WaterNet._bed_material()"
+            ],
+            [
+              374,
+              "String",
+              "waterbed"
+            ],
+            [
+              375,
+              "String",
+              "earth_"
+            ],
+            [
+              376,
+              "String",
+              "rough"
+            ],
+            [
+              378,
+              "String",
+              "scripts/world/water.gd  WaterNet._belt() · WaterNet.PALETTE[style]"
+            ],
+            [
+              379,
+              "String",
+              "water · river stone"
+            ],
+            [
+              380,
+              "String",
+              "waterrock"
+            ],
+            [
+              381,
+              "String",
+              "rock_"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/world/water.gdc",
+          "id": 302,
+          "line": 441470,
+          "total": 2,
+          "nearby": [
+            [
+              299,
+              "String",
+              "earth_grit_m"
+            ],
+            [
+              301,
+              "String",
+              "rough"
+            ],
+            [
+              304,
+              "String",
+              "earth_grit"
+            ],
+            [
+              306,
+              "String",
+              "earth_speck"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5296,
+      "english": "stagger",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "net_soldier state/event selector and speech_bubbles event lookup; adjacent _stagger_phase and separately localized lines. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_soldier.gdc",
+          "id": 153,
+          "line": 88138,
+          "total": 2,
+          "nearby": [
+            [
+              149,
+              "StringName",
+              "sign_directed"
+            ],
+            [
+              150,
+              "StringName",
+              "_sign_t"
+            ],
+            [
+              151,
+              "StringName",
+              "_sign_len"
+            ],
+            [
+              152,
+              "StringName",
+              "_sign_blend"
+            ],
+            [
+              154,
+              "StringName",
+              "_stagger_phase"
+            ],
+            [
+              155,
+              "StringName",
+              "_duck_t"
+            ],
+            [
+              156,
+              "StringName",
+              "_duck_env"
+            ],
+            [
+              157,
+              "StringName",
+              "_duck_power"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "id": 9,
+          "line": 336581,
+          "total": 2,
+          "nearby": [
+            [
+              5,
+              "String",
+              "hold"
+            ],
+            [
+              7,
+              "String",
+              "rest"
+            ],
+            [
+              11,
+              "String",
+              "texts"
+            ],
+            [
+              12,
+              "String",
+              "I'M HIT!"
+            ],
+            [
+              13,
+              "String",
+              "AH! I'M SHOT!"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5356,
+      "english": "sung",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "speech_bubbles.gdc compact event flag alongside shouts/aid_n and enemy_heard resource. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "id": 321,
+          "line": 336317,
+          "total": 1,
+          "nearby": [
+            [
+              318,
+              "String",
+              "at"
+            ],
+            [
+              319,
+              "String",
+              "res://scripts/fx/enemy_heard.gd"
+            ],
+            [
+              320,
+              "String",
+              "aid_n"
+            ],
+            [
+              325,
+              "String",
+              "shouts"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5373,
+      "english": "T32b",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle_lines and first_battle_steps/acts matching tutorial event/caption IDs beside actual full translated text. Preserve identifier. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "id": 96,
+          "line": 260070,
+          "total": 2,
+          "nearby": [
+            [
+              92,
+              "String",
+              "T30"
+            ],
+            [
+              93,
+              "String",
+              "A village works the same way, hold its square and every lorry brings in more supply."
+            ],
+            [
+              94,
+              "String",
+              "T31"
+            ],
+            [
+              95,
+              "String",
+              "Your HQ is a long way back now, so build a forward base. Open the BASE tab, pick FORWARD BASE and place it here where your men are."
+            ],
+            [
+              97,
+              "String",
+              "Select your squad and right-click the forward base to build it."
+            ],
+            [
+              98,
+              "String",
+              "T32"
+            ],
+            [
+              99,
+              "String",
+              "Your men build this one by hand. When it is done it gets its own road and its own lorry, and it keeps ammunition right behind your front line."
+            ],
+            [
+              100,
+              "String",
+              "T33"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "id": 302,
+          "line": 261054,
+          "total": 2,
+          "nearby": [
+            [
+              298,
+              "String",
+              "T31"
+            ],
+            [
+              299,
+              "String",
+              "fob_site"
+            ],
+            [
+              300,
+              "String",
+              "FOB"
+            ],
+            [
+              301,
+              "String",
+              "BASE tab, FORWARD BASE, where your men stand"
+            ],
+            [
+              303,
+              "String",
+              "fob_crewed"
+            ],
+            [
+              304,
+              "String",
+              "crew"
+            ],
+            [
+              305,
+              "String",
+              "Select your squad, then right-click the forward base"
+            ],
+            [
+              306,
+              "String",
+              "T32"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5398,
+      "english": "tape",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "sandbox_mind and ui_guide_sandbox action identifier adjacent MEASURE actual localized label and paths/aims/plans/fog/fps. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "id": 61,
+          "line": 331433,
+          "total": 2,
+          "nearby": [
+            [
+              57,
+              "String",
+              "FOG OF WAR"
+            ],
+            [
+              58,
+              "String",
+              "BLUE BLACK"
+            ],
+            [
+              59,
+              "String",
+              "RED BLACK"
+            ],
+            [
+              60,
+              "String",
+              "the enemy drawn only while that side has eyes on him; BLACK: the map black until that side has looked"
+            ],
+            [
+              62,
+              "String",
+              "MEASURE"
+            ],
+            [
+              63,
+              "String",
+              "press on the ground and drag; ESC or a right-click puts it away"
+            ],
+            [
+              64,
+              "String",
+              "id"
+            ],
+            [
+              65,
+              "String",
+              "think"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "id": 491,
+          "line": 344723,
+          "total": 2,
+          "nearby": [
+            [
+              487,
+              "String",
+              "paths"
+            ],
+            [
+              488,
+              "String",
+              "aims"
+            ],
+            [
+              489,
+              "String",
+              "plans"
+            ],
+            [
+              490,
+              "String",
+              "fog"
+            ],
+            [
+              492,
+              "String",
+              "fps"
+            ],
+            [
+              493,
+              "String",
+              "frame"
+            ],
+            [
+              494,
+              "String",
+              "worst"
+            ],
+            [
+              495,
+              "String",
+              "cpu"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5463,
+      "english": "tnum",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "dossier.gdc format/data field adjacent %d|%d|%.1f. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "id": 119,
+          "line": 301548,
+          "total": 1,
+          "nearby": [
+            [
+              115,
+              "String",
+              "--oldfeedseen"
+            ],
+            [
+              118,
+              "String",
+              "%d|%d|%.1f"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5529,
+      "english": "ugvs",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "army.gdc and loadout_menu.gdc matching inventory field keys alongside jeeps/diggers/t90ms; neighboring separate display names (M1A2/UH-60/Kozak/LAND DRONE). No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "id": 18,
+          "line": 33259,
+          "total": 2,
+          "nearby": [
+            [
+              14,
+              "String",
+              "maxxpros"
+            ],
+            [
+              15,
+              "String",
+              "utilities"
+            ],
+            [
+              16,
+              "String",
+              "jeeps"
+            ],
+            [
+              17,
+              "String",
+              "diggers"
+            ],
+            [
+              19,
+              "String",
+              "t90ms"
+            ],
+            [
+              20,
+              "String",
+              "abrams"
+            ],
+            [
+              21,
+              "String",
+              "ka52s"
+            ],
+            [
+              22,
+              "String",
+              "TANK"
+            ]
+          ],
+          "exact": true
+        },
+        {
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "id": 40,
+          "line": 317041,
+          "total": 2,
+          "nearby": [
+            [
+              36,
+              "String",
+              "jeeps"
+            ],
+            [
+              37,
+              "String",
+              "DIGGER"
+            ],
+            [
+              38,
+              "String",
+              "diggers"
+            ],
+            [
+              39,
+              "String",
+              "LAND DRONE"
+            ],
+            [
+              41,
+              "String",
+              "T-90M"
+            ],
+            [
+              42,
+              "String",
+              "t90ms"
+            ],
+            [
+              43,
+              "String",
+              "M1A2"
+            ],
+            [
+              44,
+              "String",
+              "abrams"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5534,
+      "english": "ui:",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "first_battle.gdc tutorial action/marker namespace prefixes, adjacent attack:way/attack:pin or tile:%s/man:%d. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "id": 323,
+          "line": 257444,
+          "total": 1,
+          "nearby": [
+            [
+              319,
+              "String",
+              "sweep"
+            ],
+            [
+              321,
+              "String",
+              "running"
+            ],
+            [
+              322,
+              "String",
+              "tile:%s"
+            ],
+            [
+              324,
+              "String",
+              "dot"
+            ],
+            [
+              325,
+              "String",
+              "man:%d"
+            ],
+            [
+              327,
+              "String",
+              "covered"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5541,
+      "english": "uni",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story.gdc English article/ordinal/plural transformation fragments next to aeiou, MANPADS/ATGM, y/ies, th, %d%s. Preserve parser/source format; not standalone display phrase. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 421,
+          "line": 276903,
+          "total": 1,
+          "nearby": [
+            [
+              417,
+              "String",
+              "aeiou"
+            ],
+            [
+              418,
+              "String",
+              "MANPADS"
+            ],
+            [
+              419,
+              "String",
+              "ATGM"
+            ],
+            [
+              420,
+              "String",
+              "uti"
+            ],
+            [
+              422,
+              "String",
+              "use"
+            ],
+            [
+              423,
+              "String",
+              "eu"
+            ],
+            [
+              424,
+              "String",
+              "one"
+            ],
+            [
+              425,
+              "String",
+              "fhlmnrsx"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5559,
+      "english": "uti",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "aar_story.gdc English article/ordinal/plural transformation fragments next to aeiou, MANPADS/ATGM, y/ies, th, %d%s. Preserve parser/source format; not standalone display phrase. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 420,
+          "line": 276899,
+          "total": 1,
+          "nearby": [
+            [
+              416,
+              "String",
+              "a crewman"
+            ],
+            [
+              417,
+              "String",
+              "aeiou"
+            ],
+            [
+              418,
+              "String",
+              "MANPADS"
+            ],
+            [
+              419,
+              "String",
+              "ATGM"
+            ],
+            [
+              421,
+              "String",
+              "uni"
+            ],
+            [
+              422,
+              "String",
+              "use"
+            ],
+            [
+              423,
+              "String",
+              "eu"
+            ],
+            [
+              424,
+              "String",
+              "one"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5564,
+      "english": "vals",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "ui_panel.gdc data/format field alongside keys and literal braces. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "id": 96,
+          "line": 351283,
+          "total": 1,
+          "nearby": [
+            [
+              92,
+              "String",
+              "]"
+            ],
+            [
+              93,
+              "String",
+              "{"
+            ],
+            [
+              94,
+              "String",
+              "}"
+            ],
+            [
+              95,
+              "String",
+              "keys"
+            ],
+            [
+              97,
+              "String",
+              "&"
+            ],
+            [
+              98,
+              "String",
+              ":"
+            ],
+            [
+              100,
+              "String",
+              ".gd"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5594,
+      "english": "vs",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "coach.gdc UI layout data key beside panel_rects/chunk/z/w/i; not verified versus label. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/coach.gdc",
+          "id": 272,
+          "line": 290364,
+          "total": 1,
+          "nearby": [
+            [
+              270,
+              "String",
+              "panel_rects"
+            ],
+            [
+              271,
+              "String",
+              "chunk"
+            ],
+            [
+              273,
+              "String",
+              "z"
+            ],
+            [
+              274,
+              "String",
+              "w"
+            ],
+            [
+              275,
+              "String",
+              "i"
+            ],
+            [
+              276,
+              "String",
+              "x"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5675,
+      "english": "xgmode",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "explosion_panel.gdc configuration selector near plate_mode/other parameter labels. Preserve exact selector. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/explosion_panel.gdc",
+          "id": 86,
+          "line": 303652,
+          "total": 1,
+          "nearby": [
+            [
+              82,
+              "String",
+              "stand-off m"
+            ],
+            [
+              83,
+              "String",
+              "explosion_panel.gd  fire_offset"
+            ],
+            [
+              87,
+              "String",
+              "plate layers"
+            ],
+            [
+              88,
+              "String",
+              "explosion_fx.gd  plate_mode"
+            ],
+            [
+              89,
+              "String",
+              "Misc"
+            ],
+            [
+              90,
+              "String",
+              "name"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5677,
+      "english": "xray",
+      "decision": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "hull_ghosts.gdc internal visual parameter near height/fill_alpha/rim_alpha/ink. No exact official POT/Chinese or localized-asset match; preserve exact literal, not a runtime invisibility claim.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/hull_ghosts.gdc",
+          "id": 26,
+          "line": 312383,
+          "total": 1,
+          "nearby": [
+            [
+              22,
+              "String",
+              "height"
+            ],
+            [
+              23,
+              "String",
+              "fill_alpha"
+            ],
+            [
+              24,
+              "String",
+              "rim_alpha"
+            ],
+            [
+              25,
+              "String",
+              "ink"
+            ]
+          ],
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "deferred": [],
+  "note": "Exact context review of source-form candidates, not blanket exclusion; no changes to translation files, user original files, frozen V02 or runtime."
+}
