@@ -347,3 +347,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Tạo `context/V0275_FONT_STRESS.txt` từ codepoint thực tế để thử font Việt hóa; không phải kiểm tra font đã nạp.
 
 - Batch 167 (27/12 VN): kiểm riêng hai font ứng viên Caveat/Permanent Marker, đủ 146 ký tự Việt; phát hiện rủi ro cắt dấu theo metrics và FreeType. Hai bản ứng viên chỉnh metrics giữ glyph/weight; 111/111 + 37/37 trường hợp cỡ 12–48 px nằm trong line-box. Inter tham chiếu + Noto Sans Symbols2 phủ 157 ký tự ngoài ASCII trong dữ liệu. Không xác nhận font thực tế game, không xuất font lên repo; thêm 3 mục checklist runtime.
+
+- Batch 168 (27/12 VN): 29 hiệu đính nhãn và dòng ghép, 1 render variant, 2 joined UI, 22 catalog. Đo Inter tham chiếu 18 px trên 2.688 nhãn, cờ độ dài >=140 px và >=1,7× giảm 295→287; một số nhãn giảm 13–47% chiều rộng. Không coi là pass hiển thị, thêm 10 mục runtime.

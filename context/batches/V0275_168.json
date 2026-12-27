@@ -1,0 +1,244 @@
+{
+  "base": "0a268009cad1838a482fcbbbb346b48358adda1c",
+  "changes": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4574,
+      "key": "SIMULATION LAB",
+      "before": "PHÒNG THÍ NGHIỆM MÔ PHỎNG",
+      "after": "PHÒNG THỬ MÔ PHỎNG",
+      "reason": "Thống nhất với thuật ngữ PHÒNG THỬ HIỆU NĂNG trong .275 PatchNotes:41; nhãn gọn hơn, không đổi loại phòng."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4576,
+      "key": "SINCE THE LAB OPENED",
+      "before": "TỪ LÚC MỞ PHÒNG THÍ NGHIỆM",
+      "after": "TỪ KHI MỞ PHÒNG THỬ",
+      "reason": "SINCE THE LAB OPENED: nhãn thời gian, đồng bộ tên phòng thử."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1246,
+      "key": "CQB LAB",
+      "before": "PHÒNG THÍ NGHIỆM CẬN CHIẾN",
+      "after": "PHÒNG THỬ CẬN CHIẾN",
+      "reason": "POT cqb_lab_panel:57/sim_lab_chooser:16; cùng họ tên phòng thử."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2758,
+      "key": "SIMULATION LAB  ·  CQB",
+      "before": "PHÒNG THÍ NGHIỆM MÔ PHỎNG  ·  CẬN CHIẾN",
+      "after": "PHÒNG THỬ MÔ PHỎNG  ·  CẬN CHIẾN",
+      "reason": "Đồng bộ SIMULATION LAB & CQB, giữ phân cách chính xác."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2759,
+      "key": "SIMULATION LAB  ·  SKIRMISH",
+      "before": "PHÒNG THÍ NGHIỆM MÔ PHỎNG  ·  GIAO TRANH",
+      "after": "PHÒNG THỬ MÔ PHỎNG  ·  GIAO TRANH",
+      "reason": "Đồng bộ SIMULATION LAB & SKIRMISH, giữ phân cách chính xác."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2773,
+      "key": "SKIRMISH LAB",
+      "before": "PHÒNG THÍ NGHIỆM GIAO TRANH",
+      "after": "PHÒNG THỬ GIAO TRANH",
+      "reason": "POT skirmish_lab:51/sim_lab_chooser:17; đồng bộ phòng thử."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8091,
+      "key": "SIMULATION LAB\n\nbuilding the first %s ...",
+      "before": "PHÒNG THÍ NGHIỆM MÔ PHỎNG\n\nđang tạo %s đầu tiên ...",
+      "after": "PHÒNG THỬ MÔ PHỎNG\n\nđang tạo %s đầu tiên ...",
+      "reason": "Đồng bộ màn tải SIMULATION LAB với nhãn 01_Game:4574. Dòng 1 khớp exact Translated/01_Game.json:4574, đồng bộ nhãn trong bản ghép."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8113,
+      "key": "SKIRMISH LAB\n\nbuilding match %s  ·  %s ...",
+      "before": "PHÒNG THÍ NGHIỆM GIAO TRANH\n\nđang tạo trận %s  ·  %s ...",
+      "after": "PHÒNG THỬ GIAO TRANH\n\nđang tạo trận %s  ·  %s ...",
+      "reason": "Đồng bộ màn tải SKIRMISH LAB với nhãn 02_UI:2773. Dòng 1 khớp exact Translated/02_UI.json:2773, đồng bộ nhãn trong bản ghép."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8746,
+      "key": "The CQB LAB's base dials (CqbDials.ROWS): set on its page or here; read before every run.",
+      "before": "Các thiết lập cơ bản của PHÒNG THỬ NGHIỆM CẬN CHIẾN (CqbDials.ROWS): đặt tại trang của nó hoặc tại đây; đọc trước mỗi lần chạy.",
+      "after": "Các thiết lập cơ bản của PHÒNG THỬ CẬN CHIẾN (CqbDials.ROWS): đặt tại trang của nó hoặc tại đây; đọc trước mỗi lần chạy.",
+      "reason": "Đồng bộ CQB LAB trong báo cáo UI với 02_UI:1246."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3577,
+      "key": "ODDS",
+      "before": "TƯƠNG QUAN LỰC LƯỢNG",
+      "after": "TƯƠNG QUAN",
+      "reason": "POT ui_guide_sandbox:144 là nhãn Odds của bảng tương quan, ngữ cảnh lực lượng đã rõ; giữ TƯƠNG QUAN LỰC LƯỢNG khi cần diễn giải."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4295,
+      "key": "ROADS",
+      "before": "CÁC TUYẾN ĐƯỜNG",
+      "after": "ĐƯỜNG SÁ",
+      "reason": "POT core/perf_map_parts:43, mục hiển thị đường của thử hiệu năng, không cần chỉ số nhiều."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4338,
+      "key": "ROUTES",
+      "before": "CÁC TUYẾN ĐƯỜNG",
+      "after": "TUYẾN ĐƯỜNG",
+      "reason": "Nhãn danh từ Routes, bỏ từ chỉ số nhiều không bắt buộc."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6007,
+      "key": "WAVES",
+      "before": "CÁC ĐỢT TẤN CÔNG",
+      "after": "ĐỢT TẤN CÔNG",
+      "reason": "Nhãn WAVES của phòng PHÒNG THỦ; không cần CÁC, xem 01_Game:2731 và PatchNotes:134."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2731,
+      "key": "in a MULTIPLAYER lobby pick DEFEND on the GAME row. its dials are on the WAVES card next to MATCH",
+      "before": "trong phòng chờ NHIỀU NGƯỜI CHƠI, chọn PHÒNG THỦ ở dòng TRÒ CHƠI. Các thiết lập của chế độ nằm trên thẻ CÁC ĐỢT TẤN CÔNG cạnh mục TRẬN ĐẤU",
+      "after": "trong phòng chờ NHIỀU NGƯỜI CHƠI, chọn PHÒNG THỦ ở dòng TRÒ CHƠI. Các thiết lập của chế độ nằm trên thẻ ĐỢT TẤN CÔNG cạnh mục TRẬN ĐẤU",
+      "reason": "Khớp tên WAVES vừa rút gọn tại 01_Game:6007."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 134,
+      "key": "- in a DEFEND lobby the wave settings have a WAVES card of their own beside the match settings, and the chat moves up to where the EAST side was, so the whole lobby fits on the screen",
+      "before": "- Trong phòng PHÒNG THỦ, các thiết lập đợt tấn công nay có bảng CÁC ĐỢT TẤN CÔNG riêng bên cạnh phần thiết lập trận. Khung chat được chuyển lên vị trí trước đây dành cho PHE PHƯƠNG ĐÔNG, để toàn bộ phòng chờ vừa màn hình.",
+      "after": "- Trong phòng PHÒNG THỦ, các thiết lập đợt tấn công nay có bảng ĐỢT TẤN CÔNG riêng bên cạnh phần thiết lập trận. Khung chat được chuyển lên vị trí trước đây dành cho PHE PHƯƠNG ĐÔNG, để toàn bộ phòng chờ vừa màn hình.",
+      "reason": "Khớp tên WAVES tại 01_Game:6007."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 1627,
+      "key": "DOING",
+      "before": "ĐANG THỰC HIỆN",
+      "after": "ĐANG LÀM",
+      "reason": "POT sandbox_squads:156/ui_guide_sandbox:162 là trạng thái đơn vị đang thực hiện; ngắn gọn, không thay cơ chế."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2189,
+      "key": "NO SITE",
+      "before": "KHÔNG CÓ ĐỊA ĐIỂM",
+      "after": "KHÔNG CÓ VỊ TRÍ",
+      "reason": "POT command:21396,21403/bridge_layer:412; site chỉ vị trí bố trí, không phải tên địa điểm."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2001,
+      "key": "MAIN FOB",
+      "before": "CĂN CỨ TIỀN PHƯƠNG CHỦ CHỐT",
+      "after": "CĂN CỨ TIỀN PHƯƠNG CHÍNH",
+      "reason": "POT campaign_map:1988, MAIN FOB là căn cứ tiền phương chính; giữ đúng FOB."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3456,
+      "key": "NO TENT",
+      "before": "KHÔNG CÓ LỀU QUÂN Y",
+      "after": "THIẾU LỀU QUÂN Y",
+      "reason": "POT command:5003,5030; NO TENT trong ngữ cảnh quân y, nhãn ngắn không đổi phủ định."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2035,
+      "key": "MASSING",
+      "before": "ĐANG TẬP TRUNG QUÂN",
+      "after": "ĐANG TẬP KẾT",
+      "reason": "POT campaign_map:2433; nguồn Extra:1960 giải thích trạng thái khi lực lượng tập hợp."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 1960,
+      "key": "...shown MASSING on the joiner's map while it formed up (%d looks; its arrows shown %d looks)",
+      "before": "...hiển thị ĐANG TẬP TRUNG trên bản đồ người tham gia khi tập kết (%d lần quan sát; mũi tên hiện %d lần)",
+      "after": "...hiển thị ĐANG TẬP KẾT trên bản đồ người tham gia khi tập kết (%d lần quan sát; mũi tên hiện %d lần)",
+      "reason": "Khớp nhãn MASSING trên bản đồ ở 02_UI:2035."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 2363,
+      "key": "PAN",
+      "before": "DI CHUYỂN GÓC NHÌN",
+      "after": "DỜI GÓC NHÌN",
+      "reason": "PAN là thao tác dời khung nhìn/camera, 02_UI:677–678,712 cùng hướng dẫn điều khiển; nhãn gọn."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3854,
+      "key": "PAN OR DRAG",
+      "before": "DI CHUYỂN GÓC NHÌN HOẶC KÉO",
+      "after": "DỜI GÓC NHÌN HOẶC KÉO",
+      "reason": "Đồng bộ PAN trong nhãn PAN OR DRAG."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 677,
+      "key": "[color=#9aa]2 fingers[/color] pan\n",
+      "before": "[color=#9aa]hai ngón tay[/color] di chuyển góc nhìn\n",
+      "after": "[color=#9aa]hai ngón tay[/color] dời góc nhìn\n",
+      "reason": "Đồng bộ hướng dẫn pan bằng hai ngón tay với tên thao tác."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 678,
+      "key": "[color=#9aa]2 fingers[/color] pan   [color=#9aa]pinch[/color] zoom\n",
+      "before": "[color=#9aa]hai ngón tay[/color] di chuyển góc nhìn   [color=#9aa]chụm hoặc tách ngón[/color] thu phóng\n",
+      "after": "[color=#9aa]hai ngón tay[/color] dời góc nhìn   [color=#9aa]chụm hoặc tách ngón[/color] thu phóng\n",
+      "reason": "Đồng bộ hướng dẫn pan/zoom, giữ tag và khoảng trắng."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 712,
+      "key": "[color=#9aa]WASD[/color]      pan\n",
+      "before": "[color=#9aa]WASD[/color]      di chuyển góc nhìn\n",
+      "after": "[color=#9aa]WASD[/color]      dời góc nhìn\n",
+      "reason": "Đồng bộ hướng dẫn WASD pan, giữ BBCode."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 2278,
+      "key": "a held W does not pan the camera while the line is open",
+      "before": "giữ W không di chuyển góc nhìn khi ô nhập đang mở",
+      "after": "giữ W không dời góc nhìn khi ô nhập đang mở",
+      "reason": "Đồng bộ pan camera là dời góc nhìn, không đổi chức năng."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7169,
+      "key": "PAN (trackpad)",
+      "before": "DI CHUYỂN GÓC NHÌN (bàn di chuột cảm ứng)",
+      "after": "DỜI GÓC NHÌN (bàn di chuột cảm ứng)",
+      "reason": "Đồng bộ nhãn PAN (trackpad)."
+    },
+    {
+      "path": "Translated/06_PatchNotes.json",
+      "ordinal": 489,
+      "key": "v0.1.235\n2026-12-14\n\nMULTIPLAYER\n- SEARCH AND DESTROY is locked in multiplayer for now. it stays on the GAME row as its own entry that says COMING IN EARLY ACCESS and it cant be started yet\n- SQUADS is its own entry on the GAME row too and says COMING IN EARLY ACCESS. it no longer shows as a line under every game\n- the hosts MAP button no longer steps a lobby onto SEARCH AND DESTROY while it is locked\n- when you join a game, a napalm fire that has burnt out no longer flares up again and again on your screen\n\nDEFEND\n- DEFEND is now on the GAME row in multiplayer, after SEARCH AND DESTROY. pick it there and the lobby goes to a generated map with the DEFEND settings, and the list of open games shows it as DEFEND\n- in a DEFEND lobby the wave settings have a WAVES card of their own beside the match settings, and the chat moves up to where the EAST side was, so the whole lobby fits on the screen\n- the FRONTLINES MODE row now has DEFAULT and INFANTRY\n- stepping the lobby off DEFEND now gives each player back the seat they had before, if it is still free. DEFEND seats everyone on WEST, and before this they stayed there\n\nREBELS\n- their fastest vehicle is now called the 4X4 on every card and screen\n\nSHAHED\n- the SHAHED now comes when you click where to send it, and hits there about ten seconds later wherever on the map you aim. before, the click sent it nowhere and no drone came\n\nFRONTLINES INFANTRY\n- no BMPs or Bradleys in INFANTRY mode and on the city maps. tanks stay out as before\n- the ATGM team is out of INFANTRY. the AT team with RPGs stays\n- in INFANTRY the West can build a helipad and train the Black Hawk\n- in INFANTRY the East can build a helipad too and train the Hind. it carries a section like the Black Hawk and costs the same, 3000 supply\n- in INFANTRY no helicopter shoots. the Black Hawk and the Hind only fly your men in, their guns stay stowed\n- in INFANTRY on a map with a river both sides can train the bridge tank for 800 supply. it counts as one of the six vehicles\n- two maxxpros with their rifles now cost 500 supply in INFANTRY\n- mines are the same as before\n\nBUILDINGS COMING DOWN\n- when a house comes down the smoke now blows out of its walls floor by floor as it falls, the top floor first and the ground floor right after it. each puff is about half the size of the smoke a tank round blows out of the far wall\n- when a section of an apartment block comes down every floor blows smoke out of both sides of the block as it lands on the one under it, and out of the end too when nothing stands next to it\n- heavy artillery, a bomb, a TOS, a GRAD or a Shahed drone going off next to a house now blows smoke out of the other side of the house only, a few puffs of different sizes, bigger the closer it went off. grenades, tank rounds and RPGs dont do this\n- there is a cap on how many of these puffs can be up at the same time\n- in co-op and versus your friend sees the same puffs\n\nFIXES\n- the bare patch with no grass or scrub at the start of a match with the east or the rebels is gone\n",
+      "before": "v0.1.235\n2026-12-14\n\nNHIỀU NGƯỜI CHƠI\n- Chế độ TÌM VÀ DIỆT tạm thời bị khóa khi chơi mạng. Chế độ này vẫn có mục riêng ở dòng TRÒ CHƠI với nhãn SẼ CÓ TRONG GIAI ĐOẠN TRUY CẬP SỚM, nhưng chưa thể bắt đầu.\n- TIỂU ĐỘI cũng có mục riêng ở dòng TRÒ CHƠI với nhãn SẼ CÓ TRONG GIAI ĐOẠN TRUY CẬP SỚM. Chế độ này không còn xuất hiện thành một dòng dưới từng chế độ chơi.\n- Nút BẢN ĐỒ của chủ phòng không còn làm phòng chờ chuyển sang TÌM VÀ DIỆT khi chế độ này đang khóa.\n- Khi bạn vào trận, hiệu ứng lửa napalm đã tắt không còn bùng lên lặp đi lặp lại trên màn hình.\n\nPHÒNG THỦ\n- Trong sảnh nhiều người chơi, mục TRÒ CHƠI nay có PHÒNG THỦ ngay sau TÌM VÀ DIỆT. Khi chọn PHÒNG THỦ, sảnh sẽ dùng bản đồ do game tạo với thiết lập tương ứng; danh sách phòng đang mở cũng sẽ ghi đúng chế độ.\n- Trong phòng PHÒNG THỦ, các thiết lập đợt tấn công nay có bảng CÁC ĐỢT TẤN CÔNG riêng bên cạnh phần thiết lập trận. Khung chat được chuyển lên vị trí trước đây dành cho PHE PHƯƠNG ĐÔNG, để toàn bộ phòng chờ vừa màn hình.\n- Mục CHẾ ĐỘ CHIẾN TUYẾN nay có hai lựa chọn MẶC ĐỊNH và BỘ BINH.\n- Khi chủ phòng chuyển từ PHÒNG THỦ sang chế độ khác, mỗi người chơi sẽ được trả về chỗ cũ nếu chỗ đó còn trống. PHÒNG THỦ xếp tất cả vào PHE PHƯƠNG TÂY, và trước đây họ vẫn ở nguyên đó khi đổi chế độ.\n\nPHE NỔI DẬY\n- Xe nhanh nhất của phe này nay được gọi là 4X4 trên mọi thẻ và màn hình.\n\nSHAHED\n- trong game, SHAHED nay xuất hiện khi bạn nhấp nơi điều tới và đánh đúng vị trí khoảng mười giây sau, bất kể mục tiêu ở đâu trên bản đồ. Trước đây thao tác nhấp không có tác dụng và UAV không xuất hiện\n\nCHIẾN TUYẾN - BỘ BINH\n- Không còn BMP hay Bradley trong chế độ BỘ BINH và trên các bản đồ thành phố. Xe tăng vẫn bị loại khỏi các chế độ và bản đồ này như trước.\n- Tổ tên lửa chống tăng có điều khiển đã bị bỏ khỏi chế độ BỘ BINH. Tổ chống tăng dùng RPG vẫn được giữ lại.\n- Trong BỘ BINH, Phe Phương Tây có thể xây bãi đáp trực thăng và mua Black Hawk.\n- Trong BỘ BINH, Phe Phương Đông cũng có thể xây bãi đáp và mua trực thăng Hind. Trực thăng này chở được một phân đội như Black Hawk và có giá bằng nhau: 3000 điểm tiếp tế.\n- Trong BỘ BINH, không có trực thăng nào được khai hỏa. Black Hawk và Hind chỉ làm nhiệm vụ chở quân, không sử dụng vũ khí.\n- Trong BỘ BINH, ở bản đồ có sông, cả hai phe đều có thể mua xe tăng bắc cầu với giá 800 điểm tiếp tế. Xe chiếm một trong sáu suất phương tiện.\n- Trong BỘ BINH, hai xe MaxxPro kèm súng nay có giá 500 điểm tiếp tế.\n- Mìn vẫn như trước.\n\nNHÀ CỬA SỤP ĐỔ\n- Khi một ngôi nhà đổ sập, hiệu ứng khói nay phụt ra từ tường từng tầng theo thứ tự từ trên cùng xuống tới tầng trệt. Mỗi cụm khói lớn khoảng bằng một nửa cụm khói tạo ra trên bức tường phía đối diện trong hiệu ứng xe tăng bắn trúng nhà.\n- Khi một phần chung cư đổ sập, từng tầng sẽ phụt khói ra hai bên tòa nhà lúc rơi xuống tầng phía dưới. Khói cũng phụt ra đầu tòa nhà nếu bên cạnh không có công trình sát vách.\n- Khi đạn pháo hạng nặng, bom, TOS, GRAD hoặc drone Shahed phát nổ cạnh nhà, game nay chỉ hiện hiệu ứng khói phụt ra ở phía bên kia nhà. Khói gồm vài cụm kích thước khác nhau, cụm càng lớn nếu vụ nổ càng gần. Lựu đạn, đạn pháo xe tăng và RPG không có hiệu ứng này.\n- Số cụm khói có thể xuất hiện cùng một lúc đã được giới hạn.\n- Khi chơi phối hợp hoặc đối kháng, người chơi cùng cũng thấy các cụm khói giống như bạn.\n\nSỬA LỖI\n- Đã loại bỏ những mảng đất trơ không có cỏ hoặc cây bụi lúc bắt đầu trận với Phe Phương Đông hay Phe Nổi dậy.\n",
+      "after": "v0.1.235\n2026-12-14\n\nNHIỀU NGƯỜI CHƠI\n- Chế độ TÌM VÀ DIỆT tạm thời bị khóa khi chơi mạng. Chế độ này vẫn có mục riêng ở dòng TRÒ CHƠI với nhãn SẼ CÓ TRONG GIAI ĐOẠN TRUY CẬP SỚM, nhưng chưa thể bắt đầu.\n- TIỂU ĐỘI cũng có mục riêng ở dòng TRÒ CHƠI với nhãn SẼ CÓ TRONG GIAI ĐOẠN TRUY CẬP SỚM. Chế độ này không còn xuất hiện thành một dòng dưới từng chế độ chơi.\n- Nút BẢN ĐỒ của chủ phòng không còn làm phòng chờ chuyển sang TÌM VÀ DIỆT khi chế độ này đang khóa.\n- Khi bạn vào trận, hiệu ứng lửa napalm đã tắt không còn bùng lên lặp đi lặp lại trên màn hình.\n\nPHÒNG THỦ\n- Trong sảnh nhiều người chơi, mục TRÒ CHƠI nay có PHÒNG THỦ ngay sau TÌM VÀ DIỆT. Khi chọn PHÒNG THỦ, sảnh sẽ dùng bản đồ do game tạo với thiết lập tương ứng; danh sách phòng đang mở cũng sẽ ghi đúng chế độ.\n- Trong phòng PHÒNG THỦ, các thiết lập đợt tấn công nay có bảng ĐỢT TẤN CÔNG riêng bên cạnh phần thiết lập trận. Khung chat được chuyển lên vị trí trước đây dành cho PHE PHƯƠNG ĐÔNG, để toàn bộ phòng chờ vừa màn hình.\n- Mục CHẾ ĐỘ CHIẾN TUYẾN nay có hai lựa chọn MẶC ĐỊNH và BỘ BINH.\n- Khi chủ phòng chuyển từ PHÒNG THỦ sang chế độ khác, mỗi người chơi sẽ được trả về chỗ cũ nếu chỗ đó còn trống. PHÒNG THỦ xếp tất cả vào PHE PHƯƠNG TÂY, và trước đây họ vẫn ở nguyên đó khi đổi chế độ.\n\nPHE NỔI DẬY\n- Xe nhanh nhất của phe này nay được gọi là 4X4 trên mọi thẻ và màn hình.\n\nSHAHED\n- trong game, SHAHED nay xuất hiện khi bạn nhấp nơi điều tới và đánh đúng vị trí khoảng mười giây sau, bất kể mục tiêu ở đâu trên bản đồ. Trước đây thao tác nhấp không có tác dụng và UAV không xuất hiện\n\nCHIẾN TUYẾN - BỘ BINH\n- Không còn BMP hay Bradley trong chế độ BỘ BINH và trên các bản đồ thành phố. Xe tăng vẫn bị loại khỏi các chế độ và bản đồ này như trước.\n- Tổ tên lửa chống tăng có điều khiển đã bị bỏ khỏi chế độ BỘ BINH. Tổ chống tăng dùng RPG vẫn được giữ lại.\n- Trong BỘ BINH, Phe Phương Tây có thể xây bãi đáp trực thăng và mua Black Hawk.\n- Trong BỘ BINH, Phe Phương Đông cũng có thể xây bãi đáp và mua trực thăng Hind. Trực thăng này chở được một phân đội như Black Hawk và có giá bằng nhau: 3000 điểm tiếp tế.\n- Trong BỘ BINH, không có trực thăng nào được khai hỏa. Black Hawk và Hind chỉ làm nhiệm vụ chở quân, không sử dụng vũ khí.\n- Trong BỘ BINH, ở bản đồ có sông, cả hai phe đều có thể mua xe tăng bắc cầu với giá 800 điểm tiếp tế. Xe chiếm một trong sáu suất phương tiện.\n- Trong BỘ BINH, hai xe MaxxPro kèm súng nay có giá 500 điểm tiếp tế.\n- Mìn vẫn như trước.\n\nNHÀ CỬA SỤP ĐỔ\n- Khi một ngôi nhà đổ sập, hiệu ứng khói nay phụt ra từ tường từng tầng theo thứ tự từ trên cùng xuống tới tầng trệt. Mỗi cụm khói lớn khoảng bằng một nửa cụm khói tạo ra trên bức tường phía đối diện trong hiệu ứng xe tăng bắn trúng nhà.\n- Khi một phần chung cư đổ sập, từng tầng sẽ phụt khói ra hai bên tòa nhà lúc rơi xuống tầng phía dưới. Khói cũng phụt ra đầu tòa nhà nếu bên cạnh không có công trình sát vách.\n- Khi đạn pháo hạng nặng, bom, TOS, GRAD hoặc drone Shahed phát nổ cạnh nhà, game nay chỉ hiện hiệu ứng khói phụt ra ở phía bên kia nhà. Khói gồm vài cụm kích thước khác nhau, cụm càng lớn nếu vụ nổ càng gần. Lựu đạn, đạn pháo xe tăng và RPG không có hiệu ứng này.\n- Số cụm khói có thể xuất hiện cùng một lúc đã được giới hạn.\n- Khi chơi phối hợp hoặc đối kháng, người chơi cùng cũng thấy các cụm khói giống như bạn.\n\nSỬA LỖI\n- Đã loại bỏ những mảng đất trơ không có cỏ hoặc cây bụi lúc bắt đầu trận với Phe Phương Đông hay Phe Nổi dậy.\n",
+      "reason": "Dòng 12 khớp exact Translated/06_PatchNotes.json:134, đồng bộ nhãn trong bản ghép."
+    }
+  ],
+  "new_count": 0,
+  "revision_count": 29,
+  "variant_modified": 1,
+  "joined_modified": 2,
+  "catalog_modified": 22,
+  "checklist_added": 10,
+  "notes": "Đo Inter 18 px và rút ngắn nhãn mà không mất nghĩa, khớp hướng dẫn/patchnotes; không kiểm trực tiếp game."
+}
