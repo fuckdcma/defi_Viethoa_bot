@@ -3,40 +3,49 @@
   "source_key_count": 29890,
   "base_filled": 5491,
   "target_keys": 24418,
-  "target_filled": 19233,
-  "merged_filled": 24724,
+  "target_filled": 19230,
+  "merged_filled": 24721,
   "total_keys": 29909,
   "official_total": 6853,
   "official_filled": 6815,
   "official_remaining": 38,
-  "blank": 5185,
+  "blank": 5188,
   "counts": {
     "KEEP_FORMAT_UNIT_HOTKEY": 528,
     "BLOCKED_LOADER_PERCENT": 23,
-    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1494,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1497,
     "PENDING_CONTEXT_REVIEW": 1210,
     "KEEP_STRUCTURED_TEMPLATE_REVIEW": 545,
     "KEEP_NAME_DESIGNATION": 932,
     "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
     "KEEP_TEST_DIAGNOSTIC": 452
   },
+  "newly_resolved": {
+    "KEEP_FORMAT_UNIT_HOTKEY": 1,
+    "KEEP_NAME_DESIGNATION": 233,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 14,
+    "KEEP_STRUCTURED_TEMPLATE_REVIEW": 2,
+    "removed_erroneous_name_translation": 4
+  },
+  "new_fills": 4,
+  "erroneous_names_removed": 4,
   "exact_script_reference_coverage": 5140,
   "extraction_script_file_lines_scanned": 442241,
   "remaining_files": [
     {
       "file": "remaining_02_UI.json",
-      "count": 867,
-      "sha256": "21dfac1495dfbd7a39c05e4ff86de66064b60c6c0f97d7dba6854bc006420e71"
+      "count": 868,
+      "sha256": "8f380595b718322df2a47d7ce77bec8e36a6d2942ec77b0ebe677bdd2aa12be8"
     },
     {
       "file": "remaining_04_Extra_part01.json",
-      "count": 1537,
-      "sha256": "a4681425b441da0a6ef704090773dc8197a61ac13cb4da26c625245f44994d73"
+      "count": 1538,
+      "sha256": "b4887e9bbbf235a5aa9afe4615a79374048c63d33001563d12ccfc3241f89fca"
     },
     {
       "file": "remaining_04_Extra_part02.json",
-      "count": 586,
-      "sha256": "2da895865142c7363c64d5074e3e6d8fbd97c9844fe98e7807cc8f4f20c721b7"
+      "count": 587,
+      "sha256": "fbab7e1556237a16a886b05faa5959e1f6d6302fdbc2a9a1ed40717b69c06e00"
     },
     {
       "file": "remaining_05_Review_part01.json",
@@ -194,6 +203,18 @@
       ]
     }
   ],
+  "edited_files": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "changes": 4,
+      "filled": 2590
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "changes": 4,
+      "filled": 1776
+    }
+  ],
   "pending_subgroups": {
     "OTHER_SOURCE_CONTEXT": 711,
     "MULTI_CONTEXT_FRAGMENT": 195,
@@ -218,9 +239,9 @@
   "asset_lines_scanned": 40754,
   "asset_exact_remaining_matches": 245,
   "asset_additional_no_script_matches": 15,
-  "script_or_asset_remaining_refs": 5163,
+  "script_or_asset_remaining_refs": 5166,
   "new_asset_followup": "asset_review_277.json",
-  "source_unequal_value_count": 24686,
+  "source_unequal_value_count": 24683,
   "filled_exact_same_as_source": 38,
   "official_source_unequal_value_count": 6800,
   "official_filled_same_as_source": 15,
@@ -245,7 +266,7 @@
     "combined_reference_coverage": 24706
   },
   "official_required_translation_current_QA_note": "6820 includes 15 unchanged source-form labels already populated; actual source-different target count is 6805 including five blocked under retained-code policy.",
-  "final_static_report": "native_template_QA_283.json",
+  "final_static_report": "native_template_QA_283.json (prior snapshot; counts superseded by current summary)",
   "local_context_review_282": {
     "file": "local_context_review_282.json",
     "decisions": {
@@ -260,36 +281,17 @@
     "complete_context_scan": 442241,
     "pending_contexts_with_exact_refs": 1355
   },
-  "phase_276_history": {
-    "newly_resolved": {
-      "KEEP_FORMAT_UNIT_HOTKEY": 1,
-      "KEEP_NAME_DESIGNATION": 233,
-      "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 14,
-      "KEEP_STRUCTURED_TEMPLATE_REVIEW": 2,
-      "removed_erroneous_name_translation": 4
-    },
-    "new_fills": 4,
-    "erroneous_names_removed": 4,
-    "edited_files": [
-      {
-        "file": "Dich/ConLai/01_Game.json",
-        "changes": 4,
-        "filled": 2590
-      },
-      {
-        "file": "Dich/ConLai/02_UI.json",
-        "changes": 4,
-        "filled": 1776
-      }
-    ]
+  "semantic_alias_285": {
+    "file": "semantic_alias_QA_285.json",
+    "candidate_groups": 341,
+    "reviewed_selected_changes": 5,
+    "erroneous_identifiers_cleared": 3,
+    "notes": "Not all alias groups should have the same translation: source case and context often disambiguate."
   },
-  "current_batch_counts": {
-    "new_fills": 8,
-    "revisions": 1,
-    "source_form_resolutions": 137
-  },
-  "timed_tutorial_word_note": "24 original timed-word keys need sentence/clip integration; 2 are also parser/conjunction keys with structured-source decisions, so 22 remain in the pending timed-word subgroup. No tutorial drafts counted as dictionary keys.",
-  "current_base_review_recommendations": 34,
+  "font_coverage_report": "font_coverage_QA_284.json",
+  "font_vietnamese_full_178_glyphs_all_5_face_chains": true,
+  "font_uncovered_symbol_all_chains": "U+23F1 STOPWATCH; two performance labels, actual system fallback untested",
+  "font_map_baseline_issue": "Release base missing .ttf extension on PermanentMarker replace path; actual generated package corrected.",
   "native_template_candidate_count": 8014,
   "native_template_previous_candidate_count": 1302,
   "native_MARK_mismatches": 0,
@@ -300,18 +302,7 @@
     "total": 6853
   },
   "translated_test_diagnostics_preserved": 2131,
-  "source_different_excluding_explicit_test_diagnostics": 22555,
-  "current_run_change": {
-    "new_values": 9,
-    "revisions": 1,
-    "erroneous_identifiers_cleared": 18,
-    "source_form_decisions": 674,
-    "pending_start": 1893,
-    "pending_now": 1210
-  },
   "runtime_test_status": "NOT_TESTED_NEW_MERGE",
-  "font_coverage_report": "font_coverage_QA_284.json",
-  "font_vietnamese_full_178_glyphs_all_5_face_chains": true,
-  "font_uncovered_symbol_all_chains": "U+23F1 STOPWATCH; two performance labels, actual system fallback untested",
-  "font_map_baseline_issue": "Release base missing .ttf extension on PermanentMarker replace path; actual generated package corrected."
+  "current_base_review_recommendations": 41,
+  "source_different_excluding_explicit_test_diagnostics": 22552
 }

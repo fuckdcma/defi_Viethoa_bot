@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 34,
+  "proposed_count": 41,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -717,6 +717,164 @@
         }
       ],
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ALLY",
+      "base_vi": "Liên minh",
+      "proposed_vi": "ĐỒNG MINH",
+      "reason": "Exact mission/royale-pact affiliation label; đồng minh is the ally, liên minh is a pact/alliance.",
+      "script_refs": [
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": 276,
+          "line": 240823
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": 65,
+          "line": 244291
+        },
+        {
+          "script": "res://scripts/mission/tasks/mission_ride.gdc",
+          "constant": 27,
+          "line": 247033
+        },
+        {
+          "script": "res://scripts/ui/royale_pact_panel.gdc",
+          "constant": 43,
+          "line": 328457
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "FLARES",
+      "base_vi": "Pháo sáng",
+      "proposed_vi": "MỒI BẪY NHIỆT",
+      "reason": "Exact aircraft hover/hull HUD counter next to HELLFIRE and ROCKETS; official Chinese 干扰弹. In lower-case flares contexts illumination and decoy uses coexist, so do not globally replace lowercase.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": 107,
+          "line": 310439
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": 120,
+          "line": 312485
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SEATS",
+      "base_vi": "Ghế",
+      "proposed_vi": "CHỖ CHỞ QUÂN",
+      "reason": "Exact stats sheet and guide: Men it carries inside; title-case Seats is lobby player slots, distinct.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": 150,
+          "line": 338039
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": 33,
+          "line": 346843
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PORTER",
+      "base_vi": "Lính tải đạn",
+      "proposed_vi": "LÍNH VẬN CHUYỂN",
+      "reason": "Exact soldier_class and campaign save; the unit role is broader than ammo-only runner, prior project glossary porter=người vận chuyển.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": 20,
+          "line": 34646
+        },
+        {
+          "script": "res://scripts/units/soldier_class.gdc",
+          "constant": 12,
+          "line": 376549
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SPECIAL FORCES",
+      "base_vi": "Lực lượng đặc biệt",
+      "proposed_vi": "LỰC LƯỢNG ĐẶC NHIỆM",
+      "reason": "Military terminology and exact unit-card/wiki context; aligns existing mission Special forces.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": 114,
+          "line": 291466
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": 419,
+          "line": 355381
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "CREDITS",
+      "base_vi": "ĐỘI NGŨ PHÁT TRIỂN",
+      "proposed_vi": "GHI CÔNG",
+      "reason": "Credits page includes contributors, supporters and third-party credits, not only developers; align title Credits=Ghi công if user chooses.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/demo_front.gdc",
+          "constant": 15,
+          "line": 36998
+        },
+        {
+          "script": "res://scripts/ui/credits_page.gdc",
+          "constant": 19,
+          "line": 296170
+        },
+        {
+          "script": "res://scripts/ui/tester_menu.gdc",
+          "constant": 184,
+          "line": 339855
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "waypoints",
+      "base_vi": "Điểm trung chuyển",
+      "proposed_vi": "điểm hành trình",
+      "reason": "Route/ordered path points, not transshipment. Align uppercase WAYPOINTS=Điểm hành trình. Exact campaign_waypoints, campaign_map and related source references.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_waypoints.gdc",
+          "constant": 3,
+          "line": 173449
+        },
+        {
+          "script": "res://scripts/modes/campaign.gdc",
+          "constant": 299,
+          "line": 249211
+        },
+        {
+          "script": "res://scripts/modes/campaign_live.gdc",
+          "constant": 107,
+          "line": 250929
+        },
+        {
+          "script": "res://scripts/ui/campaign_map.gdc",
+          "constant": 231,
+          "line": 282315
+        }
+      ],
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -1003,6 +1161,21 @@
       "key": "EARLY ACCESS · v0.1.277 build label",
       "reason": "Observed actual user menu has full dynamic build timestamp, dictionary currently has EARLY ACCESS · %s · © 2026 RBGames template. Native source recognizes suffix/placeholder patterns, actual inserted date/build text not runtime tested.",
       "status": "PENDING_RUNTIME"
+    },
+    {
+      "key": "flares",
+      "reason": "Lowercase exact references in illumination flare, night, heli flares and performance sources; one global mapping to mồi bẫy nhiệt may mislabel illumination. Uppercase FLARES is aircraft counter and can safely be corrected separately.",
+      "status": "NEEDS_CONTEXT_SPLIT"
+    },
+    {
+      "key": "LIGHT / Light / light",
+      "reason": "Exact uppercase LIGHT game sources are light benchmark/start or harm state, title-case Light is lobby time/lighting and node names, lowercase light has weight/light code and lighting contexts. Do not normalize case blindly.",
+      "status": "UPPERCASE_EDIT_APPLIED"
+    },
+    {
+      "key": "SAVES / Saves",
+      "reason": "Current uppercase SAVES is performance zoom-page savings, titlecase Saves is patch-note saves heading. Existing differing translations correct by context.",
+      "status": "KEEP_CONTEXTUAL_VARIANTS"
     }
   ]
 }

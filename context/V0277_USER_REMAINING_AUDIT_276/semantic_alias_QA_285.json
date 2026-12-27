@@ -1,0 +1,589 @@
+{
+  "build": "27690032",
+  "changes": [
+    {
+      "file": "Dich/01_Game.json",
+      "ordinal": 75,
+      "english": "LIGHT",
+      "old_vi": "ÁNH SÁNG",
+      "new_vi": "NHẸ",
+      "reason": "Exact current scripts: front_start/benchmark light-versus-heavy game startup/performance load; airburst_harm LIGHT vs KILLED/DOWN also means light effect. Uppercase LIGHT is not the title-case lighting option Light. Chinese official uppercase label is inconsistent with extracted current uses; current build exact source wins.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/front_start.gdc",
+          7,
+          180771
+        ],
+        [
+          "res://scripts/modes/benchmark.gdc",
+          2,
+          248203
+        ],
+        [
+          "res://scripts/weapons/airburst_harm.gdc",
+          44,
+          392961
+        ]
+      ],
+      "context": [
+        {
+          "key": "LIGHT",
+          "script": "res://scripts/logistics/front_start.gdc",
+          "id": 7,
+          "line": 180771,
+          "near": [
+            "\"rides\"",
+            "\"res://scripts/modes/front_defend.gd\"",
+            "\"rifles\"",
+            "\"digger\"",
+            "\"snipers\"",
+            "\"at\"",
+            "\"LIGHT\"",
+            "\"res://scripts/logistics/front_notes.gd\"",
+            "\"--oldstartset\"",
+            "\"res://scripts/logistics/front_new.gd\"",
+            "\"--oldfrontworth\"",
+            "\"cb_radar\""
+          ]
+        },
+        {
+          "key": "LIGHT",
+          "script": "res://scripts/modes/benchmark.gdc",
+          "id": 2,
+          "line": 248203,
+          "near": [
+            "\"Fifty men, six tanks, three IFVs and two technicals a side.\"",
+            "\"bombard\"",
+            "\"--nobenchmark\"",
+            "\"HEAVY\"",
+            "\"--nobenchauto\"",
+            "\"LIGHT\"",
+            "\"--nosplitbench\"",
+            "\"res://scripts/core/solo_split.gd\"",
+            "\"\"",
+            "\"ui_on\"",
+            "\"setting up the battle: %s%s ...\"",
+            "\" on \""
+          ]
+        },
+        {
+          "key": "LIGHT",
+          "script": "res://scripts/weapons/airburst_harm.gdc",
+          "id": 44,
+          "line": 392961,
+          "near": [
+            "\"killed\"",
+            "\"downed\"",
+            "\"light\"",
+            "\"out_exp\"",
+            "\"[airburst] %s %.1f m out, %.0f deg up, lambda %.2f, %d piece(s): %s\"",
+            "\"KILLED\"",
+            "\"LIGHT\"",
+            "\"DOWN\"",
+            "\"airburst steel: %d asked, %d killed, %d down, %d light\"",
+            "\"--oldifvcannon\"",
+            "\"res://scripts/fx/cannon_hit_fx.gd\"",
+            "\"--oldairmiss\""
+          ]
+        }
+      ],
+      "official_zh": "时段"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 707,
+      "english": "dusk",
+      "old_vi": "hoàng hôn",
+      "new_vi": "chạng vạng",
+      "reason": "Official Chinese 黄昏 and exact uppercase DUSK map lighting mode. Distinguish from sunset (hoàng hôn); match existing base DUSK.",
+      "script_refs": [],
+      "context": null,
+      "official_zh": "黄昏"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1509,
+      "english": "MRAP",
+      "old_vi": "XE CHỐNG MÌN",
+      "new_vi": "XE BỌC THÉP CHỐNG MÌN",
+      "reason": "Exact in army/command/loadout/wiki vehicle-class labels. Standard Vietnamese adds armored vehicle rather than generic mine-resistant vehicle; no new functional detail.",
+      "script_refs": [
+        [
+          "res://scripts/core/army.gdc",
+          35,
+          33335
+        ],
+        [
+          "res://scripts/logistics/player_one.gdc",
+          22,
+          217940
+        ],
+        [
+          "res://scripts/modes/royale_shop.gdc",
+          45,
+          268018
+        ],
+        [
+          "res://scripts/ui/aar_story.gdc",
+          29,
+          276339
+        ],
+        [
+          "res://scripts/ui/command.gdc",
+          95,
+          294830
+        ],
+        [
+          "res://scripts/ui/loadout_menu.gdc",
+          30,
+          316997
+        ],
+        [
+          "res://scripts/ui/wiki/wiki_words.gdc",
+          492,
+          355601
+        ],
+        [
+          "res://scripts/vehicles/ammo_truck.gdc",
+          158,
+          381322
+        ],
+        [
+          "res://scripts/vehicles/vehicle.gdc",
+          20,
+          390543
+        ]
+      ],
+      "context": [
+        {
+          "key": "MRAP",
+          "script": "res://scripts/core/army.gdc",
+          "id": 35,
+          "line": 33335,
+          "near": [
+            "\"technicals\"",
+            "\"M2A3\"",
+            "\"T-90\"",
+            "\"AIR DEFENCE\"",
+            "\"UH-60\"",
+            "\"TOS-1A\"",
+            "\"MRAP\"",
+            "\"UTILITY VEHICLE\"",
+            "\"4X4\"",
+            "\"DIGGER\"",
+            "\"LAND DRONE\"",
+            "\"artillery\"",
+            "\"T-90M\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/logistics/player_one.gdc",
+          "id": 22,
+          "line": 217940,
+          "near": [
+            "\"T-90\"",
+            "\"T-72\"",
+            "\"BMP-3\"",
+            "\"p1_digger\"",
+            "\"M1130\"",
+            "\"BTR-80\"",
+            "\"MRAP\"",
+            "\"TANK\"",
+            "\"p1_site\"",
+            "\"--noplayerone\"",
+            "\"--p1page=\"",
+            "\"opening\"",
+            "\"id\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/modes/royale_shop.gdc",
+          "id": 45,
+          "line": 268018,
+          "near": [
+            "\"salvo\"",
+            "\"MORTAR SALVO\"",
+            "\"price\"",
+            "\"mortar_team\"",
+            "\"THREE ROUNDS NEAR WHERE YOU CLICK\"",
+            "\"hull\"",
+            "\"MRAP\"",
+            "\"kozak\"",
+            "\"ON FIVE PARACHUTES, ONE A SQUAD\"",
+            "\"from\"",
+            "\"medical\"",
+            "\"MEDICAL SUPPLIES\"",
+            "\"A CASE BY CHUTE AT YOUR MEN\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/ui/aar_story.gdc",
+          "id": 29,
+          "line": 276339,
+          "near": [
+            "\"%s's crew destroyed %s from %d m%s.\"",
+            "\"%s destroyed %s from %d m%s.\"",
+            "\"Their %s was knocked out%s%s.\"",
+            "\"The longest shot\"",
+            "\"%s put down %s from %d m%s. The longest shot of the day.\"",
+            "\"We\"",
+            "\"MRAP\"",
+            "\"Their longest shot\"",
+            "\"%s of theirs put down %s from %d m%s.\"",
+            "\"A man\"",
+            "\"one of ours\"",
+            "\"%d in %d seconds\"",
+            "\"%s put down %d men in %d seconds%s.\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/ui/command.gdc",
+          "id": 95,
+          "line": 294830,
+          "near": [
+            "\"--oldheldmove\"",
+            "\"a move to storey %d of %s would pass the storeys that are held (%s): the block's assault instead\"",
+            "\"inner\"",
+            "\"outer\"",
+            "\"lit\"",
+            "\"off\"",
+            "\"MRAP\"",
+            "\"_set_stance\"",
+            "\"res://scripts/ai/direct_control.gd\"",
+            "\"res://scripts/ui/direct_plan.gd\"",
+            "\"res://scripts/vehicles/deck_mount.gd\"",
+            "\"res://scripts/units/engineer_squad.gd\"",
+            "\"res://scripts/ui/mount_top_tool.gd\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/ui/loadout_menu.gdc",
+          "id": 30,
+          "line": 316997,
+          "near": [
+            "\"AIR DEFENCE\"",
+            "\"sams\"",
+            "\"UH-60\"",
+            "\"blackhawks\"",
+            "\"TOS-1A\"",
+            "\"tos\"",
+            "\"MRAP\"",
+            "\"kozaks\"",
+            "\"maxxpros\"",
+            "\"UTILITY VEHICLE\"",
+            "\"utilities\"",
+            "\"4X4\"",
+            "\"jeeps\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "id": 492,
+          "line": 355601,
+          "near": [
+            "\"LAND DRONE\"",
+            "\"res://Assets/UI/cards/rebels/ugv.png\"",
+            "\"14|LIGHT VEHICLES|mrap\"",
+            "\"MAXXPRO\"",
+            "\"MULTIPLAYER\"",
+            "\"KOZAK\"",
+            "\"MRAP\"",
+            "\"res://Assets/UI/cards/blue/maxxpro.png\"",
+            "\"res://Assets/UI/cards/red/kozak.png\"",
+            "\"14|LIGHT VEHICLES|technical\"",
+            "\"TECHNICAL\"",
+            "\"res://Assets/UI/cards/rebels/technical.png\"",
+            "\"14|LIGHT VEHICLES|utility vehicle\""
+          ]
+        },
+        {
+          "key": "MRAP",
+          "script": "res://scripts/vehicles/ammo_truck.gdc",
+          "id": 158,
+          "line": 381322,
+          "near": [
+            "\"aelev\"",
+            "\"astock\"",
+            "\"atubes\"",
+            "\"astate\"",
+            "\"%s · ammo %d/%d · tubes %d/%d · box %d\"",
+            "\"name\"",
+            "\"MRAP\"",
+            "\"truckfill\"",
+            "\"DEPLOYED\"",
+            "\"TO BASE\"",
+            "\"--noammotruck\"",
+            "\"--noidledeploy\"",
+            "\"--noaps\""
+          ]
+        }
+      ],
+      "official_zh": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4234,
+      "english": "fire trench",
+      "old_vi": "chiến hào chiến đấu",
+      "new_vi": "hào chiến đấu",
+      "reason": "Exact campaign_lines/mission_works role; existing FIRE TRENCH = Hào chiến đấu. Remove redundant chiến hào chiến đấu.",
+      "script_refs": [
+        [
+          "res://scripts/ai/campaign_lines.gdc",
+          19,
+          3916
+        ],
+        [
+          "res://scripts/mission/mission_works.gdc",
+          1,
+          244441
+        ]
+      ],
+      "context": [
+        {
+          "key": "fire trench",
+          "script": "res://scripts/ai/campaign_lines.gdc",
+          "id": 19,
+          "line": 3916,
+          "near": [
+            "\"ditch\"",
+            "\"--oldlayouts\"",
+            "\"gen\"",
+            "\"trench.strongpoint\"",
+            "\"trench.gap\"",
+            "\"\"",
+            "\"fire trench\"",
+            "\"fall-back\"",
+            "\"wire and pits\"",
+            "\"dugouts and MG nests\"",
+            "\"mines and tank traps\"",
+            "\"res://scripts/ai/campaign_dry.gd\"",
+            "\"--oldholdline\""
+          ]
+        },
+        {
+          "key": "fire trench",
+          "script": "res://scripts/mission/mission_works.gdc",
+          "id": 1,
+          "line": 244441,
+          "near": [
+            "\"all\"",
+            "\"any\"",
+            "\"victory\"",
+            "\"mission_end\"",
+            "\"trench\"",
+            "\"fire trench\"",
+            "\"traps\"",
+            "\"teeth\"",
+            "\"wall\"",
+            "\"net\"",
+            "\"nest\"",
+            "\"hmg\""
+          ]
+        }
+      ],
+      "official_zh": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 6423,
+      "english": "nobody to cross",
+      "old_vi": "không có ai vượt qua",
+      "new_vi": "không có ai để trao đổi",
+      "reason": "Exact campaign_exchange String#61 adjacent lists do not even out, nobody, they do not trust us; refers to prisoner exchange, same uppercase panel title.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/campaign_exchange.gdc",
+          61,
+          166265
+        ]
+      ],
+      "context": [
+        {
+          "key": "nobody to cross",
+          "script": "res://scripts/logistics/campaign_exchange.gdc",
+          "id": 61,
+          "line": 166265,
+          "near": [
+            "\"declined\"",
+            "\"ok\"",
+            "\"we let this one pass\"",
+            "\"no\"",
+            "\"pass\"",
+            "\"the lists do not even out\"",
+            "\"nobody to cross\"",
+            "\"nobody\"",
+            "\"they do not trust us\"",
+            "\"cold\"",
+            "\"they take the Neutral's card\"",
+            "\"all for all, in good faith\"",
+            "\"ALL FOR ALL needs their trust\""
+          ]
+        }
+      ],
+      "official_zh": null
+    }
+  ],
+  "removed_internal_node_values": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1158,
+      "english": "Ghost",
+      "old_vi": "Hình mờ",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact atgm_place.gdc String#66 mesh/node name adjacent TripodHead, Leg0, Leg1, Leg2, Canister. User-facing GHOST generated nickname is different; no exact POT/official/asset occurrence.",
+      "script_refs": [
+        [
+          "res://scripts/ui/atgm_place.gdc",
+          "66",
+          "String",
+          278655
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "key": "Ghost",
+          "script": "res://scripts/ui/atgm_place.gdc",
+          "id": 66,
+          "line": 278655,
+          "near": [
+            "\"TripodHead\"",
+            "\"Leg0\"",
+            "\"Leg1\"",
+            "\"Leg2\"",
+            "\"CLU\"",
+            "\"Canister\"",
+            "\"Ghost\"",
+            "\"--oldreticle\"",
+            "\"template\"",
+            "\"tester\"",
+            "\"res://scripts/ui/pointer_arrow.gd\"",
+            "\"res://scripts/ui/pointer_cursor.gd\""
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3577,
+      "english": "Conquest",
+      "old_vi": "Chinh phục",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact game.gdc String#640 scene/handler name adjacent TrenchMode, Operation and Sandbox. User-facing CONQUEST is a separate key. No exact POT, official Chinese or asset text entry. Preserve code name.",
+      "script_refs": [
+        [
+          "res://scripts/core/game.gdc",
+          "640",
+          "String",
+          47317
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "key": "Conquest",
+          "script": "res://scripts/core/game.gdc",
+          "id": 640,
+          "line": 47317,
+          "near": [
+            "\"res://scripts/ui/map_ping.gd\"",
+            "\"res://scripts/ui/map_pencil.gd\"",
+            "\"CampaignEnded\"",
+            "\"prepare\"",
+            "\"--oldmatchcap\"",
+            "\"quality\"",
+            "\"Conquest\"",
+            "\"TrenchMode\"",
+            "\"Operation\"",
+            "\"Sandbox\"",
+            "\"Supply\"",
+            "\"supply\"",
+            "\"Studio\""
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7815,
+      "english": "Shell",
+      "old_vi": "Đạn pháo",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact quarters_room.gdc String#89 scene structure node, next to revet_floor, photo_wood, trench geometry; not ordnance. No exact POT, official Chinese, asset label. Preserve node name.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/quarters_room.gdc",
+          "89",
+          "String",
+          218350
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "key": "Shell",
+          "script": "res://scripts/logistics/quarters_room.gdc",
+          "id": 89,
+          "line": 218350,
+          "near": [
+            "\"ANOTHER ROOM IS THERE\"",
+            "\"OFF MAP\"",
+            "\"IN THE WATER\"",
+            "\"NO EARTH FOR A ROOM\"",
+            "\"NO ROOM FOR IT HERE\"",
+            "\"SUPPLY\"",
+            "\"Shell\"",
+            "\"revet_floor\"",
+            "\"photo_wood\"",
+            "\"photo_wood_nrm\"",
+            "\"photo_wood_mean\"",
+            "\"photo_wood_m\"",
+            "\"trench_photo\""
+          ]
+        }
+      ]
+    }
+  ],
+  "previous_alias_groups": 341,
+  "base_proposals_added": 7,
+  "edited_files": [
+    {
+      "file": "Dich/01_Game.json",
+      "change_count": 1
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "change_count": 1
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "change_count": 2
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "change_count": 4
+    }
+  ],
+  "keep_examples": [
+    {
+      "key": "GHOST",
+      "reason": "Exact generated callsign, Chinese official 幽灵 supports localized nickname; current BÓNG MA retained, not model Ghost node."
+    },
+    {
+      "key": "Light",
+      "reason": "Actual lobby time/lighting label and node names, not LIGHT difficulty/weight."
+    },
+    {
+      "key": "SAVES",
+      "reason": "Performance savings, separate casing from update heading Saves."
+    },
+    {
+      "key": "Seats",
+      "reason": "Lobby positions; SEATS vehicle passenger count. Do not normalize automatically."
+    }
+  ]
+}
