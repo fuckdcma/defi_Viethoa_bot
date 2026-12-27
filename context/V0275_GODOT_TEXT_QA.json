@@ -1,0 +1,511 @@
+{
+  "base": "522bbfbcca9fba9f43930093792100f96574a702",
+  "scope": "Dự án Godot tối giản độc lập chỉ kiểm tra văn bản. Không cài Defilade, không nạp mod, không chạy màn chơi hay logic game; không phải QA runtime Defilade.",
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "samples": {
+    "argument_types": {
+      "String": 27,
+      "float": 2,
+      "int": 25
+    },
+    "checked": 40,
+    "failures": [],
+    "probes": {
+      "brace_format": true,
+      "contexts": true,
+      "escaped_percent": true,
+      "multiline": true,
+      "vector": true
+    },
+    "sample_count": 40,
+    "vector_actual": "Position (1.000000, 2.000000)",
+    "references": [
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 43
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 151
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 233
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 234
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 266
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 1883
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3025
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3156
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 3742
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4375
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 4826
+      },
+      {
+        "path": "Translated/01_Game.json",
+        "ordinal": 5951
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 45
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 48
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 52
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 95
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 96
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 147
+      },
+      {
+        "path": "v0.1.275/01_Game.json",
+        "ordinal": 148
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 301
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 374
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 375
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 527
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 794
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 832
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1835
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 1964
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2022
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2232
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2233
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2630
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2631
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2634
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 2636
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3166
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3329
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3344
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3432
+      },
+      {
+        "path": "Translated/02_UI.json",
+        "ordinal": 3492
+      },
+      {
+        "path": "v0.1.275/02_UI.json",
+        "ordinal": 39
+      }
+    ],
+    "method": "40 mẫu menu/lưu/tải/đồ họa/mạng/thời gian, TranslationServer locale vi, đối chiếu lookup chính xác, kiểm tra printf với tham số giả và format ngoặc nhọn; 5 phép thử tổng hợp độc lập."
+  },
+  "font_engine": {
+    "scope": "Font ứng viên giữ riêng, FontFile và FontVariation trong Godot headless, tắt system fallback; không đo giới hạn ô trong game.",
+    "coverage": [
+      {
+        "font": "Caveat-VN-Variable.ttf",
+        "missing_alone": [
+          "←",
+          "↑",
+          "→",
+          "↓",
+          "⇧",
+          "⌘",
+          "⌫",
+          "⏱",
+          "▴",
+          "▶",
+          "▾"
+        ],
+        "missing_with_reference_fallbacks": []
+      },
+      {
+        "font": "Caveat-VN-Variable-SafeMetrics.ttf",
+        "missing_alone": [
+          "←",
+          "↑",
+          "→",
+          "↓",
+          "⇧",
+          "⌘",
+          "⌫",
+          "⏱",
+          "▴",
+          "▶",
+          "▾"
+        ],
+        "missing_with_reference_fallbacks": []
+      },
+      {
+        "font": "PermanentMarker-VN-Fixed.ttf",
+        "missing_alone": [
+          "ć",
+          "←",
+          "↑",
+          "→",
+          "↓",
+          "⇧",
+          "⌘",
+          "⌫",
+          "⏱",
+          "▴",
+          "▶",
+          "▾"
+        ],
+        "missing_with_reference_fallbacks": []
+      },
+      {
+        "font": "PermanentMarker-VN-SafeMetrics.ttf",
+        "missing_alone": [
+          "ć",
+          "←",
+          "↑",
+          "→",
+          "↓",
+          "⇧",
+          "⌘",
+          "⌫",
+          "⏱",
+          "▴",
+          "▶",
+          "▾"
+        ],
+        "missing_with_reference_fallbacks": []
+      }
+    ],
+    "metrics": [
+      {
+        "family": "Caveat-VN-Variable.ttf",
+        "line_height_decreased": 0,
+        "line_height_increased": 37,
+        "points_px": [
+          [
+            12,
+            16,
+            20,
+            12,
+            16,
+            4,
+            4
+          ],
+          [
+            18,
+            24,
+            29,
+            18,
+            23,
+            6,
+            6
+          ],
+          [
+            24,
+            32,
+            39,
+            24,
+            31,
+            8,
+            8
+          ],
+          [
+            36,
+            46,
+            58,
+            35,
+            46,
+            11,
+            12
+          ],
+          [
+            48,
+            62,
+            77,
+            47,
+            61,
+            15,
+            16
+          ]
+        ],
+        "sizes": 37,
+        "weight": 400,
+        "width_max_difference_px": 0
+      },
+      {
+        "family": "Caveat-VN-Variable.ttf",
+        "line_height_decreased": 0,
+        "line_height_increased": 37,
+        "points_px": [
+          [
+            12,
+            16,
+            20,
+            12,
+            16,
+            4,
+            4
+          ],
+          [
+            18,
+            24,
+            29,
+            18,
+            23,
+            6,
+            6
+          ],
+          [
+            24,
+            32,
+            39,
+            24,
+            31,
+            8,
+            8
+          ],
+          [
+            36,
+            46,
+            58,
+            35,
+            46,
+            11,
+            12
+          ],
+          [
+            48,
+            62,
+            77,
+            47,
+            61,
+            15,
+            16
+          ]
+        ],
+        "sizes": 37,
+        "weight": 550,
+        "width_max_difference_px": 0
+      },
+      {
+        "family": "Caveat-VN-Variable.ttf",
+        "line_height_decreased": 0,
+        "line_height_increased": 37,
+        "points_px": [
+          [
+            12,
+            16,
+            20,
+            12,
+            16,
+            4,
+            4
+          ],
+          [
+            18,
+            24,
+            29,
+            18,
+            23,
+            6,
+            6
+          ],
+          [
+            24,
+            32,
+            39,
+            24,
+            31,
+            8,
+            8
+          ],
+          [
+            36,
+            46,
+            58,
+            35,
+            46,
+            11,
+            12
+          ],
+          [
+            48,
+            62,
+            77,
+            47,
+            61,
+            15,
+            16
+          ]
+        ],
+        "sizes": 37,
+        "weight": 700,
+        "width_max_difference_px": 0
+      },
+      {
+        "family": "PermanentMarker-VN-Fixed.ttf",
+        "line_height_decreased": 0,
+        "line_height_increased": 30,
+        "points_px": [
+          [
+            12,
+            18,
+            18,
+            14,
+            14,
+            4,
+            4
+          ],
+          [
+            18,
+            26,
+            27,
+            20,
+            21,
+            6,
+            6
+          ],
+          [
+            24,
+            35,
+            36,
+            27,
+            28,
+            8,
+            8
+          ],
+          [
+            36,
+            52,
+            54,
+            40,
+            42,
+            12,
+            12
+          ],
+          [
+            48,
+            70,
+            71,
+            54,
+            55,
+            16,
+            16
+          ]
+        ],
+        "sizes": 37,
+        "weight": 400,
+        "width_max_difference_px": 0
+      }
+    ],
+    "caveat_axis": {
+      "tag": "wght",
+      "min": 400,
+      "max": 700,
+      "default": 400,
+      "verified_width_at_24px": [
+        380,
+        382,
+        384
+      ]
+    },
+    "sample": "TIẾNG VIỆT Ắ Ẳ Ẵ Ặ Ễ Ỗ Ỡ Ữ Ỵ — Đường dài",
+    "summary": "Không đổi độ rộng chuỗi thử ở 148 trường hợp; Caveat 18px cao 24→29px; Permanent Marker 18px cao 26→27px; hai font thiếu ký hiệu riêng, font tham chiếu Inter + Noto Sans Symbols 2 bù đủ 157/157 ký tự kiểm tra."
+  },
+  "limitations": [
+    "Không chứng minh loader tương thích mod, thứ tự ưu tiên, tràn ô UI, font thực tế hoặc tỷ lệ hiển thị game.",
+    "Các context path ở đây do bộ thử tự đặt, không phải context thật của game.",
+    "Các bản font không lưu GitHub; chưa cài vào game."
+  ]
+}

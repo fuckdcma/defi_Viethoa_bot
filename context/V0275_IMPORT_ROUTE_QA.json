@@ -3926,7 +3926,7 @@
     "not_font_coverage": true,
     "stress_text": "context/V0275_FONT_STRESS.txt"
   },
-  "runtime_checklist_count": 123,
+  "runtime_checklist_count": 142,
   "font_qa": {
     "report": "context/V0275_FONT_QA.json",
     "private_candidates_tested": 2,
@@ -3944,5 +3944,16 @@
     "flags_before": 295,
     "flags_after": 287,
     "not_game_pixel_budget": true
+  },
+  "godot_text_qa": {
+    "report": "context/V0275_GODOT_TEXT_QA.json",
+    "engine": "4.8-stable (official)",
+    "independent_test_only": true,
+    "lookup_format_samples": 40,
+    "pass": 40,
+    "synthetic_probes": 5,
+    "font_metric_cases": 148,
+    "font_width_changed_cases": 0,
+    "actual_game_runtime_tested": 0
   }
 }
