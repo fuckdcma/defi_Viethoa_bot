@@ -150,3 +150,5 @@ Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước 
 - Lô 191: nguồn Map Generator, https://allthings.how/defilade-map-generator/ (21/12, tham chiếu ảnh giao diện và mô tả cộng đồng, không phải callsite engine): Starts = Vị trí xuất phát; lựa chọn FACING = ĐỐI DIỆN (context generator), ACROSS = LỆCH CHÉO, ANY = BẤT KỲ. FACING tại trench_bar vẫn HƯỚNG; loader chưa xác minh. Industry = Thị trấn công nghiệp, Ground (selector) = Kiểu mặt đất, Time = Thời điểm, Hills = Đồi. Không dịch máy móc Starts thành Bắt đầu.
 
 - Đồ họa: POTATO = TỐI THIỂU, ULTRA LOW = SIÊU THẤP, EXTREME = CỰC HẠN; không dùng cùng nhãn cho các preset riêng. BATTLES trong Performance Lab = TRẬN THỬ. Tham chiếu ảnh hướng dẫn cộng đồng: https://allthings.how/defilade-graphics-settings/ ; chưa kiểm thử trực tiếp.
+
+- Lô 200: NEAR/MID/FAR = GẦN/GIỮA/XA khi là ba lựa chọn vị trí căn cứ tiền phương (GIỮA là mức vị trí trung gian, không khẳng định giữa bản đồ). MORALE BROKEN = SĨ KHÍ SUY SỤP, nhất quán MORALE. Căn cứ: câu FOB ở nguồn cũ và delta 01_Game:180.

@@ -404,3 +404,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 199 — tăng độ tin cậy của báo cáo
 - Không đổi bản dịch. Kiểm Python exact 5.335 khóa trống theo ordinal + English + nhóm, 14 thống kê file, 6/6 blob metadata mới; 22/22 unit tests, 0 lỗi, 211 cờ rà số cũ. 24.687/30.022 giữ nguyên. Chưa kiểm trực tiếp game.
+
+### Lô 200 — chuẩn hóa nhãn vị trí căn cứ và sĩ khí
+- 6 khóa sửa: MID = GIỮA trong lựa chọn GẦN/GIỮA/XA, đồng bộ hướng dẫn cũ và delta. MORALE BROKEN = SĨ KHÍ SUY SỤP.
