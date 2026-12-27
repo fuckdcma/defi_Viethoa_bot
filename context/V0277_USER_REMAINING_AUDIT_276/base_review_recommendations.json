@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 683,
+  "proposed_count": 682,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -14017,26 +14017,10 @@
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     },
     {
-      "english": "THE ARMIES  ·  WEST AGAINST EAST",
-      "base_vi": "Lực lượng  ·  Tây đấu Đông",
-      "proposed_vi": "Lực lượng  ·  Phương Tây đấu Phương Đông",
-      "reason": "Exact faction names consistent with project glossary.",
-      "script_refs": [
-        {
-          "script": "res://scripts/ui/skirmish_lab_page.gdc",
-          "constant": "112",
-          "type": "String",
-          "line": 334503
-        }
-      ],
-      "chinese_reference": null,
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
-    },
-    {
       "english": "ON ITS OWN",
       "base_vi": "Tự hành",
-      "proposed_vi": "Tự hoạt động",
-      "reason": "Sandbox AI status; not a self-propelled vehicle designation.",
+      "proposed_vi": "Tự chủ",
+      "reason": "Autonomous AI status, not self-propelled equipment.",
       "script_refs": [
         {
           "script": "res://scripts/ui/sandbox_squads.gdc",
@@ -14052,13 +14036,14 @@
         }
       ],
       "chinese_reference": null,
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "Tự hoạt động"
     },
     {
       "english": "KICK",
       "base_vi": "Mời ra",
-      "proposed_vi": "Loại khỏi phòng",
-      "reason": "Exact lobby removal action, match existing related removal messages.",
+      "proposed_vi": "Loại",
+      "reason": "Short unambiguous removal action in player-row lobby context.",
       "script_refs": [
         {
           "script": "res://scripts/ui/lobby_parts.gdc",
@@ -14068,13 +14053,14 @@
         }
       ],
       "chinese_reference": null,
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "Loại khỏi phòng"
     },
     {
       "english": "CONFIRM KICK",
       "base_vi": "Xác nhận mời ra",
-      "proposed_vi": "Xác nhận loại khỏi phòng",
-      "reason": "Same lobby removal action, exact confirmation label.",
+      "proposed_vi": "Xác nhận loại",
+      "reason": "Same action in confirmation control.",
       "script_refs": [
         {
           "script": "res://scripts/ui/lobby_parts.gdc",
@@ -14084,13 +14070,14 @@
         }
       ],
       "chinese_reference": null,
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "Xác nhận loại khỏi phòng"
     },
     {
       "english": "rose to",
       "base_vi": "thăng cấp lên",
-      "proposed_vi": "được thăng quân hàm lên",
-      "reason": "Exact after-action rank promotion narration; use military rank term rather than generic level-up.",
+      "proposed_vi": "được thăng hàm",
+      "reason": "Military rank promotion, compact Vietnamese phrasing before rank name.",
       "script_refs": [
         {
           "script": "res://scripts/ui/aar_story.gdc",
@@ -14100,13 +14087,14 @@
         }
       ],
       "chinese_reference": "升为",
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "được thăng quân hàm lên"
     },
     {
       "english": "Rose to",
       "base_vi": "Thăng cấp lên",
-      "proposed_vi": "Được thăng quân hàm lên",
-      "reason": "Exact after-action rank promotion heading, same terminology as lowercase narrative form.",
+      "proposed_vi": "Thăng hàm",
+      "reason": "Short rank promotion heading, paired with rank value.",
       "script_refs": [
         {
           "script": "res://scripts/ui/aar_story.gdc",
@@ -14116,7 +14104,8 @@
         }
       ],
       "chinese_reference": "升为",
-      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "previous_proposal_vi": "Được thăng quân hàm lên"
     }
   ],
   "context_collisions": [
@@ -16311,11 +16300,29 @@
       ],
       "official_zh": "驻守",
       "status": "SUPERSEDED_KEEP_V02"
+    },
+    {
+      "english": "THE ARMIES  ·  WEST AGAINST EAST",
+      "base_vi": "Lực lượng  ·  Tây đấu Đông",
+      "proposed_vi": "Lực lượng  ·  Phương Tây đấu Phương Đông",
+      "reason": "Wide source heading; original concise Tây đấu Đông conveys the same faction pairing. Retain compact source release translation pending native layout test.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 334503
+        }
+      ],
+      "chinese_reference": null,
+      "status": "SUPERSEDED_KEEP_COMPACT_BASE"
     }
   ],
   "latest_batch": {
-    "seq": 568,
-    "new": 2,
+    "seq": 571,
+    "new": 0,
+    "existing_revised": 5,
+    "superseded": 1,
     "V02_frozen": true
   }
 }
