@@ -1,0 +1,847 @@
+{
+  "build": "27690032",
+  "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+  "scanned_script_lines": 442241,
+  "scanned_asset_lines": 40754,
+  "populated": 24716,
+  "source_different": 24678,
+  "identical_values": 38,
+  "exact_script_refs": 23016,
+  "exact_asset_refs": 718,
+  "exact_script_asset_union": 23330,
+  "official_zh_keys": 6815,
+  "patch_lines_or_full_blocks": 665,
+  "teaser_exact_keys": 23,
+  "combined_exact_reference_coverage": 24706,
+  "remaining_user_source_only_or_legacy": [
+    {
+      "key": "Cancel",
+      "source": [
+        "02_UI.json",
+        1142
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Click one man and you have the whole squad; Shift-click takes just him. ",
+      "source": null,
+      "base_legacy": true,
+      "note": "Legacy release-only key retained for compatibility."
+    },
+    {
+      "key": "Contact email (optional)",
+      "source": [
+        "02_UI.json",
+        1236
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Email",
+      "source": [
+        "02_UI.json",
+        1401
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Give Feedback",
+      "source": [
+        "02_UI.json",
+        1631
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Message",
+      "source": [
+        "02_UI.json",
+        2082
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Submit",
+      "source": [
+        "02_UI.json",
+        2900
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Tell us about your issue",
+      "source": [
+        "02_UI.json",
+        2988
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "Your name (optional)",
+      "source": [
+        "02_UI.json",
+        3690
+      ],
+      "base_legacy": false,
+      "note": "Exact in user extracted Source file; source script/asset/Chinese/patch/teaser reference absent."
+    },
+    {
+      "key": "mine drop",
+      "source": null,
+      "base_legacy": true,
+      "note": "Legacy release-only key retained for compatibility."
+    }
+  ],
+  "translated_test_diagnostics_preserved": 2131,
+  "diagnostic_tag_count": 1396,
+  "test_script_only_count": 1265,
+  "overlap": 530,
+  "source_different_excluding_explicit_test_diagnostics": 22547,
+  "note": "Source-different is a mechanical metric, not proof of player-visible language. Already-translated test diagnostics are kept, not erased, and counted separately from ordinary content. Only 18 confirmed internal scene/action/event identifiers reverted to blank to preserve exact source. No release/base, source, original loader or packaged vi.json modification.",
+  "removed": [
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 20,
+      "english": "Fallen",
+      "old_vi": "Đã thất thủ",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "AAR map scene/layer StringName; exact adjacent OursEnded, TheirsEnded, Ink and Node resource names. No exact UI POT/official/asset text occurrence; retain node identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_map.gdc",
+          "23",
+          "StringName",
+          275419
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "line": 275419,
+          "constant": 23,
+          "neighbors": [
+            "res://scripts/ui/aar_ink.gd",
+            "OursEnded",
+            "Ours",
+            "Focus",
+            "Fallen",
+            "Ranks",
+            "Ink",
+            "region",
+            "half"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 21,
+      "english": "Focus",
+      "old_vi": "Tiêu điểm",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "AAR map scene/layer StringName; exact adjacent OursEnded, TheirsEnded, Ink and Node resource names. No exact UI POT/official/asset text occurrence; retain node identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_map.gdc",
+          "22",
+          "StringName",
+          275415
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "line": 275415,
+          "constant": 22,
+          "neighbors": [
+            "Theirs",
+            "res://scripts/ui/aar_ink.gd",
+            "OursEnded",
+            "Ours",
+            "Focus",
+            "Fallen",
+            "Ranks",
+            "Ink",
+            "region"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 31,
+      "english": "Ours",
+      "old_vi": "Quân ta",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "AAR map scene/layer StringName; exact adjacent OursEnded, TheirsEnded, Ink and Node resource names. No exact UI POT/official/asset text occurrence; retain node identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_map.gdc",
+          "21",
+          "StringName",
+          275411
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "line": 275411,
+          "constant": 21,
+          "neighbors": [
+            "TheirsEnded",
+            "Theirs",
+            "res://scripts/ui/aar_ink.gd",
+            "OursEnded",
+            "Ours",
+            "Focus",
+            "Fallen",
+            "Ranks",
+            "Ink"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 38,
+      "english": "Ranks",
+      "old_vi": "Quân hàm",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "AAR map scene/layer StringName; exact adjacent OursEnded, TheirsEnded, Ink and Node resource names. No exact UI POT/official/asset text occurrence; retain node identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_map.gdc",
+          "24",
+          "StringName",
+          275423
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "line": 275423,
+          "constant": 24,
+          "neighbors": [
+            "OursEnded",
+            "Ours",
+            "Focus",
+            "Fallen",
+            "Ranks",
+            "Ink",
+            "region",
+            "half",
+            "squads"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 46,
+      "english": "Theirs",
+      "old_vi": "Quân địch",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "AAR map scene/layer StringName; exact adjacent OursEnded, TheirsEnded, Ink and Node resource names. No exact UI POT/official/asset text occurrence; retain node identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/aar_map.gdc",
+          "19",
+          "StringName",
+          275399
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/aar_map.gdc",
+          "line": 275399,
+          "constant": 19,
+          "neighbors": [
+            "attack",
+            "%d m",
+            "Base",
+            "TheirsEnded",
+            "Theirs",
+            "res://scripts/ui/aar_ink.gd",
+            "OursEnded",
+            "Ours",
+            "Focus"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1893,
+      "english": "SFX",
+      "old_vi": "HIỆU ỨNG ÂM THANH",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Audio bus or sound node identifier; neighboring source is stream resource paths, audio bus/master, node names and audio config, not display label. Keep exact source name.",
+      "script_refs": [
+        [
+          "res://scripts/fx/menu_music.gdc",
+          "5",
+          "StringName",
+          151947
+        ],
+        [
+          "res://scripts/ui/map_ping.gdc",
+          "63",
+          "StringName",
+          319293
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/fx/menu_music.gdc",
+          "line": 151947,
+          "constant": 5,
+          "neighbors": [
+            "AudioStream",
+            "[music] first note %d ms after it was asked for: the sound banks %s",
+            "still loading",
+            "in",
+            "SFX",
+            "--oldmenumusic",
+            "--oldmusicstart",
+            "res://Assets/Explosions/muzzle/"
+          ]
+        },
+        {
+          "script": "res://scripts/ui/map_ping.gdc",
+          "line": 319293,
+          "constant": 63,
+          "neighbors": [
+            "at",
+            "t",
+            "who",
+            "--oldpingroom",
+            "SFX",
+            "Master",
+            "player_team",
+            "player_force",
+            "hud"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3338,
+      "english": "Cage",
+      "old_vi": "Lồng",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Model/scene node StringName in extracted script, neighboring mesh or equipment node names; display label uses a separate key when present.",
+      "script_refs": [
+        [
+          "res://scripts/vehicles/kit_book.gdc",
+          "81",
+          "StringName",
+          387281
+        ],
+        [
+          "res://scripts/vehicles/tank_models.gdc",
+          "4",
+          "StringName",
+          389638
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/vehicles/kit_book.gdc",
+          "line": 387281,
+          "constant": 81,
+          "neighbors": [
+            "EraTurret",
+            "Reactive blocks round the turret's sides and back. Slows the turret a little.",
+            "roof",
+            "Cope cage and slat",
+            "Cage",
+            "The roof cage, the turret's slat and its nets. Beats most diving drones. The crew are slower out.",
+            "stops",
+            "exit_s",
+            "Hull side cages"
+          ]
+        },
+        {
+          "script": "res://scripts/vehicles/tank_models.gdc",
+          "line": 389638,
+          "constant": 4,
+          "neighbors": [
+            "t90m_",
+            "EraTurret",
+            "_",
+            "t90m_%s_%s.png",
+            "Cage",
+            "NetHull",
+            "NetTurret",
+            "NetGun",
+            "StowHull"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4199,
+      "english": "Felled",
+      "old_vi": "Cây đã đốn",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Model/scene node StringName in extracted script, neighboring mesh or equipment node names; display label uses a separate key when present.",
+      "script_refs": [
+        [
+          "res://scripts/world/terrain_props.gdc",
+          "718",
+          "StringName",
+          433348
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "line": 433348,
+          "constant": 718,
+          "neighbors": [
+            "near_spin",
+            "mesh",
+            "mats",
+            "foot_spin",
+            "Felled",
+            "fall_cut",
+            "[trees] felled trees' far levels: %d in %.0f ms",
+            "[trees] felled copies (%s): %d in %.0f ms",
+            "--fellleafkeep="
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5697,
+      "english": "Meadow",
+      "old_vi": "Đồng cỏ",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Audio bus or sound node identifier; neighboring source is stream resource paths, audio bus/master, node names and audio config, not display label. Keep exact source name.",
+      "script_refs": [
+        [
+          "res://scripts/fx/meadow_ambience.gdc",
+          "4",
+          "StringName",
+          151859
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/fx/meadow_ambience.gdc",
+          "line": 151859,
+          "constant": 4,
+          "neighbors": [
+            "--nomeadow",
+            "Meadow%d",
+            "[meadow] missing ",
+            "volume_db",
+            "Meadow",
+            "res://scripts/core/mid_photo.gd",
+            "maskkeep",
+            "men_mask_on"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7727,
+      "english": "Searchlight",
+      "old_vi": "Đèn pha tìm kiếm",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Model/scene node StringName in extracted script, neighboring mesh or equipment node names; display label uses a separate key when present.",
+      "script_refs": [
+        [
+          "res://scripts/vehicles/gun_lay.gdc",
+          "23",
+          "StringName",
+          384329
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/vehicles/gun_lay.gdc",
+          "line": 384329,
+          "constant": 23,
+          "neighbors": [
+            "hi",
+            "follow",
+            "ShtoraL",
+            "ShtoraR",
+            "Searchlight",
+            "--nogunlay",
+            "Gun",
+            "Barrel",
+            "Muzzle"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9793,
+      "english": "Tunnel",
+      "old_vi": "Đường hầm",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Audio bus or sound node identifier; neighboring source is stream resource paths, audio bus/master, node names and audio config, not display label. Keep exact source name.",
+      "script_refs": [
+        [
+          "res://scripts/fx/tunnel_sound.gdc",
+          "0",
+          "StringName",
+          161773
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/fx/tunnel_sound.gdc",
+          "line": 161773,
+          "constant": 0,
+          "neighbors": [
+            "view_below",
+            "tunnels",
+            "nearest_channel_point",
+            "Tunnel",
+            "res://Assets/Audio/ambience/cave_0.mp3",
+            "--nocavesound",
+            "TunnelSound",
+            "Cave"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4149,
+      "english": "fitter",
+      "old_vi": "thợ sửa chữa",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Support-role internal StringName used by soldier_brain/hover/hull readout; actual displayed wording is separate (ENGINEER AT WORK, NEEDS AN ENGINEER). Preserve role key.",
+      "script_refs": [
+        [
+          "res://scripts/ai/soldier_brain.gdc",
+          "347",
+          "StringName",
+          24117
+        ],
+        [
+          "res://scripts/ui/hover_plate.gdc",
+          "92",
+          "StringName",
+          310919
+        ],
+        [
+          "res://scripts/ui/hull_readout.gdc",
+          "144",
+          "StringName",
+          312589
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "line": 24117,
+          "constant": 347,
+          "neighbors": [
+            "--oldcratefetch",
+            "--oldordertrip",
+            "begin_draw",
+            "--nohullerrands",
+            "fitter",
+            "SupportSquad.fitter_backs",
+            "->",
+            "--oldtrenchstation",
+            "SoldierBrain.station_level_asks"
+          ]
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "line": 310919,
+          "constant": 92,
+          "neighbors": [
+            "RIGHT TRACK OFF",
+            "%d TYRE%s BLOWN",
+            "S",
+            "RUNNING GEAR GONE",
+            "fitter",
+            ", ENGINEER AT WORK",
+            ", NEEDS AN ENGINEER",
+            ", SLOWED",
+            "TRACK COMING OFF"
+          ]
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "line": 312589,
+          "constant": 144,
+          "neighbors": [
+            "GUN SILENT",
+            "NO ",
+            "A MAN IS COMING",
+            "NEEDS A SOLDIER",
+            "fitter",
+            "shape",
+            "turret",
+            "kind",
+            "track"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4539,
+      "english": "listen",
+      "old_vi": "nghe",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Hotkey internal action/state StringName, alongside clear_search, mod, cancel, reset_row, and separate feedback strings. Preserve action identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/hotkeys_page.gdc",
+          "114",
+          "StringName",
+          309811
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "line": 309811,
+          "constant": 114,
+          "neighbors": [
+            "cancel",
+            "reset_row",
+            "%s is back on %s.",
+            "clear",
+            "listen",
+            "group",
+            "head",
+            "text",
+            "gest"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4637,
+      "english": "MenuSounds",
+      "old_vi": "âm thanh menu",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Audio bus or sound node identifier; neighboring source is stream resource paths, audio bus/master, node names and audio config, not display label. Keep exact source name.",
+      "script_refs": [
+        [
+          "res://scripts/ui/menu_sounds.gdc",
+          "18",
+          "String",
+          322105
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/menu_sounds.gdc",
+          "line": 322105,
+          "constant": 18,
+          "neighbors": [
+            "res://Assets/Audio/menu/menu_scroll.wav",
+            "res://Assets/Audio/menu/menu_press.wav",
+            "--nomenusounds",
+            "[menu sounds] missing: %s",
+            "MenuSounds",
+            "Scroll",
+            "Press",
+            "%s%d",
+            "--oldmenusounds"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5011,
+      "english": "replace",
+      "old_vi": "thay thế",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Hotkey internal action/state StringName, alongside clear_search, mod, cancel, reset_row, and separate feedback strings. Preserve action identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/hotkeys_page.gdc",
+          "109",
+          "StringName",
+          309791
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "line": 309791,
+          "constant": 109,
+          "neighbors": [
+            "clear_search",
+            "tab",
+            "mod",
+            "swap",
+            "replace",
+            "cancel",
+            "reset_row",
+            "%s is back on %s.",
+            "clear"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5118,
+      "english": "scavenge",
+      "old_vi": "thu nhặt",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Speech-event StringName tag, adjacent canonical uppercase spoken output; no exact display text reference. Preserve event key.",
+      "script_refs": [
+        [
+          "res://scripts/ui/speech_bubbles.gdc",
+          "184",
+          "StringName",
+          335877
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "line": 335877,
+          "constant": 184,
+          "neighbors": [
+            "drop",
+            "AMMO HERE!",
+            "CRATE'S DOWN!",
+            "AMMO! HELP YOURSELVES!",
+            "scavenge",
+            "TAKING HIS AMMO",
+            "HE WON'T NEED THESE",
+            "CHECKING HIS POUCHES",
+            "flank"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5261,
+      "english": "song",
+      "old_vi": "bài hát",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Speech-event StringName tag, adjacent canonical uppercase spoken output; no exact display text reference. Preserve event key.",
+      "script_refs": [
+        [
+          "res://scripts/fx/battle_shouts.gdc",
+          "260",
+          "StringName",
+          140257
+        ],
+        [
+          "res://scripts/ui/speech_bubbles.gdc",
+          "59",
+          "StringName",
+          336473
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "line": 140257,
+          "constant": 260,
+          "neighbors": [
+            "BS124",
+            "selfaid",
+            "BS082",
+            "BS005",
+            "song",
+            "BS075S",
+            "talk_c",
+            "BS114",
+            "BS115"
+          ]
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "line": 336473,
+          "constant": 59,
+          "neighbors": [
+            "throwback",
+            "THROWING IT BACK!",
+            "selfaid",
+            "I'M OKAY, PATCHING MYSELF UP!",
+            "song",
+            "(SINGING)",
+            "medic",
+            "MEDIC!",
+            "HELP!"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 5366,
+      "english": "swap",
+      "old_vi": "hoán đổi",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Hotkey internal action/state StringName, alongside clear_search, mod, cancel, reset_row, and separate feedback strings. Preserve action identifier.",
+      "script_refs": [
+        [
+          "res://scripts/ui/hotkeys_page.gdc",
+          "108",
+          "StringName",
+          309787
+        ]
+      ],
+      "neighbor_evidence": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "line": 309787,
+          "constant": 108,
+          "neighbors": [
+            "only",
+            "clear_search",
+            "tab",
+            "mod",
+            "swap",
+            "replace",
+            "cancel",
+            "reset_row",
+            "%s is back on %s."
+          ]
+        }
+      ]
+    }
+  ],
+  "edited_files": [
+    {
+      "file": "Dich/02_UI.json",
+      "cleared_wrong_identifier_values": 5
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "cleared_wrong_identifier_values": 1
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "cleared_wrong_identifier_values": 5
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "cleared_wrong_identifier_values": 7
+    }
+  ]
+}
