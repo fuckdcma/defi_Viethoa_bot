@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 492,
+  "proposed_count": 500,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -9780,6 +9780,218 @@
       ],
       "official_zh": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "STANCES",
+      "base_vi": "Tư thế",
+      "proposed_vi": "PHƯƠNG CHÂM",
+      "reason": "Staff campaign panel, adjacent stance choices BALANCED/ATTACK/HOLD refer to command approach, not posture.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 286984
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SEND HOME?",
+      "base_vi": "Đưa về nước?",
+      "proposed_vi": "TRAO TRẢ?",
+      "reason": "Prisoner panel, preceding WORTH and adjacent WOUNDED, send captured personnel back to their faction, not international repatriation by nationality.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "218",
+          "type": "String",
+          "line": 286405
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SEND HOME",
+      "base_vi": "Đưa về nước",
+      "proposed_vi": "TRAO TRẢ",
+      "reason": "Same exact prisoner exchange action; align question label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 286425
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WE HOLD",
+      "base_vi": "Ta đang giữ",
+      "proposed_vi": "TA ĐANG GIAM GIỮ",
+      "reason": "Prisoner panel official Chinese translation specifies detaining people. Align WE HOLD %s QA402.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 286625
+        }
+      ],
+      "official_zh": "我方关押",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NOT ENOUGH MANPOWER",
+      "base_vi": "Không đủ quân số",
+      "proposed_vi": "Không đủ nguồn quân dự bị",
+      "reason": "Campaign base panel distinction between recruitment resource manpower and active army cap.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 280401
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE CITY AND FOUR SNOW TOWNS",
+      "base_vi": "Thành phố và bốn thị trấn tuyết",
+      "proposed_vi": "Thành phố và bốn thị trấn phủ tuyết",
+      "reason": "Pre-made map selection caption; snow-covered towns, not literal towns made of snow.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 285821
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ARMY MORALE",
+      "base_vi": "Sĩ khí",
+      "proposed_vi": "Sĩ khí toàn quân",
+      "reason": "Campaign top bar, official Chinese 全军士气 distinguishes army-wide morale from generic MORALE.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 288426
+        }
+      ],
+      "official_zh": "全军士气",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "seats",
+      "base_vi": "Vị trí người chơi",
+      "proposed_vi": "Chỗ",
+      "reason": "Shared source between campaign vehicle transport and lobby seating; neutral short word covers both, unlike Vị trí người chơi.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/defend_general.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 13684
+        },
+        {
+          "script": "res://scripts/core/lobby_host.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 51987
+        },
+        {
+          "script": "res://scripts/core/net_lobby.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 78913
+        },
+        {
+          "script": "res://scripts/core/net_seats.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 86956
+        },
+        {
+          "script": "res://scripts/logistics/campaign_unit.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 172445
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_card_edit.gdc",
+          "constant": "141",
+          "type": "String",
+          "line": 239801
+        },
+        {
+          "script": "res://scripts/modes/defend_mix.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 255808
+        },
+        {
+          "script": "res://scripts/modes/rts_lobby.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 268654
+        },
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "203",
+          "type": "String",
+          "line": 280461
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 288880
+        },
+        {
+          "script": "res://scripts/ui/hull_card.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 312161
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "152",
+          "type": "String",
+          "line": 312621
+        },
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "142",
+          "type": "String",
+          "line": 338007
+        },
+        {
+          "script": "res://scripts/ui/unit_stats.gdc",
+          "constant": "150",
+          "type": "String",
+          "line": 352209
+        },
+        {
+          "script": "res://scripts/world/mall_tenant.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 422608
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -10246,6 +10458,186 @@
           "line": 442044
         }
       ]
+    },
+    {
+      "key": "IN",
+      "current_vi": "ĐÃ TỚI",
+      "reason": "campaign_arrivals #90 means time until arrival, Chinese 剩余; match_wait_card #37 means participation status, adjacent LOADING THE MAP/JOINING. Global value cannot resolve both.",
+      "references": [
+        {
+          "script": "res://scripts/logistics/gambit_anvil.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 183933
+        },
+        {
+          "script": "res://scripts/logistics/gambit_battle.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 186633
+        },
+        {
+          "script": "res://scripts/logistics/gambit_pincer.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 200723
+        },
+        {
+          "script": "res://scripts/ui/campaign_arrivals.gdc",
+          "constant": "90",
+          "type": "String",
+          "line": 280235
+        },
+        {
+          "script": "res://scripts/ui/match_wait_card.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 320245
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "DOWN",
+      "current_vi": "XUỐNG",
+      "reason": "campaign_unit_card #101 and Chinese 倒地 indicate downed status; hotkey_board #20 and core/hotkeys #26 use direction. One exact dictionary key cannot capture both.",
+      "references": [
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 2056
+        },
+        {
+          "script": "res://scripts/ai/defend_bridge.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 13014
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "561",
+          "type": "String",
+          "line": 24877
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "817",
+          "type": "String",
+          "line": 47729
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 50673
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 100738
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 217378
+        },
+        {
+          "script": "res://scripts/logistics/tunnel_dump.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 239181
+        },
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "constant": "184",
+          "type": "String",
+          "line": 258338
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 288772
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "374",
+          "type": "String",
+          "line": 302096
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 309049
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 310835
+        },
+        {
+          "script": "res://scripts/ui/hull_readout.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 312817
+        },
+        {
+          "script": "res://scripts/ui/level_tab.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 314691
+        },
+        {
+          "script": "res://scripts/weapons/airburst_harm.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 392965
+        },
+        {
+          "script": "res://scripts/weapons/scout_drone.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 396931
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
+    },
+    {
+      "key": "PINNED",
+      "current_vi": "Bị ghìm",
+      "reason": "campaign_prisoners_panel #219 adjacent UNPIN/PIN; soldier_brain #551 and prone_tactics #27 use suppressed condition. No evidence same sense in each sink.",
+      "references": [
+        {
+          "script": "res://scripts/ai/prone_tactics.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 22409
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "551",
+          "type": "String",
+          "line": 24837
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "219",
+          "type": "String",
+          "line": 286409
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "361",
+          "type": "String",
+          "line": 302056
+        }
+      ],
+      "status": "REQUIRES_SINK_SPECIFIC_RESOLUTION"
     }
   ],
   "superseded_proposals": [
@@ -10297,8 +10689,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 393,
-    "new": 1,
+    "seq": 403,
+    "new": 8,
     "V02_frozen": true
   }
 }
