@@ -1,0 +1,306 @@
+{
+  "base": "dc6e0c2ca37e89f0383e201cacf19400bc0d36f3",
+  "primary_path": "v0.1.275/06_PatchNotes.json",
+  "changes": [
+    {
+      "ordinal": 56,
+      "key": "- As the REBELS, you can now click a tunnel barracks in the tunnel view to select it, so you choose where a squad is trained.",
+      "before": "- Khi chơi phe NỔI DẬY, nay có thể nhấp vào doanh trại trong hầm trong chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội.",
+      "after": "- Khi chơi phe NỔI DẬY, bạn nay có thể nhấp vào doanh trại trong hầm ngay ở chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội.",
+      "reason": "Bỏ lặp giới từ 'trong'; giữ lệnh chọn doanh trại và chế độ hiện có."
+    },
+    {
+      "ordinal": 121,
+      "key": "- Point at a teammate's base or building to see whose it is.",
+      "before": "- Trỏ chuột vào căn cứ hoặc công trình đồng đội để biết chủ sở hữu.",
+      "after": "- Rê chuột lên căn cứ hoặc công trình của đồng đội để biết chúng thuộc về ai.",
+      "reason": "Point at là rê chuột, chủ thể sở hữu rõ."
+    },
+    {
+      "ordinal": 77,
+      "key": "- Fixed a save that never finished in long matches and froze the battle.",
+      "before": "- Sửa lỗi lưu không bao giờ hoàn tất trong trận dài và làm treo trận.",
+      "after": "- Sửa lỗi quá trình lưu không thể hoàn tất trong các trận dài, khiến trận đấu bị treo.",
+      "reason": "Mô tả lỗi quá trình lưu thay vì danh từ 'lỗi lưu'."
+    },
+    {
+      "ordinal": 91,
+      "key": "- If a save ever gets stuck again, it now stops by itself after a few minutes and your battle goes on.",
+      "before": "- Nếu quá trình lưu lại bị kẹt, nay nó tự dừng sau vài phút và trận đấu tiếp tục.",
+      "after": "- Nếu quá trình lưu lại bị treo, game nay tự hủy quá trình đó sau vài phút để trận đấu tiếp tục.",
+      "reason": "Chủ thể dừng là quá trình lưu, không phải trận đấu."
+    },
+    {
+      "ordinal": 141,
+      "key": "- Soldiers no longer turn into outlines after you load a save.",
+      "before": "- Binh sĩ không còn biến thành hình viền sau khi tải bản lưu.",
+      "after": "- Binh sĩ không còn chỉ hiện đường viền sau khi tải bản lưu.",
+      "reason": "Outlines là chỉ còn viền hiển thị, không phải biến thành vật thể hình viền."
+    },
+    {
+      "ordinal": 228,
+      "key": "- Your Ctrl+number groups are now saved with the game.",
+      "before": "- Các nhóm Ctrl+số nay được lưu cùng trò chơi.",
+      "after": "- Các nhóm điều khiển gán bằng Ctrl+phím số nay được lưu cùng bản lưu trận đấu.",
+      "reason": "Ctrl+number groups là nhóm điều khiển; không bổ sung phím hoặc thao tác."
+    },
+    {
+      "ordinal": 145,
+      "key": "- Soldiers now find their way out of houses with a walled yard. They no longer turn back at the gate again and again.",
+      "before": "- Binh sĩ nay tìm được lối ra khỏi nhà có sân tường bao, không còn liên tục quay lại trước cổng.",
+      "after": "- Binh sĩ nay tìm được lối ra khỏi những ngôi nhà có sân tường bao, không còn quay đầu liên tục tại cổng.",
+      "reason": "Tái hiện lại lỗi tìm đường khi qua cổng."
+    },
+    {
+      "ordinal": 150,
+      "key": "- Soldiers you drop by rope over a mountain now come down on open ground beside it.",
+      "before": "- Binh sĩ được thả dây từ trên núi nay hạ xuống đất trống bên cạnh núi.",
+      "after": "- Khi thả binh sĩ bằng dây ở khu vực có núi, họ nay tiếp đất trên khoảng đất trống bên cạnh núi trong game.",
+      "reason": "Over a mountain là ở khu vực phía trên núi, không phải thả từ chính ngọn núi."
+    },
+    {
+      "ordinal": 163,
+      "key": "- The crew of a crashed helicopter no longer ends up inside a mountain or in a lake.",
+      "before": "- Kíp trực thăng bị rơi không còn xuất hiện trong núi hoặc hồ.",
+      "after": "- Kíp lái trực thăng gặp nạn không còn xuất hiện bên trong núi hoặc dưới hồ.",
+      "reason": "Crew của trực thăng gặp nạn, không phải kíp bị rơi; giữ nguyên mô tả lỗi vị trí trong game."
+    },
+    {
+      "ordinal": 222,
+      "key": "- You can now click soldiers on their heads and arms too.",
+      "before": "- Nay có thể nhấp cả đầu và tay binh sĩ.",
+      "after": "- Nay có thể chọn binh sĩ bằng cách nhấp vào cả đầu và cánh tay của họ.",
+      "reason": "Click soldiers on their heads and arms nói vị trí có thể nhấp chọn."
+    },
+    {
+      "ordinal": 31,
+      "key": "- A squad that falls back because its morale broke now says so.",
+      "before": "- Tiểu đội rút lui do mất sĩ khí nay hiển thị lý do.",
+      "after": "- Tiểu đội nay hiển thị lý do nếu phải rút lui vì sĩ khí sụp đổ.",
+      "reason": "Morale broke là sĩ khí suy sụp dẫn đến rút lui; mô tả thông báo."
+    },
+    {
+      "ordinal": 219,
+      "key": "- Wounded soldiers now crawl to cover and lie on the stretcher when medics carry them. They no longer slide over the ground.",
+      "before": "- Thương binh nay bò tới chỗ nấp, nằm trên cáng khi nhân viên quân y vận chuyển, không còn trượt trên mặt đất.",
+      "after": "- Thương binh nay bò vào chỗ nấp và nằm trên cáng khi được quân y vận chuyển, thay vì trượt trên mặt đất.",
+      "reason": "Giữ ba hành vi trong game; nhất quán quân y."
+    },
+    {
+      "ordinal": 118,
+      "key": "- Orders to very large groups are now spread over several frames, so the click itself no longer makes the game stutter.",
+      "before": "- Lệnh cho nhóm rất lớn nay được phân bổ qua nhiều khung hình, nên thao tác nhấp không còn làm game giật.",
+      "after": "- Lệnh gửi đến nhóm quân rất đông nay được xử lý qua nhiều khung hình, vì thế thao tác nhấp chuột không còn làm game giật.",
+      "reason": "Mô tả đúng phân bổ xử lý lệnh; câu tự nhiên hơn."
+    },
+    {
+      "ordinal": 210,
+      "key": "- When the driver dies, a soldier who rides inside now takes over.",
+      "before": "- Khi lái xe tử trận, một binh sĩ ngồi bên trong nay tiếp quản.",
+      "after": "- Khi lái xe tử trận, một binh sĩ ngồi trong xe nay sẽ thay người đó lái.",
+      "reason": "Takes over ở đây là tiếp nhận vai trò lái xe, không phải tiếp quản đơn vị."
+    },
+    {
+      "ordinal": 116,
+      "key": "- On maps with a river, your new base now connects to your own supply route and not to a teammate's.",
+      "before": "- Trên bản đồ có sông, căn cứ mới của bạn nay kết nối với tuyến tiếp tế của bạn thay vì đồng đội.",
+      "after": "- Trên bản đồ có sông, căn cứ mới của bạn nay kết nối với tuyến tiếp tế riêng của bạn thay vì tuyến của đồng đội.",
+      "reason": "Giữ đối tượng tuyến tiếp tế trong vế sau."
+    },
+    {
+      "ordinal": 183,
+      "key": "- The name and the capture timer of a town now stand over the flag you have to hold.",
+      "before": "- Tên thị trấn và bộ đếm thời gian chiếm giữ nay hiển thị trên lá cờ cần giữ.",
+      "after": "- Tên thị trấn và đồng hồ chiếm giữ nay hiện phía trên lá cờ cần kiểm soát.",
+      "reason": "Stand over xác nhận vị trí UI phía trên cờ, không phải nằm trên vật thể cờ."
+    },
+    {
+      "ordinal": 164,
+      "key": "- The defeat screen no longer says that the enemy's HQ has fallen when it was yours.",
+      "before": "- Màn hình thất bại không còn báo sở chỉ huy địch thất thủ khi thực ra sở chỉ huy của bạn bị mất.",
+      "after": "- Màn hình thất bại không còn báo nhầm sở chỉ huy địch thất thủ khi đó thực ra là sở chỉ huy của bạn.",
+      "reason": "Diễn đạt lỗi thông báo nhầm phe."
+    },
+    {
+      "ordinal": 103,
+      "key": "- In very large online matches, players who joined should see less delay.",
+      "before": "- Trong các trận trực tuyến rất lớn, người tham gia phòng sẽ thấy độ trễ thấp hơn.",
+      "after": "- Trong các trận trực tuyến có quy mô rất lớn, người tham gia nay sẽ ít gặp độ trễ hơn.",
+      "reason": "Người tham gia trận, không chỉ phòng chờ."
+    },
+    {
+      "ordinal": 79,
+      "key": "- Fixed the build menu that kept flickering between two pages so that nothing could be bought.",
+      "before": "- Sửa lỗi menu xây dựng nhấp nháy qua lại giữa hai trang khiến không thể mua gì.",
+      "after": "- Sửa lỗi menu xây dựng liên tục chuyển qua lại giữa hai trang khiến không thể mua gì.",
+      "reason": "Nhấp nháy giữa các trang là lỗi giao diện chuyển lặp."
+    },
+    {
+      "ordinal": 215,
+      "key": "- When you hide the unit markers with F4, the game now tells you how to get them back.",
+      "before": "- Khi ẩn biểu tượng đơn vị bằng F4, game nay hướng dẫn cách hiển thị lại.",
+      "after": "- Khi ẩn ký hiệu đơn vị bằng F4, game nay hướng dẫn cách hiển thị lại.",
+      "reason": "Unit markers thống nhất nhãn ký hiệu đơn vị."
+    },
+    {
+      "ordinal": 98,
+      "key": "- In DEFEND, the FOB setting FAR now puts your forward base in front of your own HQ.",
+      "before": "- Trong PHÒNG THỦ, thiết lập căn cứ tiền phương XA nay đặt căn cứ trước sở chỉ huy của bạn.",
+      "after": "- Trong PHÒNG THỦ, tùy chọn XA của căn cứ tiền phương nay bố trí căn cứ đó ở phía trước sở chỉ huy của bạn.",
+      "reason": "FAR là tên tùy chọn, không phải tên căn cứ."
+    }
+  ],
+  "embedded": [
+    {
+      "ordinal": 250,
+      "line": 8,
+      "english": "- As the REBELS, you can now click a tunnel barracks in the tunnel view to select it, so you choose where a squad is trained.",
+      "before": "- Khi chơi phe NỔI DẬY, nay có thể nhấp vào doanh trại trong hầm trong chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội.",
+      "after": "- Khi chơi phe NỔI DẬY, bạn nay có thể nhấp vào doanh trại trong hầm ngay ở chế độ xem đường hầm để chọn nơi huấn luyện tiểu đội."
+    },
+    {
+      "ordinal": 250,
+      "line": 9,
+      "english": "- Point at a teammate's base or building to see whose it is.",
+      "before": "- Trỏ chuột vào căn cứ hoặc công trình đồng đội để biết chủ sở hữu.",
+      "after": "- Rê chuột lên căn cứ hoặc công trình của đồng đội để biết chúng thuộc về ai."
+    },
+    {
+      "ordinal": 250,
+      "line": 14,
+      "english": "- Fixed a save that never finished in long matches and froze the battle.",
+      "before": "- Sửa lỗi lưu không bao giờ hoàn tất trong trận dài và làm treo trận.",
+      "after": "- Sửa lỗi quá trình lưu không thể hoàn tất trong các trận dài, khiến trận đấu bị treo."
+    },
+    {
+      "ordinal": 250,
+      "line": 15,
+      "english": "- If a save ever gets stuck again, it now stops by itself after a few minutes and your battle goes on.",
+      "before": "- Nếu quá trình lưu lại bị kẹt, nay nó tự dừng sau vài phút và trận đấu tiếp tục.",
+      "after": "- Nếu quá trình lưu lại bị treo, game nay tự hủy quá trình đó sau vài phút để trận đấu tiếp tục."
+    },
+    {
+      "ordinal": 250,
+      "line": 18,
+      "english": "- Soldiers no longer turn into outlines after you load a save.",
+      "before": "- Binh sĩ không còn biến thành hình viền sau khi tải bản lưu.",
+      "after": "- Binh sĩ không còn chỉ hiện đường viền sau khi tải bản lưu."
+    },
+    {
+      "ordinal": 250,
+      "line": 20,
+      "english": "- Your Ctrl+number groups are now saved with the game.",
+      "before": "- Các nhóm Ctrl+số nay được lưu cùng trò chơi.",
+      "after": "- Các nhóm điều khiển gán bằng Ctrl+phím số nay được lưu cùng bản lưu trận đấu."
+    },
+    {
+      "ordinal": 250,
+      "line": 23,
+      "english": "- Soldiers now find their way out of houses with a walled yard. They no longer turn back at the gate again and again.",
+      "before": "- Binh sĩ nay tìm được lối ra khỏi nhà có sân tường bao, không còn liên tục quay lại trước cổng.",
+      "after": "- Binh sĩ nay tìm được lối ra khỏi những ngôi nhà có sân tường bao, không còn quay đầu liên tục tại cổng."
+    },
+    {
+      "ordinal": 250,
+      "line": 29,
+      "english": "- Soldiers you drop by rope over a mountain now come down on open ground beside it.",
+      "before": "- Binh sĩ được thả dây từ trên núi nay hạ xuống đất trống bên cạnh núi.",
+      "after": "- Khi thả binh sĩ bằng dây ở khu vực có núi, họ nay tiếp đất trên khoảng đất trống bên cạnh núi trong game."
+    },
+    {
+      "ordinal": 250,
+      "line": 30,
+      "english": "- The crew of a crashed helicopter no longer ends up inside a mountain or in a lake.",
+      "before": "- Kíp trực thăng bị rơi không còn xuất hiện trong núi hoặc hồ.",
+      "after": "- Kíp lái trực thăng gặp nạn không còn xuất hiện bên trong núi hoặc dưới hồ."
+    },
+    {
+      "ordinal": 250,
+      "line": 31,
+      "english": "- You can now click soldiers on their heads and arms too.",
+      "before": "- Nay có thể nhấp cả đầu và tay binh sĩ.",
+      "after": "- Nay có thể chọn binh sĩ bằng cách nhấp vào cả đầu và cánh tay của họ."
+    },
+    {
+      "ordinal": 250,
+      "line": 47,
+      "english": "- A squad that falls back because its morale broke now says so.",
+      "before": "- Tiểu đội rút lui do mất sĩ khí nay hiển thị lý do.",
+      "after": "- Tiểu đội nay hiển thị lý do nếu phải rút lui vì sĩ khí sụp đổ."
+    },
+    {
+      "ordinal": 250,
+      "line": 43,
+      "english": "- Wounded soldiers now crawl to cover and lie on the stretcher when medics carry them. They no longer slide over the ground.",
+      "before": "- Thương binh nay bò tới chỗ nấp, nằm trên cáng khi nhân viên quân y vận chuyển, không còn trượt trên mặt đất.",
+      "after": "- Thương binh nay bò vào chỗ nấp và nằm trên cáng khi được quân y vận chuyển, thay vì trượt trên mặt đất."
+    },
+    {
+      "ordinal": 250,
+      "line": 56,
+      "english": "- Orders to very large groups are now spread over several frames, so the click itself no longer makes the game stutter.",
+      "before": "- Lệnh cho nhóm rất lớn nay được phân bổ qua nhiều khung hình, nên thao tác nhấp không còn làm game giật.",
+      "after": "- Lệnh gửi đến nhóm quân rất đông nay được xử lý qua nhiều khung hình, vì thế thao tác nhấp chuột không còn làm game giật."
+    },
+    {
+      "ordinal": 250,
+      "line": 73,
+      "english": "- When the driver dies, a soldier who rides inside now takes over.",
+      "before": "- Khi lái xe tử trận, một binh sĩ ngồi bên trong nay tiếp quản.",
+      "after": "- Khi lái xe tử trận, một binh sĩ ngồi trong xe nay sẽ thay người đó lái."
+    },
+    {
+      "ordinal": 250,
+      "line": 91,
+      "english": "- On maps with a river, your new base now connects to your own supply route and not to a teammate's.",
+      "before": "- Trên bản đồ có sông, căn cứ mới của bạn nay kết nối với tuyến tiếp tế của bạn thay vì đồng đội.",
+      "after": "- Trên bản đồ có sông, căn cứ mới của bạn nay kết nối với tuyến tiếp tế riêng của bạn thay vì tuyến của đồng đội."
+    },
+    {
+      "ordinal": 250,
+      "line": 92,
+      "english": "- The name and the capture timer of a town now stand over the flag you have to hold.",
+      "before": "- Tên thị trấn và bộ đếm thời gian chiếm giữ nay hiển thị trên lá cờ cần giữ.",
+      "after": "- Tên thị trấn và đồng hồ chiếm giữ nay hiện phía trên lá cờ cần kiểm soát."
+    },
+    {
+      "ordinal": 250,
+      "line": 104,
+      "english": "- The defeat screen no longer says that the enemy's HQ has fallen when it was yours.",
+      "before": "- Màn hình thất bại không còn báo sở chỉ huy địch thất thủ khi thực ra sở chỉ huy của bạn bị mất.",
+      "after": "- Màn hình thất bại không còn báo nhầm sở chỉ huy địch thất thủ khi đó thực ra là sở chỉ huy của bạn."
+    },
+    {
+      "ordinal": 250,
+      "line": 109,
+      "english": "- In very large online matches, players who joined should see less delay.",
+      "before": "- Trong các trận trực tuyến rất lớn, người tham gia phòng sẽ thấy độ trễ thấp hơn.",
+      "after": "- Trong các trận trực tuyến có quy mô rất lớn, người tham gia nay sẽ ít gặp độ trễ hơn."
+    },
+    {
+      "ordinal": 250,
+      "line": 117,
+      "english": "- Fixed the build menu that kept flickering between two pages so that nothing could be bought.",
+      "before": "- Sửa lỗi menu xây dựng nhấp nháy qua lại giữa hai trang khiến không thể mua gì.",
+      "after": "- Sửa lỗi menu xây dựng liên tục chuyển qua lại giữa hai trang khiến không thể mua gì."
+    },
+    {
+      "ordinal": 250,
+      "line": 126,
+      "english": "- When you hide the unit markers with F4, the game now tells you how to get them back.",
+      "before": "- Khi ẩn biểu tượng đơn vị bằng F4, game nay hướng dẫn cách hiển thị lại.",
+      "after": "- Khi ẩn ký hiệu đơn vị bằng F4, game nay hướng dẫn cách hiển thị lại."
+    },
+    {
+      "ordinal": 250,
+      "line": 102,
+      "english": "- In DEFEND, the FOB setting FAR now puts your forward base in front of your own HQ.",
+      "before": "- Trong PHÒNG THỦ, thiết lập căn cứ tiền phương XA nay đặt căn cứ trước sở chỉ huy của bạn.",
+      "after": "- Trong PHÒNG THỦ, tùy chọn XA của căn cứ tiền phương nay bố trí căn cứ đó ở phía trước sở chỉ huy của bạn."
+    }
+  ],
+  "render_variants": [],
+  "revision_count": 22,
+  "new_count": 0,
+  "notes": "Đối chiếu thông báo .277 chính thức và QA các điểm chưa tự nhiên trong file được cung cấp; không điều chỉnh mô tả kỹ thuật vũ khí."
+}
