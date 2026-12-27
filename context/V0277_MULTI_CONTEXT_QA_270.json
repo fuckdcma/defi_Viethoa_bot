@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "checked_main": "da1ed51e1b8e32614622ac2c430353ebfa5a4b52",
+  "source_pot": "eaa95fe48d86de14a4e34e09bba048c2725366cd",
+  "scope": "Exact context comparison, reviewed 268 short multi-context keys outside prior overrides and all file-specific context labels (only NEW not already handled; same meaning). Detailed spot checks listed, no runtime claims.",
+  "edits": [
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 3165,
+      "key": "MEDEVACS",
+      "before": "TẢI THƯƠNG",
+      "after": "TỔ TẢI THƯƠNG",
+      "reason": "Exact .277 POT outpost_panel.gd:86/96 and tooltip at 98 explicitly describes a pair who fetch a wounded man. hover_plate.gd:691 uses counted group; label refers to personnel team, not abstract evacuation action."
+    }
+  ],
+  "context_candidates_added": 2,
+  "retained": [
+    {
+      "key": "GOLD STANDARD",
+      "reason": "Primary palette list 0.1.275 Game:128 explicitly names Soft Gold, Neutral, Ember, Silver, Storm, Dramatic, Gold Standard. VÀNG CHUẨN is palette name, not generic gold-standard idiom."
+    },
+    {
+      "key": "ROCKETS",
+      "reason": "Campaign map guns context labels count ordnance categories beside MISSILES, SHELLS, BOMBS and model names; no evidence to apply mission-specific rocket artillery wording globally."
+    },
+    {
+      "key": "NEW",
+      "reason": "New .277 file-specific patch note context remains same ordinary meaning MỚI."
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}

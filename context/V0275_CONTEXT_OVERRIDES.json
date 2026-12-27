@@ -2989,6 +2989,74 @@
         }
       ],
       "notes": "New .277 POT exact ui context at core/patch_notes.gd:43, patch category 'New, Saves, Soldiers'. Existing script context perf_zoom_page.gd:94 means performance savings; keep TIẾT KIỆM flat. Do not apply globally, actual loader NOT_TESTED."
+    },
+    {
+      "english": "GENERAL",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 2163,
+          "vi": "TƯỚNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json",
+            "scripts/ui/after_action.gd:755"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/general_league_board.gd:29"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "CHỈ HUY AI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "General League UI names AI commander in standings; script includes character addressing general and after-action, keep TƯỚNG flat. Exact registered ui context."
+    },
+    {
+      "english": "SUPPRESSION",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4883,
+          "vi": "MỨC ĐỘ BỊ CHẾ ÁP"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/sandbox_squads.gd:174",
+            "scripts/ui/ui_guide_sandbox.gd:167"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:111"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "CHẾ ÁP",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "Wiki heading names suppression mechanic; script meter labels amount of suppression. Keep MỨC ĐỘ BỊ CHẾ ÁP flat, shorter topic in exact UI context."
     }
   ],
   "rendered_example_candidates": [
@@ -3061,5 +3129,5 @@
       "notes": "Illustrative combined output only; source fragment exact, actual concatenation callsite not confirmed. Do not remove apostrophe or alter whitespace in flat primary before loader/context proof."
     }
   ],
-  "checked_main": "9895cb3fff33f7cc42d5bd672f62287e87110b04"
+  "checked_main": "da1ed51e1b8e32614622ac2c430353ebfa5a4b52"
 }
