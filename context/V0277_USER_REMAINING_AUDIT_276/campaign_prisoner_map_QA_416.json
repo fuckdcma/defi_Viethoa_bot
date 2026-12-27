@@ -1,0 +1,80 @@
+{
+  "build": "27690032",
+  "scope": "Campaign prisoner map and arrival status labels.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1691,
+      "english": "SEEN %s AGO",
+      "old_vi": "PHÁT HIỆN %s TRƯỚC",
+      "new_vi": "PHÁT HIỆN CÁCH ĐÂY %s",
+      "reason": "Time relative to observation in map label, Chinese %s 前发现.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 284047
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "147",
+          "type": "String",
+          "line": 286333
+        },
+        {
+          "script": "res://scripts/ui/pen_mark.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 324359
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2396,
+      "english": "WITH THE HQ'S NEXT LORRY",
+      "old_vi": "VỚI CHUYẾN XE TẢI TIẾP THEO CỦA SỞ CHỈ HUY",
+      "new_vi": "THEO XE TIẾP TẾ KẾ TIẾP CỦA SỞ CHỈ HUY",
+      "reason": "Prisoner movement and next transport trip; use established supply lorry wording and natural Vietnamese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 280637
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 284027
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 286601
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 246,
+      "english": "%d OF OURS HELD",
+      "old_vi": "%d QUÂN TA BỊ GIỮ",
+      "new_vi": "%d QUÂN TA BỊ GIAM GIỮ",
+      "reason": "Explicit own personnel held in prisoner map, not territory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 284051
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
