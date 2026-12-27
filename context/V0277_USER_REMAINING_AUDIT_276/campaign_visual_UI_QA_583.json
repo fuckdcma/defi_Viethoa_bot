@@ -1,0 +1,328 @@
+{
+  "scope": "Review campaign map/top bar/setup/prisoner and resource display labels, tutorial control headings, and non-weapon visual developer panel; no source mechanics edits. Exact source slices and existing candidate values, not a game runtime test.",
+  "distinct_existing_keys_reviewed": 520,
+  "source_constant_refs_by_script": {
+    "campaign_prisoners_panel.gdc": 49,
+    "dev_panel.gdc": 175,
+    "campaign_page.gdc": 50,
+    "campaign_staff.gdc": 42,
+    "campaign_arrivals.gdc": 23,
+    "campaign_top_bar.gdc": 86,
+    "campaign_note.gdc": 23,
+    "campaign_base_panel.gdc": 29,
+    "campaign_supply_card.gdc": 29,
+    "campaign_delivery.gdc": 7,
+    "campaign_map.gdc": 13,
+    "coach_screen.gdc": 2,
+    "coach.gdc": 15,
+    "campaign_diary_panel.gdc": 13,
+    "war_table.gdc": 1,
+    "campaign_map_supply.gdc": 1,
+    "campaign_map_staff.gdc": 4
+  },
+  "source_constant_refs_reviewed": 562,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 263,
+      "english": "+%d MORE",
+      "old_vi": "THÊM +%d",
+      "new_vi": "+%d NỮA",
+      "reason": "Four exact compact count overflow labels; avoid redundant THÊM plus sign. Preserve explicit + and numeric placeholder.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "124",
+          "type": "String",
+          "line": 286241
+        },
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "198",
+          "type": "String",
+          "line": 287890
+        },
+        {
+          "script": "res://scripts/ui/front_reserve_chip.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 306355
+        },
+        {
+          "script": "res://scripts/ui/tent_care_list.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 339425
+        }
+      ],
+      "chinese_reference": "另有 %d 人"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2396,
+      "english": "WITH THE HQ'S NEXT LORRY",
+      "old_vi": "THEO XE TIẾP TẾ KẾ TIẾP CỦA SỞ CHỈ HUY",
+      "new_vi": "THEO CHUYẾN XE TIẾP TẾ TỚI CỦA SỞ CHỈ HUY",
+      "reason": "Three exact campaign prisoner/transport labels. Clarify next truck and avoid repeated TIẾP.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 280637
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_pens.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 284027
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 286601
+        }
+      ],
+      "chinese_reference": "随指挥部的下一辆卡车"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 205,
+      "english": "%d changed · %d exposed · %s · %s%s%s   [%s closes · ` flips]",
+      "old_vi": "%d thay đổi · %d lộ diện · %s · %s%s%s   [%s đóng · ` chuyển]",
+      "new_vi": "%d đã đổi · %d mục chỉnh được · %s · %s%s%s   [%s đóng · ` chuyển]",
+      "reason": "dev_panel #606 developer setting count, exposed means available to adjust rather than revealed visually. Preserve placeholder order and spaces.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "606",
+          "type": "String",
+          "line": 300794
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 625,
+      "english": "A slot pinned to what is on screen · ` flips against it",
+      "old_vi": "Đã ghim ô A vào nội dung đang hiện trên màn hình · phím ` đổi sang đối chiếu",
+      "new_vi": "Đã ghim trạng thái hiện tại vào ô A · phím ` để đối chiếu",
+      "reason": "dev_panel #647 A/B visual baseline capture. Current translation reverses what is pinned.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "647",
+          "type": "String",
+          "line": 300950
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1468,
+      "english": "MEASURE off after %ds idle · the cap is back on",
+      "old_vi": "Đã tắt ĐO sau %d giây không thao tác · giới hạn FPS đã bật lại",
+      "new_vi": "Đã tắt đo hiệu năng sau %d giây không thao tác · giới hạn FPS đã bật lại",
+      "reason": "dev_panel #555–556 measures performance cost with FPS uncapped, not distance. Full message unambiguous.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "657",
+          "type": "String",
+          "line": 300994
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1897,
+      "english": "shaders/desert_ground.gdshader  the terrain grade",
+      "old_vi": "shaders/desert_ground.gdshader  độ dốc địa hình",
+      "new_vi": "shaders/desert_ground.gdshader  chỉnh màu địa hình",
+      "reason": "dev_panel #297 terrain colour and #439 film & grade support colour grading, not terrain slope. Preserve shader filename.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "298",
+          "type": "String",
+          "line": 299586
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1910,
+      "english": "shaders/water.gdshader  the caustics block",
+      "old_vi": "shaders/water.gdshader  khối hiệu ứng tụ quang dưới nước",
+      "new_vi": "shaders/water.gdshader  khối tạo vân sáng khúc xạ",
+      "reason": "dev_panel #367 water · caustics already translates as vân sáng khúc xạ; same shader effect in description.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "368",
+          "type": "String",
+          "line": 299886
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2010,
+      "english": "stone snow · %s",
+      "old_vi": "đá tuyết · %s",
+      "new_vi": "tuyết phủ đá · %s",
+      "reason": "dev_panel #343 stone category and #346 snow material effect: snow on stone, not a stone type.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "346",
+          "type": "String",
+          "line": 299790
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2095,
+      "english": "terrain craters · %s",
+      "old_vi": "hố đạn trên địa hình · %s",
+      "new_vi": "hố nổ trên địa hình · %s",
+      "reason": "dev_panel #325 distinguishes craters from #327 bullet pits. Existing Craters in map = Hố nổ.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "325",
+          "type": "String",
+          "line": 299698
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2524,
+      "english": "water · waves & swell",
+      "old_vi": "nước · sóng và gợn lớn",
+      "new_vi": "nước · sóng và sóng lừng",
+      "reason": "dev_panel #361 adjacent water surface and sheen labels; swell is rolling water wave, not simply a big ripple.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "361",
+          "type": "String",
+          "line": 299858
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "NEEDS MEN",
+      "base_vi": "Cần lính",
+      "proposed_vi": "Cần quân",
+      "reason": "campaign_base_panel #173–180 resource/requirements status; near MEN and NOT ENOUGH MANPOWER. Avoid just Cần lính, distinguish required personnel from army cap.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 280405
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN A SIDE IN ONE BATTLE",
+      "base_vi": "Lính mỗi phe trong một trận",
+      "proposed_vi": "Quân số mỗi phe trong một trận",
+      "reason": "campaign_page #221 game setup cap; Chinese 单场战斗每方兵力. Counts personnel by faction, consistent with MEN.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "221",
+          "type": "String",
+          "line": 285521
+        }
+      ],
+      "chinese_reference": "单场战斗每方兵力",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE CITY IN ITS RIVER, BRIDGES",
+      "base_vi": "Thành phố, sông và cầu",
+      "proposed_vi": "Thành phố giữa sông, có cầu",
+      "reason": "campaign_page #79 map preset, official Chinese 河中之城与桥梁 specifies city in its river, not a generic list of terrain.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 285849
+        }
+      ],
+      "chinese_reference": "河中之城与桥梁",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "new_context_collisions": [
+    {
+      "key": "MEASURE",
+      "current_vi": "Đo khoảng cách",
+      "reason": "Exact dev_panel #555–556 means enable performance measurement with uncapped FPS; sandbox and guide references use distance measurement. Flat dictionary value Đo khoảng cách only fits the latter. Keep release unchanged; need context-aware UI evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "555",
+          "type": "String",
+          "line": 300630
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 331437
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "203",
+          "type": "String",
+          "line": 343447
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
+    },
+    {
+      "key": "MIX",
+      "current_vi": "Thành phần",
+      "reason": "Exact campaign staff #243 unit composition (official 兵种倾向) versus dev_panel #220 rendering blend mode alongside ADDITIVE, SCREEN, SOFTLIGHT, REPLACE. Cannot globally translate both without context binding.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 287308
+        },
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "220",
+          "type": "String",
+          "line": 299302
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
+    }
+  ],
+  "existing_screen_collision": "Previously documented in QA310; not a new discovery.",
+  "active_base_proposals": 688,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

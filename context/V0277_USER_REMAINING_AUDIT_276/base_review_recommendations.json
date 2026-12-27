@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 685,
+  "proposed_count": 690,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -14178,6 +14178,90 @@
       ],
       "chinese_reference": "头儿",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NEEDS MEN",
+      "base_vi": "Cần lính",
+      "proposed_vi": "Cần quân",
+      "reason": "campaign_base_panel #173–180 resource/requirements status; near MEN and NOT ENOUGH MANPOWER. Avoid just Cần lính, distinguish required personnel from army cap.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 280405
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MEN A SIDE IN ONE BATTLE",
+      "base_vi": "Lính mỗi phe trong một trận",
+      "proposed_vi": "Quân số mỗi phe trong một trận",
+      "reason": "campaign_page #221 game setup cap; Chinese 单场战斗每方兵力. Counts personnel by faction, consistent with MEN.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "221",
+          "type": "String",
+          "line": 285521
+        }
+      ],
+      "chinese_reference": "单场战斗每方兵力",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THE CITY IN ITS RIVER, BRIDGES",
+      "base_vi": "Thành phố, sông và cầu",
+      "proposed_vi": "Thành phố giữa sông, có cầu",
+      "reason": "campaign_page #79 map preset, official Chinese 河中之城与桥梁 specifies city in its river, not a generic list of terrain.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 285849
+        }
+      ],
+      "chinese_reference": "河中之城与桥梁",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "they go there. Right-click one of them for ATTACK MOVE, then click where: ",
+      "base_vi": "quân đang chọn sẽ tới đó. Muốn vừa tiến vừa đánh, nhấn chuột phải vào một lính, chọn lệnh rồi nhấn vào điểm đến. ",
+      "proposed_vi": "quân đang chọn sẽ tới đó. Nhấn chuột phải vào một lính, chọn Vừa tiến vừa đánh rồi nhấn vào điểm đến: ",
+      "reason": "Restore explicit displayed command name and colon joining next fragment; exact button text in current candidate.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 308169
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "referenced_ui_key": "ATTACK MOVE",
+      "referenced_ui_vi": "Vừa tiến vừa đánh"
+    },
+    {
+      "english": "a trench. Or SECURE AREA: scroll or right-drag the circle, click, and they ",
+      "base_vi": "hào. Muốn ra lệnh Giữ khu vực, cuộn con lăn hoặc kéo bằng chuột phải để chỉnh vòng. Nhấn chuột để quân ",
+      "proposed_vi": "hào. Hoặc chọn Kiểm soát khu vực: cuộn con lăn hoặc kéo bằng chuột phải để chỉnh vòng, nhấn chuột rồi quân ",
+      "reason": "Exact translated button label is Kiểm soát khu vực, not Giữ khu vực; maintain colon and joined continuation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 308177
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "referenced_ui_key": "SECURE AREA",
+      "referenced_ui_vi": "Kiểm soát khu vực"
     }
   ],
   "context_collisions": [
@@ -16610,6 +16694,52 @@
         }
       ],
       "status": "SHARED_SOURCE_CONTEXT_PENDING"
+    },
+    {
+      "key": "MEASURE",
+      "current_vi": "Đo khoảng cách",
+      "reason": "Exact dev_panel #555–556 means enable performance measurement with uncapped FPS; sandbox and guide references use distance measurement. Flat dictionary value Đo khoảng cách only fits the latter. Keep release unchanged; need context-aware UI evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "555",
+          "type": "String",
+          "line": 300630
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 331437
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "203",
+          "type": "String",
+          "line": 343447
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
+    },
+    {
+      "key": "MIX",
+      "current_vi": "Thành phần",
+      "reason": "Exact campaign staff #243 unit composition (official 兵种倾向) versus dev_panel #220 rendering blend mode alongside ADDITIVE, SCREEN, SOFTLIGHT, REPLACE. Cannot globally translate both without context binding.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 287308
+        },
+        {
+          "script": "res://scripts/ui/dev_panel.gdc",
+          "constant": "220",
+          "type": "String",
+          "line": 299302
+        }
+      ],
+      "status": "SHARED_SOURCE_CONTEXT_PENDING"
     }
   ],
   "superseded_proposals": [
@@ -16677,8 +16807,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 576,
-    "new": 3,
+    "seq": 586,
+    "new": 2,
     "V02_frozen": true
   }
 }

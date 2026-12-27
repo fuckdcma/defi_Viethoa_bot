@@ -227,7 +227,7 @@
   "old_hotfix_MARK_mismatches_merged": 0,
   "runtime": "NOT_TESTED_NEW_MERGE",
   "scope": "Source references establish constant occurrences, not runtime display sinks. Pending entries are not treated as unnecessary. Release and packaged vi.json preserved.",
-  "base_review_proposals": 685,
+  "base_review_proposals": 690,
   "context_collision_reviews": 39,
   "official_remaining_status_counts": {
     "KEEP_FORMAT_UNIT_HOTKEY": 20,
@@ -5492,5 +5492,99 @@
     "prior_delta_ledger": "V02_exact_delta_QA_562.json (previous scratch only)",
     "latest_scratch_sha256": "0eea8808f7f67bfd9226135600d5e738c66295512885c3dc55265b7fdd2c5f4c",
     "runtime": "NOT_TESTED"
+  },
+  "campaign_visual_UI_QA_583": {
+    "distinct_existing_keys_reviewed": 520,
+    "source_constant_refs_reviewed": 562,
+    "active_base_proposals": 688,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "canonical_revisions": 10,
+    "new_base_proposals": 3,
+    "new_context_collisions": 2
+  },
+  "overlay_regression_QA_584": {
+    "build": "27690032",
+    "scope": "Independent canonical overlay and non-weapon campaign/visual UI wording polish; standalone scratch only, no actual game runtime tested.",
+    "entries": 27005,
+    "source_sha256": "e15fd7b0ad06eda29283b6fe65aff0653e9ee6e935005ede5119a8fa9f7f4254",
+    "base_proposals": 688,
+    "canonical_revisions": 10,
+    "new_base_review_proposals_applied": 3,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 2233,
+    "prior_total_values_unchanged": 26992,
+    "per_take_imported": 0,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "incremental_QA_585": {
+    "incremental_changed_values": 13,
+    "new_numeric_discrepancies": 0,
+    "new_MARK_discrepancies": 0,
+    "new_structure_discrepancies": 0,
+    "V02_to_scratch": {
+      "new_keys": 1403,
+      "changed_existing": 1060,
+      "unchanged": 24542,
+      "removed": 0,
+      "source_identical": 25
+    },
+    "scratch_sha256": "e15fd7b0ad06eda29283b6fe65aff0653e9ee6e935005ede5119a8fa9f7f4254",
+    "actual_standalone_Godot_accepted": 27005,
+    "loader_errors": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "help_binding_QA_586": {
+    "verified_existing": 10,
+    "new_base_proposals": 2,
+    "active_base_proposals": 690,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "overlay_regression_QA_587": {
+    "build": "27690032",
+    "scope": "Independent canonical overlay and non-weapon help label binding polish; standalone scratch only, no actual game runtime tested.",
+    "entries": 27005,
+    "source_sha256": "fb9931701ef3f87f19ec27dbeaafc2c177c1cf390c523ae50e26685e31380c49",
+    "base_proposals": 690,
+    "canonical_revisions": 0,
+    "new_base_review_proposals_applied": 2,
+    "canonical_exact_matches": 24676,
+    "canonical_definition_marker_stripped": 96,
+    "prior_other_scratch_values_unchanged": 2233,
+    "prior_total_values_unchanged": 27003,
+    "per_take_imported": 0,
+    "superseded_active_overlap": 0,
+    "V02_frozen": true,
+    "native_runtime": "NOT_TESTED"
+  },
+  "incremental_QA_588": {
+    "incremental_changed_values": 15,
+    "new_numeric_discrepancies": 0,
+    "new_MARK_discrepancies": 0,
+    "new_structure_discrepancies": 0,
+    "V02_to_scratch": {
+      "new_keys": 1403,
+      "changed_existing": 1062,
+      "unchanged": 24540,
+      "removed": 0,
+      "source_identical": 25
+    },
+    "scratch_sha256": "fb9931701ef3f87f19ec27dbeaafc2c177c1cf390c523ae50e26685e31380c49",
+    "actual_standalone_Godot_accepted": 27005,
+    "loader_errors": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "incremental_width_QA_589": {
+    "measured": 15,
+    "new_missing_glyphs": 0,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true,
+    "new_short_width_warnings": 0
   }
 }

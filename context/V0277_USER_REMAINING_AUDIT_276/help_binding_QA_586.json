@@ -1,0 +1,192 @@
+{
+  "scope": "Exact help panel fragmented text and command-name consistency; source display strings only, no new gameplay mechanics.",
+  "existing_bindings_verified": [
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 308449
+        },
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 308453
+        }
+      ],
+      "label": "SUPPLY LORRY",
+      "effective_label": "Xe tiếp tế",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": true
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 308417
+        }
+      ],
+      "label": "NO MEN",
+      "effective_label": "Thiếu quân",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 308201
+        }
+      ],
+      "label": "ATTACK MOVE",
+      "effective_label": "Vừa tiến vừa đánh",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 308201
+        }
+      ],
+      "label": "DEFEND",
+      "effective_label": "PHÒNG THỦ",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 308225
+        }
+      ],
+      "label": "CREATE SQUAD",
+      "effective_label": "Lập tiểu đội",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 308253
+        }
+      ],
+      "label": "DETACH",
+      "effective_label": "Tách rời",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 308273
+        }
+      ],
+      "label": "FORWARD BASE",
+      "effective_label": "Căn cứ tiền phương",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 308273
+        }
+      ],
+      "label": "BARRACKS",
+      "effective_label": "Doanh trại",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 308273
+        }
+      ],
+      "label": "BASE",
+      "effective_label": "Căn cứ",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    },
+    {
+      "source_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "131",
+          "type": "String",
+          "line": 308293
+        }
+      ],
+      "label": "SUPPLY",
+      "effective_label": "Tiếp tế",
+      "binding": "MATCH_CASE_INSENSITIVE",
+      "fragment_join": false
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "they go there. Right-click one of them for ATTACK MOVE, then click where: ",
+      "base_vi": "quân đang chọn sẽ tới đó. Muốn vừa tiến vừa đánh, nhấn chuột phải vào một lính, chọn lệnh rồi nhấn vào điểm đến. ",
+      "proposed_vi": "quân đang chọn sẽ tới đó. Nhấn chuột phải vào một lính, chọn Vừa tiến vừa đánh rồi nhấn vào điểm đến: ",
+      "reason": "Restore explicit displayed command name and colon joining next fragment; exact button text in current candidate.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 308169
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "referenced_ui_key": "ATTACK MOVE",
+      "referenced_ui_vi": "Vừa tiến vừa đánh"
+    },
+    {
+      "english": "a trench. Or SECURE AREA: scroll or right-drag the circle, click, and they ",
+      "base_vi": "hào. Muốn ra lệnh Giữ khu vực, cuộn con lăn hoặc kéo bằng chuột phải để chỉnh vòng. Nhấn chuột để quân ",
+      "proposed_vi": "hào. Hoặc chọn Kiểm soát khu vực: cuộn con lăn hoặc kéo bằng chuột phải để chỉnh vòng, nhấn chuột rồi quân ",
+      "reason": "Exact translated button label is Kiểm soát khu vực, not Giữ khu vực; maintain colon and joined continuation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 308177
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "referenced_ui_key": "SECURE AREA",
+      "referenced_ui_vi": "Kiểm soát khu vực"
+    }
+  ],
+  "active_base_proposals": 690,
+  "V02_frozen": true,
+  "runtime": "NOT_TESTED"
+}
