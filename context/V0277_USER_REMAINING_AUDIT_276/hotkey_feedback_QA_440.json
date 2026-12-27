@@ -1,0 +1,120 @@
+{
+  "build": "27690032",
+  "scope": "Exact generic keyboard configuration status and diagnostic labels; no code or behavior changes.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 7,
+      "english": "  %s has no key now.",
+      "old_vi": "  %s hiện chưa được gán phím.",
+      "new_vi": "  %s hiện không còn phím gán.",
+      "reason": "Exact post-change status; preserve two leading spaces.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 310315
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 106,
+      "english": "%d of them are left with no key.",
+      "old_vi": "%d mục trong số đó chưa có phím.",
+      "new_vi": "%d lệnh trong số đó không còn phím gán.",
+      "reason": "Several commands lose binding as result of reassignment, not merely not previously configured.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "138",
+          "type": "String",
+          "line": 309875
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 154,
+      "english": "%s are left with no key.",
+      "old_vi": "%s không còn phím được gán.",
+      "new_vi": "%s không còn phím gán.",
+      "reason": "Plural equivalent status; Vietnamese number-neutral.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 309867
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 175,
+      "english": "%s is left with no key.",
+      "old_vi": "%s chưa được gán phím.",
+      "new_vi": "%s không còn phím gán.",
+      "reason": "Conflict dialog resulting loss of existing key, official 将不再.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 309859
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 587,
+      "english": "a command's name is cut short in the list: %s",
+      "old_vi": "tên mệnh lệnh bị cắt ngắn trong danh sách: %s",
+      "new_vi": "tên lệnh bị cắt ngắn trong danh sách: %s",
+      "reason": "Keyboard list label; consistent with name in keyboard graphic.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 309839
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 588,
+      "english": "a command's word is cut short on its key: %s",
+      "old_vi": "chữ mệnh lệnh bị cắt ngắn trên phím: %s",
+      "new_vi": "tên lệnh bị cắt ngắn trên phím: %s",
+      "reason": "Keyboard graphic labels command name.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "187",
+          "type": "String",
+          "line": 309971
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 624,
+      "english": "a section's name is longer than the list: %s",
+      "old_vi": "tên phân đội vượt quá độ rộng danh sách: %s",
+      "new_vi": "tên nhóm lệnh vượt quá độ rộng danh sách: %s",
+      "reason": "Hotkey category section, not a military subunit.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "130",
+          "type": "String",
+          "line": 309847
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

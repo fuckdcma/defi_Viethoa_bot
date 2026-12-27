@@ -1,0 +1,138 @@
+{
+  "build": "27690032",
+  "scope": "Generic keyboard and mode UI labels; review-only, release preserved.",
+  "new_base_proposals": [
+    {
+      "english": "LEAVE BOTH",
+      "base_vi": "Giữ cả hai",
+      "proposed_vi": "Giữ nguyên cả hai",
+      "reason": "Hotkey conflict dialog option preserves both existing bindings, official 保持原样.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "209",
+          "type": "String",
+          "line": 310023
+        }
+      ],
+      "official_zh": "保持原样",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SWAP",
+      "base_vi": "Đổi chỗ",
+      "proposed_vi": "Hoán đổi",
+      "reason": "Keyboard assignment swaps bindings, not literal physical position.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hotkeys_page.gdc",
+          "constant": "207",
+          "type": "String",
+          "line": 310015
+        }
+      ],
+      "official_zh": "互换",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEIR OWN ORDER",
+      "base_vi": "Mệnh lệnh của họ.",
+      "proposed_vi": "Lệnh riêng của đơn vị",
+      "reason": "Guide heading for the selected units own specific command, not someone else issuing orders.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "301",
+          "type": "String",
+          "line": 348041
+        }
+      ],
+      "official_zh": "专属指令",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SECURE AREA",
+      "base_vi": "Giữ khu vực",
+      "proposed_vi": "Kiểm soát khu vực",
+      "reason": "Exact game command label matched official 控制区域, distinct from a simple hold-position command.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/field_order.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 15366
+        },
+        {
+          "script": "res://scripts/ai/standing_order.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 31513
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 337557
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 347553
+        }
+      ],
+      "official_zh": "控制区域",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "ECHELON",
+      "base_vi": "Tướng Echelon",
+      "proposed_vi": "ECHELON",
+      "reason": "Named AI commander preset, same exact designation in roster and campaign page beside CLASSIC; preserve codename without adding military rank.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/front_bots.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 179505
+        },
+        {
+          "script": "res://scripts/logistics/frontal_general.gdc",
+          "constant": "338",
+          "type": "String",
+          "line": 182157
+        },
+        {
+          "script": "res://scripts/logistics/general_roster.gdc",
+          "constant": "292",
+          "type": "String",
+          "line": 211373
+        },
+        {
+          "script": "res://scripts/ui/campaign_page.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 285313
+        }
+      ],
+      "official_zh": "梯队",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "multiplayer",
+      "base_vi": "Chơi mạng",
+      "proposed_vi": "Nhiều người chơi",
+      "reason": "Patch-note heading matches actual multiplayer menu name.",
+      "script_refs": [],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
+      "patch_note_refs": [
+        {
+          "version": "0.1.240",
+          "line": 8
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
