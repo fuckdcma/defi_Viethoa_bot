@@ -1,0 +1,270 @@
+{
+  "build": "27690032",
+  "scope": "Post-match narrative and keyboard labels, exact source and official language reference, not game mechanics.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 17,
+      "english": " %s was the last of it to fall, at %s.",
+      "old_vi": " %s là vị trí cuối cùng thất thủ, tại %s.",
+      "new_vi": " %s là người cuối cùng của phân đội gục xuống, lúc %s.",
+      "reason": "Adjacent section wiped out report and Chinese specify last person, second argument time, not location.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "298",
+          "type": "String",
+          "line": 276375
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 75,
+      "english": "%d in %d seconds",
+      "old_vi": "%d trong %d giây",
+      "new_vi": "Hạ gục %d người trong %d giây",
+      "reason": "Event heading with explicit number of persons downed and elapsed time; official Chinese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "294",
+          "type": "String",
+          "line": 276359
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 102,
+      "english": "%d of ours in %d seconds",
+      "old_vi": "%d quân ta trong %d giây",
+      "new_vi": "%d quân ta gục trong %d giây",
+      "reason": "Paired heading for own-side event, official Chinese.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "296",
+          "type": "String",
+          "line": 276367
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 164,
+      "english": "%s fell",
+      "old_vi": "%s đã gục",
+      "new_vi": "%s đã tử trận",
+      "reason": "Immediately followed by was killed at; official 阵亡 confirms death state.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "321",
+          "type": "String",
+          "line": 276479
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 195,
+      "english": "%s of %s",
+      "old_vi": "%s trên %s",
+      "new_vi": "phía %s của %s",
+      "reason": "Location phrase beside northeast/southeast, official direction relative to a position. Current translation uses encima/on rather than relative direction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "395",
+          "type": "String",
+          "line": 276791
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 212,
+      "english": "%s taken",
+      "old_vi": "%s đã chiếm",
+      "new_vi": "Đã chiếm %s",
+      "reason": "AAR event marks captured location, official 夺取据点 %s; other campaign_will reference is compatible.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_will.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 173581
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "337",
+          "type": "String",
+          "line": 276543
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 346,
+      "english": "After",
+      "old_vi": "Sau",
+      "new_vi": "Sau trận",
+      "reason": "Post-battle timeline section, official 战斗结束后.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "357",
+          "type": "String",
+          "line": 276631
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 510,
+      "english": "brought %d %s back",
+      "old_vi": "đã đưa %d %s trở về",
+      "new_vi": "đã cứu %d %s",
+      "reason": "AAR medic event, official 救起, not transported back.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "373",
+          "type": "String",
+          "line": 276703
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1551,
+      "english": "put down %d",
+      "old_vi": "đặt %d đơn vị",
+      "new_vi": "hạ gục %d người",
+      "reason": "AAR event stat, official 击倒 %d 人; not deployment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "369",
+          "type": "String",
+          "line": 276683
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1870,
+      "english": "Taken",
+      "old_vi": "Đã chiếm",
+      "new_vi": "Bị bắt",
+      "reason": "Prisoner event heading, official 被俘, not a territory capture.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "318",
+          "type": "String",
+          "line": 276463
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1871,
+      "english": "taken %d %s",
+      "old_vi": "đã chiếm %d %s",
+      "new_vi": "đã bắt %d %s",
+      "reason": "AAR prisoner count stat, official 俘虏.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "374",
+          "type": "String",
+          "line": 276707
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1969,
+      "english": "The last strike killed %d more of ours.",
+      "old_vi": "Đợt tấn công gần nhất khiến thêm %d quân ta tử trận.",
+      "new_vi": "Đợt tấn công cuối cùng khiến thêm %d quân ta tử trận.",
+      "reason": "Post-battle heading After; last means final rather than most recent.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "358",
+          "type": "String",
+          "line": 276635
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1970,
+      "english": "The last strike killed %d more of theirs.",
+      "old_vi": "Đợt tấn công gần nhất tiêu diệt thêm %d quân địch.",
+      "new_vi": "Đợt tấn công cuối cùng khiến thêm %d quân địch tử trận.",
+      "reason": "Same final event, opposing faction, official Chinese emphasizes additional losses.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "359",
+          "type": "String",
+          "line": 276639
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2058,
+      "english": "Their %s fell",
+      "old_vi": "%s của địch đã gục",
+      "new_vi": "%s của địch đã tử trận",
+      "reason": "Same event with opposing faction, official 阵亡.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "324",
+          "type": "String",
+          "line": 276491
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2087,
+      "english": "They took %s prisoner%s.",
+      "old_vi": "Địch đã bắt %s tù binh%s.",
+      "new_vi": "Địch đã bắt %s làm tù binh%s.",
+      "reason": "Prisoner event grammar and adjacent exact equivalent #317; preserve both substitutions.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "319",
+          "type": "String",
+          "line": 276467
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 5103,
+      "english": "INSERT",
+      "old_vi": "CHÈN",
+      "new_vi": "Insert",
+      "reason": "Exact keyboard key name; preserve printed key like Enter/Backspace, not a generic insert action.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 50633
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
