@@ -401,5 +401,21 @@
     "existing_source_blank_fragment_count": 0,
     "runtime": "NOT_TESTED",
     "official_counts_unchanged": true
+  },
+  "runtime_V01_updated_standalone_loader_test": {
+    "report": "context/V0277_V01_LOADER_TEST_297.json",
+    "patch_proposal": "context/V0277_V01_LOADER_VALIDATOR_PROPOSAL.diff",
+    "engine": "Godot 4.8 stable",
+    "fixture_entries": 25602,
+    "actual_proposed_messages_accepted": 25602,
+    "errors": 0,
+    "old_loader_rejects_candidate": 130,
+    "ordinary_derived_candidates": 845,
+    "old_loader_blocked_derived_candidates": 7,
+    "source_marker_blocked_original_candidates": 23,
+    "definition_existing_corrections": 96,
+    "definition_identity_callsigns": 4,
+    "runtime": "NOT_GAME_TESTED",
+    "status": "PROPOSED_ONLY_AWAITING_EXPLICIT_TRIAL_EXPORT"
   }
 }
