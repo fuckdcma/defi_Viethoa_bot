@@ -1,0 +1,95 @@
+{
+  "build": "27690032",
+  "trial": "V02",
+  "frozen_V01": "26de49002a978d3cface0d0e6b00fb4f79cbc106",
+  "canonical_source_commit": "bfde6604cdc36aa42abe65603eb31869acf4a2f7",
+  "included_keys": 25602,
+  "canonical_populated": 24723,
+  "source_old_percent_blocked_newly_included": 23,
+  "source_form_identity_definitions_added": 4,
+  "runtime_derived_aliases_included": 852,
+  "definition_prefix_corrections": 96,
+  "zip_changed_members": [
+    "defilade_vn/README.txt",
+    "defilade_vn/Text/vi.json",
+    "defilade_vn/pjzno.gd"
+  ],
+  "zip_sha256": "4e7c75d06e8476aebeef68fe5a02c4a5a4872697158db51816efe7de6e4b7189",
+  "zip_bytes": 1762005,
+  "vi_sha256": "234d7e7e9cb3d685d66678856404ac48f71a4fd08bce5e209ab3f43fad56f840",
+  "vi_bytes": 3068943,
+  "loader_sha256": "ae5cd353c8061612a76c537bcfb37b16d7d37a7971d0c47f6b0a02f569ab0b38",
+  "statement": "User explicitly approved separate V02 test. V01/original Github release kept intact. Actual standalone Godot _messages() acceptance 25602/25602, six exact direct lookup probes passed; actual client game not tested.",
+  "actual_standalone_tests": {
+    "checks": [
+      {
+        "accepted": 24721,
+        "errors": 0,
+        "failed": false,
+        "fixture": "frozen_V01",
+        "loader": "res://pjzno_ORIGINAL_COPY.gd"
+      },
+      {
+        "accepted": 24625,
+        "errors": 96,
+        "failed": true,
+        "fixture": "frozen_V01",
+        "loader": "res://pjzno_PROPOSED_ONLY.gd"
+      },
+      {
+        "accepted": 25472,
+        "errors": 130,
+        "failed": true,
+        "fixture": "localization_fixture_candidate",
+        "loader": "res://pjzno_ORIGINAL_COPY.gd"
+      },
+      {
+        "accepted": 25602,
+        "direct_Godot_translation_lookup": {
+          "1  ·  YOUR MEN": {
+            "expected": "1  ·  BINH SĨ",
+            "observed": "1  ·  BINH SĨ",
+            "pass": true
+          },
+          "RANKS": {
+            "expected": "Quân hàm",
+            "observed": "Quân hàm",
+            "pass": true
+          },
+          "THE AMBULANCE": {
+            "expected": "Xe cứu thương",
+            "observed": "Xe cứu thương",
+            "pass": true
+          },
+          "or hold down the middle mouse button and drag to move it a lot faster.": {
+            "expected": "hoặc giữ nút chuột giữa rồi kéo để di chuyển góc nhìn nhanh hơn.",
+            "observed": "hoặc giữ nút chuột giữa rồi kéo để di chuyển góc nhìn nhanh hơn.",
+            "pass": true
+          },
+          "soldiers gain experience as they fight, and there are five ranks": {
+            "expected": "binh sĩ tích lũy kinh nghiệm trong trận đánh và có năm cấp bậc",
+            "observed": "binh sĩ tích lũy kinh nghiệm trong trận đánh và có năm cấp bậc",
+            "pass": true
+          },
+          "{net}=SQUADS": {
+            "expected": "CÁC TIỂU ĐỘI",
+            "observed": "CÁC TIỂU ĐỘI",
+            "pass": true
+          }
+        },
+        "errors": 0,
+        "failed": false,
+        "fixture": "localization_fixture_candidate",
+        "loader": "res://pjzno_PROPOSED_ONLY.gd"
+      }
+    ],
+    "engine": "4.8-stable (official)",
+    "scope": "Actual standalone _messages() calls; not game runtime, no _mod_init/_reload, no native game language._compile."
+  },
+  "extracted_archive_godot_test": {
+    "accepted": 25602,
+    "errors": 0,
+    "passed": true,
+    "scope": "Standalone actual _messages() on extracted V02 archive; no native game runtime."
+  }
+}
