@@ -1,0 +1,213 @@
+{
+  "scope": "Final exact source-path radio POT key resolved as game-specific rank term; no native runtime lookup proof.",
+  "record": {
+    "lookup_key": "LIEUTENANT",
+    "pot_records": [
+      {
+        "line": 1405,
+        "refs": [
+          "Assets/Audio/radio/lines/lines.json"
+        ]
+      }
+    ],
+    "source_line": 19805,
+    "source_id": "Lieutenant",
+    "source_asset_text": "Lieutenant",
+    "source_moments": [
+      {
+        "asset_line": 19320,
+        "pointer": "/moments/rank_lt/0"
+      }
+    ],
+    "canonical_exact": false,
+    "canonical_vi": null,
+    "scratch_vi": null,
+    "V02_vi": null,
+    "kind": "SPOKEN_CAPTION",
+    "evidence": "Exact uppercase asset text and matching POT source path.",
+    "runtime": "NOT_TESTED",
+    "status": "POT_ALIGNED_SUPPLEMENT_PROPOSAL",
+    "reason": "Generic Lieutenant rank lacks precise grade (1LT vs 2LT); official LT and English rank variants conflict.",
+    "candidate_vi": "Trung úy.",
+    "QA475_reason": "The exact radio moment rank_lt is separate from rank_2lt and rank_1lt; the veterancy list separately orders LT, SR LT and the transliterated LEYTENANT, STARSHIY LEYTENANT grades. Existing Vietnamese LT and LEYTENANT both use Trung úy. Vietnamese military language scholarship from Học viện Khoa học Quân sự independently supports translating Russian лейтенант as trung úy and старший лейтенант as thượng úy. The Chinese game label 少尉 conflicts with this context; record the discrepancy rather than copy it. This is a source-based rank localization inference, not proven runtime mapping.",
+    "source_rank_constants": {
+      "radio_banter": [
+        [
+          "34",
+          [
+            "StringName",
+            "rank_2lt"
+          ]
+        ],
+        [
+          "35",
+          [
+            "StringName",
+            "rank_1lt"
+          ]
+        ],
+        [
+          "36",
+          [
+            "StringName",
+            "rank_captain"
+          ]
+        ],
+        [
+          "37",
+          [
+            "StringName",
+            "rank_major"
+          ]
+        ],
+        [
+          "38",
+          [
+            "StringName",
+            "rank_colonel"
+          ]
+        ],
+        [
+          "39",
+          [
+            "StringName",
+            "rank_lt"
+          ]
+        ]
+      ],
+      "veterancy": [
+        [
+          "38",
+          [
+            "String",
+            "2LT"
+          ]
+        ],
+        [
+          "39",
+          [
+            "String",
+            "1LT"
+          ]
+        ],
+        [
+          "40",
+          [
+            "String",
+            "CPT"
+          ]
+        ],
+        [
+          "41",
+          [
+            "String",
+            "MAJ"
+          ]
+        ],
+        [
+          "42",
+          [
+            "String",
+            "LTC"
+          ]
+        ],
+        [
+          "43",
+          [
+            "String",
+            "LT"
+          ]
+        ],
+        [
+          "44",
+          [
+            "String",
+            "SR LT"
+          ]
+        ],
+        [
+          "45",
+          [
+            "String",
+            "KPT"
+          ]
+        ],
+        [
+          "46",
+          [
+            "String",
+            "SECOND LIEUTENANT"
+          ]
+        ],
+        [
+          "47",
+          [
+            "String",
+            "FIRST LIEUTENANT"
+          ]
+        ],
+        [
+          "48",
+          [
+            "String",
+            "CAPTAIN"
+          ]
+        ],
+        [
+          "49",
+          [
+            "String",
+            "MAJOR"
+          ]
+        ],
+        [
+          "50",
+          [
+            "String",
+            "LIEUTENANT COLONEL"
+          ]
+        ],
+        [
+          "51",
+          [
+            "String",
+            "LEYTENANT"
+          ]
+        ],
+        [
+          "52",
+          [
+            "String",
+            "STARSHIY LEYTENANT"
+          ]
+        ],
+        [
+          "53",
+          [
+            "String",
+            "KAPITAN"
+          ]
+        ]
+      ]
+    },
+    "official_zh_alias": {
+      "LT": "少尉",
+      "LEYTENANT": "少尉",
+      "SR LT": "中尉"
+    },
+    "Vietnamese_rank_alias": {
+      "LT": "TRUNG ÚY",
+      "LEYTENANT": "TRUNG ÚY",
+      "SR LT": "THƯỢNG ÚY",
+      "STARSHIY LEYTENANT": "THƯỢNG ÚY"
+    },
+    "language_reference": "https://hvkhqs.edu.vn/wp-content/uploads/2024/07/KHNNQS-41-9.2023.pdf#page=8"
+  },
+  "scratch_entries": 26183,
+  "scratch_sha256": "b67390ed2fd0eef244309fbf77cdc7f7ce38ed8a998907870d99d723840a67ce",
+  "radio_POT_keys": 566,
+  "scratch_radio_present": 566,
+  "pending_radio_POT": 0,
+  "V02_frozen": true,
+  "runtime": "NOT_TESTED"
+}
