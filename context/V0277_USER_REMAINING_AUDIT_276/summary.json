@@ -2712,5 +2712,45 @@
     "runtime": "NOT_TESTED",
     "V02_frozen": true,
     "release_changes": false
+  },
+  "pot_residual_QA_478": {
+    "scope": "Independent v0.1.277 POT full exact key residual after radio/campaign supplement. POT presence is extraction evidence, not proof of visible strings; source-form, names, template and diagnostic keys are not excluded by count alone. All exact residual keys and source refs listed separately; canonical 29,909 count unchanged.",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "POT_total_distinct": 12581,
+    "frozen_V02_exact_present": 10888,
+    "current_scratch_exact_present": 11409,
+    "exact_missing": 1172,
+    "canonical_status_counts": {
+      "NONCANONICAL_POT_ONLY_EXACT": 885,
+      "KEEP_NAME_DESIGNATION": 110,
+      "KEEP_FORMAT_UNIT_HOTKEY": 148,
+      "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 25,
+      "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
+      "KEEP_STRUCTURED_TEMPLATE_REVIEW": 2,
+      "PENDING_CONTEXT_REVIEW": 1
+    },
+    "path_group_counts_overlapping": {
+      "Assets/Audio": 10,
+      "Assets/Campaign": 3,
+      "Assets/lang": 13,
+      "scripts/ai": 56,
+      "scripts/units": 4,
+      "scripts/weapons": 10,
+      "scripts/ui": 361,
+      "scripts/core": 663,
+      "scripts/logistics": 35,
+      "scripts/modes": 15,
+      "scripts/vehicles": 12,
+      "scripts/world": 17
+    },
+    "priority_counts": {
+      "P1_UI_EXACT_POT": 163,
+      "P2_ASSET_CAPTION": 10,
+      "P3_SOURCE_FORM_OR_DIAGNOSTIC_REVIEW": 999
+    },
+    "official_exact_missing": 29,
+    "normalized_alias_present": 682,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
