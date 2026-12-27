@@ -1943,5 +1943,67 @@
     "active_base_proposals": 587,
     "canonical_counts_unchanged": true,
     "V02_frozen": true
+  },
+  "voice_source_gap_QA_448": {
+    "scope": "Exact user-provided asset texts, not proof of runtime translation lookup. Heard strings are transcript metadata only; audio was not listened to. No canonical or live archive change.",
+    "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+    "source_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "source_path": "Localization Defilade/CapNhat/DuLieu/27690032/Evidence/assets.json",
+    "runtime": "NOT_TESTED",
+    "scratch_imported": false,
+    "V02_frozen": true,
+    "groups": {
+      "radio": {
+        "NONCANONICAL_PROPOSED": 322,
+        "rows": 571,
+        "NONCANONICAL_PENDING": 230,
+        "normalized_canonical_only": 92,
+        "CANONICAL_FILLED": 19,
+        "scratch_exact": 19,
+        "frozen_V02_exact": 19
+      },
+      "shout": {
+        "NONCANONICAL_PROPOSED": 107,
+        "rows": 180,
+        "normalized_canonical_only": 133,
+        "NONCANONICAL_PENDING": 72,
+        "CANONICAL_FILLED": 1,
+        "scratch_exact": 1,
+        "frozen_V02_exact": 1
+      }
+    },
+    "candidate_records": 429,
+    "candidate_distinct_exact_texts": 429,
+    "candidate_kinds": {
+      "PROPOSED_NONCANONICAL_ASSET_CAPTION": 402,
+      "VARIANT_LABEL_REFERENCE": 10,
+      "NONVERBAL_DESCRIPTOR_REFERENCE_ONLY": 17
+    },
+    "draft_validation_rejections": [],
+    "declined_context": {
+      "20154": "Mushroom! is not resolved by the sole same-language take; retain for context review."
+    },
+    "radio_moment_references": 810,
+    "radio_moment_distinct_ids": 575,
+    "radio_moment_ids_missing_exact_text": [
+      "Dont_Move",
+      "On_Me",
+      "Set",
+      "Stay_Alert"
+    ],
+    "heard_metadata_records": 1291,
+    "heard_distinct_texts": 716,
+    "heard_actors": [
+      "east_man1",
+      "east_man2",
+      "east_man3",
+      "west_man1"
+    ],
+    "evidence_association": [
+      "radio_book.gdc constants path res://Assets/Audio/radio/lines/, lines.json, text, moments, phrase",
+      "radio_chatter.gdc constants text, phrase",
+      "battle_shouts.gdc bank path, line, heard",
+      "speech_bubbles.gdc line, text, shouts"
+    ]
   }
 }
