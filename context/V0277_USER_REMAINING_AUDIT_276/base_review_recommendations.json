@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 615,
+  "proposed_count": 620,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -12859,6 +12859,152 @@
       ],
       "chinese_reference": "敌方关押",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "were taken",
+      "base_vi": "đã bị chiếm",
+      "proposed_vi": "đã bị bắt",
+      "reason": "Campaign diary #19 adjacent prisoner #17 and Prisoner #18, then was taken #20; associated radio exact fragment. Captured people rather than occupied territory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 165335
+        },
+        {
+          "script": "res://scripts/ui/campaign_radio.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 286775
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "was taken",
+      "base_vi": "đã bị chiếm",
+      "proposed_vi": "đã bị bắt",
+      "reason": "Campaign diary #20 adjacent prisoner labels and plural equivalent; same semantics in radio.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 165343
+        },
+        {
+          "script": "res://scripts/ui/campaign_radio.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 286779
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "UGV",
+      "base_vi": "Drone mặt đất",
+      "proposed_vi": "Xe mặt đất không người lái",
+      "reason": "Same category label as LAND DRONE in current localization; use established Vietnamese term rather than hybrid Drone mặt đất.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 282037
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "715",
+          "type": "String",
+          "line": 349877
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "482",
+          "type": "String",
+          "line": 355573
+        },
+        {
+          "script": "res://scripts/vehicles/ugv_hull.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 390205
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAXXPRO",
+      "base_vi": "Maxxpro",
+      "proposed_vi": "MaxxPro",
+      "reason": "Proper model capitalization as already used in supplied translated patch notes; no designation change.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "220",
+          "type": "String",
+          "line": 282017
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "604",
+          "type": "String",
+          "line": 349385
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "489",
+          "type": "String",
+          "line": 355589
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEIRS",
+      "base_vi": "Quân địch",
+      "proposed_vi": "Phe địch",
+      "reason": "Chinese 敌方 and exact campaign possession/side labels; neutral faction rather than only enemy personnel.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 129994
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 240439
+        },
+        {
+          "script": "res://scripts/ui/campaign_descent.gdc",
+          "constant": "148",
+          "type": "String",
+          "line": 281423
+        },
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 281493
+        },
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 285899
+        }
+      ],
+      "chinese_reference": "敌方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -14548,8 +14694,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 515,
-    "new": 8,
+    "seq": 521,
+    "new": 5,
     "V02_frozen": true
   }
 }

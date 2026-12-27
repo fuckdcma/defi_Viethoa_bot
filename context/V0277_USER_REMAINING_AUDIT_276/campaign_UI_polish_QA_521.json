@@ -1,0 +1,256 @@
+{
+  "scope": "Read current Vietnamese exact source strings in campaign unit cards, plates, glass, counters, map prisoner markers, radio and the linked campaign event text sources. Refine eight clear wording and faction/model labels; mixed internal keys retained, no live release changes.",
+  "distinct_existing_keys_reviewed": 314,
+  "source_constant_refs_by_script": {
+    "campaign_glass.gdc": 84,
+    "campaign_plate.gdc": 48,
+    "campaign_diary.gdc": 41,
+    "campaign_unit_card.gdc": 83,
+    "campaign_counters.gdc": 61,
+    "campaign_takes.gdc": 15,
+    "campaign_map_pens.gdc": 29,
+    "campaign_news.gdc": 14,
+    "campaign_radio.gdc": 27
+  },
+  "source_constant_refs_reviewed": 402,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 257,
+      "english": "%d TAKEN",
+      "old_vi": "%d BỊ BẮT",
+      "new_vi": "%d NGƯỜI BỊ BẮT",
+      "reason": "Exact map morale and unit-card count, adjacent personnel and vehicle totals; clarify count of captured people.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_morale.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 283793
+        },
+        {
+          "script": "res://scripts/ui/campaign_unit_card.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 289144
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2941,
+      "english": "beaten off",
+      "old_vi": "đã đánh bật",
+      "new_vi": "bị đẩy lùi",
+      "reason": "Exact passive event fragment paired with overrun and breakthrough; preserve passive voice.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 165299
+        },
+        {
+          "script": "res://scripts/logistics/campaign_takes.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 171551
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 4804,
+      "english": "overrun",
+      "old_vi": "bị tràn ngập",
+      "new_vi": "bị đánh chiếm",
+      "reason": "Exact event term in campaign diary, takes, news and radio, territory/position context; avoid literal bị tràn ngập.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 165339
+        },
+        {
+          "script": "res://scripts/logistics/campaign_takes.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 171547
+        },
+        {
+          "script": "res://scripts/modes/campaign_news.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 251596
+        },
+        {
+          "script": "res://scripts/ui/campaign_radio.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 286895
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "were taken",
+      "base_vi": "đã bị chiếm",
+      "proposed_vi": "đã bị bắt",
+      "reason": "Campaign diary #19 adjacent prisoner #17 and Prisoner #18, then was taken #20; associated radio exact fragment. Captured people rather than occupied territory.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 165335
+        },
+        {
+          "script": "res://scripts/ui/campaign_radio.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 286775
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "was taken",
+      "base_vi": "đã bị chiếm",
+      "proposed_vi": "đã bị bắt",
+      "reason": "Campaign diary #20 adjacent prisoner labels and plural equivalent; same semantics in radio.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_diary.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 165343
+        },
+        {
+          "script": "res://scripts/ui/campaign_radio.gdc",
+          "constant": "17",
+          "type": "String",
+          "line": 286779
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "UGV",
+      "base_vi": "Drone mặt đất",
+      "proposed_vi": "Xe mặt đất không người lái",
+      "reason": "Same category label as LAND DRONE in current localization; use established Vietnamese term rather than hybrid Drone mặt đất.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 282037
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "715",
+          "type": "String",
+          "line": 349877
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "482",
+          "type": "String",
+          "line": 355573
+        },
+        {
+          "script": "res://scripts/vehicles/ugv_hull.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 390205
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "MAXXPRO",
+      "base_vi": "Maxxpro",
+      "proposed_vi": "MaxxPro",
+      "reason": "Proper model capitalization as already used in supplied translated patch notes; no designation change.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_glass.gdc",
+          "constant": "220",
+          "type": "String",
+          "line": 282017
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "604",
+          "type": "String",
+          "line": 349385
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_words.gdc",
+          "constant": "489",
+          "type": "String",
+          "line": 355589
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "THEIRS",
+      "base_vi": "Quân địch",
+      "proposed_vi": "Phe địch",
+      "reason": "Chinese 敌方 and exact campaign possession/side labels; neutral faction rather than only enemy personnel.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 129994
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "126",
+          "type": "String",
+          "line": 240439
+        },
+        {
+          "script": "res://scripts/ui/campaign_descent.gdc",
+          "constant": "148",
+          "type": "String",
+          "line": 281423
+        },
+        {
+          "script": "res://scripts/ui/campaign_diary_panel.gdc",
+          "constant": "100",
+          "type": "String",
+          "line": 281493
+        },
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 285899
+        }
+      ],
+      "chinese_reference": "敌方",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 620,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
