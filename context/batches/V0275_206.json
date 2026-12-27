@@ -1,0 +1,150 @@
+{
+  "batch": 206,
+  "base": "a600b7ba336d3e24c7774e1bd1e466bc5365603e",
+  "mode": "translation_review",
+  "new": 0,
+  "revised": 15,
+  "notes": [
+    "POT exact có nhóm chiếu sáng, màn hình report/tv, giải đấu và phòng chờ AI. Phân biệt general là chỉ huy AI trong mode/lab với quân hàm tướng ở campaign. Không thay thuật ngữ toàn cục."
+  ],
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_01.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 3
+    },
+    {
+      "path": "context/display_catalog/part_03.json",
+      "changes": 6
+    },
+    {
+      "path": "context/display_catalog/part_04.json",
+      "changes": 2
+    }
+  ],
+  "edits": [
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 53,
+      "key": "GOLD STANDARD",
+      "before": "VÀNG TIÊU CHUẨN",
+      "after": "VÀNG CHUẨN",
+      "reason": "POT hotkey_book/lighting_switch; source delta 128 lists Soft Gold, Neutral, Ember etc, a lighting palette name."
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 54,
+      "key": "GOLD STANDARD LIGHTING",
+      "before": "ÁNH SÁNG VÀNG TIÊU CHUẨN",
+      "after": "ÁNH SÁNG VÀNG CHUẨN",
+      "reason": "Align exact preset GOLD STANDARD, source list."
+    },
+    {
+      "path": "v0.1.275/01_Game.json",
+      "ordinal": 128,
+      "key": "Right-click to cycle Soft Gold, Neutral, Ember, Silver, Storm, Dramatic and Gold Standard.",
+      "before": "Nhấp chuột phải để chuyển lần lượt qua Vàng dịu, Trung tính, Ánh than hồng, Bạc, Bão, Kịch tính và Vàng tiêu chuẩn.",
+      "after": "Nhấp chuột phải để chuyển lần lượt qua Vàng dịu, Trung tính, Ánh than hồng, Bạc, Bão, Kịch tính và Vàng chuẩn.",
+      "reason": "Align same named preset, preserve UI meaning."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 2256,
+      "key": "GOT IT",
+      "before": "RÕ",
+      "after": "ĐÃ HIỂU",
+      "reason": "POT exact only report_guide and tv_card acknowledgement button, not radio reply."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5190,
+      "key": "THE GENERALS",
+      "before": "CÁC TƯỚNG CHỈ HUY",
+      "after": "CÁC CHỈ HUY AI",
+      "reason": "POT after_action.gd:702 distinct THE COMMANDERS at 700; skirmish lab/wiki AI generals."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 230,
+      "key": "%dv%d co-op against two AI generals. Every player has his own supply.",
+      "before": "Phối hợp %d đấu %d với đối thủ là hai tướng AI. Mỗi người chơi có điểm tiếp tế riêng.",
+      "after": "Phối hợp %d đấu %d với hai chỉ huy AI. Mỗi người chơi có điểm tiếp tế riêng.",
+      "reason": "POT lobby_page.gd:1133 explicit AI general; role not rank."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 742,
+      "key": "AI SUPPLY sets how much the generals earn, from 50% to 200%",
+      "before": "ĐIỂM TIẾP TẾ AI đặt lượng điểm các tướng nhận được, từ 50% đến 200%",
+      "after": "ĐIỂM TIẾP TẾ AI quy định lượng điểm các chỉ huy AI nhận được, từ 50% đến 200%",
+      "reason": "POT wiki_words.gd:53, documented AI general setting."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 4594,
+      "key": "SKIRMISH RTS is the full game with bases, supply and every unit. you play it against generals, with friends on your side or against people",
+      "before": "GIAO TRANH RTS là chế độ đầy đủ, có căn cứ, điểm tiếp tế và mọi đơn vị. Bạn đấu với các tướng, cùng phe với bạn bè hoặc đấu với người chơi",
+      "after": "GIAO TRANH RTS là chế độ đầy đủ, có căn cứ, điểm tiếp tế và mọi đơn vị. Bạn đấu với các chỉ huy AI, cùng phe với bạn bè hoặc đấu với người chơi",
+      "reason": "Source skirmish modes distinguish generals/bots and people; not rank."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 5895,
+      "key": "Up to %d players: 2v2 co-op against two AI generals, or West against East.",
+      "before": "Tối đa %d người chơi: phối hợp 2v2 đấu hai tướng AI hoặc phe Phương Tây đấu phe Phương Đông.",
+      "after": "Tối đa %d người chơi: phối hợp 2v2 đấu hai chỉ huy AI hoặc phe Phương Tây đấu phe Phương Đông.",
+      "reason": "POT lobby_page.gd:1136 explicit AI generals."
+    },
+    {
+      "path": "Translated/01_Game.json",
+      "ordinal": 6326,
+      "key": "you can play it against generals, with friends on your side against generals, or against people",
+      "before": "bạn có thể đấu với các tướng, cùng phe với bạn bè đấu với các tướng hoặc đấu với người chơi khác",
+      "after": "bạn có thể đấu với các chỉ huy AI, cùng phe với bạn bè đấu với AI hoặc đấu với người chơi khác",
+      "reason": "Source bot vs human distinction, concise but preserve all modes."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1213,
+      "key": "COMPARE THE GENERALS",
+      "before": "SO SÁNH CÁC TƯỚNG",
+      "after": "SO SÁNH CHỈ HUY AI",
+      "reason": "POT general_match_pick.gd:79, AI general comparison UI."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3099,
+      "key": "THE GENERALS COMPARED",
+      "before": "SO SÁNH CÁC TƯỚNG",
+      "after": "SO SÁNH CHỈ HUY AI",
+      "reason": "POT general_league_board.gd:95, AI general league UI."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3100,
+      "key": "THE GENERALS' LEAGUE",
+      "before": "GIẢI ĐẤU CỦA CÁC TƯỚNG",
+      "after": "GIẢI ĐẤU CHỈ HUY AI",
+      "reason": "POT general_league_board.gd:91, AI personality league."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 3101,
+      "key": "The generals' plans",
+      "before": "Kế hoạch của các vị tướng",
+      "after": "Kế hoạch các chỉ huy AI",
+      "reason": "POT after_action.gd:468, compare AI plans."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 8901,
+      "key": "THE GENERALS' LEAGUE  ·  %d matches counted  ·  generation %d  ·  the champion: %s",
+      "before": "GIẢI ĐẤU GIỮA CÁC TƯỚNG  ·  %d trận được tính  ·  thế hệ %d  ·  nhà vô địch: %s",
+      "after": "GIẢI ĐẤU CHỈ HUY AI  ·  %d trận được tính  ·  thế hệ %d  ·  nhà vô địch: %s",
+      "reason": "Align exact league name; retain numeric/placeholders."
+    }
+  ]
+}

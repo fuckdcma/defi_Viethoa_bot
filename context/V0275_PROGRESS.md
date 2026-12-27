@@ -422,3 +422,6 @@ Lô 195: dịch thêm 22 nhãn từ đơn/mảnh Review có nguồn chéo, ưu t
 
 ### Lô 205 — sắc độ và nhãn chẩn đoán; rà dạng định danh
 - 1 mới, 2 sửa màu. Đối chiếu 12 định danh cặp CamelCase ở nguồn, giữ dạng nguồn có căn cứ theo từng cặp, không coi là không hiển thị. Rút một quyết định exe cũ vì đã dịch nhãn đọc được ở lô 203.
+
+### Lô 206 — sửa nghĩa theo ngữ cảnh giao diện
+- 15 chỉnh sửa: VÀNG CHUẨN, GOT IT = ĐÃ HIỂU ở nút xác nhận; các General trong bot/lab = CHỈ HUY AI. Thêm 2 khóa context riêng: ON IT tại gun_panel = ĐÃ VÀO VỊ TRÍ, GENERALS trong wiki = CÁC CHỈ HUY AI; giữ flat cũ.

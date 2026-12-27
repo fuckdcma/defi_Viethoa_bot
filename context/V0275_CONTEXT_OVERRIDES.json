@@ -2448,6 +2448,72 @@
         }
       ],
       "notes": "Map Generator Starts ACROSS đặt hai vị trí xuất phát lệch chéo, không phải lệnh vượt qua. POT exact chỉ Assets/lang/zh_CN.json legacy; flat LỆCH CHÉO ưu tiên ngữ cảnh xác định, nếu gặp cách dùng khác cần kiểm lại. https://allthings.how/defilade-map-generator/ section Map Generator settings (21/12/2026), table Starts/Industry/Time/Ground; source English exact key and POT legacy/UI context."
+    },
+    {
+      "english": "ON IT",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 3618,
+          "vi": "ĐANG LÀM"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/Audio/radio/lines/lines.json"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/gun_panel.gd:213"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "ĐÃ VÀO VỊ TRÍ",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT ui gun_panel.gd:213 gồm COMING, LEFT EMPTY, NOBODY, ON IT cùng dòng; trạng thái binh sĩ đã vào vị trí, khác đáp lời radio ON IT = ĐANG LÀM. Không suy cơ chế loader."
+    },
+    {
+      "english": "GENERALS",
+      "source": [
+        {
+          "path": "Translated/02_UI.json",
+          "ordinal": 1607,
+          "vi": "CÁC TƯỚNG"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "scripts/ui/campaign_staff.gd:605"
+          ]
+        },
+        {
+          "ctx": "ui",
+          "refs": [
+            "scripts/ui/wiki/wiki_words.gd:53"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "ui",
+          "vi": "CÁC CHỈ HUY AI",
+          "matched_pot_context": true,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "POT ui wiki_words.gd:53 cùng câu bot có chỉ huy riêng, chọn ECHELON; script campaign_staff.gd:605 là danh sách tướng chiến dịch. Giữ CÁC TƯỚNG ở flat."
     }
   ],
   "rendered_example_candidates": [
@@ -2484,5 +2550,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "a6af499fd75f3d8d9a97a612f2c219320b0bcd12"
+  "checked_main": "a600b7ba336d3e24c7774e1bd1e466bc5365603e"
 }
