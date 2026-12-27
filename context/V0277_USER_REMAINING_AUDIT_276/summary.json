@@ -5647,5 +5647,24 @@
     "runtime": "NOT_TESTED",
     "V02_frozen": true,
     "new_short_width_warnings": 0
+  },
+  "official_scope_QA_594": {
+    "scope": "Official 01_Game exact key coverage separately from canonical full extraction and scratch supplemental keys. Presence and source fallback are not proof of native rendered coverage.",
+    "build": "27690032",
+    "official_total": 6853,
+    "canonical_present": 6815,
+    "canonical_source_different": 6800,
+    "canonical_same_as_source": 15,
+    "scratch_present": 6824,
+    "scratch_source_different": 6819,
+    "scratch_same_as_source": 5,
+    "scratch_missing_exact": 29,
+    "missing_exact_breakdown": {
+      "KEEP_FORMAT_UNIT_HOTKEY": 20,
+      "KEEP_NAME_DESIGNATION": 9
+    },
+    "V02_present": 6824,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
