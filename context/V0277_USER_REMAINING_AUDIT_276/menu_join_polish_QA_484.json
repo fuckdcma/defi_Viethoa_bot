@@ -1,0 +1,489 @@
+{
+  "scope": "Canonical menu fragment wording corrections verified against exact complete current UI sentences, with matching joined-extraction aliases updated separately. No new weapon procedure or game functionality changes.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 493,
+      "english": "170, so the default is one base and nothing else -- which is what ",
+      "old_vi": "170, vì vậy mặc định chỉ một căn cứ, không có gì khác -- đó là những gì ",
+      "new_vi": "170 điểm, nên mặc định chỉ đủ một căn cứ, không có gì khác -- đó là điều ",
+      "reason": "Preserve source costs, improve readability.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "167",
+          "type": "String",
+          "line": 320583
+        }
+      ],
+      "exact_join_source": "what both sides start with. A forward base is 220 and a barracks 170, so the default is one base and nothing else -- which is what makes the opening move *where* rather than *how many*. Turn it up for a faster game that starts with a real decision in it; turn it below 220 and the first thing you have to do is survive."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 651,
+      "english": "against a commander who attacks all of them at once and digs ",
+      "old_vi": "chống một chỉ huy AI tấn công đồng thời mọi nơi và đào ",
+      "new_vi": "chống một chỉ huy tấn công cả ba điểm cùng lúc và đào công sự ",
+      "reason": "All of them refers to three supplied points.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 320835
+        }
+      ],
+      "exact_join_source": "the long game, on the largest map. Buy your force, then fight for three points -- one in the square of each town -- against a commander who attacks all of them at once and digs in the moment he holds them. Tickets are men, and running out of them loses. Fog both ways, so ambushes work both ways."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 700,
+      "english": "Armour per team row because that one can only ever say one ",
+      "old_vi": "hàng Thiết giáp mỗi tổ vì hàng đó chỉ có thể ghi một ",
+      "new_vi": "dòng Xe thiết giáp mỗi đội vì dòng đó chỉ cho phép ghi một ",
+      "reason": "Use exact established Arm​​our per team UI label in full sentence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "350",
+          "type": "String",
+          "line": 321399
+        }
+      ],
+      "exact_join_source": "ENTER opens it. What each side brings, man by man and hull by hull, with no budget and no ceiling -- and it can be saved under a name and loaded back next session. This mode has no Armour per team row because that one can only ever say one tank and then buses; this says three tanks, or a battery, or a gunship."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 702,
+      "english": "arrive; this decides who is in one.",
+      "old_vi": "tới nơi; điều này quyết định ai ngồi trên xe.",
+      "new_vi": "xuất hiện; mục này quyết định thành phần mỗi tiểu đội.",
+      "reason": "One refers to squad in immediately preceding clause, not a vehicle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 320667
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 757,
+      "english": "between later ones. Short is not harder, it is a different game: ",
+      "old_vi": "giữa các đợt sau. Ngắn không phải là khó hơn, mà là kiểu chơi khác: ",
+      "new_vi": "giữa các đợt sau. Thời gian ngắn không hẳn khó hơn; cách chơi sẽ khác: ",
+      "reason": "Restore contrast of short duration vs difficulty.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 320631
+        }
+      ],
+      "exact_join_source": "how long you get before the first wave, and roughly half that between later ones. Short is not harder, it is a different game: you build what you can reach instead of what you drew."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 798,
+      "english": "buses, up to four. The wave row above decides how many squads ",
+      "old_vi": "xe chở quân, tối đa bốn. Hàng Đợt phía trên quyết định số tiểu đội ",
+      "new_vi": "xe chở quân, tối đa bốn. Dòng Đợt phía trên quyết định số tiểu đội ",
+      "reason": "Exact continuation, align row title.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 320663
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 801,
+      "english": "by hull, with no budget and no ceiling -- and it can be saved ",
+      "old_vi": "theo từng xe, không ngân sách và không giới hạn -- có thể lưu ",
+      "new_vi": "từng phương tiện, không giới hạn ngân sách hay quân số -- có thể lưu ",
+      "reason": "Full sentence resolves hull by hull; preserve the no-limit meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "348",
+          "type": "String",
+          "line": 321387
+        }
+      ],
+      "exact_join_source": "ENTER opens it. What each side brings, man by man and hull by hull, with no budget and no ceiling -- and it can be saved under a name and loaded back next session. This mode has no Armour per team row because that one can only ever say one tank and then buses; this says three tanks, or a battery, or a gunship."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 981,
+      "english": "drawn only while one of yours can see him.",
+      "old_vi": "chỉ hiển thị khi một đơn vị của bạn có thể nhìn thấy người đó.",
+      "new_vi": "được hiển thị khi một đơn vị của bạn nhìn thấy họ.",
+      "reason": "Plural enemy reference not a particular person.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "210",
+          "type": "String",
+          "line": 320779
+        }
+      ],
+      "exact_join_source": "the map is dark until one of your men has been near it, and stays lit once he has. The enemy -- men and armour -- is drawn only while one of yours can see him."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1017,
+      "english": "ENTER opens it. What each side brings, man by man and hull ",
+      "old_vi": "Nhấn ENTER để mở. Lực lượng mỗi phe, liệt kê từng người và từng xe ",
+      "new_vi": "Nhấn ENTER để mở. Lực lượng từng phe được liệt kê theo từng binh sĩ và ",
+      "reason": "Eliminate duplicated hull translation when exact adjacent fragments are joined.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "347",
+          "type": "String",
+          "line": 321383
+        }
+      ],
+      "exact_join_source": "ENTER opens it. What each side brings, man by man and hull by hull, with no budget and no ceiling -- and it can be saved under a name and loaded back next session. This mode has no Armour per team row because that one can only ever say one tank and then buses; this says three tanks, or a battery, or a gunship."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1018,
+      "english": "ENTER opens it. Who is in the hole and what comes over the ",
+      "old_vi": "ENTER mở nó. Ai đang ở trong hầm và những gì đi qua ",
+      "new_vi": "Nhấn ENTER để mở. Ai ở dưới công sự và những gì tiến qua ",
+      "reason": "Natural menu prose; preserve distinction of participants and what passes above.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "180",
+          "type": "String",
+          "line": 320643
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1095,
+      "english": "flat-shaded blockout: nothing between you and the geometry the ",
+      "old_vi": "khối hình phác thảo tô phẳng: không có gì ngăn cách bạn với mô hình hình học mà ",
+      "new_vi": "mô hình phác khối tô màu phẳng: không có gì ngăn cách bạn với hình học mà ",
+      "reason": "Generic graphics mode, avoid repetitive wording.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "262",
+          "type": "String",
+          "line": 321007
+        }
+      ],
+      "exact_join_source": "flat-shaded blockout: nothing between you and the geometry the AI is actually reasoning about."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1227,
+      "english": "him, and a fading marker where he was last reported. The AI ",
+      "old_vi": "người đó, và ký hiệu mờ dần ở vị trí báo cáo gần nhất. AI ",
+      "new_vi": "địch đó; ký hiệu sẽ mờ dần tại vị trí được báo cáo gần nhất. AI ",
+      "reason": "Enemy can be soldier or other unit; avoid human-specific pronoun.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "212",
+          "type": "String",
+          "line": 320787
+        }
+      ],
+      "exact_join_source": "you see an enemy only while one of your men can actually see him, and a fading marker where he was last reported. The AI has always fought this way -- this puts you on the same footing."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1239,
+      "english": "how long you get before the first wave, and roughly half that ",
+      "old_vi": "thời gian được chuẩn bị trước đợt đầu, và khoảng một nửa thời gian đó ",
+      "new_vi": "thời gian chuẩn bị trước đợt đầu, và khoảng một nửa thời gian đó ",
+      "reason": "Natural timing label, no added mechanics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 320627
+        }
+      ],
+      "exact_join_source": "how long you get before the first wave, and roughly half that between later ones. Short is not harder, it is a different game: you build what you can reach instead of what you drew."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1278,
+      "english": "in the moment he holds them. Tickets are men, and running out ",
+      "old_vi": "vào lúc ông ấy kiểm soát chúng. Điểm lực lượng đại diện cho quân số, và cạn ",
+      "new_vi": "ngay khi chiếm được chúng. Điểm lực lượng tương ứng với quân số; hết ",
+      "reason": "Resolve dangling digs/in phrase and match established ticket label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 320839
+        }
+      ],
+      "exact_join_source": "the long game, on the largest map. Buy your force, then fight for three points -- one in the square of each town -- against a commander who attacks all of them at once and digs in the moment he holds them. Tickets are men, and running out of them loses. Fog both ways, so ambushes work both ways."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1605,
+      "english": "of them loses. Fog both ways, so ambushes work both ways.",
+      "old_vi": "trong số đó thua. Sương mù cả hai phía, nên phục kích cũng áp dụng cho cả hai phía.",
+      "new_vi": "điểm thì thua. Cả hai phe đều có sương mù chiến tranh, nên đều có thể phục kích.",
+      "reason": "Resolve broken running out phrase; natural game description.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 320843
+        }
+      ],
+      "exact_join_source": "the long game, on the largest map. Buy your force, then fight for three points -- one in the square of each town -- against a commander who attacks all of them at once and digs in the moment he holds them. Tickets are men, and running out of them loses. Fog both ways, so ambushes work both ways."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1681,
+      "english": "per team row: that one can only ever say one tank and then ",
+      "old_vi": "mỗi dòng của phe: mục đó chỉ có thể ghi một xe tăng rồi ",
+      "new_vi": "mỗi đội: dòng đó chỉ cho phép ghi một xe tăng rồi ",
+      "reason": "Match exact established label, not ambiguous team/row phrasing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "184",
+          "type": "String",
+          "line": 320659
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1864,
+      "english": "screen here with no budget and no ceiling on it. Your own ",
+      "old_vi": "màn hình này không giới hạn ngân sách hay số lượng. Phần của bạn ",
+      "new_vi": "ở đây không giới hạn ngân sách hay quân số. Xe tăng của bạn ",
+      "reason": "Restore possessive noun phrase Your own tanks across fragment boundary.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 320651
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1889,
+      "english": "sets the squad count, the section size and the ground under them ",
+      "old_vi": "đặt số tiểu đội, quân số phân đội và địa hình bên dưới họ ",
+      "new_vi": "điều chỉnh đồng thời số tiểu đội, quân số phân đội và quy mô địa hình ",
+      "reason": "Natural menu description; no organizational inference beyond supplied text.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "308",
+          "type": "String",
+          "line": 321211
+        }
+      ],
+      "exact_join_source": "sets the squad count, the section size and the ground under them together, because a company on a patrol's map is not a company."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2001,
+      "english": "stays lit once he has. The enemy -- men and armour -- is ",
+      "old_vi": "vẫn sáng sau khi bên đó đã phát hiện. Địch -- bộ binh và thiết giáp -- được ",
+      "new_vi": "vùng đó vẫn sáng sau khi đã khám phá. Địch -- bộ binh và thiết giáp -- chỉ ",
+      "reason": "Remove ambiguous subject and restore correct clause order.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "209",
+          "type": "String",
+          "line": 320771
+        }
+      ],
+      "exact_join_source": "the map is dark until one of your men has been near it, and stays lit once he has. The enemy -- men and armour -- is drawn only while one of yours can see him."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2084,
+      "english": "tanks are in there too, which is why this mode has no Armour ",
+      "old_vi": "xe tăng cũng có trong đó, đó là lý do chế độ này không có mục Thiết giáp ",
+      "new_vi": "cũng nằm trong danh sách, vì thế chế độ này không có dòng Xe thiết giáp ",
+      "reason": "Preserve actual menu label across next fragment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "183",
+          "type": "String",
+          "line": 320655
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2235,
+      "english": "the map is dark until one of your men has been near it, and ",
+      "old_vi": "bản đồ tối cho đến khi một binh sĩ của bạn tới gần, và ",
+      "new_vi": "bản đồ tối cho đến khi một binh sĩ của bạn đến gần, và ",
+      "reason": "Natural display explanation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "208",
+          "type": "String",
+          "line": 320767
+        }
+      ],
+      "exact_join_source": "the map is dark until one of your men has been near it, and stays lit once he has. The enemy -- men and armour -- is drawn only while one of yours can see him."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2401,
+      "english": "together, because a company on a patrol's map is not a company.",
+      "old_vi": "cùng nhau, vì cả đại đội trên một bản đồ nhỏ dành cho tổ tuần tra thì không còn đúng quy mô đại đội.",
+      "new_vi": "vì một đại đội trên bản đồ chỉ dành cho tổ tuần tra không còn đúng quy mô đại đội.",
+      "reason": "Full contextual contrast of map scale and force size.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "309",
+          "type": "String",
+          "line": 321215
+        }
+      ],
+      "exact_join_source": "sets the squad count, the section size and the ground under them together, because a company on a patrol's map is not a company."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2408,
+      "english": "top, man by man and hull by hull -- and it is the one force ",
+      "old_vi": "trên cùng, từng người và từng xe -- và đó là lực lượng duy nhất ",
+      "new_vi": "phía trên, liệt kê từng binh sĩ và từng phương tiện -- đây là màn hình lực lượng duy nhất ",
+      "reason": "Natural continuation in exact concatenation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "181",
+          "type": "String",
+          "line": 320647
+        }
+      ],
+      "exact_join_source": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2536,
+      "english": "what both sides start with. A forward base is 220 and a barracks ",
+      "old_vi": "tài nguyên khởi đầu của cả hai phe. Một căn cứ tiền phương giá 220 điểm và một doanh trại ",
+      "new_vi": "điểm tiếp tế ban đầu của cả hai phe. Một căn cứ tiền phương giá 220 điểm và một doanh trại ",
+      "reason": "Established game currency for starting supply, not generic resources.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "166",
+          "type": "String",
+          "line": 320579
+        }
+      ],
+      "exact_join_source": "what both sides start with. A forward base is 220 and a barracks 170, so the default is one base and nothing else -- which is what makes the opening move *where* rather than *how many*. Turn it up for a faster game that starts with a real decision in it; turn it below 220 and the first thing you have to do is survive."
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2589,
+      "english": "you build what you can reach instead of what you drew.",
+      "old_vi": "bạn xây những gì có thể tiếp cận thay vì toàn bộ nét đã vẽ.",
+      "new_vi": "bạn chỉ xây được những gì có thể tiếp cận, thay vì tất cả những gì đã vẽ.",
+      "reason": "Clear generic in-game construction description.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 320635
+        }
+      ],
+      "exact_join_source": "how long you get before the first wave, and roughly half that between later ones. Short is not harder, it is a different game: you build what you can reach instead of what you drew."
+    }
+  ],
+  "joined_alias_revisions": [
+    {
+      "key": "ENTER opens it. What each side brings, man by man and hull by hull, with no budget and no ceiling -- and it can be saved under a name and loaded back next session. This mode has no Armour per team row because that one can only ever say one tank and then buses; this says three tanks, or a battery, or a gunship.",
+      "old_vi": "Nhấn ENTER để mở. Lực lượng mỗi phe, liệt kê từng người và từng xe theo từng xe, không ngân sách và không giới hạn -- có thể lưu với một tên và tải lại ở phiên chơi sau. Chế độ này không có hàng Thiết giáp mỗi tổ vì hàng đó chỉ có thể ghi một xe tăng rồi đến xe chở quân; mục này ghi ba xe tăng, hoặc một khẩu đội, hoặc một trực thăng vũ trang.",
+      "new_vi": "Nhấn ENTER để mở. Lực lượng từng phe được liệt kê theo từng binh sĩ và từng phương tiện, không giới hạn ngân sách hay quân số -- có thể lưu với một tên và tải lại ở phiên chơi sau. Chế độ này không có dòng Xe thiết giáp mỗi đội vì dòng đó chỉ cho phép ghi một xe tăng rồi đến xe chở quân; mục này ghi ba xe tăng, hoặc một khẩu đội, hoặc một trực thăng vũ trang.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "ENTER opens it. Who is in the hole and what comes over the top, man by man and hull by hull -- and it is the one force screen here with no budget and no ceiling on it. Your own tanks are in there too, which is why this mode has no Armour per team row: that one can only ever say one tank and then buses, up to four. The wave row above decides how many squads arrive; this decides who is in one.",
+      "old_vi": "ENTER mở nó. Ai đang ở trong hầm và những gì đi qua trên cùng, từng người và từng xe -- và đó là lực lượng duy nhất màn hình này không giới hạn ngân sách hay số lượng. Phần của bạn xe tăng cũng có trong đó, đó là lý do chế độ này không có mục Thiết giáp mỗi dòng của phe: mục đó chỉ có thể ghi một xe tăng rồi xe chở quân, tối đa bốn. Hàng Đợt phía trên quyết định số tiểu đội tới nơi; điều này quyết định ai ngồi trên xe.",
+      "new_vi": "Nhấn ENTER để mở. Ai ở dưới công sự và những gì tiến qua phía trên, liệt kê từng binh sĩ và từng phương tiện -- đây là màn hình lực lượng duy nhất ở đây không giới hạn ngân sách hay quân số. Xe tăng của bạn cũng nằm trong danh sách, vì thế chế độ này không có dòng Xe thiết giáp mỗi đội: dòng đó chỉ cho phép ghi một xe tăng rồi xe chở quân, tối đa bốn. Dòng Đợt phía trên quyết định số tiểu đội xuất hiện; mục này quyết định thành phần mỗi tiểu đội.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "flat-shaded blockout: nothing between you and the geometry the AI is actually reasoning about.",
+      "old_vi": "khối hình phác thảo tô phẳng: không có gì ngăn cách bạn với mô hình hình học mà AI thật sự đang cân nhắc.",
+      "new_vi": "mô hình phác khối tô màu phẳng: không có gì ngăn cách bạn với hình học mà AI thật sự đang cân nhắc.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "how long you get before the first wave, and roughly half that between later ones. Short is not harder, it is a different game: you build what you can reach instead of what you drew.",
+      "old_vi": "thời gian được chuẩn bị trước đợt đầu, và khoảng một nửa thời gian đó giữa các đợt sau. Ngắn không phải là khó hơn, mà là kiểu chơi khác: bạn xây những gì có thể tiếp cận thay vì toàn bộ nét đã vẽ.",
+      "new_vi": "thời gian chuẩn bị trước đợt đầu, và khoảng một nửa thời gian đó giữa các đợt sau. Thời gian ngắn không hẳn khó hơn; cách chơi sẽ khác: bạn chỉ xây được những gì có thể tiếp cận, thay vì tất cả những gì đã vẽ.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "sets the squad count, the section size and the ground under them together, because a company on a patrol's map is not a company.",
+      "old_vi": "đặt số tiểu đội, quân số phân đội và địa hình bên dưới họ cùng nhau, vì cả đại đội trên một bản đồ nhỏ dành cho tổ tuần tra thì không còn đúng quy mô đại đội.",
+      "new_vi": "điều chỉnh đồng thời số tiểu đội, quân số phân đội và quy mô địa hình vì một đại đội trên bản đồ chỉ dành cho tổ tuần tra không còn đúng quy mô đại đội.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "the long game, on the largest map. Buy your force, then fight for three points -- one in the square of each town -- against a commander who attacks all of them at once and digs in the moment he holds them. Tickets are men, and running out of them loses. Fog both ways, so ambushes work both ways.",
+      "old_vi": "trận đấu dài trên bản đồ lớn nhất. Mua lực lượng rồi tranh giành ba điểm -- mỗi điểm tại quảng trường của một thị trấn -- chống một chỉ huy AI tấn công đồng thời mọi nơi và đào vào lúc ông ấy kiểm soát chúng. Điểm lực lượng đại diện cho quân số, và cạn trong số đó thua. Sương mù cả hai phía, nên phục kích cũng áp dụng cho cả hai phía.",
+      "new_vi": "trận đấu dài trên bản đồ lớn nhất. Mua lực lượng rồi tranh giành ba điểm -- mỗi điểm tại quảng trường của một thị trấn -- chống một chỉ huy tấn công cả ba điểm cùng lúc và đào công sự ngay khi chiếm được chúng. Điểm lực lượng tương ứng với quân số; hết điểm thì thua. Cả hai phe đều có sương mù chiến tranh, nên đều có thể phục kích.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "the map is dark until one of your men has been near it, and stays lit once he has. The enemy -- men and armour -- is drawn only while one of yours can see him.",
+      "old_vi": "bản đồ tối cho đến khi một binh sĩ của bạn tới gần, và vẫn sáng sau khi bên đó đã phát hiện. Địch -- bộ binh và thiết giáp -- được chỉ hiển thị khi một đơn vị của bạn có thể nhìn thấy người đó.",
+      "new_vi": "bản đồ tối cho đến khi một binh sĩ của bạn đến gần, và vùng đó vẫn sáng sau khi đã khám phá. Địch -- bộ binh và thiết giáp -- chỉ được hiển thị khi một đơn vị của bạn nhìn thấy họ.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "what both sides start with. A forward base is 220 and a barracks 170, so the default is one base and nothing else -- which is what makes the opening move *where* rather than *how many*. Turn it up for a faster game that starts with a real decision in it; turn it below 220 and the first thing you have to do is survive.",
+      "old_vi": "tài nguyên khởi đầu của cả hai phe. Một căn cứ tiền phương giá 220 điểm và một doanh trại 170, vì vậy mặc định chỉ một căn cứ, không có gì khác -- đó là những gì khiến nước đi đầu tiên chú trọng *địa điểm* thay vì *số lượng*. Tăng lên để có trận đấu nhanh hơn và phải sớm đưa ra quyết định; chỉnh dưới 220 và việc đầu tiên phải làm là sống sót.",
+      "new_vi": "điểm tiếp tế ban đầu của cả hai phe. Một căn cứ tiền phương giá 220 điểm và một doanh trại 170 điểm, nên mặc định chỉ đủ một căn cứ, không có gì khác -- đó là điều khiến nước đi đầu tiên chú trọng *địa điểm* thay vì *số lượng*. Tăng lên để có trận đấu nhanh hơn và phải sớm đưa ra quyết định; chỉnh dưới 220 và việc đầu tiên phải làm là sống sót.",
+      "script": "res://scripts/ui/menu.gdc"
+    },
+    {
+      "key": "you see an enemy only while one of your men can actually see him, and a fading marker where he was last reported. The AI has always fought this way -- this puts you on the same footing.",
+      "old_vi": "bạn chỉ nhìn thấy địch khi một binh sĩ của bạn thực sự nhìn thấy người đó, và ký hiệu mờ dần ở vị trí báo cáo gần nhất. AI luôn chiến đấu như vậy -- thiết lập này đặt bạn vào cùng điều kiện.",
+      "new_vi": "bạn chỉ nhìn thấy địch khi một binh sĩ của bạn thực sự nhìn thấy địch đó; ký hiệu sẽ mờ dần tại vị trí được báo cáo gần nhất. AI luôn chiến đấu như vậy -- thiết lập này đặt bạn vào cùng điều kiện.",
+      "script": "res://scripts/ui/menu.gdc"
+    }
+  ],
+  "new_fills": 0,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
