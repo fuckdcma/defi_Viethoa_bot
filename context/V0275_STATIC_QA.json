@@ -1,7 +1,7 @@
 {
-  "parent": "ad1c00c4e1f4c7eb2339a3f1b87bebe0a5aa87bc",
-  "batch": 166,
-  "checked": "2026-12-27 08:04 VN",
+  "parent": "3c5847e795cb393660611a41c144a08bedacc1d6",
+  "batch": 172,
+  "checked": "2026-12-27T01:32:19.016Z",
   "files": [
     {
       "path": "Translated/01_Game.json",
@@ -14,7 +14,7 @@
       "filled": 6593,
       "unfilled": 63,
       "unchangedValues": 2,
-      "baseSha": "41f7df954f36f3b6837e659722d6660698ac0dff",
+      "baseSha": "09cbf67e117d687eca5c981600d38180e36e2419",
       "sourceSha": "38b77324952958f66fffc500f46dea7d4ff650dd"
     },
     {
@@ -28,7 +28,7 @@
       "filled": 192,
       "unfilled": 0,
       "unchangedValues": 4,
-      "baseSha": "b9db9e96793df84753e3ab236018a9fa58231e31",
+      "baseSha": "353cebb100f3edb8207867d0d562f3051ce8ad7a",
       "sourceSha": "bfd1bd3ab3cd7549a7772e8e4071f168fd689dd2"
     },
     {
@@ -42,7 +42,7 @@
       "filled": 2810,
       "unfilled": 891,
       "unchangedValues": 1,
-      "baseSha": "832159d113e02c471a8d0d09f8b27d7f12076fac",
+      "baseSha": "96827ebd6884239c730da7be10cccd8ef78f238e",
       "sourceSha": "1d158958c80e81177874a1d782be7a9ffc094e6a"
     },
     {
@@ -98,7 +98,7 @@
       "filled": 8562,
       "unfilled": 2054,
       "unchangedValues": 4,
-      "baseSha": "699750232f61ab9b36340967ef4f1023f8dfd9ee",
+      "baseSha": "b7302fe227996776b548aeecd01640a46c90d33f",
       "sourceSha": "decfea028f0ccdbe31eb2f9fbe093447e3ac9faf"
     },
     {
@@ -123,10 +123,10 @@
       "sourceRawkeys": 5819,
       "order": true,
       "matchingStore": true,
-      "filled": 3647,
-      "unfilled": 2172,
+      "filled": 3673,
+      "unfilled": 2146,
       "unchangedValues": 5,
-      "baseSha": "e7eca1045c721c49ccb1b2d652b12ef506ab87ae",
+      "baseSha": "b8612b4edd249207e74fd7aa12dd6062664b2507",
       "sourceSha": "ae0638372b8a32d4e3c1a887e25d7d132fed4b88"
     },
     {
@@ -154,7 +154,7 @@
       "filled": 506,
       "unfilled": 4,
       "unchangedValues": 0,
-      "baseSha": "78c0981c36f701a97198fbbf92d68a520e282136",
+      "baseSha": "d07d52576194bdcdb5124eb66ca46e1dbd374799",
       "sourceSha": "975ef3a22099d564e484ab9254918783fd1cbdef"
     },
     {
@@ -202,18 +202,80 @@
   ],
   "totals": {
     "keys": 30022,
-    "filled": 24508,
-    "unfilled": 5514,
+    "filled": 24534,
+    "unfilled": 5488,
     "unchangedValues": 21
   },
   "structuralErrors": [],
   "numericFlags": 116,
-  "numericGroups": {
-    "decimal_or_thousands_locale": 56,
-    "rank_month_or_number_word": 54,
-    "order_changed_same_numbers": 3,
-    "zero_explicit_from_source_none_or_timer": 2,
-    "combined_equal_wave_number_verified": 1
+  "numericDiff": {
+    "new_or_changed": [],
+    "gone": []
+  },
+  "catalog": {
+    "parts": [
+      {
+        "path": "context/display_catalog/part_01.json",
+        "keys": 3105,
+        "rawkeys": 3105,
+        "sha": "428b5b49c552743e33d1e2422a49536ace5c9628"
+      },
+      {
+        "path": "context/display_catalog/part_02.json",
+        "keys": 3288,
+        "rawkeys": 3288,
+        "sha": "337af1ab4444ccb032182b25d1a3a92c56235615"
+      },
+      {
+        "path": "context/display_catalog/part_03.json",
+        "keys": 3233,
+        "rawkeys": 3233,
+        "sha": "e5f30577129bd574eb457e39afa7a03bde4b552c"
+      },
+      {
+        "path": "context/display_catalog/part_04.json",
+        "keys": 2288,
+        "rawkeys": 2288,
+        "sha": "ce7b40f535b0e3b2115b131b4545de13f212daf5"
+      },
+      {
+        "path": "context/display_catalog/part_05.json",
+        "keys": 128,
+        "rawkeys": 128,
+        "sha": "771a822d74815fc5ce604710a1a4f1e0d734e45b"
+      }
+    ],
+    "changed": 12042,
+    "preserve": 367,
+    "pending": 27,
+    "union": 12436,
+    "duplicateUnion": 0,
+    "structuralErrors": [],
+    "numericFlags": 95,
+    "primaryOverlap": 10079,
+    "primaryValueConflicts": 0,
+    "combinedUniqueNonblank": 26488,
+    "pot_exact_union": true
+  },
+  "crossFileExactDuplicates": {
+    "keys": 9,
+    "conflicts": 0
+  },
+  "godot47Format": {
+    "primary_formatted": 7738,
+    "catalog_formatted": 1661,
+    "primary_literal_percent": 56,
+    "catalog_literal_percent": 44,
+    "gd_mismatch": 0,
+    "brace_mismatch": 0,
+    "raw_percent_mismatch": 0
+  },
+  "BBCodeNesting": {
+    "primary_tagged": 190,
+    "catalog_tagged": 124,
+    "primary_source_fragment_unclosed": 34,
+    "catalog_source_fragment_unclosed": 26,
+    "regressions": []
   },
   "numericRows": [
     [
@@ -2202,83 +2264,37 @@
       ]
     ]
   ],
-  "catalog": {
-    "parts": [
-      {
-        "path": "context/display_catalog/part_01.json",
-        "keys": 3105,
-        "rawkeys": 3105,
-        "sha": "ad1bdea4babc77876953eb66ab3abb1e00338371"
-      },
-      {
-        "path": "context/display_catalog/part_02.json",
-        "keys": 3288,
-        "rawkeys": 3288,
-        "sha": "10b38dede799c8cad7d87ff90adbdbd785689a3d"
-      },
-      {
-        "path": "context/display_catalog/part_03.json",
-        "keys": 3233,
-        "rawkeys": 3233,
-        "sha": "9ecc63dffafebc43008aad50adcfdfeca6693e5f"
-      },
-      {
-        "path": "context/display_catalog/part_04.json",
-        "keys": 2288,
-        "rawkeys": 2288,
-        "sha": "b60a10286c4eec0a946958c73efbe17c2b7f2e06"
-      },
-      {
-        "path": "context/display_catalog/part_05.json",
-        "keys": 128,
-        "rawkeys": 128,
-        "sha": "771a822d74815fc5ce604710a1a4f1e0d734e45b"
-      }
-    ],
-    "changed": 12042,
-    "preserve": 367,
-    "pending": 27,
-    "union": 12436,
-    "duplicateUnion": 0,
-    "structuralErrors": [],
-    "numericFlags": 95,
-    "primaryOverlap": 10079,
-    "primaryValueConflicts": 0,
-    "combinedUniqueNonblank": 26462
+  "numericGroups": {
+    "decimal_or_thousands_locale": 56,
+    "rank_month_or_number_word": 54,
+    "order_changed_same_numbers": 3,
+    "zero_explicit_from_source_none_or_timer": 2,
+    "combined_equal_wave_number_verified": 1
   },
-  "crossFileExactDuplicates": {
-    "keys": 9,
-    "conflicts": 0
-  },
-  "numericDiff": {
-    "new_or_changed": [],
-    "gone": []
-  },
+  "notes": "Đọc lại 14 output và 14 source pin; 5 catalog; kiểm static và một bộ thử Godot 4.8 độc lập không phải game. Cờ số không thay đổi so với audit 166.",
   "exactLineQA": {
     "long_20_or_more": 0,
     "short_3_to_19": 23,
     "note": "Giữ khác biệt do ngữ cảnh/kiểu chữ sau review; kiểm exact dòng đầy đủ."
   },
-  "godot47Format": {
-    "primary_formatted": 7737,
-    "catalog_formatted": 1661,
-    "primary_literal_percent": 56,
-    "catalog_literal_percent": 44,
-    "gd_mismatch": 0,
-    "brace_mismatch": 0,
-    "raw_percent_mismatch": 0
-  },
-  "notes": "Đọc lại main theo commit, 14 nguồn pin exact. Kiểm cấu trúc, không kiểm runtime. Godot 4.7 format: 7.737 khóa chính, 1.661 catalog có token; kiểm literal %, brace và BBCode nesting không có hồi quy; nguồn có 34/26 mảnh tag mở/đóng, giữ nguyên. Danh mục font stress tạo theo codepoint thực tế trong bản dịch, chưa kiểm font cài đặt.",
-  "BBCodeNesting": {
-    "primary_tagged": 190,
-    "catalog_tagged": 124,
-    "primary_source_fragment_unclosed": 34,
-    "catalog_source_fragment_unclosed": 26,
-    "regressions": []
-  },
-  "changelog277": {
-    "lines": 119,
+  "official_patchnotes_277": {
+    "rows": 119,
     "filled": 119,
     "conflicts": 0
+  },
+  "runtime_checklist": {
+    "pending": 149,
+    "passed": 0,
+    "exact_candidate_matches": 143,
+    "intentional_context_candidate_TOW": 1,
+    "screenshot_or_font_targets": 5
+  },
+  "godot_independent": {
+    "report": "context/V0275_GODOT_TEXT_QA.json",
+    "engine": "4.8 stable",
+    "text_samples_pass": 40,
+    "synthetic_probes_pass": 5,
+    "font_metric_cases": 148,
+    "not_game_runtime": true
   }
 }

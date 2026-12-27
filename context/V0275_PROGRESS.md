@@ -351,3 +351,10 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 168 (27/12 VN): 29 hiệu đính nhãn và dòng ghép, 1 render variant, 2 joined UI, 22 catalog. Đo Inter tham chiếu 18 px trên 2.688 nhãn, cờ độ dài >=140 px và >=1,7× giảm 295→287; một số nhãn giảm 13–47% chiều rộng. Không coi là pass hiển thị, thêm 10 mục runtime.
 
 - Batch 169: 25 từ đơn nguồn-only, 18 hiệu đính thuật ngữ TIẾP ĐẠN khác NẠP ĐẠN, HỘP TIẾP ĐẠN/băng đạn theo văn bản/thoại, 8 quyết định mã kỹ thuật. Cập nhật glossary, 12 catalog, 0 variant, 0 joined, 6 mục runtime.
+
+### Lượt 167–172 (27/12, 08:11–08:34 VN)
+
+- Thêm 26 giá trị, hiệu đính 78 khóa khác, thêm 8 quyết định giữ dạng nguồn có căn cứ theo khóa. Đọc lại **24.534/30.022 mục có giá trị (81,72%)**, gồm 24.513 khác nguồn và 21 nguyên văn. Còn 5.488 trống (2.986 có quyết định dạng nguồn; 2.502 chưa quyết định). Cũ 22.451/27.634; delta 2.083/2.388.
+- 14 JSON và 5 phần catalog đối chiếu pin, khóa/thứ tự, token, BBCode, số, whitespace và NFC: không có lỗi cấu trúc hoặc cờ số mới. 119 dòng changelog v0.1.277 khớp và điền đủ. Catalog độc lập 12.042 khác nguồn, 367 giữ, 27 chờ. Không cộng trùng vào tiến độ chính hoặc khẳng định độ phủ game.
+- QA font ứng viên: Caveat và Permanent Marker đủ 146 ký tự Việt; Pillow/FreeType 148 trường hợp, bản cũ 114 vượt linebox, ứng viên 0; giữ nét chữ/trục biến thiên. Godot 4.8 headless dự án độc lập: 40 mẫu văn bản và 5 probe đạt, 148 cỡ/trọng lượng font, độ rộng chuỗi thử không đổi. Inter tham chiếu: 2.688 nhãn, cờ ưu tiên độ dài từ 295 xuống 278; chưa biết chiều rộng nút thật.
+- 149 mục kiểm runtime (143 ứng viên khớp chính/catalog, 1 TOW cần context, 5 mục ảnh/font), chưa có mục kiểm trực tiếp game. Không sửa loader, không cài font, không xác minh được GPT-6.2 Astra Max. Tiếp tục rà khóa chưa quyết định khi có căn cứ, không loại theo tên nhóm.
