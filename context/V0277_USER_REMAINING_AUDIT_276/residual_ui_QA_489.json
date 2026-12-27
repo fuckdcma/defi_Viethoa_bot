@@ -1,0 +1,1385 @@
+{
+  "scope": "Remaining external POT exact current display labels or composed status messages, with same-script evidence; no new operational details, source/loader changes or native runtime assertions. Exact identifiers/mixed contexts separately deferred.",
+  "new_supplement": 19,
+  "new_direct_labels": 10,
+  "existing_line_or_join_aliases": 9,
+  "exact_current_remaining": 29,
+  "remaining_total_after_supplement": 385,
+  "records": [
+    {
+      "key": "parks",
+      "candidate_vi": "công viên",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/world/city_gen.gdc",
+            "constant": "8",
+            "type": "String",
+            "value": "parks"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/world/city_gen.gdc",
+            "i": "8",
+            "t": "String"
+          },
+          {
+            "p": "res://scripts/world/city_parks.gdc",
+            "i": "20",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 49912,
+          "refs": [
+            "scripts/world/city_gen.gd:44"
+          ]
+        }
+      ],
+      "reason": "city_gen #7 a few parks, #8 parks, #9 parks everywhere: map description setting; second city_parks field unchanged, only test dictionary lookup alias.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "The map is up on your computer.",
+      "candidate_vi": "Bản đồ trên máy của bạn đã sẵn sàng.",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "95",
+          "source_line": "The map is up on your computer.",
+          "source_line_ordinal": 1,
+          "source_full_sha256": "73145ee0b03fb87163e3d20bb2d44226f1fb8134d22b879bdab3090f9b627cd1",
+          "candidate_vi": "Bản đồ trên máy của bạn đã sẵn sàng."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55510,
+          "refs": [
+            "scripts/core/quick_match.gd:429"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "The others join as soon as it is up.",
+      "candidate_vi": "Những người chơi khác sẽ tự động vào trận khi bản đồ sẵn sàng.",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "91",
+          "source_line": "The others join as soon as it is up.",
+          "source_line_ordinal": 2,
+          "source_full_sha256": "7d05ccc0a00f54881cc0d9d058aa51c72d549119041fd82908cc7932d2971836",
+          "candidate_vi": "Những người chơi khác sẽ tự động vào trận khi bản đồ sẵn sàng."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55483,
+          "refs": [
+            "scripts/core/quick_match.gd:425"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "Waiting for the others to join ...",
+      "candidate_vi": "Đang chờ những người chơi khác vào trận ...",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "95",
+          "source_line": "Waiting for the others to join ...",
+          "source_line_ordinal": 2,
+          "source_full_sha256": "73145ee0b03fb87163e3d20bb2d44226f1fb8134d22b879bdab3090f9b627cd1",
+          "candidate_vi": "Đang chờ những người chơi khác vào trận ..."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55522,
+          "refs": [
+            "scripts/core/quick_match.gd:429"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "You join as soon as it is up.",
+      "candidate_vi": "Bạn sẽ tự động vào trận khi bản đồ sẵn sàng.",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "92",
+          "source_line": "You join as soon as it is up.",
+          "source_line_ordinal": 2,
+          "source_full_sha256": "1acf99a78a383bf024727898d091cc81a7a9cef97bea127605484cadf94bb288",
+          "candidate_vi": "Bạn sẽ tự động vào trận khi bản đồ sẵn sàng."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55505,
+          "refs": [
+            "scripts/core/quick_match.gd:426"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "Your game loads the map as soon as you are in.",
+      "candidate_vi": "Bản đồ sẽ tự động tải ngay khi bạn vào trận.",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "96",
+          "source_line": "Your game loads the map as soon as you are in.",
+          "source_line_ordinal": 2,
+          "source_full_sha256": "0bb4cc22276cb3374c0037c1882a2f6d04d783792ebd1e9957cd0b67787579ce",
+          "candidate_vi": "Bản đồ sẽ tự động tải ngay khi bạn vào trận."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55544,
+          "refs": [
+            "scripts/core/quick_match.gd:430"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "Joining the match on %s's computer ...",
+      "candidate_vi": "Đang vào trận trên máy của %s ...",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "96",
+          "source_line": "Joining the match on %s's computer ...",
+          "source_line_ordinal": 1,
+          "source_full_sha256": "0bb4cc22276cb3374c0037c1882a2f6d04d783792ebd1e9957cd0b67787579ce",
+          "candidate_vi": "Đang vào trận trên máy của %s ..."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55527,
+          "refs": [
+            "scripts/core/quick_match.gd:430"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "acting",
+      "candidate_vi": "hành động",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/core/perf_lab.gdc",
+            "constant": "79",
+            "type": "String",
+            "value": "acting"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/core/perf_lab.gdc",
+            "i": "79",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 21133,
+          "refs": [
+            "scripts/core/perf_lab.gd:166"
+          ]
+        }
+      ],
+      "reason": "perf_lab #79 display label adjacent distinct StringName act; one exact occurrence.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "aircraft",
+      "candidate_vi": "máy bay",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/logistics/general_mind.gdc",
+            "constant": "121",
+            "type": "String",
+            "value": "aircraft"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/logistics/general_mind.gdc",
+            "i": "121",
+            "t": "String"
+          },
+          {
+            "p": "res://scripts/vehicles/flak_guns.gdc",
+            "i": "81",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 25635,
+          "refs": [
+            "scripts/logistics/general_mind.gd:159"
+          ]
+        }
+      ],
+      "reason": "general_mind #121 exact unit noun in composed report and flak_guns second String occurrence; distinguish radio uppercase warning.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "ambushed",
+      "candidate_vi": "bị phục kích",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/logistics/campaign_ambush.gdc",
+            "constant": "56",
+            "type": "String",
+            "value": "ambushed"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/logistics/campaign_ambush.gdc",
+            "i": "56",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 23229,
+          "refs": [
+            "scripts/logistics/campaign_ambush.gd:262"
+          ]
+        }
+      ],
+      "reason": "campaign_ambush #54 \"%s was %s on the road.\", target \"%s đã %s trên đường.\"; exact adjective rendered as status.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "animation",
+      "candidate_vi": "hoạt họa",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/core/perf_lab.gdc",
+            "constant": "71",
+            "type": "String",
+            "value": "animation"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/core/perf_lab.gdc",
+            "i": "71",
+            "t": "String"
+          },
+          {
+            "p": "res://scripts/core/perf_lab_switches.gdc",
+            "i": "40",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 21113,
+          "refs": [
+            "scripts/core/perf_lab.gd:164 scripts/core/perf_lab.gd:185",
+            "scripts/core/perf_lab.gd:337 scripts/core/perf_lab.gd:338",
+            "scripts/core/perf_lab.gd:341 scripts/core/perf_lab.gd:355",
+            "scripts/core/perf_lab.gd:529 scripts/core/perf_lab.gd:536"
+          ]
+        }
+      ],
+      "reason": "perf_lab #71 label and perf_lab_switches #40 field alongside ANIMATION display label; use existing established label, no change to source field.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "assembling",
+      "candidate_vi": "đang tập hợp",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/ai/campaign_hq.gdc",
+            "constant": "3",
+            "type": "String",
+            "value": "assembling"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/ai/campaign_hq.gdc",
+            "i": "3",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 11640,
+          "refs": [
+            "scripts/ai/campaign_hq.gd:36"
+          ]
+        }
+      ],
+      "reason": "campaign_hq #3 exact phase label; prior context forming up already uses đang tập hợp.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "attacking",
+      "candidate_vi": "đang tấn công",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/logistics/general_mind.gdc",
+            "constant": "16",
+            "type": "String",
+            "value": "attacking"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/ai/campaign_mind_staff.gdc",
+            "i": "65",
+            "t": "String"
+          },
+          {
+            "p": "res://scripts/logistics/campaign_unit.gdc",
+            "i": "2",
+            "t": "String"
+          },
+          {
+            "p": "res://scripts/logistics/general_mind.gdc",
+            "i": "16",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 26049,
+          "refs": [
+            "scripts/logistics/general_mind.gd:40"
+          ]
+        }
+      ],
+      "reason": "general_mind #16 status adjacent forming up/on the march, additional current campaign state occurrences; short game status, no tactic addition.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "consolidating",
+      "candidate_vi": "đang củng cố",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/ai/campaign_hq.gdc",
+            "constant": "7",
+            "type": "String",
+            "value": "consolidating"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/ai/campaign_hq.gdc",
+            "i": "7",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 11645,
+          "refs": [
+            "scripts/ai/campaign_hq.gd:36"
+          ]
+        }
+      ],
+      "reason": "campaign_hq #7 phase label; preserves generic fictional state.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "decisions",
+      "candidate_vi": "quyết định",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/core/perf_lab.gdc",
+            "constant": "84",
+            "type": "String",
+            "value": "decisions"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/ai/mind_dials.gdc",
+            "i": "12",
+            "t": "String"
+          },
+          {
+            "p": "res://scripts/core/perf_lab.gdc",
+            "i": "84",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 21138,
+          "refs": [
+            "scripts/core/perf_lab.gd:166"
+          ]
+        }
+      ],
+      "reason": "perf_lab #84 and mind_dials #12 display counters, adjacent StringName think; plain UI label.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "exploiting",
+      "candidate_vi": "đang phát huy thắng lợi",
+      "source_evidence": {
+        "same_script_exact": [
+          {
+            "script": "res://scripts/ai/campaign_hq.gdc",
+            "constant": "6",
+            "type": "String",
+            "value": "exploiting"
+          }
+        ],
+        "all_current_exact": [
+          {
+            "p": "res://scripts/ai/campaign_hq.gdc",
+            "i": "6",
+            "t": "String"
+          }
+        ]
+      },
+      "POT_refs": [
+        {
+          "line": 11650,
+          "refs": [
+            "scripts/ai/campaign_hq.gd:36"
+          ]
+        }
+      ],
+      "reason": "campaign_hq #6 phase label immediately following assault; no operational procedure added.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "the written save did not read back, try once more",
+      "candidate_vi": "không thể đọc lại bản lưu vừa ghi, thử lại một lần nữa",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/save_store.gdc",
+          "parts": [
+            {
+              "constant": "72",
+              "key": "the written save did not read back",
+              "vi": "không thể đọc lại bản lưu vừa ghi"
+            },
+            {
+              "constant": "73",
+              "key": ", try once more",
+              "vi": ", thử lại một lần nữa"
+            }
+          ]
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 22372,
+          "refs": [
+            "scripts/core/save_store.gd:306"
+          ]
+        }
+      ],
+      "reason": "Exact source save notification from consecutive translated constants.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "Building the map on %s's computer ...",
+      "candidate_vi": "Đang tạo bản đồ trên máy của %s ...",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "92",
+          "source_line": "Building the map on %s's computer ...",
+          "source_line_ordinal": 1,
+          "source_full_sha256": "1acf99a78a383bf024727898d091cc81a7a9cef97bea127605484cadf94bb288",
+          "candidate_vi": "Đang tạo bản đồ trên máy của %s ..."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55488,
+          "refs": [
+            "scripts/core/quick_match.gd:426"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    },
+    {
+      "key": "Building the map on your computer ...",
+      "candidate_vi": "Đang tạo bản đồ trên máy của bạn ...",
+      "source_evidence": [
+        {
+          "script": "res://scripts/core/quick_match.gdc",
+          "constant": "91",
+          "source_line": "Building the map on your computer ...",
+          "source_line_ordinal": 1,
+          "source_full_sha256": "7d05ccc0a00f54881cc0d9d058aa51c72d549119041fd82908cc7932d2971836",
+          "candidate_vi": "Đang tạo bản đồ trên máy của bạn ..."
+        }
+      ],
+      "POT_refs": [
+        {
+          "line": 55471,
+          "refs": [
+            "scripts/core/quick_match.gd:425"
+          ]
+        }
+      ],
+      "reason": "Exact source line within already translated current quick-match status block, same script and ordinal.",
+      "runtime": "NOT_TESTED",
+      "status": "SUPPLEMENT_PROPOSAL"
+    }
+  ],
+  "exact_context_remaining": [
+    {
+      "key": "nowhere",
+      "reason": "Multiple exact campaign and net/test contexts, including waypoint fallback, cannot safely infer shared display wording.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/logistics/campaign_artillery.gdc",
+          "constant": "35",
+          "type": "String",
+          "value": "nowhere"
+        },
+        {
+          "script": "res://scripts/logistics/campaign_waypoints.gdc",
+          "constant": "11",
+          "type": "String",
+          "value": "nowhere"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/net_assault.gdc",
+          "i": "59",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/campaign_artillery.gdc",
+          "i": "35",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/campaign_groups.gdc",
+          "i": "37",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/campaign_waypoints.gdc",
+          "i": "11",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_rich.gdc",
+          "i": "51",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "objects",
+      "reason": "Performance counter and multiple save/codec object fields share exact literal; distinguish display label from source property.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "221",
+          "type": "String",
+          "value": "objects"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/field_profile.gdc",
+          "i": "58",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "221",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/save_game.gdc",
+          "i": "62",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/sentry_report.gdc",
+          "i": "163",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/solo_split.gdc",
+          "i": "291",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/mission/kept_map_codec.gdc",
+          "i": "30",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "said_C03",
+      "reason": "Exact first_battle_steps event identifier, not spoken sentence.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "153",
+          "type": "String",
+          "value": "said_C03"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "section",
+      "reason": "12 exact current occurrences across organization, data and UI contexts; potential unit/section polysemy.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "109",
+          "type": "String",
+          "value": "section"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/ai/defend_attack.gdc",
+          "i": "16",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/ai/defend_hold.gdc",
+          "i": "81",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/fob.gdc",
+          "i": "137",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_orders.gdc",
+          "i": "82",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/general_mind.gdc",
+          "i": "109",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/outpost_link.gdc",
+          "i": "153",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/modes/campaign_works.gdc",
+          "i": "42",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/modes/defend_cards.gdc",
+          "i": "1",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/modes/hunt.gdc",
+          "i": "76",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/modes/hunt_shop.gdc",
+          "i": "4",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/modes/sandbox_build.gdc",
+          "i": "38",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/world/trench.gdc",
+          "i": "141",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "spades",
+      "reason": "general_mind #198 data key adjacent distinct HIS SPADES display label; translation already exists for actual label.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "198",
+          "type": "String",
+          "value": "spades"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/logistics/general_mind.gdc",
+          "i": "198",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "sparks",
+      "reason": "StringName identifiers and String perf label share literal; field profile and effects code references. Need sink proof.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "51",
+          "type": "StringName",
+          "value": "sparks"
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "105",
+          "type": "String",
+          "value": "sparks"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/field_profile.gdc",
+          "i": "26",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/game.gdc",
+          "i": "1976",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "51",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "105",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/fx/prop_hit.gdc",
+          "i": "2",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "streets",
+      "reason": "perf_map_parts #42 follows part/path asset keys road_sdf, city_sdf, way_map; distinct uppercase ROADS label already translates.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "42",
+          "type": "String",
+          "value": "streets"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/perf_map_parts.gdc",
+          "i": "42",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "t%d=%s",
+      "reason": "Exact format template for rank data, no natural-language content.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "444",
+          "type": "String",
+          "value": "t%d=%s"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "towns.capture_s",
+      "reason": "Exact dotted property path, source form.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_towns.gdc",
+          "constant": "30",
+          "type": "String",
+          "value": "towns.capture_s"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "towns.city_k",
+      "reason": "Exact dotted property path, source form.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "52",
+          "type": "String",
+          "value": "towns.city_k"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "%.2fV",
+      "reason": "Exact numeric format and voltage unit, source form.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/weapons/fpv_pilot.gdc",
+          "constant": "227",
+          "type": "String",
+          "value": "%.2fV"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "JDAM_A10",
+      "reason": "Exact game entity identifier, preserve source designation.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "673",
+          "type": "String",
+          "value": "JDAM_A10"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "NAPALM_A10",
+      "reason": "Exact game entity identifier, preserve source designation.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "675",
+          "type": "String",
+          "value": "NAPALM_A10"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "SU35_A10",
+      "reason": "Exact game entity identifier, preserve source designation.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "671",
+          "type": "String",
+          "value": "SU35_A10"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "depots.fuel.fuel_hour",
+      "reason": "Exact dotted property path.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "107",
+          "type": "String",
+          "value": "depots.fuel.fuel_hour"
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_ground.gdc",
+          "constant": "101",
+          "type": "String",
+          "value": "depots.fuel.fuel_hour"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "economy.train_every",
+      "reason": "Exact dotted property path.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_supply.gdc",
+          "constant": "37",
+          "type": "String",
+          "value": "economy.train_every"
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "55",
+          "type": "String",
+          "value": "economy.train_every"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "menu_smoke_back.ogv",
+      "reason": "Exact asset filename.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/menu_film.gdc",
+          "constant": "3",
+          "type": "String",
+          "value": "menu_smoke_back.ogv"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "menu_smoke_front.ogv",
+      "reason": "Exact asset filename.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/menu_film.gdc",
+          "constant": "4",
+          "type": "String",
+          "value": "menu_smoke_front.ogv"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "recovery.repair_s",
+      "reason": "Exact dotted property path.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/campaign_map_roads.gdc",
+          "constant": "53",
+          "type": "String",
+          "value": "recovery.repair_s"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "steam://open/settings/gamerecording",
+      "reason": "URI, not prose.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ui/clip_rec_hud.gdc",
+          "constant": "22",
+          "type": "String",
+          "value": "steam://open/settings/gamerecording"
+        }
+      ],
+      "all_current_exact": [],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "battery",
+      "reason": "Multiple campaign data/role and other contexts, no safe single global alias; prefer exact contextual unit label.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "119",
+          "type": "String",
+          "value": "battery"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/logistics/exp_v2.gdc",
+          "i": "68",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_gatepost.gdc",
+          "i": "98",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_haul.gdc",
+          "i": "71",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_seen.gdc",
+          "i": "36",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_trucks.gdc",
+          "i": "45",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/general_mind.gdc",
+          "i": "119",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/rts_air_task.gdc",
+          "i": "50",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/logistics/rts_picture.gdc",
+          "i": "53",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/weapons/fpv_drone.gdc",
+          "i": "155",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/weapons/scout_drone.gdc",
+          "i": "45",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "blood",
+      "reason": "Multiple StringName and String data/graphics fields; shared label requires display-specific evidence.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "103",
+          "type": "String",
+          "value": "blood"
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "104",
+          "type": "StringName",
+          "value": "blood"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/game.gdc",
+          "i": "491",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/game.gdc",
+          "i": "2224",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "103",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "104",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/core/save_game.gdc",
+          "i": "227",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/core/split_ahead.gdc",
+          "i": "18",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/fx/blood_burst_fx.gdc",
+          "i": "4",
+          "t": "StringName"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "danger",
+      "reason": "Mixed StringName and String in multiple contexts; perf label and AI state cannot be globally inferred.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "88",
+          "type": "String",
+          "value": "danger"
+        },
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "89",
+          "type": "StringName",
+          "value": "danger"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/ai/rope_rescue.gdc",
+          "i": "99",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/ai/squad.gdc",
+          "i": "412",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/game.gdc",
+          "i": "1896",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "88",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "89",
+          "t": "StringName"
+        },
+        {
+          "p": "res://scripts/logistics/gambit_standby.gdc",
+          "i": "55",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "estimate",
+      "reason": "general_mind #152 data key adjacent distinct THE ESTIMATE display label, already translated.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "152",
+          "type": "String",
+          "value": "estimate"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/logistics/general_mind.gdc",
+          "i": "152",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "fall-back",
+      "reason": "campaign_lines #2 string state list forward/main/fall-back. Unknown independent display and grammatical role.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/ai/campaign_lines.gdc",
+          "constant": "2",
+          "type": "String",
+          "value": "fall-back"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/ai/campaign_lines.gdc",
+          "i": "2",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "footpaths",
+      "reason": "perf_map_parts #44 path component key within source group, no distinct player label proven.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "44",
+          "type": "String",
+          "value": "footpaths"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/perf_map_parts.gdc",
+          "i": "44",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "helicopters",
+      "reason": "perf display word and mission_file data field share exact key; preserve until sink clarified.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_lab.gdc",
+          "constant": "98",
+          "type": "String",
+          "value": "helicopters"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/perf_lab.gdc",
+          "i": "98",
+          "t": "String"
+        },
+        {
+          "p": "res://scripts/mission/mission_file.gdc",
+          "i": "11",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "walkways",
+      "reason": "perf_map_parts #43 path component key within source group, no distinct player label proven.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "43",
+          "type": "String",
+          "value": "walkways"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/core/perf_map_parts.gdc",
+          "i": "43",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    },
+    {
+      "key": "weighed",
+      "reason": "general_mind #174 data key adjacent distinct ALSO WEIGHED display label, already translated.",
+      "exact_current_refs": [
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "174",
+          "type": "String",
+          "value": "weighed"
+        }
+      ],
+      "all_current_exact": [
+        {
+          "p": "res://scripts/logistics/general_mind.gdc",
+          "i": "174",
+          "t": "String"
+        }
+      ],
+      "disposition": "SOURCE_FORM_OR_CONTEXT_PENDING",
+      "not_runtime_tested": true
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

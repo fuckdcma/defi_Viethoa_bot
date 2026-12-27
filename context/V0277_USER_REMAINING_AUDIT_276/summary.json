@@ -3163,5 +3163,47 @@
     "V02_frozen": true,
     "source_names": 4,
     "legacy_MARK_blocked": 4
+  },
+  "tutorial_POT_QA_487": {
+    "scope": "All ten exact reconstructed source transcripts from user-supplied timed word text match independent POT source-path entries. Reuse the already-reviewed full clip Vietnamese transcript as optional whole-key lookup. No per-word substitution, timing inference, voice or audio changes. The actual tutorial may use word-level timing/lookup and remains untested; request raw tutorial.json only if needed to verify display.",
+    "source_asset_blob": "fd2e332e00f63ca9bf00b45a0d6337ec32f3a8df",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "clip_count": 10,
+    "source_words": 484,
+    "exact_POT_match": 10,
+    "new_supplement": 10,
+    "timed_word_collisions_still_pending": 22,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "residual_crossref_QA_488": {
+    "scope": "Remaining 404 external POT keys after current-sourced UI, patch-note and whole tutorial aliases; overlaps canonical blank inventory and external version variants. Same script exact current source matching only; no automatic translation or exclusion.",
+    "total": 404,
+    "counts": {
+      "CANONICAL_REMAINING_KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 25,
+      "CANONICAL_REMAINING_KEEP_NAME_DESIGNATION": 110,
+      "EXACT_CURRENT_SOURCE": 39,
+      "NO_EXACT_MATCH_CURRENT_SAME_SCRIPT": 69,
+      "EXACT_LINE_SLICE": 8,
+      "CANONICAL_REMAINING_KEEP_FORMAT_UNIT_HOTKEY": 148,
+      "CANONICAL_REMAINING_PENDING_CONTEXT_REVIEW": 1,
+      "CANONICAL_REMAINING_KEEP_STRUCTURED_TEMPLATE_REVIEW": 2,
+      "EXACT_JOIN_TRANSLATED": 1,
+      "CANONICAL_REMAINING_KEEP_OTHER_SOURCE_FORM_REVIEW": 1
+    },
+    "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+    "POT_sha256": "526d17a08046d7158b24cf834d55ca3a0ba776aaaf359c09d81623fd7dba6578",
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "residual_ui_QA_489": {
+    "scope": "Remaining external POT exact current display labels or composed status messages, with same-script evidence; no new operational details, source/loader changes or native runtime assertions. Exact identifiers/mixed contexts separately deferred.",
+    "new_supplement": 19,
+    "new_direct_labels": 10,
+    "existing_line_or_join_aliases": 9,
+    "exact_current_remaining": 29,
+    "remaining_total_after_supplement": 385,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
   }
 }
