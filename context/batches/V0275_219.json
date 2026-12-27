@@ -1,0 +1,43 @@
+{
+  "batch": 219,
+  "base": "1c06a3797750728d0096e8a6ae87694243f2d28a",
+  "mode": "translation_review",
+  "new": 4,
+  "revised": 0,
+  "notes": "4 nguồn-only: ba nhãn nghĩa có đối chiếu cụm và một dạng viết chuẩn PID; chưa xác minh callsite.",
+  "catalog": [],
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 5686,
+      "key": "LOCO",
+      "before": "",
+      "after": "CHUYỂN ĐỘNG",
+      "reason": "Source 04 Extra 6391 and related rifle loco set/take show locomotion animation vocabulary; provisional standalone animation label."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7223,
+      "key": "Pid",
+      "before": "",
+      "after": "PID",
+      "reason": "Exact Review 2237 uses pid for process ID, canonical acronym uppercase. Source-only normalization, not a new sentence."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7491,
+      "key": "REC",
+      "before": "",
+      "after": "ĐANG GHI",
+      "reason": "Source exact 01 Game 4133 REC ... R TO STOP gives recording HUD context; uppercase standalone lexical label, not verified callsite."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3635,
+      "key": "arrivals",
+      "before": "",
+      "after": "lượt đến",
+      "reason": "Source campaign war: arrivals and temporary file arrivals; general noun for incoming arrivals, not assuming soldiers or files."
+    }
+  ]
+}
