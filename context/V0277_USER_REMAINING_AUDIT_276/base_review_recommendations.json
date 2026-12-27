@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 669,
+  "proposed_count": 670,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13873,6 +13873,22 @@
       ],
       "chinese_reference": "视野内",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "to your side",
+      "base_vi": "gửi cho đội bạn",
+      "proposed_vi": "gửi cho đồng đội",
+      "reason": "Chat scope is own team, not a second team belonging to the recipient.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/chat_box.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 289432
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15718,8 +15734,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 543,
-    "new": 8,
+    "seq": 544,
+    "new": 1,
     "V02_frozen": true
   }
 }

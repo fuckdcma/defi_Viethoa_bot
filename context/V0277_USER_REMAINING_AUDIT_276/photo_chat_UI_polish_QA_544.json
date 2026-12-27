@@ -1,0 +1,1419 @@
+{
+  "scope": "Review exact populated chat/report, thumbnail studio, screenshot/map photography logs, Steam integration and video recording UI. Refine 12 existing text strings; no original release changes.",
+  "distinct_existing_keys_reviewed": 271,
+  "source_constant_refs_by_script": {
+    "studio.gdc": 38,
+    "steam_link.gdc": 23,
+    "chat_box.gdc": 42,
+    "report_guide.gdc": 35,
+    "mid_photo.gdc": 38,
+    "steam_footage.gdc": 24,
+    "far_photo.gdc": 45,
+    "map_photo.gdc": 16,
+    "war_table_photo.gdc": 12,
+    "steam_gate.gdc": 21
+  },
+  "source_constant_refs_reviewed": 294,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 813,
+      "english": "came back empty",
+      "old_vi": "quay về tay không",
+      "new_vi": "trả về ảnh trống",
+      "reason": "Map photograph result, not a person returning empty-handed.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/war_table_photo.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 353481
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 844,
+      "english": "CHAT REPORT: %s",
+      "old_vi": "BÁO CÁO TRÒ CHUYỆN: %s",
+      "new_vi": "BÁO CÁO TỪ TRÒ CHUYỆN: %s",
+      "reason": "Chat /report action is a report from chat, not necessarily about chat.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/chat_box.gdc",
+          "constant": "108",
+          "type": "String",
+          "line": 289308
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 38,
+      "english": "\n[color=#7d848c]last shot %s[/color]\n",
+      "old_vi": "\n[color=#7d848c]lượt bắn cuối %s[/color]\n",
+      "new_vi": "\n[color=#7d848c]ảnh chụp gần nhất %s[/color]\n",
+      "reason": "Thumbnail studio P capture and filename status; shot means photograph, not weapon fire.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "151",
+          "type": "String",
+          "line": 272714
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 855,
+      "english": "%d of %d tiles taken (%d shots), %d owed",
+      "old_vi": "%d trên %d ô đã lấy (%d phát bắn), còn thiếu %d",
+      "new_vi": "đã chụp %d trên %d ô (%d lượt chụp), còn thiếu %d",
+      "reason": "Exact photo renderer diagnostic and tile-capture count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/mid_photo.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 53707
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2109,
+      "english": "; the walk %d slices, %.1f ms; %d shots",
+      "old_vi": "; duyệt %d lát, %.1f ms; %d phát bắn",
+      "new_vi": "; duyệt %d đợt, %.1f ms; %d lượt chụp",
+      "reason": "Exact photo renderer diagnostics; shots are photographs and slices are processing chunks.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/far_photo.gdc",
+          "constant": "101",
+          "type": "String",
+          "line": 37726
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3494,
+      "english": "CLICK place/grab   RIGHT-CLICK blast   DRAG move   Z X turn\n",
+      "old_vi": "NHẤP đặt/nắm   NHẤP PHẢI hiệu ứng nổ   KÉO di chuyển   Z X xoay\n",
+      "new_vi": "NHẤP đặt/chọn giữ   NHẤP PHẢI hiệu ứng nổ   KÉO di chuyển   Z X xoay\n",
+      "reason": "Direct fictional thumbnail studio shortcut text; grab means selecting and holding a mapped object.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "130",
+          "type": "String",
+          "line": 272650
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4362,
+      "english": "FROZEN",
+      "old_vi": "ĐÓNG BĂNG",
+      "new_vi": "TẠM DỪNG",
+      "reason": "Thumbnail studio simulation pause, not physical freezing; exact source run/freeze control.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 272738
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8210,
+      "english": "TAB tool   1-9 pick   [ ] cycle   - = blast size   T side\n",
+      "old_vi": "TAB công cụ   1-9 chọn   [ ] chuyển vòng   - = kích thước hiệu ứng nổ   T phe\n",
+      "new_vi": "TAB công cụ   1-9 chọn   [ ] chuyển qua các mục   - = kích thước hiệu ứng nổ   T phe\n",
+      "reason": "Direct existing fictional screenshot UI text; cycle means cycle selection, not circle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "131",
+          "type": "String",
+          "line": 272654
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 649,
+      "english": "[farphoto] left live past the edge, the first: %s",
+      "old_vi": "[farphoto] giữ hoạt động ngoài mép, cái đầu: %s",
+      "new_vi": "[farphoto] giữ hoạt động ngoài mép bản đồ, đối tượng đầu tiên: %s",
+      "reason": "Identify first live object outside map edge; not a person.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/far_photo.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 37738
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 1046,
+      "english": "[mapphoto] no picture (it came back %s): the table keeps its paper",
+      "old_vi": "[mapphoto] không có ảnh (trả về %s): bàn vẫn giữ tờ giấy",
+      "new_vi": "[mapphoto] không có ảnh (kết quả trả về %s): bàn bản đồ giữ nguyên nền giấy",
+      "reason": "Map photo fallback uses paper background.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/map_photo.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 318983
+        }
+      ],
+      "chinese_reference": null
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "ordinal": 3525,
+      "english": "[wartable] no photograph (%s): the paper prints bare",
+      "old_vi": "[wartable] không có ảnh (%s): bản giấy in trống",
+      "new_vi": "[wartable] không có ảnh (%s): bản đồ giấy sẽ không có ảnh nền",
+      "reason": "War-table photo fallback; no physical printing action implied.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/war_table_photo.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 353477
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "to your side",
+      "base_vi": "gửi cho đội bạn",
+      "proposed_vi": "gửi cho đồng đội",
+      "reason": "Chat scope is own team, not a second team belonging to the recipient.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/chat_box.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 289432
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 670,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "walking",
+      "current_vi": "đang đi bộ",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/far_photo.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 37898
+        },
+        {
+          "script": "res://scripts/core/mid_photo.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 53719
+        },
+        {
+          "script": "res://scripts/core/net_crouch.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 63991
+        },
+        {
+          "script": "res://scripts/core/net_game.gdc",
+          "constant": "1505",
+          "type": "String",
+          "line": 70371
+        },
+        {
+          "script": "res://scripts/logistics/rts_trench_rush.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 234539
+        },
+        {
+          "script": "res://scripts/ui/stats_sheet.gdc",
+          "constant": "185",
+          "type": "String",
+          "line": 338147
+        },
+        {
+          "script": "res://scripts/ui/unit_stats.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 352509
+        },
+        {
+          "script": "res://scripts/units/rifle_loco_body.gdc",
+          "constant": "242",
+          "type": "String",
+          "line": 370199
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "released",
+      "current_vi": "đã thả",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/fire_team.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 15604
+        },
+        {
+          "script": "res://scripts/core/far_photo.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 37770
+        },
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 259238
+        },
+        {
+          "script": "res://scripts/modes/first_battle_gate.gdc",
+          "constant": "7",
+          "type": "String",
+          "line": 259352
+        },
+        {
+          "script": "res://scripts/modes/royale_drop.gdc",
+          "constant": "123",
+          "type": "String",
+          "line": 267206
+        },
+        {
+          "script": "res://scripts/units/body_fall.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 359151
+        },
+        {
+          "script": "res://scripts/vehicles/bomber.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 381920
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "held",
+      "current_vi": "đang giữ",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 497
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_care.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 4506
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "296",
+          "type": "String",
+          "line": 6480
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_picture.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 6778
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_reinforce.gdc",
+          "constant": "144",
+          "type": "String",
+          "line": 7500
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_reserve.gdc",
+          "constant": "66",
+          "type": "String",
+          "line": 8238
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_thrust.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 9828
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_works.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 10188
+        },
+        {
+          "script": "res://scripts/ai/campaign_trench_adapt.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 10938
+        },
+        {
+          "script": "res://scripts/ai/front_botfor.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 15930
+        },
+        {
+          "script": "res://scripts/ai/front_offensive.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 17056
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "240",
+          "type": "StringName",
+          "line": 23761
+        },
+        {
+          "script": "res://scripts/core/campaign_save.gdc",
+          "constant": "89",
+          "type": "String",
+          "line": 35010
+        },
+        {
+          "script": "res://scripts/core/net_army_cap.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 56001
+        },
+        {
+          "script": "res://scripts/core/net_assault_test.gdc",
+          "constant": "81",
+          "type": "String",
+          "line": 56739
+        },
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "constant": "286",
+          "type": "String",
+          "line": 61113
+        },
+        {
+          "script": "res://scripts/core/net_drag_test.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 65647
+        },
+        {
+          "script": "res://scripts/core/net_heard_test.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 75553
+        },
+        {
+          "script": "res://scripts/core/net_jeep_out_test.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 77747
+        },
+        {
+          "script": "res://scripts/core/net_ordered_test.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 82815
+        },
+        {
+          "script": "res://scripts/core/net_shed_tab_test.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 87360
+        },
+        {
+          "script": "res://scripts/core/net_take_down_test.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 90002
+        },
+        {
+          "script": "res://scripts/core/report_facts.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 104098
+        },
+        {
+          "script": "res://scripts/core/save_scan_gen.gdc",
+          "constant": "2946",
+          "type": "String",
+          "line": 122078
+        },
+        {
+          "script": "res://scripts/core/split_war.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 136218
+        },
+        {
+          "script": "res://scripts/fx/strike_arrival.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 158255
+        },
+        {
+          "script": "res://scripts/logistics/botfor_general.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 163403
+        },
+        {
+          "script": "res://scripts/logistics/campaign_economy.gdc",
+          "constant": "115",
+          "type": "String",
+          "line": 165717
+        },
+        {
+          "script": "res://scripts/logistics/campaign_fuel.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 166539
+        },
+        {
+          "script": "res://scripts/logistics/campaign_generals.gdc",
+          "constant": "242",
+          "type": "String",
+          "line": 167097
+        },
+        {
+          "script": "res://scripts/logistics/campaign_ground.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 167419
+        },
+        {
+          "script": "res://scripts/logistics/campaign_mind.gdc",
+          "constant": "247",
+          "type": "String",
+          "line": 168903
+        },
+        {
+          "script": "res://scripts/logistics/campaign_prisoners.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 170029
+        },
+        {
+          "script": "res://scripts/logistics/campaign_towns.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 171933
+        },
+        {
+          "script": "res://scripts/logistics/exp_general.gdc",
+          "constant": "153",
+          "type": "String",
+          "line": 175721
+        },
+        {
+          "script": "res://scripts/logistics/exp_v2.gdc",
+          "constant": "57",
+          "type": "String",
+          "line": 176185
+        },
+        {
+          "script": "res://scripts/logistics/front_cap.gdc",
+          "constant": "24",
+          "type": "String",
+          "line": 179543
+        },
+        {
+          "script": "res://scripts/logistics/front_morale.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 180339
+        },
+        {
+          "script": "res://scripts/logistics/front_reserve.gdc",
+          "constant": "85",
+          "type": "String",
+          "line": 180643
+        },
+        {
+          "script": "res://scripts/logistics/frontal_general.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 181481
+        },
+        {
+          "script": "res://scripts/logistics/gambit_foot_flank.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 190783
+        },
+        {
+          "script": "res://scripts/logistics/gambit_gather.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 191997
+        },
+        {
+          "script": "res://scripts/logistics/gambit_growth.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 192489
+        },
+        {
+          "script": "res://scripts/logistics/gambit_look.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 196759
+        },
+        {
+          "script": "res://scripts/logistics/gambit_one_flag.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 199011
+        },
+        {
+          "script": "res://scripts/logistics/gambit_shut.gdc",
+          "constant": "77",
+          "type": "String",
+          "line": 205339
+        },
+        {
+          "script": "res://scripts/logistics/gambit_visit.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 208489
+        },
+        {
+          "script": "res://scripts/logistics/gambit_wings.gdc",
+          "constant": "80",
+          "type": "String",
+          "line": 209015
+        },
+        {
+          "script": "res://scripts/logistics/host_room.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 213695
+        },
+        {
+          "script": "res://scripts/logistics/outpost_runners.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 217234
+        },
+        {
+          "script": "res://scripts/logistics/rts_air_task.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 221631
+        },
+        {
+          "script": "res://scripts/logistics/rts_army_goes.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 222165
+        },
+        {
+          "script": "res://scripts/logistics/rts_commander.gdc",
+          "constant": "260",
+          "type": "String",
+          "line": 224673
+        },
+        {
+          "script": "res://scripts/logistics/rts_press.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 232887
+        },
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "410",
+          "type": "String",
+          "line": 238687
+        },
+        {
+          "script": "res://scripts/mission/mission_system.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 244163
+        },
+        {
+          "script": "res://scripts/modes/campaign_fires.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 250691
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab.gdc",
+          "constant": "252",
+          "type": "String",
+          "line": 252872
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab_learn.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 254312
+        },
+        {
+          "script": "res://scripts/modes/front_sf.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 263172
+        },
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 272814
+        },
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "258",
+          "type": "String",
+          "line": 274623
+        },
+        {
+          "script": "res://scripts/ui/campaign_base_panel.gdc",
+          "constant": "20",
+          "type": "String",
+          "line": 280445
+        },
+        {
+          "script": "res://scripts/ui/campaign_map.gdc",
+          "constant": "241",
+          "type": "String",
+          "line": 282335
+        },
+        {
+          "script": "res://scripts/ui/campaign_plate.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 286027
+        },
+        {
+          "script": "res://scripts/ui/campaign_staff.gdc",
+          "constant": "67",
+          "type": "String",
+          "line": 287444
+        },
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 287686
+        },
+        {
+          "script": "res://scripts/ui/campaign_top_bar.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 288522
+        },
+        {
+          "script": "res://scripts/ui/front_reserve_chip.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 306427
+        },
+        {
+          "script": "res://scripts/ui/mark_crowd.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 319359
+        },
+        {
+          "script": "res://scripts/ui/post_units.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 326398
+        },
+        {
+          "script": "res://scripts/ui/quarters_tag.gdc",
+          "constant": "8",
+          "type": "String",
+          "line": 326910
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "154",
+          "type": "String",
+          "line": 329161
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "176",
+          "type": "String",
+          "line": 330825
+        },
+        {
+          "script": "res://scripts/ui/sandbox_note.gdc",
+          "constant": "37",
+          "type": "String",
+          "line": 331647
+        },
+        {
+          "script": "res://scripts/ui/sim_lab_page.gdc",
+          "constant": "22",
+          "type": "String",
+          "line": 334095
+        },
+        {
+          "script": "res://scripts/ui/skirmish_note.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 335181
+        },
+        {
+          "script": "res://scripts/ui/squad_bar.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 336619
+        },
+        {
+          "script": "res://scripts/ui/take_down.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 338979
+        },
+        {
+          "script": "res://scripts/ui/take_down_sign.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 339097
+        },
+        {
+          "script": "res://scripts/ui/unit_marks.gdc",
+          "constant": "86",
+          "type": "String",
+          "line": 351817
+        },
+        {
+          "script": "res://scripts/ui/unit_roster.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 351935
+        },
+        {
+          "script": "res://scripts/units/body_fall.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 359003
+        },
+        {
+          "script": "res://scripts/units/idle_life.gdc",
+          "constant": "16",
+          "type": "String",
+          "line": 365247
+        },
+        {
+          "script": "res://scripts/units/soldier.gdc",
+          "constant": "852",
+          "type": "StringName",
+          "line": 376067
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "LIVE",
+      "current_vi": "TỨC THỜI",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/studio.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 272754
+        },
+        {
+          "script": "res://scripts/ui/fob_menu.gdc",
+          "constant": "78",
+          "type": "String",
+          "line": 304406
+        },
+        {
+          "script": "res://scripts/ui/hover_plate.gdc",
+          "constant": "160",
+          "type": "String",
+          "line": 310643
+        },
+        {
+          "script": "res://scripts/ui/perf_lab_panel.gdc",
+          "constant": "10",
+          "type": "String",
+          "line": 324377
+        },
+        {
+          "script": "res://scripts/ui/rts_radar.gdc",
+          "constant": "243",
+          "type": "String",
+          "line": 329317
+        },
+        {
+          "script": "res://scripts/ui/sandbox_mind.gdc",
+          "constant": "297",
+          "type": "String",
+          "line": 331181
+        },
+        {
+          "script": "res://scripts/ui/skirmish_sheet_pane.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 335339
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 343027
+        },
+        {
+          "script": "res://scripts/ui/wiki/wiki_page.gdc",
+          "constant": "75",
+          "type": "String",
+          "line": 354255
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "up with a hole",
+      "current_vi": "dựng lên có lỗ",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/mid_photo.gdc",
+          "constant": "179",
+          "type": "String",
+          "line": 53731
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "HOME",
+      "current_vi": "Nhà",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/clip_share.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 36360
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 50641
+        },
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 136710
+        },
+        {
+          "script": "res://scripts/logistics/rts_ops.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 232087
+        },
+        {
+          "script": "res://scripts/ui/dossier.gdc",
+          "constant": "462",
+          "type": "String",
+          "line": 302440
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 309029
+        },
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "480",
+          "type": "String",
+          "line": 380122
+        },
+        {
+          "script": "res://scripts/weapons/scout_drone.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 396903
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "ok",
+      "current_vi": "đồng ý",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "192",
+          "type": "String",
+          "line": 557
+        },
+        {
+          "script": "res://scripts/ai/bridge_head.gdc",
+          "constant": "134",
+          "type": "String",
+          "line": 1812
+        },
+        {
+          "script": "res://scripts/ai/campaign_hq.gdc",
+          "constant": "107",
+          "type": "String",
+          "line": 3182
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_intent.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 5622
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_ops.gdc",
+          "constant": "127",
+          "type": "String",
+          "line": 5824
+        },
+        {
+          "script": "res://scripts/ai/front_dig.gdc",
+          "constant": "74",
+          "type": "String",
+          "line": 16322
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "524",
+          "type": "String",
+          "line": 24733
+        },
+        {
+          "script": "res://scripts/core/clip_cut.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 35632
+        },
+        {
+          "script": "res://scripts/core/clip_recorder.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 36110
+        },
+        {
+          "script": "res://scripts/core/clip_share.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 36420
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1618",
+          "type": "String",
+          "line": 40721
+        },
+        {
+          "script": "res://scripts/core/net_campaign.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 59517
+        },
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "constant": "580",
+          "type": "String",
+          "line": 62033
+        },
+        {
+          "script": "res://scripts/core/net_direct_test.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 65285
+        },
+        {
+          "script": "res://scripts/core/net_game.gdc",
+          "constant": "1344",
+          "type": "String",
+          "line": 69855
+        },
+        {
+          "script": "res://scripts/core/net_gun_trench_test.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 75271
+        },
+        {
+          "script": "res://scripts/core/net_mortar_smoke_test.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 81547
+        },
+        {
+          "script": "res://scripts/core/net_war_table_trench.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 93806
+        },
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": "177",
+          "type": "String",
+          "line": 94028
+        },
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": "145",
+          "type": "String",
+          "line": 98180
+        },
+        {
+          "script": "res://scripts/core/save_codec.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 106998
+        },
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 107832
+        },
+        {
+          "script": "res://scripts/core/save_store.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 131748
+        },
+        {
+          "script": "res://scripts/core/save_watch.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 132018
+        },
+        {
+          "script": "res://scripts/core/save_world.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 132120
+        },
+        {
+          "script": "res://scripts/core/solo_split.gdc",
+          "constant": "267",
+          "type": "String",
+          "line": 135230
+        },
+        {
+          "script": "res://scripts/core/steam_footage.gdc",
+          "constant": "99",
+          "type": "String",
+          "line": 136926
+        },
+        {
+          "script": "res://scripts/core/window_keeper.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 138465
+        },
+        {
+          "script": "res://scripts/logistics/campaign_exchange.gdc",
+          "constant": "56",
+          "type": "String",
+          "line": 166245
+        },
+        {
+          "script": "res://scripts/logistics/campaign_mind.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 168399
+        },
+        {
+          "script": "res://scripts/logistics/gambit_foot_flank.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 190847
+        },
+        {
+          "script": "res://scripts/logistics/gambit_orders.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 199587
+        },
+        {
+          "script": "res://scripts/logistics/rts_behind.gdc",
+          "constant": "15",
+          "type": "String",
+          "line": 222751
+        },
+        {
+          "script": "res://scripts/logistics/rts_closer.gdc",
+          "constant": "58",
+          "type": "String",
+          "line": 224023
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 226967
+        },
+        {
+          "script": "res://scripts/logistics/rts_ground.gdc",
+          "constant": "54",
+          "type": "String",
+          "line": 228819
+        },
+        {
+          "script": "res://scripts/mission/kept_map.gdc",
+          "constant": "116",
+          "type": "String",
+          "line": 241813
+        },
+        {
+          "script": "res://scripts/mission/mission_works.gdc",
+          "constant": "47",
+          "type": "String",
+          "line": 244581
+        },
+        {
+          "script": "res://scripts/modes/campaign_border.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 249991
+        },
+        {
+          "script": "res://scripts/modes/campaign_works.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 252046
+        },
+        {
+          "script": "res://scripts/modes/first_battle_stage.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 260180
+        },
+        {
+          "script": "res://scripts/ui/atgm_place.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 278579
+        },
+        {
+          "script": "res://scripts/ui/bubble_glass.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 279661
+        },
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "88",
+          "type": "String",
+          "line": 280005
+        },
+        {
+          "script": "res://scripts/ui/campaign_map_fire.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 283060
+        },
+        {
+          "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 286713
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "493",
+          "type": "String",
+          "line": 293110
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "49",
+          "type": "StringName",
+          "line": 295786
+        },
+        {
+          "script": "res://scripts/ui/detonate_chip.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 298832
+        },
+        {
+          "script": "res://scripts/ui/fire_mission_chip.gdc",
+          "constant": "55",
+          "type": "String",
+          "line": 303830
+        },
+        {
+          "script": "res://scripts/ui/ied_marks.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 313631
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 329555
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "59",
+          "type": "StringName",
+          "line": 330403
+        },
+        {
+          "script": "res://scripts/ui/saved_games_page.gdc",
+          "constant": "103",
+          "type": "String",
+          "line": 332471
+        },
+        {
+          "script": "res://scripts/ui/tos_fire_plan.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 341097
+        },
+        {
+          "script": "res://scripts/units/atgm_site.gdc",
+          "constant": "19",
+          "type": "String",
+          "line": 357661
+        },
+        {
+          "script": "res://scripts/units/atgm_team.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 357895
+        },
+        {
+          "script": "res://scripts/units/gun_on_trench.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 363772
+        },
+        {
+          "script": "res://scripts/units/mg_nest.gdc",
+          "constant": "165",
+          "type": "String",
+          "line": 367837
+        },
+        {
+          "script": "res://scripts/vehicles/bridge_layer.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 382722
+        },
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": "98",
+          "type": "String",
+          "line": 406596
+        },
+        {
+          "script": "res://scripts/world/defence_works.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 410087
+        },
+        {
+          "script": "res://scripts/world/field_lines.gdc",
+          "constant": "42",
+          "type": "String",
+          "line": 412825
+        },
+        {
+          "script": "res://scripts/world/flag_works.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 412938
+        },
+        {
+          "script": "res://scripts/world/hesco_line.gdc",
+          "constant": "60",
+          "type": "String",
+          "line": 417343
+        },
+        {
+          "script": "res://scripts/world/sandbag_parapet.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 429807
+        },
+        {
+          "script": "res://scripts/world/trap_line.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 434948
+        },
+        {
+          "script": "res://scripts/world/trench.gdc",
+          "constant": "299",
+          "type": "String",
+          "line": 435708
+        },
+        {
+          "script": "res://scripts/world/wire_line.gdc",
+          "constant": "28",
+          "type": "String",
+          "line": 442036
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "not current",
+      "current_vi": "không phải bản hiện tại",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/far_photo.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 38018
+        }
+      ],
+      "reason": "Photo/chat meaning may differ from other contexts; no global override without actual display/source binding."
+    }
+  ]
+}
