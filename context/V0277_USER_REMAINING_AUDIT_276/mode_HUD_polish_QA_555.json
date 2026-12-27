@@ -1,0 +1,590 @@
+{
+  "scope": "Review exact existing HUD labels and counters for game modes, alliance panel and clip recorder. Five wording and terminology changes; original release preserved.",
+  "distinct_existing_keys_reviewed": 295,
+  "source_constant_refs_by_script": {
+    "hud.gdc": 152,
+    "royale_pact_panel.gdc": 22,
+    "conquest_hud.gdc": 13,
+    "survival_hud.gdc": 13,
+    "defend_hud.gdc": 28,
+    "clip_rec_hud.gdc": 18,
+    "royale_hud.gdc": 39,
+    "hunt_hud.gdc": 21
+  },
+  "source_constant_refs_reviewed": 306,
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 79,
+      "english": "%d LEFT · %d OF YOURS",
+      "old_vi": "CÒN %d · %d NGƯỜI PHE BẠN",
+      "new_vi": "CÒN %d · QUÂN TA %d",
+      "reason": "Concise survival HUD count, natural team wording; retain two numeric slots and separator.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/survival_hud.gdc",
+          "constant": "71",
+          "type": "String",
+          "line": 338799
+        }
+      ],
+      "chinese_reference": "剩余 %d · 我方 %d"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 466,
+      "english": "BEST %d",
+      "old_vi": "TỐT NHẤT %d",
+      "new_vi": "KỶ LỤC %d",
+      "reason": "Survival mode best-score HUD label, not a generic superlative.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/survival_hud.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 338759
+        }
+      ],
+      "chinese_reference": "最佳 %d"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1163,
+      "english": "GIVE: %d  ›",
+      "old_vi": "TRẢ: %d  ›",
+      "new_vi": "CHUYỂN: %d  ›",
+      "reason": "Consistent neighboring GIVE %d transfer control; not payment or repayment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/royale_pact_panel.gdc",
+          "constant": "50",
+          "type": "String",
+          "line": 328473
+        }
+      ],
+      "chinese_reference": null
+    }
+  ],
+  "new_base_proposals": [
+    {
+      "english": "   [color=#444]%3d tickets[/color]   %s",
+      "base_vi": "   [color=#444]%3d điểm trận[/color]   %s",
+      "proposed_vi": "   [color=#444]%3d điểm lực lượng[/color]   %s",
+      "reason": "Match exact reviewed TICKETS HUD label in conquest; preserve fixed-width format and markup.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 311519
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR NEXT WAVE IN",
+      "base_vi": "Đợt tiếp theo của bạn sau",
+      "proposed_vi": "Đợt quân tiếp theo của ta sau",
+      "reason": "Match neighboring YOU GO IN / YOUR ATTACK GOES IN; countdown prefix.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 298512
+        }
+      ],
+      "chinese_reference": "距你的下一波",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "pipe_separator_check": {
+    "checked_effective_keys": 24772,
+    "previous_mismatches": [],
+    "after_base_overlay_mismatches": 0,
+    "source_release_preserved": true
+  },
+  "active_base_proposals": 673,
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true,
+  "shared_literal_pending": [
+    {
+      "english": "FREE",
+      "current_vi": "TỰ DO",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 279909
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 295606
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 311799
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 337505
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "LINE",
+      "current_vi": "Hàng ngang",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_formation.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 26775
+        },
+        {
+          "script": "res://scripts/logistics/rts_front_plan.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 228537
+        },
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 313309
+        },
+        {
+          "script": "res://scripts/ui/site_menu.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 334355
+        },
+        {
+          "script": "res://scripts/vehicles/way_back.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 392491
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "GO",
+      "current_vi": "Đi đi",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/defend_general.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 13236
+        },
+        {
+          "script": "res://scripts/ai/rope_rescue.gdc",
+          "constant": "61",
+          "type": "String",
+          "line": 23055
+        },
+        {
+          "script": "res://scripts/logistics/rts_mounted.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 230223
+        },
+        {
+          "script": "res://scripts/logistics/rts_ops.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 231931
+        },
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "59",
+          "type": "String",
+          "line": 298488
+        },
+        {
+          "script": "res://scripts/ui/direct_strip.gdc",
+          "constant": "97",
+          "type": "String",
+          "line": 301478
+        },
+        {
+          "script": "res://scripts/weapons/scout_drone.gdc",
+          "constant": "3",
+          "type": "String",
+          "line": 396859
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "GOING IN",
+      "current_vi": "Tôi vào đây.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "537",
+          "type": "String",
+          "line": 141349
+        },
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 298540
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "%d each",
+      "current_vi": "Mỗi bên %d",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 311107
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "LEFT",
+      "current_vi": "Còn lại",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "338",
+          "type": "String",
+          "line": 993
+        },
+        {
+          "script": "res://scripts/ai/front_plan.gdc",
+          "constant": "5",
+          "type": "String",
+          "line": 17660
+        },
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "991",
+          "type": "String",
+          "line": 31483
+        },
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "323",
+          "type": "String",
+          "line": 49739
+        },
+        {
+          "script": "res://scripts/core/hotkeys.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 50661
+        },
+        {
+          "script": "res://scripts/core/play_log.gdc",
+          "constant": "155",
+          "type": "String",
+          "line": 100742
+        },
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "423",
+          "type": "String",
+          "line": 140849
+        },
+        {
+          "script": "res://scripts/fx/radio_chatter.gdc",
+          "constant": "224",
+          "type": "String",
+          "line": 155077
+        },
+        {
+          "script": "res://scripts/modes/defend_plays.gdc",
+          "constant": "1",
+          "type": "String",
+          "line": 255930
+        },
+        {
+          "script": "res://scripts/ui/hotkey_board.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 309053
+        },
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "161",
+          "type": "String",
+          "line": 328151
+        },
+        {
+          "script": "res://scripts/weapons/scope_view.gdc",
+          "constant": "141",
+          "type": "String",
+          "line": 396559
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    },
+    {
+      "english": "what",
+      "current_vi": "gì cơ",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/campaign_lines.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 3812
+        },
+        {
+          "script": "res://scripts/ai/campaign_mind_works.gdc",
+          "constant": "289",
+          "type": "String",
+          "line": 10616
+        },
+        {
+          "script": "res://scripts/ai/soldier_brain.gdc",
+          "constant": "309",
+          "type": "String",
+          "line": 24017
+        },
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": "95",
+          "type": "String",
+          "line": 98496
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "271",
+          "type": "String",
+          "line": 99234
+        },
+        {
+          "script": "res://scripts/fx/blast_debris.gdc",
+          "constant": "204",
+          "type": "String",
+          "line": 142031
+        },
+        {
+          "script": "res://scripts/logistics/campaign_mind.gdc",
+          "constant": "160",
+          "type": "String",
+          "line": 168527
+        },
+        {
+          "script": "res://scripts/logistics/gambit_army.gdc",
+          "constant": "122",
+          "type": "String",
+          "line": 184305
+        },
+        {
+          "script": "res://scripts/logistics/gambit_base_gun.gdc",
+          "constant": "76",
+          "type": "String",
+          "line": 185471
+        },
+        {
+          "script": "res://scripts/logistics/gambit_guard.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 192803
+        },
+        {
+          "script": "res://scripts/logistics/gambit_hunter.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 194961
+        },
+        {
+          "script": "res://scripts/logistics/general_mind.gdc",
+          "constant": "186",
+          "type": "String",
+          "line": 209931
+        },
+        {
+          "script": "res://scripts/logistics/player_one.gdc",
+          "constant": "82",
+          "type": "String",
+          "line": 218116
+        },
+        {
+          "script": "res://scripts/logistics/rts_brain.gdc",
+          "constant": "178",
+          "type": "String",
+          "line": 223391
+        },
+        {
+          "script": "res://scripts/logistics/rts_economy.gdc",
+          "constant": "147",
+          "type": "String",
+          "line": 225867
+        },
+        {
+          "script": "res://scripts/logistics/rts_shed_site.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 233941
+        },
+        {
+          "script": "res://scripts/mission/editor/mission_editor.gdc",
+          "constant": "217",
+          "type": "String",
+          "line": 240659
+        },
+        {
+          "script": "res://scripts/modes/cqb_lab_learn.gdc",
+          "constant": "147",
+          "type": "String",
+          "line": 254148
+        },
+        {
+          "script": "res://scripts/modes/general_learn.gdc",
+          "constant": "158",
+          "type": "String",
+          "line": 264084
+        },
+        {
+          "script": "res://scripts/modes/skirmish_sheet.gdc",
+          "constant": "68",
+          "type": "String",
+          "line": 271930
+        },
+        {
+          "script": "res://scripts/modes/skirmish_watch.gdc",
+          "constant": "43",
+          "type": "String",
+          "line": 272268
+        },
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "168",
+          "type": "String",
+          "line": 284839
+        },
+        {
+          "script": "res://scripts/ui/general_plan_view.gdc",
+          "constant": "39",
+          "type": "String",
+          "line": 307733
+        },
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "44",
+          "type": "String",
+          "line": 328279
+        },
+        {
+          "script": "res://scripts/ui/take_down_sign.gdc",
+          "constant": "43",
+          "type": "StringName",
+          "line": 339145
+        }
+      ],
+      "reason": "HUD meaning differs from other contexts; no global override without actual display/source binding."
+    }
+  ],
+  "new_context_collisions": [
+    {
+      "key": "FREE",
+      "current_vi": "TỰ DO",
+      "reason": "HUD cost label adjacent build structure cost strings likely means Miễn phí; stance/console context can mean Tự do. No global rewrite without runtime proof.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 279909
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 295606
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 311799
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 337505
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "LINE",
+      "current_vi": "Hàng ngang",
+      "reason": "Formation Hàng ngang vs HUNT HUD line/boundary, adjacent CLOSING and LINE MOVES. Do not override exact global key without context-specific evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_formation.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 26775
+        },
+        {
+          "script": "res://scripts/logistics/rts_front_plan.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 228537
+        },
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 313309
+        },
+        {
+          "script": "res://scripts/ui/site_menu.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 334355
+        },
+        {
+          "script": "res://scripts/vehicles/way_back.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 392491
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "GOING IN",
+      "current_vi": "Tôi vào đây.",
+      "reason": "Battle-shout voice acknowledgment Tôi vào đây vs defend HUD status heading; different written register. No global override.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "537",
+          "type": "String",
+          "line": 141349
+        },
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 298540
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    }
+  ]
+}

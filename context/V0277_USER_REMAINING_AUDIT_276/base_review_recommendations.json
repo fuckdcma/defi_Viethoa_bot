@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 671,
+  "proposed_count": 673,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -13906,6 +13906,38 @@
       "chinese_reference": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED",
       "previous_proposal_vi": "Tắt hướng dẫn"
+    },
+    {
+      "english": "   [color=#444]%3d tickets[/color]   %s",
+      "base_vi": "   [color=#444]%3d điểm trận[/color]   %s",
+      "proposed_vi": "   [color=#444]%3d điểm lực lượng[/color]   %s",
+      "reason": "Match exact reviewed TICKETS HUD label in conquest; preserve fixed-width format and markup.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "225",
+          "type": "String",
+          "line": 311519
+        }
+      ],
+      "chinese_reference": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "YOUR NEXT WAVE IN",
+      "base_vi": "Đợt tiếp theo của bạn sau",
+      "proposed_vi": "Đợt quân tiếp theo của ta sau",
+      "reason": "Match neighboring YOU GO IN / YOUR ATTACK GOES IN; countdown prefix.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 298512
+        }
+      ],
+      "chinese_reference": "距你的下一波",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -15838,6 +15870,96 @@
         }
       ],
       "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "FREE",
+      "current_vi": "TỰ DO",
+      "reason": "HUD cost label adjacent build structure cost strings likely means Miễn phí; stance/console context can mean Tự do. No global rewrite without runtime proof.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/build_ring.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 279909
+        },
+        {
+          "script": "res://scripts/ui/console_look.gdc",
+          "constant": "146",
+          "type": "String",
+          "line": 295606
+        },
+        {
+          "script": "res://scripts/ui/hud.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 311799
+        },
+        {
+          "script": "res://scripts/ui/stance_menu.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 337505
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "LINE",
+      "current_vi": "Hàng ngang",
+      "reason": "Formation Hàng ngang vs HUNT HUD line/boundary, adjacent CLOSING and LINE MOVES. Do not override exact global key without context-specific evidence.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_formation.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 26775
+        },
+        {
+          "script": "res://scripts/logistics/rts_front_plan.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 228537
+        },
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "32",
+          "type": "String",
+          "line": 313309
+        },
+        {
+          "script": "res://scripts/ui/site_menu.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 334355
+        },
+        {
+          "script": "res://scripts/vehicles/way_back.gdc",
+          "constant": "2",
+          "type": "String",
+          "line": 392491
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
+    },
+    {
+      "key": "GOING IN",
+      "current_vi": "Tôi vào đây.",
+      "reason": "Battle-shout voice acknowledgment Tôi vào đây vs defend HUD status heading; different written register. No global override.",
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "537",
+          "type": "String",
+          "line": 141349
+        },
+        {
+          "script": "res://scripts/ui/defend_hud.gdc",
+          "constant": "72",
+          "type": "String",
+          "line": 298540
+        }
+      ],
+      "status": "CONTEXT_COLLISION_STATIC_SOURCE"
     }
   ],
   "superseded_proposals": [
@@ -15889,10 +16011,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 549,
-    "new": 0,
-    "revised_existing": 1,
-    "new_context_collisions": 3,
+    "seq": 555,
+    "new": 2,
     "V02_frozen": true
   }
 }
