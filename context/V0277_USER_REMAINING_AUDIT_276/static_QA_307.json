@@ -1,0 +1,673 @@
+{
+  "build": "27690032",
+  "prior_source_main": "f61aeb53e26512ab149af4b3be3fdd52713a17c7",
+  "V01_frozen_commit": "26de49002a978d3cface0d0e6b00fb4f79cbc106",
+  "V02_frozen_report_commit": "48c2d3ae430f9697b510b4c712911046cb6fc7c3",
+  "actual_latest_scope": 29909,
+  "populated": 24742,
+  "source_different": 24704,
+  "same_as_source": 38,
+  "blank": 5167,
+  "blank_statuses": {
+    "KEEP_FORMAT_UNIT_HOTKEY": 528,
+    "BLOCKED_LOADER_PERCENT": 23,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1747,
+    "KEEP_STRUCTURED_TEMPLATE_REVIEW": 554,
+    "KEEP_NAME_DESIGNATION": 935,
+    "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
+    "PENDING_CONTEXT_REVIEW": 926,
+    "KEEP_TEST_DIAGNOSTIC": 453
+  },
+  "official_different": 6800,
+  "old_and_hotfix_MARK_mismatch_count": 0,
+  "NFC": true,
+  "independent_literal_percent_warnings_reviewed": [
+    {
+      "english": "A match is WON when a general beat the other outright or ended clearly ahead (0.55 of the score or more), LOST at 0.45 or less, LEVEL between. Three points a win, one a level match. The table is ranked by average score, and a few matches say little: every general is the default with some of his own numbers changed, on the same bank, the same men and the same fog.",
+      "vi": "Chỉ huy thắng nếu đánh bại đối phương hoặc đạt từ 55% tổng điểm. Từ 45% trở xuống là thua, ở giữa là hòa. Thắng được 3 điểm, hòa được 1 điểm. Bảng xếp hạng tính theo điểm trung bình. Cần đủ số trận để so sánh vì các chỉ huy chỉ khác nhau ở vài thông số, còn ngân sách, quân số và tầm nhìn đều như nhau.",
+      "reason": "0.55 and 0.45 converted to 55% and 45%"
+    },
+    {
+      "english": "About a quarter more ground. Longer to build, harder on weaker systems.",
+      "vi": "Diện tích lớn hơn khoảng 25%. Tạo lâu hơn và nặng hơn với máy yếu.",
+      "reason": "a quarter more converted to 25% more"
+    },
+    {
+      "english": "Its health, a quarter at a time. Taking it to the top repairs it fully: tracks, tyres and crew too.",
+      "vi": "Chỉnh độ bền từng 25%. Kéo tối đa để sửa cả xích, lốp và bổ sung đủ kíp xe.",
+      "reason": "a quarter at a time converted to 25% steps"
+    },
+    {
+      "english": "The 3D picture drawn at 85, 70 or 50% of its budget, scaled up to the window. The interface stays sharp.",
+      "vi": "Dựng ảnh 3D ở mức 85%, 70% hoặc 50% rồi phóng vừa cửa sổ. Giao diện vẫn sắc nét.",
+      "reason": "85, 70 or 50% expressed with percent sign on each value"
+    },
+    {
+      "english": "The slowest frames of the last 15 seconds, the worst one in a hundred. The stutters you feel live here.",
+      "vi": "Ngưỡng 1% khung hình chậm nhất trong 15 giây qua. Đây là lúc bạn thấy giật hình.",
+      "reason": "one in a hundred expressed as 1%"
+    },
+    {
+      "english": "Their health, a quarter at a time. Taking it to the top heals them fully, the limp too.",
+      "vi": "Chỉnh máu từng 25%. Kéo tối đa để chữa khỏi hoàn toàn, kể cả chứng đi khập khiễng.",
+      "reason": "a quarter at a time converted to 25% steps"
+    },
+    {
+      "english": "Three men with carbines and little ammunition, cheap and easily shaken. They build defences and tunnels a tenth quicker than other men.",
+      "vi": "Ba lính mang súng carbine, ít đạn, chi phí thấp và dễ mất tinh thần. Họ xây công sự và đào hầm nhanh hơn lính khác 10%.",
+      "reason": "a tenth quicker expressed as 10% quicker"
+    },
+    {
+      "english": "Three men with carbines, cheap and easily shaken, with little ammunition and no launcher. They build defences, and tunnels, a tenth quicker than other men.",
+      "vi": "Ba lính mang súng carbine. Chi phí thấp, ít đạn, không có súng phóng và dễ mất tinh thần. Họ xây công sự và đào hầm nhanh hơn lính khác 10%.",
+      "reason": "a tenth quicker expressed as 10% quicker"
+    },
+    {
+      "english": "Three men with carbines, cheap and easily shaken. They build defences and tunnels a tenth quicker.",
+      "vi": "Ba lính trang bị súng carbine, chi phí thấp nhưng dễ mất tinh thần. Họ xây công sự và đào hầm nhanh hơn 10%.",
+      "reason": "a tenth quicker expressed as 10% quicker"
+    }
+  ],
+  "blocked_candidates_count": 23,
+  "existing_user_hotfix_pass_count": 23,
+  "old_loader_pass_count": 0,
+  "blocked_candidate_refs": [
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 15,
+      "source_sha256": "e8f5c2cf485e0da50f18522a58791cc46df7bb7cae1f6ceeb73e7a1665871425",
+      "old_loader_marks": {
+        "source": [
+          "% f"
+        ],
+        "vi": [
+          "% s"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 16,
+      "source_sha256": "eafe113afd853ddc32be4f9dbaf816b70f7818fa73eccdf02bd13e4de7315d09",
+      "old_loader_marks": {
+        "source": [],
+        "vi": [
+          "% g"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 27,
+      "source_sha256": "a8957c34f2eba8d6ba9610991c7dd563a47ba6a7733720ac70d8cc64052ec07b",
+      "old_loader_marks": {
+        "source": [],
+        "vi": [
+          "% g"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "ordinal": 48,
+      "source_sha256": "9130a6c8a2adb7c9a0b1fef58d615c5e374aaed63024f241e481fa36be2b6593",
+      "old_loader_marks": {
+        "source": [
+          "% f"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 737,
+      "source_sha256": "daf2d71bdde76aeb260e4cca839f7c022039e68ea070cd376fc80d2c2b57dfe7",
+      "old_loader_marks": {
+        "source": [
+          "% f"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 788,
+      "source_sha256": "6f1e498aa0c6d3650107b17bf458a60d196e5f60014ab76fa6600b9435367bf4",
+      "old_loader_marks": {
+        "source": [],
+        "vi": [
+          "% g"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 979,
+      "source_sha256": "31f22cc0fcf7a19479cb32ffc51680b2848deb1cb4ca58104e49c8443388fefe",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1245,
+      "source_sha256": "c98057d9eb18eba62d14c1b23292c1ef690dabc2f75a1f7772ddb3f6c653cce5",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1656,
+      "source_sha256": "28ca0e9296d4a8be4d47aace056efc064eb90d428f0d9dfdc20034c64b74d5e8",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 1659,
+      "source_sha256": "5a7373e68189e863f4e6d7421b7a4b4c628aac205016224ac980c38d12f6d170",
+      "old_loader_marks": {
+        "source": [],
+        "vi": [
+          "% s"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2418,
+      "source_sha256": "f53df0829726bf8437d9d01a039ddff637292b8332037454cd7b5ffaffd281df",
+      "old_loader_marks": {
+        "source": [
+          "% f"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 2421,
+      "source_sha256": "a9ce6bf97ec8c1943fc4f7a787b2cdcf2a5defabb36e01882480f4c3a1598167",
+      "old_loader_marks": {
+        "source": [],
+        "vi": [
+          "% s"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8175,
+      "source_sha256": "2787193cca2e19a01bed609a94bea3466116ae402b03ca7fc1f0535a7edf0bc1",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 689,
+      "source_sha256": "0e3e4c0b55c86cf25695d2b2bc1d4853e7af79af494a83e619ca242eea40a669",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1026,
+      "source_sha256": "a5a77deb16ea3960427936d46682628465e61cb63939f471db00d07a52e55bb3",
+      "old_loader_marks": {
+        "source": [
+          "% i",
+          "% s"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2029,
+      "source_sha256": "203011deee4df8779e57f32d0f4abcab57e41b8a946f43b0aa28acef128abb92",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2307,
+      "source_sha256": "4d0ef2c34660f7e90cbdb505ae25aa6f21ffcc5edeeed4fef5c31e194adcda7c",
+      "old_loader_marks": {
+        "source": [
+          "% i"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2310,
+      "source_sha256": "9ea8e882d8ad6163188196777e1d5f4da725b3d59dbe3017d46538cf14b60da5",
+      "old_loader_marks": {
+        "source": [],
+        "vi": [
+          "% s"
+        ],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 42,
+      "source_sha256": "39a508f54efbefd306a6abf4ac06ae1bde7dd70605f9ff7d98c403f1be2aff97",
+      "old_loader_marks": {
+        "source": [
+          "% s"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 190,
+      "source_sha256": "2c4e3ce9e3f3571be037271d8f064fcb5b06110949245a6a54ccf73cd2f7fdcd",
+      "old_loader_marks": {
+        "source": [
+          "% s"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 193,
+      "source_sha256": "3aaf7be95740f1d0c7ee2f3c18a1d43dd74186787ef3b504ae9376ef5526926e",
+      "old_loader_marks": {
+        "source": [
+          "% f"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 211,
+      "source_sha256": "3de346417927fd0d3f44afdfa93bb485a12dc20a66a819a9240e2301ad9c7f36",
+      "old_loader_marks": {
+        "source": [
+          "% f"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "ordinal": 397,
+      "source_sha256": "9205ea427a01a9722c8e6338c9df217b27e66efbec0683f4a97554cd90e7ac8a",
+      "old_loader_marks": {
+        "source": [
+          "% s",
+          "% f",
+          "% f",
+          "% s"
+        ],
+        "vi": [],
+        "passes": false
+      },
+      "existing_hotfix_marks": {
+        "source": [],
+        "vi": [],
+        "passes": true
+      },
+      "candidate_static_qa": "PASS_EXISTING_HOTFIX_MARK_ONLY"
+    }
+  ],
+  "note": "No loader or release change and frozen V02 preserved. Existing hotfix static checks pass all 23 prior candidate translations, included in prior V02 experiment; actual game runtime still awaits user playtest. Nine base literal-percent differences are explicit equivalent numerical transformations, not missing placeholder tokens.",
+  "files": [
+    {
+      "file": "Dich/01_Game.json",
+      "blob_sha": "5a5e067b437a26651b1cecbf82aa0b2f64ec04d3",
+      "keys": 192,
+      "filled": 192
+    },
+    {
+      "file": "Dich/02_UI.json",
+      "blob_sha": "fda964e7e4c72cefbc030d9946fd6d89c227795f",
+      "keys": 50,
+      "filled": 40
+    },
+    {
+      "file": "Dich/03_Missions.json",
+      "blob_sha": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "keys": 0,
+      "filled": 0
+    },
+    {
+      "file": "Dich/04_Extra.json",
+      "blob_sha": "e7133766c506f711f5a7cd950b77cba6c80a60d8",
+      "keys": 1533,
+      "filled": 1365
+    },
+    {
+      "file": "Dich/05_Review.json",
+      "blob_sha": "f8557470fa8e2dc9c5efcf9de93d0e27e16c5897",
+      "keys": 360,
+      "filled": 232
+    },
+    {
+      "file": "Dich/06_PatchNotes.json",
+      "blob_sha": "ad7181b4c59c07ed42a2d33a2979ad79d749f489",
+      "keys": 251,
+      "filled": 251
+    },
+    {
+      "file": "Dich/07_Custom.json",
+      "blob_sha": "8ce394cc80af18e36a63d0899a8009a2e658c0d9",
+      "keys": 2,
+      "filled": 2
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "blob_sha": "beb730d644903f04f41d57873f40237764be5ac1",
+      "keys": 2628,
+      "filled": 2590
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "blob_sha": "d7a32b3b83985e10f27606ee9d537fe4eb2bc382",
+      "keys": 2633,
+      "filled": 1787
+    },
+    {
+      "file": "Dich/ConLai/03_Missions.json",
+      "blob_sha": "291cac364177df36bc1f52a639d5091885c86d67",
+      "keys": 331,
+      "filled": 306
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "blob_sha": "5c6f6b9fb7b40d19d410a64b2865e09e96778709",
+      "keys": 10312,
+      "filled": 8362
+    },
+    {
+      "file": "Dich/ConLai/05_Review.json",
+      "blob_sha": "b2f685dd8950a3dcca6296e35395dab8d261f51f",
+      "keys": 5706,
+      "filled": 3713
+    },
+    {
+      "file": "Dich/ConLai/06_PatchNotes.json",
+      "blob_sha": "a3d73abe335a928735153226c614db7a4e947910",
+      "keys": 405,
+      "filled": 396
+    },
+    {
+      "file": "Dich/ConLai/07_Custom.json",
+      "blob_sha": "08735251ea552dd2eff110e1759debd3ab56dae1",
+      "keys": 15,
+      "filled": 15
+    }
+  ],
+  "remote_main_readback": {
+    "head": "f61aeb53e26512ab149af4b3be3fdd52713a17c7",
+    "exact_sha_pass": 14,
+    "files": [
+      {
+        "file": "Dich/01_Game.json",
+        "expected": "5a5e067b437a26651b1cecbf82aa0b2f64ec04d3",
+        "actual": "5a5e067b437a26651b1cecbf82aa0b2f64ec04d3",
+        "ok": true
+      },
+      {
+        "file": "Dich/02_UI.json",
+        "expected": "fda964e7e4c72cefbc030d9946fd6d89c227795f",
+        "actual": "fda964e7e4c72cefbc030d9946fd6d89c227795f",
+        "ok": true
+      },
+      {
+        "file": "Dich/03_Missions.json",
+        "expected": "0967ef424bce6791893e9a57bb952f80fd536e93",
+        "actual": "0967ef424bce6791893e9a57bb952f80fd536e93",
+        "ok": true
+      },
+      {
+        "file": "Dich/04_Extra.json",
+        "expected": "e7133766c506f711f5a7cd950b77cba6c80a60d8",
+        "actual": "e7133766c506f711f5a7cd950b77cba6c80a60d8",
+        "ok": true
+      },
+      {
+        "file": "Dich/05_Review.json",
+        "expected": "f8557470fa8e2dc9c5efcf9de93d0e27e16c5897",
+        "actual": "f8557470fa8e2dc9c5efcf9de93d0e27e16c5897",
+        "ok": true
+      },
+      {
+        "file": "Dich/06_PatchNotes.json",
+        "expected": "ad7181b4c59c07ed42a2d33a2979ad79d749f489",
+        "actual": "ad7181b4c59c07ed42a2d33a2979ad79d749f489",
+        "ok": true
+      },
+      {
+        "file": "Dich/07_Custom.json",
+        "expected": "8ce394cc80af18e36a63d0899a8009a2e658c0d9",
+        "actual": "8ce394cc80af18e36a63d0899a8009a2e658c0d9",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/01_Game.json",
+        "expected": "beb730d644903f04f41d57873f40237764be5ac1",
+        "actual": "beb730d644903f04f41d57873f40237764be5ac1",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/02_UI.json",
+        "expected": "d7a32b3b83985e10f27606ee9d537fe4eb2bc382",
+        "actual": "d7a32b3b83985e10f27606ee9d537fe4eb2bc382",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/03_Missions.json",
+        "expected": "291cac364177df36bc1f52a639d5091885c86d67",
+        "actual": "291cac364177df36bc1f52a639d5091885c86d67",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/04_Extra.json",
+        "expected": "5c6f6b9fb7b40d19d410a64b2865e09e96778709",
+        "actual": "5c6f6b9fb7b40d19d410a64b2865e09e96778709",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/05_Review.json",
+        "expected": "b2f685dd8950a3dcca6296e35395dab8d261f51f",
+        "actual": "b2f685dd8950a3dcca6296e35395dab8d261f51f",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/06_PatchNotes.json",
+        "expected": "a3d73abe335a928735153226c614db7a4e947910",
+        "actual": "a3d73abe335a928735153226c614db7a4e947910",
+        "ok": true
+      },
+      {
+        "file": "Dich/ConLai/07_Custom.json",
+        "expected": "08735251ea552dd2eff110e1759debd3ab56dae1",
+        "actual": "08735251ea552dd2eff110e1759debd3ab56dae1",
+        "ok": true
+      }
+    ]
+  }
+}

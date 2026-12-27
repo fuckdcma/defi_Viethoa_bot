@@ -504,5 +504,43 @@
     "canonical_count_unchanged": true,
     "V02_frozen": true,
     "runtime": "NOT_TESTED"
+  },
+  "static_QA_307": {
+    "file": "static_QA_307.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true,
+    "remote_main_exact_files": 14,
+    "remote_main_readback": "f61aeb53e26512ab149af4b3be3fdd52713a17c7"
+  },
+  "source_extraction_gap_QA_308": {
+    "report": "source_extraction_gap_QA_308.json",
+    "source_lines_scanned": 442241,
+    "scripts": 2212,
+    "String_constants": 103278,
+    "distinct_multiword_candidates": 126,
+    "multiword_decisions": {
+      "PENDING_NON_UI_LOG_CONTEXT": 4,
+      "KEEP_ASSET_PATH_OR_FILENAME": 56,
+      "KEEP_TEST_DIAGNOSTIC_SOURCE": 11,
+      "PENDING_CLI_DIAGNOSTIC_CONTEXT": 14,
+      "STRUCTURED_PATCH_NOTES_CONTAINER": 1,
+      "PROPOSED_MISSING_SOURCE_CONTEXT": 2,
+      "KEEP_REGEX_LITERAL": 4,
+      "KEEP_BUILD_TOOL_REFERENCE": 18,
+      "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM": 5,
+      "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE": 3,
+      "KEEP_CHARSET_LITERAL": 1,
+      "KEEP_ASSET_PATH": 5,
+      "KEEP_SHADER_LITERAL": 2
+    },
+    "oneword_pending_separate": 3825,
+    "new_context_proposals": 2,
+    "UI_source_gap_306": 3,
+    "canonical_counts_unchanged": true,
+    "V02_frozen": true
   }
 }

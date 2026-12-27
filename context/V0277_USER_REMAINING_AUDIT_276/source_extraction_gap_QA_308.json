@@ -1,0 +1,1634 @@
+{
+  "build": "27690032",
+  "source_blob_sha": "3930b94081b08646d1da728a22ec9fca5eccb1b4",
+  "source_lines_scanned": 442241,
+  "compiled_script_paths": 2212,
+  "String_constants": 103278,
+  "unique_String_values": 54616,
+  "not_in_extracted_source_targets_or_frozen_V02": 26498,
+  "distinct_multiword_candidates": 126,
+  "multiword_decisions": {
+    "PENDING_NON_UI_LOG_CONTEXT": 4,
+    "KEEP_ASSET_PATH_OR_FILENAME": 56,
+    "KEEP_TEST_DIAGNOSTIC_SOURCE": 11,
+    "PENDING_CLI_DIAGNOSTIC_CONTEXT": 14,
+    "STRUCTURED_PATCH_NOTES_CONTAINER": 1,
+    "PROPOSED_MISSING_SOURCE_CONTEXT": 2,
+    "KEEP_REGEX_LITERAL": 4,
+    "KEEP_BUILD_TOOL_REFERENCE": 18,
+    "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM": 5,
+    "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE": 3,
+    "KEEP_CHARSET_LITERAL": 1,
+    "KEEP_ASSET_PATH": 5,
+    "KEEP_SHADER_LITERAL": 2
+  },
+  "decisions": [
+    {
+      "key": " -- a design must be one connected run",
+      "refs": [
+        {
+          "script": "res://scripts/ai/commander.gdc",
+          "constant": 90,
+          "line": 11328
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": 142,
+          "line": 226627
+        }
+      ],
+      "status": "PENDING_NON_UI_LOG_CONTEXT",
+      "reason": "Exact compiled string outside extracted translation keys; not automatically excluded. Source log or status context must be reviewed before deciding translation."
+    },
+    {
+      "key": "res://Assets/New soldier/Swat.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/core/faction.gdc",
+          "constant": 15,
+          "line": 37232
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2,
+          "line": 42201
+        },
+        {
+          "script": "res://scripts/units/dive_anim.gdc",
+          "constant": 28,
+          "line": 361620
+        },
+        {
+          "script": "res://scripts/units/melee_anim.gdc",
+          "constant": 3,
+          "line": 367597
+        },
+        {
+          "script": "res://scripts/units/ride_anim.gdc",
+          "constant": 2,
+          "line": 369669
+        },
+        {
+          "script": "res://scripts/units/slide_anim.gdc",
+          "constant": 4,
+          "line": 373415
+        },
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 30,
+          "line": 377638
+        },
+        {
+          "script": "res://scripts/units/vault_anim.gdc",
+          "constant": 0,
+          "line": 378336
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": " -- nothing below was exercised. Re-run.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 1794,
+          "line": 41385
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": "--film=%s is not one of %s -- ignored.",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2284,
+          "line": 43361
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--xgplates=%s: expected old, mixed, blend or solo",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2362,
+          "line": 43697
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--xgcompress=%s: expected bptc or astc",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2424,
+          "line": 43937
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--faction=: unknown side '%s' (blue, red, rebels)",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2571,
+          "line": 44525
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--enemy=: unknown side '%s' (blue, red, rebels)",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2573,
+          "line": 44533
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--third=: unknown side '%s' (blue, red, rebels)",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2576,
+          "line": 44545
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--seats=: '%s' is no layout (sides x seats, six commanders at most: 2x3, 3x2, 6x1)",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2578,
+          "line": 44553
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--mode=%s is not a mode; falling back to SKIRMISH",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2587,
+          "line": 44589
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--deploy= wants x,z pairs separated by ';'",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2593,
+          "line": 44617
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "--battle=%s is not a size. One of: %s",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 2656,
+          "line": 44893
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "  -- DOWN",
+      "refs": [
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": 880,
+          "line": 47973
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- BLOOD off here",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_blood.gdc",
+          "constant": 79,
+          "line": 58519
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- dealt by chance here (--olddusthits)",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_blood.gdc",
+          "constant": 81,
+          "line": 58527
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- too few to judge; run --nettest=30 or longer",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_crates.gdc",
+          "constant": 38,
+          "line": 63933
+        },
+        {
+          "script": "res://scripts/core/net_medical.gdc",
+          "constant": 45,
+          "line": 81029
+        },
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": 445,
+          "line": 94912
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- not: ",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_crouch.gdc",
+          "constant": 36,
+          "line": 64039
+        },
+        {
+          "script": "res://scripts/core/net_takes.gdc",
+          "constant": 89,
+          "line": 90392
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- the rest by act: %s",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_crouch.gdc",
+          "constant": 41,
+          "line": 64055
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- NOT: the wash (--oldfloorfill)",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_floor_view.gdc",
+          "constant": 114,
+          "line": 67083
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- the CONTROL --oldfloorfollow on the joiner",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_floor_view.gdc",
+          "constant": 148,
+          "line": 67191
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": " -- not: %s",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_game.gdc",
+          "constant": 1549,
+          "line": 70563
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": "--medevac2 is off",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_medevac_run.gdc",
+          "constant": 77,
+          "line": 80899
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": " -- NOT: the host's changed with it",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_unit_marks.gdc",
+          "constant": 78,
+          "line": 91516
+        }
+      ],
+      "status": "KEEP_TEST_DIAGNOSTIC_SOURCE",
+      "reason": "Exact network/core test diagnostic fragment adjacent to test output. Preserve original source form; not a claim of runtime invisibility."
+    },
+    {
+      "key": "--oldtechgunner (the control): one seat on both machines (%d on the joiner)",
+      "refs": [
+        {
+          "script": "res://scripts/core/net_zu_test.gdc",
+          "constant": 73,
+          "line": 95346
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/core/patch_notes.gdc",
+          "constant": 0,
+          "line": 95738
+        }
+      ],
+      "source_sha256": "f73d8e860743c75abf2ad2149bca20d5babb1e1ce6ea53d6df1419eb6da4ecc2",
+      "status": "STRUCTURED_PATCH_NOTES_CONTAINER",
+      "reason": "Serialized array of version/date/text records. The extracted individual patch text values/lines are the translation units, not the raw JSON serialization.",
+      "versions": 30
+    },
+    {
+      "key": " -- ANOTHER PROTOCOL, it may not read",
+      "refs": [
+        {
+          "script": "res://scripts/core/replay_play.gdc",
+          "constant": 57,
+          "line": 103288
+        }
+      ],
+      "status": "PROPOSED_MISSING_SOURCE_CONTEXT",
+      "reason": "replay_play.gdc #57 suffix for replay protocol version warning, exact preceding [replay] record with protocol and current build. Log warning, not confirmed ordinary UI.",
+      "proposed_vi": " -- KHÁC GIAO THỨC, CÓ THỂ KHÔNG ĐỌC ĐƯỢC"
+    },
+    {
+      "key": "res://Assets/FX half/Explosions/fire/",
+      "refs": [
+        {
+          "script": "res://scripts/fx/building_fire_fx.gdc",
+          "constant": 1,
+          "line": 144281
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "(?m)^[ \\t]*#include[ \\t]+\"(res://shaders/[^\"]+)\"",
+      "refs": [
+        {
+          "script": "res://scripts/fx/explosion_fx.gdc",
+          "constant": 436,
+          "line": 147056
+        }
+      ],
+      "status": "KEEP_REGEX_LITERAL",
+      "reason": "Exact regular expression used for source matching; preserve syntax."
+    },
+    {
+      "key": "res://Assets/FX half/",
+      "refs": [
+        {
+          "script": "res://scripts/fx/fx_sheets.gdc",
+          "constant": 1,
+          "line": 148520
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "GUN Machine Gun M60 Ranch Field Burst 50m CSS5.wav",
+      "refs": [
+        {
+          "script": "res://scripts/fx/heavy_gun_look.gdc",
+          "constant": 52,
+          "line": 149366
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Bullet impacts/baked/impact_sheet.png",
+      "refs": [
+        {
+          "script": "res://scripts/fx/impact_fx.gdc",
+          "constant": 0,
+          "line": 151146
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Bullet impacts/baked/hole_manifest.json",
+      "refs": [
+        {
+          "script": "res://scripts/fx/impact_fx.gdc",
+          "constant": 1,
+          "line": 151150
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/fx/para_canopy.gdc",
+          "constant": 47,
+          "line": 153159
+        }
+      ],
+      "source_sha256": "e022b23963f0ac19eac325f6880235d1a18e8fd2b3a35ede8599f178dbd1ad16",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "key": "res://Assets/Bullet impacts/xg/",
+      "refs": [
+        {
+          "script": "res://scripts/fx/prop_burst.gdc",
+          "constant": 1,
+          "line": 153269
+        },
+        {
+          "script": "res://scripts/fx/strike_fx.gdc",
+          "constant": 0,
+          "line": 158273
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "--noprophits or a build before his word",
+      "refs": [
+        {
+          "script": "res://scripts/fx/prop_burst.gdc",
+          "constant": 106,
+          "line": 153285
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": "res://Assets/Bullet impacts/marks/",
+      "refs": [
+        {
+          "script": "res://scripts/fx/strike_marks.gdc",
+          "constant": 0,
+          "line": 158613
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": " -- none dealt: ",
+      "refs": [
+        {
+          "script": "res://scripts/logistics/rebel_raiders.gdc",
+          "constant": 190,
+          "line": 219110
+        }
+      ],
+      "status": "PENDING_NON_UI_LOG_CONTEXT",
+      "reason": "Exact compiled string outside extracted translation keys; not automatically excluded. Source log or status context must be reviewed before deciding translation."
+    },
+    {
+      "key": "--rebelwartest: %d of 4 put down by their gate (a gun truck, a jeep, an AT team, a Verba team)",
+      "refs": [
+        {
+          "script": "res://scripts/logistics/rebel_raiders.gdc",
+          "constant": 92,
+          "line": 219582
+        }
+      ],
+      "status": "PENDING_CLI_DIAGNOSTIC_CONTEXT",
+      "reason": "Exact command-line flag/help or test message, no ordinary game UI evidence. Preserve flags and argument format; separate console/localization decision."
+    },
+    {
+      "key": " -- %s lock %.1f s, %d left",
+      "refs": [
+        {
+          "script": "res://scripts/modes/sam_stage.gdc",
+          "constant": 37,
+          "line": 268900
+        }
+      ],
+      "status": "PENDING_NON_UI_LOG_CONTEXT",
+      "reason": "Exact compiled string outside extracted translation keys; not automatically excluded. Source log or status context must be reviewed before deciding translation."
+    },
+    {
+      "key": " -- ([0-9]+) sections?, ([0-9]+) rockets?$",
+      "refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": 44,
+          "line": 274863
+        }
+      ],
+      "status": "KEEP_REGEX_LITERAL",
+      "reason": "Exact compiled regular expression pattern; preserve syntax and language matching behavior."
+    },
+    {
+      "key": "Sentry (https://sentry.io) and individual contributors",
+      "refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": 298,
+          "line": 297646
+        }
+      ],
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "key": "2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": 309,
+          "line": 297698
+        }
+      ],
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "key": "2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+      "refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": 312,
+          "line": 297714
+        }
+      ],
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "key": "2010 Font Diner, Inc. (https://github.com/google/fonts/tree/main/apache/permanentmarker)",
+      "refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": 314,
+          "line": 297722
+        }
+      ],
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "key": "2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+      "refs": [
+        {
+          "script": "res://scripts/ui/credits_roll.gdc",
+          "constant": 316,
+          "line": 297730
+        }
+      ],
+      "status": "KEEP_CREDIT_ATTRIBUTION_SOURCE_FORM",
+      "reason": "Exact author/organization name, year, copyright attribution and URL. Preserve legal attribution literally; no separate localized name necessary."
+    },
+    {
+      "key": "-- and drop rounds on the standoff and on the forming-up ground ",
+      "refs": [
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": 37,
+          "line": 305569
+        }
+      ],
+      "status": "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE",
+      "reason": "Exact compiled display-description fragment, adjacent to translated menu tooltip fragments, absent from all user Source JSON and canonical targets and frozen V02. Initial -- followed by space resembles extractor flag filter; hypothesis only.",
+      "proposed_vi": "-- rồi bắn vào khu vực quân địch dừng ở xa và khu tập kết đội hình "
+    },
+    {
+      "key": "-- and while he is flying he is not holding a bay.",
+      "refs": [
+        {
+          "script": "res://scripts/ui/force_menu.gdc",
+          "constant": 42,
+          "line": 305593
+        }
+      ],
+      "status": "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE",
+      "reason": "Exact compiled display-description fragment, adjacent to translated menu tooltip fragments, absent from all user Source JSON and canonical targets and frozen V02. Initial -- followed by space resembles extractor flag filter; hypothesis only.",
+      "proposed_vi": "-- và khi đang điều khiển UAV, người lính không giữ đoạn hào."
+    },
+    {
+      "key": "ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789·%:-",
+      "refs": [
+        {
+          "script": "res://scripts/ui/high_command_alerts.gdc",
+          "constant": 62,
+          "line": 308837
+        }
+      ],
+      "status": "KEEP_CHARSET_LITERAL",
+      "reason": "Exact permitted character alphabet, digits and punctuation; not prose."
+    },
+    {
+      "key": "-- and the blood on the ground: pools, spatter, drops and the smear ",
+      "refs": [
+        {
+          "script": "res://scripts/ui/menu.gdc",
+          "constant": 377,
+          "line": 321515
+        }
+      ],
+      "status": "MISSING_EXTRACTED_NATURAL_DISPLAY_CANDIDATE",
+      "reason": "Exact compiled display-description fragment, adjacent to translated menu tooltip fragments, absent from all user Source JSON and canonical targets and frozen V02. Initial -- followed by space resembles extractor flag filter; hypothesis only.",
+      "proposed_vi": "-- và máu trên mặt đất: vũng máu, vết bắn tóe, giọt máu và vệt kéo lê "
+    },
+    {
+      "key": "res://Assets/units UI/Infantry.png",
+      "refs": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": 13,
+          "line": 329659
+        }
+      ],
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "key": "res://Assets/units UI/RPG.png",
+      "refs": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": 15,
+          "line": 329739
+        }
+      ],
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "key": "res://Assets/units UI/APC.png",
+      "refs": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": 20,
+          "line": 329863
+        }
+      ],
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "key": "res://Assets/units UI/TANK.png",
+      "refs": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": 22,
+          "line": 329947
+        }
+      ],
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "key": "res://Assets/units UI/TECHNICAL.png",
+      "refs": [
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": 26,
+          "line": 330115
+        }
+      ],
+      "status": "KEEP_ASSET_PATH",
+      "reason": "Exact resource path containing spaces in units UI directory. Preserve path."
+    },
+    {
+      "key": "(?m)^(?:const|var|static var)\\s+(\\w+)\\s*(?::\\s*\\w+\\s*)?:?=\\s*preload\\(\"(res://scripts/ui/[\\w/]+\\.gd)\"\\)",
+      "refs": [
+        {
+          "script": "res://scripts/ui/ui_panel.gdc",
+          "constant": 174,
+          "line": 350879
+        }
+      ],
+      "status": "KEEP_REGEX_LITERAL",
+      "reason": "Exact compiled regular expression pattern; preserve syntax and language matching behavior."
+    },
+    {
+      "key": "res://Assets/New animations/Grenade near by/",
+      "refs": [
+        {
+          "script": "res://scripts/units/dive_anim.gdc",
+          "constant": 20,
+          "line": 361604
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/bomb shock/flinch/Ducking.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/duck_anim.gdc",
+          "constant": 1,
+          "line": 362440
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Run animations/Rifle Run.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 23,
+          "line": 363162
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Run animations/Firing Rifle.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 25,
+          "line": 363170
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Run animations/Fast Run.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 27,
+          "line": 363178
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Run animations/Standard Run.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 29,
+          "line": 363186
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Run animations/Running.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 32,
+          "line": 363198
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Run animations/Crouched Run.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 34,
+          "line": 363206
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/When shot run like this/Injured Run.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 37,
+          "line": 363214
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Idle/Idle.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 40,
+          "line": 363226
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/crouch/Firing Rifle.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 48,
+          "line": 363250
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/surrender system animations/surrender system/Firing Rifle (1).fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 51,
+          "line": 363262
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/surrender system animations/surrender system/Rifle Aiming Idle.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 53,
+          "line": 363270
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/crouch/Walk Crouching Forward Left.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 58,
+          "line": 363290
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/crouch/Walk Crouching Forward Right.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 60,
+          "line": 363298
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/crouch/Walk Crouching Right.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 62,
+          "line": 363306
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/crouch/Walk Crouching Backward.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 66,
+          "line": 363322
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/crouch/Crouch Walk Strafe Right.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 71,
+          "line": 363342
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/When shot run like this/Injured Walk.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 74,
+          "line": 363354
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/When shot run like this/Injured Walk Backwards.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 75,
+          "line": 363358
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/When shot run like this/Injured Run Backwards.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 76,
+          "line": 363362
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/When shot run like this/Injured Idle.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/gait_anim.gdc",
+          "constant": 77,
+          "line": 363366
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Fighting animations/",
+      "refs": [
+        {
+          "script": "res://scripts/units/melee_anim.gdc",
+          "constant": 1,
+          "line": 367537
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Mortar team/lowpoly/mortar_60.scn",
+      "refs": [
+        {
+          "script": "res://scripts/units/mortar_emplacement.gdc",
+          "constant": 0,
+          "line": 368123
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/units/mortar_emplacement.gdc",
+          "constant": 40,
+          "line": 368135
+        }
+      ],
+      "source_sha256": "1dc13d2c95613752342f0ae1752dc0a99a56b6e07114a25f68ca40967fe9d2c5",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "key": "res://Assets/healing system new/",
+      "refs": [
+        {
+          "script": "res://scripts/units/rescue_anim.gdc",
+          "constant": 1,
+          "line": 369473
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/vehicles jump animations/",
+      "refs": [
+        {
+          "script": "res://scripts/units/ride_anim.gdc",
+          "constant": 3,
+          "line": 369681
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/bomb shock/standing/",
+      "refs": [
+        {
+          "script": "res://scripts/units/rise_anim.gdc",
+          "constant": 1,
+          "line": 371179
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/rope/Throw Object.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/rope_take.gdc",
+          "constant": 0,
+          "line": 371383
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/rope/Pulling A Rope.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/rope_take.gdc",
+          "constant": 1,
+          "line": 371387
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/animations jump over/Swat@Running Slide.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/slide_anim.gdc",
+          "constant": 3,
+          "line": 373403
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/surrender system animations/surrender system/",
+      "refs": [
+        {
+          "script": "res://scripts/units/surrender_anim.gdc",
+          "constant": 1,
+          "line": 377467
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/New animations/Grenade throw/",
+      "refs": [
+        {
+          "script": "res://scripts/units/throw_anim.gdc",
+          "constant": 2,
+          "line": 377590
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/cover/Taking Cover.fbx",
+      "refs": [
+        {
+          "script": "res://scripts/units/wall_take.gdc",
+          "constant": 0,
+          "line": 380422
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/bm13_hull.gdc",
+          "constant": 1,
+          "line": 381806
+        }
+      ],
+      "source_sha256": "087df19d86e5f6e2b30b9d4aa89185565c1eb3572bb2b825414fa1ddbd1025f8",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/bomber.gdc",
+          "constant": 1,
+          "line": 381908
+        }
+      ],
+      "source_sha256": "1d461ca89c4091374c9413cec3a8af653db73a4cacc10112ea1ca902cc6a7196",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/bomber_wreck.gdc",
+          "constant": 69,
+          "line": 382430
+        }
+      ],
+      "source_sha256": "7c265cbf13964e3152f711666245e4ae1c201cb971bb82c37debaa0971019057",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/digger_rig.gdc",
+          "constant": 68,
+          "line": 383200
+        }
+      ],
+      "source_sha256": "9fc347b3d1825a0256c774b2f9070e8b02a79cefd5b88cf0a2522fad6444eab9",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/grad_launcher.gdc",
+          "constant": 57,
+          "line": 384183
+        }
+      ],
+      "source_sha256": "efcc67e6a4ac8a4d074224782f866df697446ece586806104a171bdfc115c3c7",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/heavy_artillery_launcher.gdc",
+          "constant": 84,
+          "line": 384587
+        }
+      ],
+      "source_sha256": "54878ef026cd5f5d9a4b98db7716c809f4701cc195dcfbd92b79b25a1b968384",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/howitzer_rig.gdc",
+          "constant": 33,
+          "line": 385525
+        }
+      ],
+      "source_sha256": "bc74d008823900c6a5f316bd04b85f21acc7a01d7add57d3f417cf5ded2feffb",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/jet_airframe.gdc",
+          "constant": 2,
+          "line": 386745
+        }
+      ],
+      "source_sha256": "939a091f78d7d330be9dc097a9596c244eebeae5e58b7be6dd2a099a332cb7b1",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/scud_hull.gdc",
+          "constant": 2,
+          "line": 388644
+        }
+      ],
+      "source_sha256": "a2fa22d9a043954d24b7b39b5925a781970f4387132f7bb0a825fca726587005",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/shahed_drone.gdc",
+          "constant": 1,
+          "line": 388948
+        }
+      ],
+      "source_sha256": "56ddf46b8f8e1ef794107c8e3794e5cddb37ab0610c8654fecfa5d2df8113882",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/strike_jet.gdc",
+          "constant": 1,
+          "line": 389266
+        }
+      ],
+      "source_sha256": "436e824d2330d8b02891422271602117183515c1b4ccf2fee575a3495ef9023e",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/tank_foliage.gdc",
+          "constant": 38,
+          "line": 389508
+        }
+      ],
+      "source_sha256": "d988235fd106c184f88932906e7060faad5b63807eca15948201b5a5a43b9ad4",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/tos_launcher.gdc",
+          "constant": 66,
+          "line": 389714
+        }
+      ],
+      "source_sha256": "7474b011743e7b315687271b602ef45f1d58bfba925e4dbadac61b3038f6bbe7",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "key": "res://Assets/Resource truck/lowpoly/truck.scn",
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "constant": 36,
+          "line": 390763
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "constant": 611,
+          "line": 391051
+        }
+      ],
+      "source_sha256": "0f31ee77b5f3d9cc915fd5ae3da09978a6043246756b83d2e4c4c2eb3301b4a0",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/vehicle.gdc",
+          "constant": 902,
+          "line": 391683
+        }
+      ],
+      "source_sha256": "b3efa9edec9b51ac2d1e134a8ae617dc9fbde64e653e06d087dab68ca025580f",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    },
+    {
+      "key": " -- MAN COMING",
+      "refs": [
+        {
+          "script": "res://scripts/vehicles/vehicle_crew.gdc",
+          "constant": 127,
+          "line": 391985
+        }
+      ],
+      "status": "PROPOSED_MISSING_SOURCE_CONTEXT",
+      "reason": "vehicle_crew.gdc #127 next to NO, SEAT and rts_seat resource; possible crew/seat status suffix. Actual display not tested.",
+      "proposed_vi": " -- BINH SĨ ĐANG ĐẾN"
+    },
+    {
+      "key": "res://Assets/Mortar team/lowpoly/bomb_60.scn",
+      "refs": [
+        {
+          "script": "res://scripts/weapons/mortar_bomb.gdc",
+          "constant": 29,
+          "line": 395441
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/river rocks/lowpoly/boulder_%d.res",
+      "refs": [
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 433,
+          "line": 398227
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/river rocks/lowpoly/%s_%d.res",
+      "refs": [
+        {
+          "script": "res://scripts/world/arena.gdc",
+          "constant": 455,
+          "line": 398271
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_finishes.gdc",
+          "constant": 6,
+          "line": 401967
+        }
+      ],
+      "source_sha256": "d1aa176a6e98490e76c6ad4ba1ac2dd962132393bf9c899b43aa6a212bda8bdc",
+      "status": "KEEP_SHADER_LITERAL",
+      "reason": "Exact multi-line shader program; no prose localization."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/world/borgo_paving.gdc",
+          "constant": 102,
+          "line": 402728
+        }
+      ],
+      "source_sha256": "b0b1322e1850854d93c8333737011dd78fbbd323483d88d10428bf20d85d0d7a",
+      "status": "KEEP_SHADER_LITERAL",
+      "reason": "Exact multi-line shader program; no prose localization."
+    },
+    {
+      "key": "res://Assets/Building props/",
+      "refs": [
+        {
+          "script": "res://scripts/world/building_props.gdc",
+          "constant": 0,
+          "line": 405506
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Building props/lowpoly/",
+      "refs": [
+        {
+          "script": "res://scripts/world/building_props.gdc",
+          "constant": 1,
+          "line": 405510
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "damaged_corrugated_sheets_pack (1).glb",
+      "refs": [
+        {
+          "script": "res://scripts/world/building_props.gdc",
+          "constant": 147,
+          "line": 405562
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "(?m)^[ \\t]*#include[ \\t]+\"(res://[^\"]+)\"[ \\t]*$",
+      "refs": [
+        {
+          "script": "res://scripts/world/deck_spec.gdc",
+          "constant": 98,
+          "line": 409833
+        }
+      ],
+      "status": "KEEP_REGEX_LITERAL",
+      "reason": "Exact regular expression used for source matching; preserve syntax."
+    },
+    {
+      "key": " -- REALISTIC EAST SNOW's dead grass (footpaths %s)",
+      "refs": [
+        {
+          "script": "res://scripts/world/grass_blades.gdc",
+          "constant": 235,
+          "line": 414042
+        }
+      ],
+      "status": "PENDING_NON_UI_LOG_CONTEXT",
+      "reason": "Exact compiled string outside extracted translation keys; not automatically excluded. Source log or status context must be reviewed before deciding translation."
+    },
+    {
+      "key": "res://Assets/Terrain props/mo_10_truck.glb",
+      "refs": [
+        {
+          "script": "res://scripts/world/street_props.gdc",
+          "constant": 77,
+          "line": 430530
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Resource truck/ural_4320.glb",
+      "refs": [
+        {
+          "script": "res://scripts/world/street_props.gdc",
+          "constant": 87,
+          "line": 430534
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Terrain props/lowpoly/",
+      "refs": [
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "constant": 4,
+          "line": 432648
+        },
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 113,
+          "line": 441190
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/Grass terrain props/lowpoly/",
+      "refs": [
+        {
+          "script": "res://scripts/world/terrain_props.gdc",
+          "constant": 5,
+          "line": 432832
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/River map/lowpoly/",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 112,
+          "line": 441186
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/river rocks/lowpoly/",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 175,
+          "line": 441306
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/River map/water_waves.png",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 361,
+          "line": 441622
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "key": "res://Assets/River map/water_detail.png",
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 362,
+          "line": 441626
+        }
+      ],
+      "status": "KEEP_ASSET_PATH_OR_FILENAME",
+      "reason": "Exact source resource path or filename, including embedded spaces; do not localize path."
+    },
+    {
+      "refs": [
+        {
+          "script": "res://scripts/world/water.gdc",
+          "constant": 407,
+          "line": 441786
+        }
+      ],
+      "source_sha256": "5a62d6a61313b97e27fe866f4a1c4a2a77111590945f4216c21794005475132a",
+      "status": "KEEP_BUILD_TOOL_REFERENCE",
+      "reason": "Exact asset-generation tool path or developer error referencing it. Preserve names and diagnostics; no added troubleshooting instructions."
+    }
+  ],
+  "singleword_candidates": 3825,
+  "singleword_inventory": [
+    {
+      "file": "ui_source_singleword_gaps_308_part01.json",
+      "entries": 1200,
+      "sha256": "c5af869b81509c896805fc312739665335b2618a1251b964d84b03e5b6a51216"
+    },
+    {
+      "file": "ui_source_singleword_gaps_308_part02.json",
+      "entries": 1200,
+      "sha256": "6ef6e3d70a922d7f43853b4d9f01b9278fc010db2de7a177e0cc32cb317891ed"
+    },
+    {
+      "file": "ui_source_singleword_gaps_308_part03.json",
+      "entries": 1200,
+      "sha256": "d08830e7cd71f3814dbf33f465acc068be6dfb695af98a452b856c82b425abe0"
+    },
+    {
+      "file": "ui_source_singleword_gaps_308_part04.json",
+      "entries": 225,
+      "sha256": "72c59ddb8df39513446c9e62e5aaefce1ab5035fb291fd508305a1be18fa83ff"
+    }
+  ],
+  "note": "All original evidence compiled String constants scanned. This is separate from 29,909 canonical translation-key scope. Missing literals include resource names, CLI/test formats, data fields and potential visible text. Single-word entries remain pending review; no claim all are translatable or all are safe to exclude. No source, release, loader or frozen V02 changes."
+}
