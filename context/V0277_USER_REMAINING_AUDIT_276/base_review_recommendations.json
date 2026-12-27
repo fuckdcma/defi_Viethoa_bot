@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 591,
+  "proposed_count": 598,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -11769,6 +11769,516 @@
       ],
       "official_zh": null,
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IS THAT US?!",
+      "base_vi": "Có phải chúng ta không?",
+      "proposed_vi": "Quân ta đấy à?!",
+      "reason": "English Is that friendly, Russian Это наши; friendly-fire uncertainty rather than identity of speaker.",
+      "asset_id": "BS015",
+      "source_asset_text": "Is that us?!",
+      "asset_line": 20099,
+      "asset_pointer": "/lines/BS015/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 15,
+          "file": "EAST_MAN1_BS015_1.wav",
+          "heard": "Это наши?",
+          "heard_line": 20449
+        },
+        {
+          "voice": "east_man2",
+          "take": 14,
+          "file": "EAST_MAN2_BS015_1.wav",
+          "heard": "Это наши!",
+          "heard_line": 21321
+        },
+        {
+          "voice": "east_man3",
+          "take": 14,
+          "file": "EAST_MAN3_BS015_1.wav",
+          "heard": "Это наши?",
+          "heard_line": 22031
+        },
+        {
+          "voice": "west_man1",
+          "take": 47,
+          "file": "WEST_MAN1_BS015_1.wav",
+          "heard": "Is that us?",
+          "heard_line": 24001
+        },
+        {
+          "voice": "west_man1",
+          "take": 48,
+          "file": "WEST_MAN1_BS015_2.wav",
+          "heard": "Is that us?",
+          "heard_line": 24004
+        },
+        {
+          "voice": "west_man1",
+          "take": 49,
+          "file": "WEST_MAN1_BS015_3.wav",
+          "heard": "Is that friendly?",
+          "heard_line": 24007
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "689",
+          "type": "String",
+          "line": 30231
+        }
+      ],
+      "official_zh": "是自己人打的吗？！",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GOT HIM!",
+      "base_vi": "Bắt được hắn rồi!",
+      "proposed_vi": "Hạ được hắn rồi!",
+      "reason": "English Took him out and Russian Готов distinguish defeated enemy from prisoner capture.",
+      "asset_id": "BS126",
+      "source_asset_text": "Got him!",
+      "asset_line": 20214,
+      "asset_pointer": "/lines/BS126/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 175,
+          "file": "EAST_MAN1_BS126_1.wav",
+          "heard": "Готов!",
+          "heard_line": 20533
+        },
+        {
+          "voice": "east_man1",
+          "take": 176,
+          "file": "EAST_MAN1_BS126_2.wav",
+          "heard": "Готов!",
+          "heard_line": 20536
+        },
+        {
+          "voice": "east_man2",
+          "take": 131,
+          "file": "EAST_MAN2_BS126_1.wav",
+          "heard": "Готов,",
+          "heard_line": 21294
+        },
+        {
+          "voice": "east_man3",
+          "take": 199,
+          "file": "EAST_MAN3_BS126_1.wav",
+          "heard": "Готов!",
+          "heard_line": 22226
+        },
+        {
+          "voice": "west_man1",
+          "take": 420,
+          "file": "WEST_MAN1_BS126_1.wav",
+          "heard": "Got him!",
+          "heard_line": 23905
+        },
+        {
+          "voice": "west_man1",
+          "take": 421,
+          "file": "WEST_MAN1_BS126_2.wav",
+          "heard": "Took him out!",
+          "heard_line": 23908
+        },
+        {
+          "voice": "west_man1",
+          "take": 422,
+          "file": "WEST_MAN1_BS126_3.wav",
+          "heard": "I got him!",
+          "heard_line": 23911
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "654",
+          "type": "String",
+          "line": 30083
+        }
+      ],
+      "official_zh": "搞定！",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "IS THAT ALL OF THEM?",
+      "base_vi": "Tất cả bọn họ đấy à?",
+      "proposed_vi": "Hết bọn chúng rồi à?",
+      "reason": "English Is that it, Is that all of em; prior wording awkward.",
+      "asset_id": "BS129",
+      "source_asset_text": "Is that all of them?",
+      "asset_line": 20217,
+      "asset_pointer": "/lines/BS129/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 182,
+          "file": "EAST_MAN1_BS129_1.wav",
+          "heard": "Чё, всё?",
+          "heard_line": 20557
+        },
+        {
+          "voice": "east_man2",
+          "take": 134,
+          "file": "EAST_MAN2_BS129_1.wav",
+          "heard": "Чё, всё?",
+          "heard_line": 21303
+        },
+        {
+          "voice": "east_man3",
+          "take": 202,
+          "file": "EAST_MAN3_BS129_1.wav",
+          "heard": "Чё, всё?",
+          "heard_line": 22241
+        },
+        {
+          "voice": "west_man1",
+          "take": 430,
+          "file": "WEST_MAN1_BS129_1.wav",
+          "heard": "Is that all of 'em?",
+          "heard_line": 23938
+        },
+        {
+          "voice": "west_man1",
+          "take": 431,
+          "file": "WEST_MAN1_BS129_2.wav",
+          "heard": "Is that all of 'em?",
+          "heard_line": 23941
+        },
+        {
+          "voice": "west_man1",
+          "take": 432,
+          "file": "WEST_MAN1_BS129_3.wav",
+          "heard": "Is that it?",
+          "heard_line": 23944
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "738",
+          "type": "String",
+          "line": 30447
+        }
+      ],
+      "official_zh": "就这些了吗？",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "STAY SHARP!",
+      "base_vi": "Cẩn thận!",
+      "proposed_vi": "Cảnh giác!",
+      "reason": "Russian Не расслабляемся, English Stay sharp; natural short call, not generic caution.",
+      "asset_id": "BS130",
+      "source_asset_text": "Stay sharp!",
+      "asset_line": 20218,
+      "asset_pointer": "/lines/BS130/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 183,
+          "file": "EAST_MAN1_BS130_1.wav",
+          "heard": "Не расслабляемся!",
+          "heard_line": 20560
+        },
+        {
+          "voice": "east_man1",
+          "take": 184,
+          "file": "EAST_MAN1_BS130_2.wav",
+          "heard": "Не расслабляемся!",
+          "heard_line": 20563
+        },
+        {
+          "voice": "east_man1",
+          "take": 185,
+          "file": "EAST_MAN1_BS130_3.wav",
+          "heard": "Не расслабляемся!",
+          "heard_line": 20566
+        },
+        {
+          "voice": "east_man2",
+          "take": 135,
+          "file": "EAST_MAN2_BS130_1.wav",
+          "heard": "Не расслабляемся.",
+          "heard_line": 21306
+        },
+        {
+          "voice": "east_man3",
+          "take": 203,
+          "file": "EAST_MAN3_BS130_1.wav",
+          "heard": "Не расслабляемся!",
+          "heard_line": 22244
+        },
+        {
+          "voice": "west_man1",
+          "take": 433,
+          "file": "WEST_MAN1_BS130_1.wav",
+          "heard": "Stay sharp.",
+          "heard_line": 23947
+        },
+        {
+          "voice": "west_man1",
+          "take": 434,
+          "file": "WEST_MAN1_BS130_2.wav",
+          "heard": "Stay sharp, fellas.",
+          "heard_line": 23950
+        },
+        {
+          "voice": "west_man1",
+          "take": 435,
+          "file": "WEST_MAN1_BS130_3.wav",
+          "heard": "Stay frosty, gents.",
+          "heard_line": 23953
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "683",
+          "type": "String",
+          "line": 30207
+        }
+      ],
+      "official_zh": "提高警惕！",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "GOING THROUGH!",
+      "base_vi": "Đi qua!",
+      "proposed_vi": "Đang đi qua!",
+      "reason": "Russian Проходим, Свои идут; announcement, not an imperative.",
+      "asset_id": "BS144",
+      "source_asset_text": "Going through!",
+      "asset_line": 20233,
+      "asset_pointer": "/lines/BS144/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 204,
+          "file": "EAST_MAN1_BS144_1.wav",
+          "heard": "Проходим!",
+          "heard_line": 20632
+        },
+        {
+          "voice": "east_man2",
+          "take": 148,
+          "file": "EAST_MAN2_BS144_1.wav",
+          "heard": "Проходим, проходим!",
+          "heard_line": 21348
+        },
+        {
+          "voice": "east_man2",
+          "take": 149,
+          "file": "EAST_MAN2_BS144_2.wav",
+          "heard": "Свои идут, аккуратно!",
+          "heard_line": 21351
+        },
+        {
+          "voice": "east_man3",
+          "take": 225,
+          "file": "EAST_MAN3_BS144_1.wav",
+          "heard": "Проходим!",
+          "heard_line": 22316
+        },
+        {
+          "voice": "east_man3",
+          "take": 226,
+          "file": "EAST_MAN3_BS144_2.wav",
+          "heard": "Свои идут аккуратно!",
+          "heard_line": 22319
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/squad_talk.gdc",
+          "constant": "340",
+          "type": "String",
+          "line": 28739
+        }
+      ],
+      "official_zh": "冲过去了！",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "PRESSURE ON IT!",
+      "base_vi": "Ấn mạnh vào!",
+      "proposed_vi": "Ấn vào vết thương!",
+      "reason": "Official Chinese 按住伤口 identifies referent in exact fictional casualty dialogue. No medical technique added.",
+      "asset_id": "BS088",
+      "source_asset_text": "Pressure on it!",
+      "asset_line": 20175,
+      "asset_pointer": "/lines/BS088/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 113,
+          "file": "EAST_MAN1_BS088_1.wav",
+          "heard": "Дави на рану!",
+          "heard_line": 20329
+        },
+        {
+          "voice": "east_man1",
+          "take": 114,
+          "file": "EAST_MAN1_BS088_2.wav",
+          "heard": "Рану пережми!",
+          "heard_line": 20332
+        },
+        {
+          "voice": "east_man2",
+          "take": 87,
+          "file": "EAST_MAN2_BS088_1.wav",
+          "heard": "Рану пережми!",
+          "heard_line": 21843
+        },
+        {
+          "voice": "east_man2",
+          "take": 88,
+          "file": "EAST_MAN2_BS088_2.wav",
+          "heard": "Дави на рану!",
+          "heard_line": 21846
+        },
+        {
+          "voice": "east_man3",
+          "take": 129,
+          "file": "EAST_MAN3_BS088_1.wav",
+          "heard": "Тови на рану!",
+          "heard_line": 21995
+        },
+        {
+          "voice": "east_man3",
+          "take": 130,
+          "file": "EAST_MAN3_BS088_2.wav",
+          "heard": "Рану пережми!",
+          "heard_line": 22001
+        },
+        {
+          "voice": "west_man1",
+          "take": 298,
+          "file": "WEST_MAN1_BS088_1.wav",
+          "heard": "Put pressure on it!",
+          "heard_line": 23494
+        },
+        {
+          "voice": "west_man1",
+          "take": 299,
+          "file": "WEST_MAN1_BS088_2.wav",
+          "heard": "Hold it down! Apply pressure!",
+          "heard_line": 23497
+        },
+        {
+          "voice": "west_man1",
+          "take": 300,
+          "file": "WEST_MAN1_BS088_3.wav",
+          "heard": "Keep the pressure on that wound!",
+          "heard_line": 23506
+        },
+        {
+          "voice": "west_man1",
+          "take": 301,
+          "file": "WEST_MAN1_BS088_4.wav",
+          "heard": "Listen to me! I need you to press harder! Alright?",
+          "heard_line": 23509
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 335709
+        }
+      ],
+      "official_zh": "按住伤口！",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SMOKE! GO WHEN IT'S UP!",
+      "base_vi": "Khói, khi nào nó bay lên thì đi!",
+      "proposed_vi": "Khói! Có khói rồi thì đi!",
+      "reason": "Direct fictional utterance, avoid unnatural literal rising pronoun; no extra tactical detail.",
+      "asset_id": "BS052",
+      "source_asset_text": "Smoke! Go when it's up!",
+      "asset_line": 20136,
+      "asset_pointer": "/lines/BS052/text",
+      "heard_metadata": [
+        {
+          "voice": "east_man1",
+          "take": 63,
+          "file": "EAST_MAN1_BS052_1.wav",
+          "heard": "Ставлю дым, как встанет, пошли!",
+          "heard_line": 21055
+        },
+        {
+          "voice": "east_man2",
+          "take": 50,
+          "file": "EAST_MAN2_BS052_1.wav",
+          "heard": "Ставлю дым! Задержка две секунды!",
+          "heard_line": 21723
+        },
+        {
+          "voice": "east_man3",
+          "take": 74,
+          "file": "EAST_MAN3_BS052_1.wav",
+          "heard": "Ставлю дым, задержка на 2 секунды!",
+          "heard_line": 22739
+        },
+        {
+          "voice": "east_man3",
+          "take": 75,
+          "file": "EAST_MAN3_BS052_2.wav",
+          "heard": "Ставлю дым, задержка на 2 секунды!",
+          "heard_line": 22742
+        },
+        {
+          "voice": "west_man1",
+          "take": 171,
+          "file": "WEST_MAN1_BS052_1.wav",
+          "heard": "Smoke deployed, go when it's up!",
+          "heard_line": 23074
+        },
+        {
+          "voice": "west_man1",
+          "take": 172,
+          "file": "WEST_MAN1_BS052_2.wav",
+          "heard": "Smoke, go when it's up!",
+          "heard_line": 23077
+        },
+        {
+          "voice": "west_man1",
+          "take": 173,
+          "file": "WEST_MAN1_BS052_3.wav",
+          "heard": "Smoke popped, go when it's up!",
+          "heard_line": 23080
+        }
+      ],
+      "script_refs": [
+        {
+          "script": "res://scripts/fx/battle_shouts.gdc",
+          "constant": "280",
+          "type": "String",
+          "line": 140341
+        },
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 336401
+        }
+      ],
+      "official_zh": "放烟！烟起来就冲！",
+      "audio_listened": false,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -13458,8 +13968,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 457,
-    "new": 4,
+    "seq": 462,
+    "new": 7,
     "V02_frozen": true
   }
 }
