@@ -1,0 +1,893 @@
+{
+  "schema": 1,
+  "base": "c23af90c59c6af4e7afe4d5a52d308ed19057ba4",
+  "file": "context/render_supplement/V0275_V0277_COMPOSED_UI.json",
+  "scope": "Optional data-only exact render dictionary. 143 localized candidate keys not present in user primary JSON or POT catalog; no install/merge automatically. Requires verified actual loader render lookup (flat context). Does not include context-only fragments or weapon-specific detail pending source. Not a game package or runtime PASS.",
+  "counts": {
+    "ja_candidates": 61,
+    "babel_candidates": 84,
+    "shared_identical": 2,
+    "unique_translated": 143,
+    "source_form_preserved": 1,
+    "primary_overlap": 0,
+    "pot_overlap": 0,
+    "runtime_pass": 0
+  },
+  "reference_files": [
+    "context/V0277_JA_RENDER_CANDIDATES.json",
+    "context/V0275_BABEL_COMPOSED_RENDER.json"
+  ],
+  "shared": [
+    {
+      "key": "x2 A BUDDY",
+      "ja": 34,
+      "babel": "4e0aa37256ca4a44"
+    },
+    {
+      "key": "CODE  %s",
+      "ja": 43,
+      "babel": "ec51c316fa9832c9"
+    }
+  ],
+  "index": [
+    {
+      "key": "OTHER VERSIONS",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 1,
+      "ordinal": 1
+    },
+    {
+      "key": "They are on a newer version (%s). You are on %s. You need to restart your game to update.",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 2,
+      "ordinal": 2
+    },
+    {
+      "key": "CO-OP   ·   %d of %d in   ·   password",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 3,
+      "ordinal": 3
+    },
+    {
+      "key": "CO-OP   ·   %d of %d in",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 4,
+      "ordinal": 4
+    },
+    {
+      "key": "PvP   ·   %d of %d in   ·   password",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 5,
+      "ordinal": 5
+    },
+    {
+      "key": "PvP   ·   %d of %d in",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 6,
+      "ordinal": 6
+    },
+    {
+      "key": "CO-OP   ·   %d in",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 7,
+      "ordinal": 7
+    },
+    {
+      "key": "PvP   ·   %d in",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 8,
+      "ordinal": 8
+    },
+    {
+      "key": "Took %d men",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 9,
+      "ordinal": 9
+    },
+    {
+      "key": "Took %d man",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 10,
+      "ordinal": 10
+    },
+    {
+      "key": "THIS SAVE CANNOT BE LOADED: TRUNCATED.",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 11,
+      "ordinal": 11
+    },
+    {
+      "key": "NEWEST DAMAGED · %s · %s · %s · %s · TODAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 12,
+      "ordinal": 12
+    },
+    {
+      "key": "NEWEST DAMAGED · %s · %s · %s · %s · YESTERDAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 13,
+      "ordinal": 13
+    },
+    {
+      "key": "NEWEST DAMAGED · %s · %s · %s · TODAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 14,
+      "ordinal": 14
+    },
+    {
+      "key": "NEWEST DAMAGED · %s · %s · %s · YESTERDAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 15,
+      "ordinal": 15
+    },
+    {
+      "key": "NEWEST DAMAGED · %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 16,
+      "ordinal": 16
+    },
+    {
+      "key": "%s · %s · %s · %s · TODAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 17,
+      "ordinal": 17
+    },
+    {
+      "key": "%s · %s · %s · %s · YESTERDAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 18,
+      "ordinal": 18
+    },
+    {
+      "key": "%s · %s · %s · TODAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 19,
+      "ordinal": 19
+    },
+    {
+      "key": "%s · %s · %s · YESTERDAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 20,
+      "ordinal": 20
+    },
+    {
+      "key": "%s · %s · TODAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 21,
+      "ordinal": 21
+    },
+    {
+      "key": "%s · %s · YESTERDAY %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 22,
+      "ordinal": 22
+    },
+    {
+      "key": "%s · %s · %s · played %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 23,
+      "ordinal": 23
+    },
+    {
+      "key": "%s · %s · played %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 24,
+      "ordinal": 24
+    },
+    {
+      "key": "%s · played %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 25,
+      "ordinal": 25
+    },
+    {
+      "key": "%s · %s · %s · played %s · damaged: no copy of it can be read",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 26,
+      "ordinal": 26
+    },
+    {
+      "key": "%s · %s · played %s · damaged: no copy of it can be read",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 27,
+      "ordinal": 27
+    },
+    {
+      "key": "%s · played %s · damaged: no copy of it can be read",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 28,
+      "ordinal": 28
+    },
+    {
+      "key": "%s · %s · %s · played %s · its newest copy is damaged; the one before it can be brought back",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 29,
+      "ordinal": 29
+    },
+    {
+      "key": "%s · %s · played %s · its newest copy is damaged; the one before it can be brought back",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 30,
+      "ordinal": 30
+    },
+    {
+      "key": "%s · played %s · its newest copy is damaged; the one before it can be brought back",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 31,
+      "ordinal": 31
+    },
+    {
+      "key": "%s IS OURS",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 32,
+      "ordinal": 32
+    },
+    {
+      "key": "OUR FOB STANDS IN IT",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 33,
+      "ordinal": 33
+    },
+    {
+      "key": "x2 A BUDDY",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 34,
+      "ordinal": 34
+    },
+    {
+      "key": "%s · %s KM · %s CITY · %s TOWN · %s RIVER",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 35,
+      "ordinal": 35
+    },
+    {
+      "key": "%s · %s KM · %s CITY · %s TOWN · %s RIVERS",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 36,
+      "ordinal": 36
+    },
+    {
+      "key": "%s · %s KM · %s CITY · %s TOWNS · %s RIVER",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 37,
+      "ordinal": 37
+    },
+    {
+      "key": "%s · %s KM · %s CITY · %s TOWNS · %s RIVERS",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 38,
+      "ordinal": 38
+    },
+    {
+      "key": "%s · %s KM · %s CITIES · %s TOWN · %s RIVER",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 39,
+      "ordinal": 39
+    },
+    {
+      "key": "%s · %s KM · %s CITIES · %s TOWN · %s RIVERS",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 40,
+      "ordinal": 40
+    },
+    {
+      "key": "%s · %s KM · %s CITIES · %s TOWNS · %s RIVER",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 41,
+      "ordinal": 41
+    },
+    {
+      "key": "%s · %s KM · %s CITIES · %s TOWNS · %s RIVERS",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 42,
+      "ordinal": 42
+    },
+    {
+      "key": "CODE  %s",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 43,
+      "ordinal": 43
+    },
+    {
+      "key": "BEFORE LOADING",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 45,
+      "ordinal": 44
+    },
+    {
+      "key": "Takes back the trench marker under the pointer, the last point of a fire plan, your last line with the map pencil. In the sandbox it hands the squads you hold back to their general.",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 46,
+      "ordinal": 45
+    },
+    {
+      "key": "The build wheel under the pointer. In the sandbox, the build panel.",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 47,
+      "ordinal": 46
+    },
+    {
+      "key": "Pauses the battle; you can still give orders. Online it pauses for everyone.",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 48,
+      "ordinal": 47
+    },
+    {
+      "key": "ARMY CAP, on the seats page, is the largest army each player can have. it reads like 150 EACH · 300 TOTAL. left alone it splits 300 between the seats, and its last step is UNLIMITED. in a lobby every player has to agree before it goes past 300 in all",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 49,
+      "ordinal": 48
+    },
+    {
+      "key": "ARMY CAP on the seats page sets the cap. left alone it gives the whole map 300, so each player has 150 in a 1v1",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 50,
+      "ordinal": 49
+    },
+    {
+      "key": "ARMY on the top bar counts your army against its cap. each soldier counts 1 and each vehicle 2",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 51,
+      "ordinal": 50
+    },
+    {
+      "key": "right drag over your own work to take it back. you get the full price back while it is only staked out, and up to half once it stands",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 52,
+      "ordinal": 51
+    },
+    {
+      "key": "right drag over your own work to take it back",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 53,
+      "ordinal": 52
+    },
+    {
+      "key": "double click a soldier or a vehicle to select every unit of the same kind on the screen",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 68,
+      "ordinal": 53
+    },
+    {
+      "key": "CTRL and a click adds a squad or takes it out. SHIFT and a click adds one soldier or takes him out",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 69,
+      "ordinal": 54
+    },
+    {
+      "key": "drag a box to select every squad it touches and the vehicles inside it. with ALT the box takes only the soldiers inside it",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 70,
+      "ordinal": 55
+    },
+    {
+      "key": "click one of your vehicles to select it. a vehicle that belongs to a squad brings its squad with it",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 71,
+      "ordinal": 56
+    },
+    {
+      "key": "click a soldier to select his whole squad. ALT and a click selects that soldier alone",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 72,
+      "ordinal": 57
+    },
+    {
+      "key": "-  /  KEYPAD -",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 73,
+      "ordinal": 58
+    },
+    {
+      "key": "+  /  KEYPAD +",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 74,
+      "ordinal": 59
+    },
+    {
+      "key": "an enemy general with next to nobody left gives the match up. it holds no flag and one base at most then, and has a handful of soldiers against your army for three minutes",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 75,
+      "ordinal": 60
+    },
+    {
+      "key": "to repair a building, right click it with an engineer held. on a damaged vehicle, hold the right mouse button. the whole squad goes",
+      "source": "context/V0277_JA_RENDER_CANDIDATES.json",
+      "id": 76,
+      "ordinal": 61
+    },
+    {
+      "key": "for old or very weak laptops: no shadows, low resolution; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "e9002e8d212b804d",
+      "ordinal": 62
+    },
+    {
+      "key": "for old or very weak laptops: no shadows, low resolution; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "72bb47fd5a515e2f",
+      "ordinal": 63
+    },
+    {
+      "key": "for old or very weak laptops: no shadows, low resolution; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "42af25c81840a3f4",
+      "ordinal": 64
+    },
+    {
+      "key": "hard shadows, low resolution, fewer effects; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "11f9008b891561e8",
+      "ordinal": 65
+    },
+    {
+      "key": "hard shadows, low resolution, fewer effects; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "dea491f4ac6e7d19",
+      "ordinal": 66
+    },
+    {
+      "key": "hard shadows, low resolution, fewer effects; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "6896576071d83f63",
+      "ordinal": 67
+    },
+    {
+      "key": "reduced resolution, no bloom; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "84ec7283fde8acf1",
+      "ordinal": 68
+    },
+    {
+      "key": "reduced resolution, no bloom; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "5b15d5e9bb5e1f8d",
+      "ordinal": 69
+    },
+    {
+      "key": "reduced resolution, no bloom; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "543541993303fa0e",
+      "ordinal": 70
+    },
+    {
+      "key": "balanced: resolution capped for speed, sharp upscale; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "45d713c012030aa4",
+      "ordinal": 71
+    },
+    {
+      "key": "balanced: resolution capped for speed, sharp upscale; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "2ec1ce2e71ab81cc",
+      "ordinal": 72
+    },
+    {
+      "key": "balanced: resolution capped for speed, sharp upscale; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f9a0030d01e3dc92",
+      "ordinal": 73
+    },
+    {
+      "key": "the default: sharper shadows, more resolution; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "b614d9f4cac469a9",
+      "ordinal": 74
+    },
+    {
+      "key": "the default: sharper shadows, more resolution; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "929bad8f483bccd1",
+      "ordinal": 75
+    },
+    {
+      "key": "the default: sharper shadows, more resolution; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "3b2641c0cb3296e4",
+      "ordinal": 76
+    },
+    {
+      "key": "full screen resolution, soft shadows, 4x MSAA, SSAO; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "0f99595674761b58",
+      "ordinal": 77
+    },
+    {
+      "key": "full screen resolution, soft shadows, 4x MSAA, SSAO; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "8f0673ed47d33670",
+      "ordinal": 78
+    },
+    {
+      "key": "full screen resolution, soft shadows, 4x MSAA, SSAO; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f6adf5305166e54b",
+      "ordinal": 79
+    },
+    {
+      "key": "full resolution, 8x MSAA, sharpest texture filtering; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "9e03f264422986f6",
+      "ordinal": 80
+    },
+    {
+      "key": "full resolution, 8x MSAA, sharpest texture filtering; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f4bf7bb7370bc8b6",
+      "ordinal": 81
+    },
+    {
+      "key": "full resolution, 8x MSAA, sharpest texture filtering; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "7ea4221ee234feeb",
+      "ordinal": 82
+    },
+    {
+      "key": "renders at twice your screen resolution: needs a strong GPU; older PCs mode, chosen below",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "9ef90bed749874dc",
+      "ordinal": 83
+    },
+    {
+      "key": "renders at twice your screen resolution: needs a strong GPU; older PCs mode, the graphics card stopped answering in the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "0eea6fd9c8d1d080",
+      "ordinal": 84
+    },
+    {
+      "key": "renders at twice your screen resolution: needs a strong GPU; older PCs mode, this graphics chip could not run the standard one; RENDERER below takes it back",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "5c34ab1846b054fb",
+      "ordinal": 85
+    },
+    {
+      "key": "1  ·  YOUR MEN",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "25f3533f5d0cf73e",
+      "ordinal": 86
+    },
+    {
+      "key": "2  ·  CONTACT",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "fbf0f21deb52a932",
+      "ordinal": 87
+    },
+    {
+      "key": "3  ·  THE ASSAULT",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "a4dfa42c241eef15",
+      "ordinal": 88
+    },
+    {
+      "key": "4  ·  ARMOUR",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "851edb270258fa45",
+      "ordinal": 89
+    },
+    {
+      "key": "5  ·  YOUR SUPPLY",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "72fd64640d181782",
+      "ordinal": 90
+    },
+    {
+      "key": "%d MEN   %d VEHICLES   ·   %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "2eea2c41af480a7c",
+      "ordinal": 91
+    },
+    {
+      "key": "%d MEN   ·   %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "53211d3fe2b3ed64",
+      "ordinal": 92
+    },
+    {
+      "key": "%d VEHICLES   ·   %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "38357dcc099fe2fe",
+      "ordinal": 93
+    },
+    {
+      "key": "%d held. Drag it to turn it. DELETE takes it off. Right-click lets go.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "718baa40eb73b43f",
+      "ordinal": 94
+    },
+    {
+      "key": "%d held. Drag them to turn them. DELETE takes them off. Right-click lets go.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "30e9bdef1e48537f",
+      "ordinal": 95
+    },
+    {
+      "key": "%d of %d · the drawing",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "7b48c9280f06973b",
+      "ordinal": 96
+    },
+    {
+      "key": "%d of %d · the drawing at zoom %d",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "2a7786ea1ab2cfc4",
+      "ordinal": 97
+    },
+    {
+      "key": "%d of %d · the drawing at the whole map",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "6ac2d7e90bcc2d7f",
+      "ordinal": 98
+    },
+    {
+      "key": "the drawing at the whole map",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "fd915a635c14c205",
+      "ordinal": 99
+    },
+    {
+      "key": "%s MEN/MIN  POINT %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "7ba79807ee5c69b1",
+      "ordinal": 100
+    },
+    {
+      "key": "x1.5 A BUDDY",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f49f628a7176d897",
+      "ordinal": 101
+    },
+    {
+      "key": "x3 A BUDDY",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "9ffc66bb35a2c97c",
+      "ordinal": 102
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d town · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "48806f234141fd0e",
+      "ordinal": 103
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d town · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "985e621d634d0ee9",
+      "ordinal": 104
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial town · %d town · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f987826e605cc5f2",
+      "ordinal": 105
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial town · %d town · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "2e108d6039b5b4c8",
+      "ordinal": 106
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial towns · %d town · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f11ee33470685f90",
+      "ordinal": 107
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial towns · %d town · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "8f43cfda8551135d",
+      "ordinal": 108
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d towns · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "ac3cd7d928c5c2c8",
+      "ordinal": 109
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d towns · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "eebfe4869b2f8cbe",
+      "ordinal": 110
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial town · %d towns · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "704c37b2b14e42b1",
+      "ordinal": 111
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial town · %d towns · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "83a883722d8ff2be",
+      "ordinal": 112
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial towns · %d towns · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "72e202c73d9fc9d4",
+      "ordinal": 113
+    },
+    {
+      "key": "%s · %.1f km · %d city · %d industrial towns · %d towns · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "be97857f86686621",
+      "ordinal": 114
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d town · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "a6c556f8da2d3277",
+      "ordinal": 115
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d town · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "6b5262f47eea4ad2",
+      "ordinal": 116
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial town · %d town · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "0d3102bec3757091",
+      "ordinal": 117
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial town · %d town · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "c155e8170cb3b0bd",
+      "ordinal": 118
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial towns · %d town · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "2065ec0799d45575",
+      "ordinal": 119
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial towns · %d town · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "cf25ddd5f5fddf0c",
+      "ordinal": 120
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d towns · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "3fd482157c74b93b",
+      "ordinal": 121
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d towns · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "e6490397ee9b3fa6",
+      "ordinal": 122
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial town · %d towns · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "a0017a68fcd9a66e",
+      "ordinal": 123
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial town · %d towns · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f863a7791e9e936f",
+      "ordinal": 124
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial towns · %d towns · %s",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "954d73cb6a1e27c0",
+      "ordinal": 125
+    },
+    {
+      "key": "%s · %.1f km · %d cities · %d industrial towns · %d towns · %s.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "d7cd740da02e7753",
+      "ordinal": 126
+    },
+    {
+      "key": "no river · dusk",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "66d36ff47cc6f111",
+      "ordinal": 127
+    },
+    {
+      "key": "1 river",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "f0aa2eb16f37cb10",
+      "ordinal": 128
+    },
+    {
+      "key": "1 river · dusk",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "ea8f8be70bfbefd4",
+      "ordinal": 129
+    },
+    {
+      "key": "2 rivers",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "1f55faa9c1c271a7",
+      "ordinal": 130
+    },
+    {
+      "key": "2 rivers · dusk",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "425a4759e53f75ab",
+      "ordinal": 131
+    },
+    {
+      "key": "wild hills and a river on its west · dusk",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "43dc45bde80a2334",
+      "ordinal": 132
+    },
+    {
+      "key": "They are on a newer version (%s). You are on %s. Restart your game to update.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "44d699fcd60f6b60",
+      "ordinal": 133
+    },
+    {
+      "key": "THE BATTLE IS NOT RESPONDING · %d S",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "ebd3d7bb41be57e9",
+      "ordinal": 134
+    },
+    {
+      "key": "THE BATTLE IS NOT RESPONDING · %d S · ESC FOR THE MENU",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "37987794d8494034",
+      "ordinal": 135
+    },
+    {
+      "key": "%s · %d lake · %d ridges",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "e71b9fa603ab4aec",
+      "ordinal": 136
+    },
+    {
+      "key": "%s · %d lake · %d ridges.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "b892b11656c156c2",
+      "ordinal": 137
+    },
+    {
+      "key": "%s · %d lake · %d ridges · dusk",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "8d4e23c5be485b88",
+      "ordinal": 138
+    },
+    {
+      "key": "%s · %d lake · %d ridges · dusk.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "ac5be9de7b91607c",
+      "ordinal": 139
+    },
+    {
+      "key": "%s · %d lakes · %d ridges",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "80e3357370aaf12c",
+      "ordinal": 140
+    },
+    {
+      "key": "%s · %d lakes · %d ridges.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "2fcf5f2c1a2ae348",
+      "ordinal": 141
+    },
+    {
+      "key": "%s · %d lakes · %d ridges · dusk",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "bef1f7f3ceee7963",
+      "ordinal": 142
+    },
+    {
+      "key": "%s · %d lakes · %d ridges · dusk.",
+      "source": "context/V0275_BABEL_COMPOSED_RENDER.json",
+      "id": "28eda175fbc682b9",
+      "ordinal": 143
+    }
+  ],
+  "note": "Exact primary and POT source remain unchanged; supplementary candidates are independently derived from user source; no foreign Vietnamese/Japanese translation copied."
+}
