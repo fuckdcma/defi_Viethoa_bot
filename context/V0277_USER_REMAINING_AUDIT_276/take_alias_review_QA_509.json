@@ -1,0 +1,4787 @@
+{
+  "summary": {
+    "scope": "Review all 86 East/Jimmy references with existing exact or uppercase scratch alternatives; refine 7 source-specific reference captions using exact moment and neighboring metadata. Reference-only, no current global key overwrite or game runtime tested. Corrections supersede prior references by exact index.",
+    "reviewed_exact_or_uppercase": 86,
+    "status_counts": {
+      "EXACT_VI": 37,
+      "ACTOR_OR_GENERIC_WORDING_VARIANT": 25,
+      "CASE_ONLY": 24
+    },
+    "source_specific_revisions": 7,
+    "native_runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "revisions": [
+    {
+      "index": 510,
+      "english": "Hold on!",
+      "previous_vi": "Cố lên!",
+      "reference_vi": "Bám chắc vào!",
+      "reason": "Exact hang_on moment plus neighboring ride_in, ride_ask, ride_hit captions; physical hold rather than reassurance. Matches current generic POT wording.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "take_refs": [
+        {
+          "take_id": "E2_SL039_1",
+          "source_pointer": "/text/E2_SL039_1",
+          "source_line": 16631,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL039/0",
+              "line": 13768
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hang_on/0",
+              "line": 15086
+            }
+          ]
+        },
+        {
+          "take_id": "E3_SL039_1",
+          "source_pointer": "/text/E3_SL039_1",
+          "source_line": 17173,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL039/1",
+              "line": 13769
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hang_on/1",
+              "line": 15087
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    },
+    {
+      "index": 706,
+      "english": "Set!",
+      "previous_vi": "Vào vị trí!",
+      "reference_vi": "Đã vào vị trí!",
+      "reason": "Exact set moment: first-person completion report, not an imperative. Current generic POT agrees.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "take_refs": [
+        {
+          "take_id": "J_BS021_1",
+          "source_pointer": "/text/J_BS021_1",
+          "source_line": 18308,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS021/0",
+              "line": 17488
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/set/0",
+              "line": 18175
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS021_2",
+          "source_pointer": "/text/J_BS021_2",
+          "source_line": 18309,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS021/1",
+              "line": 17489
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/set/1",
+              "line": 18176
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    },
+    {
+      "index": 708,
+      "english": "Bounding!",
+      "previous_vi": "Đang cơ động từng chặng!",
+      "reference_vi": "Đang tiến luân phiên!",
+      "reason": "Exact moving moment, actor reports own movement; use existing concise generic POT terminology.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "take_refs": [
+        {
+          "take_id": "J_BS022_1",
+          "source_pointer": "/text/J_BS022_1",
+          "source_line": 18311,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS022/0",
+              "line": 17491
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/moving/4",
+              "line": 18144
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS022_2",
+          "source_pointer": "/text/J_BS022_2",
+          "source_line": 18312,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS022/1",
+              "line": 17492
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/moving/5",
+              "line": 18145
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    },
+    {
+      "index": 877,
+      "english": "I'm bleeding out!",
+      "previous_vi": "Tôi đang mất máu nhiều!",
+      "reference_vi": "Tôi sắp chết vì mất máu!",
+      "reason": "Bleeding out is life-threatening, not merely bleeding heavily; match generic source translation.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "take_refs": [
+        {
+          "take_id": "J_BS081_1",
+          "source_pointer": "/text/J_BS081_1",
+          "source_line": 18517,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/0",
+              "line": 17697
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/15",
+              "line": 18054
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    },
+    {
+      "index": 878,
+      "english": "I'm bleeding out! Help me stop the bleeding!",
+      "previous_vi": "Tôi đang mất máu nhiều! Giúp tôi cầm máu với!",
+      "reference_vi": "Tôi sắp chết vì mất máu! Giúp tôi cầm máu với!",
+      "reason": "Same bleeding-out source, retain urgent plea.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "take_refs": [
+        {
+          "take_id": "J_BS081_2",
+          "source_pointer": "/text/J_BS081_2",
+          "source_line": 18518,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/1",
+              "line": 17698
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/16",
+              "line": 18055
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    },
+    {
+      "index": 879,
+      "english": "I'm bleeding out here!",
+      "previous_vi": "Tôi đang mất máu nhiều đây!",
+      "reference_vi": "Tôi sắp chết vì mất máu đây!",
+      "reason": "Same life-threatening bleeding-out source, urgency retained.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "take_refs": [
+        {
+          "take_id": "J_BS081_3",
+          "source_pointer": "/text/J_BS081_3",
+          "source_line": 18519,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/2",
+              "line": 17699
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/17",
+              "line": 18056
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    },
+    {
+      "index": 917,
+      "english": "He's in!",
+      "previous_vi": "Anh ấy vào rồi!",
+      "reference_vi": "Anh ấy vào được rồi!",
+      "reason": "Rescue-related neighboring rope/heave and sibling line safe; completion wording, no inferred location.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "take_refs": [
+        {
+          "take_id": "J_BS094_1",
+          "source_pointer": "/text/J_BS094_1",
+          "source_line": 18557,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS094/0",
+              "line": 17737
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false
+    }
+  ],
+  "alias_records": [
+    {
+      "index": 173,
+      "group": "East",
+      "english": "Contact!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "CONTACT!",
+      "current_lookup_vi": "Chạm địch!",
+      "reference_vi": "Chạm địch!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS001_1",
+          "source_pointer": "/text/E1_BS001_1",
+          "source_line": 15954,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS001/0",
+              "line": 12778
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/contact/18",
+              "line": 14742
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS001_1",
+          "source_pointer": "/text/E2_BS001_1",
+          "source_line": 16303,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS001/1",
+              "line": 12779
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/contact/19",
+              "line": 14743
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS001_1",
+          "source_pointer": "/text/E3_BS001_1",
+          "source_line": 16766,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS001/2",
+              "line": 12780
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/contact/20",
+              "line": 14745
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 188,
+      "group": "East",
+      "english": "Going!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "GOING!",
+      "current_lookup_vi": "Đi!",
+      "reference_vi": "Tôi đi đây!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "E1_BS017_1",
+          "source_pointer": "/text/E1_BS017_1",
+          "source_line": 15970,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS017/0",
+              "line": 12824
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_move/25",
+              "line": 14406
+            },
+            {
+              "pointer": "/moments/moving/0",
+              "line": 15379
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS017_1",
+          "source_pointer": "/text/E2_BS017_1",
+          "source_line": 16318,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS017/1",
+              "line": 12825
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_move/26",
+              "line": 14407
+            },
+            {
+              "pointer": "/moments/moving/1",
+              "line": 15380
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS017_1",
+          "source_pointer": "/text/E3_BS017_1",
+          "source_line": 16781,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS017/2",
+              "line": 12826
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_move/27",
+              "line": 14408
+            },
+            {
+              "pointer": "/moments/moving/2",
+              "line": 15383
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 200,
+      "group": "East",
+      "english": "We hold here!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "WE HOLD HERE!",
+      "current_lookup_vi": "Ta giữ chỗ này!",
+      "reference_vi": "Ta giữ chỗ này!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS029_1",
+          "source_pointer": "/text/E1_BS029_1",
+          "source_line": 15982,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS029/0",
+              "line": 12866
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_hold/17",
+              "line": 14359
+            },
+            {
+              "pointer": "/moments/hold/0",
+              "line": 15146
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS029_1",
+          "source_pointer": "/text/E2_BS029_1",
+          "source_line": 16330,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS029/1",
+              "line": 12867
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_hold/18",
+              "line": 14360
+            },
+            {
+              "pointer": "/moments/hold/1",
+              "line": 15147
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS029_1",
+          "source_pointer": "/text/E3_BS029_1",
+          "source_line": 16799,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS029/2",
+              "line": 12868
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_hold/19",
+              "line": 14361
+            },
+            {
+              "pointer": "/moments/hold/2",
+              "line": 15158
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 206,
+      "group": "East",
+      "english": "Reload!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "RELOAD!",
+      "current_lookup_vi": "Nạp đạn!",
+      "reference_vi": "Nạp đạn!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS039_1",
+          "source_pointer": "/text/E1_BS039_1",
+          "source_line": 15989,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS039/0",
+              "line": 12887
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/reload/0",
+              "line": 15579
+            }
+          ]
+        },
+        {
+          "take_id": "E1_BS039_2",
+          "source_pointer": "/text/E1_BS039_2",
+          "source_line": 15990,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS039/1",
+              "line": 12888
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/reload/1",
+              "line": 15580
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS039_1",
+          "source_pointer": "/text/E2_BS039_1",
+          "source_line": 16335,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS039/2",
+              "line": 12889
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/reload/2",
+              "line": 15581
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS039_1",
+          "source_pointer": "/text/E3_BS039_1",
+          "source_line": 16808,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS039/3",
+              "line": 12890
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/reload/3",
+              "line": 15582
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS039_2",
+          "source_pointer": "/text/E3_BS039_2",
+          "source_line": 16809,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS039/4",
+              "line": 12891
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/reload/4",
+              "line": 15583
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 212,
+      "group": "East",
+      "english": "Grenade!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "GRENADE!",
+      "current_lookup_vi": "Lựu đạn!",
+      "reference_vi": "Lựu đạn!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS048_1",
+          "source_pointer": "/text/E1_BS048_1",
+          "source_line": 15998,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS048/0",
+              "line": 12914
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/0",
+              "line": 15068
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS048_1",
+          "source_pointer": "/text/E2_BS048_1",
+          "source_line": 16341,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS048/1",
+              "line": 12915
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/1",
+              "line": 15069
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS048_1",
+          "source_pointer": "/text/E3_BS048_1",
+          "source_line": 16820,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS048/2",
+              "line": 12916
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/2",
+              "line": 15070
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS048_2",
+          "source_pointer": "/text/E3_BS048_2",
+          "source_line": 16821,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS048/3",
+              "line": 12917
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/3",
+              "line": 15071
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS048_3",
+          "source_pointer": "/text/E3_BS048_3",
+          "source_line": 16822,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS048/4",
+              "line": 12918
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/4",
+              "line": 15072
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS048_4",
+          "source_pointer": "/text/E3_BS048_4",
+          "source_line": 16823,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS048/5",
+              "line": 12919
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/5",
+              "line": 15073
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 218,
+      "group": "East",
+      "english": "Sniper!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "SNIPER!",
+      "current_lookup_vi": "LÍNH BẮN TỈA!",
+      "reference_vi": "Lính bắn tỉa!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_BS056_1",
+          "source_pointer": "/text/E1_BS056_1",
+          "source_line": 16007,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS056/0",
+              "line": 12941
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/sniper/4",
+              "line": 15797
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS056_1",
+          "source_pointer": "/text/E2_BS056_1",
+          "source_line": 16347,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS056/1",
+              "line": 12942
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/sniper/5",
+              "line": 15798
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS056_1",
+          "source_pointer": "/text/E3_BS056_1",
+          "source_line": 16832,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS056/2",
+              "line": 12943
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/sniper/6",
+              "line": 15799
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 219,
+      "group": "East",
+      "english": "Tank!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "TANK!",
+      "current_lookup_vi": "XE TĂNG!",
+      "reference_vi": "Xe tăng!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_BS057_1",
+          "source_pointer": "/text/E1_BS057_1",
+          "source_line": 16008,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS057/0",
+              "line": 12944
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/armour/7",
+              "line": 14521
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS057_1",
+          "source_pointer": "/text/E2_BS057_1",
+          "source_line": 16348,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS057/1",
+              "line": 12945
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/armour/8",
+              "line": 14522
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS057_1",
+          "source_pointer": "/text/E3_BS057_1",
+          "source_line": 16833,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS057/2",
+              "line": 12946
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/armour/9",
+              "line": 14523
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 224,
+      "group": "East",
+      "english": "Incoming!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "INCOMING!",
+      "current_lookup_vi": "Coi chừng!",
+      "reference_vi": "Coi chừng!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS062_1",
+          "source_pointer": "/text/E1_BS062_1",
+          "source_line": 16015,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS062/0",
+              "line": 12964
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/8",
+              "line": 15231
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS062_1",
+          "source_pointer": "/text/E2_BS062_1",
+          "source_line": 16353,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS062/1",
+              "line": 12965
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/9",
+              "line": 15232
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS062_1",
+          "source_pointer": "/text/E3_BS062_1",
+          "source_line": 16841,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS062/2",
+              "line": 12966
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/10",
+              "line": 15213
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 225,
+      "group": "East",
+      "english": "Artillery!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "ARTILLERY!",
+      "current_lookup_vi": "PHÁO KÍCH!",
+      "reference_vi": "Pháo kích!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_BS063_1",
+          "source_pointer": "/text/E1_BS063_1",
+          "source_line": 16016,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS063/0",
+              "line": 12967
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/11",
+              "line": 15214
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS063_1",
+          "source_pointer": "/text/E2_BS063_1",
+          "source_line": 16354,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS063/1",
+              "line": 12968
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/12",
+              "line": 15215
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS063_1",
+          "source_pointer": "/text/E3_BS063_1",
+          "source_line": 16842,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS063/2",
+              "line": 12969
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/13",
+              "line": 15216
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 228,
+      "group": "East",
+      "english": "Helicopter!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "HELICOPTER!",
+      "current_lookup_vi": "TRỰC THĂNG!",
+      "reference_vi": "Trực thăng!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_BS066_1",
+          "source_pointer": "/text/E1_BS066_1",
+          "source_line": 16019,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS066/0",
+              "line": 12976
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/air/14",
+              "line": 14467
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS066_1",
+          "source_pointer": "/text/E2_BS066_1",
+          "source_line": 16357,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS066/1",
+              "line": 12977
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/air/15",
+              "line": 14468
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS066_1",
+          "source_pointer": "/text/E3_BS066_1",
+          "source_line": 16845,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS066/2",
+              "line": 12978
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/air/16",
+              "line": 14469
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 230,
+      "group": "East",
+      "english": "Medic!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "MEDIC!",
+      "current_lookup_vi": "Quân y!",
+      "reference_vi": "Quân y!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS071_1",
+          "source_pointer": "/text/E1_BS071_1",
+          "source_line": 16021,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS071/0",
+              "line": 12982
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/man_down/3",
+              "line": 15311
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS071_1",
+          "source_pointer": "/text/E2_BS071_1",
+          "source_line": 16359,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS071/1",
+              "line": 12983
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/man_down/4",
+              "line": 15312
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS071_1",
+          "source_pointer": "/text/E3_BS071_1",
+          "source_line": 16847,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS071/2",
+              "line": 12984
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/man_down/5",
+              "line": 15313
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 236,
+      "group": "East",
+      "english": "Help!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "HELP!",
+      "current_lookup_vi": "Cứu!",
+      "reference_vi": "Cứu tôi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "E1_BS078_1",
+          "source_pointer": "/text/E1_BS078_1",
+          "source_line": 16029,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS078/0",
+              "line": 13004
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/3",
+              "line": 14926
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS078_1",
+          "source_pointer": "/text/E2_BS078_1",
+          "source_line": 16365,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS078/1",
+              "line": 13005
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/4",
+              "line": 14927
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS078_1",
+          "source_pointer": "/text/E3_BS078_1",
+          "source_line": 16855,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS078/2",
+              "line": 13006
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/5",
+              "line": 14928
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS078_2",
+          "source_pointer": "/text/E3_BS078_2",
+          "source_line": 16856,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS078/3",
+              "line": 13007
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/6",
+              "line": 14929
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS078_3",
+          "source_pointer": "/text/E3_BS078_3",
+          "source_line": 16857,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS078/4",
+              "line": 13008
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/7",
+              "line": 14930
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 238,
+      "group": "East",
+      "english": "I'm bleeding!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "I'M BLEEDING!",
+      "current_lookup_vi": "Tôi chảy máu rồi!",
+      "reference_vi": "Tôi đang chảy máu!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "E1_BS081_1",
+          "source_pointer": "/text/E1_BS081_1",
+          "source_line": 16031,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/0",
+              "line": 13012
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/16",
+              "line": 15132
+            }
+          ]
+        },
+        {
+          "take_id": "E1_BS081_2",
+          "source_pointer": "/text/E1_BS081_2",
+          "source_line": 16032,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/1",
+              "line": 13013
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/17",
+              "line": 15133
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS081_1",
+          "source_pointer": "/text/E2_BS081_1",
+          "source_line": 16367,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/2",
+              "line": 13014
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/18",
+              "line": 15134
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS081_1",
+          "source_pointer": "/text/E3_BS081_1",
+          "source_line": 16859,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/3",
+              "line": 13015
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/19",
+              "line": 15135
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS081_2",
+          "source_pointer": "/text/E3_BS081_2",
+          "source_line": 16860,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/4",
+              "line": 13016
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/20",
+              "line": 15137
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS081_3",
+          "source_pointer": "/text/E3_BS081_3",
+          "source_line": 16861,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/5",
+              "line": 13017
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/21",
+              "line": 15138
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 245,
+      "group": "East",
+      "english": "Tourniquet!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "TOURNIQUET!",
+      "current_lookup_vi": "GARÔ!",
+      "reference_vi": "Garô!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_BS089_1",
+          "source_pointer": "/text/E1_BS089_1",
+          "source_line": 16043,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS089/0",
+              "line": 13045
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/medic_treat/15",
+              "line": 15349
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS089_1",
+          "source_pointer": "/text/E2_BS089_1",
+          "source_line": 16375,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS089/1",
+              "line": 13046
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/medic_treat/16",
+              "line": 15350
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS089_1",
+          "source_pointer": "/text/E3_BS089_1",
+          "source_line": 16872,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS089/2",
+              "line": 13047
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/medic_treat/17",
+              "line": 15351
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 248,
+      "group": "East",
+      "english": "Pull!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "PULL!",
+      "current_lookup_vi": "Kéo!",
+      "reference_vi": "Kéo!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS092_1",
+          "source_pointer": "/text/E1_BS092_1",
+          "source_line": 16046,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS092/0",
+              "line": 13056
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/16",
+              "line": 14914
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS092_1",
+          "source_pointer": "/text/E2_BS092_1",
+          "source_line": 16378,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS092/1",
+              "line": 13057
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/17",
+              "line": 14915
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS092_1",
+          "source_pointer": "/text/E3_BS092_1",
+          "source_line": 16877,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS092/2",
+              "line": 13058
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/18",
+              "line": 14916
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 260,
+      "group": "East",
+      "english": "Hands up!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "HANDS UP!",
+      "current_lookup_vi": "GIƠ TAY LÊN!",
+      "reference_vi": "Giơ tay lên!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_BS114_1",
+          "source_pointer": "/text/E1_BS114_1",
+          "source_line": 16062,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/0",
+              "line": 13106
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/0",
+              "line": 14644
+            }
+          ]
+        },
+        {
+          "take_id": "E1_BS114_2",
+          "source_pointer": "/text/E1_BS114_2",
+          "source_line": 16063,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/1",
+              "line": 13107
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/1",
+              "line": 14645
+            }
+          ]
+        },
+        {
+          "take_id": "E1_BS114_3",
+          "source_pointer": "/text/E1_BS114_3",
+          "source_line": 16064,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/2",
+              "line": 13108
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/2",
+              "line": 14656
+            }
+          ]
+        },
+        {
+          "take_id": "E1_BS114_4",
+          "source_pointer": "/text/E1_BS114_4",
+          "source_line": 16065,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/3",
+              "line": 13109
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/3",
+              "line": 14667
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS114_1",
+          "source_pointer": "/text/E2_BS114_1",
+          "source_line": 16391,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/4",
+              "line": 13110
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/4",
+              "line": 14678
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS114_2",
+          "source_pointer": "/text/E2_BS114_2",
+          "source_line": 16392,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/5",
+              "line": 13111
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/5",
+              "line": 14682
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS114_1",
+          "source_pointer": "/text/E3_BS114_1",
+          "source_line": 16898,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/6",
+              "line": 13112
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/6",
+              "line": 14683
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS114_2",
+          "source_pointer": "/text/E3_BS114_2",
+          "source_line": 16899,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/7",
+              "line": 13113
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/7",
+              "line": 14684
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 267,
+      "group": "East",
+      "english": "I give up!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "I GIVE UP!",
+      "current_lookup_vi": "Tôi đầu hàng!",
+      "reference_vi": "Tôi đầu hàng!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_BS121_1",
+          "source_pointer": "/text/E1_BS121_1",
+          "source_line": 16081,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS121/0",
+              "line": 13154
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/8",
+              "line": 15880
+            }
+          ]
+        },
+        {
+          "take_id": "E1_BS121_2",
+          "source_pointer": "/text/E1_BS121_2",
+          "source_line": 16082,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS121/1",
+              "line": 13155
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/9",
+              "line": 15881
+            }
+          ]
+        },
+        {
+          "take_id": "E2_BS121_1",
+          "source_pointer": "/text/E2_BS121_1",
+          "source_line": 16404,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS121/2",
+              "line": 13156
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/10",
+              "line": 15856
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS121_1",
+          "source_pointer": "/text/E3_BS121_1",
+          "source_line": 16914,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS121/3",
+              "line": 13157
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/11",
+              "line": 15857
+            }
+          ]
+        },
+        {
+          "take_id": "E3_BS121_2",
+          "source_pointer": "/text/E3_BS121_2",
+          "source_line": 16915,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS121/4",
+              "line": 13158
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/12",
+              "line": 15858
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 297,
+      "group": "East",
+      "english": "(breathing)",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "(BREATHING)",
+      "current_lookup_vi": "(Thở)",
+      "reference_vi": "(Thở)",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_CE016_1",
+          "source_pointer": "/text/E1_CE016_1",
+          "source_line": 16166,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE016/0",
+              "line": 13400
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/0",
+              "line": 14594
+            }
+          ]
+        },
+        {
+          "take_id": "E1_CE017_1",
+          "source_pointer": "/text/E1_CE017_1",
+          "source_line": 16167,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE017/0",
+              "line": 13403
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/3",
+              "line": 14597
+            }
+          ]
+        },
+        {
+          "take_id": "E1_CE017_2",
+          "source_pointer": "/text/E1_CE017_2",
+          "source_line": 16168,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE017/1",
+              "line": 13404
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/4",
+              "line": 14598
+            }
+          ]
+        },
+        {
+          "take_id": "E2_CE016_1",
+          "source_pointer": "/text/E2_CE016_1",
+          "source_line": 16482,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE016/1",
+              "line": 13401
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/1",
+              "line": 14595
+            }
+          ]
+        },
+        {
+          "take_id": "E2_CE017_1",
+          "source_pointer": "/text/E2_CE017_1",
+          "source_line": 16483,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE017/2",
+              "line": 13405
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/5",
+              "line": 14599
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE016_1",
+          "source_pointer": "/text/E3_CE016_1",
+          "source_line": 16997,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE016/2",
+              "line": 13402
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/2",
+              "line": 14596
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE017_1",
+          "source_pointer": "/text/E3_CE017_1",
+          "source_line": 16998,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE017/3",
+              "line": 13406
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/6",
+              "line": 14600
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE017_2",
+          "source_pointer": "/text/E3_CE017_2",
+          "source_line": 16999,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE017/4",
+              "line": 13407
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/breath/7",
+              "line": 14601
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 298,
+      "group": "East",
+      "english": "(coughs)",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "(COUGHS)",
+      "current_lookup_vi": "(Ho)",
+      "reference_vi": "(Ho)",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_CE018_1",
+          "source_pointer": "/text/E1_CE018_1",
+          "source_line": 16169,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE018/0",
+              "line": 13408
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cough/0",
+              "line": 14788
+            }
+          ]
+        },
+        {
+          "take_id": "E2_CE018_1",
+          "source_pointer": "/text/E2_CE018_1",
+          "source_line": 16484,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE018/1",
+              "line": 13409
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cough/1",
+              "line": 14789
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE018_1",
+          "source_pointer": "/text/E3_CE018_1",
+          "source_line": 17000,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE018/2",
+              "line": 13410
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cough/2",
+              "line": 14790
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE018_2",
+          "source_pointer": "/text/E3_CE018_2",
+          "source_line": 17001,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE018/3",
+              "line": 13411
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cough/3",
+              "line": 14791
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE018_3",
+          "source_pointer": "/text/E3_CE018_3",
+          "source_line": 17002,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE018/4",
+              "line": 13412
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cough/4",
+              "line": 14792
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE018_4",
+          "source_pointer": "/text/E3_CE018_4",
+          "source_line": 17003,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE018/5",
+              "line": 13413
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cough/5",
+              "line": 14793
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 301,
+      "group": "East",
+      "english": "(sighs)",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "(SIGHS)",
+      "current_lookup_vi": "(Thở dài)",
+      "reference_vi": "(Thở dài)",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_CE021_1",
+          "source_pointer": "/text/E1_CE021_1",
+          "source_line": 16174,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE021/0",
+              "line": 13425
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/annoyed/0",
+              "line": 14506
+            },
+            {
+              "pointer": "/moments/sigh/0",
+              "line": 15772
+            }
+          ]
+        },
+        {
+          "take_id": "E1_CE021_2",
+          "source_pointer": "/text/E1_CE021_2",
+          "source_line": 16175,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE021/1",
+              "line": 13426
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/annoyed/1",
+              "line": 14507
+            },
+            {
+              "pointer": "/moments/sigh/1",
+              "line": 15773
+            }
+          ]
+        },
+        {
+          "take_id": "E2_CE021_1",
+          "source_pointer": "/text/E2_CE021_1",
+          "source_line": 16489,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE021/2",
+              "line": 13427
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/annoyed/2",
+              "line": 14508
+            },
+            {
+              "pointer": "/moments/sigh/2",
+              "line": 15774
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE021_1",
+          "source_pointer": "/text/E3_CE021_1",
+          "source_line": 17007,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE021/3",
+              "line": 13428
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/annoyed/3",
+              "line": 14509
+            },
+            {
+              "pointer": "/moments/sigh/3",
+              "line": 15775
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE021_2",
+          "source_pointer": "/text/E3_CE021_2",
+          "source_line": 17008,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE021/4",
+              "line": 13429
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/annoyed/4",
+              "line": 14510
+            },
+            {
+              "pointer": "/moments/sigh/4",
+              "line": 15776
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 302,
+      "group": "East",
+      "english": "(laughs)",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "(LAUGHS)",
+      "current_lookup_vi": "(Cười)",
+      "reference_vi": "(Cười)",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E1_CE022_1",
+          "source_pointer": "/text/E1_CE022_1",
+          "source_line": 16176,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE022/0",
+              "line": 13430
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/laugh/7",
+              "line": 15281
+            }
+          ]
+        },
+        {
+          "take_id": "E2_CE022_1",
+          "source_pointer": "/text/E2_CE022_1",
+          "source_line": 16490,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE022/1",
+              "line": 13431
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/laugh/8",
+              "line": 15282
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE022_1",
+          "source_pointer": "/text/E3_CE022_1",
+          "source_line": 17009,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE022/2",
+              "line": 13432
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/laugh/9",
+              "line": 15283
+            }
+          ]
+        },
+        {
+          "take_id": "E3_CE022_2",
+          "source_pointer": "/text/E3_CE022_2",
+          "source_line": 17010,
+          "line_refs": [
+            {
+              "pointer": "/lines/CE022/3",
+              "line": 13433
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/laugh/10",
+              "line": 15275
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 333,
+      "group": "East",
+      "english": "I see it.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "I SEE IT.",
+      "current_lookup_vi": "TÔI THẤY RỒI.",
+      "reference_vi": "Tôi thấy rồi.",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "E1_VC013_1",
+          "source_pointer": "/text/E1_VC013_1",
+          "source_line": 16216,
+          "line_refs": [
+            {
+              "pointer": "/lines/VC013/0",
+              "line": 14125
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_attack@bmp/3",
+              "line": 14291
+            },
+            {
+              "pointer": "/moments/ack_attack@btr/1",
+              "line": 14299
+            },
+            {
+              "pointer": "/moments/ack_attack@car/1",
+              "line": 14307
+            },
+            {
+              "pointer": "/moments/ack_attack@crew/0",
+              "line": 14314
+            },
+            {
+              "pointer": "/moments/ack_attack@t90/5",
+              "line": 14333
+            },
+            {
+              "pointer": "/moments/ack_attack@tank/3",
+              "line": 14341
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 463,
+      "group": "East",
+      "english": "Yes?",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "YES?",
+      "current_lookup_vi": "Sao?",
+      "reference_vi": "Sao?",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E2_OR088_1",
+          "source_pointer": "/text/E2_OR088_1",
+          "source_line": 16584,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR088/0",
+              "line": 13659
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/0",
+              "line": 15748
+            }
+          ]
+        },
+        {
+          "take_id": "E3_OR088_1",
+          "source_pointer": "/text/E3_OR088_1",
+          "source_line": 17111,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR088/1",
+              "line": 13660
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/1",
+              "line": 15749
+            }
+          ]
+        },
+        {
+          "take_id": "E3_OR088_2",
+          "source_pointer": "/text/E3_OR088_2",
+          "source_line": 17112,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR088/2",
+              "line": 13661
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/2",
+              "line": 15756
+            }
+          ]
+        },
+        {
+          "take_id": "E3_OR088_3",
+          "source_pointer": "/text/E3_OR088_3",
+          "source_line": 17113,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR088/3",
+              "line": 13662
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/3",
+              "line": 15757
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 465,
+      "group": "East",
+      "english": "What now?",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "WHAT NOW?",
+      "current_lookup_vi": "Giờ sao?",
+      "reference_vi": "Giờ sao?",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E2_OR090_1",
+          "source_pointer": "/text/E2_OR090_1",
+          "source_line": 16586,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR090/0",
+              "line": 13665
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/6",
+              "line": 15760
+            }
+          ]
+        },
+        {
+          "take_id": "E3_OR090_1",
+          "source_pointer": "/text/E3_OR090_1",
+          "source_line": 17115,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR090/1",
+              "line": 13666
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/7",
+              "line": 15761
+            }
+          ]
+        },
+        {
+          "take_id": "E3_OR090_2",
+          "source_pointer": "/text/E3_OR090_2",
+          "source_line": 17116,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR090/2",
+              "line": 13667
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/8",
+              "line": 15762
+            }
+          ]
+        },
+        {
+          "take_id": "E3_OR090_3",
+          "source_pointer": "/text/E3_OR090_3",
+          "source_line": 17117,
+          "line_refs": [
+            {
+              "pointer": "/lines/OR090/3",
+              "line": 13668
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/select_spam/9",
+              "line": 15763
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 510,
+      "group": "East",
+      "english": "Hold on!",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "HOLD ON!",
+      "current_lookup_vi": "Bám chắc vào!",
+      "reference_vi": "Bám chắc vào!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E2_SL039_1",
+          "source_pointer": "/text/E2_SL039_1",
+          "source_line": 16631,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL039/0",
+              "line": 13768
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hang_on/0",
+              "line": 15086
+            }
+          ]
+        },
+        {
+          "take_id": "E3_SL039_1",
+          "source_pointer": "/text/E3_SL039_1",
+          "source_line": 17173,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL039/1",
+              "line": 13769
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hang_on/1",
+              "line": 15087
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 526,
+      "group": "East",
+      "english": "Did you hear that?",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "DID YOU HEAR THAT?",
+      "current_lookup_vi": "Anh nghe thấy cái đó không?",
+      "reference_vi": "Anh nghe thấy tiếng đó không?",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "E2_SL055_1",
+          "source_pointer": "/text/E2_SL055_1",
+          "source_line": 16649,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL055/0",
+              "line": 13806
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/idle/0",
+              "line": 15194
+            },
+            {
+              "pointer": "/moments/q_heard/0",
+              "line": 15518
+            }
+          ]
+        },
+        {
+          "take_id": "E3_SL055_1",
+          "source_pointer": "/text/E3_SL055_1",
+          "source_line": 17193,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL055/1",
+              "line": 13807
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/idle/1",
+              "line": 15195
+            },
+            {
+              "pointer": "/moments/q_heard/1",
+              "line": 15519
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 527,
+      "group": "East",
+      "english": "What?",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "WHAT?",
+      "current_lookup_vi": "Gì cơ?",
+      "reference_vi": "Gì cơ?",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "E2_SL056_1",
+          "source_pointer": "/text/E2_SL056_1",
+          "source_line": 16650,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL056/0",
+              "line": 13808
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/a_heard/0",
+              "line": 14212
+            }
+          ]
+        },
+        {
+          "take_id": "E3_SL056_1",
+          "source_pointer": "/text/E3_SL056_1",
+          "source_line": 17194,
+          "line_refs": [
+            {
+              "pointer": "/lines/SL056/1",
+              "line": 13809
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/a_heard/1",
+              "line": 14213
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 624,
+      "group": "East",
+      "english": "Hold your positions.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "Hold your positions.",
+      "current_lookup_vi": "Giữ nguyên vị trí.",
+      "reference_vi": "Giữ nguyên vị trí.",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "EH_HC003_2",
+          "source_pointer": "/text/EH_HC003_2",
+          "source_line": 17391,
+          "line_refs": [
+            {
+              "pointer": "/lines/HC003/1",
+              "line": 13439
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hq_hold/1",
+              "line": 15179
+            }
+          ]
+        },
+        {
+          "take_id": "EH_HC003_3",
+          "source_pointer": "/text/EH_HC003_3",
+          "source_line": 17392,
+          "line_refs": [
+            {
+              "pointer": "/lines/HC003/2",
+              "line": 13440
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hq_hold/2",
+              "line": 15180
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 627,
+      "group": "East",
+      "english": "Regroup at the rally point.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "Regroup at the rally point.",
+      "current_lookup_vi": "Tập hợp tại điểm tập kết.",
+      "reference_vi": "Tập hợp tại điểm tập kết.",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "EH_HC005_1",
+          "source_pointer": "/text/EH_HC005_1",
+          "source_line": 17395,
+          "line_refs": [
+            {
+              "pointer": "/lines/HC005/0",
+              "line": 13443
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hq_regroup/0",
+              "line": 15183
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 629,
+      "group": "East",
+      "english": "Secure the area.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "Secure the area.",
+      "current_lookup_vi": "Kiểm soát khu vực.",
+      "reference_vi": "Kiểm soát khu vực.",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "EH_HC006_1",
+          "source_pointer": "/text/EH_HC006_1",
+          "source_line": 17398,
+          "line_refs": [
+            {
+              "pointer": "/lines/HC006/0",
+              "line": 13446
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hq_secure/0",
+              "line": 15188
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 636,
+      "group": "East",
+      "english": "Good work, all of you.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "Good work, all of you.",
+      "current_lookup_vi": "Mọi người làm tốt lắm.",
+      "reference_vi": "Mọi người làm tốt lắm.",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "EH_HC010_1",
+          "source_pointer": "/text/EH_HC010_1",
+          "source_line": 17406,
+          "line_refs": [
+            {
+              "pointer": "/lines/HC010/0",
+              "line": 13454
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hq_well_done/0",
+              "line": 15192
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 638,
+      "group": "East",
+      "english": "Take that point.",
+      "source_file": "res://Assets/Audio/radio/lines/east.json",
+      "current_lookup_key": "Take that point.",
+      "current_lookup_vi": "Chiếm điểm đó.",
+      "reference_vi": "Chiếm điểm đó.",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "EH_HC011_1",
+          "source_pointer": "/text/EH_HC011_1",
+          "source_line": 17408,
+          "line_refs": [
+            {
+              "pointer": "/lines/HC011/0",
+              "line": 13456
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hq_secure/2",
+              "line": 15190
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 647,
+      "group": "Jimmy",
+      "english": "Contact!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "CONTACT!",
+      "current_lookup_vi": "Chạm địch!",
+      "reference_vi": "Chạm địch!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS001_1",
+          "source_pointer": "/text/J_BS001_1",
+          "source_line": 18240,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS001/0",
+              "line": 17420
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/contact/0",
+              "line": 17971
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 650,
+      "group": "Jimmy",
+      "english": "Contact front!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "CONTACT FRONT!",
+      "current_lookup_vi": "Có địch phía trước!",
+      "reference_vi": "Chạm địch phía trước!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS002_1",
+          "source_pointer": "/text/J_BS002_1",
+          "source_line": 18243,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS002/0",
+              "line": 17423
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/contact/3",
+              "line": 17974
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 681,
+      "group": "Jimmy",
+      "english": "Taking fire!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "TAKING FIRE!",
+      "current_lookup_vi": "Đang bị bắn!",
+      "reference_vi": "Đang bị bắn!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS012_1",
+          "source_pointer": "/text/J_BS012_1",
+          "source_line": 18277,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS012/0",
+              "line": 17457
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/taking_fire/0",
+              "line": 18220
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS012_4",
+          "source_pointer": "/text/J_BS012_4",
+          "source_line": 18280,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS012/3",
+              "line": 17460
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/taking_fire/3",
+              "line": 18223
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 695,
+      "group": "Jimmy",
+      "english": "Moving!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "MOVING!",
+      "current_lookup_vi": "ĐANG DI CHUYỂN!",
+      "reference_vi": "Đang di chuyển!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS017_1",
+          "source_pointer": "/text/J_BS017_1",
+          "source_line": 18294,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS017/0",
+              "line": 17474
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_move/0",
+              "line": 17884
+            },
+            {
+              "pointer": "/moments/moving/0",
+              "line": 18138
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS017_2",
+          "source_pointer": "/text/J_BS017_2",
+          "source_line": 18295,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS017/1",
+              "line": 17475
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_move/1",
+              "line": 17885
+            },
+            {
+              "pointer": "/moments/moving/1",
+              "line": 18139
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 698,
+      "group": "Jimmy",
+      "english": "Cover me!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "COVER ME!",
+      "current_lookup_vi": "Yểm trợ cho tôi!",
+      "reference_vi": "Yểm trợ tôi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS018_1",
+          "source_pointer": "/text/J_BS018_1",
+          "source_line": 18298,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS018/0",
+              "line": 17478
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cover_me/0",
+              "line": 17990
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS018_2",
+          "source_pointer": "/text/J_BS018_2",
+          "source_line": 18299,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS018/1",
+              "line": 17479
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/cover_me/1",
+              "line": 17991
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 701,
+      "group": "Jimmy",
+      "english": "Covering!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "COVERING!",
+      "current_lookup_vi": "ĐANG YỂM TRỢ!",
+      "reference_vi": "Đang yểm trợ!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS019_1",
+          "source_pointer": "/text/J_BS019_1",
+          "source_line": 18302,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS019/0",
+              "line": 17482
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/covering/0",
+              "line": 17994
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS019_2",
+          "source_pointer": "/text/J_BS019_2",
+          "source_line": 18303,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS019/1",
+              "line": 17483
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/covering/1",
+              "line": 17995
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 702,
+      "group": "Jimmy",
+      "english": "Covering you!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "COVERING YOU!",
+      "current_lookup_vi": "Yểm trợ cho anh!",
+      "reference_vi": "Đang yểm trợ anh!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS019_3",
+          "source_pointer": "/text/J_BS019_3",
+          "source_line": 18304,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS019/2",
+              "line": 17484
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/covering/2",
+              "line": 17996
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 706,
+      "group": "Jimmy",
+      "english": "Set!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "SET!",
+      "current_lookup_vi": "ĐÃ VÀO VỊ TRÍ!",
+      "reference_vi": "Đã vào vị trí!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS021_1",
+          "source_pointer": "/text/J_BS021_1",
+          "source_line": 18308,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS021/0",
+              "line": 17488
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/set/0",
+              "line": 18175
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS021_2",
+          "source_pointer": "/text/J_BS021_2",
+          "source_line": 18309,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS021/1",
+              "line": 17489
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/set/1",
+              "line": 18176
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 707,
+      "group": "Jimmy",
+      "english": "I'm set!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "I'M SET!",
+      "current_lookup_vi": "Tôi vào vị trí rồi!",
+      "reference_vi": "Tôi vào vị trí rồi!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS021_3",
+          "source_pointer": "/text/J_BS021_3",
+          "source_line": 18310,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS021/2",
+              "line": 17490
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/set/2",
+              "line": 18177
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 708,
+      "group": "Jimmy",
+      "english": "Bounding!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "BOUNDING!",
+      "current_lookup_vi": "ĐANG TIẾN LUÂN PHIÊN!",
+      "reference_vi": "Đang tiến luân phiên!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS022_1",
+          "source_pointer": "/text/J_BS022_1",
+          "source_line": 18311,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS022/0",
+              "line": 17491
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/moving/4",
+              "line": 18144
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS022_2",
+          "source_pointer": "/text/J_BS022_2",
+          "source_line": 18312,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS022/1",
+              "line": 17492
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/moving/5",
+              "line": 18145
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 718,
+      "group": "Jimmy",
+      "english": "Push push!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "PUSH PUSH!",
+      "current_lookup_vi": "TIẾN LÊN, TIẾN LÊN!",
+      "reference_vi": "Tiến lên, tiến lên!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS026_1",
+          "source_pointer": "/text/J_BS026_1",
+          "source_line": 18323,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS026/0",
+              "line": 17503
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/assault/2",
+              "line": 17918
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 721,
+      "group": "Jimmy",
+      "english": "Fall back!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "FALL BACK!",
+      "current_lookup_vi": "Rút lui!",
+      "reference_vi": "Rút lui!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS027_1",
+          "source_pointer": "/text/J_BS027_1",
+          "source_line": 18326,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS027/0",
+              "line": 17506
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/fall_back/0",
+              "line": 18022
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS027_2",
+          "source_pointer": "/text/J_BS027_2",
+          "source_line": 18327,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS027/1",
+              "line": 17507
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/fall_back/1",
+              "line": 18023
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 724,
+      "group": "Jimmy",
+      "english": "Back! Back!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "BACK! BACK!",
+      "current_lookup_vi": "Lùi! Lùi!",
+      "reference_vi": "Lùi! Lùi!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS028_2",
+          "source_pointer": "/text/J_BS028_2",
+          "source_line": 18330,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS028/1",
+              "line": 17510
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/fall_back/4",
+              "line": 18026
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 728,
+      "group": "Jimmy",
+      "english": "We hold here!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "WE HOLD HERE!",
+      "current_lookup_vi": "Ta giữ chỗ này!",
+      "reference_vi": "Chúng ta giữ chỗ này!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS029_3",
+          "source_pointer": "/text/J_BS029_3",
+          "source_line": 18334,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS029/2",
+              "line": 17514
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_hold/2",
+              "line": 17877
+            },
+            {
+              "pointer": "/moments/hold/2",
+              "line": 18067
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 729,
+      "group": "Jimmy",
+      "english": "Spread out!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "SPREAD OUT!",
+      "current_lookup_vi": "Tản ra!",
+      "reference_vi": "Tản ra!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS030_1",
+          "source_pointer": "/text/J_BS030_1",
+          "source_line": 18335,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS030/0",
+              "line": 17515
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS030_3",
+          "source_pointer": "/text/J_BS030_3",
+          "source_line": 18337,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS030/2",
+              "line": 17517
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 783,
+      "group": "Jimmy",
+      "english": "Grenade, get down!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "GRENADE, GET DOWN!",
+      "current_lookup_vi": "LỰU ĐẠN, NẰM XUỐNG!",
+      "reference_vi": "Lựu đạn, nằm xuống!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS049_1",
+          "source_pointer": "/text/J_BS049_1",
+          "source_line": 18401,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS049/0",
+              "line": 17581
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_in/3",
+              "line": 18037
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 786,
+      "group": "Jimmy",
+      "english": "Throwing it back!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "THROWING IT BACK!",
+      "current_lookup_vi": "Ném nó lại!",
+      "reference_vi": "Đang ném trả lại!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS050_1",
+          "source_pointer": "/text/J_BS050_1",
+          "source_line": 18404,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS050/0",
+              "line": 17584
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 789,
+      "group": "Jimmy",
+      "english": "Smoke out!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "SMOKE OUT!",
+      "current_lookup_vi": "Thả khói!",
+      "reference_vi": "Đã ném lựu đạn khói!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS051_1",
+          "source_pointer": "/text/J_BS051_1",
+          "source_line": 18407,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS051/0",
+              "line": 17587
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/smoke_out/0",
+              "line": 18178
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS051_3",
+          "source_pointer": "/text/J_BS051_3",
+          "source_line": 18409,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS051/2",
+              "line": 17589
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/smoke_out/2",
+              "line": 18180
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 793,
+      "group": "Jimmy",
+      "english": "Smoke, go when it's up!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "SMOKE, GO WHEN IT'S UP!",
+      "current_lookup_vi": "KHÓI, CÓ KHÓI THÌ ĐI!",
+      "reference_vi": "Khói đấy, có khói thì đi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS052_2",
+          "source_pointer": "/text/J_BS052_2",
+          "source_line": 18412,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS052/1",
+              "line": 17592
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/smoke_out/5",
+              "line": 18183
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 795,
+      "group": "Jimmy",
+      "english": "Backblast clear!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "BACKBLAST CLEAR!",
+      "current_lookup_vi": "Phía sau đã trống!",
+      "reference_vi": "Phía sau ống phóng đã trống!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS053_1",
+          "source_pointer": "/text/J_BS053_1",
+          "source_line": 18414,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS053/0",
+              "line": 17594
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rocket_out/0",
+              "line": 18161
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS053_2",
+          "source_pointer": "/text/J_BS053_2",
+          "source_line": 18415,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS053/1",
+              "line": 17595
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rocket_out/1",
+              "line": 18162
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 798,
+      "group": "Jimmy",
+      "english": "Rocket!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "ROCKET!",
+      "current_lookup_vi": "Rốc-két!",
+      "reference_vi": "Rốc-két!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS054_1",
+          "source_pointer": "/text/J_BS054_1",
+          "source_line": 18418,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS054/0",
+              "line": 17598
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rocket_out/4",
+              "line": 18165
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS054_2",
+          "source_pointer": "/text/J_BS054_2",
+          "source_line": 18419,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS054/1",
+              "line": 17599
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rocket_out/5",
+              "line": 18166
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS054_3",
+          "source_pointer": "/text/J_BS054_3",
+          "source_line": 18420,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS054/2",
+              "line": 17600
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rocket_out/6",
+              "line": 18167
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 799,
+      "group": "Jimmy",
+      "english": "Fire in the hole!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "FIRE IN THE HOLE!",
+      "current_lookup_vi": "Sắp nổ!",
+      "reference_vi": "Coi chừng nổ!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS055_1",
+          "source_pointer": "/text/J_BS055_1",
+          "source_line": 18421,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS055/0",
+              "line": 17601
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_out/4",
+              "line": 18044
+            },
+            {
+              "pointer": "/moments/rocket_out/7",
+              "line": 18168
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS055_2",
+          "source_pointer": "/text/J_BS055_2",
+          "source_line": 18422,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS055/1",
+              "line": 17602
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_out/5",
+              "line": 18045
+            },
+            {
+              "pointer": "/moments/rocket_out/8",
+              "line": 18169
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS055_3",
+          "source_pointer": "/text/J_BS055_3",
+          "source_line": 18423,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS055/2",
+              "line": 17603
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/grenade_out/6",
+              "line": 18046
+            },
+            {
+              "pointer": "/moments/rocket_out/9",
+              "line": 18170
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 800,
+      "group": "Jimmy",
+      "english": "Sniper!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "SNIPER!",
+      "current_lookup_vi": "LÍNH BẮN TỈA!",
+      "reference_vi": "Lính bắn tỉa!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS056_1",
+          "source_pointer": "/text/J_BS056_1",
+          "source_line": 18424,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS056/0",
+              "line": 17604
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/sniper/0",
+              "line": 18185
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 805,
+      "group": "Jimmy",
+      "english": "Tank!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "TANK!",
+      "current_lookup_vi": "XE TĂNG!",
+      "reference_vi": "Xe tăng!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS057_1",
+          "source_pointer": "/text/J_BS057_1",
+          "source_line": 18429,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS057/0",
+              "line": 17609
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/armour/0",
+              "line": 17906
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 812,
+      "group": "Jimmy",
+      "english": "RPG!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "RPG!",
+      "current_lookup_vi": "Coi chừng RPG!",
+      "reference_vi": "RPG!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS059_1",
+          "source_pointer": "/text/J_BS059_1",
+          "source_line": 18436,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS059/0",
+              "line": 17616
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rpg/0",
+              "line": 18171
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS059_2",
+          "source_pointer": "/text/J_BS059_2",
+          "source_line": 18437,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS059/1",
+              "line": 17617
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/rpg/1",
+              "line": 18172
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 815,
+      "group": "Jimmy",
+      "english": "Drone!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "DRONE!",
+      "current_lookup_vi": "UAV!",
+      "reference_vi": "UAV!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS060_1",
+          "source_pointer": "/text/J_BS060_1",
+          "source_line": 18440,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS060/0",
+              "line": 17620
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/11",
+              "line": 18071
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 819,
+      "group": "Jimmy",
+      "english": "Drone overhead!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "DRONE OVERHEAD!",
+      "current_lookup_vi": "UAV trên đầu!",
+      "reference_vi": "UAV trên đầu!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS061_1",
+          "source_pointer": "/text/J_BS061_1",
+          "source_line": 18444,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS061/0",
+              "line": 17624
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/15",
+              "line": 18075
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 822,
+      "group": "Jimmy",
+      "english": "Incoming!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "INCOMING!",
+      "current_lookup_vi": "Coi chừng!",
+      "reference_vi": "Đạn đang tới!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS062_1",
+          "source_pointer": "/text/J_BS062_1",
+          "source_line": 18447,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS062/0",
+              "line": 17627
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/0",
+              "line": 18068
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS062_2",
+          "source_pointer": "/text/J_BS062_2",
+          "source_line": 18448,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS062/1",
+              "line": 17628
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/1",
+              "line": 18069
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS062_3",
+          "source_pointer": "/text/J_BS062_3",
+          "source_line": 18449,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS062/2",
+              "line": 17629
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/2",
+              "line": 18078
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 823,
+      "group": "Jimmy",
+      "english": "Artillery!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "ARTILLERY!",
+      "current_lookup_vi": "PHÁO KÍCH!",
+      "reference_vi": "Pháo kích!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS063_1",
+          "source_pointer": "/text/J_BS063_1",
+          "source_line": 18450,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS063/0",
+              "line": 17630
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/7",
+              "line": 18083
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS063_3",
+          "source_pointer": "/text/J_BS063_3",
+          "source_line": 18452,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS063/2",
+              "line": 17632
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/9",
+              "line": 18085
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS063_4",
+          "source_pointer": "/text/J_BS063_4",
+          "source_line": 18453,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS063/3",
+              "line": 17633
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/10",
+              "line": 18070
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 825,
+      "group": "Jimmy",
+      "english": "Mortars!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "MORTARS!",
+      "current_lookup_vi": "SÚNG CỐI!",
+      "reference_vi": "Súng cối!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS064_1",
+          "source_pointer": "/text/J_BS064_1",
+          "source_line": 18454,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS064/0",
+              "line": 17634
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/3",
+              "line": 18079
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS064_2",
+          "source_pointer": "/text/J_BS064_2",
+          "source_line": 18455,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS064/1",
+              "line": 17635
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/incoming/4",
+              "line": 18080
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 875,
+      "group": "Jimmy",
+      "english": "Get me out of here.",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "GET ME OUT OF HERE.",
+      "current_lookup_vi": "ĐƯA TÔI RA KHỎI ĐÂY.",
+      "reference_vi": "Đưa tôi ra khỏi đây.",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS080_1",
+          "source_pointer": "/text/J_BS080_1",
+          "source_line": 18513,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS080/0",
+              "line": 17693
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/0",
+              "line": 18003
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS080_2",
+          "source_pointer": "/text/J_BS080_2",
+          "source_line": 18514,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS080/1",
+              "line": 17694
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/1",
+              "line": 18004
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS080_5",
+          "source_pointer": "/text/J_BS080_5",
+          "source_line": 18516,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS080/3",
+              "line": 17696
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/3",
+              "line": 18015
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 877,
+      "group": "Jimmy",
+      "english": "I'm bleeding out!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "I'M BLEEDING OUT!",
+      "current_lookup_vi": "Tôi sắp chết vì mất máu!",
+      "reference_vi": "Tôi sắp chết vì mất máu!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS081_1",
+          "source_pointer": "/text/J_BS081_1",
+          "source_line": 18517,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS081/0",
+              "line": 17697
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/hit/15",
+              "line": 18054
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 893,
+      "group": "Jimmy",
+      "english": "Stay with me!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "STAY WITH ME!",
+      "current_lookup_vi": "Cố tỉnh táo!",
+      "reference_vi": "Cố tỉnh táo!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS086_2",
+          "source_pointer": "/text/J_BS086_2",
+          "source_line": 18533,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS086/1",
+              "line": 17713
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/medic_treat/1",
+              "line": 18123
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 908,
+      "group": "Jimmy",
+      "english": "Grab the rope!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "GRAB THE ROPE!",
+      "current_lookup_vi": "Nắm lấy sợi dây!",
+      "reference_vi": "Nắm dây thừng!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS091_1",
+          "source_pointer": "/text/J_BS091_1",
+          "source_line": 18548,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS091/0",
+              "line": 17728
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/10",
+              "line": 18005
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 911,
+      "group": "Jimmy",
+      "english": "Pull!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "PULL!",
+      "current_lookup_vi": "Kéo!",
+      "reference_vi": "Kéo!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS092_1",
+          "source_pointer": "/text/J_BS092_1",
+          "source_line": 18551,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS092/0",
+              "line": 17731
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/13",
+              "line": 18008
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 914,
+      "group": "Jimmy",
+      "english": "Heave!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "HEAVE!",
+      "current_lookup_vi": "KÉO NÀO!",
+      "reference_vi": "Kéo nào!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS093_1",
+          "source_pointer": "/text/J_BS093_1",
+          "source_line": 18554,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS093/0",
+              "line": 17734
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/drag/16",
+              "line": 18011
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 917,
+      "group": "Jimmy",
+      "english": "He's in!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "HE'S IN!",
+      "current_lookup_vi": "Đưa anh ấy vào được rồi!",
+      "reference_vi": "Anh ấy vào được rồi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS094_1",
+          "source_pointer": "/text/J_BS094_1",
+          "source_line": 18557,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS094/0",
+              "line": 17737
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 920,
+      "group": "Jimmy",
+      "english": "No! No!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "NO! NO!",
+      "current_lookup_vi": "KHÔNG! KHÔNG!",
+      "reference_vi": "Không! Không!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS095_1",
+          "source_pointer": "/text/J_BS095_1",
+          "source_line": 18560,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS095/0",
+              "line": 17740
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/buddy_dead/0",
+              "line": 17933
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS095_2",
+          "source_pointer": "/text/J_BS095_2",
+          "source_line": 18561,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS095/1",
+              "line": 17741
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/buddy_dead/1",
+              "line": 17934
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 975,
+      "group": "Jimmy",
+      "english": "Get off me!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "GET OFF ME!",
+      "current_lookup_vi": "Buông tôi ra!",
+      "reference_vi": "Buông tao ra!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS113_1",
+          "source_pointer": "/text/J_BS113_1",
+          "source_line": 18620,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS113/0",
+              "line": 17800
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS113_2",
+          "source_pointer": "/text/J_BS113_2",
+          "source_line": 18621,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS113/1",
+              "line": 17801
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 977,
+      "group": "Jimmy",
+      "english": "Hands up!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "HANDS UP!",
+      "current_lookup_vi": "GIƠ TAY LÊN!",
+      "reference_vi": "Giơ tay lên!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS114_1",
+          "source_pointer": "/text/J_BS114_1",
+          "source_line": 18623,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS114/0",
+              "line": 17803
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/6",
+              "line": 17951
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 983,
+      "group": "Jimmy",
+      "english": "On your knees!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "ON YOUR KNEES!",
+      "current_lookup_vi": "QUỲ XUỐNG!",
+      "reference_vi": "Quỳ xuống!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS116_1",
+          "source_pointer": "/text/J_BS116_1",
+          "source_line": 18629,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS116/0",
+              "line": 17809
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/9",
+              "line": 17954
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 986,
+      "group": "Jimmy",
+      "english": "Hands behind your head!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "HANDS BEHIND YOUR HEAD!",
+      "current_lookup_vi": "TAY ĐỂ SAU ĐẦU!",
+      "reference_vi": "Đặt tay sau đầu!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS117_1",
+          "source_pointer": "/text/J_BS117_1",
+          "source_line": 18632,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS117/0",
+              "line": 17812
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 989,
+      "group": "Jimmy",
+      "english": "Don't move!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "DON'T MOVE!",
+      "current_lookup_vi": "ĐỨNG YÊN!",
+      "reference_vi": "Đứng im!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS118_1",
+          "source_pointer": "/text/J_BS118_1",
+          "source_line": 18635,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS118/0",
+              "line": 17815
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/3",
+              "line": 17948
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS118_2",
+          "source_pointer": "/text/J_BS118_2",
+          "source_line": 18636,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS118/1",
+              "line": 17816
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/captor/4",
+              "line": 17949
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 991,
+      "group": "Jimmy",
+      "english": "Walk! Move!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "WALK! MOVE!",
+      "current_lookup_vi": "ĐI ĐI! MAU LÊN!",
+      "reference_vi": "Đi! Mau!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS119_1",
+          "source_pointer": "/text/J_BS119_1",
+          "source_line": 18638,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS119/0",
+              "line": 17818
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 994,
+      "group": "Jimmy",
+      "english": "Don't shoot!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "DON'T SHOOT!",
+      "current_lookup_vi": "Đừng bắn!",
+      "reference_vi": "Đừng bắn!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS120_1",
+          "source_pointer": "/text/J_BS120_1",
+          "source_line": 18641,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS120/0",
+              "line": 17821
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/0",
+              "line": 18204
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 997,
+      "group": "Jimmy",
+      "english": "I surrender!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "I SURRENDER!",
+      "current_lookup_vi": "Tôi đầu hàng!",
+      "reference_vi": "Tôi đầu hàng!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS121_1",
+          "source_pointer": "/text/J_BS121_1",
+          "source_line": 18644,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS121/0",
+              "line": 17824
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/3",
+              "line": 18213
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1000,
+      "group": "Jimmy",
+      "english": "No more! I'm done!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "NO MORE! I'M DONE!",
+      "current_lookup_vi": "THÔI ĐỦ RỒI! TÔI ĐẦU HÀNG!",
+      "reference_vi": "Thôi! Tôi chịu rồi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS122_1",
+          "source_pointer": "/text/J_BS122_1",
+          "source_line": 18647,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS122/0",
+              "line": 17827
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/6",
+              "line": 18216
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1003,
+      "group": "Jimmy",
+      "english": "I'm not armed!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "I'M NOT ARMED!",
+      "current_lookup_vi": "TÔI KHÔNG CÓ VŨ KHÍ!",
+      "reference_vi": "Tôi không có vũ khí!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS123_1",
+          "source_pointer": "/text/J_BS123_1",
+          "source_line": 18650,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS123/0",
+              "line": 17830
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/surrender/9",
+              "line": 18219
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1013,
+      "group": "Jimmy",
+      "english": "Got him!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "GOT HIM!",
+      "current_lookup_vi": "Hạ được hắn rồi!",
+      "reference_vi": "Hạ được nó rồi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS126_1",
+          "source_pointer": "/text/J_BS126_1",
+          "source_line": 18660,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS126/0",
+              "line": 17840
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/kill/0",
+              "line": 18086
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1016,
+      "group": "Jimmy",
+      "english": "He's down!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "HE'S DOWN!",
+      "current_lookup_vi": "Hắn gục rồi!",
+      "reference_vi": "Nó ngã rồi!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS127_1",
+          "source_pointer": "/text/J_BS127_1",
+          "source_line": 18663,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS127/0",
+              "line": 17843
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/kill/3",
+              "line": 18089
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1020,
+      "group": "Jimmy",
+      "english": "Nice shot!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "NICE SHOT!",
+      "current_lookup_vi": "Bắn hay lắm!",
+      "reference_vi": "Bắn hay lắm!",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS128_1",
+          "source_pointer": "/text/J_BS128_1",
+          "source_line": 18667,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS128/0",
+              "line": 17847
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/kill_reply/0",
+              "line": 18093
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1024,
+      "group": "Jimmy",
+      "english": "Is that it?",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "IS THAT IT?",
+      "current_lookup_vi": "Thế là hết à?",
+      "reference_vi": "Thế là hết à?",
+      "status": "EXACT_VI",
+      "source_refs": [
+        {
+          "take_id": "J_BS129_3",
+          "source_pointer": "/text/J_BS129_3",
+          "source_line": 18672,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS129/2",
+              "line": 17852
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/too_easy/2",
+              "line": 18230
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1035,
+      "group": "Jimmy",
+      "english": "Let's go!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "LET'S GO!",
+      "current_lookup_vi": "ĐI THÔI!",
+      "reference_vi": "Đi thôi!",
+      "status": "CASE_ONLY",
+      "source_refs": [
+        {
+          "take_id": "J_BS133_1",
+          "source_pointer": "/text/J_BS133_1",
+          "source_line": 18684,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS133/0",
+              "line": 17864
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/ack_mount/4",
+              "line": 17882
+            },
+            {
+              "pointer": "/moments/ack_move/4",
+              "line": 17888
+            },
+            {
+              "pointer": "/moments/assault/11",
+              "line": 17916
+            },
+            {
+              "pointer": "/moments/moving/10",
+              "line": 18140
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    },
+    {
+      "index": 1037,
+      "group": "Jimmy",
+      "english": "Charge!",
+      "source_file": "res://Assets/Audio/radio/lines/jimmy.json",
+      "current_lookup_key": "CHARGE!",
+      "current_lookup_vi": "XÔNG LÊN!",
+      "reference_vi": "Xung phong!",
+      "status": "ACTOR_OR_GENERIC_WORDING_VARIANT",
+      "source_refs": [
+        {
+          "take_id": "J_BS133_3",
+          "source_pointer": "/text/J_BS133_3",
+          "source_line": 18686,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS133B/0",
+              "line": 17866
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/assault/0",
+              "line": 17913
+            }
+          ]
+        },
+        {
+          "take_id": "J_BS133_4",
+          "source_pointer": "/text/J_BS133_4",
+          "source_line": 18687,
+          "line_refs": [
+            {
+              "pointer": "/lines/BS133B/1",
+              "line": 17867
+            }
+          ],
+          "moment_refs": [
+            {
+              "pointer": "/moments/assault/1",
+              "line": 17914
+            }
+          ]
+        }
+      ],
+      "runtime_lookup_proof": false,
+      "global_key_change": false
+    }
+  ]
+}
