@@ -2283,6 +2283,39 @@
         }
       ],
       "notes": "cut off nguồn các đoạn AAR có BỊ CẮT ĐƯỜNG TIẾP TẾ và BỊ CÔ LẬP theo đối tượng. POT logistics/campaign_supply_card nói tình trạng tiếp tế nhưng chưa thấy trực tiếp; giữ flat BỊ CÔ LẬP."
+    },
+    {
+      "english": "STORM",
+      "source": [
+        {
+          "path": "Translated/01_Game.json",
+          "ordinal": 4833,
+          "vi": "BÃO"
+        }
+      ],
+      "reference": [
+        {
+          "ctx": "script",
+          "refs": [
+            "Assets/lang/zh_CN.json"
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "context": "candidate:Lighting palette",
+          "vi": "BÃO",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        },
+        {
+          "context": "candidate:command label if same standalone key",
+          "vi": "XUNG PHONG",
+          "matched_pot_context": false,
+          "status": "draft_contextual"
+        }
+      ],
+      "notes": "v0.1.275/01_Game:128 and 191 confirm lighting style STORM (BÃO); 01_Game:1021 BARRAGE AND STORM uses XUNG PHONG. Original STORM exact POT only legacy Assets/lang/zh_CN.json, no actual separate command callsite. Keep flat BÃO; only candidate if runtime shows standalone military action."
     }
   ],
   "rendered_example_candidates": [
@@ -2319,5 +2352,5 @@
       "notes": "Giữ tham số đầu vào trong JSON phẳng; mẫu đầu ra tiếng Việt cần xử lý theo ngữ cảnh, chưa kiểm thử."
     }
   ],
-  "checked_main": "391dba42294853782304e518e055110527d6db91"
+  "checked_main": "a51dc76391c8760db283776c8551aab42fac7ef7"
 }

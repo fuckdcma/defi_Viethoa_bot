@@ -53,7 +53,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | Camera | Góc nhìn | Điều khiển góc nhìn của trò chơi, không nhầm camera phần cứng |
 | Renderer | Trình kết xuất | Tên mục thiết lập đồ họa; tham chiếu đúng nhãn trong 01/02 |
 | Texture filtering | Lọc kết cấu | Thuật ngữ giao diện đồ họa |
-| REPLAYS | XEM LẠI TRẬN ĐẤU | Tên mục chính; bản ghi riêng vẫn là bản phát lại |
+| REPLAYS | BẢN PHÁT LẠI | Tên mục chính trên 01_Game:28 và các nhãn đồng bộ; replay riêng = bản phát lại |
 | Return code | Mã kết nối lại | Mã RET trong ghép phòng; tách mã mời |
 | MEN STANDING | QUÂN ĐANG ĐỨNG YÊN | Chỉ số hiệu năng hiển thị, đối lập MEN FIGHTING; không phải quân còn sống |
 | Mortar crew / team | Khẩu đội súng cối | Nhãn đơn vị hư cấu trong game, không mô tả thao tác |
@@ -65,7 +65,7 @@ Defilade (RBGames) là RTS thời hiện đại, ba phe West, East và Rebels; E
 | The men's minds / mind's sliders | Xử lý AI binh lính / thanh điều chỉnh AI | Trong bảng hiệu năng và tần suất xử lý mô phỏng; không tự gán là tâm lý người thật |
 | UAV / Drone | UAV (nhãn ngắn), máy bay không người lái (mô tả) | QĐND dùng cả hai; chỉ áp dụng cho thiết bị bay, land drone vẫn là robot mặt đất/UGV theo ngữ cảnh. |
 | Marksman / Sniper | Xạ thủ thiện xạ / lính bắn tỉa | Hai vai trò tách biệt trong game (A marksman... trong tiểu đội/tổ trinh sát), không tự coi là cùng vai trò. |
-| TRAIN AMBULANCE / TRAIN MEDEVAC | MUA XE CỨU THƯƠNG / HUẤN LUYỆN TẢI THƯƠNG | Cẩm nang 02_UI nói trực tiếp nút ambulance mua xe, nút medevac huấn luyện người khiêng cáng; thống nhất nhãn và tham chiếu. |
+| TRAIN AMBULANCE / TRAIN MEDEVAC | MUA XE CỨU THƯƠNG / HUẤN LUYỆN CHIẾN SĨ TẢI THƯƠNG | Cẩm nang 02_UI nói trực tiếp nút ambulance mua xe, nút medevac huấn luyện người khiêng cáng; thống nhất nhãn và tham chiếu. |
 | MINDS / MIND / THINKING SPEED | XỬ LÝ AI / XỬ LÝ AI / TỐC ĐỘ XỬ LÝ AI | Tên trang và nhãn của bộ thử AI; bằng chứng trực tiếp: Four pages: MINDS, CHEATS, VIEW and SQUADS và THINKING SPEED on the MINDS page changes it. Không tự dịch mind ngoài ngữ cảnh này. |
 | Field note | Ghi chú hiện trường | Tính năng ghi chú trong giao diện game |
 | HUGE | Rất lớn | Nhãn kích thước bản đồ theo full source VILLAGES; không suy cách chọn IMMENSE khi chưa xác nhận |
@@ -139,3 +139,8 @@ Tham chiếu ngày 24/12/2026, bổ sung ngày 27/12/2026; đây là quy ước 
 - WATCH mặc định THEO DÕI; Cẩm nang ui_guide_words:84 giải thích camera bám theo đơn vị, ứng viên BÁM THEO tại thẻ đơn vị; WATCHING ở màn hình xem trận = ĐANG XEM, còn thẻ theo dõi cần phân biệt ĐANG BÁM THEO. HIDDEN/SHOWN trong bộ lọc sảnh = ẨN/HIỆN; trạng thái ẩn nấp dùng riêng. LEAVE ở phòng chờ = RỜI PHÒNG. Các ứng viên theo callsite chưa test loader, lưu riêng ở context overrides.
 
 - FORFEIT trong menu tạm dừng/kết quả trận = BỎ CUỘC, CONFIRM FORFEIT = XÁC NHẬN BỎ CUỘC; khác đầu hàng của đơn vị trong trận. Bản vá .274 và dòng nhúng cùng bản đã đồng bộ. Trong lỗi save_store: generation taken = mã phiên bản lưu đã được dùng; could not publish = không thể hoàn tất bản lưu (không phải đăng lên Internet); no readable generation = không có phiên bản lưu đọc được.
+
+## QA lô 181–182 — 27/12
+- UTILITY VEHICLE = XE ĐA DỤNG (01_Game:5902–5903; đồng bộ 04_Extra/05_Review). Không dịch thành xe công vụ. STRETCHER BEARER = CHIẾN SĨ KHIÊNG CÁNG, MEDEVAC MAN = CHIẾN SĨ TẢI THƯƠNG. Medic gọi người là nhân viên quân y, nhãn/thán từ ngắn là QUÂN Y; không mặc định là bác sĩ hay hộ lý. PROMOTED ở AAR = ĐÃ THĂNG QUÂN HÀM (POT aar_map.gd:708, after_action.gd:1171).
+- BLOOM = HIỆU ỨNG QUẦNG SÁNG trong tùy chọn đồ họa, LIGHTING = ÁNH SÁNG, EMBER = ÁNH THAN HỒNG; đồng bộ tên lựa chọn và tooltip. Every switch trong mô tả KIỂM TRA MÁY TÍNH = mọi tùy chọn bật/tắt; mục SWITCHES vẫn là CÔNG TẮC. Trong log mạng về máy, host/joiner = máy chủ/máy khách; nhãn phòng chờ về người chơi = chủ phòng/người tham gia.
+- STORM khi tên kiểu ánh sáng = BÃO (01_Game:4833, delta 01_Game:128/191), khi cùng BARRAGE AND STORM là XUNG PHONG. Chưa có exact context mã riêng cho STORM đơn, không thay đồng loạt. NO ROOM · THE WOUNDED MAN LET GO (royale.gd:1445) chưa đủ thông tin phân biệt thả người hay đặt cáng, giữ bản trước, đối chiếu runtime khi có.
