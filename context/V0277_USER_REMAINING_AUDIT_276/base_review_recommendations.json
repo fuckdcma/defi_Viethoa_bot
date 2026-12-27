@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 437,
+  "proposed_count": 449,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -8790,6 +8790,198 @@
       ],
       "official_zh": "降一级、升一级军衔",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Sections holding where they stand, minds on, nobody near to fight. They cannot be killed.",
+      "base_vi": "Các tiểu đội giữ vị trí, AI vẫn hoạt động nhưng không có địch ở gần. Lính không thể chết.",
+      "proposed_vi": "Các phân đội giữ nguyên vị trí, AI đang bật nhưng không có địch ở gần để giao chiến. Lính không thể bị tiêu diệt.",
+      "reason": "perf_loads #31 in-game performance preset; section=phân đội versus squad=tiểu đội.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_loads.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 98316
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "for leading his section",
+      "base_vi": "vì chỉ huy tổ",
+      "proposed_vi": "vì chỉ huy phân đội của mình",
+      "reason": "aar_story #181 award reason; exact SECTION distinction.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "181",
+          "type": "String",
+          "line": 275991
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "no section came",
+      "base_vi": "không có tổ nào đến",
+      "proposed_vi": "không phân đội nào tới",
+      "reason": "aar_general #199 scenario narrative; retain section terminology.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_general.gdc",
+          "constant": "199",
+          "type": "String",
+          "line": 274367
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "One of your men is down but still alive, and his squad will drag him back to cover and patch him up.",
+      "base_vi": "Một lính của bạn đã gục nhưng vẫn còn sống. Đồng đội sẽ kéo anh ấy vào chỗ nấp và sơ cứu.",
+      "proposed_vi": "Một lính của bạn đã gục nhưng vẫn sống. Đồng đội trong tiểu đội sẽ kéo anh ấy vào chỗ nấp và sơ cứu.",
+      "reason": "first_battle_lines #119 rescue dialogue; specifically his squad, not unspecified đồng đội.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "119",
+          "type": "String",
+          "line": 259458
+        }
+      ],
+      "official_zh": "你的一名士兵倒下了，但还活着，他的小队会把他拖回掩体，给他包扎。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A medic has him up",
+      "base_vi": "Quân y đã cứu được anh ấy",
+      "proposed_vi": "Quân y đã giúp anh ấy đứng dậy",
+      "reason": "ui_guide_stats #92 rescue status; distinguishes revived from generic saved.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_stats.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 347103
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A medic is working on him and will get him back on his feet.",
+      "base_vi": "Quân y đang cứu chữa, anh ấy sẽ sớm đứng dậy được.",
+      "proposed_vi": "Quân y đang cứu chữa và sẽ giúp anh ấy đứng dậy trở lại.",
+      "reason": "first_battle_lines #121 exact in-game tutorial statement; preserve certainty without adding soon.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "121",
+          "type": "String",
+          "line": 259470
+        }
+      ],
+      "official_zh": "一名医疗兵正在救治他，会让他重新站起来。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A stretcher bearer for this tent: he carries the wounded in",
+      "base_vi": "Lính tải thương của lều chạy ra đưa thương binh về",
+      "proposed_vi": "Lính cáng thương của lều này: đưa thương binh vào lều",
+      "reason": "tent_menu #36 role description; source does not explicitly say run.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/tent_menu.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 339495
+        }
+      ],
+      "official_zh": "为这座帐篷训练一名担架兵：他会把伤员抬回来",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Its medics carry your wounded in and send them back out on their feet.",
+      "base_vi": "Quân y đưa thương binh vào chữa trị. Khi hồi phục, họ có thể trở lại chiến đấu.",
+      "proposed_vi": "Lính quân y đưa thương binh của bạn vào chữa trị rồi đưa họ trở ra khi đã đứng dậy được.",
+      "reason": "ui_guide_words #630 recovery description; source states back on feet, not merely possible return to battle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "630",
+          "type": "String",
+          "line": 349501
+        }
+      ],
+      "official_zh": "帐篷里的医疗兵会把你的伤员抬进来，治好后让他们自己走回战场。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Trains medevac men and heals the casualties they bring in.",
+      "base_vi": "Huấn luyện lính cáng thương và điều trị thương binh được đưa về.",
+      "proposed_vi": "Huấn luyện lính tải thương và chữa trị thương binh họ đưa về.",
+      "reason": "command #223 medic tent overview. MEDEVAC=tải thương; not exclusively stretcher-bearer.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "223",
+          "type": "String",
+          "line": 292146
+        }
+      ],
+      "official_zh": "训练医疗后送兵，并救治他们送回来的伤员。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "WE'VE GOT A CASUALTY!",
+      "base_vi": "Có người bị thương!",
+      "proposed_vi": "Có thương binh!",
+      "reason": "speech_bubbles #129 near SOMEBODY’S DOWN!, role call-out; preserve casualty/down context.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/speech_bubbles.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 335649
+        }
+      ],
+      "official_zh": "有伤员！",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Wounded, and back on his feet",
+      "base_vi": "Từng bị thương, nay đã bình phục",
+      "proposed_vi": "Từng bị thương, đã đứng dậy trở lại",
+      "reason": "veterancy #545 status after recovery, does not assert full healing.",
+      "script_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": "545",
+          "type": "String",
+          "line": 380326
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "a medic",
+      "base_vi": "một quân y",
+      "proposed_vi": "một lính quân y",
+      "reason": "aar_story #306 personnel descriptor; natural Vietnamese count noun, same MEDIC role.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "306",
+          "type": "String",
+          "line": 276411
+        }
+      ],
+      "official_zh": "一名医疗兵",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -9165,6 +9357,97 @@
           "line": 344539
         }
       ]
+    },
+    {
+      "english": "sections",
+      "current_base_vi": "tổ",
+      "reason": "Exact shared lower-case key in AAR personnel references and army/save fields, also geometry line sections (camo_net, defence_line, net_line, wire_line etc). Personnel section=phân đội; geometry section=đoạn. A single literal override would conflate them. Keep current pending context, fix complete phrases separately.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/army.gdc",
+          "constant": "48",
+          "type": "String",
+          "line": 33379
+        },
+        {
+          "script": "res://scripts/core/save_codec.gdc",
+          "constant": "49",
+          "type": "String",
+          "line": 107038
+        },
+        {
+          "script": "res://scripts/core/save_game.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 107828
+        },
+        {
+          "script": "res://scripts/logistics/fob_house_dress.gdc",
+          "constant": "148",
+          "type": "String",
+          "line": 178927
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "156",
+          "type": "String",
+          "line": 226675
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "413",
+          "type": "String",
+          "line": 276867
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "1135",
+          "type": "String",
+          "line": 291446
+        },
+        {
+          "script": "res://scripts/world/camo_net.gdc",
+          "constant": "182",
+          "type": "String",
+          "line": 406790
+        },
+        {
+          "script": "res://scripts/world/defence_line.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 410001
+        },
+        {
+          "script": "res://scripts/world/hesco_line.gdc",
+          "constant": "64",
+          "type": "String",
+          "line": 417359
+        },
+        {
+          "script": "res://scripts/world/net_line.gdc",
+          "constant": "62",
+          "type": "String",
+          "line": 424123
+        },
+        {
+          "script": "res://scripts/world/run_nets.gdc",
+          "constant": "29",
+          "type": "String",
+          "line": 429707
+        },
+        {
+          "script": "res://scripts/world/trap_line.gdc",
+          "constant": "36",
+          "type": "String",
+          "line": 434956
+        },
+        {
+          "script": "res://scripts/world/wire_line.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 442044
+        }
+      ]
     }
   ],
   "superseded_proposals": [
@@ -9216,8 +9499,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 382,
-    "new": 11,
+    "seq": 384,
+    "new": 12,
     "V02_frozen": true
   }
 }
