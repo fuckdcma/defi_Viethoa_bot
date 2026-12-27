@@ -3,19 +3,19 @@
   "source_key_count": 29890,
   "base_filled": 5491,
   "target_keys": 24418,
-  "target_filled": 19267,
-  "merged_filled": 24758,
+  "target_filled": 19272,
+  "merged_filled": 24763,
   "total_keys": 29909,
   "official_total": 6853,
   "official_filled": 6815,
   "official_remaining": 38,
-  "blank": 5151,
+  "blank": 5146,
   "counts": {
-    "KEEP_FORMAT_UNIT_HOTKEY": 528,
+    "KEEP_FORMAT_UNIT_HOTKEY": 529,
     "BLOCKED_LOADER_PERCENT": 23,
-    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1852,
+    "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE": 1854,
     "KEEP_STRUCTURED_TEMPLATE_REVIEW": 560,
-    "PENDING_CONTEXT_REVIEW": 727,
+    "PENDING_CONTEXT_REVIEW": 719,
     "KEEP_NAME_DESIGNATION": 935,
     "KEEP_OTHER_SOURCE_FORM_REVIEW": 1,
     "KEEP_TEST_DIAGNOSTIC": 525
@@ -39,13 +39,13 @@
     },
     {
       "file": "remaining_04_Extra_part01.json",
-      "count": 1520,
-      "sha256": "b16af3312e7963ed9bf999fcd5823d7e60c78da92e3b79c4b469b4066b57ad7d"
+      "count": 1517,
+      "sha256": "c046d09848118b18195cbabfee9aaebf07e62aac985678391f104cf0eb271041"
     },
     {
       "file": "remaining_04_Extra_part02.json",
-      "count": 584,
-      "sha256": "d1799c8c9abcd4d31162eb101e8e167e58c634243df7252466586f19968752b8"
+      "count": 582,
+      "sha256": "b1a0aa710e95802234319a9cbeea223fabc66329747f3c7d21c10a648ae72002"
     },
     {
       "file": "remaining_05_Review_part01.json",
@@ -218,7 +218,7 @@
   "pending_subgroups": {
     "MULTI_CONTEXT_FRAGMENT": 123,
     "other": 1,
-    "OTHER_SOURCE_CONTEXT": 354,
+    "OTHER_SOURCE_CONTEXT": 346,
     "TEST_OR_LAB_CONTEXT": 3,
     "TIMED_TUTORIAL_WORD_CONTEXT": 22,
     "TAGGED_LOG_CONTEXT": 220,
@@ -1071,5 +1071,46 @@
     "relative_width_warnings": 80,
     "runtime": "NOT_TESTED",
     "V02_frozen": true
+  },
+  "safe_fragments_QA_362": {
+    "report": "safe_fragments_QA_362.json",
+    "new_fills": 5,
+    "source_form_decisions": 3,
+    "populated_revisions_to_exact_source_form": 2,
+    "pending": 719,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "scratch_overlay_QA_364": {
+    "report": "scratch_overlay_QA_364.json",
+    "entries": 25678,
+    "actual_messages_accepted": 25678,
+    "loader_errors": 0,
+    "base_overlay_candidates": 349,
+    "short_labels_measured": 349,
+    "relative_width_warnings": 81,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "scratch_overlay_retest_365": {
+    "entries": 25678,
+    "actual_Godot_messages_accepted": 25678,
+    "loader_errors": 0,
+    "source_sha256": "b5545f02fc744a2d21abae45a74f977674815dc3f98ed6c6dcbc23fdf202e0b3",
+    "short_labels_measured": 349,
+    "relative_width_warnings": 81,
+    "exact_shout_suffix_spacing_preserved": 3,
+    "runtime": "NOT_TESTED",
+    "V02_frozen": true
+  },
+  "static_QA_365": {
+    "file": "static_QA_365.json",
+    "all_blank_rows_exact": true,
+    "loader_MARK_mismatch_count": 0,
+    "literal_percent_flags_semantically_reviewed": 9,
+    "intentional_exact_suffix_leading_space_exceptions": 3,
+    "existing_hotfix_static_candidate_passes": 23,
+    "runtime": "NOT_TESTED",
+    "no_mod_pack_change": true
   }
 }

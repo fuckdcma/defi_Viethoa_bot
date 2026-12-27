@@ -1,0 +1,176 @@
+{
+  "build": "27690032",
+  "new_canonical_fills": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 514,
+      "english": " reads ",
+      "old_vi": "",
+      "new_vi": " đọc ",
+      "reason": "Rendering statistics fragment beside ; and %s:%d. Exact generic read-count text; retain both spaces.",
+      "script_refs": [
+        [
+          "res://scripts/core/perf_map_parts.gdc",
+          "371",
+          "String",
+          99630
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3406,
+      "english": "carried ",
+      "old_vi": "",
+      "new_vi": "được khiêng ",
+      "reason": "Generic carry-status trace adjacent carrier/on a hull/on_hull. Source is a carried character state, not vehicle riding. Keep trailing space.",
+      "script_refs": [
+        [
+          "res://scripts/core/net_game.gdc",
+          "337",
+          "String",
+          71651
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3590,
+      "english": "container ",
+      "old_vi": "",
+      "new_vi": "vùng chứa ",
+      "reason": "Generic software container label in same report cluster. Preserve suffix space; not a physical shipping container.",
+      "script_refs": [
+        [
+          "res://scripts/core/tick_crew.gdc",
+          "97",
+          "String",
+          137874
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8067,
+      "english": "static ",
+      "old_vi": "",
+      "new_vi": "tĩnh ",
+      "reason": "Generic report prefix paired written by name, copy written, container and Defilade crew. No gameplay change; preserve edge space.",
+      "script_refs": [
+        [
+          "res://scripts/core/tick_crew.gdc",
+          "94",
+          "String",
+          137862
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9635,
+      "english": "to ",
+      "old_vi": "",
+      "new_vi": "đến ",
+      "reason": "Save graph diagnostic relation adjacent %s.signal %s, lambda, <, to , %s.timer; translate generic text connector, preserve trailing space.",
+      "script_refs": [
+        [
+          "res://scripts/core/save_graph.gdc",
+          "128",
+          "String",
+          108178
+        ]
+      ],
+      "runtime": "NOT_TESTED"
+    }
+  ],
+  "source_form_decisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 2052,
+      "english": "3d ",
+      "status": "KEEP_FORMAT_UNIT_HOTKEY",
+      "reason": "Exact rendering-type short prefix beside picture/scan. 3d is invariant technical abbreviation with space; preserve.",
+      "script_refs": [
+        [
+          "res://scripts/world/terrain_props.gdc",
+          "965",
+          "String",
+          434220
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 4195,
+      "english": "Feed",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact scene component constant adjacent Crates/Bay/Antenna/Stays/Feed/Bags%d; preserve component name. Not a feeding action label.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/outpost.gdc",
+          "290",
+          "String",
+          216037
+        ]
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 7958,
+      "english": "Spill",
+      "status": "KEEP_CODE_IDENTIFIER_SHADER_RESOURCE",
+      "reason": "Exact scene appearance/component constant beside Drape/Cheek, colour literals and camouflage material names. Preserve node/component designation.",
+      "script_refs": [
+        [
+          "res://scripts/logistics/red_hq_visual.gdc",
+          "94",
+          "String",
+          221084
+        ]
+      ]
+    }
+  ],
+  "source_form_revisions": [
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 8074,
+      "english": "Stays",
+      "old_vi": "Ở lại",
+      "new_vi": "Stays",
+      "reason": "Exact scene component name beside Antenna/Feed; previous Ở lại wrongly treats it as an imperative verb.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/outpost.gdc",
+          "constant": "284",
+          "type": "String",
+          "line": 216025
+        }
+      ],
+      "status": "KEEP_EXACT_SOURCE_FORM_POPULATED"
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3472,
+      "english": "Cheek",
+      "old_vi": "Má",
+      "new_vi": "Cheek",
+      "reason": "Exact scene component designation beside Drape/Spill, not spoken body-part reference. Preserve node name.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/red_hq_visual.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 221080
+        }
+      ],
+      "status": "KEEP_EXACT_SOURCE_FORM_POPULATED"
+    }
+  ],
+  "scope": "Generic save/render/character status text and scene identifiers only. Source-form revisions not counted as new translation. No game code/loader/release changes.",
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
