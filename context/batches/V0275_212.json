@@ -1,0 +1,178 @@
+{
+  "batch": 212,
+  "base": "a7943699ff739811e26324f4d8174fa296733614",
+  "mode": "translation_review",
+  "new": 19,
+  "revised": 1,
+  "notes": [
+    "13 từ/nhãn nguồn có đối chiếu lexical; 6 danh xưng số nhiều tiếng Anh được chuẩn hóa dạng hiển thị, không tính là 6 câu dịch. Sửa đồng nhất FPV drones. Chưa xác nhận callsite cho từ nguồn-only, không đụng mã/logic."
+  ],
+  "catalog": [
+    {
+      "path": "context/display_catalog/part_02.json",
+      "changes": 1
+    }
+  ],
+  "edits": [
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7229,
+      "key": "PINCH",
+      "before": "",
+      "after": "CHỤM/TÁCH NGÓN",
+      "reason": "Source 01_Game:6459,6460 and 02_UI:694: touch gesture zoom; label only."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 7929,
+      "key": "Screw",
+      "before": "",
+      "after": "Vít",
+      "reason": "Generic mechanical noun, lexical example uses vít; no operation."
+    },
+    {
+      "path": "Translated/04_Extra.json",
+      "ordinal": 9894,
+      "key": "TIGHT",
+      "before": "",
+      "after": "CHẬT",
+      "reason": "Source TOO TIGHT and delta tight=chật; generic label provisional."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3583,
+      "key": "age",
+      "before": "",
+      "after": "tuổi",
+      "reason": "Source Extra:5652 and Review:973 use tuổi in diagnostic labels."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4154,
+      "key": "fallback",
+      "before": "",
+      "after": "dự phòng",
+      "reason": "Source Extra:123 and 8829, generic fallback term."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4157,
+      "key": "fan",
+      "before": "",
+      "after": "hình quạt",
+      "reason": "Source uses fan as shape; provisional graphic label, no operation."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4192,
+      "key": "fitter",
+      "before": "",
+      "after": "thợ sửa chữa",
+      "reason": "Source UI:795 identifies role; generic role name."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4264,
+      "key": "fwd",
+      "before": "",
+      "after": "tiến",
+      "reason": "Exact source Extra:10033 local fwd field; source-only label."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4408,
+      "key": "hover",
+      "before": "",
+      "after": "rê chuột",
+      "reason": "Source game guide uses hover over a UI item; generic UI verb."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5356,
+      "key": "soviet",
+      "before": "",
+      "after": "Liên Xô",
+      "reason": "Source SOVIET CITY and SOVIET BLOCK; preserve proper naming."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5390,
+      "key": "stale",
+      "before": "",
+      "after": "cũ",
+      "reason": "Source Review:692 status field; generic diagnostic label."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5421,
+      "key": "streak",
+      "before": "",
+      "after": "vệt",
+      "reason": "Source Extra:9441 effect label; generic."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5511,
+      "key": "tex",
+      "before": "",
+      "after": "kết cấu",
+      "reason": "Source Review:3090 graphics timing label; texture terminology."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3725,
+      "key": "bmps",
+      "before": "",
+      "after": "BMP",
+      "reason": "Vietnamese does not pluralize model designation; exact source BMPs context."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 3747,
+      "key": "bradleys",
+      "before": "",
+      "after": "Bradley",
+      "reason": "Vietnamese does not pluralize proper equipment name; old patch note 183."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4566,
+      "key": "leopards",
+      "before": "",
+      "after": "Leopard",
+      "reason": "Proper equipment label, remove English plural suffix; source Review:2107."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 4669,
+      "key": "maxxpros",
+      "before": "",
+      "after": "MAXXPRO",
+      "reason": "Proper equipment label, normalize to source uppercase MAXXPRO in Game:5838."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5157,
+      "key": "rpgs",
+      "before": "",
+      "after": "RPG",
+      "reason": "Remove English plural suffix from equipment category label; pure designation only."
+    },
+    {
+      "path": "Translated/05_Review.json",
+      "ordinal": 5158,
+      "key": "RPGs",
+      "before": "",
+      "after": "RPG",
+      "reason": "Remove English plural suffix, keep designation."
+    },
+    {
+      "path": "Translated/02_UI.json",
+      "ordinal": 1566,
+      "key": "FPV drones",
+      "before": "UAV góc nhìn thứ nhất",
+      "after": "UAV FPV",
+      "reason": "Align exact label with Game:2097 and Extra:4417, common Vietnamese designation."
+    }
+  ]
+}
