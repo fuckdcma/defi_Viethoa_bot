@@ -1,0 +1,46 @@
+{
+  "build": "27690032",
+  "scope": "Shorten recently revised feedback status labels, retain author identification context.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 42,
+      "english": "  (a name given)",
+      "old_vi": "  (đã cung cấp tên người gửi)",
+      "new_vi": "  (đã nhập tên)",
+      "reason": "Feedback form state after user supplies own name, not object name assignment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "91",
+          "type": "String",
+          "line": 327771
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/02_UI.json",
+      "ordinal": 44,
+      "english": "  (asking the name)",
+      "old_vi": "  (đang hỏi tên người gửi)",
+      "new_vi": "  (đang hỏi tên)",
+      "reason": "Feedback form asks Discord name to identify reporter, not naming an object; campaign_note shares same exact meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_note.gdc",
+          "constant": "70",
+          "type": "String",
+          "line": 285051
+        },
+        {
+          "script": "res://scripts/ui/report_guide.gdc",
+          "constant": "87",
+          "type": "String",
+          "line": 327755
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}

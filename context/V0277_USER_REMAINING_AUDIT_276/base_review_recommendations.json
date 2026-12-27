@@ -9832,8 +9832,8 @@
     {
       "english": "WE HOLD",
       "base_vi": "Ta đang giữ",
-      "proposed_vi": "TA ĐANG GIAM GIỮ",
-      "reason": "Prisoner panel official Chinese translation specifies detaining people. Align WE HOLD %s QA402.",
+      "proposed_vi": "TA ĐANG GIAM",
+      "reason": "Prisoner panel official Chinese translation specifies detaining people. Align WE HOLD %s QA402. Width refinement: Prisoner heading stays explicit while shortening giam giữ to giam.",
       "script_refs": [
         {
           "script": "res://scripts/ui/campaign_prisoners_panel.gdc",
@@ -9848,8 +9848,8 @@
     {
       "english": "NOT ENOUGH MANPOWER",
       "base_vi": "Không đủ quân số",
-      "proposed_vi": "Không đủ nguồn quân dự bị",
-      "reason": "Campaign base panel distinction between recruitment resource manpower and active army cap.",
+      "proposed_vi": "Thiếu nguồn quân dự bị",
+      "reason": "Campaign base panel distinction between recruitment resource manpower and active army cap. Width refinement: Retain recruitable reserve meaning, shorten negation.",
       "script_refs": [
         {
           "script": "res://scripts/ui/campaign_base_panel.gdc",
@@ -9996,8 +9996,8 @@
     {
       "english": "NEW WAR",
       "base_vi": "Trận mới",
-      "proposed_vi": "CUỘC CHIẾN MỚI",
-      "reason": "Campaign end menu, distinct from restart match, official 新的战争.",
+      "proposed_vi": "Cuộc chiến mới",
+      "reason": "Campaign end menu, distinct from restart match, official 新的战争. Width refinement: Match surrounding mixed-case menu actions; no semantic change.",
       "script_refs": [
         {
           "script": "res://scripts/ui/match_end.gdc",
@@ -10028,8 +10028,8 @@
     {
       "english": "KEEP 300",
       "base_vi": "Giữ 300",
-      "proposed_vi": "Giữ giới hạn 300",
-      "reason": "Seat configuration label, Chinese 保持 300 上限, retain exact limit.",
+      "proposed_vi": "Giữ trần 300",
+      "reason": "Seat configuration label, Chinese 保持 300 上限, retain exact limit. Width refinement: Trần is the explicit limit, retain exact 300.",
       "script_refs": [
         {
           "script": "res://scripts/ui/seats_page.gdc",
@@ -10044,8 +10044,8 @@
     {
       "english": "How each side moved",
       "base_vi": "Di chuyển của hai bên",
-      "proposed_vi": "Diễn biến di chuyển của từng phe",
-      "reason": "After-action report supports multiple factions; each side is not necessarily two.",
+      "proposed_vi": "Di chuyển của từng phe",
+      "reason": "After-action report supports multiple factions; each side is not necessarily two. Width refinement: Retain each side and remove redundant diễn biến.",
       "script_refs": [
         {
           "script": "res://scripts/ui/after_action.gdc",
@@ -10060,8 +10060,8 @@
     {
       "english": "after action: the story",
       "base_vi": "Diễn biến sau trận",
-      "proposed_vi": "Bản tường thuật trận đánh",
-      "reason": "After-action retrospective narrative, not events occurring after battle.",
+      "proposed_vi": "Tường thuật trận đánh",
+      "reason": "After-action retrospective narrative, not events occurring after battle. Width refinement: Preserve report narrative meaning, omit redundant bản.",
       "script_refs": [
         {
           "script": "res://scripts/ui/after_action.gdc",
@@ -10178,8 +10178,8 @@
     {
       "english": "bringing in the troops",
       "base_vi": "Đưa quân vào.",
-      "proposed_vi": "đang đưa quân vào bản đồ",
-      "reason": "Loading stage text, ongoing assembly rather than an imperative, no trailing punctuation in source.",
+      "proposed_vi": "đang đưa quân vào",
+      "reason": "Loading stage text, ongoing assembly rather than an imperative, no trailing punctuation in source. Width refinement: Loading context already identifies map; preserve ongoing action.",
       "script_refs": [
         {
           "script": "res://scripts/ui/load_progress.gdc",
@@ -10320,8 +10320,8 @@
     {
       "english": "The line under it is how full it is.",
       "base_vi": "Thanh bên dưới cho biết mức đầy.",
-      "proposed_vi": "Thanh bên dưới cho biết mức quân số dự trữ hiện tại.",
-      "reason": "Source follows manpower replenishment guide #57; not an unspecified fullness.",
+      "proposed_vi": "Thanh dưới cho biết mức quân số dự trữ.",
+      "reason": "Source follows manpower replenishment guide #57; not an unspecified fullness. Width refinement: Retain indicator and reserve amount; remove redundant hiện tại.",
       "script_refs": [
         {
           "script": "res://scripts/ui/ui_guide_words.gdc",
@@ -11681,8 +11681,9 @@
     }
   ],
   "latest_batch": {
-    "seq": 423,
-    "new": 6,
+    "seq": 426,
+    "new": 0,
+    "revised_existing": 8,
     "V02_frozen": true
   }
 }
