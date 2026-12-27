@@ -1,0 +1,285 @@
+{
+  "build": "27690032",
+  "scope": "In-game resource terminology, specifically game currency vs physical supply. No actual logistics advice or game code changes. Review-only.",
+  "new_base_proposals": [
+    {
+      "english": "A village works the same way, hold its square and every lorry brings in more supply.",
+      "base_vi": "Chiếm làng cũng tương tự. Giữ quảng trường trong làng để mỗi chuyến xe mang về nhiều tiếp tế hơn.",
+      "proposed_vi": "Làng hoạt động tương tự: giữ quảng trường trong làng để mỗi chuyến xe mang về nhiều điểm tiếp tế hơn.",
+      "reason": "first_battle_lines #93 game economy tutorial; supply is the earned game balance, not solely delivered physical equipment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "93",
+          "type": "String",
+          "line": 260058
+        }
+      ],
+      "official_zh": "村庄也一样，守住村里的广场，每辆卡车就能多运些补给进来。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Every base has a panel like this for its supply line, ammunition and lorries. Buy another SUPPLY LORRY, two lorries bring supply in faster than one.",
+      "base_vi": "Mỗi căn cứ đều có bảng quản lý tuyến tiếp tế, đạn và xe tải. Hãy mua thêm một Xe tiếp tế. Hai xe giao hàng nhanh hơn một xe.",
+      "proposed_vi": "Mỗi căn cứ có bảng tương tự để quản lý tuyến tiếp tế, đạn và xe tải. Mua thêm một XE TIẾP TẾ: hai xe mang điểm tiếp tế về nhanh hơn một xe.",
+      "reason": "first_battle_lines #73. Distinguish physical line/ammo/vehicles from game currency reward, retain command label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "73",
+          "type": "String",
+          "line": 259970
+        }
+      ],
+      "official_zh": "每座基地都有这样的面板，用来管理它的补给线、弹药和卡车。再买一辆【补给卡车】，两辆卡车运补给比一辆快。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "That lorry brings your supply in from the edge of the map. Each load it drops here adds to SUPPLY up there, and supply is what you pay with for bases, buildings, men and vehicles.",
+      "base_vi": "Xe tải chở tiếp tế từ rìa bản đồ. Mỗi chuyến giao hàng sẽ cộng vào mục Tiếp tế phía trên. Bạn dùng tiếp tế để xây căn cứ, công trình, tuyển quân và mua xe.",
+      "proposed_vi": "Xe tải đó chở tiếp tế từ rìa bản đồ về. Mỗi chuyến hàng sẽ cộng điểm vào mục TIẾP TẾ phía trên; bạn dùng điểm tiếp tế để xây căn cứ, công trình, tuyển quân và mua xe.",
+      "reason": "first_battle_lines #69 explicit game currency. Preserve SUPPLY UI label while distinguishing lorry delivery from points.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "69",
+          "type": "String",
+          "line": 259950
+        }
+      ],
+      "official_zh": "那辆卡车从地图边缘把补给运进来。每卸下一车，上方的【补给】就会增加。补给就是你的钱，用来建造基地和建筑、招募士兵、购买载具。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The prices, the supply, the time and the men a match is played on.",
+      "base_vi": "Chi phí, tiếp tế, thời gian và quân số cho mỗi trận.",
+      "proposed_vi": "Chi phí, điểm tiếp tế, thời gian và quân số dùng cho mỗi trận.",
+      "reason": "skirmish_lab_page #103–104 THE NUMBERS game settings. Supply resource count, not real equipment.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/skirmish_lab_page.gdc",
+          "constant": "104",
+          "type": "String",
+          "line": 334475
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "NEEDS SUPPLY",
+      "base_vi": "Cần tiếp tế",
+      "proposed_vi": "Thiếu điểm tiếp tế",
+      "reason": "hunt_shop #38–41 NOT NOW/NOT FOR SALE/NEEDS SUPPLY/OVER YOUR MEN, defend_cards #31 and net_defend #51 shop-card state. Not physical vehicle waiting for supplies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/net_defend.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 64611
+        },
+        {
+          "script": "res://scripts/modes/defend_cards.gdc",
+          "constant": "31",
+          "type": "String",
+          "line": 255516
+        },
+        {
+          "script": "res://scripts/modes/hunt_shop.gdc",
+          "constant": "40",
+          "type": "String",
+          "line": 264812
+        },
+        {
+          "script": "res://scripts/modes/royale_shop.gdc",
+          "constant": "92",
+          "type": "String",
+          "line": 268162
+        },
+        {
+          "script": "res://scripts/ui/hunt_shop_view.gdc",
+          "constant": "27",
+          "type": "String",
+          "line": 313541
+        },
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "173",
+          "type": "String",
+          "line": 328179
+        }
+      ],
+      "official_zh": "补给不足",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY AND ROUNDS",
+      "base_vi": "Tiếp tế và đạn",
+      "proposed_vi": "Điểm tiếp tế và đạn",
+      "reason": "royale_hud #140 loot resources beside TAKE HIS ROUNDS, distinct supply balance and ammo.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/royale_hud.gdc",
+          "constant": "140",
+          "type": "String",
+          "line": 328119
+        }
+      ],
+      "official_zh": "补给和弹药",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "SUPPLY DROP SECURED  +%s SUPPLY",
+      "base_vi": "Đã nhận kiện tiếp tế  +%s vật tư",
+      "proposed_vi": "Đã nhận kiện tiếp tế  +%s điểm tiếp tế",
+      "reason": "supply_drops #113–115 exact reward label; plus %s indicates increment to game balance, not unspecified goods.",
+      "script_refs": [
+        {
+          "script": "res://scripts/logistics/supply_drops.gdc",
+          "constant": "114",
+          "type": "String",
+          "line": 237451
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "TOWN SUPPLY",
+      "base_vi": "Tiếp tế thị trấn",
+      "proposed_vi": "Tiếp tế từ thị trấn",
+      "reason": "campaign_supply_card #140 next EVERY %d MIN; source of supply, not delivery to a town.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/campaign_supply_card.gdc",
+          "constant": "140",
+          "type": "String",
+          "line": 287710
+        }
+      ],
+      "official_zh": "城镇补给",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "That is a supply drop. Keep your men next to the crate until it is yours and you get the supply in it.",
+      "base_vi": "Đó là thùng tiếp tế thả dù. Giữ quân bên cạnh thùng cho đến khi chiếm được để nhận tiếp tế.",
+      "proposed_vi": "Đó là một kiện tiếp tế thả dù. Giữ quân cạnh thùng cho đến khi kiểm soát được nó và nhận số điểm tiếp tế bên trong.",
+      "reason": "first_battle_lines #147 game resource pickup; distinction physical crate vs points.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "147",
+          "type": "String",
+          "line": 259582
+        }
+      ],
+      "official_zh": "这是空投补给。派你的士兵守在箱子旁，直到占领完成，就能拿到里面的补给。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "That supply is yours. Drops come down at random during a match and the enemy goes for them too.",
+      "base_vi": "Bạn đã nhận được tiếp tế. Các thùng này được thả ngẫu nhiên trong trận và địch cũng sẽ tìm cách chiếm chúng.",
+      "proposed_vi": "Bạn đã nhận số điểm tiếp tế đó. Các kiện tiếp tế được thả ngẫu nhiên trong trận, địch cũng sẽ tìm cách chiếm chúng.",
+      "reason": "first_battle_lines #149 result of supply drop.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "149",
+          "type": "String",
+          "line": 259590
+        }
+      ],
+      "official_zh": "这些补给归你了。对局中空投会随机掉落，敌人也会来抢。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Your team's supply: the SHOP (N) calls reinforcements in by parachute, BUILD (B) digs your defences in",
+      "base_vi": "Tiếp tế của đội dùng để gọi viện quân nhảy dù ở Cửa hàng (N) và đào công sự ở Xây dựng (B).",
+      "proposed_vi": "Điểm tiếp tế của đội: dùng CỬA HÀNG (N) để gọi viện quân nhảy dù, XÂY DỰNG (B) để bố trí công sự",
+      "reason": "hunt_hud #38 game currency used on shop and build actions, preserve keys and source punctuation.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/hunt_hud.gdc",
+          "constant": "38",
+          "type": "String",
+          "line": 313329
+        }
+      ],
+      "official_zh": "你们队伍的补给：【商店】（N）可呼叫伞降增援，【建造】（B）可修筑防御工事",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "HOW SUPPLY WORKS",
+      "base_vi": "Cách tiếp tế",
+      "proposed_vi": "CƠ CHẾ TIẾP TẾ",
+      "reason": "help_panel #25, hotkey_book #270 and hotkey_words #33 supply mechanic guide, not step-by-step physical logistics instructions.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/hotkey_book.gdc",
+          "constant": "270",
+          "type": "String",
+          "line": 49503
+        },
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "25",
+          "type": "String",
+          "line": 308329
+        },
+        {
+          "script": "res://scripts/ui/hotkey_words.gdc",
+          "constant": "33",
+          "type": "String",
+          "line": 309427
+        },
+        {
+          "script": "res://scripts/ui/key_tips.gdc",
+          "constant": "30",
+          "type": "String",
+          "line": 314019
+        },
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "373",
+          "type": "String",
+          "line": 348357
+        }
+      ],
+      "official_zh": "补给说明",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "how supply works",
+      "base_vi": "Cách tiếp tế",
+      "proposed_vi": "cơ chế tiếp tế",
+      "reason": "ui_guide_words #52 linked guide label, match HOW SUPPLY WORKS in lowercase.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "52",
+          "type": "String",
+          "line": 349009
+        }
+      ],
+      "official_zh": "补给如何运作",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "If you forget how supply works, press the question mark key at any time.",
+      "base_vi": "Nếu quên cách tiếp tế, bạn có thể nhấn phím dấu hỏi bất cứ lúc nào.",
+      "proposed_vi": "Nếu quên cơ chế tiếp tế, bạn có thể nhấn phím dấu hỏi bất cứ lúc nào.",
+      "reason": "first_battle_lines #117 link to same guide, consistent title.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "117",
+          "type": "String",
+          "line": 259450
+        }
+      ],
+      "official_zh": "如果忘了补给是怎么运作的，随时按问号键查看。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    }
+  ],
+  "runtime": "NOT_TESTED"
+}
