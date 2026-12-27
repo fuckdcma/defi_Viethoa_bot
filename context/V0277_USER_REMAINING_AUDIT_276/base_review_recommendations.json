@@ -1,7 +1,7 @@
 {
   "build": "27690032",
   "scope": "Review-only proposed corrections to 5,491-entry release base; not applied to original release or current package. Each proposal is static checked against both loader MARK versions. Not all of 5,072 differences are errors.",
-  "proposed_count": 240,
+  "proposed_count": 255,
   "proposals": [
     {
       "english": "FRONTLINES",
@@ -5034,6 +5034,436 @@
       ],
       "official_zh": "清除射界",
       "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A building has to be built after you place it. Send the digger to this one, select it and right click the site.",
+      "base_vi": "Đặt vị trí xong, bạn còn phải thi công. Hãy chọn máy đào rồi nhấp chuột phải vào công trường.",
+      "proposed_vi": "Đặt vị trí xong, bạn còn phải thi công. Hãy chọn máy xúc rồi nhấp chuột phải vào công trường.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 259994
+        }
+      ],
+      "official_zh": "建筑物在放置后还需进行建造。派遣挖掘机前往该处，选中它，然后右键点击施工地点。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A pit for one tank, carrier or artillery piece to fight from behind earth and under a net. Men dig it; a digger is far quicker.",
+      "base_vi": "Ụ cho một xe tăng, xe chở quân hoặc khẩu pháo chiến đấu sau bờ đất và dưới lưới ngụy trang. Binh sĩ có thể đào ụ, còn máy đào làm nhanh hơn nhiều.",
+      "proposed_vi": "Ụ cho một xe tăng, xe chở quân hoặc khẩu pháo chiến đấu sau bờ đất và dưới lưới ngụy trang. Binh sĩ có thể đào ụ, còn máy xúc làm nhanh hơn nhiều.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [],
+      "official_zh": "供一辆坦克、运兵车或一门火炮使用的掩体坑，让它躲在土堤后、伪装网下作战。士兵可以挖，挖掘机要快得多。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A pit where one tank, carrier or artillery piece can fight from behind earth and under a net. Men dig it, and a digger is much faster.",
+      "base_vi": "Hầm có ụ đất và lưới che, đủ chỗ cho một xe tăng, xe chở quân hoặc khẩu pháo chiến đấu. Lính có thể đào hầm, nhưng máy đào làm nhanh hơn nhiều.",
+      "proposed_vi": "Hầm có ụ đất và lưới che, đủ chỗ cho một xe tăng, xe chở quân hoặc khẩu pháo chiến đấu. Lính có thể đào hầm, nhưng máy xúc làm nhanh hơn nhiều.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "569",
+          "type": "String",
+          "line": 349225
+        }
+      ],
+      "official_zh": "供一辆坦克、运兵车或一门火炮使用的掩体坑，让它躲在土堤后、伪装网下作战。士兵可以挖，挖掘机要快得多。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "A trench, dug along the line you draw by your men or your digger: cover to fight from and to move along.",
+      "base_vi": "Chiến hào do lính hoặc máy đào thi công dọc đường bạn vẽ. Lính có thể di chuyển và chiến đấu từ trong hào.",
+      "proposed_vi": "Chiến hào do lính hoặc máy xúc thi công dọc đường bạn vẽ. Lính có thể di chuyển và chiến đấu từ trong hào.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_words.gdc",
+          "constant": "556",
+          "type": "String",
+          "line": 349169
+        }
+      ],
+      "official_zh": "战壕，由你的士兵或挖掘机沿你画的线挖出：既能依托它作战，也能沿着它移动。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "BUNKER ASSAULT",
+      "base_vi": "Đánh boong-ke",
+      "proposed_vi": "Đánh hầm chiến đấu",
+      "reason": "Exact BUNKER name HẦM CHIẾN ĐẤU in current project; retain all other meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "9",
+          "type": "String",
+          "line": 1301
+        }
+      ],
+      "official_zh": "地堡突击",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "On, everything you place is finished the moment you place it. Off, it has to be built: men standing nearby go and dig it, and a digger does it far faster, as in a skirmish.",
+      "base_vi": "Bật để hoàn thành công trình ngay khi đặt. Nếu tắt, lính gần đó sẽ đến thi công. Máy đào làm nhanh hơn nhiều, như trong chế độ Giao tranh.",
+      "proposed_vi": "Bật để hoàn thành công trình ngay khi đặt. Nếu tắt, lính gần đó sẽ đến thi công. Máy xúc làm nhanh hơn nhiều, như trong chế độ Giao tranh.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/ui_guide_sandbox.gdc",
+          "constant": "439",
+          "type": "String",
+          "line": 344491
+        }
+      ],
+      "official_zh": "开启时，放下的东西会立即建成。关闭时，它需要建造：附近的士兵会去挖掘修建，挖掘机则快得多，和遭遇战中一样。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Select the digger, then right-click the site",
+      "base_vi": "Chọn máy đào, rồi nhấp chuột phải vào vị trí xây",
+      "proposed_vi": "Chọn máy xúc, rồi nhấp chuột phải vào vị trí xây",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "245",
+          "type": "String",
+          "line": 260818
+        }
+      ],
+      "official_zh": "选中挖掘机，然后右键点击工地",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The digger digs much faster than your men, select it and right click the trench.",
+      "base_vi": "Máy đào làm việc nhanh hơn lính nhiều. Chọn máy rồi nhấp chuột phải vào chiến hào.",
+      "proposed_vi": "Máy xúc làm việc nhanh hơn lính nhiều. Chọn máy rồi nhấp chuột phải vào chiến hào.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": "109",
+          "type": "String",
+          "line": 259414
+        }
+      ],
+      "official_zh": "挖掘机挖得比士兵快得多，选中它，右键点击战壕。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The digger digs trenches way faster than your guys and puts buildings up faster too, paint a line with it selected or right click a site to send it.",
+      "base_vi": "Máy đào làm hào và dựng công trình nhanh hơn lính. Chọn máy rồi vạch đường hào hoặc nhấn chuột phải vào công trường để điều máy tới.",
+      "proposed_vi": "Máy xúc làm hào và dựng công trình nhanh hơn lính. Chọn máy rồi vạch đường hào hoặc nhấn chuột phải vào công trường để điều máy tới.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/loading_tips.gdc",
+          "constant": "46",
+          "type": "String",
+          "line": 316271
+        }
+      ],
+      "official_zh": "挖掘机挖战壕比你的兵快得多，盖建筑也更快。选中它画一条线，或者右键点击工地派它过去。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "The digger: no gun and no armour, but it cuts a trench or a tank pit far faster than men and helps put up anything staked near it. It waits at home until there is digging to do.",
+      "base_vi": "Máy đào không có súng hay giáp. Đào chiến hào và hố xe tăng nhanh hơn lính, hỗ trợ xây dựng gần đó. Chờ ở căn cứ khi không có việc.",
+      "proposed_vi": "Máy xúc không có súng hay giáp. Đào chiến hào và hố xe tăng nhanh hơn lính, hỗ trợ xây dựng gần đó. Chờ ở căn cứ khi không có việc.",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [],
+      "official_zh": "挖掘机：没有武器也没有装甲，但挖战壕或坦克掩体比士兵快得多，还能帮忙建造附近已放置的任何工地。没有挖掘任务时，它会留在基地待命。",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "Trenches, sandbags, wire, nests, bunkers, walls built and bases.",
+      "base_vi": "Chiến hào, bao cát, dây thép gai, ụ súng, boong-ke, tường xây và căn cứ.",
+      "proposed_vi": "Chiến hào, bao cát, dây thép gai, ụ súng, hầm chiến đấu, tường xây và căn cứ.",
+      "reason": "Exact BUNKER name HẦM CHIẾN ĐẤU in current project; retain all other meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 99550
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "bunker",
+      "base_vi": "Boong-ke",
+      "proposed_vi": "Hầm chiến đấu",
+      "reason": "Exact BUNKER name HẦM CHIẾN ĐẤU in current project; retain all other meaning.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/assault_play.gdc",
+          "constant": "23",
+          "type": "String",
+          "line": 625
+        },
+        {
+          "script": "res://scripts/core/game.gdc",
+          "constant": "1612",
+          "type": "String",
+          "line": 40697
+        },
+        {
+          "script": "res://scripts/core/net_command.gdc",
+          "constant": "310",
+          "type": "String",
+          "line": 61209
+        },
+        {
+          "script": "res://scripts/core/net_start_base.gdc",
+          "constant": "18",
+          "type": "String",
+          "line": 89286
+        },
+        {
+          "script": "res://scripts/core/net_works.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 95060
+        },
+        {
+          "script": "res://scripts/core/perf_map_parts.gdc",
+          "constant": "234",
+          "type": "String",
+          "line": 99122
+        },
+        {
+          "script": "res://scripts/fx/blast_sound.gdc",
+          "constant": "151",
+          "type": "String",
+          "line": 142349
+        },
+        {
+          "script": "res://scripts/fx/strike_surface.gdc",
+          "constant": "83",
+          "type": "String",
+          "line": 159377
+        },
+        {
+          "script": "res://scripts/logistics/fob_bunker.gdc",
+          "constant": "232",
+          "type": "String",
+          "line": 178017
+        },
+        {
+          "script": "res://scripts/logistics/gambit_gather.gdc",
+          "constant": "45",
+          "type": "String",
+          "line": 191977
+        },
+        {
+          "script": "res://scripts/logistics/general_tally.gdc",
+          "constant": "51",
+          "type": "String",
+          "line": 212367
+        },
+        {
+          "script": "res://scripts/logistics/rts_engineer.gdc",
+          "constant": "111",
+          "type": "String",
+          "line": 226547
+        },
+        {
+          "script": "res://scripts/logistics/rts_fires.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 227119
+        },
+        {
+          "script": "res://scripts/logistics/rts_picture.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 232655
+        },
+        {
+          "script": "res://scripts/logistics/supply_net.gdc",
+          "constant": "236",
+          "type": "String",
+          "line": 238039
+        },
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "1196",
+          "type": "String",
+          "line": 291694
+        },
+        {
+          "script": "res://scripts/ui/rts_sidebar.gdc",
+          "constant": "256",
+          "type": "String",
+          "line": 330099
+        },
+        {
+          "script": "res://scripts/vehicles/digger_work.gdc",
+          "constant": "105",
+          "type": "String",
+          "line": 383328
+        },
+        {
+          "script": "res://scripts/weapons/fpv_drone.gdc",
+          "constant": "152",
+          "type": "String",
+          "line": 393681
+        },
+        {
+          "script": "res://scripts/world/bunker.gdc",
+          "constant": "143",
+          "type": "String",
+          "line": 406104
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "digger",
+      "base_vi": "Máy đào",
+      "proposed_vi": "Máy xúc",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ai/front_buy.gdc",
+          "constant": "65",
+          "type": "String",
+          "line": 16188
+        },
+        {
+          "script": "res://scripts/core/net_digger.gdc",
+          "constant": "41",
+          "type": "String",
+          "line": 64959
+        },
+        {
+          "script": "res://scripts/fx/radio_cast.gdc",
+          "constant": "34",
+          "type": "String",
+          "line": 154591
+        },
+        {
+          "script": "res://scripts/logistics/front_start.gdc",
+          "constant": "4",
+          "type": "String",
+          "line": 180759
+        },
+        {
+          "script": "res://scripts/logistics/front_worth.gdc",
+          "constant": "21",
+          "type": "String",
+          "line": 180829
+        },
+        {
+          "script": "res://scripts/logistics/gambit_climb.gdc",
+          "constant": "14",
+          "type": "String",
+          "line": 187309
+        },
+        {
+          "script": "res://scripts/logistics/gambit_memory.gdc",
+          "constant": "35",
+          "type": "String",
+          "line": 197657
+        },
+        {
+          "script": "res://scripts/logistics/rts_economy.gdc",
+          "constant": "112",
+          "type": "String",
+          "line": 225719
+        },
+        {
+          "script": "res://scripts/modes/first_battle.gdc",
+          "constant": "339",
+          "type": "String",
+          "line": 257500
+        },
+        {
+          "script": "res://scripts/modes/first_battle_acts.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 259302
+        },
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": "231",
+          "type": "String",
+          "line": 260766
+        },
+        {
+          "script": "res://scripts/modes/front_defend.gdc",
+          "constant": "12",
+          "type": "String",
+          "line": 261978
+        },
+        {
+          "script": "res://scripts/ui/aar_story.gdc",
+          "constant": "26",
+          "type": "String",
+          "line": 276207
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "63",
+          "type": "String",
+          "line": 281003
+        },
+        {
+          "script": "res://scripts/ui/campaign_counters.gdc",
+          "constant": "88",
+          "type": "StringName",
+          "line": 281079
+        },
+        {
+          "script": "res://scripts/vehicles/digger_work.gdc",
+          "constant": "84",
+          "type": "String",
+          "line": 383500
+        }
+      ],
+      "official_zh": "挖掘机",
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "digger sent to the work",
+      "base_vi": "Đã điều máy đào đến công trình",
+      "proposed_vi": "Đã điều máy xúc đến công trình",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/command.gdc",
+          "constant": "826",
+          "type": "String",
+          "line": 294342
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
+    },
+    {
+      "english": "men or a digger build it, so send some to the site. A site holds no ground until it is ",
+      "base_vi": "Hãy điều lính hoặc máy đào đến đó để xây căn cứ. Căn cứ chỉ kiểm soát khu vực khi đã ",
+      "proposed_vi": "Hãy điều lính hoặc máy xúc đến đó để xây căn cứ. Căn cứ chỉ kiểm soát khu vực khi đã ",
+      "reason": "Exact game equipment Digger/Excavator as MÁY XÚC per project glossary, named equipment only; retain all other source-description semantics.",
+      "script_refs": [
+        {
+          "script": "res://scripts/ui/help_panel.gdc",
+          "constant": "79",
+          "type": "String",
+          "line": 308537
+        }
+      ],
+      "official_zh": null,
+      "status": "PROPOSED_ONLY_RELEASE_PRESERVED"
     }
   ],
   "context_collisions": [
@@ -5386,8 +5816,8 @@
     }
   ],
   "latest_batch": {
-    "seq": 339,
-    "new": 20,
+    "seq": 340,
+    "new": 15,
     "V02_frozen": true
   }
 }
