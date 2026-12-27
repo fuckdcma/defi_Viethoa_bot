@@ -1,0 +1,230 @@
+{
+  "base": "8fab32003e64cb4fcb182a59120b4b323488a1d4",
+  "scope": "Kiểm tra hai bản font ứng viên, không phải font game đang nạp. File font và bản sửa giữ riêng cho người dùng; repo chỉ chứa kết quả QA, không phát hành font hoặc cài vào game.",
+  "source_anchors": [
+    "Translated/02_UI.json:1145 Caveat (the handwriting)",
+    "Translated/02_UI.json:1799 Inter (the menus' type)",
+    "Translated/02_UI.json:2388 Permanent Marker (the marker writing)"
+  ],
+  "methods": [
+    "FontTools 4.61.1 TTFont: cmap, glyph outline bounding box, hhea, OS/2, variable instancing",
+    "Pillow/FreeType: getbbox anchor ls vs ascent/descent trên chuỗi 146 ký tự Việt, cỡ 12–48 px inclusive, 3 mức weight cho Caveat; không phải Godot render hay cắt trong game"
+  ],
+  "required": {
+    "vietnamese_precomposed_and_base": 146,
+    "ascii_printable": 95,
+    "nonascii_nonspace_actual_dictionary": 157
+  },
+  "fonts": [
+    {
+      "family": "Caveat",
+      "kind": "variable wght 400–700",
+      "glyphs": 1119,
+      "original": {
+        "missing_vietnamese": [],
+        "missing_ascii": [],
+        "missing_actual": [
+          "←",
+          "↑",
+          "→",
+          "↓",
+          "⇧",
+          "⌘",
+          "⌫",
+          "⏱",
+          "▴",
+          "▶",
+          "▾"
+        ],
+        "glyphs_outside_hhea_at_400_550_700": 17,
+        "highest_vietnamese_at_700": 1100.3076923076924,
+        "lowest_at_700": -223.4,
+        "hhea": [
+          960,
+          -300,
+          0
+        ],
+        "typo": [
+          960,
+          -300,
+          0
+        ],
+        "win": [
+          1111,
+          315
+        ],
+        "use_typo_metrics": true,
+        "raster_linebox_cases": 111,
+        "raster_outside_linebox": 111
+      },
+      "candidate": {
+        "hhea": [
+          1260,
+          -315,
+          0
+        ],
+        "typo": [
+          1260,
+          -315,
+          0
+        ],
+        "win": [
+          1260,
+          315
+        ],
+        "raster_linebox_cases": 111,
+        "raster_outside_linebox": 0,
+        "unchanged_tables": [
+          "glyf",
+          "loca",
+          "gvar",
+          "fvar",
+          "hmtx",
+          "HVAR",
+          "GPOS",
+          "GSUB"
+        ],
+        "changed_tables": [
+          "head",
+          "hhea",
+          "OS/2"
+        ],
+        "same_cmap": true,
+        "same_glyph_order": true,
+        "note": "Chiều cao dòng thô hhea tăng từ 1260 lên 1575 font units (25%). Không đổi hình dáng/cỡ glyph; cần xem bố cục cố định trong game, không tự ghi đè bản cũ."
+      }
+    },
+    {
+      "family": "Permanent Marker",
+      "kind": "static",
+      "glyphs": 341,
+      "original": {
+        "missing_vietnamese": [],
+        "missing_ascii": [],
+        "missing_actual": [
+          "ć",
+          "←",
+          "↑",
+          "→",
+          "↓",
+          "⇧",
+          "⌘",
+          "⌫",
+          "⏱",
+          "▴",
+          "▶",
+          "▾"
+        ],
+        "glyphs_outside_hhea": 0,
+        "hhea": [
+          1136,
+          -325,
+          31
+        ],
+        "typo": [
+          622,
+          -61,
+          61
+        ],
+        "win": [
+          1136,
+          325
+        ],
+        "use_typo_metrics": false,
+        "raster_linebox_cases": 37,
+        "raster_outside_linebox": 3,
+        "examples": [
+          [
+            27,
+            30,
+            9,
+            -31,
+            7
+          ],
+          [
+            35,
+            39,
+            12,
+            -40,
+            9
+          ],
+          [
+            43,
+            48,
+            14,
+            -49,
+            10
+          ]
+        ]
+      },
+      "candidate": {
+        "hhea": [
+          1170,
+          -325,
+          31
+        ],
+        "typo": [
+          1170,
+          -325,
+          31
+        ],
+        "win": [
+          1170,
+          325
+        ],
+        "raster_linebox_cases": 37,
+        "raster_outside_linebox": 0,
+        "unchanged_tables": [
+          "glyf",
+          "loca",
+          "hmtx",
+          "GPOS",
+          "GSUB",
+          "fpgm",
+          "prep",
+          "cvt "
+        ],
+        "changed_tables": [
+          "head",
+          "hhea",
+          "OS/2"
+        ],
+        "same_cmap": true,
+        "same_glyph_order": true,
+        "note": "Căn metrics chữ Việt, chưa thay glyph thiếu; giữ font dự phòng cho tên ć và ký hiệu."
+      }
+    }
+  ],
+  "fallback_reference": {
+    "scope": "Bản font tham chiếu có trên môi trường kiểm tra, không xác nhận bản game",
+    "Inter_400Regular": {
+      "actual_coverage": 154,
+      "missing": [
+        "⏱",
+        "▴",
+        "▾"
+      ]
+    },
+    "DejaVuSans": {
+      "actual_coverage": 156,
+      "missing": [
+        "⏱"
+      ]
+    },
+    "NotoSansSymbols2": {
+      "coverage_of_Inter_missing": [
+        "⏱",
+        "▴",
+        "▾"
+      ]
+    },
+    "inter_plus_noto_symbols2": {
+      "actual_union_coverage": 157,
+      "missing": []
+    },
+    "notes": "Godot 4.7 dùng font fallback theo theme nếu có cấu hình; chưa xác định theme thực tế hoặc loader người dùng. Không thay đổi file trên máy người dùng."
+  },
+  "affected_primary": 33,
+  "foreign_name_reference": "Translated/02_UI.json:2436 chứa ć trong ghi công; giữ chính tả tên.",
+  "runtime": "NOT_TESTED"
+}
