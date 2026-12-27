@@ -1,0 +1,408 @@
+{
+  "build": "27690032",
+  "scope": "Exact in-game economy, rendering and generic AI label corrections anchored to source settings/tooltip pairs; no game logic, weapon testing or performance mechanics changes.",
+  "canonical_revisions": [
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 310,
+      "english": "A new plan must be better by",
+      "old_vi": "Kế hoạch mới phải tốt hơn",
+      "new_vi": "Chênh lệch điểm tối thiểu để đổi kế hoạch",
+      "reason": "#491 score improvement threshold, generic game AI decision label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "490",
+          "type": "String",
+          "line": 105874
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 383,
+      "english": "ammo truck's crates",
+      "old_vi": "các kiện hàng của xe chở đạn",
+      "new_vi": "số hòm đạn của xe chở đạn",
+      "reason": "ammo_truck_stock; exact ammunition crate stock rather than generic package.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "129",
+          "type": "String",
+          "line": 104466
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 455,
+      "english": "base store  crates",
+      "old_vi": "kho căn cứ  số hòm",
+      "new_vi": "kho đạn căn cứ  số hòm",
+      "reason": "fob_ammo_max stock of crates, clarify ammo vs other supplies.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "165",
+          "type": "String",
+          "line": 104602
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 458,
+      "english": "Bases it wants",
+      "old_vi": "Số căn cứ AI muốn có",
+      "new_vi": "Tỷ lệ giới hạn căn cứ muốn đạt",
+      "reason": "#270 share of map base limit it tries to hold, not absolute number.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "269",
+          "type": "String",
+          "line": 105006
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 483,
+      "english": "Bonus for the current plan",
+      "old_vi": "Thưởng cho kế hoạch hiện tại",
+      "new_vi": "Điểm ưu tiên cho kế hoạch hiện tại",
+      "reason": "#487 game score weighting in favor of current plan, not a reward.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "486",
+          "type": "String",
+          "line": 105858
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 626,
+      "english": "cycle faster per shed",
+      "old_vi": "chu kỳ nhanh hơn với từng nhà kho",
+      "new_vi": "chu kỳ sản xuất nhanh hơn theo mỗi nhà kho",
+      "reason": "prod_speed / cycle_of, production cycle not generic cycle.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "136",
+          "type": "String",
+          "line": 104490
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 650,
+      "english": "delivery interval  s",
+      "old_vi": "khoảng cách giữa các chuyến giao hàng  giây",
+      "new_vi": "thời gian giữa các chuyến giao hàng  giây",
+      "reason": "delivery_interval is temporal interval, not physical distance.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "118",
+          "type": "String",
+          "line": 104430
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 709,
+      "english": "each base owned  +x",
+      "old_vi": "mỗi căn cứ sở hữu  +x",
+      "new_vi": "giá tăng theo mỗi căn cứ sở hữu  +x",
+      "reason": "fob_price_step is economy price increment, not count alone.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "96",
+          "type": "String",
+          "line": 106818
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 870,
+      "english": "general  µs per idle frame",
+      "old_vi": "tướng  µs trên mỗi khung hình rảnh",
+      "new_vi": "thời gian xử lý chỉ huy  µs mỗi khung hình rảnh",
+      "reason": "ai_budget_us / idle_step, CPU time budget label, not rank or number of generals.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "201",
+          "type": "String",
+          "line": 104734
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1091,
+      "english": "Income for defences",
+      "old_vi": "Thu nhập cho công sự",
+      "new_vi": "Phần thu nhập dành cho công sự",
+      "reason": "#274 share of in-game income, not all income.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "273",
+          "type": "String",
+          "line": 105022
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1092,
+      "english": "Income put by for a building",
+      "old_vi": "Thu nhập dành để xây công trình",
+      "new_vi": "Phần thu nhập để dành cho công trình",
+      "reason": "#358 saved share of income while building due.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "357",
+          "type": "String",
+          "line": 105350
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1191,
+      "english": "Longest it saves for one thing",
+      "old_vi": "Thời gian dành điểm cho một mục tiêu lâu nhất",
+      "new_vi": "Thời gian tích điểm tối đa cho một khoản mua",
+      "reason": "ai_save_horizon #257 saving for purchase if money arrives before timeout, not goal duration.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "255",
+          "type": "String",
+          "line": 104950
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1200,
+      "english": "Lorries first",
+      "old_vi": "Ưu tiên xe tải",
+      "new_vi": "Ưu tiên xe tiếp tế",
+      "reason": "commander economy setting, lorries here are supply lorries.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "232",
+          "type": "String",
+          "line": 104854
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1251,
+      "english": "Men before it saves for tech",
+      "old_vi": "Quân số trước khi dành điểm cho nghiên cứu",
+      "new_vi": "Quân số tối thiểu trước khi tích điểm phát triển công trình",
+      "reason": "#362 minimum men before holding currency back for a building.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "361",
+          "type": "String",
+          "line": 105366
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1257,
+      "english": "men per crate",
+      "old_vi": "quân số mỗi hòm",
+      "new_vi": "số lính được cấp đạn mỗi hòm",
+      "reason": "crate_charges / AmmoCrate.CHARGES, game crate refill count.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "171",
+          "type": "String",
+          "line": 104626
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1710,
+      "english": "shed  health",
+      "old_vi": "nhà kho  tình trạng",
+      "new_vi": "nhà kho  độ bền",
+      "reason": "facility_hp / MAX_HP, game structure health value.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "207",
+          "type": "String",
+          "line": 104754
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1753,
+      "english": "spare magazines  x",
+      "old_vi": "hộp tiếp đạn dự phòng  x",
+      "new_vi": "băng đạn dự phòng  x",
+      "reason": "ammo_mags_mul, align game magazine noun băng đạn.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "162",
+          "type": "String",
+          "line": 104590
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1761,
+      "english": "Spend manpower above",
+      "old_vi": "Sử dụng quân số vượt quá",
+      "new_vi": "Ngưỡng nguồn quân dự trữ để tuyển thêm",
+      "reason": "#366 replenishable manpower reservoir threshold.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "365",
+          "type": "String",
+          "line": 105382
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 1828,
+      "english": "Sticks to a plan for",
+      "old_vi": "Giữ nguyên kế hoạch trong",
+      "new_vi": "Thời gian tối thiểu giữ kế hoạch",
+      "reason": "#483 least time before may change objective, generic game AI setting.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "482",
+          "type": "String",
+          "line": 105842
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2123,
+      "english": "Time between new bases",
+      "old_vi": "Thời gian giữa các căn cứ mới",
+      "new_vi": "Thời gian tối thiểu giữa hai căn cứ mới",
+      "reason": "#266 explicitly shortest wait, not any arbitrary interval.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "265",
+          "type": "String",
+          "line": 104990
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/01_Game.json",
+      "ordinal": 2194,
+      "english": "units cheaper per shed",
+      "old_vi": "đơn vị rẻ hơn theo số nhà kho",
+      "new_vi": "giảm giá đơn vị theo mỗi nhà kho",
+      "reason": "prod_discount / unit_price, cost discount label.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "132",
+          "type": "String",
+          "line": 104478
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 3718,
+      "english": "cut base runs dry in  s",
+      "old_vi": "căn cứ bị cô lập cạn tiếp tế sau  s",
+      "new_vi": "căn cứ bị cô lập hết đạn sau  s",
+      "reason": "fob_ammo_drain_time specifically ammunition, not supply currency.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "168",
+          "type": "String",
+          "line": 104614
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9878,
+      "english": "unit cap  per base  (--unitcap)",
+      "old_vi": "giới hạn đơn vị  mỗi căn cứ  (--unitcap)",
+      "new_vi": "giới hạn lực lượng  mỗi căn cứ  (--unitcap)",
+      "reason": "unit_cap_per_fob, same weighted force-cap terminology and flag.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "194",
+          "type": "String",
+          "line": 104706
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 9879,
+      "english": "unit cap  with no base  (--unitcap)",
+      "old_vi": "giới hạn đơn vị  khi không có căn cứ  (--unitcap)",
+      "new_vi": "giới hạn lực lượng  khi không có căn cứ  (--unitcap)",
+      "reason": "unit_cap_base, align game army-cap weighted force terminology and preserve CLI flag.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "190",
+          "type": "String",
+          "line": 104694
+        }
+      ]
+    },
+    {
+      "file": "Dich/ConLai/04_Extra.json",
+      "ordinal": 10120,
+      "english": "What it keeps in the bank for emergencies.",
+      "old_vi": "Khoản ngân sách dự trữ cho tình huống khẩn cấp.",
+      "new_vi": "Điểm tiếp tế AI giữ dự trữ cho tình huống khẩn cấp.",
+      "reason": "ai_bank_floor / game currency reserve.",
+      "script_refs": [
+        {
+          "script": "res://scripts/core/rts_settings.gdc",
+          "constant": "262",
+          "type": "String",
+          "line": 104978
+        }
+      ]
+    }
+  ],
+  "runtime": "NOT_TESTED",
+  "V02_frozen": true
+}
