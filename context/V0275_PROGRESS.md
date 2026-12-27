@@ -303,3 +303,5 @@ Lô 142 (27/12 VN): +617 quyết định giữ dạng nguồn có căn cứ cụ
 - Batch 146 (27/12 VN): thêm 9 khóa nhãn phổ thông nguồn-only (7 cũ, 2 delta), đối chiếu gelato, atelier, Kino, parfum bằng từ điển và 2 khóa dạng khối mallgen theo nguồn. Chưa xác nhận xuất hiện trên màn hình; không cộng catalog POT.
 
 - Batch 147 (27/12 VN): 36 quyết định giữ dạng nguồn thêm theo cụm shader, số La Mã, danh xưng, tên kỹ thuật/bone và field exact. Ghi 59 ứng viên rủi ro tên trường log trong bản dịch và 49 đối chiếu trường của hàng trống; chưa kiểm parser của bộ nạp, không khẳng định không hiển thị.
+
+- Batch 148 (27/12 VN): rà 40 nhóm tiêu đề ngắn có các bản Việt khác nhau; sửa 33 dòng trong 29 khóa ở các tiêu đề cùng vai trò và WAYPOINTS theo glossary, giữ khác biệt ngữ cảnh thực. 3 ứng viên render đồng bộ.
