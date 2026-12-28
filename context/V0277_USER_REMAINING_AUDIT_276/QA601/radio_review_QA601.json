@@ -1,0 +1,50 @@
+{
+  "source_blob": "3e381641cec2ac71bf4fe4ee3f2c0d6acfffdd09",
+  "source_path": "Source/pjzno_radio.json",
+  "scope": "All 391 uploaded captions exactly match Jimmy take metadata; reference-only separate radio QA; optional flat exact aliases in scratch, no actual radio renderer or audio tested. Preserve source and V02/QA600.",
+  "counts": {
+    "keys": 391,
+    "filled_source": 391,
+    "duplicate_keys": 0,
+    "source_same_as_en": 3,
+    "qa_same_as_en": 2,
+    "reviewed": 391,
+    "revised": 112,
+    "kept": 279,
+    "exact_jimmy_matches": 391,
+    "jimmy_takes": 448,
+    "east_exact_overlap": 13,
+    "east_takes_overlap": 44,
+    "exact_or_uppercase_prior": 54,
+    "normalized_prior": 129,
+    "prior_exact": 1,
+    "added_exact": 390,
+    "prior_reference_same": 103,
+    "prior_reference_different": 288,
+    "candidate_flat_count": 27408,
+    "source_canonical_total": 29909,
+    "source_canonical_filled": 24772,
+    "source_canonical_blank": 5137,
+    "source_canonical_context_pending": 678,
+    "source_canonical_loader_blocked_with_scratch_translation": 23
+  },
+  "collision": [
+    {
+      "key": "RPG!",
+      "existing_vi": "Coi chừng RPG!",
+      "radio_vi": "RPG!",
+      "decision": "KEEP_EXISTING_GENERIC_VALUE_IN_FLAT_OVERLAY; KEEP_RADIO_SPECIFIC_VALUE_IN_SEPARATE_FILE"
+    }
+  ],
+  "unclear_transcript": 1,
+  "candidate_sha256": "52de098c7a88f1c604229f87e26af5b510f8bf0662c2ff39a57b6e771d545c42",
+  "standalone_loader_test": {
+    "entries": 27408,
+    "error_count": 0,
+    "exact_matching_radio": 390,
+    "intentional_collision": 1,
+    "passed": true,
+    "radio_entries": 391,
+    "scope": "standalone loader and Godot Translation only; native radio not tested"
+  }
+}
