@@ -1,0 +1,226 @@
+{
+  "scope": "Defilade 0.1.277, user screenshots from 28 Dec 13:21–13:22 VN; QA599 and frozen V02 comparison; no claimed engine fix.",
+  "source_commit": "604f6fa0f85b21d84adeebd3ff88c5a5b6467a94",
+  "screenshot_count": 10,
+  "exact_keys_present": 5,
+  "missing_display_keys": 5,
+  "full_source_translated": 10,
+  "observed_aliases_added": 5,
+  "candidate_variants_and_parallel_chapters": 8,
+  "new_candidate_total": 27018,
+  "baseline_sha256": "e8d3dd162e3f227d35bcf64dd41234a2e9a9d8293ccb706f771d686a78dad71f",
+  "candidate_sha256": "571f34822e8c239ee3bdbcf50ee4fa7d47d8c5480335bf50c72bdde66492cfd8",
+  "records": [
+    {
+      "image_ordinal": 1,
+      "observed_display": "Move the camera with W, A, S and D,",
+      "source_key": "Move the camera with W, A, S and D, or hold down the middle mouse button and drag to move it a lot faster. Scroll to zoom and press Q and E to turn it, try all three now.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 3,
+          "line": 259778
+        }
+      ],
+      "full_vi": "Dùng W, A, S, D để di chuyển góc nhìn. Muốn di chuyển nhanh hơn, giữ nút chuột giữa rồi kéo. Lăn chuột để thu phóng, nhấn Q hoặc E để xoay. Hãy thử cả ba thao tác.",
+      "v02_exact_vi": "Dùng W, A, S và D để di chuyển góc nhìn,",
+      "qa599_exact_vi": "Dùng W, A, S và D để di chuyển góc nhìn,",
+      "proposed_alias_vi": null,
+      "finding": "EXACT_KEY_PRESENT_BUT_NATIVE_ENGLISH_OBSERVED",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 2,
+      "observed_display": "press SKIP up here and we move on to the next point.",
+      "source_key": "If you get stuck, press SKIP up here and we move on to the next point.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 137,
+          "line": 259538
+        }
+      ],
+      "full_vi": "Nếu mắc kẹt, bấm Bỏ qua ở trên để chuyển sang bước tiếp theo.",
+      "v02_exact_vi": "nhấn BỎ QUA ở phía trên để chuyển sang bước tiếp theo.",
+      "qa599_exact_vi": "nhấn BỎ QUA ở phía trên để chuyển sang bước tiếp theo.",
+      "proposed_alias_vi": null,
+      "finding": "EXACT_KEY_PRESENT_BUT_NATIVE_ENGLISH_OBSERVED",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 3,
+      "observed_display": "That selects only him.",
+      "source_key": "That selects only him. Your squads are listed up here in the corner, click one to select the whole squad.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 7,
+          "line": 259954
+        }
+      ],
+      "full_vi": "Thao tác đó chỉ chọn một binh sĩ. Danh sách tiểu đội ở góc này; nhấp một mục để chọn cả tiểu đội.",
+      "v02_exact_vi": "Thao tác đó chỉ chọn một binh sĩ.",
+      "qa599_exact_vi": "Thao tác đó chỉ chọn một binh sĩ.",
+      "proposed_alias_vi": null,
+      "finding": "EXACT_KEY_PRESENT_BUT_NATIVE_ENGLISH_OBSERVED",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 4,
+      "observed_display": "click one to select the whole squad.",
+      "source_key": "That selects only him. Your squads are listed up here in the corner, click one to select the whole squad.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 7,
+          "line": 259954
+        }
+      ],
+      "full_vi": "Thao tác đó chỉ chọn một binh sĩ. Danh sách tiểu đội ở góc này; nhấp một mục để chọn cả tiểu đội.",
+      "v02_exact_vi": null,
+      "qa599_exact_vi": null,
+      "proposed_alias_vi": "nhấp một mục để chọn cả tiểu đội.",
+      "finding": "FULL_TRANSLATION_EXISTS_DISPLAY_FRAGMENT_MISSING",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 5,
+      "observed_display": "The card at the bottom left shows every man in the squad,",
+      "source_key": "The card at the bottom left shows every man in the squad, his wounds and his ammo.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 9,
+          "line": 260042
+        }
+      ],
+      "full_vi": "Thẻ ở góc dưới bên trái hiển thị từng binh sĩ trong tiểu đội, tình trạng thương tích và đạn dược.",
+      "v02_exact_vi": null,
+      "qa599_exact_vi": null,
+      "proposed_alias_vi": "Thẻ ở góc dưới bên trái hiển thị từng binh sĩ trong tiểu đội,",
+      "finding": "FULL_TRANSLATION_EXISTS_DISPLAY_FRAGMENT_MISSING",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 6,
+      "observed_display": "Select your squad and right click the trench",
+      "source_key": "Enemy infantry is coming this way from past that house. Select your squad and right click the trench to get them into it.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 11,
+          "line": 259418
+        }
+      ],
+      "full_vi": "Bộ binh địch đang tiến đến từ phía sau ngôi nhà đó. Chọn tiểu đội và nhấp chuột phải vào chiến hào để đưa họ vào.",
+      "v02_exact_vi": null,
+      "qa599_exact_vi": null,
+      "proposed_alias_vi": "Chọn tiểu đội và nhấp chuột phải vào chiến hào",
+      "finding": "FULL_TRANSLATION_EXISTS_DISPLAY_FRAGMENT_MISSING",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 7,
+      "observed_display": "and each one picks his own spot in it.",
+      "source_key": "Your men spread out along the trench and each one picks his own spot in it.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 13,
+          "line": 259506
+        }
+      ],
+      "full_vi": "Lính sẽ tản ra dọc chiến hào và tự chọn vị trí.",
+      "v02_exact_vi": null,
+      "qa599_exact_vi": null,
+      "proposed_alias_vi": "và mỗi người tự chọn vị trí của mình.",
+      "finding": "FULL_TRANSLATION_EXISTS_DISPLAY_FRAGMENT_MISSING",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 8,
+      "observed_display": "The attack is over, and some of the enemy have run into that house.",
+      "source_key": "The attack is over, and some of the enemy have run into that house.",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_lines.gdc",
+          "constant": 21,
+          "line": 259742
+        }
+      ],
+      "full_vi": "Đợt tấn công đã kết thúc. Một số lính địch đã chạy vào ngôi nhà kia.",
+      "v02_exact_vi": "Đợt tấn công đã kết thúc. Một số lính địch đã chạy vào ngôi nhà kia.",
+      "qa599_exact_vi": "Đợt tấn công đã kết thúc. Một số lính địch đã chạy vào ngôi nhà kia.",
+      "proposed_alias_vi": null,
+      "finding": "EXACT_KEY_PRESENT_BUT_NATIVE_ENGLISH_OBSERVED",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 9,
+      "observed_display": "3 · THE ASSAULT",
+      "source_key": "THE ASSAULT",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/modes/first_battle_steps.gdc",
+          "constant": 3,
+          "line": 261038
+        }
+      ],
+      "full_vi": "Tấn công",
+      "v02_exact_vi": null,
+      "qa599_exact_vi": null,
+      "proposed_alias_vi": "3 · TẤN CÔNG",
+      "finding": "FULL_TRANSLATION_EXISTS_DISPLAY_FRAGMENT_MISSING",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    },
+    {
+      "image_ordinal": 10,
+      "observed_display": "PRIVATE FIRST CLASS",
+      "source_key": "PRIVATE FIRST CLASS",
+      "source_file": "01_Game.json",
+      "source_refs": [
+        {
+          "script": "res://scripts/units/veterancy.gdc",
+          "constant": 29,
+          "line": 379330
+        }
+      ],
+      "full_vi": "Binh nhất",
+      "v02_exact_vi": "Binh nhất",
+      "qa599_exact_vi": "Binh nhất",
+      "proposed_alias_vi": null,
+      "finding": "EXACT_KEY_PRESENT_BUT_NATIVE_ENGLISH_OBSERVED",
+      "runtime_verified": "ENGLISH_OBSERVED; FIX_NOT_VERIFIED"
+    }
+  ],
+  "blocking": "Native output stays English even when exact translated key is present. Check actual module/loaded count and lookup path before changing loader; constants evidence alone does not establish render callsites. No PCK needed.",
+  "native_fix_verified": false,
+  "standalone_loader_test": {
+    "entries": 27018,
+    "errors": [],
+    "exact_lookup": {
+      "3 · THE ASSAULT": "3 · TẤN CÔNG",
+      "Move the camera with W, A, S and D,": "Dùng W, A, S và D để di chuyển góc nhìn,",
+      "PRIVATE FIRST CLASS": "Binh nhất",
+      "Select your squad and right click the trench": "Chọn tiểu đội và nhấp chuột phải vào chiến hào",
+      "Select your squad and right click thetrench": "Chọn tiểu đội và nhấp chuột phải vào chiến hào",
+      "That selects only him.": "Thao tác đó chỉ chọn một binh sĩ.",
+      "The attack is over, and some of the enemy have run into that house.": "Đợt tấn công đã kết thúc. Một số lính địch đã chạy vào ngôi nhà kia.",
+      "The card at the bottom left shows every man in the squad,": "Thẻ ở góc dưới bên trái hiển thị từng binh sĩ trong tiểu đội,",
+      "and each one picks his own spot in it.": "và mỗi người tự chọn vị trí của mình.",
+      "click one to select the whole squad.": "nhấp một mục để chọn cả tiểu đội.",
+      "press SKIP up here and we move on to the next point.": "nhấn BỎ QUA ở phía trên để chuyển sang bước tiếp theo."
+    },
+    "passed": true,
+    "scope": "standalone loader and Godot Translation only, no game runtime"
+  }
+}
